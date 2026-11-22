@@ -9,7 +9,7 @@ interface NotificationItem {
   icon: string;
   badge: string;
   title: string;
-  text: string;
+  text: React.ReactNode;
   actionText: string;
   link: string;
 }
@@ -21,8 +21,25 @@ const lmsNotificationPool: NotificationItem[] = [
     icon: "⚡",
     badge: "Special Deal",
     title: "DGG Prep Program",
-    text: "Access 8 Foundational Tech Tracks for ₦75,000 flat! Gain lifetime entry into high-growth dev circles.",
+    text: (
+      <>
+        Access 4 Foundational Tech Tracks for <strong className="font-extrabold text-[#512d7c]">₦75,000</strong> (one-time payment) Master core Digital Skills, Productivity tools, Career Navigation, and Gain lifetime entry into high-growth dev circles.
+      </>
+    ),
     actionText: "Secure Access",
+    link: "https://learning.dglobalgrowthfield.com/signup"
+  },
+  {
+    id: "business-prep-program",
+    icon: "📈",
+    badge: "Founder Track",
+    title: "Business Prep Program",
+    text: (
+      <>
+        4 Business Courses for <strong className="font-extrabold text-[#512d7c]">₦100,000</strong> (one-time payment) Master business registration, compliance, CAC Annual returns, Trademark protection and venture structuring to launch your own company or offer high-demand compliance services to businesses.
+      </>
+    ),
+    actionText: "Start Journey",
     link: "https://learning.dglobalgrowthfield.com/signup"
   },
   {
@@ -30,18 +47,18 @@ const lmsNotificationPool: NotificationItem[] = [
     icon: "💼",
     badge: "Enterprise",
     title: "Train Your Brand Staff",
-    text: "Upskill your corporate team in modern software engineering and automated digital pipelines.",
-    actionText: "Request Brief",
+    text: "Train your staff with practical digital modern tech workflow tools, AI, data, and software skills tailored to your brand to turn your employees into high-performing teams to boost daily productivity and business growth.",
+    actionText: "Schedule Meeting",
     link: "https://dglobalgrowthfield.com/corporatetraining"
   },
   {
-    id: "advanced-tech-mastery",
-    icon: "🚀",
-    badge: "In-Demand",
-    title: "Live Production Labs",
-    text: "Master modern full-stack workflows and remote client algorithms with senior mentor guidance.",
-    actionText: "Join Cohort",
-    link: "https://learning.dglobalgrowthfield.com/signup"
+    id: "volunteer-residency-program",
+    icon: "🤝",
+    badge: "Volunteer Track",
+    title: "Job Experience Track",
+    text: "Done with School or your Training program and need real job track experience? Join our 4-Month Volunteer Residency, work in cross-functional squads on real production sprints with proof of work, executive references & honorarium.",
+    actionText: "Apply Now",
+    link: "https://apply.dglobalgrowthfield.com/Volunteer/"
   }
 ];
 
@@ -115,6 +132,7 @@ export default function LmsPopup({ isFreeUser = true }: LmsPopupProps) {
     <AnimatePresence>
       {isVisible && activeNotify && (
         <motion.div
+          key={activeNotify.id}
           initial={{ opacity: 0, x: 80, scale: 0.95 }}
           animate={{ opacity: 1, x: 0, scale: 1 }}
           exit={{ opacity: 0, x: 80, scale: 0.95 }}

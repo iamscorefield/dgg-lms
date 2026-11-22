@@ -51,7 +51,7 @@ export default function Hero() {
           {/* 🎯 LEFT SECTION: TEXT CONTENT ARCHITECTURE */}
           <div className="space-y-6 text-left">
             <span className="inline-block px-4 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase bg-[#512d7c]/5 text-[#512d7c] border border-[#512d7c]/10">
-              DGG Academy Prep LMS
+              DGG Academy LMS Ed-Tech Platform
             </span>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-[#512d7c] leading-[1.05] tracking-tight">
               Build Practical <br />
@@ -62,8 +62,8 @@ export default function Hero() {
               D-Global Growthfield
             </h1>
             <p className="text-sm sm:text-base md:text-md text-slate-600 leading-relaxed max-w-xl">
-              Learn in the way that fits you best: structured video lessons,
-              interactive live group classes, and one‑to‑one coaching with expert tutors.
+              Learn in the way that fits you best: Master high-demand digital, tech, and business skills through structured modern detailed self-paced lessons, 
+              live group sessions, and mentor guidance—built for one‑to‑one coaching with expert tutors to take you from beginner to career and Job-ready paths.              
             </p>
 
             {/* Inbuilt Micro-Checklist Metrics for Higher Conversion */}

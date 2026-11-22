@@ -388,7 +388,7 @@ export default function NavBar() {
                         }
                         className="w-full px-4 py-2.5 flex items-center justify-between text-xs font-black text-[#512d7c] bg-transparent border-0 cursor-pointer hover:bg-purple-50/50"
                       >
-                        <span>MAIN / ADVANCE COURSE</span>
+                        <span>MAIN / ADVANCE COURSES</span>
                         <span>{expandedCategory === "main" ? "−" : "+"}</span>
                       </button>
                       {expandedCategory === "main" && (
