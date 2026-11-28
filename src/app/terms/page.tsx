@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Terms of Service | D-Global Growthfield Limited",
   description:
-    "Comprehensive terms governing D-Global Growthfield, DGG Academy LMS, Youth Nexus, Campus Media Streaming, and Enterprise Technology Retainers.",
+    "Comprehensive terms governing D-Global Growthfield, DGG Academy LMS, NexHub Community, Campus Media Streaming, and Enterprise Technology Retainers.",
 };
 
 const SECTIONS = [
@@ -12,13 +12,13 @@ const SECTIONS = [
   { id: "accounts", title: "02. Account Roles & Portal Security" },
   { id: "tuition", title: "03. Tuition, Bundles & Refund Governance" },
   { id: "curriculum", title: "04. Curricular Progression & Certifications" },
-  { id: "internship", title: "05. 4-Month Incubation & Client Code Ownership" },
+  { id: "internship", title: "05. 4-Month Residency & Client Code Ownership" },
   { id: "placement", title: "06. Talent Placement & 10% Retainer Commission" },
   { id: "b2b", title: "07. B2B Enterprise & White-Label LMS Hosting" },
-  { id: "corporate", title: "08. CAC & Business Compliance Filings" },
+  { id: "corporate", title: "08. Business Compliance & Licensing Scope" },
   { id: "broadcast", title: "09. Broadcast Media, Campus Radio & Giveaways" },
   { id: "ip", title: "10. Intellectual Property & Brand Assets" },
-  { id: "conduct", title: "11. Youth Nexus Community & Anti-Harassment" },
+  { id: "conduct", title: "11. NexHub Community & Anti-Harassment" },
   { id: "privacy", title: "12. NDPR Compliance & Student Records" },
   { id: "liability", title: "13. Infrastructure Disclaimers & Uptime" },
   { id: "governing", title: "14. Governing Law & Dispute Resolution" },
@@ -37,10 +37,10 @@ export default function TermsPage() {
             Terms of Service & Ecosystem Rules
           </h1>
           <p className="mt-4 text-slate-300 text-sm sm:text-lg max-w-3xl leading-relaxed">
-            Please read these terms carefully before accessing the D-Global Growthfield Limited platform, our proprietary LMS portals, physical training labs, broadcast media streams, or enterprise client pipelines.
+            Please read these terms carefully before accessing the D-Global Growthfield Limited platform, our proprietary LMS portals, NexHub network, physical training labs, broadcast media streams, or enterprise client pipelines.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-6 text-xs text-slate-400">
-            <span>Last Updated: August 2026</span>
+            <span>Last Updated: November 2026</span>
             <span>•</span>
             <span>Registration: RC - Federal Republic of Nigeria</span>
             <span>•</span>
@@ -87,17 +87,18 @@ export default function TermsPage() {
                 01. Ecosystem Scope & Legal Authority
               </h2>
               <p className="mb-3">
-                These Terms of Service (&ldquo;Terms&rdquo;) represent an enforceable corporate contract between you (&ldquo;User,&rdquo; &ldquo;Student,&rdquo; &ldquo;Intern,&rdquo; or &ldquo;Client&rdquo;) and <strong>D-Global Growthfield Limited</strong> (&ldquo;DGG,&rdquo; &ldquo;Company,&rdquo; &ldquo;we,&rdquo; or &ldquo;our&rdquo;), duly incorporated under the Companies and Allied Matters Act of Nigeria.
+                These Terms of Service (&ldquo;Terms&rdquo;) represent an enforceable corporate contract between you (&ldquo;User,&rdquo; &ldquo;Student,&rdquo; &ldquo;Fellow,&rdquo; or &ldquo;Client&rdquo;) and <strong>D-Global Growthfield Limited</strong> (&ldquo;DGG,&rdquo; &ldquo;Company,&rdquo; &ldquo;we,&rdquo; or &ldquo;our&rdquo;), duly incorporated under the Companies and Allied Matters Act of Nigeria.
               </p>
               <p>
                 These terms govern your digital and physical engagement across all DGG operational divisions:
               </p>
               <ul className="list-disc pl-5 mt-3 space-y-1.5 text-xs sm:text-sm">
                 <li><strong>Proprietary LMS Platform:</strong> <code>learning.dglobalgrowthfield.com</code> and sub-nodes.</li>
+                <li><strong>NexHub Talent & Venture Network:</strong> <code>nexhub.dglobalgrowthfield.com</code> for vetted talent matching, community collaboration, and entrepreneur support.</li>
                 <li><strong>Media & Cloud Broadcast Architecture:</strong> <code>live.dglobalgrowthfield.com</code> and campus audio syndication.</li>
-                <li><strong>Internal Tooling:</strong> <code>seo.dglobalgrowthfield.com</code> and allied digital optimization apps.</li>
+                <li><strong>Internal Tooling & Applications:</strong> <code>apply.dglobalgrowthfield.com</code>, <code>seo.dglobalgrowthfield.com</code>, and allied digital apps.</li>
                 <li><strong>Physical Innovation Labs:</strong> On-ground incubation facilities across Lagos and Abeokuta.</li>
-                <li><strong>Enterprise B2B Engagements:</strong> Custom SaaS engineering, business compliance, and talent deployment retainers.</li>
+                <li><strong>Enterprise B2B Engagements:</strong> Custom SaaS engineering, corporate workforce training, and talent deployment retainers.</li>
               </ul>
             </section>
 
@@ -129,13 +130,13 @@ export default function TermsPage() {
                 03. Tuition Bundles, Payments & Refund Policy
               </h2>
               <p className="mb-3">
-                Enrollment into DGG Academy curricula (such as our foundational 8-course Prep Bundle or specialized full-stack engineering cohorts) constitutes an immediate commitment of infrastructure capacity, cloud servers, and mentor hours.
+                Enrollment into DGG Academy curricula (including our 4-course DGG Prep Program, 4-course Business Prep Program, and specialized Main Track cohorts) constitutes an immediate commitment of infrastructure capacity, cloud servers, and mentor hours.
               </p>
               <div className="bg-amber-50 border-l-4 border-[#F2B42C] p-4 my-4 text-xs sm:text-sm text-amber-900 rounded-r-lg">
-                <strong>Strict Non-Refundability Policy:</strong> All digital course fees, onboarding retainers, and workshop access passes are 100% non-refundable once portal login credentials have been issued or live classroom links transmitted.
+                <strong>Strict Non-Refundability Policy:</strong> All digital course fees, bundle payments, onboarding retainers, and workshop access passes are 100% non-refundable once portal login credentials have been issued or live classroom links transmitted.
               </div>
               <p className="text-xs text-slate-600">
-                In cases of verified medical or national emergency, learners may apply in writing for a one-time cohort deferral to the subsequent tri-annual loop, subject to administrative approval.
+                In cases of verified medical or national emergency, learners may apply in writing for a one-time cohort deferral to the subsequent intake cycle, subject to administrative approval.
               </p>
             </section>
 
@@ -149,12 +150,12 @@ export default function TermsPage() {
                 Certification is an earned indicator of production competence, not a participation award. To graduate and receive a verifiable DGG digital transcript, candidates must:
               </p>
               <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
-                <li>Maintain a minimum of 80% attendance in scheduled cohort sessions.</li>
-                <li>Score at least 75% across automated LMS milestone assessments and coding labs.</li>
-                <li>Submit an approved, publicly deployed capstone codebase evaluated by senior engineers.</li>
+                <li>Maintain a minimum of 80% attendance in scheduled cohort sessions (where applicable).</li>
+                <li>Score at least 75% across automated LMS milestone assessments and practical labs.</li>
+                <li>Submit an approved capstone deliverable evaluated by DGG facilitators.</li>
               </ul>
               <p className="mt-3 text-xs text-slate-600">
-                Transcripts and certificates are registered with unique cryptographic hash identifiers queryable on DGG verification platforms by third-party corporate employers.
+                Transcripts and certificates are registered with unique serial identifiers queryable on DGG&apos;s public verification portal (<code>learning.dglobalgrowthfield.com/resources/certificate-verification</code>) by third-party corporate employers.
               </p>
             </section>
 
@@ -162,14 +163,14 @@ export default function TermsPage() {
             <section id="internship" className="scroll-mt-10 border-t border-slate-100 pt-8">
               <span className="text-xs font-bold text-[#F2B42C] uppercase tracking-wider">Pillar 05</span>
               <h2 className="text-xl sm:text-2xl font-bold text-[#3B0764] mt-1 mb-4">
-                05. 4-Month Incubation & Enterprise Code Ownership
+                05. 4-Month Residency & Enterprise Code Ownership
               </h2>
               <p className="mb-3">
-                Our flagship model operates as a 4-month loop: 3 months of rigorous foundational training followed by 1 month of live client project incubation.
+                Our DGG Residency Apprenticeship (Volunteer) and incubation tracks operate across structured multi-month cross-functional production sprints alongside induction and milestone deliverables.
               </p>
               <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm">
-                <li><strong>Non-Disclosure Agreement (NDA):</strong> Interns placed on live enterprise builds (such as enterprise systems, Agrobuoy marketplace apps, or streaming APIs) are strictly bound to protect client databases, business secrets, and backend architecture.</li>
-                <li><strong>Intellectual Property of Work Product:</strong> All production code, mockups, server configurations, and database schemas developed during the 1-month live incubation phase are the exclusive intellectual property of D-Global Growthfield Limited and its contracting B2B clients.</li>
+                <li><strong>Non-Disclosure Agreement (NDA):</strong> Fellows and interns placed on live internal or enterprise builds are strictly bound to protect client databases, business secrets, and backend architecture.</li>
+                <li><strong>Intellectual Property & Portfolio Rights:</strong> All production code, designs, automations, and database schemas engineered during residency sprints remain the exclusive intellectual property of D-Global Growthfield Limited and its contracting B2B clients, while qualifying fellows retain collective portfolio showcase rights as approved by DGG leadership.</li>
               </ul>
             </section>
 
@@ -180,12 +181,12 @@ export default function TermsPage() {
                 06. Talent Placement & 10% Retainer Commission
               </h2>
               <p className="mb-3">
-                Through our Youth Nexus network, DGG bridges vetted graduates directly to international recruiters, online business owners, and tech CEOs seeking remote engineering, UI/UX, and Virtual Assistant (VA) talent.
+                Through our NexHub talent ecosystem, DGG bridges vetted graduates and specialists directly to international recruiters, business owners, and tech founders seeking remote engineering, UI/UX, compliance, and Virtual Assistant (VA) talent.
               </p>
               <div className="p-4 bg-purple-50 border border-purple-200 rounded-xl space-y-2 text-xs sm:text-sm text-purple-950">
                 <p className="font-bold">The 10% Placement Framework:</p>
                 <p>
-                  When DGG directly facilitates, brokers, or matches an intern into a paid corporate placement or remote retainer, an ongoing <strong>10% placement management fee</strong> applies to the contract monthly gross remuneration for the agreed facilitation duration.
+                  When DGG directly facilitates, brokers, or matches a fellow or talent member into a paid corporate placement or remote retainer, an ongoing <strong>10% placement management fee</strong> applies to the contract monthly gross remuneration for the agreed facilitation duration.
                 </p>
               </div>
               <p className="mt-3 text-xs text-slate-500">
@@ -200,7 +201,7 @@ export default function TermsPage() {
                 07. B2B Enterprise & White-Label LMS Hosting
               </h2>
               <p className="mb-3">
-                For corporate clients licensing DGG&apos;s white-label LMS software or contracting bespoke SaaS development:
+                For corporate clients licensing DGG&apos;s white-label LMS software, booking corporate workforce training, or contracting bespoke SaaS development:
               </p>
               <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
                 <li><strong>Service Level Agreement (SLA):</strong> We target a 99.5% uptime on hosted LMS cloud infrastructure, excluding planned maintenance windows.</li>
@@ -212,11 +213,17 @@ export default function TermsPage() {
             <section id="corporate" className="scroll-mt-10 border-t border-slate-100 pt-8">
               <span className="text-xs font-bold text-[#F2B42C] uppercase tracking-wider">Pillar 08</span>
               <h2 className="text-xl sm:text-2xl font-bold text-[#3B0764] mt-1 mb-4">
-                08. CAC & Business Compliance Filings
+                08. Business Compliance, Filings & Educational Licensing Scope
               </h2>
-              <p>
-                Clients engaging DGG for Corporate Affairs Commission (CAC) incorporations, Tax Identification Number (TIN) activation, VAT compliance, or trademark protections agree that DGG acts solely as a professional documentation facilitator. All statutory approvals remain at the discretion of federal regulatory authorities.
+              <p className="mb-3">
+                Clients engaging DGG directly for Corporate Affairs Commission (CAC) incorporations, Tax Identification Number (TIN) activation, VAT compliance, or trademark protections agree that DGG acts solely as a professional documentation facilitator, and all statutory approvals remain at the discretion of federal regulatory authorities.
               </p>
+              <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2 text-xs sm:text-sm text-slate-700">
+                <p className="font-bold text-[#3B0764]">Educational Scope & Statutory Accreditation Notice (Business Prep Program):</p>
+                <p>
+                  Enrollment in DGG&apos;s <strong>Business Prep Program</strong> provides practical training in venture structuring, CAC registration workflows, annual returns, tax setup, and trademark protection. Completion of this program confers a DGG certificate of competence and <strong>does not</strong> constitute legal advice, formal legal representation, or statutory accreditation as a CAC Accredited Agent or Trademark Attorney (which under Nigerian law is restricted to qualified legal practitioners (NBA), chartered accountants (ICAN/ANAN), and chartered secretaries (ICSAN)). Non-accredited graduates operate compliantly either by guiding clients through public self-service portals or by partnering with licensed accredited professionals for formal portal submissions.
+                </p>
+              </div>
             </section>
 
             {/* Section 9 */}
@@ -249,10 +256,13 @@ export default function TermsPage() {
             <section id="conduct" className="scroll-mt-10 border-t border-slate-100 pt-8">
               <span className="text-xs font-bold text-[#F2B42C] uppercase tracking-wider">Pillar 11</span>
               <h2 className="text-xl sm:text-2xl font-bold text-[#3B0764] mt-1 mb-4">
-                11. Youth Nexus Community & Anti-Harassment
+                11. NexHub Community & Anti-Harassment
               </h2>
+              <p className="mb-3">
+                Our digital community and talent-matching ecosystem—anchored on <strong>NexHub</strong> (<code>nexhub.dglobalgrowthfield.com</code>) alongside official DGG WhatsApp, Telegram, LMS forums, and campus hubs—is built to connect entrepreneurs, vetted specialists, and emerging learners in a high-trust environment.
+              </p>
               <p>
-                Our digital community hubs (Telegram, Discord, LMS forums, and campus hubs) are safe spaces for professional growth. We maintain zero tolerance for hate speech, cyber-bullying, crypto scams, or unsolicited commercial messaging. Violations result in immediate banishment and revocation of talent verification status.
+                We maintain zero tolerance for hate speech, cyber-bullying, fraudulent client solicitation, platform circumvention, crypto scams, or unsolicited commercial spam. Violations result in immediate account suspension on NexHub and revocation of talent verification status across all DGG platforms.
               </p>
             </section>
 

@@ -1,0 +1,95 @@
+import Link from "next/link";
+import { ShieldCheck, BadgeCheck, Layers, Users } from "lucide-react";
+
+interface TrustBarProps {
+  ciscoApproved?: boolean;
+  awsApproved?: boolean;
+}
+
+export default function TrustBar({
+  ciscoApproved = false,
+  awsApproved = false,
+}: TrustBarProps) {
+  const partnerStatusLabel =
+    ciscoApproved && awsApproved
+      ? "Cisco NetAcad & AWS Academy Partner"
+      : ciscoApproved
+      ? "Cisco NetAcad Partner • AWS In Progress"
+      : awsApproved
+      ? "AWS Academy Partner • Cisco In Progress"
+      : "Global Vendor Alignment (Cisco / AWS Onboarding)";
+
+  return (
+    <section
+      aria-label="Trust, Verification and Ecosystem Pillars"
+      className="py-10 bg-gray-50 border-y border-gray-200"
+    >
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {/* 1. CAC Registration */}
+          <div className="flex items-start gap-4 bg-white p-5 rounded-2xl shadow">
+            <div className="w-10 h-10 rounded-xl bg-[#512d7c]/10 text-[#512d7c] flex items-center justify-center shrink-0">
+              <ShieldCheck className="w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-[#512d7c]">
+                CAC Registered Entity
+              </h3>
+              <p className="text-xs text-gray-800 mt-1 leading-relaxed">
+                D-Global Growthfield Ltd. duly incorporated in Nigeria.
+              </p>
+            </div>
+          </div>
+
+          {/* 2. Live Public Credential Verification */}
+          <Link
+            href="/resources/certificate-verification"
+            className="group flex items-start gap-4 bg-white p-5 rounded-2xl shadow hover:ring-2 hover:ring-[#512d7c]/30 transition"
+          >
+            <div className="w-10 h-10 rounded-xl bg-[#f2b42c]/20 text-[#512d7c] flex items-center justify-center shrink-0">
+              <BadgeCheck className="w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-[#512d7c] group-hover:underline">
+                Live Credential Ledger ↗
+              </h3>
+              <p className="text-xs text-gray-800 mt-1 leading-relaxed">
+                Instant serial &amp; transcript lookup for employers.
+              </p>
+            </div>
+          </Link>
+
+          {/* 3. Structured Curriculum & Vendor Pathway */}
+          <div className="flex items-start gap-4 bg-white p-5 rounded-2xl shadow">
+            <div className="w-10 h-10 rounded-xl bg-[#512d7c]/10 text-[#512d7c] flex items-center justify-center shrink-0">
+              <Layers className="w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-[#512d7c]">
+                {partnerStatusLabel}
+              </h3>
+              <p className="text-xs text-gray-800 mt-1 leading-relaxed">
+                Structured tracks, labs &amp; badge pathways in rollout.
+              </p>
+            </div>
+          </div>
+
+          {/* 4. NexHub & 4-Month Residency */}
+          <div className="flex items-start gap-4 bg-white p-5 rounded-2xl shadow">
+            <div className="w-10 h-10 rounded-xl bg-[#f2b42c]/20 text-[#512d7c] flex items-center justify-center shrink-0">
+              <Users className="w-5 h-5" />
+            </div>
+            <div>
+              <h3 className="text-sm font-bold text-[#512d7c]">
+                NexHub &amp; Residency Loop
+              </h3>
+              <p className="text-xs text-gray-800 mt-1 leading-relaxed">
+                4-month practical sprints &amp; vetted talent matching.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
