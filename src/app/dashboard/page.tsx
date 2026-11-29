@@ -22,7 +22,7 @@ export default async function Dashboard() {
 
   const { data: profile, error: profileError } = await supabase
     .from("profiles")
-    .select("id, role")
+    .select("id, role, status")
     .eq("id", authUserId)
     .maybeSingle();
 
@@ -31,6 +31,7 @@ export default async function Dashboard() {
   }
 
   const role = profile?.role;
+  const status = profile?.status;
 
   if (role === "admin") {
     redirect("/dashboard/admin");
@@ -41,6 +42,9 @@ export default async function Dashboard() {
   }
 
   if (role === "student") {
+    if (status && status !== "active") {
+      redirect("/dashboard/student/pending");
+    }
     redirect("/dashboard/student");
   }
 
@@ -49,10 +53,10 @@ export default async function Dashboard() {
   }
 
   console.warn(
-    "Dashboard fallback: missing profile or unknown role, sending to /dashboard/student for user id",
+    "Dashboard fallback: missing profile or unknown role, sending to /dashboard/student/pending for user id",
     authUserId,
     "role:",
     role ?? "none"
   );
-  redirect("/dashboard/student");
+  redirect("/dashboard/student/pending");
 }

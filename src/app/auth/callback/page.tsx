@@ -24,7 +24,7 @@ export default function AuthCallbackPage() {
           return;
         }
 
-        let signupRole: "student" | "tutor" = "student";
+        let signupRole: "student" | "tutor" | null = null;
         if (typeof window !== "undefined") {
           const stored = window.localStorage.getItem("signup_role");
           if (stored === "tutor" || stored === "student") {
@@ -33,7 +33,7 @@ export default function AuthCallbackPage() {
         }
 
         if (signupRole === "tutor") {
-          // create tutor application if not existing
+          // Create tutor application if not existing
           const { data: existingApps, error: fetchError } = await supabase
             .from("tutor_applications")
             .select("id")
@@ -61,7 +61,7 @@ export default function AuthCallbackPage() {
             } else {
               const { error: profileError } = await supabase
                 .from("profiles")
-                .update({ role: "pending_tutor" })
+                .update({ role: "pending_tutor", status: "under_review" })
                 .eq("id", user.id);
 
               if (profileError) {
@@ -74,15 +74,32 @@ export default function AuthCallbackPage() {
               }
             }
           }
+        } else if (signupRole === "student") {
+          // Ensure new Google student signups start in 'under_review' until Terms acceptance & Admin approval
+          const { data: existingProfile } = await supabase
+            .from("profiles")
+            .select("status, terms_accepted_at")
+            .eq("id", user.id)
+            .maybeSingle();
+
+          if (
+            existingProfile &&
+            !existingProfile.terms_accepted_at &&
+            existingProfile.status !== "disabled"
+          ) {
+            await supabase
+              .from("profiles")
+              .update({ role: "student", status: "under_review" })
+              .eq("id", user.id);
+          }
         }
 
-        // clear the hint
+        // Clear the hint
         if (typeof window !== "undefined") {
           window.localStorage.removeItem("signup_role");
         }
 
-        // 🌟 CRITICAL ROUTING MATRIX CORRECTION
-        // Inspect the active address query array parameters to catch recovery next-hops
+        // Inspect query params to catch recovery next-hops
         if (typeof window !== "undefined") {
           const urlParams = new URLSearchParams(window.location.search);
           const nextPath = urlParams.get("next");
@@ -93,7 +110,7 @@ export default function AuthCallbackPage() {
           }
         }
 
-        // Default baseline landing strip fallback if no specialized parameter exists
+        // Default landing route (dashboard/page.tsx handles pending vs active routing)
         router.replace("/dashboard");
       } catch (e) {
         console.error(e);

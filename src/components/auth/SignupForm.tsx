@@ -16,7 +16,7 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
   const [fullName, setFullName] = useState("");
   const [roleChoice, setRoleChoice] = useState<RoleChoice>(initialRole);
 
-  // New conversion-optimized student profile fields
+  // Student profile fields
   const [whatsappNumber, setWhatsappNumber] = useState("");
   const [institutionName, setInstitutionName] = useState("");
   const [discipline, setDiscipline] = useState("");
@@ -48,7 +48,6 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
         data: {
           full_name: fullName,
           role: roleChoice === "student" ? "student" : "pending_tutor",
-          // Pass student metadata explicitly to the user context
           ...(roleChoice === "student" && {
             whatsapp_number: whatsappNumber,
             institution_name: institutionName,
@@ -77,7 +76,7 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
           experience,
           qualifications,
           motivation,
-          status: "pending", 
+          status: "pending",
         });
 
       if (appError) {
@@ -88,7 +87,10 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
 
       const { error: profileError } = await supabase
         .from("profiles")
-        .update({ role: "pending_tutor" })
+        .update({
+          role: "pending_tutor",
+          status: "under_review",
+        })
         .eq("id", userId);
 
       if (profileError) {
@@ -99,8 +101,7 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
 
       toast.success("Tutor application submitted! Check your email to confirm.");
     } else {
-      // Optional: If your backend has a public.profiles triggers that automatically 
-      // synchronizes auth metadata onto the table, update the specific student table extensions here:
+      // Explicitly sync student details and enforce 'under_review' gate until Admin approval
       const { error: studentProfileError } = await supabase
         .from("profiles")
         .update({
@@ -108,11 +109,15 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
           institution_name: institutionName,
           discipline: discipline,
           education_level: educationLevel,
+          status: "under_review",
         })
         .eq("id", userId);
 
       if (studentProfileError) {
-        console.warn("Profile table sync failed, fallback to auth meta:", studentProfileError.message);
+        console.warn(
+          "Profile table sync failed, fallback to auth meta:",
+          studentProfileError.message
+        );
       }
 
       toast.success("Check your email to confirm signup!");
@@ -173,10 +178,12 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
       {/* Student Specific Fields Condition Matrix */}
       {roleChoice === "student" && (
         <div className="bg-purple-50/50 p-6 rounded-xl border border-purple-100 space-y-5 animate-fadeIn">
-          
-          {/* Trust-Building Dynamic Copy Text */}
           <div className="text-sm text-gray-600 bg-white p-4 rounded-lg border border-purple-200 shadow-sm leading-relaxed">
-            💡 <span className="font-bold text-[#512d7c]">Why we ask:</span> DGG Academy custom-tailors your learning pathway. Your educational background helps our administration map your profile to high-demand corporate workflows and pair you with the perfect tech ecosystem mentors.
+            💡 <span className="font-bold text-[#512d7c]">Why we ask:</span> DGG
+            Academy custom-tailors your learning pathway. Your educational
+            background helps our administration map your profile to high-demand
+            corporate workflows and pair you with the perfect tech ecosystem
+            mentors.
           </div>
 
           {/* WhatsApp Field */}
@@ -236,19 +243,26 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
                 required
                 className="w-full px-5 py-3.5 border border-gray-300 rounded-lg text-black text-base bg-white appearance-none focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
               >
-                <option value="" disabled hidden>Select your current educational milestone</option>
-                <option value="undergraduate">Undergraduate (Still in School)</option>
+                <option value="" disabled hidden>
+                  Select your current educational milestone
+                </option>
+                <option value="undergraduate">
+                  Undergraduate (Still in School)
+                </option>
                 <option value="postgraduate">Postgraduate Student</option>
                 <option value="high_school">High School Graduate</option>
-                <option value="university_graduate">University Graduate (B.Sc / HND / OND)</option>
-                <option value="professional">Working Professional / Self-Taught</option>
+                <option value="university_graduate">
+                  University Graduate (B.Sc / HND / OND)
+                </option>
+                <option value="professional">
+                  Working Professional / Self-Taught
+                </option>
               </select>
               <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-500">
                 ▼
               </div>
             </div>
           </div>
-
         </div>
       )}
 

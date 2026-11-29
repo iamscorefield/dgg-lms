@@ -5,12 +5,11 @@ import TrainingTiers from '@/components/landing/TrainingTiers';
 import EverythingYouNeed from '@/components/landing/EverythingYouNeed';
 import SyllabusMatrix from '@/components/landing/SyllabusMatrix';
 import TrainingStrategy from '@/components/landing/TrainingStrategy';
-import TrainingSchedule from "@/components/landing/TrainingSchedule";
+import TrainingSchedule from '@/components/landing/TrainingSchedule';
 import FreeResourcesCTA from '@/components/landing/FreeResourcesCTA';
 import CourseGrid from '@/components/landing/CourseGrid';
 import HowItWorks from '@/components/landing/HowItWorks';
-import Testimonials from '@/components/landing/Testimonials';
-import BatchCountdown from '@/components/landing/BatchCountdown';
+import TutorsSection from '@/components/landing/TutorsSection';
 import TutorCTA from '@/components/landing/TutorCTA';
 import FaqSection from '@/components/landing/FaqSection';
 import ReviewsSocialProofToast from '@/components/ReviewsSocialProofToast';
@@ -23,19 +22,17 @@ export default function Home() {
       <TrainingModels />
       <TrainingTiers />
       <EverythingYouNeed />
-      {/* New Syllabus Matrix Added Directly Following Your Curriculum Pathway */}
       <SyllabusMatrix />
       <TrainingStrategy />
       <TrainingSchedule />
       <FreeResourcesCTA />
       <CourseGrid />
       <HowItWorks />
-      <Testimonials />
-      <BatchCountdown />
+      <TutorsSection />
       <TutorCTA />
       <FaqSection />
 
-      {/* 🔥 Live LMS & Tech Training Social Proof Toast */}
+      {/* Live LMS & Tech Training Social Proof Toast */}
       <ReviewsSocialProofToast />
     </main>
   );

@@ -1,9 +1,13 @@
 import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
-import { StudentRowClientProps, StudentRowClient } from "@/components/admin/StudentRowClient";
+import {
+  StudentRowClientProps,
+  StudentRowClient,
+} from "@/components/admin/StudentRowClient";
+import { StudentApproveButton } from "@/components/admin/StudentApproveButton";
 
-// 🔥 FIXED: Force Next.js to kill its server cache and pull fresh data straight from Supabase on every page refresh!
+// Force Next.js to pull fresh data straight from Supabase on every page refresh
 export const dynamic = "force-dynamic";
 
 type StudentRow = StudentRowClientProps["student"];
@@ -50,6 +54,7 @@ export default async function AdminStudentsPage() {
       created_at,
       status,
       status_reason,
+      terms_accepted_at,
       last_login_at,
       paid_enrollment_count,
       membership_status,
@@ -79,7 +84,8 @@ export default async function AdminStudentsPage() {
               Manage Students
             </h1>
             <p className="text-xs sm:text-sm font-medium text-gray-600 mt-1">
-              View and manage all registered student profile tiers on DGG Academy.
+              Review Terms acceptance, approve pending student accounts, and
+              manage registered student tiers on DGG Academy.
             </p>
           </div>
         </div>
@@ -87,49 +93,62 @@ export default async function AdminStudentsPage() {
         {!hasStudents ? (
           <div className="bg-white rounded-2xl border border-slate-200/60 p-8 shadow-xs text-center max-w-md mx-auto">
             <p className="text-sm text-gray-700">
-              No students found yet. Students will appear here after they sign up.
+              No students found yet. Students will appear here after they sign
+              up.
             </p>
           </div>
         ) : (
           <div className="w-full overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-xs">
             <div className="w-full overflow-x-auto clear-both block whitespace-nowrap custom-scrollbar">
-              
-              <table className="w-full min-w-[850px] border-collapse text-left text-sm table-auto">
+              <table className="w-full min-w-[950px] border-collapse text-left text-sm table-auto">
                 <thead className="bg-slate-50/80 border-b border-slate-200 text-[#512d7c] font-black uppercase tracking-widest text-[10px]">
                   <tr>
-                    <th className="px-6 py-4 text-left">
-                      Student Details
-                    </th>
-                    <th className="px-6 py-4 text-left">
-                      Joined
-                    </th>
-                    <th className="px-6 py-4 text-left">
-                      Last login
-                    </th>
+                    <th className="px-6 py-4 text-left">Student Details</th>
+                    <th className="px-6 py-4 text-left">Joined</th>
+                    <th className="px-6 py-4 text-left">Last login</th>
                     <th className="px-6 py-4 text-left">
                       Enrollments / progress
                     </th>
+                    <th className="px-6 py-4 text-center">Terms Agreed</th>
                     <th className="px-6 py-4 text-center">
                       Membership Status
                     </th>
-                    <th className="px-6 py-4 text-left">
-                      Status
-                    </th>
-                    <th className="px-6 py-4 text-center">
-                      Actions
-                    </th>
+                    <th className="px-6 py-4 text-left">Status</th>
+                    <th className="px-6 py-4 text-center">Actions</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 font-medium text-slate-700">
                   {students.map((s: any) => (
-                    <StudentRowClient
-                      key={s.id}
-                      student={s as StudentRow}
-                    />
+                    <tr key={s.id} className="hover:bg-slate-50/50">
+                      <td colSpan={4} className="p-0">
+                        <table className="w-full table-auto">
+                          <tbody>
+                            <StudentRowClient student={s as StudentRow} />
+                          </tbody>
+                        </table>
+                      </td>
+                      <td className="px-6 py-4 text-center text-xs">
+                        {s.terms_accepted_at ? (
+                          <span className="inline-flex items-center rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-0.5 text-[10px] font-bold">
+                            Agreed ✓
+                          </span>
+                        ) : (
+                          <span className="inline-flex items-center rounded-full bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-0.5 text-[10px] font-bold">
+                            Pending Terms
+                          </span>
+                        )}
+                      </td>
+                      <td colSpan={2} className="p-0" />
+                      <td className="px-6 py-4 text-center">
+                        <StudentApproveButton
+                          studentId={s.id}
+                          currentStatus={s.status}
+                        />
+                      </td>
+                    </tr>
                   ))}
                 </tbody>
               </table>
-
             </div>
           </div>
         )}

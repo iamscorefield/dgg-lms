@@ -1,7 +1,10 @@
 import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
-import { TutorRowClient, TutorRowClientProps } from "@/components/admin/TutorRowClient";
+import {
+  TutorRowClient,
+  TutorRowClientProps,
+} from "@/components/admin/TutorRowClient";
 
 type TutorRow = TutorRowClientProps["tutor"];
 
@@ -44,6 +47,14 @@ export default async function AdminTutorsPage() {
       avatar_url,
       phone,
       department,
+      role_title,
+      track_slug,
+      location,
+      years_experience,
+      faculty_badge_id,
+      is_approved_faculty,
+      highlights,
+      modules_taught,
       bio,
       expertise,
       created_at,
@@ -70,7 +81,8 @@ export default async function AdminTutorsPage() {
           <div>
             <h1 className="text-3xl font-bold text-[#512d7c]">Manage Tutors</h1>
             <p className="text-sm text-gray-600 mt-1">
-              View all tutors, their expertise, and account status.
+              View all tutors, their expertise, homepage approval, and account
+              status.
             </p>
           </div>
         </div>
@@ -82,7 +94,7 @@ export default async function AdminTutorsPage() {
             </p>
           </div>
         ) : (
-          <div className="bg-white rounded-2xl shadow overflow-hidden">
+          <div className="bg-white rounded-2xl shadow overflow-x-auto">
             <table className="min-w-full text-sm">
               <thead className="bg-gray-50">
                 <tr>
@@ -97,6 +109,9 @@ export default async function AdminTutorsPage() {
                   </th>
                   <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
                     Phone
+                  </th>
+                  <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
+                    Homepage / Badge
                   </th>
                   <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
                     Joined

@@ -1,0 +1,372 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import Link from "next/link";
+import { createBrowser } from "@/lib/supabase-client";
+import {
+  ShieldCheck,
+  Clock,
+  CheckCircle2,
+  FileText,
+  RefreshCw,
+  LogOut,
+  AlertCircle,
+} from "lucide-react";
+
+type PendingProfile = {
+  id: string;
+  full_name: string | null;
+  email: string | null;
+  role: string | null;
+  status: "active" | "disabled" | "under_review" | null;
+  status_reason: string | null;
+  terms_accepted_at: string | null;
+  tracking_id: string | null;
+};
+
+export default function StudentPendingApprovalPage() {
+  const router = useRouter();
+  const supabase = createBrowser();
+
+  const [loading, setLoading] = useState(true);
+  const [checking, setChecking] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [agreed, setAgreed] = useState(false);
+  const [profile, setProfile] = useState<PendingProfile | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [message, setMessage] = useState<string | null>(null);
+
+  async function fetchProfileStatus(isManualRefresh = false) {
+    if (isManualRefresh) {
+      setChecking(true);
+      setMessage(null);
+      setError(null);
+    }
+
+    const {
+      data: { session },
+    } = await supabase.auth.getSession();
+
+    if (!session) {
+      router.replace("/login");
+      return;
+    }
+
+    const { data, error: profileError } = await supabase
+      .from("profiles")
+      .select(
+        "id, full_name, email, role, status, status_reason, terms_accepted_at, tracking_id"
+      )
+      .eq("id", session.user.id)
+      .single();
+
+    if (profileError || !data) {
+      setError("Unable to verify your account status. Please try again.");
+      setLoading(false);
+      setChecking(false);
+      return;
+    }
+
+    // If Admin has approved the student, unlock dashboard immediately
+    if (data.status === "active") {
+      router.replace("/dashboard/student");
+      return;
+    }
+
+    setProfile(data as PendingProfile);
+    if (data.terms_accepted_at) {
+      setAgreed(true);
+      if (isManualRefresh) {
+        setMessage(
+          "Your account is still under Academic Admin review. Please check back shortly."
+        );
+      }
+    }
+
+    setLoading(false);
+    setChecking(false);
+  }
+
+  useEffect(() => {
+    fetchProfileStatus(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  async function handleAcceptTerms(e: React.FormEvent) {
+    e.preventDefault();
+    if (!profile) return;
+
+    if (!agreed) {
+      setError(
+        "Please check the box confirming you have read and agreed to DGG Academy's Terms of Service & Academic Policies."
+      );
+      return;
+    }
+
+    setSubmitting(true);
+    setError(null);
+    setMessage(null);
+
+    try {
+      const acceptedTimestamp = new Date().toISOString();
+
+      const { error: updateError } = await supabase
+        .from("profiles")
+        .update({
+          terms_accepted_at: acceptedTimestamp,
+          status: profile.status || "under_review",
+        })
+        .eq("id", profile.id);
+
+      if (updateError) throw updateError;
+
+      setProfile((prev) =>
+        prev ? { ...prev, terms_accepted_at: acceptedTimestamp } : prev
+      );
+      setMessage(
+        "Terms of Service acceptance recorded. Your profile is queued for Academic Admin approval."
+      );
+    } catch (err: any) {
+      console.error(err);
+      setError(err.message || "Failed to record Terms acceptance.");
+    } finally {
+      setSubmitting(false);
+    }
+  }
+
+  async function handleLogout() {
+    await supabase.auth.signOut();
+    router.replace("/login");
+  }
+
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-gray-50 flex items-center justify-center p-6">
+        <p className="text-sm font-medium text-gray-600">
+          Verifying student enrollment status...
+        </p>
+      </div>
+    );
+  }
+
+  const isDisabled = profile?.status === "disabled";
+  const hasAcceptedTerms = Boolean(profile?.terms_accepted_at);
+  const prefix = profile?.tracking_id
+    ? `DGG-MN-${profile.tracking_id}`
+    : profile?.id
+    ? `DGG-MN-${profile.id.slice(0, 8).toUpperCase()}`
+    : null;
+
+  return (
+    <div className="min-h-screen bg-gray-50 flex flex-col justify-between py-10 px-4 sm:px-6">
+      <div className="max-w-3xl w-full mx-auto space-y-6">
+        {/* Top Brand & Logout Header */}
+        <div className="flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <div className="h-10 w-10 rounded-full bg-[#512d7c] text-[#f2b42c] flex items-center justify-center font-black text-lg shadow">
+              D
+            </div>
+            <div>
+              <p className="text-base font-bold text-[#512d7c] leading-tight">
+                DGG Academy
+              </p>
+              <p className="text-xs text-gray-500">
+                Student Verification &amp; Compliance Gate
+              </p>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={handleLogout}
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#f2b42c] hover:bg-[#e0a31d] text-[#512d7c] text-xs font-bold shadow-xs transition"
+          >
+            <LogOut className="w-3.5 h-3.5" />
+            <span>Logout</span>
+          </button>
+        </div>
+
+        {/* Main Card */}
+        <div className="bg-white rounded-2xl shadow border border-gray-100 p-6 sm:p-8 space-y-6">
+          {/* Status Header */}
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-gray-100 pb-5">
+            <div>
+              <span
+                className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-2 ${
+                  isDisabled
+                    ? "bg-red-50 text-red-700 border border-red-200"
+                    : "bg-amber-50 text-amber-800 border border-amber-200"
+                }`}
+              >
+                {isDisabled ? (
+                  <>
+                    <AlertCircle className="w-3.5 h-3.5" />
+                    Account Suspended / Restricted
+                  </>
+                ) : (
+                  <>
+                    <Clock className="w-3.5 h-3.5 text-amber-600" />
+                    Pending Admin Approval
+                  </>
+                )}
+              </span>
+              <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
+                Welcome, {profile?.full_name || "Learner"}
+              </h1>
+              <p className="text-sm text-gray-600 mt-1">
+                {isDisabled
+                  ? "Your workspace access is currently restricted by administration."
+                  : "To protect platform integrity and prevent unauthorized data flooding, all new student accounts require Terms acceptance and Academic Admin verification before dashboard access."}
+              </p>
+            </div>
+
+            {prefix && (
+              <div className="rounded-xl bg-purple-50 border border-purple-100 px-4 py-2.5 shrink-0">
+                <p className="text-[10px] font-bold uppercase tracking-wider text-[#512d7c]">
+                  Verification ID
+                </p>
+                <p className="text-xs font-mono font-bold text-gray-900 mt-0.5">
+                  {prefix}
+                </p>
+              </div>
+            )}
+          </div>
+
+          {profile?.status_reason && (
+            <div className="rounded-xl bg-amber-50 border border-amber-200 px-4 py-3 text-xs sm:text-sm text-amber-900">
+              <strong>Admin Note:</strong> {profile.status_reason}
+            </div>
+          )}
+
+          {error && (
+            <div className="rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-xs sm:text-sm text-red-700">
+              {error}
+            </div>
+          )}
+
+          {message && (
+            <div className="rounded-xl bg-green-50 border border-green-200 px-4 py-3 text-xs sm:text-sm text-green-800">
+              {message}
+            </div>
+          )}
+
+          {/* Terms & Conditions Summary Box */}
+          <div className="space-y-3">
+            <div className="flex items-center justify-between">
+              <h2 className="text-sm font-bold uppercase tracking-wider text-[#512d7c] flex items-center gap-2">
+                <FileText className="w-4 h-4 text-[#f2b42c]" />
+                DGG Academy Terms of Service &amp; Academic Policies
+              </h2>
+              <Link
+                href="/terms"
+                target="_blank"
+                className="text-xs font-bold text-[#512d7c] hover:underline"
+              >
+                Read Full Terms Page ↗
+              </Link>
+            </div>
+
+            <div className="rounded-xl bg-gray-50 border border-gray-200 p-4 sm:p-5 max-h-64 overflow-y-auto space-y-3 text-xs sm:text-sm text-gray-700 leading-relaxed">
+              <p>
+                <strong>1. Authorized Platform Use &amp; On-Platform Conduct:</strong>{" "}
+                All tuition payments, cohort assignments, and 1-on-1 mentorship
+                bookings must be processed exclusively through D-Global
+                Growthfield&apos;s official LMS portal. Direct off-platform
+                solicitation or unauthorized payment arrangements with
+                facilitators are strictly prohibited.
+              </p>
+              <p>
+                <strong>2. Intellectual Property &amp; Course Materials:</strong>{" "}
+                Video lessons, syllabus matrices, project repositories, and
+                assessment templates remain the proprietary intellectual
+                property of D-Global Growthfield and may not be redistributed,
+                resold, or shared outside your enrolled account.
+              </p>
+              <p>
+                <strong>3. Identity Integrity &amp; Certificate Verification:</strong>{" "}
+                Your legal full name and Master Account Verification Prefix
+                power your verifiable completion credentials. Submitting false
+                registration details or spam accounts results in permanent
+                account deactivation.
+              </p>
+              <p>
+                <strong>4. Tuition, Cohort Deadlines &amp; Academic Integrity:</strong>{" "}
+                Students are expected to adhere to cohort schedules, submit
+                authentic capstone work, and maintain respectful conduct across
+                live sessions and community channels.
+              </p>
+            </div>
+          </div>
+
+          {/* Agreement Form */}
+          {!isDisabled && (
+            <form onSubmit={handleAcceptTerms} className="space-y-4 pt-1">
+              <label className="flex items-start gap-3 cursor-pointer select-none rounded-xl border border-gray-200 bg-purple-50/40 p-4">
+                <input
+                  type="checkbox"
+                  checked={agreed}
+                  onChange={(e) => setAgreed(e.target.checked)}
+                  className="mt-0.5 h-4 w-4 rounded border-gray-300 text-[#512d7c] focus:ring-[#512d7c]"
+                />
+                <span className="text-xs sm:text-sm text-gray-800">
+                  I confirm that I have read, understood, and agreed to{" "}
+                  <Link
+                    href="/terms"
+                    target="_blank"
+                    className="font-bold text-[#512d7c] underline"
+                  >
+                    DGG Academy&apos;s Terms of Service &amp; Academic Policies
+                  </Link>
+                  .
+                </span>
+              </label>
+
+              {hasAcceptedTerms && (
+                <div className="flex items-center gap-2 text-xs text-green-700 font-semibold">
+                  <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0" />
+                  <span>
+                    Terms accepted on{" "}
+                    {new Date(profile!.terms_accepted_at!).toLocaleString()} —
+                    Awaiting Academic Admin activation.
+                  </span>
+                </div>
+              )}
+
+              <div className="flex flex-col sm:flex-row gap-3 pt-2">
+                <button
+                  type="submit"
+                  disabled={submitting || !agreed}
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#512d7c] hover:bg-[#3f2160] text-white text-xs sm:text-sm font-bold disabled:opacity-50 disabled:cursor-not-allowed transition"
+                >
+                  <ShieldCheck className="w-4 h-4 text-[#f2b42c]" />
+                  <span>
+                    {submitting
+                      ? "Recording Agreement..."
+                      : hasAcceptedTerms
+                      ? "Agreement Confirmed (Update Timestamp)"
+                      : "I Agree & Submit for Admin Approval"}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  disabled={checking}
+                  onClick={() => fetchProfileStatus(true)}
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-gray-300 bg-white hover:bg-gray-50 text-gray-800 text-xs sm:text-sm font-semibold transition"
+                >
+                  <RefreshCw
+                    className={`w-4 h-4 text-[#512d7c] ${
+                      checking ? "animate-spin" : ""
+                    }`}
+                  />
+                  <span>{checking ? "Checking..." : "Check Approval Status"}</span>
+                </button>
+              </div>
+            </form>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}

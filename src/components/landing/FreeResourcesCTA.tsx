@@ -3,10 +3,10 @@
 import React from "react";
 
 const freebieDeliverables = [
-  "Verbatim entry-level video lessons covering 2026 AI Prompting loops",
-  "Downloadable OS configuration checklists & remote workspace cheat sheets",
-  "Instant access to the DGG Prep course introduction handbook (PDF format)",
-  "Starter workspace access cards to browse system dashboard features completely free"
+  "Computer Basics for Beginners: Understanding Hardware, Software & Everyday Operations",
+  "Everyday Workspace Productivity Tools: Complete Guide to Microsoft Office & Google Apps",
+  "Mastering the Internet & Web Browsers: Unlocking Browser Features, Privacy, Settings, Safety & Online Navigation",
+  "Access to the DGG Prep courses and Introduction to AI, Smart Online Research & Digital Opportunities"
 ];
 
 export default function FreeResourcesCTA() {

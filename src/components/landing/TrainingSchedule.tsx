@@ -1,116 +1,248 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useState } from "react";
 
-const scheduleBatches = [
-  {
-    type: "Weekday Cohort Track",
-    days: "Mon, Wed & Thu",
-    time: "10:00 AM – 3:00 PM",
-    format: "Live Hybrid Deployment (Online + In‑Person)",
-    activityTitle: "Core Technical Syncs & Interactive Sprints",
-    description: "Intensive training blocks covering core framework architecture, live development sprint configurations, instant code troubleshooting loops, and practical real-world client walk‑throughs.",
-    badgeColor: "bg-[#512d7c] text-white",
-    indicatorColor: "bg-[#f2b42c]"
-  },
-  {
-    type: "Weekend Intensive Track",
-    days: "Saturday Only",
-    time: "11:00 AM – 3:00 PM",
-    format: "Live Hybrid Sandbox Lab",
-    activityTitle: "Portfolio Audits & Monetization Labs",
-    description: "Hands-on collaborative build labs completely focused on tracking global portfolio development, freelance platform profiling on Upwork, career path guidance, and team project configurations.",
-    badgeColor: "bg-[#f2b42c] text-[#512d7c]",
-    indicatorColor: "bg-[#512d7c]"
+type TimeLeft = {
+  days: number;
+  hours: number;
+  minutes: number;
+  seconds: number;
+};
+
+// Next Internship Batch Date: January 11, 2027 (00:00 WAT)
+const INTERNSHIP_TARGET = new Date("2027-01-11T00:00:00+01:00");
+
+function getNextEndOfFebruary(now: Date): Date {
+  // End of February (Feb 28/29 at 11:59 PM) for the current or upcoming year
+  const currentYear = now.getFullYear();
+  const thisYearFebEnd = new Date(currentYear, 2, 0, 23, 59, 59);
+  if (now <= thisYearFebEnd) {
+    return thisYearFebEnd;
   }
-];
+  return new Date(currentYear + 1, 2, 0, 23, 59, 59);
+}
+
+function calculateTimeLeft(target: Date, now: Date): TimeLeft {
+  const diff = Math.max(0, target.getTime() - now.getTime());
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((diff / 1000 / 60) % 60);
+  const seconds = Math.floor((diff / 1000) % 60);
+  return { days, hours, minutes, seconds };
+}
+
+function CountdownStrip({
+  label,
+  timeLeft,
+  accent,
+}: {
+  label: string;
+  timeLeft: TimeLeft | null;
+  accent: "purple" | "gold";
+}) {
+  const boxClass =
+    accent === "purple"
+      ? "bg-[#512d7c] text-white"
+      : "bg-[#f2b42c] text-[#512d7c]";
+
+  return (
+    <div className="rounded-2xl bg-white border border-slate-200/80 p-4 space-y-2.5">
+      <p className="text-[10px] font-black uppercase tracking-widest text-slate-500">
+        {label}
+      </p>
+      <div className="grid grid-cols-4 gap-2 text-center">
+        {[
+          { unit: "Days", val: timeLeft?.days ?? 0 },
+          { unit: "Hrs", val: timeLeft?.hours ?? 0 },
+          { unit: "Min", val: timeLeft?.minutes ?? 0 },
+          { unit: "Sec", val: timeLeft?.seconds ?? 0 },
+        ].map((item) => (
+          <div key={item.unit} className={`rounded-xl py-2 px-1 ${boxClass}`}>
+            <div className="text-base sm:text-lg font-black leading-none tabular-nums">
+              {String(item.val).padStart(2, "0")}
+            </div>
+            <div className="text-[9px] font-bold uppercase tracking-wider opacity-85 mt-1">
+              {item.unit}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 export default function TrainingSchedule() {
+  const [internshipCountdown, setInternshipCountdown] =
+    useState<TimeLeft | null>(null);
+  const [volunteerCountdown, setVolunteerCountdown] =
+    useState<TimeLeft | null>(null);
+
+  useEffect(() => {
+    const updateTimers = () => {
+      const now = new Date();
+      setInternshipCountdown(calculateTimeLeft(INTERNSHIP_TARGET, now));
+      setVolunteerCountdown(
+        calculateTimeLeft(getNextEndOfFebruary(now), now)
+      );
+    };
+
+    updateTimers();
+    const interval = setInterval(updateTimers, 1000);
+    return () => clearInterval(interval);
+  }, []);
+
   return (
-    /* 🔥 FIXED: Eliminated the harsh old gradient block to deliver an elegant, clean structural layout with optimal vertical spacing */
-    <section className="pt-0 pb-24 bg-white relative overflow-hidden mt-0 border-t-0" id="cohort-schedules">
+    <section
+      className="pt-0 pb-24 bg-white relative overflow-hidden mt-0 border-t-0"
+      id="cohort-schedules"
+    >
       {/* Background Decorative Radial Accent */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-[#512d7c]/5 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-5xl mx-auto px-6 relative z-10">
-        
         {/* Modern Section Title Architecture */}
         <div className="text-center max-w-3xl mx-auto mb-16 pt-8">
           <span className="inline-block px-4 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase bg-[#512d7c]/5 text-[#512d7c] border border-[#512d7c]/10 mb-4">
-            Cohort Calendars
+            Practical Experience Pathways
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#512d7c] tracking-tight leading-none mb-4">
-            Live Skills &amp; Career Training Batches
+            Internship &amp; Volunteer Cohorts
           </h2>
           <p className="text-sm text-slate-600 leading-relaxed">
-            Our structured, interactive live programs are engineered to accommodate students, graduates, and active professionals. Choose the synchronization tract that best scales with your current weekly lifecycle.
+            Gain hands-on delivery experience on live D-Global Growthfield
+            initiatives. Reserve your spot for the next internship batch or
+            apply to join our upcoming volunteer cohort.
           </p>
         </div>
 
-        {/* 🚀 TWO-COLUMN HIGH-FIDELITY COHORT CARD ARRAY */}
+        {/* TWO-COLUMN INTERNSHIP & VOLUNTEER CARDS */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
-          {scheduleBatches.map((batch, idx) => (
-            <div 
-              key={idx} 
-              className="bg-slate-50/70 border border-slate-200/80 p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between text-left relative overflow-hidden"
-            >
-              {/* Corner Ambient Flare Graphic */}
-              <div className="absolute top-0 right-0 w-24 h-24 bg-slate-200/40 rounded-bl-[4rem] pointer-events-none" />
+          {/* CARD 1: INTERNSHIP */}
+          <div className="bg-slate-50/70 border border-slate-200/80 p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between text-left relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-24 h-24 bg-slate-200/40 rounded-bl-[4rem] pointer-events-none" />
 
-              <div className="space-y-6">
-                {/* Track Badge Descriptor */}
-                <div className="flex items-center justify-between">
-                  <span className={`px-4 py-1.5 rounded-full text-[9px] font-black tracking-widest uppercase ${batch.badgeColor}`}>
-                    {batch.type}
-                  </span>
-                  <div className="flex items-center gap-1.5 text-[10px] font-black uppercase text-slate-400 tracking-wider">
-                    <span className={`w-2 h-2 rounded-full ${batch.indicatorColor} animate-pulse`} />
-                    Active Cycle
-                  </div>
-                </div>
-
-                {/* Day & Time Frame Metric Group */}
-                <div className="border-b border-slate-200/60 pb-4">
-                  <h3 className="text-2xl font-black text-[#512d7c] tracking-tight mb-1">
-                    {batch.days}
-                  </h3>
-                  <p className="text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
-                    🕒 {batch.time} <span className="text-slate-400 font-medium">({batch.format})</span>
-                  </p>
-                </div>
-
-                {/* Technical Activity Content Parameters */}
-                <div className="space-y-2">
-                  <h4 className="text-sm font-black text-[#512d7c] uppercase tracking-wide">
-                    {batch.activityTitle}
-                  </h4>
-                  <p className="text-xs sm:text-sm leading-relaxed text-slate-500 font-medium">
-                    {batch.description}
-                  </p>
+            <div className="space-y-6">
+              <div className="flex items-center justify-between">
+                <span className="px-4 py-1.5 rounded-full text-[9px] font-black tracking-widest uppercase bg-[#512d7c] text-white">
+                  Internship Track
+                </span>
+                <div className="flex items-center gap-1.5 text-[10px] font-black uppercase text-amber-600 tracking-wider">
+                  <span className="w-2 h-2 rounded-full bg-[#f2b42c] animate-pulse" />
+                  Registration Open
                 </div>
               </div>
 
-              {/* Action Onboarding Card Link */}
-              <div className="pt-8">
-                <a 
-                  href="/signup" 
-                  className="w-full block text-center py-3.5 bg-white hover:bg-[#512d7c] border border-slate-200 text-slate-800 hover:text-white font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-2xs cursor-pointer border-solid decoration-none"
-                >
-                  Join This Batch
-                </a>
+              <div className="border-b border-slate-200/60 pb-4">
+                <h3 className="text-2xl font-black text-[#512d7c] tracking-tight mb-1">
+                  Starts January 11, 2027
+                </h3>
+                <p className="text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
+                  🗓️ Hybrid Masterclasses &amp; Project Tracks{" "}
+                  <span className="text-slate-400 font-medium">
+                    (Limited Cohort Seats)
+                  </span>
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                <h4 className="text-sm font-black text-[#512d7c] uppercase tracking-wide">
+                  Supervised Product, Tech &amp; Operations Placement
+                </h4>
+                <p className="text-xs sm:text-sm leading-relaxed text-slate-500 font-medium">
+                  Work alongside DGG track leads on real client builds, internal
+                  systems, compliance workflows, and sprint reviews—lock down
+                  your candidate profile before the portal cuts off.
+                </p>
               </div>
             </div>
-          ))}
+
+            <div className="pt-6 space-y-4">
+              <CountdownStrip
+                label="Next Internship Batch Starts: Jan 11, 2027"
+                timeLeft={internshipCountdown}
+                accent="purple"
+              />
+
+              <a
+                href="https://apply.dglobalgrowthfield.com/internship/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full block text-center py-3.5 bg-white hover:bg-[#512d7c] border border-slate-200 text-slate-800 hover:text-white font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-2xs cursor-pointer"
+              >
+                Apply &amp; Reserve Internship Seat →
+              </a>
+            </div>
+          </div>
+
+          {/* CARD 2: VOLUNTEER */}
+          <div className="bg-slate-50/70 border border-slate-200/80 p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between text-left relative overflow-hidden">
+            <div className="absolute top-0 right-0 w-24 h-24 bg-slate-200/40 rounded-bl-[4rem] pointer-events-none" />
+
+            <div className="space-y-6">
+              <div className="flex items-center justify-between">
+                <span className="px-4 py-1.5 rounded-full text-[9px] font-black tracking-widest uppercase bg-[#f2b42c] text-[#512d7c]">
+                  Volunteer Network
+                </span>
+                <div className="flex items-center gap-1.5 text-[10px] font-black uppercase text-emerald-600 tracking-wider">
+                  <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                  Applications Always Open
+                </div>
+              </div>
+
+              <div className="border-b border-slate-200/60 pb-4">
+                <h3 className="text-2xl font-black text-[#512d7c] tracking-tight mb-1">
+                  Next Batch: End of February
+                </h3>
+                <p className="text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
+                  🗓️ Rolling Applications{" "}
+                  <span className="text-slate-400 font-medium">
+                    (New Application Batch Opens Feb 28)
+                  </span>
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                <h4 className="text-sm font-black text-[#512d7c] uppercase tracking-wide">
+                  Open Applications • Batch Deployment by Cycle
+                </h4>
+                <p className="text-xs sm:text-sm leading-relaxed text-slate-500 font-medium">
+                  Volunteer applications stay open year-round. New volunteer
+                  application batches open at the end of February and across
+                  subsequent cycles based on active community and project
+                  slots.
+                </p>
+              </div>
+            </div>
+
+            <div className="pt-6 space-y-4">
+              <CountdownStrip
+                label="New Volunteer Application Batch: End of Feb"
+                timeLeft={volunteerCountdown}
+                accent="gold"
+              />
+
+              <a
+                href="https://apply.dglobalgrowthfield.com/Volunteer/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full block text-center py-3.5 bg-white hover:bg-[#512d7c] border border-slate-200 text-slate-800 hover:text-white font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-2xs cursor-pointer"
+              >
+                Apply as a Volunteer →
+              </a>
+            </div>
+          </div>
         </div>
 
-        {/* Footnote Compliance Banner Panel */}
+        {/* Footnote Lifecycle Notice */}
         <div className="mt-8 max-w-2xl mx-auto bg-amber-50/50 border border-amber-200/40 p-4 rounded-2xl flex items-center gap-3 text-left">
           <span className="text-xl">💡</span>
           <p className="text-[11px] sm:text-xs text-amber-900 leading-relaxed font-medium italic">
-            <strong>Enrollment Lifecycle Notice:</strong> Training batches execute continuously in rotating functional cycles across the academic calendar. Shortlisted students can seamlessly map into the next available automated cohort track without onboarding friction.
+            <strong>Batch Placement Notice:</strong> The next structured
+            internship batch commences January 11, 2027, while volunteer
+            applications remain open continuously with the next application
+            batch opening at the end of February.
           </p>
         </div>
-
       </div>
     </section>
   );
