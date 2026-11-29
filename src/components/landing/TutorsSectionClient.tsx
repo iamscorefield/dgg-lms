@@ -7,6 +7,8 @@ import {
   Briefcase,
   Award,
   BookOpen,
+  GraduationCap,
+  ShieldCheck,
   X,
   UserCheck,
   Calendar,
@@ -21,6 +23,8 @@ export type PublicTutorProfile = {
   role_title: string;
   track_slug: string;
   location: string;
+  school_institution: string | null;
+  qualifications: string[];
   years_experience: string;
   faculty_badge_id: string;
   highlights: string[];
@@ -80,7 +84,7 @@ export default function TutorsSectionClient({
                 key={tab.key}
                 type="button"
                 onClick={() => setSelectedTrack(tab.key)}
-                className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition ${
+                className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition cursor-pointer ${
                   active
                     ? "bg-[#512d7c] text-white shadow"
                     : "bg-gray-50 text-gray-800 border border-gray-200 hover:border-[#512d7c]/40"
@@ -137,15 +141,21 @@ export default function TutorsSectionClient({
                     </div>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-3 text-xs text-gray-600 mb-3">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs text-gray-600 mb-3">
                     <span className="inline-flex items-center gap-1">
                       <MapPin className="w-3.5 h-3.5 text-[#512d7c]" />
                       {tutor.location}
                     </span>
-                    <span className="inline-flex items-center gap-1">
+                    <span className="inline-flex items-center gap-1 font-medium text-gray-800">
                       <Briefcase className="w-3.5 h-3.5 text-[#512d7c]" />
                       {tutor.years_experience}
                     </span>
+                    {tutor.school_institution && (
+                      <span className="inline-flex items-center gap-1">
+                        <GraduationCap className="w-3.5 h-3.5 text-[#512d7c]" />
+                        {tutor.school_institution}
+                      </span>
+                    )}
                   </div>
 
                   <p className="text-sm text-gray-800 line-clamp-3 leading-relaxed mb-4">
@@ -209,15 +219,21 @@ export default function TutorsSectionClient({
                   <p className="text-sm font-semibold text-gray-800">
                     {activeTutor.role_title}
                   </p>
-                  <div className="flex flex-wrap items-center gap-3 text-xs text-gray-600 mt-1">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-600 mt-1.5">
                     <span className="inline-flex items-center gap-1">
                       <MapPin className="w-3.5 h-3.5 text-[#512d7c]" />
                       {activeTutor.location}
                     </span>
-                    <span className="inline-flex items-center gap-1">
+                    <span className="inline-flex items-center gap-1 font-medium text-gray-800">
                       <Briefcase className="w-3.5 h-3.5 text-[#512d7c]" />
                       {activeTutor.years_experience}
                     </span>
+                    {activeTutor.school_institution && (
+                      <span className="inline-flex items-center gap-1">
+                        <GraduationCap className="w-3.5 h-3.5 text-[#512d7c]" />
+                        {activeTutor.school_institution}
+                      </span>
+                    )}
                     <span className="font-mono font-semibold text-[#512d7c]">
                       {activeTutor.faculty_badge_id}
                     </span>
@@ -228,7 +244,7 @@ export default function TutorsSectionClient({
               <button
                 type="button"
                 onClick={() => setActiveTutor(null)}
-                className="p-2 rounded-full text-gray-500 hover:bg-gray-100"
+                className="p-2 rounded-full text-gray-500 hover:bg-gray-100 cursor-pointer"
                 aria-label="Close profile modal"
               >
                 <X className="w-5 h-5" />
@@ -243,6 +259,36 @@ export default function TutorsSectionClient({
                 {activeTutor.bio}
               </p>
             </div>
+
+            {(activeTutor.school_institution ||
+              activeTutor.qualifications.length > 0) && (
+              <div>
+                <h4 className="text-xs font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1.5">
+                  <ShieldCheck className="w-4 h-4 text-[#f2b42c]" />
+                  Academic Background &amp; Qualifications
+                </h4>
+                {activeTutor.school_institution && (
+                  <p className="text-sm text-gray-800 mb-2">
+                    <span className="font-semibold text-[#512d7c]">
+                      Institution:
+                    </span>{" "}
+                    {activeTutor.school_institution}
+                  </p>
+                )}
+                {activeTutor.qualifications.length > 0 && (
+                  <div className="flex flex-wrap gap-2">
+                    {activeTutor.qualifications.map((qual, idx) => (
+                      <span
+                        key={idx}
+                        className="px-3 py-1 rounded-full bg-amber-50 text-amber-900 border border-amber-200/80 text-xs font-semibold"
+                      >
+                        {qual}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
 
             {activeTutor.highlights.length > 0 && (
               <div>
@@ -274,12 +320,11 @@ export default function TutorsSectionClient({
 
             <div className="rounded-xl bg-purple-50 border border-purple-100 p-4 text-xs text-gray-800">
               <strong className="text-[#512d7c]">
-                Admin-Matched Faculty Assignment:
+                Strict On-Platform Communication &amp; Admin Assignment:
               </strong>{" "}
-              Enroll in your preferred track on DGG Academy and our Academic
-              Admin team will match and assign you to a verified lead
-              facilitator for your cohort—no external messages or off-platform
-              payments needed.
+              All learner-tutor interactions, live sessions, and mentorship
+              requests take place exclusively within DGG Academy. Direct phone
+              numbers, emails, and external messaging channels are never shared.
             </div>
 
             <div className="flex flex-col sm:flex-row gap-3 pt-2">

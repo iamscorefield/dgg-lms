@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import Link from "next/link";
 import { createBrowser } from "@/lib/supabase-client";
 import {
   ShieldCheck,
@@ -12,6 +11,9 @@ import {
   RefreshCw,
   LogOut,
   AlertCircle,
+  X,
+  PlayCircle,
+  ExternalLink,
 } from "lucide-react";
 
 type PendingProfile = {
@@ -25,6 +27,9 @@ type PendingProfile = {
   tracking_id: string | null;
 };
 
+const YOUTUBE_VIDEO_ID = "7HORnSTriIk";
+const YOUTUBE_EMBED_URL = `https://www.youtube.com/embed/${YOUTUBE_VIDEO_ID}?rel=0&modestbranding=1`;
+
 export default function StudentPendingApprovalPage() {
   const router = useRouter();
   const supabase = createBrowser();
@@ -33,6 +38,7 @@ export default function StudentPendingApprovalPage() {
   const [checking, setChecking] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [agreed, setAgreed] = useState(false);
+  const [termsModalOpen, setTermsModalOpen] = useState(false);
   const [profile, setProfile] = useState<PendingProfile | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
@@ -125,7 +131,7 @@ export default function StudentPendingApprovalPage() {
         prev ? { ...prev, terms_accepted_at: acceptedTimestamp } : prev
       );
       setMessage(
-        "Terms of Service acceptance recorded. Your profile is queued for Academic Admin approval."
+        "Terms of Service acceptance recorded. Watch the LMS walkthrough below while your profile awaits Academic Admin approval."
       );
     } catch (err: any) {
       console.error(err);
@@ -133,6 +139,12 @@ export default function StudentPendingApprovalPage() {
     } finally {
       setSubmitting(false);
     }
+  }
+
+  function handleAgreeFromModal() {
+    setAgreed(true);
+    setError(null);
+    setTermsModalOpen(false);
   }
 
   async function handleLogout() {
@@ -251,23 +263,31 @@ export default function StudentPendingApprovalPage() {
             </div>
           )}
 
-          {/* Terms & Conditions Summary Box */}
+          {/* Core Student Terms Summary Box (5 Clauses) */}
           <div className="space-y-3">
-            <div className="flex items-center justify-between">
-              <h2 className="text-sm font-bold uppercase tracking-wider text-[#512d7c] flex items-center gap-2">
-                <FileText className="w-4 h-4 text-[#f2b42c]" />
-                DGG Academy Terms of Service &amp; Academic Policies
-              </h2>
-              <Link
-                href="/terms"
-                target="_blank"
-                className="text-xs font-bold text-[#512d7c] hover:underline"
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 className="text-sm font-bold uppercase tracking-wider text-[#512d7c] flex items-center gap-2">
+                  <FileText className="w-4 h-4 text-[#f2b42c]" />
+                  Student Terms &amp; Academic Accountability (5 Core Rules)
+                </h2>
+                <p className="text-[11px] text-gray-500 mt-0.5">
+                  Tailored for student learners—open the General Terms modal for
+                  full platform-wide terms.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setTermsModalOpen(true)}
+                className="inline-flex items-center gap-1 text-xs font-bold text-[#512d7c] hover:underline cursor-pointer"
               >
-                Read Full Terms Page ↗
-              </Link>
+                <span>Read General Terms</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </button>
             </div>
 
-            <div className="rounded-xl bg-gray-50 border border-gray-200 p-4 sm:p-5 max-h-64 overflow-y-auto space-y-3 text-xs sm:text-sm text-gray-700 leading-relaxed">
+            <div className="rounded-xl bg-gray-50 border border-gray-200 p-4 sm:p-5 max-h-72 overflow-y-auto space-y-3 text-xs sm:text-sm text-gray-700 leading-relaxed">
               <p>
                 <strong>1. Authorized Platform Use &amp; On-Platform Conduct:</strong>{" "}
                 All tuition payments, cohort assignments, and 1-on-1 mentorship
@@ -296,31 +316,49 @@ export default function StudentPendingApprovalPage() {
                 authentic capstone work, and maintain respectful conduct across
                 live sessions and community channels.
               </p>
+              <p>
+                <strong>
+                  5. Module Structure, Progress Tracking, Assessments &amp;
+                  Published Certificates:
+                </strong>{" "}
+                Courses are organized into structured learning modules and
+                lessons. Treat your learning seriously: your attendance,
+                learning activities, assignments, and assessments are tracked
+                across the platform, and passing each lesson assessment is part
+                of how you advance toward module completion, trust verification,
+                and published certificates where eligible.
+              </p>
             </div>
           </div>
 
           {/* Agreement Form */}
           {!isDisabled && (
             <form onSubmit={handleAcceptTerms} className="space-y-4 pt-1">
-              <label className="flex items-start gap-3 cursor-pointer select-none rounded-xl border border-gray-200 bg-purple-50/40 p-4">
+              <div className="flex items-start gap-3 rounded-xl border border-gray-200 bg-purple-50/40 p-4">
                 <input
+                  id="agree-terms-checkbox"
                   type="checkbox"
                   checked={agreed}
                   onChange={(e) => setAgreed(e.target.checked)}
-                  className="mt-0.5 h-4 w-4 rounded border-gray-300 text-[#512d7c] focus:ring-[#512d7c]"
+                  className="mt-0.5 h-4 w-4 rounded border-gray-300 text-[#512d7c] focus:ring-[#512d7c] cursor-pointer"
                 />
-                <span className="text-xs sm:text-sm text-gray-800">
-                  I confirm that I have read, understood, and agreed to{" "}
-                  <Link
-                    href="/terms"
-                    target="_blank"
-                    className="font-bold text-[#512d7c] underline"
+                <label
+                  htmlFor="agree-terms-checkbox"
+                  className="text-xs sm:text-sm text-gray-800 cursor-pointer select-none"
+                >
+                  I confirm that I have read, understood, and agreed to the
+                  Student Terms above and{" "}
+                  <button
+                    type="button"
+                    onClick={() => setTermsModalOpen(true)}
+                    className="font-bold text-[#512d7c] underline hover:text-[#3f2160] cursor-pointer"
                   >
-                    DGG Academy&apos;s Terms of Service &amp; Academic Policies
-                  </Link>
+                    DGG Academy&apos;s General Terms of Service &amp; Academic
+                    Policies
+                  </button>
                   .
-                </span>
-              </label>
+                </label>
+              </div>
 
               {hasAcceptedTerms && (
                 <div className="flex items-center gap-2 text-xs text-green-700 font-semibold">
@@ -337,7 +375,7 @@ export default function StudentPendingApprovalPage() {
                 <button
                   type="submit"
                   disabled={submitting || !agreed}
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#512d7c] hover:bg-[#3f2160] text-white text-xs sm:text-sm font-bold disabled:opacity-50 disabled:cursor-not-allowed transition"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#512d7c] hover:bg-[#3f2160] text-white text-xs sm:text-sm font-bold disabled:opacity-50 disabled:cursor-not-allowed transition cursor-pointer"
                 >
                   <ShieldCheck className="w-4 h-4 text-[#f2b42c]" />
                   <span>
@@ -353,7 +391,7 @@ export default function StudentPendingApprovalPage() {
                   type="button"
                   disabled={checking}
                   onClick={() => fetchProfileStatus(true)}
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-gray-300 bg-white hover:bg-gray-50 text-gray-800 text-xs sm:text-sm font-semibold transition"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-gray-300 bg-white hover:bg-gray-50 text-gray-800 text-xs sm:text-sm font-semibold transition cursor-pointer"
                 >
                   <RefreshCw
                     className={`w-4 h-4 text-[#512d7c] ${
@@ -365,8 +403,126 @@ export default function StudentPendingApprovalPage() {
               </div>
             </form>
           )}
+
+          {/* Post-Agreement LMS Orientation Video Section */}
+          {!isDisabled && hasAcceptedTerms && (
+            <div className="pt-6 border-t border-gray-100 space-y-3">
+              <div className="flex items-center justify-between gap-2">
+                <div>
+                  <h2 className="text-sm font-bold uppercase tracking-wider text-[#512d7c] flex items-center gap-2">
+                    <PlayCircle className="w-4 h-4 text-[#f2b42c]" />
+                    While You Wait: LMS Dashboard &amp; Learning Walkthrough
+                  </h2>
+                  <p className="text-xs text-gray-600 mt-0.5">
+                    Get familiar with how DGG Academy modules, lesson
+                    assessments, attendance/activity tracking, and your student
+                    dashboard work before your account is activated.
+                  </p>
+                </div>
+              </div>
+
+              <div className="relative w-full overflow-hidden rounded-xl border border-purple-100 bg-black aspect-video shadow-xs">
+                <iframe
+                  src={YOUTUBE_EMBED_URL}
+                  title="DGG Academy LMS Orientation Walkthrough"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="w-full h-full border-0"
+                />
+              </div>
+            </div>
+          )}
         </div>
       </div>
+
+      {/* ~50%-Scale In-Page General Terms Modal */}
+      {termsModalOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 backdrop-blur-[1px] p-4"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="general-terms-modal-title"
+          onClick={() => setTermsModalOpen(false)}
+        >
+          <div
+            className="w-full max-w-2xl h-[52vh] min-h-[340px] max-h-[600px] bg-white rounded-2xl shadow-2xl border border-gray-200 flex flex-col overflow-hidden"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Modal Header */}
+            <div className="flex items-center justify-between px-5 py-3.5 border-b border-gray-200 bg-gray-50 shrink-0">
+              <div>
+                <h3
+                  id="general-terms-modal-title"
+                  className="text-sm sm:text-base font-bold text-[#512d7c]"
+                >
+                  DGG Academy — General Terms of Service &amp; Policies
+                </h3>
+                <p className="text-[11px] text-gray-500">
+                  General platform terms overview (distinct from the 5-point
+                  student summary).
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setTermsModalOpen(false)}
+                aria-label="Close General Terms modal"
+                className="p-1.5 rounded-lg text-gray-500 hover:text-gray-800 hover:bg-gray-200/70 transition cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            {/* Scrollable Modal Body */}
+            <div className="flex-1 overflow-y-auto px-5 py-4 space-y-3 text-xs sm:text-sm text-gray-700 leading-relaxed">
+              <p>
+                <strong>General Platform Scope:</strong> D-Global Growthfield
+                operates the DGG Academy Learning Management System for
+                students, facilitators/tutors, and program participants. By
+                using the platform, you agree to act lawfully, honestly, and
+                respectfully across all workspaces and sessions.
+              </p>
+              <p>
+                <strong>Platform-Only Operations &amp; Records:</strong> Core
+                program records—including enrollment status, module progression,
+                lesson assessments, attendance/activity logs, and published
+                credentials—are maintained within the DGG Academy environment.
+              </p>
+              <p>
+                <strong>Intellectual Property &amp; Fair Use:</strong> All
+                training materials, frameworks, code/project templates, and
+                media remain protected intellectual property of D-Global
+                Growthfield or their respective rights holders and may not be
+                copied or distributed without authorization.
+              </p>
+              <p>
+                <strong>Account Review &amp; Enforcement:</strong> DGG Academy
+                reserves the right to review, approve, suspend, or revoke
+                accounts that violate platform policies, submit inaccurate
+                information, or compromise academic integrity.
+              </p>
+            </div>
+
+            {/* Modal Footer with Close & Agree */}
+            <div className="flex items-center justify-end gap-2.5 px-5 py-3 border-t border-gray-200 bg-gray-50 shrink-0">
+              <button
+                type="button"
+                onClick={() => setTermsModalOpen(false)}
+                className="px-4 py-2 rounded-full border border-gray-300 bg-white hover:bg-gray-100 text-gray-700 text-xs font-semibold transition cursor-pointer"
+              >
+                Close
+              </button>
+              <button
+                type="button"
+                onClick={handleAgreeFromModal}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#512d7c] hover:bg-[#3f2160] text-white text-xs font-bold transition cursor-pointer"
+              >
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#f2b42c]" />
+                <span>I Agree</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }

@@ -22,7 +22,7 @@ export default async function Dashboard() {
 
   const { data: profile, error: profileError } = await supabase
     .from("profiles")
-    .select("id, role, status")
+    .select("id, role, status, terms_accepted_at")
     .eq("id", authUserId)
     .maybeSingle();
 
@@ -37,7 +37,14 @@ export default async function Dashboard() {
     redirect("/dashboard/admin");
   }
 
+  if (role === "pending_tutor") {
+    redirect("/pending-approval");
+  }
+
   if (role === "tutor") {
+    if ((status && status !== "active") || !profile?.terms_accepted_at) {
+      redirect("/pending-approval");
+    }
     redirect("/dashboard/tutor");
   }
 
@@ -46,10 +53,6 @@ export default async function Dashboard() {
       redirect("/dashboard/student/pending");
     }
     redirect("/dashboard/student");
-  }
-
-  if (role === "pending_tutor") {
-    redirect("/pending-approval");
   }
 
   console.warn(

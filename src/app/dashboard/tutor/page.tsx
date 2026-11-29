@@ -17,12 +17,23 @@ export default async function TutorDashboard() {
 
   const { data: profile } = await supabase
     .from("profiles")
-    .select("full_name, role")
+    .select("full_name, role, status, terms_accepted_at")
     .eq("id", tutorId)
     .single();
 
+  if (profile?.role === "pending_tutor") {
+    redirect("/pending-approval");
+  }
+
   if (profile?.role !== "tutor") {
     redirect("/dashboard");
+  }
+
+  if (
+    (profile.status && profile.status !== "active") ||
+    !profile.terms_accepted_at
+  ) {
+    redirect("/pending-approval");
   }
 
   // Fetch assigned students (example - adjust to your table)

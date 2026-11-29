@@ -12,6 +12,8 @@ import {
   Briefcase,
   Award,
   BookOpen,
+  GraduationCap,
+  ShieldCheck,
   Plus,
   Trash2,
 } from "lucide-react";
@@ -25,6 +27,8 @@ type TutorProfile = {
   role_title: string;
   track_slug: string;
   location: string;
+  school_institution: string;
+  qualifications: string;
   years_experience: string;
   faculty_badge_id: string;
   highlights: string[];
@@ -39,6 +43,27 @@ const TRACK_OPTIONS = [
   { value: "data-ai", label: "Data & AI Systems" },
   { value: "product", label: "Product & Digital Growth" },
 ];
+
+function formatExperienceLabel(raw: string): string {
+  const trimmed = raw.trim();
+  if (!trimmed) return "";
+
+  const lower = trimmed.toLowerCase();
+  if (lower.includes("year") || lower.includes("yr")) {
+    return trimmed;
+  }
+
+  // If the user typed a number or range like "6" or "6+" or "3-5", format cleanly
+  const match = trimmed.match(/^(\d+(?:\s*[-–]\s*\d+)?)\s*(\+?)$/);
+  if (match) {
+    const numPart = match[1].replace(/\s+/g, "");
+    const plusPart = match[2] || "";
+    const unit = numPart === "1" && !plusPart ? "year experience" : "years experience";
+    return `${numPart}${plusPart} ${unit}`;
+  }
+
+  return `${trimmed} experience`;
+}
 
 export default function TutorProfilePage() {
   const supabase = createBrowser();
@@ -64,6 +89,8 @@ export default function TutorProfilePage() {
     role_title: "",
     track_slug: "fullstack",
     location: "",
+    school_institution: "",
+    qualifications: "",
     years_experience: "",
     faculty_badge_id: "",
     highlights: [],
@@ -90,9 +117,7 @@ export default function TutorProfilePage() {
 
       const { data, error: profileError } = await supabase
         .from("profiles")
-        .select(
-          "full_name, email, bio, expertise, avatar_url, role_title, track_slug, location, years_experience, faculty_badge_id, highlights, modules_taught, is_approved_faculty, created_at"
-        )
+        .select("*")
         .eq("id", session!.user.id)
         .single();
 
@@ -103,6 +128,16 @@ export default function TutorProfilePage() {
         return;
       }
 
+      const rawQualifications = Array.isArray(data?.qualifications)
+        ? data.qualifications.filter(Boolean).join(", ")
+        : data?.qualifications ?? "";
+
+      const rawSchool =
+        data?.school_institution ??
+        data?.institution_name ??
+        data?.school ??
+        "";
+
       setProfile({
         full_name: data?.full_name ?? "",
         email: data?.email ?? session!.user.email ?? "",
@@ -112,6 +147,8 @@ export default function TutorProfilePage() {
         role_title: data?.role_title ?? "",
         track_slug: data?.track_slug ?? "fullstack",
         location: data?.location ?? "",
+        school_institution: rawSchool,
+        qualifications: rawQualifications,
         years_experience: data?.years_experience ?? "",
         faculty_badge_id: data?.faculty_badge_id ?? "",
         highlights: Array.isArray(data?.highlights) ? data.highlights : [],
@@ -235,6 +272,8 @@ export default function TutorProfilePage() {
       ? [...profile.modules_taught, newModule.trim()]
       : profile.modules_taught;
 
+    const formattedExperience = formatExperienceLabel(profile.years_experience);
+
     try {
       const { error: updateError } = await supabase
         .from("profiles")
@@ -246,7 +285,9 @@ export default function TutorProfilePage() {
           role_title: profile.role_title.trim() || null,
           track_slug: profile.track_slug || "fullstack",
           location: profile.location.trim() || null,
-          years_experience: profile.years_experience.trim() || null,
+          school_institution: profile.school_institution.trim() || null,
+          qualifications: profile.qualifications.trim() || null,
+          years_experience: formattedExperience || null,
           highlights: finalHighlights,
           modules_taught: finalModules,
         })
@@ -254,11 +295,12 @@ export default function TutorProfilePage() {
 
       if (updateError) {
         console.error(updateError);
-        throw new Error("Failed to update profile");
+        throw new Error(updateError.message || "Failed to update profile");
       }
 
       setProfile((prev) => ({
         ...prev,
+        years_experience: formattedExperience,
         highlights: finalHighlights,
         modules_taught: finalModules,
       }));
@@ -289,6 +331,15 @@ export default function TutorProfilePage() {
         .filter(Boolean)
     : [];
 
+  const qualificationItems = profile.qualifications
+    ? profile.qualifications
+        .split(",")
+        .map((q) => q.trim())
+        .filter(Boolean)
+    : [];
+
+  const displayExperience = formatExperienceLabel(profile.years_experience);
+
   if (loading) {
     return (
       <div className="flex min-h-screen bg-gray-50">
@@ -311,8 +362,10 @@ export default function TutorProfilePage() {
               Tutor Faculty Profile
             </h1>
             <p className="text-sm text-gray-700 max-w-2xl mt-1">
-              Complete your verified teaching credentials, career highlights,
-              and supervised modules for your DGG Academy faculty card.
+              Complete and update your verified teaching credentials, school,
+              qualifications, career highlights, and supervised modules anytime.
+              All learner &amp; mentor communication remains strictly on DGG
+              Academy.
             </p>
           </div>
           <button
@@ -322,7 +375,7 @@ export default function TutorProfilePage() {
               setSuccess(null);
               setError(null);
             }}
-            className={`px-5 py-2.5 text-xs sm:text-sm font-semibold rounded-full border transition shrink-0 ${
+            className={`px-5 py-2.5 text-xs sm:text-sm font-semibold rounded-full border transition shrink-0 cursor-pointer ${
               isEditing
                 ? "border-gray-300 text-gray-700 bg-white hover:bg-gray-50"
                 : "border-[#512d7c] bg-[#512d7c] text-white hover:bg-[#3f2160]"
@@ -350,8 +403,8 @@ export default function TutorProfilePage() {
               <>
                 <Clock className="w-4 h-4 text-amber-600 shrink-0" />
                 <span>
-                  Pending Admin Review — Complete your details below for
-                  homepage listing
+                  Pending Admin Review — Complete or update your details anytime
+                  for homepage listing
                 </span>
               </>
             )}
@@ -375,7 +428,7 @@ export default function TutorProfilePage() {
             </div>
           )}
 
-          {/* Top Identity & Avatar Upload */}
+          {/* Top Identity & Avatar Upload (No Phone/Email/External Channels) */}
           <div className="flex flex-col sm:flex-row sm:items-center gap-5">
             <div className="relative h-20 w-20 rounded-full bg-[#512d7c] text-white flex items-center justify-center text-2xl font-bold overflow-hidden shrink-0 ring-4 ring-purple-50">
               {profile.avatar_url ? (
@@ -402,17 +455,23 @@ export default function TutorProfilePage() {
               <p className="text-sm font-medium text-gray-800 mt-0.5">
                 {profile.role_title || "Role title not set"}
               </p>
-              <div className="flex flex-wrap items-center gap-4 text-xs text-gray-500 mt-1.5">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-gray-600 mt-2">
                 {profile.location && (
                   <span className="inline-flex items-center gap-1">
                     <MapPin className="w-3.5 h-3.5 text-[#512d7c]" />
                     {profile.location}
                   </span>
                 )}
-                {profile.years_experience && (
+                {profile.school_institution && (
                   <span className="inline-flex items-center gap-1">
+                    <GraduationCap className="w-3.5 h-3.5 text-[#512d7c]" />
+                    {profile.school_institution}
+                  </span>
+                )}
+                {displayExperience && (
+                  <span className="inline-flex items-center gap-1 font-medium text-gray-800">
                     <Briefcase className="w-3.5 h-3.5 text-[#512d7c]" />
-                    {profile.years_experience}
+                    {displayExperience}
                   </span>
                 )}
               </div>
@@ -469,6 +528,41 @@ export default function TutorProfilePage() {
 
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1.5">
+                  <ShieldCheck className="w-4 h-4 text-[#f2b42c]" />
+                  Academic Background &amp; Qualifications
+                </p>
+                {profile.school_institution || qualificationItems.length > 0 ? (
+                  <div className="space-y-2">
+                    {profile.school_institution && (
+                      <p className="text-xs sm:text-sm text-gray-800">
+                        <span className="font-semibold text-[#512d7c]">
+                          School / Institution:
+                        </span>{" "}
+                        {profile.school_institution}
+                      </p>
+                    )}
+                    {qualificationItems.length > 0 && (
+                      <div className="flex flex-wrap gap-2">
+                        {qualificationItems.map((qual) => (
+                          <span
+                            key={qual}
+                            className="px-3 py-1 rounded-full bg-amber-50 text-amber-900 text-xs font-semibold border border-amber-200/80"
+                          >
+                            {qual}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ) : (
+                  <p className="text-gray-500">
+                    No school or qualifications added yet.
+                  </p>
+                )}
+              </div>
+
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1.5">
                   <Award className="w-4 h-4 text-[#f2b42c]" />
                   Verified Career Highlights &amp; Shipped Systems
                 </p>
@@ -506,12 +600,19 @@ export default function TutorProfilePage() {
             </div>
           )}
 
-          {/* Edit Form */}
+          {/* Edit Form (Editable Anytime) */}
           {isEditing && (
             <form
               onSubmit={handleSubmit}
               className="space-y-5 text-sm border-t border-gray-100 pt-5"
             >
+              <div className="rounded-xl bg-purple-50/50 border border-purple-100 px-4 py-2.5 text-xs text-gray-700">
+                You can update your faculty profile anytime. For safety and
+                compliance, phone numbers, emails, and external chat handles are
+                not displayed on public tutor profiles—all learner sessions and
+                messages stay on DGG Academy.
+              </div>
+
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
                   <label className="block text-xs font-semibold text-gray-700">
@@ -525,7 +626,7 @@ export default function TutorProfilePage() {
                       setProfile((p) => ({ ...p, full_name: e.target.value }))
                     }
                     className="mt-1 block w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
-                    placeholder="e.g. Scorefield Bello"
+                    placeholder="e.g. Alice Bello"
                   />
                 </div>
 
@@ -541,7 +642,7 @@ export default function TutorProfilePage() {
                       setProfile((p) => ({ ...p, role_title: e.target.value }))
                     }
                     className="mt-1 block w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
-                    placeholder="e.g. Lead Full-Stack & Cloud Architect"
+                    placeholder="e.g. Lead Hunter, Appointment Setter & Sales Development Expert"
                   />
                 </div>
 
@@ -582,6 +683,24 @@ export default function TutorProfilePage() {
 
                 <div>
                   <label className="block text-xs font-semibold text-gray-700">
+                    School / University / Institution
+                  </label>
+                  <input
+                    type="text"
+                    value={profile.school_institution}
+                    onChange={(e) =>
+                      setProfile((p) => ({
+                        ...p,
+                        school_institution: e.target.value,
+                      }))
+                    }
+                    className="mt-1 block w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
+                    placeholder="e.g. University of Lagos"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-xs font-semibold text-gray-700">
                     Years of Experience
                   </label>
                   <input
@@ -595,11 +714,29 @@ export default function TutorProfilePage() {
                       }))
                     }
                     className="mt-1 block w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
-                    placeholder="e.g. 6+ Years Experience"
+                    placeholder="e.g. 6 years experience"
                   />
                 </div>
 
-                <div>
+                <div className="sm:col-span-2">
+                  <label className="block text-xs font-semibold text-gray-700">
+                    Qualifications &amp; Certifications (comma separated)
+                  </label>
+                  <input
+                    type="text"
+                    value={profile.qualifications}
+                    onChange={(e) =>
+                      setProfile((p) => ({
+                        ...p,
+                        qualifications: e.target.value,
+                      }))
+                    }
+                    className="mt-1 block w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
+                    placeholder="e.g. B.Sc., Certified Outbound SDR Specialist, CRM Pipeline Lead"
+                  />
+                </div>
+
+                <div className="sm:col-span-2">
                   <label className="block text-xs font-semibold text-gray-700">
                     Core Expertise / Skills (comma separated)
                   </label>
@@ -611,7 +748,7 @@ export default function TutorProfilePage() {
                       setProfile((p) => ({ ...p, expertise: e.target.value }))
                     }
                     className="mt-1 block w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
-                    placeholder="e.g. Next.js, Node.js, Supabase, Cloud"
+                    placeholder="e.g. Lead Generation, LinkedIn Outreach, Appointment Setting"
                   />
                 </div>
               </div>
@@ -649,12 +786,12 @@ export default function TutorProfilePage() {
                       }
                     }}
                     className="flex-1 rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
-                    placeholder="e.g. Architected multi-tenant SaaS & LMS platforms serving 5,000+ users"
+                    placeholder="e.g. Generated 100 verified leads in one week for a Texas hotel"
                   />
                   <button
                     type="button"
                     onClick={addHighlight}
-                    className="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-purple-50 text-[#512d7c] font-semibold text-xs border border-purple-200 hover:bg-purple-100"
+                    className="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-purple-50 text-[#512d7c] font-semibold text-xs border border-purple-200 hover:bg-purple-100 cursor-pointer"
                   >
                     <Plus className="w-4 h-4" /> Add
                   </button>
@@ -670,7 +807,7 @@ export default function TutorProfilePage() {
                         <button
                           type="button"
                           onClick={() => removeHighlight(idx)}
-                          className="text-red-500 hover:text-red-700 p-1"
+                          className="text-red-500 hover:text-red-700 p-1 cursor-pointer"
                           aria-label="Remove highlight"
                         >
                           <Trash2 className="w-3.5 h-3.5" />
@@ -698,12 +835,12 @@ export default function TutorProfilePage() {
                       }
                     }}
                     className="flex-1 rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
-                    placeholder="e.g. Full-Stack Web Engineering (Basic → Advance)"
+                    placeholder="e.g. Lead Generation & Prospect Research"
                   />
                   <button
                     type="button"
                     onClick={addModule}
-                    className="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-purple-50 text-[#512d7c] font-semibold text-xs border border-purple-200 hover:bg-purple-100"
+                    className="inline-flex items-center gap-1 px-3.5 py-2 rounded-lg bg-purple-50 text-[#512d7c] font-semibold text-xs border border-purple-200 hover:bg-purple-100 cursor-pointer"
                   >
                     <Plus className="w-4 h-4" /> Add
                   </button>
@@ -719,7 +856,7 @@ export default function TutorProfilePage() {
                         <button
                           type="button"
                           onClick={() => removeModule(idx)}
-                          className="text-red-500 hover:text-red-700 p-1"
+                          className="text-red-500 hover:text-red-700 p-1 cursor-pointer"
                           aria-label="Remove module"
                         >
                           <Trash2 className="w-3.5 h-3.5" />
@@ -734,7 +871,7 @@ export default function TutorProfilePage() {
                 <button
                   type="submit"
                   disabled={saving}
-                  className="w-full sm:w-auto px-7 py-2.5 bg-[#512d7c] text-xs sm:text-sm font-semibold text-white rounded-full hover:bg-[#3f2160] disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="w-full sm:w-auto px-7 py-2.5 bg-[#512d7c] text-xs sm:text-sm font-semibold text-white rounded-full hover:bg-[#3f2160] disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer"
                 >
                   {saving ? "Saving..." : "Save Faculty Profile"}
                 </button>
