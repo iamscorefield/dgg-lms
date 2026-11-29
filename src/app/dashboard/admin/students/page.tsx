@@ -5,9 +5,7 @@ import {
   StudentRowClientProps,
   StudentRowClient,
 } from "@/components/admin/StudentRowClient";
-import { StudentApproveButton } from "@/components/admin/StudentApproveButton";
 
-// Force Next.js to pull fresh data straight from Supabase on every page refresh
 export const dynamic = "force-dynamic";
 
 type StudentRow = StudentRowClientProps["student"];
@@ -114,38 +112,12 @@ export default async function AdminStudentsPage() {
                       Membership Status
                     </th>
                     <th className="px-6 py-4 text-left">Status</th>
-                    <th className="px-6 py-4 text-center">Actions</th>
+                    <th className="px-6 py-4 text-right">Actions</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 font-medium text-slate-700">
                   {students.map((s: any) => (
-                    <tr key={s.id} className="hover:bg-slate-50/50">
-                      <td colSpan={4} className="p-0">
-                        <table className="w-full table-auto">
-                          <tbody>
-                            <StudentRowClient student={s as StudentRow} />
-                          </tbody>
-                        </table>
-                      </td>
-                      <td className="px-6 py-4 text-center text-xs">
-                        {s.terms_accepted_at ? (
-                          <span className="inline-flex items-center rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-0.5 text-[10px] font-bold">
-                            Agreed ✓
-                          </span>
-                        ) : (
-                          <span className="inline-flex items-center rounded-full bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-0.5 text-[10px] font-bold">
-                            Pending Terms
-                          </span>
-                        )}
-                      </td>
-                      <td colSpan={2} className="p-0" />
-                      <td className="px-6 py-4 text-center">
-                        <StudentApproveButton
-                          studentId={s.id}
-                          currentStatus={s.status}
-                        />
-                      </td>
-                    </tr>
+                    <StudentRowClient key={s.id} student={s as StudentRow} />
                   ))}
                 </tbody>
               </table>
