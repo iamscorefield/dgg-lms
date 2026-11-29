@@ -21,7 +21,8 @@ function LayoutShellInner({ children }: { children: React.ReactNode }) {
     isEmbedded ||
     pathname.startsWith("/dashboard") ||
     pathname.startsWith("/admin") ||
-    pathname.startsWith("/tutor");
+    pathname.startsWith("/tutor") ||
+    pathname.startsWith("/pending-approval");
 
   return (
     <div className="bg-white min-h-screen max-w-full overflow-x-hidden flex flex-col">
