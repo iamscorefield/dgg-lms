@@ -29,7 +29,7 @@ type PendingProfile = {
 
 const YOUTUBE_VIDEO_ID = "7HORnSTriIk";
 const YOUTUBE_EMBED_URL = `https://www.youtube.com/embed/${YOUTUBE_VIDEO_ID}?rel=0&modestbranding=1`;
-const TERMS_IFRAME_SRC = "/terms";
+const TERMS_IFRAME_SRC = "/terms?embed=1";
 
 export default function StudentPendingApprovalPage() {
   const router = useRouter();
@@ -436,21 +436,21 @@ export default function StudentPendingApprovalPage() {
         </div>
       </div>
 
-      {/* ~50%-Scale In-Page Modal Loading /terms Directly */}
+      {/* Responsive In-Page Modal Loading /terms?embed=1 */}
       {termsModalOpen && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 backdrop-blur-[1px] p-4"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 backdrop-blur-[1px] p-3 sm:p-6"
           role="dialog"
           aria-modal="true"
           aria-labelledby="general-terms-modal-title"
           onClick={() => setTermsModalOpen(false)}
         >
           <div
-            className="w-full max-w-3xl h-[52vh] min-h-[340px] max-h-[600px] bg-white rounded-2xl shadow-2xl border border-gray-200 flex flex-col overflow-hidden"
+            className="w-full max-w-4xl h-[80dvh] sm:h-[82dvh] min-h-[380px] max-h-[820px] bg-white rounded-2xl shadow-2xl border border-gray-200 flex flex-col overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="flex items-center justify-between px-5 py-3 border-b border-gray-200 bg-gray-50 shrink-0">
+            <div className="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-gray-200 bg-gray-50 shrink-0">
               <h3
                 id="general-terms-modal-title"
                 className="text-sm sm:text-base font-bold text-[#512d7c]"
@@ -467,8 +467,8 @@ export default function StudentPendingApprovalPage() {
               </button>
             </div>
 
-            {/* Live /terms Page Inside Modal */}
-            <div className="flex-1 overflow-hidden bg-white">
+            {/* Live /terms?embed=1 Page Inside Modal */}
+            <div className="flex-1 min-h-0 overflow-hidden bg-white">
               <iframe
                 src={TERMS_IFRAME_SRC}
                 title="DGG Academy Terms of Service"
@@ -477,7 +477,7 @@ export default function StudentPendingApprovalPage() {
             </div>
 
             {/* Modal Footer with Close & I Agree */}
-            <div className="flex items-center justify-end gap-2.5 px-5 py-3 border-t border-gray-200 bg-gray-50 shrink-0">
+            <div className="flex items-center justify-end gap-2.5 px-4 sm:px-6 py-3 border-t border-gray-200 bg-gray-50 shrink-0">
               <button
                 type="button"
                 onClick={() => setTermsModalOpen(false)}
