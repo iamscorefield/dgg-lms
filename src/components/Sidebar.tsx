@@ -18,6 +18,7 @@ export default function Sidebar({ role }: { role: Role }) {
     <>
       {/* Mobile Hamburger */}
       <button
+        type="button"
         onClick={() => setOpen(!open)}
         className="lg:hidden fixed top-4 left-4 z-50 p-2 bg-slate-900 text-white rounded-lg border-0 cursor-pointer"
       >
@@ -26,6 +27,7 @@ export default function Sidebar({ role }: { role: Role }) {
 
       {/* Fixed Logout button at top-right of dashboard */}
       <button
+        type="button"
         onClick={handleLogout}
         className="fixed top-4 right-4 z-40 px-4 py-2 bg-[#f2b42c] text-black text-sm font-bold rounded-full shadow-md hover:bg-[#d9a123] transition cursor-pointer border-0"
       >
@@ -47,7 +49,8 @@ export default function Sidebar({ role }: { role: Role }) {
               alt="DGG Academy"
               className="h-10 w-auto object-contain p-1 bg-[#f2b42c] rounded-full border border-[#512d7c]"
               onError={(e) => {
-                e.currentTarget.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23512d7c'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3C/svg%3E";
+                e.currentTarget.src =
+                  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23512d7c'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3C/svg%3E";
               }}
             />
             <span className="text-xl font-bold text-[#512d7c]">
@@ -107,28 +110,34 @@ export default function Sidebar({ role }: { role: Role }) {
                   </a>
                   <a
                     href="/dashboard/student/in-progress"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
+                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
                   >
                     <span>My In-Progress Tracker</span>
-                    <span className="text-[9px] font-mono bg-purple-100 text-[#512d7c] px-1.5 py-0.5 rounded font-bold">LIVE</span>
+                    <span className="text-[9px] font-mono bg-purple-100 text-[#512d7c] px-1.5 py-0.5 rounded font-bold">
+                      LIVE
+                    </span>
                   </a>
-                  
+
                   {/* 🌟 LEARNING SCHEDULE MATRIX */}
                   <a
                     href="/dashboard/student/schedule"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between border border-dashed border-purple-200/60 bg-purple-50/30"
+                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between border border-dashed border-purple-200/60 bg-purple-50/30"
                   >
                     <span>Learning Schedule Matrix</span>
-                    <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">NEW</span>
+                    <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">
+                      NEW
+                    </span>
                   </a>
 
                   {/* 🎁 NEW FREE RESOURCES LIBRARY LINK */}
                   <a
                     href="/dashboard/free-resources"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
+                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
                   >
                     <span>Free Resources</span>
-                    <span className="text-[9px] font-mono bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded font-bold">FREE</span>
+                    <span className="text-[9px] font-mono bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded font-bold">
+                      FREE
+                    </span>
                   </a>
 
                   <a
@@ -136,6 +145,21 @@ export default function Sidebar({ role }: { role: Role }) {
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     Tutor Resources
+                  </a>
+                  <a
+                    href="/dashboard/student/peer-sessions"
+                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
+                  >
+                    <span>Peer Prep Sessions</span>
+                    <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">
+                      NEW
+                    </span>
+                  </a>
+                  <a
+                    href="/dashboard/student/community"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    Peers &amp; Community
                   </a>
                   <a
                     href="/dashboard/student/progress"
@@ -191,6 +215,21 @@ export default function Sidebar({ role }: { role: Role }) {
                     1‑to‑1 Sessions
                   </a>
                   <a
+                    href="/dashboard/tutor/peer-sessions"
+                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
+                  >
+                    <span>Peer Prep Sessions</span>
+                    <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">
+                      NEW
+                    </span>
+                  </a>
+                  <a
+                    href="/dashboard/tutor/community"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    Peer Group Forum
+                  </a>
+                  <a
                     href="/dashboard/tutor/resources"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
@@ -236,6 +275,12 @@ export default function Sidebar({ role }: { role: Role }) {
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     Assign Tutors &amp; 1‑to‑1
+                  </a>
+                  <a
+                    href="/dashboard/admin/community"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    Community Forum Topics
                   </a>
                   <a
                     href="/dashboard/admin/payments"

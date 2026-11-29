@@ -1,69 +1,552 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
-import { createServer } from "@/lib/supabase-server";
-import { redirect } from "next/navigation";
+import { createBrowser } from "@/lib/supabase-client";
+import toast from "react-hot-toast";
+import {
+  Calendar,
+  BookOpen,
+  Search,
+  X,
+  CheckCircle2,
+  Clock,
+  Link2,
+} from "lucide-react";
 
-export default async function TutorAssignedStudentsPage() {
-  const supabase = await createServer();
-  const {
-    data: { session },
-  } = await supabase.auth.getSession();
+type AssignedStudentRow = {
+  assignment_id: number;
+  tutor_id: string;
+  assigned_at: string | null;
+  notes: string | null;
+  enrollment_id: number;
+  student_id: string | null;
+  course_id: number | null;
+  payment_status: string | null;
+  access_tier: string | null;
+  unlocked_modules: number | null;
+  student_name: string;
+  student_email: string;
+  course_title: string;
+};
 
-  if (!session) {
-    redirect("/login");
+type SessionRecord = {
+  id: number;
+  assignment_id: number;
+  scheduled_at: string;
+  meeting_link: string | null;
+  agenda_notes: string | null;
+  status: string;
+};
+
+export default function TutorAssignedStudentsPage() {
+  const router = useRouter();
+  const supabase = createBrowser();
+
+  const [loading, setLoading] = useState(true);
+  const [tutorId, setTutorId] = useState<string | null>(null);
+  const [students, setStudents] = useState<AssignedStudentRow[]>([]);
+  const [sessions, setSessions] = useState<SessionRecord[]>([]);
+  const [search, setSearch] = useState("");
+
+  const [progressStudent, setProgressStudent] =
+    useState<AssignedStudentRow | null>(null);
+  const [scheduleStudent, setScheduleStudent] =
+    useState<AssignedStudentRow | null>(null);
+
+  const [scheduledDate, setScheduledDate] = useState("");
+  const [scheduledTime, setScheduledTime] = useState("10:00");
+  const [meetingLink, setMeetingLink] = useState("");
+  const [agendaNotes, setAgendaNotes] = useState("");
+  const [savingSession, setSavingSession] = useState(false);
+
+  async function loadAssignedData() {
+    setLoading(true);
+    const {
+      data: { session },
+    } = await supabase.auth.getSession();
+
+    if (!session) {
+      router.replace("/login");
+      return;
+    }
+
+    setTutorId(session.user.id);
+
+    const { data: assignments, error: assignErr } = await supabase
+      .from("one_on_one_assignments")
+      .select("id, enrollment_id, tutor_id, assigned_at, notes")
+      .eq("tutor_id", session.user.id)
+      .order("assigned_at", { ascending: false });
+
+    if (assignErr) {
+      console.error(assignErr);
+      toast.error("Failed to load assigned students.");
+      setLoading(false);
+      return;
+    }
+
+    if (!assignments || assignments.length === 0) {
+      setStudents([]);
+      setSessions([]);
+      setLoading(false);
+      return;
+    }
+
+    const enrollmentIds = Array.from(
+      new Set(assignments.map((a) => a.enrollment_id).filter(Boolean))
+    );
+
+    const { data: enrollmentsData } = await supabase
+      .from("enrollments")
+      .select(
+        "id, student_id, course_id, payment_status, access_tier, unlocked_modules"
+      )
+      .in("id", enrollmentIds);
+
+    const studentIds = Array.from(
+      new Set(
+        (enrollmentsData || []).map((e) => e.student_id).filter(Boolean)
+      )
+    );
+    const courseIds = Array.from(
+      new Set((enrollmentsData || []).map((e) => e.course_id).filter(Boolean))
+    );
+
+    const [{ data: profilesData }, { data: coursesData }, { data: sessionsData }] =
+      await Promise.all([
+        studentIds.length > 0
+          ? supabase
+              .from("profiles")
+              .select("id, full_name, email")
+              .in("id", studentIds)
+          : Promise.resolve({ data: [] as any[] }),
+        courseIds.length > 0
+          ? supabase.from("courses").select("id, title").in("id", courseIds)
+          : Promise.resolve({ data: [] as any[] }),
+        supabase
+          .from("one_on_one_sessions")
+          .select("id, assignment_id, scheduled_at, meeting_link, agenda_notes, status")
+          .eq("tutor_id", session.user.id)
+          .order("scheduled_at", { ascending: true }),
+      ]);
+
+    const enrollmentMap = new Map(
+      (enrollmentsData || []).map((e: any) => [e.id, e])
+    );
+    const profileMap = new Map(
+      (profilesData || []).map((p: any) => [p.id, p])
+    );
+    const courseMap = new Map(
+      (coursesData || []).map((c: any) => [c.id, c])
+    );
+
+    const merged: AssignedStudentRow[] = assignments.map((a: any) => {
+      const enr = enrollmentMap.get(a.enrollment_id);
+      const prof = enr?.student_id ? profileMap.get(enr.student_id) : null;
+      const crs = enr?.course_id ? courseMap.get(enr.course_id) : null;
+
+      return {
+        assignment_id: a.id,
+        tutor_id: a.tutor_id,
+        assigned_at: a.assigned_at,
+        notes: a.notes,
+        enrollment_id: a.enrollment_id,
+        student_id: enr?.student_id || null,
+        course_id: enr?.course_id || null,
+        payment_status: enr?.payment_status || null,
+        access_tier: enr?.access_tier || null,
+        unlocked_modules: enr?.unlocked_modules ?? 0,
+        student_name: prof?.full_name || `Student #${a.enrollment_id}`,
+        student_email: prof?.email || "",
+        course_title: crs?.title || `Course #${enr?.course_id ?? "—"}`,
+      };
+    });
+
+    setStudents(merged);
+    setSessions((sessionsData || []) as SessionRecord[]);
+    setLoading(false);
   }
 
-  // Same query you used in main tutor dashboard
-  const { data: assignedStudents } = await supabase
-    .from("one_on_one_assignments")
-    .select("*, enrollments(*, profiles!student_id(full_name), courses(title))")
-    .eq("tutor_id", session.user.id);
+  useEffect(() => {
+    loadAssignedData();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  function openScheduleModal(row: AssignedStudentRow) {
+    const tomorrow = new Date(Date.now() + 86400000)
+      .toISOString()
+      .slice(0, 10);
+    setScheduleStudent(row);
+    setScheduledDate(tomorrow);
+    setScheduledTime("10:00");
+    setMeetingLink("");
+    setAgendaNotes(row.notes || "");
+  }
+
+  async function handleCreateSession(e: React.FormEvent) {
+    e.preventDefault();
+    if (!scheduleStudent || !tutorId || !scheduleStudent.student_id) {
+      toast.error("Missing student or tutor details for this assignment.");
+      return;
+    }
+
+    if (!scheduledDate || !scheduledTime) {
+      toast.error("Please select both a date and time.");
+      return;
+    }
+
+    setSavingSession(true);
+    try {
+      const isoDateTime = new Date(`${scheduledDate}T${scheduledTime}:00`).toISOString();
+
+      const { error } = await supabase.from("one_on_one_sessions").insert({
+        assignment_id: scheduleStudent.assignment_id,
+        tutor_id: tutorId,
+        student_id: scheduleStudent.student_id,
+        scheduled_at: isoDateTime,
+        meeting_link: meetingLink.trim() || null,
+        agenda_notes: agendaNotes.trim() || null,
+        status: "scheduled",
+      });
+
+      if (error) throw error;
+
+      toast.success(`1-on-1 session scheduled with ${scheduleStudent.student_name}.`);
+      setScheduleStudent(null);
+      await loadAssignedData();
+    } catch (err: any) {
+      console.error(err);
+      toast.error(err.message || "Could not schedule session.");
+    } finally {
+      setSavingSession(false);
+    }
+  }
+
+  const filteredStudents = students.filter((s) => {
+    const q = search.trim().toLowerCase();
+    if (!q) return true;
+    return (
+      s.student_name.toLowerCase().includes(q) ||
+      s.course_title.toLowerCase().includes(q) ||
+      (s.notes || "").toLowerCase().includes(q)
+    );
+  });
 
   return (
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="tutor" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10">
-        <h1 className="text-3xl font-bold text-[#512d7c] mb-3">
-          Assigned Students
-        </h1>
-        <p className="text-sm text-gray-700 mb-8 max-w-2xl">
-          All students assigned to you for one-on-one or small group support.
-        </p>
+      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+          <div>
+            <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
+              Assigned Students
+            </h1>
+            <p className="text-sm text-gray-600 mt-1">
+              View student learning progress, check session history, and book
+              1-on-1 support sessions.
+            </p>
+          </div>
 
-        {(!assignedStudents || assignedStudents.length === 0) ? (
-          <div className="bg-white rounded-2xl shadow p-6">
-            <p className="text-sm text-gray-700">
-              No students assigned yet. New students will appear here once admin
-              links them to you.
+          <div className="relative w-full sm:w-72">
+            <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <input
+              type="text"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder="Search student or course..."
+              className="w-full pl-10 pr-4 py-2.5 text-sm bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+            />
+          </div>
+        </div>
+
+        {loading ? (
+          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 text-sm text-gray-600">
+            Loading assigned students...
+          </div>
+        ) : filteredStudents.length === 0 ? (
+          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
+            <p className="text-sm font-medium text-gray-800">
+              No assigned students found.
+            </p>
+            <p className="text-xs text-gray-500 mt-1">
+              Students assigned to you in 1-on-1 assignments will appear here
+              automatically.
             </p>
           </div>
         ) : (
-          <div className="grid md:grid-cols-3 gap-8">
-            {assignedStudents.map((assignment: any) => (
-              <div
-                key={assignment.id}
-                className="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition flex flex-col"
-              >
-                <h2 className="text-xl font-bold text-[#512d7c] mb-1">
-                  {assignment.enrollments.profiles.full_name}
-                </h2>
-                <p className="text-sm text-gray-700 mb-2">
-                  {assignment.enrollments.courses.title}
-                </p>
-                <p className="text-xs text-gray-600 mb-4">
-                  One-on-one support
-                </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+            {filteredStudents.map((row) => {
+              const rowSessions = sessions.filter(
+                (sess) => sess.assignment_id === row.assignment_id
+              );
 
-                <div className="mt-auto flex gap-3">
-                  <button className="flex-1 py-2.5 bg-[#512d7c] text-white text-xs sm:text-sm font-semibold rounded-lg hover:bg-[#3f2361]">
-                    View Progress
-                  </button>
-                  <button className="flex-1 py-2.5 bg-[#f2b42c] text-black text-xs sm:text-sm font-semibold rounded-lg hover:bg-[#e0a51a]">
-                    Schedule Session
-                  </button>
+              return (
+                <div
+                  key={row.assignment_id}
+                  className="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md border border-gray-100 transition flex flex-col justify-between"
+                >
+                  <div>
+                    <div className="flex items-start justify-between gap-2 mb-2">
+                      <h2 className="text-lg sm:text-xl font-bold text-[#512d7c]">
+                        {row.student_name}
+                      </h2>
+                      {row.access_tier && (
+                        <span className="text-[11px] font-bold uppercase px-2.5 py-0.5 rounded-full bg-purple-50 text-[#512d7c] border border-purple-100 shrink-0">
+                          {row.access_tier}
+                        </span>
+                      )}
+                    </div>
+
+                    <p className="text-sm font-medium text-gray-800 mb-1">
+                      {row.course_title}
+                    </p>
+                    <p className="text-xs text-gray-500 mb-3">
+                      {row.notes || "One-on-one mentorship & support"}
+                    </p>
+
+                    <div className="flex flex-wrap items-center gap-3 text-xs text-gray-600 bg-gray-50 rounded-xl p-3 mb-4">
+                      <span className="inline-flex items-center gap-1 font-medium">
+                        <BookOpen className="w-3.5 h-3.5 text-[#512d7c]" />
+                        {row.unlocked_modules ?? 0} modules unlocked
+                      </span>
+                      <span className="inline-flex items-center gap-1 font-medium">
+                        <Calendar className="w-3.5 h-3.5 text-[#f2b42c]" />
+                        {rowSessions.length} session(s)
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="flex flex-col sm:flex-row gap-2.5 pt-2">
+                    <button
+                      type="button"
+                      onClick={() => setProgressStudent(row)}
+                      className="flex-1 py-2.5 px-3 bg-[#512d7c] text-white text-xs sm:text-sm font-semibold rounded-xl hover:bg-[#3f2361] transition cursor-pointer"
+                    >
+                      View Progress
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => openScheduleModal(row)}
+                      className="flex-1 py-2.5 px-3 bg-[#f2b42c] text-black text-xs sm:text-sm font-semibold rounded-xl hover:bg-[#e0a51a] transition cursor-pointer"
+                    >
+                      Schedule Session
+                    </button>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+
+        {/* View Progress Modal */}
+        {progressStudent && (
+          <div
+            className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4"
+            onClick={() => setProgressStudent(null)}
+          >
+            <div
+              className="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl space-y-4"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="flex items-center justify-between border-b pb-3">
+                <div>
+                  <h3 className="text-lg font-bold text-[#512d7c]">
+                    {progressStudent.student_name}
+                  </h3>
+                  <p className="text-xs text-gray-500">
+                    {progressStudent.course_title}
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setProgressStudent(null)}
+                  className="p-1.5 rounded-lg hover:bg-gray-100 cursor-pointer"
+                >
+                  <X className="w-4 h-4 text-gray-600" />
+                </button>
+              </div>
+
+              <div className="grid grid-cols-2 gap-3 text-xs">
+                <div className="p-3.5 rounded-xl bg-purple-50/60 border border-purple-100">
+                  <p className="text-gray-500">Modules Unlocked</p>
+                  <p className="text-lg font-bold text-[#512d7c] mt-0.5">
+                    {progressStudent.unlocked_modules ?? 0}
+                  </p>
+                </div>
+                <div className="p-3.5 rounded-xl bg-amber-50/60 border border-amber-100">
+                  <p className="text-gray-500">Enrollment Tier</p>
+                  <p className="text-sm font-bold text-gray-900 mt-1 uppercase">
+                    {progressStudent.access_tier || "Standard"}
+                  </p>
                 </div>
               </div>
-            ))}
+
+              <div className="text-xs space-y-1.5">
+                <p className="font-semibold text-gray-800">Assignment Notes</p>
+                <p className="p-3 rounded-xl bg-gray-50 text-gray-700">
+                  {progressStudent.notes || "No assignment notes added yet."}
+                </p>
+              </div>
+
+              <div className="space-y-2">
+                <p className="text-xs font-semibold text-gray-800">
+                  1-on-1 Sessions for This Student
+                </p>
+                {sessions.filter(
+                  (s) => s.assignment_id === progressStudent.assignment_id
+                ).length === 0 ? (
+                  <p className="text-xs text-gray-500">
+                    No sessions booked yet.
+                  </p>
+                ) : (
+                  <div className="space-y-2 max-h-44 overflow-y-auto">
+                    {sessions
+                      .filter(
+                        (s) => s.assignment_id === progressStudent.assignment_id
+                      )
+                      .map((s) => (
+                        <div
+                          key={s.id}
+                          className="p-3 rounded-xl border border-gray-100 bg-gray-50 flex items-center justify-between gap-2 text-xs"
+                        >
+                          <div>
+                            <p className="font-semibold text-gray-900">
+                              {new Date(s.scheduled_at).toLocaleString()}
+                            </p>
+                            {s.agenda_notes && (
+                              <p className="text-gray-600 mt-0.5">
+                                {s.agenda_notes}
+                              </p>
+                            )}
+                          </div>
+                          <span className="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white border text-[#512d7c] shrink-0">
+                            {s.status}
+                          </span>
+                        </div>
+                      ))}
+                  </div>
+                )}
+              </div>
+
+              <div className="flex justify-end pt-2">
+                <button
+                  type="button"
+                  onClick={() => setProgressStudent(null)}
+                  className="px-4 py-2 rounded-xl bg-[#512d7c] text-white text-xs font-semibold cursor-pointer"
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Schedule 1-on-1 Session Modal */}
+        {scheduleStudent && (
+          <div
+            className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4"
+            onClick={() => setScheduleStudent(null)}
+          >
+            <form
+              onSubmit={handleCreateSession}
+              className="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl space-y-4"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="flex items-center justify-between border-b pb-3">
+                <div>
+                  <h3 className="text-lg font-bold text-[#512d7c]">
+                    Schedule 1-on-1 Session
+                  </h3>
+                  <p className="text-xs text-gray-500">
+                    Student: {scheduleStudent.student_name} •{" "}
+                    {scheduleStudent.course_title}
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setScheduleStudent(null)}
+                  className="p-1.5 rounded-lg hover:bg-gray-100 cursor-pointer"
+                >
+                  <X className="w-4 h-4 text-gray-600" />
+                </button>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                <div>
+                  <label className="block font-semibold text-gray-700 mb-1">
+                    Date
+                  </label>
+                  <input
+                    type="date"
+                    required
+                    value={scheduledDate}
+                    onChange={(e) => setScheduledDate(e.target.value)}
+                    className="w-full px-3 py-2 border border-gray-200 rounded-xl"
+                  />
+                </div>
+                <div>
+                  <label className="block font-semibold text-gray-700 mb-1">
+                    Time
+                  </label>
+                  <input
+                    type="time"
+                    required
+                    value={scheduledTime}
+                    onChange={(e) => setScheduledTime(e.target.value)}
+                    className="w-full px-3 py-2 border border-gray-200 rounded-xl"
+                  />
+                </div>
+              </div>
+
+              <div className="text-xs">
+                <label className="block font-semibold text-gray-700 mb-1">
+                  Meeting Link (Optional)
+                </label>
+                <div className="relative">
+                  <Link2 className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                  <input
+                    type="url"
+                    value={meetingLink}
+                    onChange={(e) => setMeetingLink(e.target.value)}
+                    placeholder="https://meet.google.com/... or Zoom link"
+                    className="w-full pl-9 pr-3 py-2 border border-gray-200 rounded-xl"
+                  />
+                </div>
+              </div>
+
+              <div className="text-xs">
+                <label className="block font-semibold text-gray-700 mb-1">
+                  Session Agenda / Notes
+                </label>
+                <textarea
+                  rows={3}
+                  value={agendaNotes}
+                  onChange={(e) => setAgendaNotes(e.target.value)}
+                  placeholder="Topics to review, blockers, or assignment goals..."
+                  className="w-full px-3 py-2 border border-gray-200 rounded-xl"
+                />
+              </div>
+
+              <div className="flex justify-end gap-2.5 pt-2">
+                <button
+                  type="button"
+                  onClick={() => setScheduleStudent(null)}
+                  className="px-4 py-2 rounded-xl border border-gray-200 text-xs font-semibold text-gray-700 cursor-pointer"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="submit"
+                  disabled={savingSession}
+                  className="px-4 py-2 rounded-xl bg-[#512d7c] text-white text-xs font-semibold hover:bg-[#3f2361] disabled:opacity-50 cursor-pointer"
+                >
+                  {savingSession ? "Saving..." : "Save Session"}
+                </button>
+              </div>
+            </form>
           </div>
         )}
       </div>
