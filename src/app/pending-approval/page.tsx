@@ -27,6 +27,8 @@ type TutorPendingProfile = {
   is_approved_faculty: boolean | null;
 };
 
+const TERMS_IFRAME_SRC = "/terms";
+
 export default function TutorPendingApprovalPage() {
   const router = useRouter();
   const supabase = createBrowser();
@@ -286,7 +288,7 @@ export default function TutorPendingApprovalPage() {
                 </h2>
                 <p className="text-[11px] text-gray-500 mt-0.5">
                   Specific to instructors, mentors, and track facilitators—open
-                  General Terms for full platform-wide policies.
+                  General Terms to view the full /terms page right here.
                 </p>
               </div>
 
@@ -426,7 +428,7 @@ export default function TutorPendingApprovalPage() {
         </div>
       </div>
 
-      {/* ~50%-Scale In-Page General Terms Modal */}
+      {/* ~50%-Scale In-Page Modal Loading /terms Directly */}
       {termsModalOpen && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 backdrop-blur-[1px] p-4"
@@ -436,61 +438,37 @@ export default function TutorPendingApprovalPage() {
           onClick={() => setTermsModalOpen(false)}
         >
           <div
-            className="w-full max-w-2xl h-[52vh] min-h-[340px] max-h-[600px] bg-white rounded-2xl shadow-2xl border border-gray-200 flex flex-col overflow-hidden"
+            className="w-full max-w-3xl h-[52vh] min-h-[340px] max-h-[600px] bg-white rounded-2xl shadow-2xl border border-gray-200 flex flex-col overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="flex items-center justify-between px-5 py-3.5 border-b border-gray-200 bg-gray-50 shrink-0">
-              <div>
-                <h3
-                  id="tutor-general-terms-modal-title"
-                  className="text-sm sm:text-base font-bold text-[#512d7c]"
-                >
-                  DGG Academy — General Terms of Service &amp; Policies
-                </h3>
-                <p className="text-[11px] text-gray-500">
-                  General platform terms overview (distinct from the 5-point
-                  Tutor &amp; Faculty Terms).
-                </p>
-              </div>
+            {/* Modal Header */}
+            <div className="flex items-center justify-between px-5 py-3 border-b border-gray-200 bg-gray-50 shrink-0">
+              <h3
+                id="tutor-general-terms-modal-title"
+                className="text-sm sm:text-base font-bold text-[#512d7c]"
+              >
+                DGG Academy — Terms of Service
+              </h3>
               <button
                 type="button"
                 onClick={() => setTermsModalOpen(false)}
-                aria-label="Close General Terms modal"
+                aria-label="Close Terms modal"
                 className="p-1.5 rounded-lg text-gray-500 hover:text-gray-800 hover:bg-gray-200/70 transition cursor-pointer"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
 
-            <div className="flex-1 overflow-y-auto px-5 py-4 space-y-3 text-xs sm:text-sm text-gray-700 leading-relaxed">
-              <p>
-                <strong>General Platform Scope:</strong> D-Global Growthfield
-                operates the DGG Academy Learning Management System for
-                students, facilitators/tutors, and program participants. All
-                users must act lawfully, honestly, and respectfully across all
-                workspaces and sessions.
-              </p>
-              <p>
-                <strong>Platform-Only Operations &amp; Records:</strong> Core
-                program records—including enrollment status, module progression,
-                lesson assessments, attendance/activity logs, and published
-                credentials—are maintained within the DGG Academy environment.
-              </p>
-              <p>
-                <strong>Intellectual Property &amp; Fair Use:</strong> All
-                training materials, frameworks, code/project templates, and
-                media remain protected intellectual property of D-Global
-                Growthfield or their respective rights holders and may not be
-                copied or distributed without authorization.
-              </p>
-              <p>
-                <strong>Account Review &amp; Enforcement:</strong> DGG Academy
-                reserves the right to review, approve, suspend, or revoke
-                accounts that violate platform policies, submit inaccurate
-                information, or compromise academic integrity.
-              </p>
+            {/* Live /terms Page Inside Modal */}
+            <div className="flex-1 overflow-hidden bg-white">
+              <iframe
+                src={TERMS_IFRAME_SRC}
+                title="DGG Academy Terms of Service"
+                className="w-full h-full border-0"
+              />
             </div>
 
+            {/* Modal Footer with Close & I Agree */}
             <div className="flex items-center justify-end gap-2.5 px-5 py-3 border-t border-gray-200 bg-gray-50 shrink-0">
               <button
                 type="button"
