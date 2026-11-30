@@ -2,6 +2,11 @@ import Sidebar from "@/components/Sidebar";
 import ChatPopup from "@/components/ChatPopup";
 import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
+import TutorResourcesClient, {
+  TutorResourceItem,
+} from "./TutorResourcesClient";
+
+export const dynamic = "force-dynamic";
 
 async function createTutorResource(formData: FormData) {
   "use server";
@@ -24,13 +29,17 @@ async function createTutorResource(formData: FormData) {
     return;
   }
 
-  await supabase.from("tutor_resources").insert({
+  const { error } = await supabase.from("tutor_resources").insert({
     tutor_id: session.user.id,
     title,
     content,
     video_url: videoUrl || null,
     pdf_url: pdfUrl || null,
   });
+
+  if (error) {
+    console.error("Error creating tutor resource:", error);
+  }
 
   redirect("/dashboard/tutor/resources");
 }
@@ -57,112 +66,112 @@ export default async function TutorResourcesPage() {
     console.error("Error loading tutor resources:", error);
   }
 
-  const hasResources = resources && resources.length > 0;
+  const items: TutorResourceItem[] = (resources || []).map((r: any) => ({
+    id: r.id,
+    title: r.title || "Untitled Resource",
+    content: r.content || null,
+    video_url: r.video_url || null,
+    pdf_url: r.pdf_url || null,
+    created_at: r.created_at || new Date().toISOString(),
+  }));
 
   return (
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="tutor" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10">
-        <h1 className="text-3xl font-bold text-[#512d7c] mb-3">
-          Teaching Resources
-        </h1>
-        <p className="text-sm text-gray-700 mb-8 max-w-2xl">
-          Create and manage lesson notes, reference links, videos and PDFs you
-          use with your students.
-        </p>
+      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-8 text-left">
+        {/* Page Header */}
+        <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-xs">
+          <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">
+            Tutor Content Studio
+          </p>
+          <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
+            Teaching Resources
+          </h1>
+          <p className="text-sm text-gray-600 mt-1 max-w-2xl">
+            Create and manage lesson notes, reference links, videos, and PDFs
+            you use with your students, or open any resource to manage its
+            modules.
+          </p>
+        </div>
 
-        {/* Create new resource */}
-        <div className="bg-white rounded-2xl shadow p-6 mb-10">
-          <h2 className="text-lg font-bold text-[#512d7c] mb-4">
+        {/* Create New Resource Form */}
+        <div className="bg-white rounded-2xl shadow-sm border border-slate-100 p-6 sm:p-8">
+          <h2 className="text-lg font-bold text-[#512d7c] mb-1">
             Create New Resource
           </h2>
+          <p className="text-xs text-gray-500 mb-5">
+            Add a clear lesson title, structured notes, and optional video or
+            PDF links.
+          </p>
+
           <form action={createTutorResource} className="space-y-4">
-            <input
-              name="title"
-              type="text"
-              placeholder="Resource title (e.g. HTML Basics Lesson 1)"
-              className="w-full px-4 py-2 border border-gray-300 rounded-lg text-sm text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
-            />
-            <textarea
-              name="content"
-              placeholder="Description or lesson notes..."
-              rows={5}
-              className="w-full px-4 py-2 border border-gray-300 rounded-lg text-sm text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
-            />
-            <div className="grid gap-3 md:grid-cols-2">
+            <div>
+              <label className="block text-xs font-semibold text-gray-700 mb-1">
+                Resource Title
+              </label>
               <input
-                name="video_url"
+                name="title"
                 type="text"
-                placeholder="Main video link (YouTube, Loom, etc.)"
-                className="w-full px-4 py-2 border border-gray-300 rounded-lg text-sm text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
-              />
-              <input
-                name="pdf_url"
-                type="text"
-                placeholder="Main PDF / document link"
-                className="w-full px-4 py-2 border border-gray-300 rounded-lg text-sm text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
+                required
+                placeholder="Resource title (e.g. HTML Basics Lesson 1)"
+                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl text-sm text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
               />
             </div>
-            <button
-              type="submit"
-              className="px-6 py-2 bg-[#512d7c] text-white text-xs sm:text-sm font-semibold rounded-full hover:bg-[#3f2361]"
-            >
-              Save Resource
-            </button>
+
+            <div>
+              <label className="block text-xs font-semibold text-gray-700 mb-1">
+                Lesson Notes &amp; Overview
+              </label>
+              <textarea
+                name="content"
+                placeholder="Description, key takeaways, or lesson notes..."
+                rows={4}
+                className="w-full px-4 py-2.5 border border-gray-300 rounded-xl text-sm text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+              />
+            </div>
+
+            <div className="grid gap-4 md:grid-cols-2">
+              <div>
+                <label className="block text-xs font-semibold text-gray-700 mb-1">
+                  Video Link (Optional)
+                </label>
+                <input
+                  name="video_url"
+                  type="text"
+                  placeholder="Main video link (YouTube, Loom, etc.)"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl text-sm text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+                />
+              </div>
+
+              <div>
+                <label className="block text-xs font-semibold text-gray-700 mb-1">
+                  PDF / Document Link (Optional)
+                </label>
+                <input
+                  name="pdf_url"
+                  type="text"
+                  placeholder="Main PDF / document link"
+                  className="w-full px-4 py-2.5 border border-gray-300 rounded-xl text-sm text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+                />
+              </div>
+            </div>
+
+            <div className="pt-1">
+              <button
+                type="submit"
+                className="px-6 py-2.5 bg-[#512d7c] text-white text-xs sm:text-sm font-semibold rounded-full hover:bg-[#3f2361] transition cursor-pointer"
+              >
+                Save Resource
+              </button>
+            </div>
           </form>
         </div>
 
-        {/* Existing resources */}
-        {!hasResources ? (
-          <div className="bg-white rounded-2xl shadow p-6">
-            <p className="text-sm text-gray-700">
-              You haven’t created any teaching resources yet. Start by adding
-              your first lesson outline or reference material above.
-            </p>
-          </div>
-        ) : (
-          <div className="grid md:grid-cols-2 gap-6">
-            {resources!.map((r: any) => (
-              <a
-                key={r.id}
-                href={`/dashboard/tutor/resources/${r.id}`}
-                className="bg-white rounded-2xl shadow-sm border border-gray-100 p-5 flex flex-col gap-2 hover:shadow-md hover:border-[#f2b42c] transition-all"
-              >
-                <h3 className="text-sm font-semibold text-[#512d7c]">
-                  {r.title}
-                </h3>
-                {r.content && (
-                  <p className="text-xs text-gray-700 line-clamp-3">
-                    {r.content}
-                  </p>
-                )}
-                <div className="flex flex-wrap gap-2 mt-1 text-[11px]">
-                  {r.video_url && (
-                    <span className="inline-flex items-center rounded-full bg-purple-50 px-2 py-0.5 text-[#512d7c]">
-                      Video link
-                    </span>
-                  )}
-                  {r.pdf_url && (
-                    <span className="inline-flex items-center rounded-full bg-yellow-50 px-2 py-0.5 text-[#a36b00]">
-                      PDF link
-                    </span>
-                  )}
-                </div>
-                <p className="text-[10px] text-gray-400 mt-1">
-                  Created on {new Date(r.created_at).toLocaleDateString()}
-                </p>
-                <span className="mt-1 inline-flex items-center gap-1 text-[11px] font-semibold text-[#f2b42c]">
-                  Open & manage modules
-                  <span aria-hidden="true">→</span>
-                </span>
-              </a>
-            ))}
-          </div>
-        )}
+        {/* Summary, Search, Filter & Resource Cards */}
+        <TutorResourcesClient resources={items} />
       </div>
 
-      {/* Floating Chat Component Interface Anchor */}
       <ChatPopup currentUserId={tutorId} role="tutor" courseId="GENERAL" />
     </div>
   );

@@ -1,69 +1,334 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
-import { createServer } from "@/lib/supabase-server";
-import { redirect } from "next/navigation";
+import { createBrowser } from "@/lib/supabase-client";
+import {
+  BookOpen,
+  Search,
+  Users,
+  Calendar,
+  ArrowUpRight,
+  Layers,
+} from "lucide-react";
 
-export default async function TutorClassesPage() {
-  const supabase = await createServer();
-  const {
-    data: { session },
-  } = await supabase.auth.getSession();
+type TutorClassCard = {
+  id: string | number;
+  title: string;
+  description: string | null;
+  type: string | null;
+  level: string | null;
+  price: number | null;
+  studentCount: number;
+};
 
-  if (!session) {
-    redirect("/login");
+export default function TutorClassesPage() {
+  const router = useRouter();
+  const supabase = createBrowser();
+
+  const [loading, setLoading] = useState(true);
+  const [classes, setClasses] = useState<TutorClassCard[]>([]);
+  const [search, setSearch] = useState("");
+  const [typeFilter, setTypeFilter] = useState("all");
+
+  async function loadClasses() {
+    setLoading(true);
+    const {
+      data: { session },
+    } = await supabase.auth.getSession();
+
+    if (!session) {
+      router.replace("/login");
+      return;
+    }
+
+    const tutorId = session.user.id;
+
+    // 1. Check courses directly owned/assigned via tutor_id if column exists
+    const { data: directCourses, error: directErr } = await supabase
+      .from("courses")
+      .select("*")
+      .eq("tutor_id", tutorId);
+
+    if (directErr) {
+      console.warn("courses.tutor_id query notice:", directErr.message || "");
+    }
+
+    // 2. Also check courses linked through this tutor's 1-on-1 assignments -> enrollments
+    const { data: assignmentsData } = await supabase
+      .from("one_on_one_assignments")
+      .select("id, enrollment_id")
+      .eq("tutor_id", tutorId);
+
+    const enrollmentIds = Array.from(
+      new Set(
+        (assignmentsData || []).map((a: any) => a.enrollment_id).filter(Boolean)
+      )
+    );
+
+    const { data: enrollmentsData } =
+      enrollmentIds.length > 0
+        ? await supabase
+            .from("enrollments")
+            .select("id, course_id, student_id")
+            .in("id", enrollmentIds)
+        : { data: [] as any[] };
+
+    const assignedCourseIds = Array.from(
+      new Set(
+        (enrollmentsData || []).map((e: any) => e.course_id).filter(Boolean)
+      )
+    );
+
+    const { data: assignedCoursesData } =
+      assignedCourseIds.length > 0
+        ? await supabase
+            .from("courses")
+            .select("*")
+            .in("id", assignedCourseIds)
+        : { data: [] as any[] };
+
+    // Count students per course from this tutor's assigned enrollments
+    const studentsByCourse = new Map<string, Set<string>>();
+    (enrollmentsData || []).forEach((e: any) => {
+      if (e?.course_id === undefined || e?.course_id === null) return;
+      const key = String(e.course_id);
+      if (!studentsByCourse.has(key)) {
+        studentsByCourse.set(key, new Set<string>());
+      }
+      if (e.student_id) {
+        studentsByCourse.get(key)!.add(String(e.student_id));
+      }
+    });
+
+    const mergedMap = new Map<string, TutorClassCard>();
+    [...(directCourses || []), ...(assignedCoursesData || [])].forEach(
+      (c: any) => {
+        if (!c || c.id === undefined || c.id === null) return;
+        const key = String(c.id);
+        if (mergedMap.has(key)) return;
+
+        mergedMap.set(key, {
+          id: c.id,
+          title: c.title || "Untitled Class",
+          description: c.description || null,
+          type: c.type || c.category || "course_track",
+          level: c.level || "All levels",
+          price: c.price ?? null,
+          studentCount: studentsByCourse.get(key)?.size || 0,
+        });
+      }
+    );
+
+    setClasses(Array.from(mergedMap.values()));
+    setLoading(false);
   }
 
-  // Courses where this tutor is the instructor (adjust column name if needed)
-  const { data: classes } = await supabase
-    .from("courses")
-    .select("*")
-    .eq("tutor_id", session.user.id);
+  useEffect(() => {
+    loadClasses();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const filteredClasses = useMemo(() => {
+    return classes.filter((item) => {
+      const normalizedType = (item.type || "").toLowerCase();
+      if (typeFilter !== "all" && normalizedType !== typeFilter) {
+        return false;
+      }
+
+      const q = search.trim().toLowerCase();
+      if (!q) return true;
+      return (
+        item.title.toLowerCase().includes(q) ||
+        (item.description || "").toLowerCase().includes(q) ||
+        (item.level || "").toLowerCase().includes(q)
+      );
+    });
+  }, [classes, search, typeFilter]);
+
+  const totalStudentsInClasses = useMemo(() => {
+    return classes.reduce((acc, c) => acc + c.studentCount, 0);
+  }, [classes]);
 
   return (
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="tutor" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10">
-        <h1 className="text-3xl font-bold text-[#512d7c] mb-3">
-          My Classes
-        </h1>
-        <p className="text-sm text-gray-700 mb-8 max-w-2xl">
-          All the courses you’re currently teaching. From here you can open a class
-          to manage content and students.
-        </p>
-
-        {(!classes || classes.length === 0) ? (
-          <div className="bg-white rounded-2xl shadow p-6">
-            <p className="text-sm text-gray-700">
-              You’re not assigned to any class yet.
-              Ask the admin to assign you as a tutor for a course.
+      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-6">
+        {/* Header & Search */}
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+          <div>
+            <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">
+              Tutor Teaching Hub
+            </p>
+            <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
+              My Classes
+            </h1>
+            <p className="text-sm text-gray-600 mt-1 max-w-2xl">
+              View the courses and tracks you teach, check your assigned learner
+              counts, and jump into class or session tools.
             </p>
           </div>
+
+          <div className="flex flex-col sm:flex-row gap-2.5 w-full lg:w-auto">
+            <div className="relative flex-1 sm:w-64">
+              <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder="Search class or level..."
+                className="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm bg-white border border-gray-200 rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+              />
+            </div>
+
+            <select
+              value={typeFilter}
+              onChange={(e) => setTypeFilter(e.target.value)}
+              className="px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-gray-200 rounded-xl text-slate-800 font-semibold"
+            >
+              <option value="all">All Class Types</option>
+              <option value="main_course">Main Course</option>
+              <option value="prep">Prep</option>
+              <option value="business">Business</option>
+              <option value="course_track">Course Track</option>
+            </select>
+          </div>
+        </div>
+
+        {/* Summary Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="bg-white rounded-2xl border border-gray-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-purple-50 text-[#512d7c] flex items-center justify-center">
+              <BookOpen className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Assigned Classes</p>
+              <p className="text-xl font-black text-[#512d7c]">
+                {classes.length}
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-gray-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+              <Users className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Assigned Learners</p>
+              <p className="text-xl font-black text-emerald-700">
+                {totalStudentsInClasses}
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-gray-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-amber-50 text-amber-800 flex items-center justify-center">
+              <Layers className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Active Teaching Mode</p>
+              <p className="text-sm font-black text-amber-800 mt-1">
+                1-to-1 &amp; Cohort Prep
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Classes Grid */}
+        {loading ? (
+          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 text-sm text-gray-600">
+            Loading your classes...
+          </div>
+        ) : filteredClasses.length === 0 ? (
+          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-8 space-y-4">
+            <div>
+              <p className="text-sm font-bold text-gray-900">
+                No classes linked to your account yet.
+              </p>
+              <p className="text-xs text-gray-600 mt-1">
+                Ask the admin to assign you to a course or link students to you,
+                or jump directly into your active mentorship tools below.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-3">
+              <a
+                href="/dashboard/tutor/students"
+                className="px-4 py-2 rounded-xl bg-[#512d7c] text-white text-xs font-bold hover:bg-[#3f2361] transition"
+              >
+                Assigned Students
+              </a>
+              <a
+                href="/dashboard/tutor/peer-sessions"
+                className="px-4 py-2 rounded-xl bg-[#f2b42c] text-black text-xs font-bold hover:bg-[#e0a51a] transition"
+              >
+                Peer Prep Sessions
+              </a>
+              <a
+                href="/dashboard/tutor/one-to-one"
+                className="px-4 py-2 rounded-xl bg-purple-50 text-[#512d7c] text-xs font-bold hover:bg-purple-100 transition"
+              >
+                1-to-1 Sessions
+              </a>
+            </div>
+          </div>
         ) : (
-          <div className="grid md:grid-cols-3 gap-8">
-            {classes.map((course: any) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+            {filteredClasses.map((course) => (
               <div
                 key={course.id}
-                className="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition flex flex-col"
+                className="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md border border-gray-100 transition flex flex-col justify-between gap-4"
               >
-                <h2 className="text-xl font-bold text-[#512d7c] mb-2">
-                  {course.title}
-                </h2>
-                <p className="text-sm text-gray-700 mb-3 line-clamp-3">
-                  {course.description}
-                </p>
-                <p className="text-xs text-gray-600 mb-4">
-                  {course.type?.replace("_", " ")} •{" "}
-                  {course.level || "All levels"}
-                </p>
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-2">
+                    <span className="text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-purple-50 text-[#512d7c] border border-purple-100">
+                      {(course.type || "Track").replaceAll("_", " ")}
+                    </span>
+                    <span className="text-[11px] font-semibold text-gray-500">
+                      {course.level || "All levels"}
+                    </span>
+                  </div>
 
-                <button
-                  className="mt-auto w-full py-2.5 bg-[#512d7c] text-white text-sm font-semibold rounded-lg hover:bg-[#3f2361]"
-                  onClick={() =>
-                    (window.location.href = `/dashboard/tutor/classes/${course.id}`)
-                  }
-                >
-                  Open Class
-                </button>
+                  <h2 className="text-lg sm:text-xl font-bold text-[#512d7c] mb-2">
+                    {course.title}
+                  </h2>
+
+                  <p className="text-xs sm:text-sm text-gray-700 mb-4 line-clamp-3">
+                    {course.description ||
+                      "Active curriculum track taught on DGG Academy."}
+                  </p>
+
+                  <div className="flex items-center justify-between text-xs text-gray-600 bg-gray-50 rounded-xl px-3.5 py-2.5">
+                    <span className="inline-flex items-center gap-1.5 font-semibold">
+                      <Users className="w-3.5 h-3.5 text-[#512d7c]" />
+                      {course.studentCount} assigned learner(s)
+                    </span>
+                    {typeof course.price === "number" && course.price > 0 && (
+                      <span className="font-bold text-gray-800">
+                        ₦{course.price.toLocaleString()}
+                      </span>
+                    )}
+                  </div>
+                </div>
+
+                <div className="grid grid-cols-2 gap-2.5 pt-2">
+                  <a
+                    href={`/dashboard/tutor/classes/${course.id}`}
+                    className="inline-flex items-center justify-center gap-1 py-2.5 px-3 bg-[#512d7c] text-white text-xs font-bold rounded-xl hover:bg-[#3f2361] transition"
+                  >
+                    <span>Open Class</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </a>
+                  <a
+                    href="/dashboard/tutor/peer-sessions"
+                    className="inline-flex items-center justify-center gap-1 py-2.5 px-3 bg-[#f2b42c] text-black text-xs font-bold rounded-xl hover:bg-[#e0a51a] transition"
+                  >
+                    <Calendar className="w-3.5 h-3.5" />
+                    <span>Peer Prep</span>
+                  </a>
+                </div>
               </div>
             ))}
           </div>

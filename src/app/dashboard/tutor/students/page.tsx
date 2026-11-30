@@ -10,9 +10,8 @@ import {
   BookOpen,
   Search,
   X,
-  CheckCircle2,
-  Clock,
   Link2,
+  Users,
 } from "lucide-react";
 
 type AssignedStudentRow = {
@@ -49,6 +48,7 @@ export default function TutorAssignedStudentsPage() {
   const [students, setStudents] = useState<AssignedStudentRow[]>([]);
   const [sessions, setSessions] = useState<SessionRecord[]>([]);
   const [search, setSearch] = useState("");
+  const [sessionFilter, setSessionFilter] = useState<"all" | "with_sessions" | "no_sessions">("all");
 
   const [progressStudent, setProgressStudent] =
     useState<AssignedStudentRow | null>(null);
@@ -225,22 +225,38 @@ export default function TutorAssignedStudentsPage() {
   }
 
   const filteredStudents = students.filter((s) => {
+    const rowSessionCount = sessions.filter(
+      (sess) => sess.assignment_id === s.assignment_id
+    ).length;
+
+    if (sessionFilter === "with_sessions" && rowSessionCount === 0) return false;
+    if (sessionFilter === "no_sessions" && rowSessionCount > 0) return false;
+
     const q = search.trim().toLowerCase();
     if (!q) return true;
     return (
       s.student_name.toLowerCase().includes(q) ||
+      s.student_email.toLowerCase().includes(q) ||
       s.course_title.toLowerCase().includes(q) ||
       (s.notes || "").toLowerCase().includes(q)
     );
   });
 
+  const totalUnlockedModules = students.reduce(
+    (sum, s) => sum + (s.unlocked_modules ?? 0),
+    0
+  );
+
   return (
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="tutor" />
 
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
+      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-6">
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           <div>
+            <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">
+              Tutor Mentorship Roster
+            </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
               Assigned Students
             </h1>
@@ -250,15 +266,70 @@ export default function TutorAssignedStudentsPage() {
             </p>
           </div>
 
-          <div className="relative w-full sm:w-72">
-            <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search student or course..."
-              className="w-full pl-10 pr-4 py-2.5 text-sm bg-white border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
-            />
+          <div className="flex flex-col sm:flex-row gap-2.5 w-full lg:w-auto">
+            <div className="relative flex-1 sm:w-64">
+              <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder="Search student, email, or course..."
+                className="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm bg-white border border-gray-200 rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+              />
+            </div>
+
+            <select
+              value={sessionFilter}
+              onChange={(e) =>
+                setSessionFilter(
+                  e.target.value as "all" | "with_sessions" | "no_sessions"
+                )
+              }
+              className="px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-gray-200 rounded-xl text-slate-800 font-semibold"
+            >
+              <option value="all">All Assigned</option>
+              <option value="with_sessions">Has Sessions</option>
+              <option value="no_sessions">0 Sessions Yet</option>
+            </select>
+          </div>
+        </div>
+
+        {/* Summary Strip */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="bg-white rounded-2xl border border-gray-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-purple-50 text-[#512d7c] flex items-center justify-center">
+              <Users className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Assigned Students</p>
+              <p className="text-xl font-black text-[#512d7c]">
+                {students.length}
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-gray-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-amber-50 text-amber-800 flex items-center justify-center">
+              <Calendar className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Booked 1-on-1 Sessions</p>
+              <p className="text-xl font-black text-amber-800">
+                {sessions.length}
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-gray-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+              <BookOpen className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Total Unlocked Modules</p>
+              <p className="text-xl font-black text-emerald-700">
+                {totalUnlockedModules}
+              </p>
+            </div>
           </div>
         </div>
 
@@ -269,7 +340,7 @@ export default function TutorAssignedStudentsPage() {
         ) : filteredStudents.length === 0 ? (
           <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-8">
             <p className="text-sm font-medium text-gray-800">
-              No assigned students found.
+              No assigned students match your filter.
             </p>
             <p className="text-xs text-gray-500 mt-1">
               Students assigned to you in 1-on-1 assignments will appear here
@@ -282,6 +353,12 @@ export default function TutorAssignedStudentsPage() {
               const rowSessions = sessions.filter(
                 (sess) => sess.assignment_id === row.assignment_id
               );
+              const initials = row.student_name
+                .split(" ")
+                .map((part) => part[0])
+                .slice(0, 2)
+                .join("")
+                .toUpperCase();
 
               return (
                 <div
@@ -290,9 +367,21 @@ export default function TutorAssignedStudentsPage() {
                 >
                   <div>
                     <div className="flex items-start justify-between gap-2 mb-2">
-                      <h2 className="text-lg sm:text-xl font-bold text-[#512d7c]">
-                        {row.student_name}
-                      </h2>
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <div className="h-9 w-9 rounded-full bg-[#512d7c] text-[#f2b42c] text-xs font-black flex items-center justify-center shrink-0">
+                          {initials || "S"}
+                        </div>
+                        <div className="min-w-0">
+                          <h2 className="text-base sm:text-lg font-bold text-[#512d7c] truncate">
+                            {row.student_name}
+                          </h2>
+                          {row.student_email && (
+                            <p className="text-[11px] font-mono text-gray-500 truncate">
+                              {row.student_email}
+                            </p>
+                          )}
+                        </div>
+                      </div>
                       {row.access_tier && (
                         <span className="text-[11px] font-bold uppercase px-2.5 py-0.5 rounded-full bg-purple-50 text-[#512d7c] border border-purple-100 shrink-0">
                           {row.access_tier}
@@ -300,7 +389,7 @@ export default function TutorAssignedStudentsPage() {
                       )}
                     </div>
 
-                    <p className="text-sm font-medium text-gray-800 mb-1">
+                    <p className="text-sm font-medium text-gray-800 mt-3 mb-1">
                       {row.course_title}
                     </p>
                     <p className="text-xs text-gray-500 mb-3">
