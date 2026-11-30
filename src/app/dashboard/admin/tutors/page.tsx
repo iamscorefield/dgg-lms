@@ -1,135 +1,228 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
-import { createServer } from "@/lib/supabase-server";
-import { redirect } from "next/navigation";
+import { createBrowser } from "@/lib/supabase-client";
 import {
   TutorRowClient,
   TutorRowClientProps,
+  TutorStatusValue,
 } from "@/components/admin/TutorRowClient";
+import { Search, UserCheck, Clock, ShieldOff } from "lucide-react";
 
 type TutorRow = TutorRowClientProps["tutor"];
 
-export default async function AdminTutorsPage() {
-  const supabase = await createServer();
+export default function AdminTutorsPage() {
+  const router = useRouter();
+  const supabase = createBrowser();
 
-  const {
-    data: { session },
-    error: sessionError,
-  } = await supabase.auth.getSession();
+  const [loading, setLoading] = useState(true);
+  const [tutors, setTutors] = useState<TutorRow[]>([]);
+  const [search, setSearch] = useState("");
+  const [statusFilter, setStatusFilter] = useState<string>("all");
 
-  if (sessionError) {
-    console.error("Error getting session:", sessionError);
-  }
+  async function loadTutors() {
+    setLoading(true);
+    const {
+      data: { session },
+    } = await supabase.auth.getSession();
 
-  if (!session) {
-    redirect("/login");
-  }
+    if (!session) {
+      router.replace("/login");
+      return;
+    }
 
-  const { data: currentProfile, error: profileError } = await supabase
-    .from("profiles")
-    .select("role")
-    .eq("id", session.user.id)
-    .single();
+    const { data: currentProfile } = await supabase
+      .from("profiles")
+      .select("role")
+      .eq("id", session.user.id)
+      .maybeSingle();
 
-  if (profileError) {
-    console.error("Error loading current profile:", profileError);
-  }
+    if (currentProfile?.role !== "admin") {
+      router.replace("/dashboard");
+      return;
+    }
 
-  if (currentProfile?.role !== "admin") {
-    redirect("/dashboard");
-  }
-
-  const { data: tutors, error: tutorsError } = await supabase
-    .from("profiles")
-    .select(
+    const { data: tutorsData, error: tutorsError } = await supabase
+      .from("profiles")
+      .select(
+        `
+        id,
+        full_name,
+        email,
+        avatar_url,
+        phone,
+        department,
+        role_title,
+        track_slug,
+        location,
+        years_experience,
+        faculty_badge_id,
+        is_approved_faculty,
+        highlights,
+        modules_taught,
+        bio,
+        expertise,
+        created_at,
+        status,
+        status_reason,
+        last_login_at
       `
-      id,
-      full_name,
-      avatar_url,
-      phone,
-      department,
-      role_title,
-      track_slug,
-      location,
-      years_experience,
-      faculty_badge_id,
-      is_approved_faculty,
-      highlights,
-      modules_taught,
-      bio,
-      expertise,
-      created_at,
-      status,
-      status_reason,
-      last_login_at
-    `
-    )
-    .eq("role", "tutor")
-    .order("created_at", { ascending: false });
+      )
+      .in("role", ["tutor", "pending_tutor"])
+      .order("created_at", { ascending: false });
 
-  if (tutorsError) {
-    console.error("Error loading tutors:", tutorsError);
+    if (tutorsError) {
+      console.error("Error loading tutors:", tutorsError);
+    }
+
+    setTutors((tutorsData || []) as TutorRow[]);
+    setLoading(false);
   }
 
-  const hasTutors = tutors && tutors.length > 0;
+  useEffect(() => {
+    loadTutors();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const visibleTutors = tutors.filter((t) => {
+    const st = t.status || "active";
+    if (statusFilter !== "all" && st !== statusFilter) return false;
+
+    const q = search.trim().toLowerCase();
+    if (!q) return true;
+    return (
+      (t.full_name || "").toLowerCase().includes(q) ||
+      (t.email || "").toLowerCase().includes(q) ||
+      (t.expertise || "").toLowerCase().includes(q)
+    );
+  });
+
+  const activeTutors = tutors.filter(
+    (t) => (t.status || "active") === "active"
+  ).length;
+  const reviewTutors = tutors.filter(
+    (t) => (t.status as TutorStatusValue | null) === "under_review"
+  ).length;
+  const disabledTutors = tutors.filter(
+    (t) => (t.status as TutorStatusValue | null) === "disabled"
+  ).length;
 
   return (
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="admin" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10">
-        <div className="flex items-center justify-between mb-8">
+      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-6">
+        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
           <div>
-            <h1 className="text-3xl font-bold text-[#512d7c]">Manage Tutors</h1>
-            <p className="text-sm text-gray-600 mt-1">
-              View all tutors, their expertise, homepage approval, and account
-              status.
+            <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
+              Manage Tutors
+            </h1>
+            <p className="text-xs sm:text-sm text-gray-600 mt-1">
+              Identify tutors by name or email, manage homepage &amp; badge
+              approval, and switch account status between Active, Under Review,
+              and Disabled.
             </p>
+          </div>
+
+          <div className="flex flex-col sm:flex-row gap-2.5">
+            <div className="relative w-full sm:w-64">
+              <Search className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder="Search name, email, skill..."
+                className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm bg-white border border-slate-200 rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+              />
+            </div>
+
+            <select
+              value={statusFilter}
+              onChange={(e) => setStatusFilter(e.target.value)}
+              className="px-3 py-2 text-xs sm:text-sm bg-white border border-slate-200 rounded-xl text-slate-800 font-semibold"
+            >
+              <option value="all">All Statuses</option>
+              <option value="active">Active</option>
+              <option value="under_review">Under Review</option>
+              <option value="disabled">Disabled</option>
+            </select>
           </div>
         </div>
 
-        {!hasTutors ? (
-          <div className="bg-white rounded-2xl shadow p-6">
+        {/* Summary Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+              <UserCheck className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Active Tutors</p>
+              <p className="text-xl font-black text-emerald-700">
+                {activeTutors}
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-amber-50 text-amber-800 flex items-center justify-center">
+              <Clock className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Under Review</p>
+              <p className="text-xl font-black text-amber-800">
+                {reviewTutors}
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-red-50 text-red-700 flex items-center justify-center">
+              <ShieldOff className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Disabled</p>
+              <p className="text-xl font-black text-red-700">
+                {disabledTutors}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {loading ? (
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 text-sm text-gray-600">
+            Loading tutors...
+          </div>
+        ) : visibleTutors.length === 0 ? (
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 text-center">
             <p className="text-sm text-gray-700">
-              No tutors found yet. Approve tutor applications to see them here.
+              No matching tutors found.
             </p>
           </div>
         ) : (
-          <div className="bg-white rounded-2xl shadow overflow-x-auto">
-            <table className="min-w-full text-sm">
-              <thead className="bg-gray-50">
+          <div className="bg-white rounded-2xl border border-slate-200/80 shadow-xs overflow-x-auto">
+            <table className="min-w-[980px] w-full text-sm text-left">
+              <thead className="bg-slate-50 border-b border-slate-200 text-[#512d7c] text-[10px] font-black uppercase tracking-wider">
                 <tr>
-                  <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
-                    Name
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
-                    Expertise
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
-                    Department
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
-                    Phone
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
-                    Homepage / Badge
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
-                    Joined
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
-                    Last login
-                  </th>
-                  <th className="px-4 py-3 text-left font-semibold text-[#512d7c]">
-                    Status
-                  </th>
-                  <th className="px-4 py-3 text-right font-semibold text-[#512d7c]">
-                    Actions
-                  </th>
+                  <th className="px-4 py-3.5">Tutor &amp; Email</th>
+                  <th className="px-4 py-3.5">Expertise</th>
+                  <th className="px-4 py-3.5">Department</th>
+                  <th className="px-4 py-3.5">Phone</th>
+                  <th className="px-4 py-3.5">Homepage / Badge</th>
+                  <th className="px-4 py-3.5">Joined</th>
+                  <th className="px-4 py-3.5">Last Login</th>
+                  <th className="px-4 py-3.5">Status Switcher</th>
+                  <th className="px-4 py-3.5 text-right">Actions</th>
                 </tr>
               </thead>
-              <tbody>
-                {tutors!.map((t: any) => (
-                  <TutorRowClient key={t.id} tutor={t as TutorRow} />
+              <tbody className="divide-y divide-slate-100">
+                {visibleTutors.map((t) => (
+                  <TutorRowClient
+                    key={t.id}
+                    tutor={t}
+                    onUpdated={loadTutors}
+                  />
                 ))}
               </tbody>
             </table>

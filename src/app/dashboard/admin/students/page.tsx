@@ -1,123 +1,217 @@
-import Sidebar from "@/components/Sidebar";
-import { createServer } from "@/lib/supabase-server";
-import { redirect } from "next/navigation";
-import {
-  StudentRowClientProps,
-  StudentRowClient,
-} from "@/components/admin/StudentRowClient";
+"use client";
 
-export const dynamic = "force-dynamic";
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import Sidebar from "@/components/Sidebar";
+import { createBrowser } from "@/lib/supabase-client";
+import {
+  StudentRowClient,
+  StudentRowClientProps,
+  StudentStatusValue,
+} from "@/components/admin/StudentRowClient";
+import { Search, Users, CheckCircle2, Clock } from "lucide-react";
 
 type StudentRow = StudentRowClientProps["student"];
 
-export default async function AdminStudentsPage() {
-  const supabase = await createServer();
+export default function AdminStudentsPage() {
+  const router = useRouter();
+  const supabase = createBrowser();
 
-  const {
-    data: { session },
-    error: sessionError,
-  } = await supabase.auth.getSession();
+  const [loading, setLoading] = useState(true);
+  const [students, setStudents] = useState<StudentRow[]>([]);
+  const [search, setSearch] = useState("");
+  const [statusFilter, setStatusFilter] = useState<string>("all");
 
-  if (sessionError) {
-    console.error("Error getting session:", sessionError);
-  }
+  async function loadStudents() {
+    setLoading(true);
+    const {
+      data: { session },
+    } = await supabase.auth.getSession();
 
-  if (!session) {
-    redirect("/login");
-  }
+    if (!session) {
+      router.replace("/login");
+      return;
+    }
 
-  const { data: currentProfile, error: profileError } = await supabase
-    .from("profiles")
-    .select("role")
-    .eq("id", session.user.id)
-    .single();
+    const { data: currentProfile } = await supabase
+      .from("profiles")
+      .select("role")
+      .eq("id", session.user.id)
+      .maybeSingle();
 
-  if (profileError) {
-    console.error("Error loading current profile:", profileError);
-  }
+    if (currentProfile?.role !== "admin") {
+      router.replace("/dashboard");
+      return;
+    }
 
-  if (currentProfile?.role !== "admin") {
-    redirect("/dashboard");
-  }
-
-  const { data: allProfiles, error: studentsError } = await supabase
-    .from("profiles")
-    .select(
+    const { data: allProfiles, error: studentsError } = await supabase
+      .from("profiles")
+      .select(
+        `
+        id,
+        full_name,
+        email,
+        avatar_url,
+        bio,
+        created_at,
+        status,
+        status_reason,
+        terms_accepted_at,
+        last_login_at,
+        paid_enrollment_count,
+        role
       `
-      id,
-      full_name,
-      email,
-      avatar_url,
-      bio,
-      created_at,
-      status,
-      status_reason,
-      terms_accepted_at,
-      last_login_at,
-      paid_enrollment_count,
-      membership_status,
-      role
-    `
-    )
-    .order("created_at", { ascending: false });
+      )
+      .order("created_at", { ascending: false });
 
-  if (studentsError) {
-    console.error("Error loading students:", studentsError);
+    if (studentsError) {
+      console.error("Error loading students:", studentsError);
+    }
+
+    const filteredRoles = ((allProfiles || []) as StudentRow[]).filter(
+      (profile) => profile.role !== "admin" && profile.role !== "tutor"
+    );
+
+    setStudents(filteredRoles);
+    setLoading(false);
   }
 
-  const students = (allProfiles || []).filter(
-    (profile) => profile.role !== "admin" && profile.role !== "tutor"
-  );
+  useEffect(() => {
+    loadStudents();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
-  const hasStudents = students && students.length > 0;
+  const visibleStudents = students.filter((s) => {
+    const st = s.status || "active";
+    if (statusFilter !== "all" && st !== statusFilter) return false;
+
+    const q = search.trim().toLowerCase();
+    if (!q) return true;
+    return (
+      (s.full_name || "").toLowerCase().includes(q) ||
+      (s.email || "").toLowerCase().includes(q)
+    );
+  });
+
+  const activeCount = students.filter(
+    (s) => (s.status || "active") === "active"
+  ).length;
+  const reviewCount = students.filter(
+    (s) => (s.status as StudentStatusValue | null) === "under_review"
+  ).length;
 
   return (
-    <div className="flex min-h-screen bg-gray-50 overflow-hidden">
+    <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="admin" />
 
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 w-full overflow-hidden">
-        <div className="flex items-center justify-between mb-8">
+      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-6">
+        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
           <div>
             <h1 className="text-2xl sm:text-3xl font-black text-[#512d7c] tracking-tight">
               Manage Students
             </h1>
-            <p className="text-xs sm:text-sm font-medium text-gray-600 mt-1">
-              Review Terms acceptance, approve pending student accounts, and
-              manage registered student tiers on DGG Academy.
+            <p className="text-xs sm:text-sm text-gray-600 mt-1">
+              Identify students by name or email, review consent status, and
+              switch account status (Active, Under Review, or Disabled).
             </p>
+          </div>
+
+          <div className="flex flex-col sm:flex-row gap-2.5">
+            <div className="relative w-full sm:w-64">
+              <Search className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder="Search name or email..."
+                className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm bg-white border border-slate-200 rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+              />
+            </div>
+
+            <select
+              value={statusFilter}
+              onChange={(e) => setStatusFilter(e.target.value)}
+              className="px-3 py-2 text-xs sm:text-sm bg-white border border-slate-200 rounded-xl text-slate-800 font-semibold"
+            >
+              <option value="all">All Statuses</option>
+              <option value="active">Active</option>
+              <option value="under_review">Under Review</option>
+              <option value="disabled">Disabled</option>
+            </select>
           </div>
         </div>
 
-        {!hasStudents ? (
-          <div className="bg-white rounded-2xl border border-slate-200/60 p-8 shadow-xs text-center max-w-md mx-auto">
+        {/* Summary Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-purple-50 text-[#512d7c] flex items-center justify-center">
+              <Users className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Total Students</p>
+              <p className="text-xl font-black text-[#512d7c]">
+                {students.length}
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+              <CheckCircle2 className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Active Accounts</p>
+              <p className="text-xl font-black text-emerald-700">
+                {activeCount}
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-xs p-4 flex items-center gap-3">
+            <div className="h-10 w-10 rounded-xl bg-amber-50 text-amber-800 flex items-center justify-center">
+              <Clock className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Under Review</p>
+              <p className="text-xl font-black text-amber-800">
+                {reviewCount}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {loading ? (
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 text-sm text-gray-600">
+            Loading students...
+          </div>
+        ) : visibleStudents.length === 0 ? (
+          <div className="bg-white rounded-2xl border border-slate-200 p-8 text-center">
             <p className="text-sm text-gray-700">
-              No students found yet. Students will appear here after they sign
-              up.
+              No matching students found.
             </p>
           </div>
         ) : (
           <div className="w-full overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-xs">
-            <div className="w-full overflow-x-auto clear-both block whitespace-nowrap custom-scrollbar">
-              <table className="w-full min-w-[950px] border-collapse text-left text-sm table-auto">
-                <thead className="bg-slate-50/80 border-b border-slate-200 text-[#512d7c] font-black uppercase tracking-widest text-[10px]">
+            <div className="w-full overflow-x-auto">
+              <table className="w-full min-w-[920px] border-collapse text-left text-sm">
+                <thead className="bg-slate-50 border-b border-slate-200 text-[#512d7c] font-black uppercase tracking-wider text-[10px]">
                   <tr>
-                    <th className="px-6 py-4 text-left">Student Details</th>
-                    <th className="px-6 py-4 text-left">Joined</th>
-                    <th className="px-6 py-4 text-left">Last login</th>
-                    <th className="px-6 py-4 text-left">
-                      Enrollments / progress
-                    </th>
-                    <th className="px-6 py-4 text-center">Terms Agreed</th>
-                    <th className="px-6 py-4 text-center">
-                      Membership Status
-                    </th>
-                    <th className="px-6 py-4 text-left">Status</th>
-                    <th className="px-6 py-4 text-right">Actions</th>
+                    <th className="px-4 sm:px-6 py-4">Student &amp; Email</th>
+                    <th className="px-4 py-4">Joined</th>
+                    <th className="px-4 py-4">Last Login</th>
+                    <th className="px-4 py-4">Packages / Progress</th>
+                    <th className="px-4 py-4 text-center">Consent</th>
+                    <th className="px-4 py-4">Status Switcher</th>
+                    <th className="px-4 sm:px-6 py-4 text-right">Actions</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-slate-100 font-medium text-slate-700">
-                  {students.map((s: any) => (
-                    <StudentRowClient key={s.id} student={s as StudentRow} />
+                <tbody className="divide-y divide-slate-100 text-slate-700">
+                  {visibleStudents.map((s) => (
+                    <StudentRowClient
+                      key={s.id}
+                      student={s}
+                      onUpdated={loadStudents}
+                    />
                   ))}
                 </tbody>
               </table>

@@ -33,7 +33,6 @@ async function saveAssignment(formData: FormData) {
     return;
   }
 
-  // Find existing enrollment for this student
   const { data: existingEnrollments } = await supabase
     .from("enrollments")
     .select("id")
@@ -66,7 +65,6 @@ async function saveAssignment(formData: FormData) {
   }
 
   if (assignmentIdRaw) {
-    // Switch / update an existing assignment row
     const { error: updateError } = await supabase
       .from("one_on_one_assignments")
       .update({
@@ -81,7 +79,6 @@ async function saveAssignment(formData: FormData) {
       console.error("Error switching tutor assignment:", updateError);
     }
   } else {
-    // Create a new assignment row
     const { error: insertError } = await supabase
       .from("one_on_one_assignments")
       .insert({
@@ -166,9 +163,6 @@ export default async function AdminAssignmentsPage() {
       ? await supabase.from("courses").select("id, title").in("id", courseIds)
       : { data: [] as any[] };
 
-  const tutorMap = new Map(
-    (tutors || []).map((t: any) => [t.id, t.full_name || t.email || t.id])
-  );
   const studentMap = new Map(
     (students || []).map((s: any) => [s.id, s.full_name || s.email || s.id])
   );
@@ -192,7 +186,6 @@ export default async function AdminAssignmentsPage() {
           tutor in <code className="text-xs">one_on_one_assignments</code>.
         </p>
 
-        {/* Create or Switch Tutor Form */}
         <div className="bg-white rounded-2xl shadow-sm p-6 mb-8 border border-gray-100">
           <h2 className="text-lg font-bold text-[#512d7c] mb-4">
             Assign / Switch Tutor
@@ -267,7 +260,6 @@ export default async function AdminAssignmentsPage() {
           </form>
         </div>
 
-        {/* Existing Assignments with Quick Switch Tutor per Row */}
         {!assignments || assignments.length === 0 ? (
           <div className="bg-white rounded-2xl shadow-sm p-6 border border-gray-100">
             <p className="text-sm text-gray-700">

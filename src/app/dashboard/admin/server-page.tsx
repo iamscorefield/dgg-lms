@@ -3,7 +3,13 @@ import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
 import AdminDashboardActionsClient from "./AdminDashboardActionsClient";
 
-export default async function AdminDashboardServer() {
+export const dynamic = "force-dynamic";
+
+export default async function AdminDashboardServer({
+  searchParams,
+}: {
+  searchParams?: Promise<{ q?: string }>;
+}) {
   const supabase = await createServer();
   const {
     data: { session },
@@ -17,76 +23,223 @@ export default async function AdminDashboardServer() {
     .from("profiles")
     .select("full_name, role")
     .eq("id", session.user.id)
-    .single();
+    .maybeSingle();
 
   if (profile?.role !== "admin") {
     redirect("/dashboard");
   }
 
-  // Fetch courses
-  const { data: courses } = await supabase.from("courses").select("*");
+  const resolvedParams = searchParams ? await searchParams : {};
+  const queryText = String(resolvedParams?.q || "")
+    .trim()
+    .toLowerCase();
 
-  // Tutor applications (currently filtering approved – adjust when needed)
-  const { data: applications } = await supabase
-    .from("tutor_applications")
-    .select("id, status, experience, user_id")
-    .eq("status", "approved");
+  const [
+    { data: coursesData, error: coursesError },
+    { data: applicationsData, error: appsError },
+    { data: profilesData, error: profilesError },
+  ] = await Promise.all([
+    supabase.from("courses").select("*"),
+    supabase
+      .from("tutor_applications")
+      .select("id, status, experience, user_id")
+      .eq("status", "approved"),
+    supabase.from("profiles").select("id, role, status"),
+  ]);
+
+  if (coursesError) console.error("Admin overview courses error:", coursesError);
+  if (appsError) console.error("Admin overview applications error:", appsError);
+  if (profilesError) console.error("Admin overview profiles error:", profilesError);
+
+  const allCourses = coursesData || [];
+  const allApplications = applicationsData || [];
+  const allProfiles = profilesData || [];
+
+  const activeStudentsCount = allProfiles.filter(
+    (p: any) =>
+      p.role !== "admin" &&
+      p.role !== "tutor" &&
+      (p.status || "active") === "active"
+  ).length;
+
+  const approvedTutorsCount = allProfiles.filter(
+    (p: any) =>
+      (p.role === "tutor" || p.role === "pending_tutor") &&
+      (p.status || "active") === "active"
+  ).length;
+
+  const filteredCourses = queryText
+    ? allCourses.filter((c: any) =>
+        `${c.title || ""} ${c.description || ""} ${c.category || ""}`
+          .toLowerCase()
+          .includes(queryText)
+      )
+    : allCourses;
+
+  const filteredApplications = queryText
+    ? allApplications.filter((a: any) =>
+        `${a.experience || ""} ${a.user_id || ""} ${a.status || ""}`
+          .toLowerCase()
+          .includes(queryText)
+      )
+    : allApplications;
 
   return (
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="admin" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10">
-        {/* Search Bar */}
-        <div className="mb-8">
-          <input
-            type="text"
-            placeholder="Search courses or users..."
-            className="w-full max-w-xl px-6 py-4 border border-gray-300 rounded-full text-black placeholder:text-gray-600 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
-          />
-        </div>
-
-        {/* Welcome & Stats */}
-        <div className="mb-12">
-          <h1 className="text-4xl font-bold text-[#512d7c] mb-4">
-            Admin Dashboard – Welcome, {profile?.full_name || "Admin"}!
-          </h1>
-          <div className="grid md:grid-cols-4 gap-6">
-            <div className="bg-white p-6 rounded-2xl shadow">
-              <p className="text-gray-600">Total Courses</p>
-              <p className="text-3xl font-bold text-[#512d7c]">
-                {courses?.length || 0}
-              </p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl shadow">
-              <p className="text-gray-600">Active Students</p>
-              <p className="text-3xl font-bold text-[#512d7c]">124</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl shadow">
-              <p className="text-gray-600">Approved Tutors</p>
-              <p className="text-3xl font-bold text-[#512d7c]">18</p>
-            </div>
-            <div className="bg-white p-6 rounded-2xl shadow">
-              <p className="text-gray-600">Pending Applications</p>
-              <p className="text-3xl font-bold text-[#512d7c]">
-                {applications?.length || 0}
-              </p>
-            </div>
+      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-8">
+        {/* Top Bar: Welcome + Search */}
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-xs">
+          <div>
+            <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">
+              DGG Academy Command Center
+            </p>
+            <h1 className="text-2xl sm:text-4xl font-black text-[#512d7c] tracking-tight">
+              Welcome back, {profile?.full_name || "Admin"}
+            </h1>
+            <p className="text-xs sm:text-sm text-gray-600 mt-1.5 max-w-xl">
+              Oversee courses, tutor applications, active learners, 1-to-1
+              assignments, payments, and forum topics from one central hub.
+            </p>
           </div>
-        </div>
 
-        {/* Course Management */}
-        <h2 className="text-3xl font-bold text-[#512d7c] mb-8">
-          Manage Courses
-        </h2>
-        <div className="bg-white rounded-2xl shadow overflow-hidden">
-          <div className="p-6 border-b flex justify-between">
-            <AdminDashboardActionsClient
-              courses={courses || []}
-              applications={applications || []}
+          <form method="GET" className="w-full lg:w-80 flex items-center gap-2">
+            <input
+              type="text"
+              name="q"
+              defaultValue={resolvedParams?.q || ""}
+              placeholder="Filter courses or applications..."
+              className="w-full px-4 py-2.5 border border-slate-200 rounded-xl text-xs sm:text-sm text-black bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
             />
+            <button
+              type="submit"
+              className="px-4 py-2.5 rounded-xl bg-[#512d7c] hover:bg-[#3f2361] text-white text-xs font-bold shrink-0 cursor-pointer"
+            >
+              Filter
+            </button>
+          </form>
+        </div>
+
+        {/* Live KPI Summary Grid */}
+        <div className="grid grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-6">
+          <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
+              Total Courses
+            </p>
+            <p className="text-2xl sm:text-3xl font-black text-[#512d7c] mt-2">
+              {allCourses.length}
+            </p>
+            <p className="text-[11px] text-gray-400 mt-1">
+              Catalog &amp; learning tracks
+            </p>
+          </div>
+
+          <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
+              Active Students
+            </p>
+            <p className="text-2xl sm:text-3xl font-black text-emerald-700 mt-2">
+              {activeStudentsCount}
+            </p>
+            <p className="text-[11px] text-gray-400 mt-1">
+              Approved &amp; active learners
+            </p>
+          </div>
+
+          <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
+              Active Tutors
+            </p>
+            <p className="text-2xl sm:text-3xl font-black text-[#512d7c] mt-2">
+              {approvedTutorsCount}
+            </p>
+            <p className="text-[11px] text-gray-400 mt-1">
+              Assigned &amp; faculty tutors
+            </p>
+          </div>
+
+          <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
+              Tutor Applications
+            </p>
+            <p className="text-2xl sm:text-3xl font-black text-amber-700 mt-2">
+              {allApplications.length}
+            </p>
+            <p className="text-[11px] text-gray-400 mt-1">
+              Review &amp; approve faculty
+            </p>
           </div>
         </div>
+
+        {/* Quick Workspace Shortcuts */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <a
+            href="/dashboard/admin/students"
+            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
+          >
+            <p className="font-bold text-[#512d7c] text-sm">Manage Students</p>
+            <p className="text-gray-500 mt-0.5">
+              Switch active, under review, or disabled status
+            </p>
+          </a>
+          <a
+            href="/dashboard/admin/assignments"
+            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
+          >
+            <p className="font-bold text-[#512d7c] text-sm">
+              Assign Tutors &amp; 1-to-1
+            </p>
+            <p className="text-gray-500 mt-0.5">
+              Link or switch tutors for student groups
+            </p>
+          </a>
+          <a
+            href="/dashboard/admin/payments"
+            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
+          >
+            <p className="font-bold text-[#512d7c] text-sm">
+              Payments &amp; Enrollments
+            </p>
+            <p className="text-gray-500 mt-0.5">
+              Prep, Business, tiered courses &amp; free access
+            </p>
+          </a>
+          <a
+            href="/dashboard/admin/community"
+            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
+          >
+            <p className="font-bold text-[#512d7c] text-sm">
+              Community Forum Topics
+            </p>
+            <p className="text-gray-500 mt-0.5">
+              Create &amp; pin topics and moderate threads
+            </p>
+          </a>
+        </div>
+
+        {/* Course & Application Actions */}
+        <section className="space-y-4">
+          <div className="flex items-center justify-between">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#512d7c]">
+              Courses &amp; Tutor Applications
+            </h2>
+            {queryText && (
+              <span className="text-xs text-gray-500">
+                Showing {filteredCourses.length} course(s) for &ldquo;{resolvedParams?.q}&rdquo;
+              </span>
+            )}
+          </div>
+
+          <div className="bg-white rounded-2xl border border-slate-100 shadow-xs overflow-x-auto">
+            <div className="p-4 sm:p-6">
+              <AdminDashboardActionsClient
+                courses={filteredCourses}
+                applications={filteredApplications}
+              />
+            </div>
+          </div>
+        </section>
       </div>
     </div>
   );

@@ -209,7 +209,6 @@ export default function AdminCommunityPage() {
           </p>
         </div>
 
-        {/* Create Topic Form */}
         <form
           onSubmit={handleCreateTopic}
           className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6 space-y-4"
@@ -256,7 +255,9 @@ export default function AdminCommunityPage() {
                 onChange={(e) => setIsPinned(e.target.checked)}
                 className="rounded border-gray-300"
               />
-              <span>Pin this topic to the top of student &amp; tutor dropdowns</span>
+              <span>
+                Pin this topic to the top of student &amp; tutor dropdowns
+              </span>
             </label>
 
             <button
@@ -269,7 +270,6 @@ export default function AdminCommunityPage() {
           </div>
         </form>
 
-        {/* Topics List & Comment Moderation */}
         {loading ? (
           <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 text-sm text-gray-600">
             Loading topics and comments...
