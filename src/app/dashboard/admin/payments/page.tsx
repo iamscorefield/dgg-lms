@@ -17,6 +17,15 @@ import {
 
 type PaymentCategory = "all" | "prep" | "business" | "course" | "free";
 
+type ProfileLookup = {
+  id?: string | null;
+  full_name?: string | null;
+  email?: string | null;
+  role?: string | null;
+  status?: string | null;
+  created_at?: string | null;
+};
+
 type UnifiedRecord = {
   key: string;
   sourceTable: "enrollments" | "user_enrollments" | "profiles";
@@ -174,25 +183,17 @@ export default function AdminPaymentsPage() {
       );
     }
 
-    const profileMap: Record<
-      string,
-      {
-        full_name?: string | null;
-        email?: string | null;
-        role?: string | null;
-        status?: string | null;
-        created_at?: string | null;
-      }
-    > = {};
+    const profileMap: Record<string, ProfileLookup> = {};
     const activeStudentIds = new Set<string>();
 
     (profilesData || []).forEach((p: any) => {
       if (!p?.id) return;
-      profileMap[p.id] = p;
+      const pid = String(p.id);
+      profileMap[pid] = p;
       const isStudent =
-        p?.role === "student" || (!p?.role && p?.id !== session.user.id);
+        p?.role === "student" || (!p?.role && pid !== session.user.id);
       if (isStudent && p?.status === "active") {
-        activeStudentIds.add(String(p.id));
+        activeStudentIds.add(pid);
       }
     });
 
@@ -211,11 +212,13 @@ export default function AdminPaymentsPage() {
 
     (enrollmentsData || []).forEach((row: any) => {
       const studentId = row.student_id || row.user_id;
-      if (!studentId || !activeStudentIds.has(String(studentId))) return;
+      if (!studentId) return;
+      const sid = String(studentId);
+      if (!activeStudentIds.has(sid)) return;
 
-      activeStudentsWithEnrollment.add(String(studentId));
+      activeStudentsWithEnrollment.add(sid);
 
-      const prof = profileMap[studentId];
+      const prof = profileMap[sid];
       const crs =
         row.course_id !== undefined && row.course_id !== null
           ? courseMap[String(row.course_id)]
@@ -261,11 +264,13 @@ export default function AdminPaymentsPage() {
 
     (userEnrollmentsData || []).forEach((urow: any) => {
       const uid = urow.user_id || urow.student_id;
-      if (!uid || !activeStudentIds.has(String(uid))) return;
+      if (!uid) return;
+      const sid = String(uid);
+      if (!activeStudentIds.has(sid)) return;
 
-      activeStudentsWithEnrollment.add(String(uid));
+      activeStudentsWithEnrollment.add(sid);
 
-      const prof = profileMap[uid];
+      const prof = profileMap[sid];
       const crs =
         urow.course_id !== undefined && urow.course_id !== null
           ? courseMap[String(urow.course_id)]
@@ -303,10 +308,12 @@ export default function AdminPaymentsPage() {
       const p = profileMap[studentId];
       if (!p) return;
 
+      const resolvedId = p.id ? String(p.id) : studentId;
+
       combined.push({
-        key: `free-prof-${p.id}`,
+        key: `free-prof-${resolvedId}`,
         sourceTable: "profiles",
-        rawId: p.id,
+        rawId: resolvedId,
         createdAt: p.created_at || null,
         studentName: p.full_name || "Unnamed Student",
         studentEmail: p.email || "No email on profile",
