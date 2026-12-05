@@ -1,8 +1,11 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useEffectEvent, useRef } from "react";
 import { createBrowser } from "@/lib/supabase-client";
-import { MessageSquare, X, Send, AlertCircle, HelpCircle, ArrowLeft, User, GraduationCap } from "lucide-react";
+import type { Tables } from "@/lib/database.types";
+
+type ChatMessage = Tables<"chat_messages">;
+import { MessageSquare, X, Send, HelpCircle, ArrowLeft, User, GraduationCap } from "lucide-react";
 
 interface ChatPopupProps {
   currentUserId: string;
@@ -23,7 +26,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
   
   // Shared Active Chat States
   const [roomId, setRoomId] = useState<string | null>(null);
-  const [messages, setMessages] = useState<any[]>([]);
+  const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [newMessage, setNewMessage] = useState("");
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
@@ -33,6 +36,11 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
   // Tutor-Specific States
   const [studentRoster, setStudentRoster] = useState<RosterStudent[]>([]);
   const [activeStudent, setActiveStudent] = useState<RosterStudent | null>(null);
+
+  // Lets the loading effect call the latest resolveChatRoom without re-running.
+  const resolveChatRoomFromEffect = useEffectEvent((studentUID: string, tutorUID: string) =>
+    resolveChatRoom(studentUID, tutorUID)
+  );
 
   // 1. INITIAL LOADING: Fetch assignments based on User Role
   useEffect(() => {
@@ -52,11 +60,11 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
           if (assignment?.tutor_id) {
             setAssignedTutor({
               id: assignment.tutor_id,
-              name: (assignment.tutor as any)?.full_name || "Assigned Tutor",
+              name: assignment.tutor?.full_name || "Assigned Tutor",
             });
             
             // Instantly resolve the single chat room for the student
-            await resolveChatRoom(currentUserId, assignment.tutor_id);
+            await resolveChatRoomFromEffect(currentUserId, assignment.tutor_id);
           }
         } else {
           // Tutor View: Fetch ALL students assigned to this tutor dashboard layout ledger
@@ -73,7 +81,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
 
           if (assignments) {
             const formattedRoster = assignments
-              .map((item: any) => {
+              .map((item) => {
                 const enrollment = item.enrollments;
                 if (!enrollment || !enrollment.student_id) return null;
                 return {
@@ -107,7 +115,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
         "postgres_changes",
         { event: "INSERT", schema: "public", table: "chat_messages", filter: `room_id=eq.${roomId}` },
         (payload) => {
-          setMessages((prev) => [...prev, payload.new]);
+          setMessages((prev) => [...prev, payload.new as ChatMessage]);
         }
       )
       .subscribe();

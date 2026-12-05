@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import ChatPopup from "@/components/ChatPopup";
 import { createServer } from "@/lib/supabase-server";
@@ -11,14 +12,14 @@ export const dynamic = "force-dynamic";
 export default async function TutorDashboard() {
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
-  const tutorId = session.user.id;
+  const tutorId = user.id;
 
   const { data: profile } = await supabase
     .from("profiles")
@@ -72,7 +73,7 @@ export default async function TutorDashboard() {
 
   const formattedAssignments: AssignedStudentItem[] = (
     assignmentsData || []
-  ).map((row: any) => {
+  ).map((row) => {
     const enr = Array.isArray(row.enrollments)
       ? row.enrollments[0]
       : row.enrollments;
@@ -95,7 +96,7 @@ export default async function TutorDashboard() {
 
   const uniqueCourseIds = new Set(
     (assignmentsData || [])
-      .map((row: any) => {
+      .map((row) => {
         const enr = Array.isArray(row.enrollments)
           ? row.enrollments[0]
           : row.enrollments;
@@ -105,9 +106,9 @@ export default async function TutorDashboard() {
   );
 
   const mySessionIds = new Set(
-    (peerSessionsData || []).map((s: any) => s.id)
+    (peerSessionsData || []).map((s) => s.id)
   );
-  const peerNotesCount = (submissionsData || []).filter((sub: any) =>
+  const peerNotesCount = (submissionsData || []).filter((sub) =>
     mySessionIds.has(sub.session_id)
   ).length;
 
@@ -238,7 +239,7 @@ export default async function TutorDashboard() {
               Tag learners &amp; guide topic threads
             </p>
           </a>
-          <a
+          <Link
             href="/dashboard/tutor/resources"
             className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
           >
@@ -248,7 +249,7 @@ export default async function TutorDashboard() {
             <p className="text-gray-500 mt-0.5">
               Share materials with your learners
             </p>
-          </a>
+          </Link>
         </div>
 
         {/* Searchable Assigned Students + Quick Action Panels */}

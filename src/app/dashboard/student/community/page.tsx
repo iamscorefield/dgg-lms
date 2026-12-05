@@ -15,6 +15,7 @@ import {
   Send,
   X,
 } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type PeerMember = {
   id: string;
@@ -80,7 +81,7 @@ export default function StudentPeersCommunityPage() {
       .select("id")
       .eq("student_id", uid);
 
-    const myEnrollmentIds = (myEnrollments || []).map((e: any) => e.id);
+    const myEnrollmentIds = (myEnrollments || []).map((e) => e.id);
 
     if (myEnrollmentIds.length === 0) {
       setPeers([]);
@@ -94,7 +95,7 @@ export default function StudentPeersCommunityPage() {
       .in("enrollment_id", myEnrollmentIds);
 
     const tutorIds = Array.from(
-      new Set((myAssignments || []).map((a: any) => a.tutor_id).filter(Boolean))
+      new Set((myAssignments || []).map((a) => a.tutor_id).filter(Boolean))
     ) as string[];
 
     if (tutorIds.length === 0) {
@@ -105,35 +106,24 @@ export default function StudentPeersCommunityPage() {
 
     setPrimaryTutorId(tutorIds[0]);
 
-    // 2. Get ONLY enrollments assigned to those same tutor(s)
-    const { data: groupAssignments } = await supabase
-      .from("one_on_one_assignments")
-      .select("enrollment_id, tutor_id")
-      .in("tutor_id", tutorIds);
-
-    const groupEnrollmentIds = Array.from(
-      new Set(
-        (groupAssignments || []).map((a: any) => a.enrollment_id).filter(Boolean)
-      )
-    );
-
-    const { data: groupEnrollments } =
-      groupEnrollmentIds.length > 0
-        ? await supabase
-            .from("enrollments")
-            .select("id, student_id, course_id")
-            .in("id", groupEnrollmentIds)
-        : { data: [] as any[] };
+    // 2. Peers assigned to those same tutor(s).
+    // get_my_peer_group() returns only ids, so peers' payment data stays private.
+    const { data: peerGroup } = await supabase.rpc("get_my_peer_group");
+    const groupEnrollments = ((peerGroup || []) as {
+      student_id: string;
+      course_id: number;
+      tutor_id: string;
+    }[]).filter((row) => tutorIds.includes(row.tutor_id));
 
     const groupStudentIds = Array.from(
       new Set(
-        (groupEnrollments || []).map((e: any) => e.student_id).filter(Boolean)
+        (groupEnrollments || []).map((e) => e.student_id).filter(Boolean)
       )
     ) as string[];
 
     const courseIds = Array.from(
       new Set(
-        (groupEnrollments || []).map((e: any) => e.course_id).filter(Boolean)
+        (groupEnrollments || []).map((e) => e.course_id).filter(Boolean)
       )
     );
 
@@ -147,13 +137,13 @@ export default function StudentPeersCommunityPage() {
     ] = await Promise.all([
       profileIds.length > 0
         ? supabase
-            .from("profiles")
+            .from("profile_cards")
             .select("id, full_name, role, discipline, school_institution")
             .in("id", profileIds)
-        : Promise.resolve({ data: [] as any[] }),
+        : Promise.resolve({ data: [] as never[] }),
       courseIds.length > 0
         ? supabase.from("courses").select("id, title").in("id", courseIds)
-        : Promise.resolve({ data: [] as any[] }),
+        : Promise.resolve({ data: [] as never[] }),
       supabase
         .from("community_topics")
         .select("id, title, description, is_pinned")
@@ -167,12 +157,12 @@ export default function StudentPeersCommunityPage() {
     ]);
 
     const courseById: Record<number, string> = {};
-    (coursesData || []).forEach((c: any) => {
+    (coursesData || []).forEach((c) => {
       courseById[c.id] = c.title;
     });
 
     const courseByStudentId: Record<string, string> = {};
-    (groupEnrollments || []).forEach((e: any) => {
+    (groupEnrollments || []).forEach((e) => {
       if (e.student_id && e.course_id && courseById[e.course_id]) {
         courseByStudentId[e.student_id] = courseById[e.course_id];
       }
@@ -182,7 +172,8 @@ export default function StudentPeersCommunityPage() {
     const tNames: string[] = [];
     const peerList: PeerMember[] = [];
 
-    (profilesData || []).forEach((p: any) => {
+    (profilesData || []).forEach((p) => {
+      if (!p.id) return;
       const safeName = p.full_name || "DGG Member";
       lookupNames[p.id] = safeName;
 
@@ -264,9 +255,9 @@ export default function StudentPeersCommunityPage() {
       setCommentBody("");
       setTaggedPeer(null);
       await loadPeerCommunity();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not post comment.");
+      toast.error(errorMessage(err, "Could not post comment."));
     } finally {
       setPosting(false);
     }

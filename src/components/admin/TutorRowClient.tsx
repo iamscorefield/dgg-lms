@@ -5,6 +5,7 @@ import { createPortal } from "react-dom";
 import { createBrowser } from "@/lib/supabase-client";
 import { TutorStatusActions } from "./TutorStatusActions";
 import toast from "react-hot-toast";
+import { errorMessage } from "@/lib/errors";
 
 export type TutorStatusValue = "active" | "disabled" | "under_review";
 
@@ -90,9 +91,9 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
         `Tutor status switched to ${nextStatus.replace("_", " ")}.`
       );
       onUpdated?.();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not update tutor status.");
+      toast.error(errorMessage(err, "Could not update tutor status."));
     } finally {
       setSavingStatus(false);
     }
@@ -122,9 +123,9 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
         nextValue ? "Approved & shown on homepage." : "Removed from homepage."
       );
       onUpdated?.();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not update homepage status.");
+      toast.error(errorMessage(err, "Could not update homepage status."));
     } finally {
       setSavingFaculty(false);
     }
@@ -141,9 +142,9 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
       if (error) throw error;
       toast.success("Faculty badge ID saved.");
       onUpdated?.();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not save badge ID.");
+      toast.error(errorMessage(err, "Could not save badge ID."));
     } finally {
       setSavingFaculty(false);
     }

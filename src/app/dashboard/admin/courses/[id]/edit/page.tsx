@@ -5,9 +5,10 @@ import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
+import { errorMessage } from "@/lib/errors";
 
-type Outcome = { id: number; text: string; dbId?: number };
-type Module = { id: number; title: string; summary: string; dbId?: number };
+type Outcome = { id: number; text: string; dbId?: string };
+type Module = { id: number; title: string; summary: string; dbId?: string };
 
 function getMainModuleTierBadge(moduleIndexZeroBased: number): {
   label: string;
@@ -70,32 +71,17 @@ export default function AdminEditCoursePage() {
       setError(null);
 
       try {
-        let course: Record<string, any> | null = null;
-
-        const { data: fullRow, error: fullError } = await supabase
+        const { data: course, error: courseError } = await supabase
           .from("courses")
           .select(
             "id, title, short_description, full_description, category, level, course_type, price, basic_price, standard_price, advance_price, is_free, duration_weeks, status"
           )
-          .eq("id", courseId)
+          .eq("id", Number(courseId))
           .single();
 
-        if (fullError || !fullRow) {
-          const { data: baseRow, error: baseError } = await supabase
-            .from("courses")
-            .select(
-              "id, title, short_description, full_description, category, level, course_type, price, is_free, duration_weeks, status"
-            )
-            .eq("id", courseId)
-            .single();
-
-          if (baseError || !baseRow) {
-            console.error(baseError || fullError);
-            throw new Error("Course not found");
-          }
-          course = baseRow;
-        } else {
-          course = fullRow;
+        if (courseError || !course) {
+          console.error(courseError);
+          throw new Error("Course not found");
         }
 
         const loadedIsFree = !!course.is_free;
@@ -128,7 +114,7 @@ export default function AdminEditCoursePage() {
         const { data: outcomesData, error: outcomesError } = await supabase
           .from("course_outcomes")
           .select("id, text, sort_order")
-          .eq("course_id", courseId)
+          .eq("course_id", Number(courseId))
           .order("sort_order", { ascending: true });
 
         if (outcomesError) {
@@ -150,7 +136,7 @@ export default function AdminEditCoursePage() {
         const { data: modulesData, error: modulesError } = await supabase
           .from("course_modules")
           .select("id, title, summary, sort_order")
-          .eq("course_id", courseId)
+          .eq("course_id", Number(courseId))
           .order("sort_order", { ascending: true });
 
         if (modulesError) {
@@ -169,8 +155,8 @@ export default function AdminEditCoursePage() {
         } else {
           setModules([{ id: 1, title: "", summary: "" }]);
         }
-      } catch (err: any) {
-        setError(err.message || "Failed to load course");
+      } catch (err) {
+        setError(errorMessage(err, "Failed to load course"));
       } finally {
         setLoading(false);
       }
@@ -218,7 +204,7 @@ export default function AdminEditCoursePage() {
       const { error: updateError } = await supabase
         .from("courses")
         .update(updatePayload)
-        .eq("id", courseId);
+        .eq("id", Number(courseId));
 
       if (updateError) {
         console.error(updateError);
@@ -227,7 +213,7 @@ export default function AdminEditCoursePage() {
 
       const cleanedOutcomes = outcomes
         .map((o, index) => ({
-          course_id: courseId,
+          course_id: Number(courseId),
           text: o.text.trim(),
           sort_order: index + 1,
         }))
@@ -236,7 +222,7 @@ export default function AdminEditCoursePage() {
       const { error: deleteOutcomesError } = await supabase
         .from("course_outcomes")
         .delete()
-        .eq("course_id", courseId);
+        .eq("course_id", Number(courseId));
 
       if (deleteOutcomesError) {
         console.error(deleteOutcomesError);
@@ -256,7 +242,7 @@ export default function AdminEditCoursePage() {
 
       const cleanedModules = modules
         .map((m, index) => ({
-          course_id: courseId,
+          course_id: Number(courseId),
           title: m.title.trim(),
           summary: m.summary.trim() || null,
           sort_order: index + 1,
@@ -266,7 +252,7 @@ export default function AdminEditCoursePage() {
       const { error: deleteModulesError } = await supabase
         .from("course_modules")
         .delete()
-        .eq("course_id", courseId);
+        .eq("course_id", Number(courseId));
 
       if (deleteModulesError) {
         console.error(deleteModulesError);
@@ -285,8 +271,8 @@ export default function AdminEditCoursePage() {
       }
 
       router.push("/dashboard/admin/courses");
-    } catch (err: any) {
-      setError(err.message || "Something went wrong while saving");
+    } catch (err) {
+      setError(errorMessage(err, "Something went wrong while saving"));
     } finally {
       setSaving(false);
     }

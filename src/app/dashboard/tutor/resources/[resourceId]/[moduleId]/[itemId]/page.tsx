@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
@@ -22,14 +23,14 @@ type ItemRow = {
 export default async function TutorResourceItemPage(
   props: { params: Promise<{ resourceId: string; moduleId: string; itemId: string }> }
 ) {
-  const { resourceId, moduleId, itemId } = await props.params;
+  const { resourceId, itemId } = await props.params;
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -65,10 +66,10 @@ export default async function TutorResourceItemPage(
   }
 
   // Type narrow and access nested resource/tutor_id
-  const moduleData = itemData.module as any | null;
-  const resourceData = moduleData?.resource as any | null;
+  const moduleData = itemData.module;
+  const resourceData = moduleData?.resource;
 
-  if (!resourceData || resourceData.id !== resourceId || resourceData.tutor_id !== session.user.id) {
+  if (!resourceData || resourceData.id !== resourceId || resourceData.tutor_id !== user.id) {
     // Item does not belong to this tutor/resource
     redirect("/dashboard/tutor/resources");
   }
@@ -103,12 +104,12 @@ export default async function TutorResourceItemPage(
           {/* Breadcrumb */}
           <div className="flex items-center justify-between text-[11px] text-gray-500">
             <div className="flex flex-wrap items-center gap-1">
-              <a
+              <Link
                 href="/dashboard/tutor/resources"
                 className="text-[#512d7c] hover:underline"
               >
                 Resources
-              </a>
+              </Link>
               <span>/</span>
               <a
                 href={`/dashboard/tutor/resources/${item.resource?.id}`}

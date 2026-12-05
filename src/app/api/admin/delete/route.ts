@@ -1,36 +1,16 @@
 // src/app/api/admin/delete/route.ts
-import { NextRequest, NextResponse } from "next/server";
-// import { createClient } from "@/lib/supabase-server";
+// Placeholder endpoint for the generic "requests" admin panel. There is no
+// requests table yet, so this reports "not implemented" honestly instead of
+// returning a fake success.
+import { NextResponse } from "next/server";
+import { requireAdmin } from "@/lib/auth-guards";
 
-export async function POST(request: NextRequest) {
-  try {
-    const body = await request.json();
-    const { requestId } = body;
+export async function POST() {
+  const guard = await requireAdmin();
+  if (!guard.ok) return guard.response;
 
-    if (!requestId) {
-      return NextResponse.json(
-        { error: "requestId is required" },
-        { status: 400 }
-      );
-    }
-
-    // TODO: your real Supabase code
-    // const supabase = createClient();
-    // const { error } = await supabase
-    //   .from("requests")
-    //   .delete()
-    //   .eq("id", requestId);
-    //
-    // if (error) {
-    //   return NextResponse.json({ error: error.message }, { status: 500 });
-    // }
-
-    return NextResponse.json({ success: true });
-  } catch (err) {
-    console.error(err);
-    return NextResponse.json(
-      { error: "Unexpected error" },
-      { status: 500 }
-    );
-  }
+  return NextResponse.json(
+    { error: "This action is not available yet." },
+    { status: 501 }
+  );
 }

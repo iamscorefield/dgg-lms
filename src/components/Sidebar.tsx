@@ -1,4 +1,6 @@
+/* eslint-disable @next/next/no-img-element -- plain <img> on purpose: tiny .ico badge; next/image cannot optimize .ico. */
 "use client";
+import Link from "next/link";
 
 import { useState } from "react";
 import { createBrowser } from "@/lib/supabase-client";
@@ -75,12 +77,12 @@ export default function Sidebar({ role }: { role: Role }) {
                   >
                     Welcome Prep Intro
                   </a>
-                  <a
+                  <Link
                     href="/dashboard/precourse"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     Start Prep Journey
-                  </a>
+                  </Link>
 
                   {/* 📈 NEW BUSINESS TIER NAV LINKS */}
                   <a
@@ -102,12 +104,12 @@ export default function Sidebar({ role }: { role: Role }) {
                   >
                     My Enrolled Courses
                   </a>
-                  <a
+                  <Link
                     href="/dashboard/courses"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     Browse Advance Courses
-                  </a>
+                  </Link>
                   <a
                     href="/dashboard/student/in-progress"
                     className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
@@ -140,12 +142,12 @@ export default function Sidebar({ role }: { role: Role }) {
                     </span>
                   </a>
 
-                  <a
+                  <Link
                     href="/dashboard/student/resources"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     Tutor Resources
-                  </a>
+                  </Link>
                   <a
                     href="/dashboard/student/peer-sessions"
                     className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
@@ -223,18 +225,27 @@ export default function Sidebar({ role }: { role: Role }) {
                       NEW
                     </span>
                   </a>
+                  <Link
+                    href="/dashboard/tutor/group-study"
+                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
+                  >
+                    <span>Group Study Approvals</span>
+                    <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">
+                      NEW
+                    </span>
+                  </Link>
                   <a
                     href="/dashboard/tutor/community"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     Peer Group Forum
                   </a>
-                  <a
+                  <Link
                     href="/dashboard/tutor/resources"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     Teaching Resources
-                  </a>
+                  </Link>
                   <a
                     href="/dashboard/tutor/profile"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
@@ -298,12 +309,12 @@ export default function Sidebar({ role }: { role: Role }) {
               )}
 
               {/* Common link */}
-              <a
+              <Link
                 href="/"
                 className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
               >
                 Back to Home
-              </a>
+              </Link>
             </nav>
           </div>
         </div>

@@ -6,14 +6,14 @@ import { redirect } from "next/navigation";
 export default async function StudentResourcesPage() {
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
-  const studentId = session.user.id;
+  const studentId = user.id;
 
   // 1) Get this student's enrollments
   const { data: enrollments, error: enrollmentsError } = await supabase
@@ -28,7 +28,7 @@ export default async function StudentResourcesPage() {
     );
   }
 
-  const enrollmentIds = (enrollments || []).map((e: any) => e.id);
+  const enrollmentIds = (enrollments || []).map((e) => e.id);
 
   if (enrollmentIds.length === 0) {
     return (
@@ -84,7 +84,7 @@ export default async function StudentResourcesPage() {
   }
 
   const tutorIds = Array.from(
-    new Set((assignments || []).map((a: any) => a.tutor_id).filter(Boolean))
+    new Set((assignments || []).map((a) => a.tutor_id).filter(Boolean))
   ) as string[];
 
   if (tutorIds.length === 0) {
@@ -124,7 +124,7 @@ export default async function StudentResourcesPage() {
 
   // Map tutor_id -> tutor full_name for displaying names instead of UUIDs
   const tutorNameById = new Map<string, string>();
-  (assignments || []).forEach((a: any) => {
+  (assignments || []).forEach((a) => {
     if (a.tutor_id && a.tutor?.full_name) {
       tutorNameById.set(a.tutor_id, a.tutor.full_name);
     }
@@ -208,7 +208,7 @@ export default async function StudentResourcesPage() {
               </p>
             </div>
             <div className="grid gap-5 md:grid-cols-2">
-              {resources!.map((r: any) => {
+              {resources!.map((r) => {
                 const tutorName = r.tutor_id
                   ? tutorNameById.get(r.tutor_id)
                   : null;

@@ -5,23 +5,6 @@ import { useState } from "react";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
 
-declare global {
-  interface Window {
-    PaystackPop?: {
-      setup(options: {
-        key: string;
-        email: string;
-        amount: number;
-        currency?: string;
-        reference: string;
-        metadata?: any;
-        callback?: (response: { reference: string }) => void;
-        onClose?: () => void;
-      }): { openIframe: () => void };
-    };
-  }
-}
-
 export type MainTierKey = "basic" | "standard" | "advance";
 
 type EnrollButtonProps = {
@@ -33,10 +16,28 @@ type EnrollButtonProps = {
   label?: string;
 };
 
-function getUnlockedCountForMainTier(tier: MainTierKey): number {
-  if (tier === "basic") return 2;
-  if (tier === "standard") return 4;
-  return 7;
+async function postJson(url: string, body: unknown): Promise<{ ok: boolean; error?: string }> {
+  try {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    const data = (await res.json().catch(() => ({}))) as { error?: string };
+    return { ok: res.ok, error: data.error };
+  } catch {
+    return { ok: false, error: "Network error" };
+  }
+}
+
+/** Ask the server to confirm the payment with Paystack. Retries briefly in case Paystack is still settling. */
+async function confirmPayment(reference: string): Promise<boolean> {
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const result = await postJson("/api/paystack/verify", { reference });
+    if (result.ok) return true;
+    await new Promise((r) => setTimeout(r, 1500 * (attempt + 1)));
+  }
+  return false;
 }
 
 export function EnrollButton({
@@ -104,40 +105,23 @@ export function EnrollButton({
           return;
         }
 
-        await supabase.from("enrollments").insert({
-          student_id: session.user.id,
-          course_id: courseId,
-          payment_status: "paid",
-          metadata: { training_type: "dashboard_course" },
-        });
+        const freeResult = await postJson("/api/enroll", { courseId, mode: "free" });
+        if (!freeResult.ok) {
+          toast.error(freeResult.error || "Could not enroll. Please try again.");
+          setProcessing(false);
+          return;
+        }
         toast.success("Enrolled successfully!");
         window.location.href = `/dashboard/learning/${courseId}`;
         return;
       }
 
-      // 2) Ensure an enrollment record exists (or update existing enrollment for upgrade)
-      const { data: existingEnrollment } = await supabase
-        .from("enrollments")
-        .select("id, payment_status")
-        .eq("student_id", session.user.id)
-        .eq("course_id", courseId)
-        .maybeSingle();
-
-      if (!existingEnrollment) {
-        await supabase.from("enrollments").insert({
-          student_id: session.user.id,
-          course_id: courseId,
-          payment_status: "pending",
-          metadata: {
-            training_type: "dashboard_course",
-            main_tier: selectedTier || undefined,
-          },
-        });
-      } else if (existingEnrollment.payment_status !== "paid") {
-        await supabase
-          .from("enrollments")
-          .update({ payment_status: "pending" })
-          .eq("id", existingEnrollment.id);
+      // 2) Record a pending enrollment server-side (never downgrades a paid one)
+      const pendingResult = await postJson("/api/enroll", { courseId, mode: "pending" });
+      if (!pendingResult.ok) {
+        toast.error(pendingResult.error || "Could not start enrollment. Please try again.");
+        setProcessing(false);
+        return;
       }
 
       // 3) Launch Paystack inline popup
@@ -173,53 +157,27 @@ export function EnrollButton({
           is_upgrade: isUpgrade,
           training_type: "dashboard_course",
         },
-        callback: async (response) => {
-          try {
-            // Immediately sync enrollment tier & paid status so student doesn't wait on webhook delay
-            const unlockedCount =
-              isMainCourse && selectedTier
-                ? getUnlockedCountForMainTier(selectedTier)
-                : null;
+        // Paystack inline expects a plain (non-async) function here.
+        callback: (response) => {
+          const paidRef = response?.reference || reference;
+          toast.loading("Confirming your payment...", { id: "pay-confirm" });
 
-            const updateFields: Record<string, unknown> = {
-              payment_status: "paid",
-              payment_reference: response?.reference || reference,
-              enrolled_at: new Date().toISOString(),
-            };
-
-            if (isMainCourse && selectedTier) {
-              updateFields.access_tier = selectedTier;
-              updateFields.unlocked_modules = unlockedCount;
+          confirmPayment(paidRef).then((confirmed) => {
+            toast.dismiss("pay-confirm");
+            if (confirmed) {
+              toast.success(
+                isUpgrade
+                  ? `Upgraded to ${selectedTier?.toUpperCase()} tier! Modules unlocked.`
+                  : "Payment successful! Redirecting to your course workspace..."
+              );
+            } else {
+              // The signed webhook will still apply it; tell the user honestly.
+              toast.success(
+                "Payment received. Access will unlock within a minute; refresh if needed."
+              );
             }
-
-            const { error: updateErr } = await supabase
-              .from("enrollments")
-              .update(updateFields)
-              .eq("student_id", session.user.id)
-              .eq("course_id", courseId);
-
-            if (updateErr && isMainCourse && selectedTier) {
-              // Fallback if access_tier / unlocked_modules columns are not added yet
-              await supabase
-                .from("enrollments")
-                .update({
-                  payment_status: "paid",
-                  payment_reference: response?.reference || reference,
-                  enrolled_at: new Date().toISOString(),
-                })
-                .eq("student_id", session.user.id)
-                .eq("course_id", courseId);
-            }
-          } catch (syncErr) {
-            console.error("Post-payment enrollment sync error:", syncErr);
-          }
-
-          toast.success(
-            isUpgrade
-              ? `Upgraded to ${selectedTier?.toUpperCase()} tier! Modules unlocked.`
-              : "Payment successful! Redirecting to your course workspace..."
-          );
-          window.location.href = `/dashboard/learning/${courseId}`;
+            window.location.href = `/dashboard/learning/${courseId}`;
+          });
         },
         onClose: () => {
           toast.error("Payment cancelled");

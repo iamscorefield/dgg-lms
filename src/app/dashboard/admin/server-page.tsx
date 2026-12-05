@@ -12,17 +12,17 @@ export default async function AdminDashboardServer({
 }) {
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
   const { data: profile } = await supabase
     .from("profiles")
     .select("full_name, role")
-    .eq("id", session.user.id)
+    .eq("id", user.id)
     .maybeSingle();
 
   if (profile?.role !== "admin") {
@@ -56,20 +56,20 @@ export default async function AdminDashboardServer({
   const allProfiles = profilesData || [];
 
   const activeStudentsCount = allProfiles.filter(
-    (p: any) =>
+    (p) =>
       p.role !== "admin" &&
       p.role !== "tutor" &&
       (p.status || "active") === "active"
   ).length;
 
   const approvedTutorsCount = allProfiles.filter(
-    (p: any) =>
+    (p) =>
       (p.role === "tutor" || p.role === "pending_tutor") &&
       (p.status || "active") === "active"
   ).length;
 
   const filteredCourses = queryText
-    ? allCourses.filter((c: any) =>
+    ? allCourses.filter((c) =>
         `${c.title || ""} ${c.description || ""} ${c.category || ""}`
           .toLowerCase()
           .includes(queryText)
@@ -77,7 +77,7 @@ export default async function AdminDashboardServer({
     : allCourses;
 
   const filteredApplications = queryText
-    ? allApplications.filter((a: any) =>
+    ? allApplications.filter((a) =>
         `${a.experience || ""} ${a.user_id || ""} ${a.status || ""}`
           .toLowerCase()
           .includes(queryText)

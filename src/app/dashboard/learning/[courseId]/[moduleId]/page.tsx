@@ -1,11 +1,13 @@
 "use client";
 
-import { useEffect, useState, useMemo } from "react";
+import { useEffect, useEffectEvent, useState, useMemo } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { createBrowser } from "@/lib/supabase-client";
+import type { Json } from "@/lib/database.types";
 import Sidebar from "@/components/Sidebar";
 import toast from "react-hot-toast";
-import { Timer, ArrowLeft, ArrowRight, CheckCircle2, BookOpen, HelpCircle, ShieldCheck, FileText, Award, Play, Video, MoveHorizontal, X, Layers, GraduationCap, Copy, Check, Lock } from "lucide-react";
+import { Timer, ArrowRight, BookOpen, HelpCircle, ShieldCheck, Award, MoveHorizontal, X, Layers, GraduationCap, Copy, Check, Lock } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type Lesson = {
   id: number;
@@ -27,7 +29,7 @@ type Assessment = {
 };
 
 type CourseInfo = {
-  id: string;
+  id: number;
   title: string | null;
   course_type?: string | null;
   is_free?: boolean | null;
@@ -36,7 +38,7 @@ type CourseInfo = {
 type ModuleInfo = {
   id: string;
   title: string | null;
-  course_id: string;
+  course_id: number;
 };
 
 type Progress = {
@@ -48,7 +50,7 @@ type Progress = {
 };
 
 type BankQuestion = {
-  id: string;
+  id: number;
   question_index: number;
   question_type: "objective" | "theory";
   question_text: string;
@@ -57,10 +59,10 @@ type BankQuestion = {
 };
 
 type LessonSlide = {
-  id: string;
+  id: number;
   slide_index: number;
   slide_title: string;
-  slide_content: any; 
+  slide_content: Json;
   practical_exercise: string | null;
   youtube_video_code?: string;
   is_video_slide?: boolean;
@@ -100,12 +102,12 @@ export default function LearningModulePage() {
   const [moduleInfo, setModuleInfo] = useState<ModuleInfo | null>(null);
   const [lessons, setLessons] = useState<Lesson[]>([]);
   const [assessments, setAssessments] = useState<Assessment[]>([]);
-  const [progress, setProgress] = useState<any>(null);
-  const [loading, setLoading] = useState(true);
+  const [progress, setProgress] = useState<Progress | null>(null);
+  const [, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [, setError] = useState<string | null>(null);
   const [userId, setUserId] = useState<string | null>(null);
-  const [userEmail, setUserEmail] = useState<string>("");
+  const [, setUserEmail] = useState<string>("");
 
   const [isModuleLockedByTier, setIsModuleLockedByTier] = useState(false);
   const [studentMainTier, setStudentMainTier] = useState<MainTier>("basic");
@@ -126,7 +128,8 @@ export default function LearningModulePage() {
   const [quizActive, setQuizActive] = useState(false);
   const [quizQuestions, setQuizQuestions] = useState<BankQuestion[]>([]);
   const [activeSlideIndex, setActiveSlideIndex] = useState(0);
-  const [studentAnswers, setStudentAnswers] = useState<Record<string, any>>({});
+  // question id -> chosen option index (objective) or typed answer (theory)
+  const [studentAnswers, setStudentAnswers] = useState<Record<number, number | string>>({});
   const [timeLeft, setTimeLeft] = useState(1200); 
   const [submittingQuiz, setSubmittingQuiz] = useState(false);
 
@@ -153,8 +156,8 @@ export default function LearningModulePage() {
         .single();
       if (updError || !data) throw new Error("Could not update progress.");
       setProgress(data);
-    } catch (err: any) {
-      toast.error(err.message || "Error updating progress metrics.");
+    } catch (err) {
+      toast.error(errorMessage(err, "Error updating progress metrics."));
     } finally {
       setSaving(false);
     }
@@ -179,10 +182,10 @@ export default function LearningModulePage() {
           const { data: courseData } = await supabase
             .from("courses")
             .select("id, title, course_type, is_free")
-            .eq("id", courseId)
+            .eq("id", Number(courseId))
             .maybeSingle();
           if (courseData) {
-            loadedCourse = courseData as CourseInfo;
+            loadedCourse = courseData;
             setCourseInfo(loadedCourse);
           }
         }
@@ -195,7 +198,7 @@ export default function LearningModulePage() {
         if (moduleError || !moduleData) {
           throw new Error("Module not found matching parameters.");
         }
-        setModuleInfo(moduleData as unknown as ModuleInfo);
+        setModuleInfo(moduleData);
 
         // Determine module 1-based position in course_modules
         let positionOneBased = 1;
@@ -203,12 +206,12 @@ export default function LearningModulePage() {
           const { data: siblingModules } = await supabase
             .from("course_modules")
             .select("id, sort_order")
-            .or(`course_id.eq.${courseId},course_id.eq.${String(courseId)}`)
+            .eq("course_id", Number(courseId))
             .order("sort_order", { ascending: true });
 
           if (siblingModules && siblingModules.length > 0) {
             const foundIdx = siblingModules.findIndex(
-              (m: any) => String(m.id) === stringModuleId
+              (m) => String(m.id) === stringModuleId
             );
             if (foundIdx >= 0) {
               positionOneBased = foundIdx + 1;
@@ -232,18 +235,13 @@ export default function LearningModulePage() {
           !cType.includes("business");
 
         if (isMainTiered && courseId) {
-          let enrollRow: Record<string, any> | null = null;
-          const tieredRes = await supabase
+          const { data: enrollRow } = await supabase
             .from("enrollments")
             .select("access_tier, unlocked_modules")
             .eq("student_id", user.id)
-            .eq("course_id", courseId)
+            .eq("course_id", Number(courseId))
             .eq("payment_status", "paid")
             .maybeSingle();
-
-          if (!tieredRes.error) {
-            enrollRow = tieredRes.data;
-          }
 
           const { tier, unlockedCount } = resolveMainUnlockedCount(
             enrollRow?.access_tier,
@@ -269,7 +267,7 @@ export default function LearningModulePage() {
           .eq("module_id", modNumStr)
           .order("lesson_number", { ascending: true });
 
-        const uniqueLessonNums = Array.from(new Set((slidesData || []).map((s: any) => s.lesson_number)));
+        const uniqueLessonNums = Array.from(new Set((slidesData || []).map((s) => s.lesson_number)));
         const builtLessons: Lesson[] = uniqueLessonNums.map((lNum, idx) => ({
           id: Number(lNum),
           title: `Lesson ${lNum} Core Training`,
@@ -288,7 +286,7 @@ export default function LearningModulePage() {
           .eq("module_id", modNumStr)
           .order("lesson_number", { ascending: true });
 
-        const uniqueAssessmentNums = Array.from(new Set((assessmentsData || []).map((a: any) => a.lesson_number)));
+        const uniqueAssessmentNums = Array.from(new Set((assessmentsData || []).map((a) => a.lesson_number)));
         const builtAssessments: Assessment[] = uniqueAssessmentNums.map((aNum, idx) => ({
           id: Number(aNum),
           title: `Checkpoint ${aNum} Evaluation`,
@@ -329,9 +327,9 @@ export default function LearningModulePage() {
         } else {
           setProgress(progressData);
         }
-      } catch (err: any) {
+      } catch (err) {
         console.error(err);
-        setError(err.message || "Error loading module container elements.");
+        setError(errorMessage(err, "Error loading module container elements."));
       } finally {
         setLoading(false);
       }
@@ -339,9 +337,12 @@ export default function LearningModulePage() {
     loadData();
   }, [moduleId, stringModuleId, courseId, supabase]);
 
+  // Always calls the latest handler (current answers) without restarting the timer.
+  const onQuizTimeUp = useEffectEvent(() => handleAutoSubmitQuiz());
+
   useEffect(() => {
     if (!quizActive || timeLeft <= 0) {
-      if (timeLeft === 0 && quizActive) handleAutoSubmitQuiz();
+      if (timeLeft === 0 && quizActive) onQuizTimeUp();
       return;
     }
     const timer = setTimeout(() => setTimeLeft(timeLeft - 1), 1000);
@@ -386,11 +387,11 @@ export default function LearningModulePage() {
     }
   }
 
-  const handleSelectObjectiveOption = (questionId: string, optionIndex: number) => {
+  const handleSelectObjectiveOption = (questionId: number, optionIndex: number) => {
     setStudentAnswers(prev => ({ ...prev, [questionId]: optionIndex }));
   };
 
-  const handleTypeTheoryResponse = (questionId: string, text: string) => {
+  const handleTypeTheoryResponse = (questionId: number, text: string) => {
     setStudentAnswers(prev => ({ ...prev, [questionId]: text }));
   };
 
@@ -404,7 +405,7 @@ export default function LearningModulePage() {
       const lessonTargetNumber = (progress?.current_lesson_index ?? 0) + 1;
       const modNumStr = derivedModuleNumberString;
       
-      let response = await supabase
+      const response = await supabase
         .from("lesson_slides")
         .select("*")
         .eq("course_id", String(courseId))
@@ -417,10 +418,13 @@ export default function LearningModulePage() {
         setLessonSlides([]);
         setLessonActive(false);
       } else {
-        const formattedSlides = response.data.map((slide: any) => {
+        const formattedSlides = response.data.map((slide) => {
+          // TODO(content phase): lesson_slides has no youtube_video_code column,
+          // so slide 7 of every lesson falls back to one placeholder video.
           return {
             ...slide,
-            is_video_slide: slide.slide_index === 7 || !!slide.youtube_video_code
+            youtube_video_code: undefined,
+            is_video_slide: slide.slide_index === 7,
           };
         });
         setLessonSlides(formattedSlides);
@@ -432,7 +436,7 @@ export default function LearningModulePage() {
       if (currentLesson && response.data && response.data.length > 0) {
         await syncEnrollmentLedger(false, String(currentLesson.id));
       }
-    } catch (err) {
+    } catch {
       toast.error("Fault parsing lesson text streams.");
     } finally {
       setLoading(false);
@@ -450,7 +454,7 @@ export default function LearningModulePage() {
       const lessonTargetNumber = (progress?.current_assessment_index ?? 0) + 1;
       const modNumStr = derivedModuleNumberString;
       
-      let response = await supabase
+      const response = await supabase
         .from("assessment_banks")
         .select("*")
         .eq("course_id", String(courseId))
@@ -463,14 +467,21 @@ export default function LearningModulePage() {
         setQuizQuestions([]);
         setQuizActive(false);
       } else {
-        setQuizQuestions(response.data as BankQuestion[]);
+        // options_array is JSON in the DB; question_type is free text. Narrow both here.
+        setQuizQuestions(
+          response.data.map((q) => ({
+            ...q,
+            question_type: q.question_type === "theory" ? "theory" : "objective",
+            options_array: Array.isArray(q.options_array) ? (q.options_array as string[]) : null,
+          }))
+        );
         setStudentAnswers({});
         setActiveSlideIndex(0);
         setTimeLeft(1200);
         setLessonActive(false);
         setQuizActive(true);
       }
-    } catch (err) {
+    } catch {
       toast.error("Could not trace local curriculum components.");
     } finally {
       setLoading(false);
@@ -501,18 +512,12 @@ export default function LearningModulePage() {
       const passCleared = objectiveScore >= 80;
 
       if (passCleared && progress && (progress.current_assessment_index + 1) >= assessments.length) {
-        await supabase.from("certifications").insert({
-          id: `DGG-2026-${Math.random().toString(36).substring(2, 6).toUpperCase()}`,
-          user_id: userId,
-          track_name: courseInfo?.title || moduleInfo?.title || "DGG Academy Track Graduate",
-          completion_date: new Date().toISOString().split('T')[0],
-          average_assessment_score: objectiveScore,
-          verification_status: "verified"
-        });
-        
+        // Certificates are issued by an admin (Certificate Generator), never by the
+        // browser. Finishing the last assessment just records completion; the
+        // student then sees "awaiting official certificate" on the Certificates page.
         const currentId = currentLesson ? String(currentLesson.id) : "final_node";
         await syncEnrollmentLedger(true, currentId);
-        toast.success("🎓 Complete Master Track Certification Cleared and Signed!");
+        toast.success("🎓 Module complete! Check your Certificates page for your progress.");
       }
 
       if (passCleared) {
@@ -523,7 +528,7 @@ export default function LearningModulePage() {
         toast.error(`Score: ${objectiveScore.toFixed(0)}%. You must score 80% or greater to unlock the next block. Please try again!`);
         setQuizActive(false);
       }
-    } catch (err) {
+    } catch {
       toast.error("Grade computation transaction fault encountered.");
     } finally {
       setSubmittingQuiz(false);
@@ -661,7 +666,7 @@ export default function LearningModulePage() {
 
                       if (!Array.isArray(blocks)) throw new Error();
 
-                      return blocks.map((block: any, bIdx: number) => {
+                      return blocks.map((block, bIdx) => {
                         switch (block.type) {
                           case 'heading':
                             return <h3 key={bIdx} className="text-base sm:text-lg font-black text-[#512d7c] mt-6 mb-2 uppercase tracking-wide">{block.text}</h3>;
@@ -756,7 +761,7 @@ export default function LearningModulePage() {
                             return null;
                         }
                       });
-                    } catch (e) {
+                    } catch {
                       return <p className="text-sm sm:text-base font-medium text-slate-700 leading-relaxed whitespace-pre-wrap">{String(activeLessonSlideNode.slide_content)}</p>;
                     }
                   })()}

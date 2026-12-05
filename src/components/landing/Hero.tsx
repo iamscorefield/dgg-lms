@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- plain <img> on purpose: crossfading slideshow keyed on src; sized by CSS. */
 "use client";
 
 import { useEffect, useState } from "react";

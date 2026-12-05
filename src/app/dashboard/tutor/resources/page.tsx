@@ -13,10 +13,10 @@ async function createTutorResource(formData: FormData) {
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -30,7 +30,7 @@ async function createTutorResource(formData: FormData) {
   }
 
   const { error } = await supabase.from("tutor_resources").insert({
-    tutor_id: session.user.id,
+    tutor_id: user.id,
     title,
     content,
     video_url: videoUrl || null,
@@ -47,14 +47,14 @@ async function createTutorResource(formData: FormData) {
 export default async function TutorResourcesPage() {
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
-  const tutorId = session.user.id;
+  const tutorId = user.id;
 
   const { data: resources, error } = await supabase
     .from("tutor_resources")
@@ -66,7 +66,7 @@ export default async function TutorResourcesPage() {
     console.error("Error loading tutor resources:", error);
   }
 
-  const items: TutorResourceItem[] = (resources || []).map((r: any) => ({
+  const items: TutorResourceItem[] = (resources || []).map((r) => ({
     id: r.id,
     title: r.title || "Untitled Resource",
     content: r.content || null,

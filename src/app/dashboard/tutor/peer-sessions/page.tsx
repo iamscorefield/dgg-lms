@@ -6,6 +6,7 @@ import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
 import { Users, Calendar, PlusCircle, MessageSquare } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type PeerSessionRow = {
   id: number;
@@ -76,7 +77,7 @@ export default function TutorPeerSessionsPage() {
           "id, session_id, student_id, prep_summary, peer_feedback, created_at"
         )
         .order("created_at", { ascending: false }),
-      supabase.from("profiles").select("id, full_name, role"),
+      supabase.from("profile_cards").select("id, full_name, role"),
     ]);
 
     if (sessErr) {
@@ -86,7 +87,7 @@ export default function TutorPeerSessionsPage() {
 
     const nextTutors: Record<string, string> = {};
     const nextStudents: Record<string, string> = {};
-    (profilesData || []).forEach((p: any) => {
+    (profilesData || []).forEach((p) => {
       if (!p?.id) return;
       const label = p.full_name || "Member";
       if (p.role === "tutor" || p.role === "pending_tutor") {
@@ -142,9 +143,9 @@ export default function TutorPeerSessionsPage() {
       setSessionDate("");
       setMeetingLink("");
       await loadPeerSessions();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Failed to create peer session.");
+      toast.error(errorMessage(err, "Failed to create peer session."));
     } finally {
       setCreating(false);
     }

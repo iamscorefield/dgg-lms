@@ -4,6 +4,8 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
+import type { TablesInsert } from "@/lib/database.types";
+import { errorMessage } from "@/lib/errors";
 
 type Outcome = { id: number; text: string };
 type Module = { id: number; title: string; summary: string };
@@ -91,7 +93,7 @@ export default function AdminNewCoursePage() {
 
       const finalPrice = isMainPaid ? parsedBasic : 0;
 
-      const coursePayload: Record<string, unknown> = {
+      const coursePayload: TablesInsert<"courses"> = {
         title,
         short_description: shortDescription,
         full_description: fullDescription,
@@ -165,8 +167,8 @@ export default function AdminNewCoursePage() {
       }
 
       router.push("/dashboard/admin/courses");
-    } catch (err: any) {
-      setError(err.message || "Something went wrong");
+    } catch (err) {
+      setError(errorMessage(err, "Something went wrong"));
     } finally {
       setSaving(false);
     }

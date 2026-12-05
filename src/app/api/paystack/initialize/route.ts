@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { createServer } from "@/lib/supabase-server";
+import { createAdminClient } from "@/lib/supabase-admin";
 
 const PAYSTACK_SECRET_KEY = process.env.PAYSTACK_SECRET_KEY!;
 const PAYSTACK_PUBLIC_KEY = process.env.NEXT_PUBLIC_PAYSTACK_PUBLIC_KEY!;
@@ -26,18 +27,18 @@ export async function POST(req: Request) {
 
     const supabase = await createServer();
     const {
-      data: { session },
-    } = await supabase.auth.getSession();
+      data: { user },
+  } = await supabase.auth.getUser();
 
-    if (!session) {
+    if (!user) {
       return NextResponse.json(
         { error: "Not authenticated" },
         { status: 401 }
       );
     }
 
-    const userId = session.user.id;
-    const userEmail = session.user.email;
+    const userId = user.id;
+    const userEmail = user.email;
 
     const { data: course, error: courseError } = await supabase
       .from("courses")
@@ -69,8 +70,10 @@ export async function POST(req: Request) {
 
     const amountKobo = amountNaira * 100;
 
-    // Ensure there is a pending enrollment
-    await supabase
+    // Ensure there is a pending enrollment. ignoreDuplicates: never reset an
+    // existing (possibly paid) enrollment back to pending. Server-side write,
+    // since browsers have no write access to enrollments under RLS.
+    await createAdminClient()
       .from("enrollments")
       .upsert(
         {
@@ -80,6 +83,7 @@ export async function POST(req: Request) {
         },
         {
           onConflict: "student_id,course_id",
+          ignoreDuplicates: true,
         }
       );
 
@@ -120,7 +124,7 @@ export async function POST(req: Request) {
       authorization_url: initJson.data.authorization_url,
       reference: initJson.data.reference,
     });
-  } catch (err: any) {
+  } catch (err) {
     console.error("Paystack init route error:", err);
     return NextResponse.json(
       { error: "Internal server error" },

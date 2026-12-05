@@ -6,6 +6,7 @@ import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
 import { MessageSquare, Send, Users, AtSign, X } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type TopicItem = {
   id: number;
@@ -70,7 +71,7 @@ export default function TutorCommunityPage() {
 
     const enrollmentIds = Array.from(
       new Set(
-        (myAssignments || []).map((a: any) => a.enrollment_id).filter(Boolean)
+        (myAssignments || []).map((a) => a.enrollment_id).filter(Boolean)
       )
     );
 
@@ -80,11 +81,11 @@ export default function TutorCommunityPage() {
             .from("enrollments")
             .select("student_id")
             .in("id", enrollmentIds)
-        : { data: [] as any[] };
+        : { data: [] as never[] };
 
     const studentIds = Array.from(
       new Set(
-        (enrollmentsData || []).map((e: any) => e.student_id).filter(Boolean)
+        (enrollmentsData || []).map((e) => e.student_id).filter(Boolean)
       )
     ) as string[];
 
@@ -94,10 +95,10 @@ export default function TutorCommunityPage() {
       await Promise.all([
         profileIds.length > 0
           ? supabase
-              .from("profiles")
+              .from("profile_cards")
               .select("id, full_name, role")
               .in("id", profileIds)
-          : Promise.resolve({ data: [] as any[] }),
+          : Promise.resolve({ data: [] as never[] }),
         supabase
           .from("community_topics")
           .select("id, title, description, is_pinned")
@@ -115,7 +116,7 @@ export default function TutorCommunityPage() {
     const lookup: Record<string, string> = {};
     const studentsList: AssignedStudent[] = [];
 
-    (profilesData || []).forEach((p: any) => {
+    (profilesData || []).forEach((p) => {
       if (!p?.id) return;
       const label = p.full_name || "Member";
       lookup[p.id] = label;
@@ -173,9 +174,9 @@ export default function TutorCommunityPage() {
       setReplyBody("");
       setTaggedStudent(null);
       await loadTutorCommunity();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not post reply.");
+      toast.error(errorMessage(err, "Could not post reply."));
     } finally {
       setPosting(false);
     }

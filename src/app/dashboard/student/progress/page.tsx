@@ -5,13 +5,14 @@ import { Clock, BookOpen, CheckCircle, Flame, Calendar, Activity } from "lucide-
 
 export default async function StudentProgressPage() {
   const supabase = await createServer();
-  const { data: { session } } = await supabase.auth.getSession();
+  const { data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
-  const userId = session.user.id;
+  const userId = user.id;
 
   // 1. Pull core student paid enrollments
   const { data: enrollments } = await supabase
@@ -21,10 +22,21 @@ export default async function StudentProgressPage() {
     .eq("payment_status", "paid");
 
   // 2. Fetch all real-time calculated lesson module progression paths
+  // Progress rows belong to a module; the module tells us the course.
   const { data: progressRows } = await supabase
     .from("user_module_progress")
-    .select("*")
+    .select("*, course_modules(course_id)")
     .eq("user_id", userId);
+
+  // How many modules each enrolled course really has (the denominator).
+  const enrolledCourseIds = (enrollments || []).map((e) => e.course_id);
+  const { data: courseModules } = enrolledCourseIds.length
+    ? await supabase.from("course_modules").select("course_id").in("course_id", enrolledCourseIds)
+    : { data: [] as { course_id: number }[] };
+  const moduleCountByCourse = new Map<number, number>();
+  (courseModules || []).forEach((m) => {
+    moduleCountByCourse.set(m.course_id, (moduleCountByCourse.get(m.course_id) || 0) + 1);
+  });
 
   // 3. Fetch analytics hour engines and operational interaction counters
   const { data: analyticsLog } = await supabase
@@ -41,31 +53,32 @@ export default async function StudentProgressPage() {
   // Structural aggregates metrics evaluation
   const totalCourses = enrollments?.length || 0;
   let completedCourses = 0;
-  let inProgressCourses = totalCourses;
 
   // Compile full course-wise data maps
-  const detailedCourseProgress = (enrollments || []).map((enrollment: any) => {
-    // Safely filter progress items related to this course matching schema identifiers
+  const detailedCourseProgress = (enrollments || []).map((enrollment) => {
+    // Progress rows for this course (via their module)
     const matchingProgress = (progressRows || []).filter(
-      (row) => row.course_id && String(row.course_id) === String(enrollment.course_id)
+      (row) => row.course_modules?.course_id === enrollment.course_id
     );
 
-    // Dynamic calculations based on 20 unique completion milestones (Lessons and Assessments across Modules)
+    // Each module has two milestones: lessons done, assessments done.
     let totalItemsCompleted = 0;
     matchingProgress.forEach((mod) => {
-      if (mod.lessons_completed) totalItemsCompleted += 1; 
+      if (mod.lessons_completed) totalItemsCompleted += 1;
       if (mod.assessments_completed) totalItemsCompleted += 1;
     });
 
-    // Compute exact completion ratio out of 20 elements base index benchmark
-    const calculatedPercentage = Math.min(Math.round((totalItemsCompleted / 20) * 100), 100);
+    const totalMilestones = (moduleCountByCourse.get(enrollment.course_id) || 0) * 2;
+    const calculatedPercentage = totalMilestones
+      ? Math.min(Math.round((totalItemsCompleted / totalMilestones) * 100), 100)
+      : 0;
     
     if (calculatedPercentage === 100) {
       completedCourses++;
     }
 
     // Aggregate click matrices for this specified path from engagement logs
-    const courseEngagement = (engagementCounters || []).filter((e) => e.course_id === enrollment.course_id);
+    const courseEngagement = (engagementCounters || []).filter((e) => String(e.course_id) === String(enrollment.course_id));
     const totalLessonOpenHits = courseEngagement.reduce((sum, curr) => sum + (curr.lesson_open_hits || 0), 0);
     const totalAssessmentOpenHits = courseEngagement.reduce((sum, curr) => sum + (curr.assessment_open_hits || 0), 0);
 
@@ -77,8 +90,6 @@ export default async function StudentProgressPage() {
     };
   });
 
-  // Calculate remaining in-progress counters safely
-  inProgressCourses = Math.max(totalCourses - completedCourses, 0);
 
   const totalHoursSpent = analyticsLog?.total_hours_spent ? Number(analyticsLog.total_hours_spent).toFixed(1) : "0.0";
   const lastLoginString = analyticsLog?.last_login_at 
@@ -151,7 +162,7 @@ export default async function StudentProgressPage() {
               </p>
             ) : (
               <div className="space-y-6">
-                {detailedCourseProgress.map((item: any) => (
+                {detailedCourseProgress.map((item) => (
                   <div key={item.id} className="p-4 bg-slate-50 border border-slate-200/60 rounded-xl space-y-3 transition hover:bg-slate-50/80">
                     <div className="flex items-start justify-between gap-4">
                       <div className="min-w-0">
@@ -205,7 +216,7 @@ export default async function StudentProgressPage() {
               <div className="p-3.5 bg-slate-50 border border-slate-200/60 rounded-xl space-y-1.5">
                 <span className="text-[10px] font-black uppercase text-slate-400 tracking-wider block">Current Profile Verification</span>
                 <div className="text-xs text-slate-600 font-medium leading-relaxed space-y-1 font-sans">
-                  <p className="flex items-center justify-between"><span className="text-slate-400">User Email:</span> <span className="font-bold text-slate-800 truncate max-w-[150px]">{session.user.email}</span></p>
+                  <p className="flex items-center justify-between"><span className="text-slate-400">User Email:</span> <span className="font-bold text-slate-800 truncate max-w-[150px]">{user.email}</span></p>
                   <p className="flex items-center justify-between"><span className="text-slate-400">Gate Account:</span> <span className="font-bold text-emerald-600 uppercase text-[10px] bg-emerald-50 border border-emerald-100 px-1.5 rounded">Active</span></p>
                 </div>
               </div>

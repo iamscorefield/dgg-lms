@@ -5,6 +5,7 @@ import { createPortal } from "react-dom";
 import { createBrowser } from "@/lib/supabase-client";
 import { StudentStatusActions } from "./StudentStatusActions";
 import toast from "react-hot-toast";
+import { errorMessage } from "@/lib/errors";
 
 export type StudentStatusValue = "active" | "disabled" | "under_review";
 
@@ -98,9 +99,9 @@ export function StudentRowClient({ student, onUpdated }: StudentRowClientProps) 
           : `Student status updated to ${nextStatus.replace("_", " ")}.`
       );
       onUpdated?.();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not update student status.");
+      toast.error(errorMessage(err, "Could not update student status."));
     } finally {
       setUpdatingStatus(false);
     }

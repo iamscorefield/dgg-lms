@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
@@ -26,10 +27,10 @@ export default async function StudentResourceDetailPage(
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -37,7 +38,7 @@ export default async function StudentResourceDetailPage(
   const { data: enrollments, error: enrollmentsError } = await supabase
     .from("enrollments")
     .select("id")
-    .eq("student_id", session.user.id);
+    .eq("student_id", user.id);
 
   if (enrollmentsError) {
     console.error(
@@ -46,7 +47,7 @@ export default async function StudentResourceDetailPage(
     );
   }
 
-  const enrollmentIds = (enrollments || []).map((e: any) => e.id);
+  const enrollmentIds = (enrollments || []).map((e) => e.id);
   if (enrollmentIds.length === 0) {
     redirect("/dashboard/student/resources");
   }
@@ -64,7 +65,7 @@ export default async function StudentResourceDetailPage(
   }
 
   const tutorIds = Array.from(
-    new Set((assignments || []).map((a: any) => a.tutor_id).filter(Boolean))
+    new Set((assignments || []).map((a) => a.tutor_id).filter(Boolean))
   ) as string[];
 
   if (tutorIds.length === 0) {
@@ -131,7 +132,7 @@ export default async function StudentResourceDetailPage(
     );
   }
 
-  const modules: ModuleRow[] = (modulesData || []).map((m: any) => ({
+  const modules: ModuleRow[] = (modulesData || []).map((m) => ({
     id: m.id,
     title: m.title,
     summary: m.summary,
@@ -139,10 +140,10 @@ export default async function StudentResourceDetailPage(
     items:
       (m.tutor_resource_items || [])
         .sort(
-          (a: any, b: any) =>
+          (a, b) =>
             (a.sort_order ?? 0) - (b.sort_order ?? 0)
         )
-        .map((it: any) => ({
+        .map((it) => ({
           id: it.id,
           item_type: it.item_type,
           title: it.title,
@@ -159,12 +160,12 @@ export default async function StudentResourceDetailPage(
           {/* Breadcrumb */}
           <div className="flex items-center justify-between text-[11px] text-gray-500">
             <div className="flex flex-wrap items-center gap-1">
-              <a
+              <Link
                 href="/dashboard/student/resources"
                 className="text-[#512d7c] hover:underline"
               >
                 Tutor resources
-              </a>
+              </Link>
               <span>/</span>
               <span>{resource.title || "Resource"}</span>
             </div>

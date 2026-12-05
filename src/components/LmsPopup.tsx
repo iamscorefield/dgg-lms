@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { usePathname } from 'next/navigation';
+import { useHasMounted } from "@/lib/use-has-mounted";
 
 interface NotificationItem {
   id: string;
@@ -68,7 +69,7 @@ interface LmsPopupProps {
 
 export default function LmsPopup({ isFreeUser = true }: LmsPopupProps) {
   const pathname = usePathname();
-  const [hasMounted, setHasMounted] = useState(false);
+  const hasMounted = useHasMounted();
   const [activeNotify, setActiveNotify] = useState<NotificationItem | null>(null);
   const [isVisible, setIsVisible] = useState(false);
   const poolIndexRef = useRef(0);
@@ -80,34 +81,31 @@ export default function LmsPopup({ isFreeUser = true }: LmsPopupProps) {
     pathname.startsWith('/classroom') ||
     pathname.startsWith('/admin');
 
-  useEffect(() => {
-    setHasMounted(true);
-  }, []);
-
-  const triggerNextPopup = () => {
-    if (!isFreeUser || isInsideDashboard) {
-      setIsVisible(false);
-      return;
-    }
-
-    setIsVisible(false);
-
-    setTimeout(() => {
-      const currentMessage = lmsNotificationPool[poolIndexRef.current];
-      poolIndexRef.current = (poolIndexRef.current + 1) % lmsNotificationPool.length;
-
-      setActiveNotify(currentMessage);
-      setIsVisible(true);
-
-      if (hideTimerRef.current) clearTimeout(hideTimerRef.current);
-      hideTimerRef.current = setTimeout(() => {
-        setIsVisible(false);
-      }, 7500); // Visible for 7.5 seconds
-    }, 300);
-  };
 
   useEffect(() => {
     if (!hasMounted || !isFreeUser || isInsideDashboard) return;
+
+    const triggerNextPopup = () => {
+      if (!isFreeUser || isInsideDashboard) {
+        setIsVisible(false);
+        return;
+      }
+
+      setIsVisible(false);
+
+      setTimeout(() => {
+        const currentMessage = lmsNotificationPool[poolIndexRef.current];
+        poolIndexRef.current = (poolIndexRef.current + 1) % lmsNotificationPool.length;
+
+        setActiveNotify(currentMessage);
+        setIsVisible(true);
+
+        if (hideTimerRef.current) clearTimeout(hideTimerRef.current);
+        hideTimerRef.current = setTimeout(() => {
+          setIsVisible(false);
+        }, 7500); // Visible for 7.5 seconds
+      }, 300);
+    };
 
     // Initial trigger after 4 seconds
     const initialDelay = setTimeout(() => {

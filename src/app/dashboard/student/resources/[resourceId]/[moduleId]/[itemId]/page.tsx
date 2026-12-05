@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
@@ -31,10 +32,10 @@ export default async function StudentResourceItemPage(
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -42,13 +43,13 @@ export default async function StudentResourceItemPage(
   const { data: enrollments, error: enrollmentsError } = await supabase
     .from("enrollments")
     .select("id")
-    .eq("student_id", session.user.id);
+    .eq("student_id", user.id);
 
   if (enrollmentsError) {
     console.error("Error loading enrollments for student item view:", enrollmentsError);
   }
 
-  const enrollmentIds = (enrollments || []).map((e: any) => e.id);
+  const enrollmentIds = (enrollments || []).map((e) => e.id);
   if (enrollmentIds.length === 0) {
     redirect("/dashboard/student/resources");
   }
@@ -64,7 +65,7 @@ export default async function StudentResourceItemPage(
   }
 
   const allowedTutorIds = Array.from(
-    new Set((assignments || []).map((a: any) => a.tutor_id).filter(Boolean))
+    new Set((assignments || []).map((a) => a.tutor_id).filter(Boolean))
   ) as string[];
 
   if (allowedTutorIds.length === 0) {
@@ -103,8 +104,8 @@ export default async function StudentResourceItemPage(
     redirect("/dashboard/student/resources");
   }
 
-  const moduleData = itemData.module as any | null;
-  const resourceData = moduleData?.resource as any | null;
+  const moduleData = itemData.module;
+  const resourceData = moduleData?.resource;
 
   // Check route match and tutor assignment
   if (
@@ -149,12 +150,12 @@ export default async function StudentResourceItemPage(
           {/* Breadcrumb */}
           <div className="flex items-center justify-between text-[11px] text-gray-500">
             <div className="flex flex-wrap items-center gap-1">
-              <a
+              <Link
                 href="/dashboard/student/resources"
                 className="text-[#512d7c] hover:underline"
               >
                 Tutor resources
-              </a>
+              </Link>
               <span>/</span>
               <a
                 href={`/dashboard/student/resources/${item.module?.resource?.id}`}

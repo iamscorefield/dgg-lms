@@ -6,6 +6,7 @@ import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
 import { CalendarPlus, CheckCircle, Edit3, X } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type AssignmentItem = {
   id: number;
@@ -107,10 +108,10 @@ export default function TutorOneToOnePage() {
               .from("profiles")
               .select("id, full_name")
               .in("id", studentIds)
-          : Promise.resolve({ data: [] as any[] }),
+          : Promise.resolve({ data: [] as never[] }),
         courseIds.length > 0
           ? supabase.from("courses").select("id, title").in("id", courseIds)
-          : Promise.resolve({ data: [] as any[] }),
+          : Promise.resolve({ data: [] as never[] }),
         supabase
           .from("one_on_one_sessions")
           .select("id, assignment_id, scheduled_at, meeting_link, agenda_notes, status")
@@ -119,16 +120,16 @@ export default function TutorOneToOnePage() {
       ]);
 
     const enrollmentMap = new Map(
-      (enrollmentsData || []).map((e: any) => [e.id, e])
+      (enrollmentsData || []).map((e) => [e.id, e])
     );
     const profileMap = new Map(
-      (profilesData || []).map((p: any) => [p.id, p])
+      (profilesData || []).map((p) => [p.id, p])
     );
     const courseMap = new Map(
-      (coursesData || []).map((c: any) => [c.id, c])
+      (coursesData || []).map((c) => [c.id, c])
     );
 
-    const hydrated: AssignmentItem[] = rawAssignments.map((a: any) => {
+    const hydrated: AssignmentItem[] = rawAssignments.map((a) => {
       const enr = enrollmentMap.get(a.enrollment_id);
       const prof = enr?.student_id ? profileMap.get(enr.student_id) : null;
       const crs = enr?.course_id ? courseMap.get(enr.course_id) : null;
@@ -176,9 +177,9 @@ export default function TutorOneToOnePage() {
       toast.success("Assignment notes updated.");
       setEditingAssignment(null);
       await loadOneToOne();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Failed to update notes.");
+      toast.error(errorMessage(err, "Failed to update notes."));
     } finally {
       setSavingNotes(false);
     }
@@ -220,9 +221,9 @@ export default function TutorOneToOnePage() {
       toast.success("1-on-1 session scheduled.");
       setBookingAssignment(null);
       await loadOneToOne();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Failed to schedule session.");
+      toast.error(errorMessage(err, "Failed to schedule session."));
     } finally {
       setBookingBusy(false);
     }
@@ -239,9 +240,9 @@ export default function TutorOneToOnePage() {
 
       toast.success("Session marked as completed.");
       await loadOneToOne();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not update session status.");
+      toast.error(errorMessage(err, "Could not update session status."));
     }
   }
 

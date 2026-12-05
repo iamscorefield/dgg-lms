@@ -7,17 +7,17 @@ export async function approveTutor(applicationId: string, userId: string) {
   const supabase = await createServer();
 
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect('/login');
   }
 
   const { data: profile } = await supabase
     .from('profiles')
     .select('role')
-    .eq('id', session.user.id)
+    .eq('id', user.id)
     .single();
 
   if (profile?.role !== 'admin') {
@@ -27,7 +27,7 @@ export async function approveTutor(applicationId: string, userId: string) {
   await supabase
     .from('tutor_applications')
     .update({ status: 'approved' })
-    .eq('id', applicationId);
+    .eq('id', Number(applicationId));
 
   await supabase
     .from('profiles')
@@ -41,17 +41,17 @@ export async function rejectTutor(applicationId: string) {
   const supabase = await createServer();
 
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect('/login');
   }
 
   const { data: profile } = await supabase
     .from('profiles')
     .select('role')
-    .eq('id', session.user.id)
+    .eq('id', user.id)
     .single();
 
   if (profile?.role !== 'admin') {
@@ -61,7 +61,7 @@ export async function rejectTutor(applicationId: string) {
   await supabase
     .from('tutor_applications')
     .update({ status: 'rejected' })
-    .eq('id', applicationId);
+    .eq('id', Number(applicationId));
 
   redirect('/dashboard/admin');
 }

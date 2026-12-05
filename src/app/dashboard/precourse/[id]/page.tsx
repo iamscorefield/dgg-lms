@@ -1,22 +1,10 @@
+import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { createServer } from "@/lib/supabase-server";
 import Sidebar from "@/components/Sidebar";
 
-type Course = {
-  id: number;
-  title: string | null;
-  short_description: string | null;
-  full_description: string | null;
-  category: string | null;
-  level: string | null;
-  course_type: string | null;
-  duration_weeks: number | null;
-  is_free: boolean | null;
-  status: string | null;
-};
-
 type Outcome = {
-  id: number;
+  id: string;
   text: string | null;
   sort_order: number | null;
 };
@@ -34,10 +22,10 @@ export default async function PreCourseDetailPage(
   const supabase = await createServer();
 
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -45,7 +33,7 @@ export default async function PreCourseDetailPage(
   const { data: profile } = await supabase
     .from("profiles")
     .select("membership_status")
-    .eq("id", session.user.id)
+    .eq("id", user.id)
     .maybeSingle();
 
   const isPremium = profile?.membership_status === "premium";
@@ -86,12 +74,12 @@ export default async function PreCourseDetailPage(
         <div className="max-w-4xl mx-auto space-y-6">
           {/* Breadcrumb / back link */}
           <div className="flex items-center justify-between text-xs text-gray-600 mb-2">
-            <a
+            <Link
               href="/dashboard/precourse"
               className="inline-flex items-center gap-1 text-xs text-[#512d7c] hover:underline"
             >
               ← Back to prep courses
-            </a>
+            </Link>
             <span className="hidden sm:inline-flex items-center rounded-full bg-green-100 px-2 py-0.5 text-[10px] font-semibold text-green-700">
               Prep course
             </span>
@@ -138,12 +126,12 @@ export default async function PreCourseDetailPage(
                 </a>
               )}
 
-              <a
+              <Link
                 href="/dashboard/precourse"
                 className="inline-flex items-center justify-center px-4 py-2 text-xs sm:text-sm rounded-full border border-gray-300 bg-white text-gray-800 font-semibold hover:bg-gray-50 transition"
               >
                 Back to all prep courses
-              </a>
+              </Link>
             </div>
           </section>
 

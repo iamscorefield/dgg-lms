@@ -7,6 +7,7 @@ import ChatPopup from "@/components/ChatPopup";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
 import { Users, Calendar, Send } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type PeerSessionRow = {
   id: number;
@@ -68,7 +69,7 @@ export default function StudentPeerSessionsPage() {
       .select("id")
       .eq("student_id", uid);
 
-    const myEnrollmentIds = (myEnrollments || []).map((e: any) => e.id);
+    const myEnrollmentIds = (myEnrollments || []).map((e) => e.id);
 
     if (myEnrollmentIds.length === 0) {
       setHasAssignedTutor(false);
@@ -83,7 +84,7 @@ export default function StudentPeerSessionsPage() {
       .in("enrollment_id", myEnrollmentIds);
 
     const assignedTutorIds = Array.from(
-      new Set((myAssignments || []).map((a: any) => a.tutor_id).filter(Boolean))
+      new Set((myAssignments || []).map((a) => a.tutor_id).filter(Boolean))
     ) as string[];
 
     if (assignedTutorIds.length === 0) {
@@ -95,29 +96,17 @@ export default function StudentPeerSessionsPage() {
 
     setHasAssignedTutor(true);
 
-    // 2. Find all peer students assigned to the same tutor(s)
-    const { data: groupAssignments } = await supabase
-      .from("one_on_one_assignments")
-      .select("enrollment_id")
-      .in("tutor_id", assignedTutorIds);
-
-    const groupEnrollmentIds = Array.from(
-      new Set(
-        (groupAssignments || []).map((a: any) => a.enrollment_id).filter(Boolean)
-      )
-    );
-
-    const { data: groupEnrollments } =
-      groupEnrollmentIds.length > 0
-        ? await supabase
-            .from("enrollments")
-            .select("student_id")
-            .in("id", groupEnrollmentIds)
-        : { data: [] as any[] };
+    // 2. Find all peer students assigned to the same tutor(s).
+    // get_my_peer_group() returns only ids, so peers' payment data stays private.
+    const { data: peerGroup } = await supabase.rpc("get_my_peer_group");
+    const groupEnrollments = ((peerGroup || []) as {
+      student_id: string;
+      tutor_id: string;
+    }[]).filter((row) => assignedTutorIds.includes(row.tutor_id));
 
     const groupStudentIds = Array.from(
       new Set(
-        (groupEnrollments || []).map((e: any) => e.student_id).filter(Boolean)
+        (groupEnrollments || []).map((e) => e.student_id).filter(Boolean)
       )
     ) as string[];
 
@@ -145,18 +134,18 @@ export default function StudentPeerSessionsPage() {
             )
             .in("student_id", groupStudentIds)
             .order("created_at", { ascending: false })
-        : Promise.resolve({ data: [] as any[] }),
+        : Promise.resolve({ data: [] as never[] }),
       profileIdsToFetch.length > 0
         ? supabase
-            .from("profiles")
+            .from("profile_cards")
             .select("id, full_name, role")
             .in("id", profileIdsToFetch)
-        : Promise.resolve({ data: [] as any[] }),
+        : Promise.resolve({ data: [] as never[] }),
     ]);
 
     const nextTutors: Record<string, string> = {};
     const nextStudents: Record<string, string> = {};
-    (profilesData || []).forEach((p: any) => {
+    (profilesData || []).forEach((p) => {
       if (!p?.id) return;
       const name = p.full_name || "Learner";
       if (p.role === "tutor" || p.role === "pending_tutor") {
@@ -207,9 +196,9 @@ export default function StudentPeerSessionsPage() {
       setDraftBySession((prev) => ({ ...prev, [sessionId]: "" }));
       setFeedbackBySession((prev) => ({ ...prev, [sessionId]: "" }));
       await loadData();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not post peer prep.");
+      toast.error(errorMessage(err, "Could not post peer prep."));
     } finally {
       setSubmittingId(null);
     }

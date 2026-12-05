@@ -2,15 +2,15 @@
 "use client";
 
 type Course = {
-  id: string;
+  id: number;
   title: string;
-  type: string;
-  price: number;
+  course_type: string | null;
+  price: number | null;
 };
 
 type Application = {
-  id: string;
-  status: string;
+  id: number;
+  status: string | null;
   experience: string | null;
   user_id: string;
 };
@@ -28,8 +28,8 @@ async function callApi(url: string, body: unknown) {
   });
 
   if (!res.ok) {
-    const data = await res.json().catch(() => ({}));
-    alert((data as any).error || "Operation failed");
+    const data = (await res.json().catch(() => ({}))) as { error?: string };
+    alert(data.error || "Operation failed");
     return;
   }
 
@@ -85,7 +85,7 @@ export default function AdminDashboardActionsClient({
                 >
                   <td className="px-4 py-3">{course.title}</td>
                   <td className="px-4 py-3">
-                    {course.type?.replace("_", " ")}
+                    {course.course_type?.replace("_", " ")}
                   </td>
                   <td className="px-4 py-3">
                     ₦{Number(course.price).toLocaleString()}

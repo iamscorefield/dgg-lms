@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
+import { errorMessage } from "@/lib/errors";
 
 export default function VerifyMfaPage() {
   const [code, setCode] = useState("");
@@ -37,8 +38,8 @@ export default function VerifyMfaPage() {
 
       toast.success("Security authorization clearance level 2 verified active!");
       router.replace("/dashboard");
-    } catch (err: any) {
-      toast.error(err.message || "Invalid validation keys code string.");
+    } catch (err) {
+      toast.error(errorMessage(err, "Invalid validation keys code string."));
     } finally {
       setLoading(false);
     }

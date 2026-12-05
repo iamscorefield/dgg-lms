@@ -1,10 +1,11 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { useHasMounted } from "@/lib/use-has-mounted";
 
 export default function BatchCountdown() {
   // Safe initial values to shield against Next.js SSR hydration mismatches
-  const [isMounted, setIsMounted] = useState(false);
+  const isMounted = useHasMounted();
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
     hours: 0,
@@ -13,7 +14,6 @@ export default function BatchCountdown() {
   });
 
   useEffect(() => {
-    setIsMounted(true);
     
     // 🔥 FIXED: Dynamically shifted target date to next active cohort cycle (July 1, 2026) since Feb 2026 has passed
     const target = new Date("2026-07-01T00:00:00");

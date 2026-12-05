@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- plain <img> on purpose: user-uploaded avatar URL and a data: URL QR code. */
 "use client";
 
 import { useEffect, useState } from "react";
@@ -6,6 +7,7 @@ import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
 import { Award, Shield, User, Phone, Mail, Calendar, Key, Copy, Check } from "lucide-react";
 import toast from "react-hot-toast";
+import { errorMessage } from "@/lib/errors";
 
 type StudentProfile = {
   full_name: string | null;
@@ -133,8 +135,8 @@ export default function StudentProfilePage() {
 
       setSuccess("Profile metrics synced successfully.");
       setIsEditing(false);
-    } catch (err: any) {
-      setError(err.message || "Failed to update profile record.");
+    } catch (err) {
+      setError(errorMessage(err, "Failed to update profile record."));
     } finally {
       setSaving(false);
     }
@@ -169,8 +171,8 @@ export default function StudentProfilePage() {
       setQrCodeUrl(data.totp.qr_code || null);
       setShow2FASetup(true);
       setSecuritySuccess("Scan the dynamic token QR graphic to bind verification records.");
-    } catch (err: any) {
-      setSecurityError(err.message || "MFA Initialization failed.");
+    } catch (err) {
+      setSecurityError(errorMessage(err, "MFA Initialization failed."));
     } finally {
       setSecurityLoading(false);
     }
@@ -199,15 +201,15 @@ export default function StudentProfilePage() {
       await supabase
         .from("profiles")
         .update({ is_2fa_enabled: true, two_fa_enabled_at: timestamp })
-        .eq("id", session?.user.id);
+        .eq("id", session?.user.id ?? "");
 
       setProfile((p) => ({ ...p, is_2fa_enabled: true, two_fa_enabled_at: timestamp }));
       setShow2FASetup(false);
       setVerifyCode("");
       setSecuritySuccess("Two-factor authentication verified and enabled securely.");
       toast.success("MFA Activation Confirmed!");
-    } catch (err: any) {
-      setSecurityError(err.message || "Invalid authentication code validation.");
+    } catch (err) {
+      setSecurityError(errorMessage(err, "Invalid authentication code validation."));
     } finally {
       setSecurityLoading(false);
     }
@@ -230,11 +232,11 @@ export default function StudentProfilePage() {
       await supabase
         .from("profiles")
         .update({ is_2fa_enabled: false, two_fa_enabled_at: null })
-        .eq("id", session?.user.id);
+        .eq("id", session?.user.id ?? "");
 
       setProfile((p) => ({ ...p, is_2fa_enabled: false, two_fa_enabled_at: null }));
       setSecuritySuccess("Two-factor structural barriers turned off cleanly.");
-    } catch (err: any) {
+    } catch {
       setSecurityError("Failed to deactivate protection matrices.");
     } finally {
       setSecurityLoading(false);

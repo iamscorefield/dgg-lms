@@ -28,7 +28,8 @@ export default async function TutorsSection() {
   const supabase = await createServer();
 
   const { data, error } = await supabase
-    .from("profiles")
+    // Public-safe view: only bio/display fields, never email/phone/payment flags.
+    .from("profile_cards")
     .select("*")
     .eq("role", "tutor")
     .eq("is_approved_faculty", true)
@@ -39,9 +40,10 @@ export default async function TutorsSection() {
     return null;
   }
 
-  const tutors: PublicTutorProfile[] = (data ?? []).map((row: any) => {
+  // The view exposes id as nullable; every real profile has one.
+  const tutors: PublicTutorProfile[] = (data ?? []).filter((row) => row.id).map((row) => {
     const rawSchool =
-      row.school_institution ?? row.institution_name ?? row.school ?? null;
+      row.school_institution ?? row.institution_name ?? null;
     const rawQualifications = Array.isArray(row.qualifications)
       ? row.qualifications.filter(Boolean)
       : typeof row.qualifications === "string"
@@ -52,7 +54,7 @@ export default async function TutorsSection() {
       : [];
 
     return {
-      id: row.id,
+      id: row.id as string,
       full_name: row.full_name ?? "DGG Faculty Member",
       avatar_url: row.avatar_url ?? null,
       bio: row.bio ?? "",

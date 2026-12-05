@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Play, Pause, Radio, Clock, RadioTower, Calendar, ArrowUpRight, Signal, Hourglass, Globe, Tv, Zap, Users, ShieldAlert, Sparkles } from "lucide-react";
+import { Play, Pause, Radio, RadioTower, ArrowUpRight, Signal, Hourglass, Globe, Zap, Users, Sparkles } from "lucide-react";
 
 interface RadioEpisode {
   id: string;
@@ -345,7 +345,7 @@ export default function RadioProgramPage() {
                 Inviting Campuses, Undergraduates &amp; Youth Communities
               </h3>
               <p className="text-xs sm:text-sm font-medium text-slate-500 leading-relaxed">
-                We are actively synchronizing with student institutions, tech clubs, and ambitious youth demographics across Nigeria. If you are looking to bring practical digital value pipelines, localized masterclasses, or professional growth sprint models right onto your campus corridor, let's collaborate to build an unshakeable ecosystem.
+                We are actively synchronizing with student institutions, tech clubs, and ambitious youth demographics across Nigeria. If you are looking to bring practical digital value pipelines, localized masterclasses, or professional growth sprint models right onto your campus corridor, let&apos;s collaborate to build an unshakeable ecosystem.
               </p>
             </div>
             <div className="md:col-span-4 w-full text-center md:text-right">

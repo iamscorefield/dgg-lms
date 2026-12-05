@@ -1,3 +1,4 @@
+import Link from "next/link";
 export default function Footer() {
   return (
     <footer className="bg-primary text-white py-12">
@@ -5,7 +6,7 @@ export default function Footer() {
         <p className="text-2xl font-bold mb-4">DGG Academy</p>
         <p>&copy; 2026 DGG Academy. All rights reserved.</p>
         <div className="mt-4 space-x-4">
-          <a href="/">Home</a> | <a href="/login">Login</a> | <a href="/signup">Sign Up</a>
+          <Link href="/">Home</Link> | <a href="/login">Login</a> | <a href="/signup">Sign Up</a>
         </div>
       </div>
     </footer>

@@ -50,7 +50,7 @@ export default function LoginForm() {
       toast.success('Logged in successfully!');
       router.push('/dashboard');
       router.refresh();
-    } catch (mfaCatchErr: any) {
+    } catch (mfaCatchErr) {
       console.error('MFA assurance verification error:', mfaCatchErr);
       router.push('/dashboard');
     } finally {

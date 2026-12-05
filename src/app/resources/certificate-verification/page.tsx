@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { createBrowser } from "@/lib/supabase-client";
 import {
   Search,
   ShieldCheck,
@@ -38,6 +37,10 @@ interface VerificationResult {
   ceoComment?: string;
 }
 
+function toVerificationStatus(raw: unknown): "verified" | "pending" | "invalid" {
+  return raw === "pending" || raw === "invalid" ? raw : "verified";
+}
+
 export default function CertificateVerificationPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [loading, setLoading] = useState(false);
@@ -56,39 +59,33 @@ export default function CertificateVerificationPage() {
     setResult(null);
     setAccountStatus("not_found");
 
-    const supabase = createBrowser();
     const cleanQuery = searchQuery.trim();
 
     try {
+      // Lookup runs server-side (see /api/verify-certificate).
+      const res = await fetch(
+        `/api/verify-certificate?q=${encodeURIComponent(cleanQuery)}`,
+        { cache: "no-store" }
+      );
+      const payload = await res.json();
+
       // PATH A: LMS AUTOMATED SYSTEM VERIFICATION
-      const { data: lmsData, error: lmsError } = await supabase
-        .from("certifications")
-        .select(`
-          id, track_name, start_date, completion_date, average_assessment_score,
-          capstone_project_name, capstone_project_url, verification_status,
-          profiles!inner (full_name, email)
-        `)
-        .or(`id.eq.${cleanQuery},profiles(email.eq.${cleanQuery})`)
-        .maybeSingle();
+      const lmsData = payload.source === "lms" ? payload.certification : null;
 
-      if (!lmsError && lmsData) {
+      if (lmsData) {
         setAccountStatus("certified");
-
-        const profileNode = Array.isArray(lmsData.profiles)
-          ? lmsData.profiles[0]
-          : (lmsData.profiles as any);
 
         setResult({
           certId: lmsData.id,
-          fullName: profileNode?.full_name || "Unknown Graduate",
-          email: profileNode?.email || "",
+          fullName: payload.holder?.full_name || "Unknown Graduate",
+          email: payload.holder?.email || "",
           trackName: lmsData.track_name,
           startDate: lmsData.start_date,
           completion_date: lmsData.completion_date,
           avgScore: Number(lmsData.average_assessment_score),
           capstoneName: lmsData.capstone_project_name,
           capstoneUrl: lmsData.capstone_project_url || "#",
-          status: (lmsData.verification_status as any) || "verified",
+          status: toVerificationStatus(lmsData.verification_status),
           source: "lms",
         });
         setLoading(false);
@@ -96,16 +93,9 @@ export default function CertificateVerificationPage() {
       }
 
       // PATH B: ADMINISTRATIVE LEDGER VERIFICATION (Includes Rich Recruiter Transcript & Comments)
-      const { data: adminData, error: adminError } = await supabase
-        .from("admin_ledgers")
-        .select(`
-          id, full_name, track_name, course_scope, completion_date, verification_status, average_score,
-          attendance_rate, weekly_breakdown, discipline_comment, teamwork_comment, host_comment, ceo_comment
-        `)
-        .eq("id", cleanQuery)
-        .maybeSingle();
+      const adminData = payload.source === "admin" ? payload.ledger : null;
 
-      if (!adminError && adminData) {
+      if (adminData) {
         setAccountStatus("certified");
 
         setResult({
@@ -118,7 +108,7 @@ export default function CertificateVerificationPage() {
           avgScore: Number(adminData.average_score || 85.0),
           capstoneName: "Integrated Module Portfolio",
           capstoneUrl: "#",
-          status: (adminData.verification_status as any) || "verified",
+          status: toVerificationStatus(adminData.verification_status),
           source: "admin",
           courseScope: adminData.course_scope,
           attendanceRate: Number(adminData.attendance_rate || 100.0),
@@ -142,18 +132,10 @@ export default function CertificateVerificationPage() {
       }
 
       // PATH C: PENDING PROFILE CHECK
-      if (cleanQuery.includes("@")) {
-        const { data: profileData } = await supabase
-          .from("profiles")
-          .select("full_name, email")
-          .eq("email", cleanQuery)
-          .maybeSingle();
-
-        if (profileData) {
-          setAccountStatus("student_pending");
-          setLoading(false);
-          return;
-        }
+      if (payload.status === "student_pending") {
+        setAccountStatus("student_pending");
+        setLoading(false);
+        return;
       }
 
       setAccountStatus("not_found");

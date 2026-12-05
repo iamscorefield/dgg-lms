@@ -12,7 +12,7 @@ const MESSAGES = [
 
 export default function TopHeader() {
   const [now, setNow] = useState<string>("");
-  const [displayed, setDisplayed] = useState<string>("");
+  const [typedCount, setTypedCount] = useState(0);
   const [messageIndex, setMessageIndex] = useState(0);
 
   // Date & time
@@ -35,28 +35,34 @@ export default function TopHeader() {
     return () => clearInterval(id);
   }, []);
 
-  // Typing effect for multiple messages
+  // Typing effect for multiple messages. The visible text is derived from
+  // (messageIndex, typedCount), so nothing has to be reset synchronously.
+  const displayed = MESSAGES[messageIndex].slice(0, typedCount);
+
   useEffect(() => {
     const text = MESSAGES[messageIndex];
     let i = 0;
-
-    setDisplayed("");
+    let pauseTimer: ReturnType<typeof setTimeout> | undefined;
 
     const typeInterval = setInterval(() => {
       i += 1;
-      setDisplayed(text.slice(0, i));
+      setTypedCount(i);
 
       if (i >= text.length) {
         clearInterval(typeInterval);
 
         // Wait before next message
-        setTimeout(() => {
+        pauseTimer = setTimeout(() => {
+          setTypedCount(0);
           setMessageIndex((prev) => (prev + 1) % MESSAGES.length);
         }, 1800); // pause after finishing one message
       }
     }, 40); // typing speed
 
-    return () => clearInterval(typeInterval);
+    return () => {
+      clearInterval(typeInterval);
+      if (pauseTimer) clearTimeout(pauseTimer);
+    };
   }, [messageIndex]);
 
   return (

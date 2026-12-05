@@ -11,6 +11,7 @@ import {
   Trash2,
   MessageSquare,
 } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type TopicRow = {
   id: number;
@@ -96,7 +97,7 @@ export default function AdminCommunityPage() {
     }
 
     const lookup: Record<string, string> = {};
-    (profilesData || []).forEach((p: any) => {
+    (profilesData || []).forEach((p) => {
       if (p?.id) lookup[p.id] = p.full_name || "Member";
     });
 
@@ -135,9 +136,9 @@ export default function AdminCommunityPage() {
       setDescription("");
       setIsPinned(false);
       await loadAdminCommunity();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not create topic.");
+      toast.error(errorMessage(err, "Could not create topic."));
     } finally {
       setCreating(false);
     }
@@ -153,9 +154,9 @@ export default function AdminCommunityPage() {
       if (error) throw error;
       toast.success(topic.is_pinned ? "Topic unpinned." : "Topic pinned.");
       await loadAdminCommunity();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not update pin state.");
+      toast.error(errorMessage(err, "Could not update pin state."));
     }
   }
 
@@ -169,9 +170,9 @@ export default function AdminCommunityPage() {
       if (error) throw error;
       toast.success("Topic deleted.");
       await loadAdminCommunity();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not delete topic.");
+      toast.error(errorMessage(err, "Could not delete topic."));
     }
   }
 
@@ -185,9 +186,9 @@ export default function AdminCommunityPage() {
       if (error) throw error;
       toast.success("Comment removed.");
       await loadAdminCommunity();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not delete comment.");
+      toast.error(errorMessage(err, "Could not delete comment."));
     }
   }
 

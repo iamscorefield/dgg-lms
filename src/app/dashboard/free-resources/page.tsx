@@ -1,21 +1,7 @@
-import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
+import { courseSearchFilter } from "@/lib/search";
 import { redirect } from "next/navigation";
 import FreeResourcesClient from "./FreeResourcesClient";
-
-type Course = {
-  id: number;
-  title: string | null;
-  short_description: string | null;
-  full_description: string | null;
-  category: string | null;
-  level: string | null;
-  course_type: string | null;
-  duration_weeks: number | null;
-  price: number | null;
-  is_free: boolean | null;
-  status: string | null;
-};
 
 export default async function FreeResourcesPage(
   props: {
@@ -29,10 +15,10 @@ export default async function FreeResourcesPage(
   const searchParams = await props.searchParams;
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -49,10 +35,9 @@ export default async function FreeResourcesPage(
     .eq("is_free", true)
     .order("created_at", { ascending: false });
 
-  if (q) {
-    query = query.or(
-      `title.ilike.%${q}%,short_description.ilike.%${q}%,category.ilike.%${q}%`
-    );
+  const searchFilter = courseSearchFilter(q);
+  if (searchFilter) {
+    query = query.or(searchFilter);
   }
   if (levelFilter) {
     query = query.eq("level", levelFilter);

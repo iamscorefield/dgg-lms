@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type ComponentType } from "react";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
@@ -14,6 +14,7 @@ import {
   CheckCircle2,
   RefreshCw,
 } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type PaymentCategory = "all" | "prep" | "business" | "course" | "free";
 
@@ -157,7 +158,9 @@ export default function AdminPaymentsPage() {
       supabase
         .from("enrollments")
         .select("*")
-        .order("created_at", { ascending: false })
+        // enrollments has no created_at column; ordering by it made this
+        // whole query fail, so admins saw no course payments at all.
+        .order("enrolled_at", { ascending: false, nullsFirst: false })
         .limit(200),
       supabase
         .from("user_enrollments")
@@ -186,7 +189,7 @@ export default function AdminPaymentsPage() {
     const profileMap: Record<string, ProfileLookup> = {};
     const activeStudentIds = new Set<string>();
 
-    (profilesData || []).forEach((p: any) => {
+    (profilesData || []).forEach((p) => {
       if (!p?.id) return;
       const pid = String(p.id);
       profileMap[pid] = p;
@@ -201,7 +204,7 @@ export default function AdminPaymentsPage() {
       string,
       { title?: string | null; price?: number | null }
     > = {};
-    (coursesData || []).forEach((c: any) => {
+    (coursesData || []).forEach((c) => {
       if (c?.id !== undefined && c?.id !== null) {
         courseMap[String(c.id)] = c;
       }
@@ -210,10 +213,8 @@ export default function AdminPaymentsPage() {
     const combined: UnifiedRecord[] = [];
     const activeStudentsWithEnrollment = new Set<string>();
 
-    (enrollmentsData || []).forEach((row: any) => {
-      const studentId = row.student_id || row.user_id;
-      if (!studentId) return;
-      const sid = String(studentId);
+    (enrollmentsData || []).forEach((row) => {
+      const sid = String(row.student_id);
       if (!activeStudentIds.has(sid)) return;
 
       activeStudentsWithEnrollment.add(sid);
@@ -224,24 +225,14 @@ export default function AdminPaymentsPage() {
           ? courseMap[String(row.course_id)]
           : null;
 
-      const metaType =
-        row.metadata && typeof row.metadata === "object"
-          ? row.metadata.training_type || row.metadata.category || null
-          : null;
-
-      const title =
-        crs?.title ||
-        (row.metadata &&
-          typeof row.metadata === "object" &&
-          row.metadata.title) ||
-        (row.course_id ? `Course #${row.course_id}` : "Learning Enrollment");
+      const title = crs?.title || `Course #${row.course_id}`;
 
       const classified = classifyRecord({
-        trainingType: metaType,
+        trainingType: null,
         accessTier: row.access_tier,
         courseIdRaw: row.course_id,
         courseTitle: title,
-        price: row.amount_paid ?? crs?.price ?? 0,
+        price: crs?.price ?? 0,
         paymentStatus: row.payment_status,
       });
 
@@ -249,7 +240,7 @@ export default function AdminPaymentsPage() {
         key: `enr-${row.id}`,
         sourceTable: "enrollments",
         rawId: row.id,
-        createdAt: row.enrolled_at || row.created_at || null,
+        createdAt: row.enrolled_at || null,
         studentName: prof?.full_name || "Unnamed Student",
         studentEmail: prof?.email || "No email on profile",
         title,
@@ -262,10 +253,8 @@ export default function AdminPaymentsPage() {
       });
     });
 
-    (userEnrollmentsData || []).forEach((urow: any) => {
-      const uid = urow.user_id || urow.student_id;
-      if (!uid) return;
-      const sid = String(uid);
+    (userEnrollmentsData || []).forEach((urow) => {
+      const sid = String(urow.user_id);
       if (!activeStudentIds.has(sid)) return;
 
       activeStudentsWithEnrollment.add(sid);
@@ -349,14 +338,14 @@ export default function AdminPaymentsPage() {
       const { error } = await supabase
         .from("enrollments")
         .update({ payment_status: "paid" })
-        .eq("id", item.rawId);
+        .eq("id", Number(item.rawId));
 
       if (error) throw error;
       toast.success(`Marked ${item.studentName}'s record as paid.`);
       await loadPaymentsAndEnrollments();
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      toast.error(err.message || "Could not update payment status.");
+      toast.error(errorMessage(err, "Could not update payment status."));
     } finally {
       setUpdatingKey(null);
     }
@@ -397,7 +386,7 @@ export default function AdminPaymentsPage() {
     id: PaymentCategory;
     label: string;
     count: number;
-    icon: any;
+    icon: ComponentType<{ className?: string }>;
   }[] = [
     { id: "all", label: "All Records", count: counts.all, icon: Wallet },
     {

@@ -1,4 +1,6 @@
+/* eslint-disable @next/next/no-img-element -- plain <img> on purpose: SVG course icons; next/image does not optimize SVG. */
 "use client";
+import Link from "next/link";
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -22,8 +24,8 @@ type Course = {
   status: string | null;
 };
 
-type Outcome = { id: number; text: string };
-type ModuleItem = { id: number; title: string; summary: string | null };
+type Outcome = { id: string; text: string };
+type ModuleItem = { id: string; title: string; summary: string | null };
 
 type MainTierKey = "basic" | "standard" | "advance";
 
@@ -302,12 +304,12 @@ export default function CoursesClient({
               >
                 Apply filters
               </button>
-              <a
+              <Link
                 href="/dashboard/courses"
                 className="px-3 py-2.5 rounded-full border border-gray-300 text-xs font-semibold text-gray-700 bg-white hover:bg-gray-50"
               >
                 Reset
-              </a>
+              </Link>
             </div>
           </form>
         </section>

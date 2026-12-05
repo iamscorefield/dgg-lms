@@ -55,8 +55,13 @@ export default function PrepIntroPage() {
       }
 
       const amount = 75000; // Verified 75k structural token pricing setting
-      const handler = (window as any).PaystackPop.setup({
-        key: process.env.NEXT_PUBLIC_PAYSTACK_PUBLIC_KEY,
+      if (!window.PaystackPop) {
+        toast.error("Payment is still loading. Please try again in a moment.");
+        setLoading(false);
+        return;
+      }
+      const handler = window.PaystackPop.setup({
+        key: process.env.NEXT_PUBLIC_PAYSTACK_PUBLIC_KEY ?? "",
         email,
         amount: amount * 100, 
         currency: "NGN",
@@ -66,10 +71,27 @@ export default function PrepIntroPage() {
           type: "membership",
           course_bundle: "dgg_prep_main"
         },
-        callback: () => {
-          toast.success("Payment successful! Your DGG Prep enrollment is active.");
-          setLoading(false);
-          window.location.reload();
+        callback: (response: { reference?: string }) => {
+          // Server re-checks the payment with Paystack before unlocking access.
+          toast.loading("Confirming your payment...", { id: "pay-confirm" });
+          fetch("/api/paystack/verify", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ reference: response?.reference }),
+          })
+            .then((res) => {
+              toast.dismiss("pay-confirm");
+              toast.success(
+                res.ok
+                  ? "Payment successful! Your DGG Prep enrollment is active."
+                  : "Payment received. Access will unlock within a minute; refresh if needed."
+              );
+            })
+            .catch(() => toast.dismiss("pay-confirm"))
+            .finally(() => {
+              setLoading(false);
+              window.location.reload();
+            });
         },
         onClose: () => {
           toast.error("Payment registration cancelled.");

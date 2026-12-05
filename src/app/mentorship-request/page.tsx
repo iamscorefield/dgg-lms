@@ -5,9 +5,10 @@ import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { createBrowser } from "@/lib/supabase-client";
 import { CheckCircle2, Calendar, ArrowLeft } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type TutorSummary = {
-  id: string;
+  id: string | null;
   full_name: string | null;
   role_title: string | null;
   track_slug: string | null;
@@ -41,7 +42,7 @@ function MentorshipRequestForm() {
     async function loadTutor() {
       if (!tutorId) return;
       const { data } = await supabase
-        .from("profiles")
+        .from("profile_cards")
         .select("id, full_name, role_title, track_slug, location, avatar_url")
         .eq("id", tutorId)
         .single();
@@ -75,9 +76,9 @@ function MentorshipRequestForm() {
 
       if (insertError) throw insertError;
       setSubmitted(true);
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      setError(err.message || "Could not submit your mentorship request.");
+      setError(errorMessage(err, "Could not submit your mentorship request."));
     } finally {
       setSubmitting(false);
     }

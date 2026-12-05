@@ -3,107 +3,46 @@
 import { useEffect, useState } from "react";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
+import { loadMyCourseProgress, type CourseProgress } from "@/lib/course-progress";
 import { BookOpen, Layers, CheckCircle2, Clock } from "lucide-react";
 
-interface DbCourse {
-  id: string;
-  title: string;
-  price: number;
-  course_type: "prep" | "main";
-}
+type CourseProgressItem = Pick<CourseProgress, "id" | "title" | "status" | "pct" | "doneModules" | "totalModules">;
 
 export default function InProgressPage() {
-  const supabase = createBrowser();
   const [loading, setLoading] = useState(true);
-  const [prepCourses, setPrepCourses] = useState<any[]>([]);
-  const [mainCourses, setMainCourses] = useState<any[]>([]);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [prepCourses, setPrepCourses] = useState<CourseProgressItem[]>([]);
+  const [businessCourses, setBusinessCourses] = useState<CourseProgressItem[]>([]);
+  const [mainCourses, setMainCourses] = useState<CourseProgressItem[]>([]);
 
   useEffect(() => {
     async function syncProgressDashboard() {
-      setLoading(true);
       try {
-        const { data: { session } } = await supabase.auth.getSession();
-        if (!session) return;
-
-        // 1. Fetch all live courses from your database catalog
-        const { data: dbCourses, error: coursesErr } = await supabase
-          .from("courses")
-          .select("id, title, price, course_type");
-        if (coursesErr) throw coursesErr;
-
-        // 2. Fetch Premium Master Track Enrollments Progress
-        const { data: premiumProgress } = await supabase
-          .from("user_enrollments")
-          .select("course_id, status, progress_map")
-          .eq("user_id", session.user.id);
-
-        // 3. Fetch Foundational Lesson/Module Slider Progress
-        const { data: lessonProgress } = await supabase
-          .from("user_module_progress")
-          .select("module_id, lessons_completed, current_lesson_index")
-          .eq("user_id", session.user.id);
-
-        // 4. Map progress records into quick lookup dictionaries
-        const premiumLookup: Record<string, any> = {};
-        premiumProgress?.forEach(item => {
-          premiumLookup[item.course_id] = item;
-        });
-
-        const lessonLookup: Record<string, any> = {};
-        lessonProgress?.forEach(item => {
-          lessonLookup[item.module_id] = item;
-        });
-
-        const parsedPrepList: any[] = [];
-        const parsedMainList: any[] = [];
-
-        if (dbCourses) {
-          dbCourses.forEach((course: DbCourse) => {
-            const isPrepTrack = course.course_type === "prep";
-
-            if (isPrepTrack) {
-              const tracking = lessonLookup[course.id];
-              const calculatedPct = tracking?.lessons_completed ? 100 : Math.min((tracking?.current_lesson_index || 0) * 20, 100);
-              
-              parsedPrepList.push({
-                id: course.id,
-                title: course.title,
-                status: tracking?.lessons_completed ? "completed" : tracking ? "in_progress" : "not_started",
-                pct: calculatedPct
-              });
-            } else {
-              const tracking = premiumLookup[course.id];
-              if (tracking) {
-                parsedMainList.push({
-                  id: course.id,
-                  title: course.title,
-                  status: tracking.status,
-                  pct: tracking.progress_map?.completed_percentage ?? 0
-                });
-              }
-            }
-          });
-        }
-
-        setPrepCourses(parsedPrepList);
-        setMainCourses(parsedMainList);
-
+        const supabase = createBrowser();
+        const { data: { user } } = await supabase.auth.getUser();
+        if (!user) return;
+        const all = await loadMyCourseProgress(supabase, user.id);
+        setPrepCourses(all.filter((c) => c.courseType === "prep"));
+        setBusinessCourses(all.filter((c) => c.courseType === "business"));
+        // Main and free courses: only the ones this student is enrolled in or has started.
+        setMainCourses(all.filter((c) => c.courseType !== "prep" && c.courseType !== "business" && (c.enrolled || c.started)));
       } catch (err) {
-        console.error("Progress engine aggregation fault:", err);
+        console.error("Progress load failed:", err);
+        setLoadError("We couldn't load your progress. Please refresh the page.");
       } finally {
         setLoading(false);
       }
     }
 
     syncProgressDashboard();
-  }, [supabase]);
+  }, []);
 
   if (loading) {
     return (
       <div className="flex min-h-screen bg-[#faf9fc]">
         <Sidebar role="student" />
         <div className="flex-1 lg:ml-64 p-10 font-mono text-xs uppercase tracking-widest text-[#512d7c] animate-pulse text-left">
-          Synchronizing dynamic progress matrix channels...
+          Loading your progress...
         </div>
       </div>
     );
@@ -115,71 +54,32 @@ export default function InProgressPage() {
 
       <div className="flex-1 lg:ml-64 p-4 sm:p-8 lg:p-10 space-y-8 text-left">
         <div>
-          <h1 className="text-3xl font-black text-[#512d7c] tracking-tight uppercase">Live Learning Ledger</h1>
+          <h1 className="text-3xl font-black text-[#512d7c] tracking-tight uppercase">Courses In Progress</h1>
           <p className="text-xs sm:text-sm font-medium text-slate-400 mt-0.5">
-            Real-time visual monitoring matching unified database status tracking parameters.
+            A module counts as done when you finish its lessons and its assessments.
           </p>
         </div>
 
+        {loadError && (
+          <div className="p-4 rounded-2xl border border-red-200 bg-red-50 text-sm font-bold text-red-700">{loadError}</div>
+        )}
+
         <div className="grid gap-8 lg:grid-cols-3 items-start">
           
-          {/* DYNAMIC FOUNDATIONAL TRACK CONTAINER */}
-          <div className="lg:col-span-2 bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs space-y-6">
-            <h2 className="text-base font-black text-slate-900 uppercase tracking-tight flex items-center gap-2">
-              <Layers size={16} className="text-[#512d7c]" /> Foundational Program Track ({prepCourses.length} Total)
-            </h2>
-
-            {prepCourses.length === 0 ? (
-              <p className="text-xs font-medium text-slate-400 italic py-4">No active introductory tracks initialized on the server config matrix.</p>
-            ) : (
-              <div className="space-y-4">
-                {prepCourses.map((course) => {
-                  const isDone = course.status === "completed";
-                  const isStarted = course.status === "in_progress";
-
-                  return (
-                    <div key={course.id} className="p-4 border border-slate-100 rounded-2xl bg-slate-50/40 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-all hover:bg-slate-50">
-                      <div className="space-y-1">
-                        <h3 className="text-sm font-black text-slate-800">{course.title}</h3>
-                        <p className="text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
-                          {isDone ? (
-                            <span className="text-emerald-600 flex items-center gap-1"><CheckCircle2 size={11} /> Completed</span>
-                          ) : isStarted ? (
-                            <span className="text-[#512d7c] flex items-center gap-1"><Clock size={11} /> Active</span>
-                          ) : (
-                            <span className="text-slate-400">Not Started</span>
-                          )}
-                        </p>
-                      </div>
-
-                      <div className="w-full sm:w-48 space-y-1.5">
-                        <div className="flex justify-between text-[10px] font-black text-slate-500 font-mono">
-                          <span>PROGRESS</span>
-                          <span className="text-[#512d7c]">{course.pct}%</span>
-                        </div>
-                        <div className="h-2 w-full bg-slate-200/60 rounded-full overflow-hidden">
-                          <div 
-                            className={`h-full transition-all duration-500 ${isDone ? 'bg-emerald-500' : 'bg-[#512d7c]'}`} 
-                            style={{ width: `${course.pct}%` }}
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            )}
+          <div className="lg:col-span-2 space-y-8">
+            <TrackSection title="Prep Programme" courses={prepCourses} empty="No prep courses are published yet." />
+            <TrackSection title="Business Startup Track" courses={businessCourses} empty="No business courses are published yet." />
           </div>
 
           {/* DYNAMIC PREMIUM CORE TRACKS CONTAINER */}
           <div className="lg:col-span-1 bg-white rounded-3xl border border-slate-200/80 p-6 shadow-xs space-y-4">
             <h2 className="text-base font-black text-slate-900 uppercase tracking-tight flex items-center gap-2">
-              <BookOpen size={16} className="text-[#512d7c]" /> Premium Core Tracks
+              <BookOpen size={16} className="text-[#512d7c]" /> My Main &amp; Free Courses
             </h2>
 
             {mainCourses.length === 0 ? (
               <div className="p-6 text-center border border-dashed border-slate-200 rounded-2xl">
-                <p className="text-xs font-semibold text-slate-400 leading-normal">No advanced premium paths activated yet.</p>
+                <p className="text-xs font-semibold text-slate-400 leading-normal">You haven&apos;t started a main or free course yet.</p>
               </div>
             ) : (
               <div className="space-y-4">
@@ -193,7 +93,7 @@ export default function InProgressPage() {
                       <div className="h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
                         <div className="h-full bg-[#f2b42c]" style={{ width: `${course.pct}%` }} />
                       </div>
-                      <span className="text-[10px] font-black text-slate-400 block text-right font-mono">{course.pct}% COMPLETE</span>
+                      <span className="text-[10px] font-black text-slate-400 block text-right font-mono">{course.doneModules}/{course.totalModules} MODULES · {course.pct}%</span>
                     </div>
                   </div>
                 ))}
@@ -203,6 +103,50 @@ export default function InProgressPage() {
 
         </div>
       </div>
+    </div>
+  );
+}
+function TrackSection({ title, courses, empty }: { title: string; courses: CourseProgressItem[]; empty: string }) {
+  return (
+    <div className="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-xs space-y-6">
+      <h2 className="text-base font-black text-slate-900 uppercase tracking-tight flex items-center gap-2">
+        <Layers size={16} className="text-[#512d7c]" /> {title} ({courses.length} {courses.length === 1 ? "course" : "courses"})
+      </h2>
+      {courses.length === 0 ? (
+        <p className="text-xs font-medium text-slate-400 italic py-4">{empty}</p>
+      ) : (
+        <div className="space-y-4">
+          {courses.map((course) => {
+            const isDone = course.status === "completed";
+            const isStarted = course.status === "in_progress";
+            return (
+              <div key={course.id} className="p-4 border border-slate-100 rounded-2xl bg-slate-50/40 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-all hover:bg-slate-50">
+                <div className="space-y-1">
+                  <h3 className="text-sm font-black text-slate-800">{course.title}</h3>
+                  <p className="text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
+                    {isDone ? (
+                      <span className="text-emerald-600 flex items-center gap-1"><CheckCircle2 size={11} /> Completed</span>
+                    ) : isStarted ? (
+                      <span className="text-[#512d7c] flex items-center gap-1"><Clock size={11} /> Active</span>
+                    ) : (
+                      <span className="text-slate-400">Not Started</span>
+                    )}
+                  </p>
+                </div>
+                <div className="w-full sm:w-48 space-y-1.5">
+                  <div className="flex justify-between text-[10px] font-black text-slate-500 font-mono">
+                    <span>{course.doneModules}/{course.totalModules} MODULES</span>
+                    <span className="text-[#512d7c]">{course.pct}%</span>
+                  </div>
+                  <div className="h-2 w-full bg-slate-200/60 rounded-full overflow-hidden">
+                    <div className={`h-full transition-all duration-500 ${isDone ? "bg-emerald-500" : "bg-[#512d7c]"}`} style={{ width: `${course.pct}%` }} />
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
     </div>
   );
 }

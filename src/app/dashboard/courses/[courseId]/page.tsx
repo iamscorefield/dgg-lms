@@ -1,39 +1,23 @@
+import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { createServer } from "@/lib/supabase-server";
 import Sidebar from "@/components/Sidebar";
 import { EnrollButton, MainTierKey } from "@/components/EnrollButton";
 
-type Course = {
-  id: number;
-  title: string | null;
-  short_description: string | null;
-  full_description: string | null;
-  category: string | null;
-  level: string | null;
-  course_type: string | null;
-  price: number | null;
-  basic_price?: number | null;
-  standard_price?: number | null;
-  advance_price?: number | null;
-  is_free: boolean | null;
-  duration_weeks: number | null;
-  status: string | null;
-};
-
 type Outcome = {
-  id: number;
+  id: string;
   text: string | null;
   sort_order: number | null;
 };
 
 type Module = {
-  id: number;
+  id: string;
   title: string | null;
   summary: string | null;
   sort_order: number | null;
 };
 
-function normalizeTierParam(raw?: string): MainTierKey | null {
+function normalizeTierParam(raw?: string | null): MainTierKey | null {
   const val = (raw || "").toLowerCase().trim();
   if (val === "basic" || val === "standard" || val === "advance") {
     return val;
@@ -57,10 +41,10 @@ export default async function CourseDetailPage(props: {
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -70,10 +54,7 @@ export default async function CourseDetailPage(props: {
   }
 
   // Load course (including optional 3-tier prices for Main courses)
-  let course: Course | null = null;
-  let courseError: any = null;
-
-  const fullCourseRes = await supabase
+  const { data: course, error: courseError } = await supabase
     .from("courses")
     .select(
       "id, title, short_description, full_description, category, level, course_type, price, basic_price, standard_price, advance_price, is_free, duration_weeks, status"
@@ -81,21 +62,6 @@ export default async function CourseDetailPage(props: {
     .eq("id", id)
     .eq("status", "published")
     .single();
-
-  if (fullCourseRes.error || !fullCourseRes.data) {
-    const baseCourseRes = await supabase
-      .from("courses")
-      .select(
-        "id, title, short_description, full_description, category, level, course_type, price, is_free, duration_weeks, status"
-      )
-      .eq("id", id)
-      .eq("status", "published")
-      .single();
-    course = baseCourseRes.data as Course | null;
-    courseError = baseCourseRes.error;
-  } else {
-    course = fullCourseRes.data as Course;
-  }
 
   if (courseError || !course) {
     console.error("Error loading course detail:", courseError);
@@ -117,27 +83,13 @@ export default async function CourseDetailPage(props: {
     .order("sort_order", { ascending: true });
 
   // Check if this student is already enrolled (paid) and read their current tier
-  let enrollment: Record<string, any> | null = null;
-  const tieredEnrollRes = await supabase
+  const { data: enrollment } = await supabase
     .from("enrollments")
     .select("id, payment_status, access_tier, unlocked_modules")
-    .eq("student_id", session.user.id)
+    .eq("student_id", user.id)
     .eq("course_id", id)
     .eq("payment_status", "paid")
     .maybeSingle();
-
-  if (tieredEnrollRes.error) {
-    const basicEnrollRes = await supabase
-      .from("enrollments")
-      .select("id, payment_status")
-      .eq("student_id", session.user.id)
-      .eq("course_id", id)
-      .eq("payment_status", "paid")
-      .maybeSingle();
-    enrollment = basicEnrollRes.data;
-  } else {
-    enrollment = tieredEnrollRes.data;
-  }
 
   const isEnrolled = !!enrollment;
   const currentEnrolledTier: MainTierKey | null = isEnrolled
@@ -240,12 +192,12 @@ export default async function CourseDetailPage(props: {
         <div className="max-w-5xl mx-auto space-y-8">
           {/* Breadcrumb */}
           <div className="text-xs text-gray-500 mb-1">
-            <a
+            <Link
               href="/dashboard/courses"
               className="hover:underline text-[#512d7c]"
             >
               Courses
-            </a>{" "}
+            </Link>{" "}
             / <span>{course.title || "Course detail"}</span>
           </div>
 
@@ -573,12 +525,12 @@ export default async function CourseDetailPage(props: {
                   If you are unsure if this course is a good fit, talk with
                   your tutor or support before enrolling.
                 </p>
-                <a
+                <Link
                   href="/dashboard/precourse"
                   className="inline-flex items-center justify-center px-4 py-2 text-[11px] rounded-full border border-gray-300 text-gray-700 bg-white hover:bg-gray-50"
                 >
                   Try free pre‑course lessons first
-                </a>
+                </Link>
               </div>
             </aside>
           </section>

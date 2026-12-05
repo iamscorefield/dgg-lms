@@ -1,29 +1,30 @@
-import { createServer } from "@/lib/supabase-server";
-import Image from "next/image";
-import Link from "next/link";
+import { createAdminClient } from "@/lib/supabase-admin";
 
 export const dynamic = "force-dynamic";
 
 interface VerifyPageProps {
-  params: {
+  params: Promise<{
     id: string;
-  };
+  }>;
 }
 
 export default async function PublicVerificationPage({ params }: VerifyPageProps) {
-  const credentialId = params.id.toUpperCase();
-  const supabase = await createServer();
+  const { id } = await params;
+  const credentialId = decodeURIComponent(id).toUpperCase();
 
-  // Extract the shorthand database matching profile string sequence from the parameter input
-  // e.g., if code is "DGG-PR-ABC12345", the segment parsed into the database query is "ABC12345"
-  const userShortId = credentialId.split("-").pop() || "";
+  // e.g. "DGG-PR-ABC12345" -> "ABC12345", which is the profile's tracking_id
+  // (first 8 characters of the user id, upper-cased; set by a DB trigger).
+  const userShortId = (credentialId.split("-").pop() || "").replace(/[^A-Z0-9]/g, "");
 
-  // Query your profiles matrix to look for a matching student record entry
-  const { data: student, error } = await supabase
-    .from("profiles")
-    .select("full_name, created_at, membership_status, role")
-    .filter("id", "ilike", `${userShortId}%`)
-    .maybeSingle();
+  // Public page: read server-side with explicit, non-sensitive columns only.
+  const { data: student } =
+    userShortId.length === 8
+      ? await createAdminClient()
+          .from("profiles")
+          .select("full_name, created_at, membership_status, role")
+          .eq("tracking_id", userShortId)
+          .maybeSingle()
+      : { data: null };
 
   const isValid = student && student.role === "student";
 

@@ -1,14 +1,16 @@
 import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
+import { loadMyCourseProgress } from "@/lib/course-progress";
 import { redirect } from "next/navigation";
 import Link from "next/link";
-import { Layers, GraduationCap, Search, ArrowRight, Play, CheckCircle2, Bookmark } from "lucide-react";
+import { GraduationCap, ArrowRight, Play, CheckCircle2, Bookmark } from "lucide-react";
 
 export default async function StudentCoursesPage() {
   const supabase = await createServer();
-  const { data: { session } } = await supabase.auth.getSession();
+  const { data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -16,25 +18,15 @@ export default async function StudentCoursesPage() {
   const { data: enrollments } = await supabase
     .from("enrollments")
     .select("*, courses(*)")
-    .eq("student_id", session.user.id)
+    .eq("student_id", user.id)
     .eq("payment_status", "paid");
 
-  // 2. Fetch Real-time Progress Matrix Weights
-  const { data: userProgress } = await supabase
-    .from("user_enrollments")
-    .select("course_id, status, progress_map")
-    .eq("user_id", session.user.id);
-
-  // Map progress values into an optimized indexing lookup dictionary object
+  // 2. Progress per course (a module counts when lessons + assessments are done)
+  const progressList = await loadMyCourseProgress(supabase, user.id);
   const trackingMap: Record<string, { status: string; pct: number }> = {};
-  if (userProgress) {
-    userProgress.forEach((item) => {
-      trackingMap[item.course_id] = {
-        status: item.status,
-        pct: item.progress_map?.completed_percentage ?? 0,
-      };
-    });
-  }
+  progressList.forEach((p) => {
+    trackingMap[String(p.id)] = { status: p.status, pct: p.pct };
+  });
 
   return (
     <div className="flex min-h-screen bg-[#faf9fc] font-sans selection:bg-[#512d7c]/10 text-slate-800 antialiased">
@@ -70,16 +62,16 @@ export default async function StudentCoursesPage() {
                 You are not enrolled in any paid core modules yet. Visit our main digital catalog to unlock advanced full-stack systems.
               </p>
             </div>
-            <a
+            <Link
               href="/dashboard/courses"
               className="inline-flex items-center gap-1.5 px-6 py-3 bg-[#512d7c] hover:bg-[#3f2160] text-white text-xs font-black uppercase tracking-widest rounded-xl transition-all border-0 shadow-3xs cursor-pointer"
             >
               Browse Course Catalog <ArrowRight size={13} />
-            </a>
+            </Link>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch w-full">
-            {enrollments.map((enrollment: any) => {
+            {enrollments.map((enrollment) => {
               const targetCourse = enrollment.courses;
               if (!targetCourse) return null;
 
@@ -98,7 +90,7 @@ export default async function StudentCoursesPage() {
                     {/* Badge Meta Flags Header Row */}
                     <div className="flex items-center justify-between w-full">
                       <span className="text-[9px] font-mono font-black text-white bg-[#512d7c] px-2.5 py-0.5 rounded-md uppercase tracking-wider shadow-3xs">
-                        {targetCourse.type ? targetCourse.type.replace("_", " ") : "Core Module"}
+                        {targetCourse.course_type ? targetCourse.course_type.replace("_", " ") : "Core Module"}
                       </span>
                       
                       <div className="flex items-center gap-1">

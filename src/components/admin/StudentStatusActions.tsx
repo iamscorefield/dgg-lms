@@ -42,7 +42,7 @@ export function StudentStatusActions({
       toast.success("Student approved and set to ACTIVE.");
       setConfirmApproveOpen(false);
       onStatusChanged?.("active");
-    } catch (err: any) {
+    } catch (err) {
       console.error("Failed to approve student:", err);
       toast.error("Could not approve student. Please try again.");
     } finally {

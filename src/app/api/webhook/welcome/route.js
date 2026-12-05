@@ -4,6 +4,14 @@ import { Resend } from 'resend';
 export const dynamic = "force-dynamic";
 
 export async function POST(req) {
+  // Only the Supabase database trigger may call this endpoint. Once
+  // WELCOME_WEBHOOK_SECRET is set (here and in the trigger's headers),
+  // any other caller is rejected, so nobody can send branded mail via our Resend key.
+  const expectedSecret = process.env.WELCOME_WEBHOOK_SECRET;
+  if (expectedSecret && req.headers.get('x-webhook-secret') !== expectedSecret) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+
   // Move the initialization inside the function so it doesn't run during build time
   const resend = new Resend(process.env.RESEND_API_KEY);
 

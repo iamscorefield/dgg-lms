@@ -19,8 +19,8 @@ type Course = {
   status: string | null;
 };
 
-type Outcome = { id: number; text: string };
-type ModuleItem = { id: number; title: string; summary: string | null };
+type Outcome = { id: string; text: string };
+type ModuleItem = { id: string; title: string; summary: string | null };
 
 export default function FreeResourcesClient({
   initialCourses,

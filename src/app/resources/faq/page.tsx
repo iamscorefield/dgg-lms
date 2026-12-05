@@ -239,7 +239,7 @@ export default function FAQPage() {
           <div className="space-y-1.5 max-w-xl">
             <h3 className="text-lg font-black text-slate-900 tracking-tight">Unresolved Technical or Onboarding Questions?</h3>
             <p className="text-xs sm:text-sm font-medium text-slate-400 leading-relaxed">
-              If your database queries aren't clearing or you need specialized answers regarding corporate sponsorship layout partnerships, skip the queues and reach out to our active helpdesk immediately.
+              If your database queries aren&apos;t clearing or you need specialized answers regarding corporate sponsorship layout partnerships, skip the queues and reach out to our active helpdesk immediately.
             </p>
           </div>
           <a 

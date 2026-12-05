@@ -2,13 +2,15 @@ import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
 import CalendarSlider from "../CalendarSlider";
+import GroupStudyStudent from "@/components/group-study/GroupStudyStudent";
 
 export default async function StudentSchedulePage() {
   const supabase = await createServer();
-  const { data: { session } } = await supabase.auth.getSession();
+  const { data: { user },
+  } = await supabase.auth.getUser();
 
   // Route security gate authentication interceptor
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -38,6 +40,9 @@ export default async function StudentSchedulePage() {
         <div className="w-full">
           <CalendarSlider />
         </div>
+
+        {/* Group study with classmates under the same tutor */}
+        <GroupStudyStudent />
         
       </div>
     </div>

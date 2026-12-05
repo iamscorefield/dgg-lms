@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { createServer } from "@/lib/supabase-server";
+import { errorMessage } from "@/lib/errors";
 
 export const dynamic = "force-dynamic";
 
@@ -10,12 +11,12 @@ export async function POST(req: Request) {
     const body = await req.json().catch(() => ({}));
     const { action, code } = body as { action?: "enroll" | "verify"; code?: string };
 
-    const { data: { session }, error: sessionError } = await supabase.auth.getSession();
-    if (sessionError || !session) {
+    const { data: { user }, error: sessionError } = await supabase.auth.getUser();
+    if (sessionError || !user) {
       return NextResponse.json({ error: "Not authenticated" }, { status: 401 });
     }
 
-    const userId = session.user.id;
+    const userId = user.id;
 
     // --- ACTION 1: ENROLL ---
     if (action === "enroll") {
@@ -91,7 +92,7 @@ export async function POST(req: Request) {
 
     return NextResponse.json({ error: "Invalid endpoint sequence route." }, { status: 400 });
 
-  } catch (err: any) {
-    return NextResponse.json({ error: `Server Crash details: ${err?.message || "Unknown Exception"}` }, { status: 500 });
+  } catch (err) {
+    return NextResponse.json({ error: `Server Crash details: ${errorMessage(err, "Unknown Exception")}` }, { status: 500 });
   }
 }

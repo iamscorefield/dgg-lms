@@ -44,8 +44,12 @@ export function MembershipPaywallModal({
       }
 
       const amount = 50000; // NGN
-      const handler = (window as any).PaystackPop.setup({
-        key: process.env.NEXT_PUBLIC_PAYSTACK_PUBLIC_KEY,
+      if (!window.PaystackPop) {
+        toast.error("Payment is still loading. Please try again in a moment.");
+        return;
+      }
+      const handler = window.PaystackPop.setup({
+        key: process.env.NEXT_PUBLIC_PAYSTACK_PUBLIC_KEY ?? "",
         email,
         amount: amount * 100,
         currency: "NGN",

@@ -1,5 +1,6 @@
 import { redirect } from "next/navigation";
 import { createServer } from "@/lib/supabase-server";
+import { courseSearchFilter } from "@/lib/search";
 import CoursesClient from "./CoursesClient";
 
 export type CourseTierOption = {
@@ -43,10 +44,10 @@ export default async function StudentCoursesPage(
   const supabase = await createServer();
 
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -55,22 +56,19 @@ export default async function StudentCoursesPage(
   const typeFilter = (searchParams.type || "").trim();
   const priceFilter = (searchParams.price || "").trim();
 
-  function buildCoursesQuery(includeTierPrices: boolean) {
-    const columns = includeTierPrices
-      ? "id, title, short_description, full_description, category, level, course_type, price, basic_price, standard_price, advance_price, is_free, status"
-      : "id, title, short_description, full_description, category, level, course_type, price, is_free, status";
-
+  function buildCoursesQuery() {
     let query = supabase
       .from("courses")
-      .select(columns)
+      .select(
+        "id, title, short_description, full_description, category, level, course_type, price, basic_price, standard_price, advance_price, is_free, status"
+      )
       .eq("status", "published")
       .eq("is_free", false)
       .order("created_at", { ascending: false });
 
-    if (q) {
-      query = query.or(
-        `title.ilike.%${q}%,short_description.ilike.%${q}%,category.ilike.%${q}%`
-      );
+    const searchFilter = courseSearchFilter(q);
+    if (searchFilter) {
+      query = query.or(searchFilter);
     }
 
     if (levelFilter) {
@@ -92,20 +90,14 @@ export default async function StudentCoursesPage(
     return query;
   }
 
-  let { data: rawCourses, error } = await buildCoursesQuery(true);
-
-  if (error) {
-    const fallbackRes = await buildCoursesQuery(false);
-    rawCourses = fallbackRes.data;
-    error = fallbackRes.error;
-  }
+  const { data: rawCourses, error } = await buildCoursesQuery();
 
   if (error) {
     console.error("Error loading student courses:", error);
   }
 
   // Filter out prep and business courses so only main catalog courses appear here
-  const mainCourses = (rawCourses || []).filter((course: any) => {
+  const mainCourses = (rawCourses || []).filter((course) => {
     const cType = (course.course_type || "").toLowerCase();
     return (
       cType !== "precourse" &&
@@ -116,10 +108,10 @@ export default async function StudentCoursesPage(
     );
   });
 
-  const courseIds = mainCourses.map((c: any) => c.id);
+  const courseIds = mainCourses.map((c) => c.id);
 
-  let outcomesByCourse = new Map<number, string[]>();
-  let modulesByCourse = new Map<
+  const outcomesByCourse = new Map<number, string[]>();
+  const modulesByCourse = new Map<
     number,
     { id: number; title: string | null; summary: string | null; sort_order: number | null }[]
   >();
@@ -139,8 +131,8 @@ export default async function StudentCoursesPage(
     ]);
 
     for (const row of outcomesRows || []) {
-      const cid = Number((row as any).course_id);
-      const text = String((row as any).text || "").trim();
+      const cid = Number(row.course_id);
+      const text = String(row.text || "").trim();
       if (text) {
         const list = outcomesByCourse.get(cid) || [];
         list.push(text);
@@ -149,19 +141,19 @@ export default async function StudentCoursesPage(
     }
 
     for (const row of modulesRows || []) {
-      const cid = Number((row as any).course_id);
+      const cid = Number(row.course_id);
       const list = modulesByCourse.get(cid) || [];
       list.push({
-        id: Number((row as any).id),
-        title: (row as any).title ?? null,
-        summary: (row as any).summary ?? null,
-        sort_order: (row as any).sort_order ?? null,
+        id: Number(row.id),
+        title: row.title ?? null,
+        summary: row.summary ?? null,
+        sort_order: row.sort_order ?? null,
       });
       modulesByCourse.set(cid, list);
     }
   }
 
-  const enrichedCourses: Course[] = mainCourses.map((course: any) => {
+  const enrichedCourses: Course[] = mainCourses.map((course) => {
     const cid = Number(course.id);
     const courseModules = modulesByCourse.get(cid) || [];
     return {

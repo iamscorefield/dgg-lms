@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
@@ -19,8 +20,8 @@ type Course = {
   status: string | null;
 };
 
-type Outcome = { id: number; text: string };
-type ModuleItem = { id: number; title: string; summary: string | null };
+type Outcome = { id: string; text: string };
+type ModuleItem = { id: string; title: string; summary: string | null };
 
 export default function PrepJourneyClient({
   initialCourses,
@@ -210,12 +211,12 @@ export default function PrepJourneyClient({
               >
                 Apply filters
               </button>
-              <a
+              <Link
                 href="/dashboard/precourse"
                 className="px-3 py-2.5 rounded-full border border-slate-300 text-xs font-black uppercase tracking-widest text-slate-700 bg-white hover:bg-slate-50 transition"
               >
                 Reset
-              </a>
+              </Link>
             </div>
           </form>
         </section>

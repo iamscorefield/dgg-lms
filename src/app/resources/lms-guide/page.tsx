@@ -299,7 +299,7 @@ export default function LMSGuidePage() {
                 Unresolved Account Configuration Bug?
               </h3>
               <p className="text-xs sm:text-sm font-medium text-slate-500 leading-relaxed">
-                If an assessment score hasn't registered or you are running into LMS dashboard rendering errors after following the guides, escalate it instantly. Our operational administration monitor support tickets directly.
+                If an assessment score hasn&apos;t registered or you are running into LMS dashboard rendering errors after following the guides, escalate it instantly. Our operational administration monitor support tickets directly.
               </p>
             </div>
             

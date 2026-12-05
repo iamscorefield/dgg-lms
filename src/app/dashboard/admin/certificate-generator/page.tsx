@@ -1,6 +1,9 @@
+/* eslint-disable @next/next/no-img-element -- plain <img> on purpose: print layout sizes the logo with CSS. */
 "use client";
 
-import { useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import { createBrowser } from "@/lib/supabase-client";
+import type { Database as DB } from "@/lib/database.types";
 import Sidebar from "@/components/Sidebar";
 import { 
   Award, 
@@ -18,6 +21,22 @@ import {
   MessageSquare
 } from "lucide-react";
 import toast from "react-hot-toast";
+import { errorMessage } from "@/lib/errors";
+
+type Candidate = DB["public"]["Functions"]["admin_certificate_candidates"]["Returns"][number];
+type LinkedStudent = {
+  userId: string;
+  certificateType: "prep" | "business" | "main";
+  courseId: number | null;
+  label: string;
+};
+
+const TYPE_LABEL: Record<string, string> = { prep: "Prep", business: "Business", main: "Main" };
+
+function formatLongDate(iso: string | null): string {
+  const d = iso ? new Date(iso) : new Date();
+  return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+}
 
 export default function AdminCertificateGeneratorPage() {
   const [inputName, setInputName] = useState("Future Bello");
@@ -40,6 +59,47 @@ export default function AdminCertificateGeneratorPage() {
   const [inputCeo, setInputCeo] = useState("Recommended for top-tier junior technical roles and digital production pipelines.");
 
   const [isPushing, setIsPushing] = useState(false);
+  const [candidates, setCandidates] = useState<Candidate[]>([]);
+  const [candidatesLoading, setCandidatesLoading] = useState(true);
+  const [linked, setLinked] = useState<LinkedStudent | null>(null);
+
+  const loadCandidates = useCallback(async () => {
+    setCandidatesLoading(true);
+    const { data, error } = await createBrowser().rpc("admin_certificate_candidates");
+    if (error) toast.error("Could not load students ready for certificates.");
+    setCandidates(data ?? []);
+    setCandidatesLoading(false);
+  }, []);
+
+  useEffect(() => {
+    // Initial fetch of the "ready for certificate" queue.
+    void loadCandidates();
+  }, [loadCandidates]);
+
+  const prepareFromCandidate = (c: Candidate) => {
+    const type = (c.certificate_type as LinkedStudent["certificateType"]) ?? "main";
+    const prefix = type === "prep" ? "DGG-PR-" : type === "business" ? "DGG-BZ-" : "DGG-MN-";
+    setTemplate(type);
+    setInputName(c.full_name ?? "");
+    setInputTitle(
+      type === "prep" ? "DGG Prep Programme" : type === "business" ? "DGG Business Startup Track" : c.course_title ?? "Main Track"
+    );
+    setInputScope(
+      type === "main"
+        ? `Completed all modules and assessments of ${c.course_title ?? "the course"} on the Advance tier.`
+        : `Completed every course in the ${type === "prep" ? "Prep Programme" : "Business Startup Track"} bundle.`
+    );
+    setInputDate(formatLongDate(c.completed_on));
+    setInputScore(c.average_score != null ? Number(c.average_score).toFixed(2) : "");
+    setInputId(`${prefix}${Math.floor(10000000 + Math.random() * 90000000)}`);
+    setLinked({
+      userId: c.user_id,
+      certificateType: type,
+      courseId: c.course_id,
+      label: `${c.full_name ?? c.email ?? "Student"} · ${TYPE_LABEL[type] ?? type}${type === "main" && c.course_title ? ` · ${c.course_title}` : ""}`,
+    });
+    toast.success("Student details loaded. Review, add comments, then deploy.");
+  };
   const [logoError, setLogoError] = useState(false);
 
   const handleTemplateToggle = (type: string) => {
@@ -51,11 +111,17 @@ export default function AdminCertificateGeneratorPage() {
       );
       setInputId("DGG-TN-20260903");
     } else if (type === "prep") {
-      setInputTitle("8 Core Foundational DGG-Prep Program");
+      setInputTitle("DGG Prep Programme");
       setInputScope(
         "Digital Literacy, Web Architecture, UI/UX Systems, Programming Logic, React & Next.js Frameworks, Backend Server Mechanics, Relational Databases, and Cloud Integration with Supabase Workspace Hubs."
       );
       setInputId("DGG-PR-20260715");
+    } else if (type === "business") {
+      setInputTitle("DGG Business Startup Track");
+      setInputScope(
+        "CAC Registration, Corporate Entity Setup, Annual Returns, Tax & Regulatory Compliance, and Venture Operations Planning."
+      );
+      setInputId("DGG-BZ-20260715");
     } else if (type === "main") {
       setInputTitle("Advanced Course Certification");
       setInputScope(
@@ -76,17 +142,15 @@ export default function AdminCertificateGeneratorPage() {
     if (template === "teen-tech") codePrefix = "DGG-TN-";
     if (template === "prep") codePrefix = "DGG-PR-";
     if (template === "main") codePrefix = "DGG-MN-";
+    if (template === "business") codePrefix = "DGG-BZ-";
 
     const randomHash = Math.floor(10000000 + Math.random() * 90000000);
     setInputId(`${codePrefix}${randomHash}`);
-    
-    const randomScore = (Math.random() * (98 - 76) + 76).toFixed(2);
-    setInputScore(randomScore);
-    
-    toast.success("New Unique Tracking ID Instanced!");
+    toast.success("New unique credential ID generated.");
   };
 
   const resetConsoleForm = () => {
+    setLinked(null);
     setInputName("");
     setInputTitle("");
     setInputScope("");
@@ -127,22 +191,32 @@ export default function AdminCertificateGeneratorPage() {
           teamworkComment: inputTeamwork,
           hostComment: inputHost,
           ceoComment: inputCeo,
+          ...(linked
+            ? { userId: linked.userId, certificateType: linked.certificateType, courseId: linked.courseId }
+            : {}),
         }),
       });
 
       const data = await res.json();
 
       if (res.ok) {
-        toast.success("System Success: Credential live-activated inside public Registry!", {
-          id: loadingToast,
-        });
+        toast.success(
+          linked
+            ? "Certificate issued! The student can now download it from their Certificates page."
+            : "Certificate deployed to the public registry.",
+          { id: loadingToast }
+        );
+        if (linked) {
+          setLinked(null);
+          void loadCandidates();
+        }
       } else {
         toast.error(`Insertion Rejected: ${data.error || "Unknown error"}`, {
           id: loadingToast,
         });
       }
-    } catch (err: any) {
-      toast.error(`Database Connection Fault: ${err.message}`, {
+    } catch (err) {
+      toast.error(`Database Connection Fault: ${errorMessage(err)}`, {
         id: loadingToast,
       });
     } finally {
@@ -547,6 +621,81 @@ export default function AdminCertificateGeneratorPage() {
             </p>
           </div>
 
+          <div className="bg-white border border-[#ebe7f4] p-6 rounded-3xl shadow-xs space-y-4 text-left">
+            <div className="flex items-center justify-between gap-4">
+              <h2 className="text-xs font-black uppercase tracking-wider text-[#512d7c] flex items-center gap-2">
+                <Award size={16} /> Students Ready for Certificate ({candidates.length})
+              </h2>
+              <button
+                type="button"
+                onClick={() => void loadCandidates()}
+                className="text-[10px] font-black uppercase tracking-widest text-[#512d7c] underline bg-transparent border-0 cursor-pointer"
+              >
+                Refresh
+              </button>
+            </div>
+            {candidatesLoading ? (
+              <p className="text-xs text-slate-400">Loading…</p>
+            ) : candidates.length === 0 ? (
+              <p className="text-xs text-slate-500">
+                No students are waiting. When a student completes Prep, Business or a Main course on Advance, they appear here.
+              </p>
+            ) : (
+              <div className="overflow-x-auto">
+                <table className="w-full text-xs">
+                  <thead>
+                    <tr className="text-left text-[10px] uppercase tracking-wider text-slate-400">
+                      <th className="py-2 pr-4">Student</th>
+                      <th className="py-2 pr-4">Certificate</th>
+                      <th className="py-2 pr-4">Completed</th>
+                      <th className="py-2 pr-4">Avg score</th>
+                      <th className="py-2" />
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {candidates.map((c) => (
+                      <tr key={`${c.user_id}-${c.certificate_type}-${c.course_id ?? 0}`} className="border-t border-[#ebe7f4]">
+                        <td className="py-2 pr-4">
+                          <div className="font-bold text-slate-800">{c.full_name ?? "—"}</div>
+                          <div className="text-slate-400">{c.email}</div>
+                        </td>
+                        <td className="py-2 pr-4 font-semibold">
+                          {TYPE_LABEL[c.certificate_type ?? ""] ?? c.certificate_type}
+                          {c.certificate_type === "main" && c.course_title ? ` · ${c.course_title}` : ""}
+                        </td>
+                        <td className="py-2 pr-4">{c.completed_on ?? "—"}</td>
+                        <td className="py-2 pr-4">{c.average_score != null ? `${Number(c.average_score).toFixed(1)}%` : "—"}</td>
+                        <td className="py-2 text-right">
+                          <button
+                            type="button"
+                            onClick={() => prepareFromCandidate(c)}
+                            className="px-3 py-1.5 bg-[#512d7c] hover:bg-[#402263] text-white font-black text-[10px] uppercase tracking-wider rounded-lg border-0 cursor-pointer"
+                          >
+                            Prepare certificate
+                          </button>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            {linked && (
+              <div className="flex items-center justify-between gap-3 p-3 rounded-xl bg-purple-50 border border-purple-100 text-xs">
+                <span>
+                  Issuing for: <b className="text-[#512d7c]">{linked.label}</b>. Deploying will make it downloadable on their Certificates page.
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setLinked(null)}
+                  className="text-[10px] font-black uppercase text-slate-500 underline bg-transparent border-0 cursor-pointer"
+                >
+                  Unlink
+                </button>
+              </div>
+            )}
+          </div>
+
           <div className="grid grid-cols-1 xl:grid-cols-12 gap-8 items-start">
             
             <div className="xl:col-span-4 bg-white border border-[#ebe7f4] p-6 rounded-3xl shadow-xs space-y-6">
@@ -577,7 +726,8 @@ export default function AdminCertificateGeneratorPage() {
                     className="w-full p-3 bg-[#f8f7fc] border border-[#ebe7f4] rounded-xl text-xs font-medium focus:outline-none focus:border-[#512d7c] focus:bg-white transition"
                   >
                     <option value="teen-tech">Teen-Tech Seasonal Program</option>
-                    <option value="prep">8 Core Foundational DGG-Prep Program</option>
+                    <option value="prep">DGG Prep Programme</option>
+                    <option value="business">DGG Business Startup Track</option>
                     <option value="main">Advanced Course Certification</option>
                     <option value="custom">-- Custom System Track Entry --</option>
                   </select>

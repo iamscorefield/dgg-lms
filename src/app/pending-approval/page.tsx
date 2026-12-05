@@ -14,6 +14,7 @@ import {
   X,
   ExternalLink,
 } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type TutorPendingProfile = {
   id: string;
@@ -150,9 +151,9 @@ export default function TutorPendingApprovalPage() {
       setMessage(
         "Tutor & Faculty Terms acceptance recorded. Your profile is queued for Academic Admin verification."
       );
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      setError(err.message || "Failed to record Tutor Terms acceptance.");
+      setError(errorMessage(err, "Failed to record Tutor Terms acceptance."));
     } finally {
       setSubmitting(false);
     }

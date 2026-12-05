@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element -- plain <img> on purpose: avatars come from an external reviews service. */
 "use client";
 
 import React, { useState, useEffect, useRef } from 'react';
@@ -7,6 +8,9 @@ import { motion, AnimatePresence } from 'framer-motion';
 const REVIEWS_BACKEND_URL = "https://script.google.com/macros/s/AKfycbwAiRe3dNTMgeLLlnGVSHiQZ7Xd0god9xQS7U_5-Aa-JVzIyIOC5gCm-0ktOpJS8WiL/exec";
 const MAIN_SITE_REVIEWS_URL = "https://dglobalgrowthfield.com/reviews";
 
+// Targets strictly LMS and Tech training tracks
+const TARGET_CATEGORIES = ["Internship & Accelerator", "Enterprise Software & LMS"];
+
 export default function ReviewsSocialProofToast() {
   const [reviews, setReviews] = useState([]);
   const [batch, setBatch] = useState([]);
@@ -14,9 +18,6 @@ export default function ReviewsSocialProofToast() {
   const [driftDirection, setDriftDirection] = useState("right-to-left");
   const currentIndexRef = useRef(0);
   const hideTimerRef = useRef(null);
-
-  // Targets strictly LMS and Tech training tracks
-  const targetCategories = ["Internship & Accelerator", "Enterprise Software & LMS"];
 
   // 1. Fetch live approved reviews via JSONP
   useEffect(() => {
@@ -28,7 +29,7 @@ export default function ReviewsSocialProofToast() {
       if (script.parentNode) document.body.removeChild(script);
 
       if (data && data.status === "success" && Array.isArray(data.reviews)) {
-        const filtered = data.reviews.filter((r) => targetCategories.includes(r.vertical));
+        const filtered = data.reviews.filter((r) => TARGET_CATEGORIES.includes(r.vertical));
         setReviews(filtered);
       }
     };
@@ -48,32 +49,33 @@ export default function ReviewsSocialProofToast() {
   }, []);
 
   // 2. Trigger Batch Every 55 Seconds with 10s Drift Duration
-  const showNextBatch = () => {
-    if (!reviews.length) return;
-
-    const batchSize = Math.min(2, reviews.length);
-    const selected = [];
-
-    for (let i = 0; i < batchSize; i++) {
-      const idx = (currentIndexRef.current + i) % reviews.length;
-      selected.push(reviews[idx]);
-    }
-
-    currentIndexRef.current = (currentIndexRef.current + batchSize) % reviews.length;
-    
-    // Toggle direction: Right-to-Left vs Left-to-Right
-    setDriftDirection((prev) => (prev === "right-to-left" ? "left-to-right" : "right-to-left"));
-    setBatch(selected);
-    setIsVisible(true);
-
-    if (hideTimerRef.current) clearTimeout(hideTimerRef.current);
-    hideTimerRef.current = setTimeout(() => {
-      setIsVisible(false);
-    }, 10000); // 10 seconds total on-screen drift
-  };
 
   useEffect(() => {
     if (!reviews.length) return;
+
+    const showNextBatch = () => {
+      if (!reviews.length) return;
+
+      const batchSize = Math.min(2, reviews.length);
+      const selected = [];
+
+      for (let i = 0; i < batchSize; i++) {
+        const idx = (currentIndexRef.current + i) % reviews.length;
+        selected.push(reviews[idx]);
+      }
+
+      currentIndexRef.current = (currentIndexRef.current + batchSize) % reviews.length;
+      
+      // Toggle direction: Right-to-Left vs Left-to-Right
+      setDriftDirection((prev) => (prev === "right-to-left" ? "left-to-right" : "right-to-left"));
+      setBatch(selected);
+      setIsVisible(true);
+
+      if (hideTimerRef.current) clearTimeout(hideTimerRef.current);
+      hideTimerRef.current = setTimeout(() => {
+        setIsVisible(false);
+      }, 10000); // 10 seconds total on-screen drift
+    };
 
     // First appearance after 4 seconds
     const firstTimeout = setTimeout(() => {
@@ -166,7 +168,7 @@ export default function ReviewsSocialProofToast() {
                   </div>
 
                   <p className="text-[10px] text-slate-800 font-bold leading-snug line-clamp-2 mt-0.5">
-                    "{item.headline}"
+                    &quot;{item.headline}&quot;
                   </p>
 
                   <div className="flex items-center justify-between gap-1 mt-2 text-[8px] text-slate-400 font-medium">

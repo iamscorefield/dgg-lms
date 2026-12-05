@@ -1,6 +1,8 @@
+import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import ChatPopup from "@/components/ChatPopup";
 import { createServer } from "@/lib/supabase-server";
+import { loadMyCourseProgress } from "@/lib/course-progress";
 import { redirect } from "next/navigation";
 import {
   BookOpen,
@@ -17,14 +19,14 @@ import {
 export default async function StudentDashboard() {
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
-  const studentId = session.user.id;
+  const studentId = user.id;
 
   // 1. Load Profile & Gate Pending/Suspended Students
   const { data: profile } = await supabase
@@ -44,39 +46,23 @@ export default async function StudentDashboard() {
     .eq("student_id", studentId)
     .eq("payment_status", "paid");
 
-  // 3. Fetch Real-time Progress Map Matrix for calculations
-  const { data: userProgress } = await supabase
-    .from("user_enrollments")
-    .select("course_id, status, progress_map")
-    .eq("user_id", studentId);
-
-  // Map progress markers using an index object dictionary for O(1) page checks
+  // 3. Progress per course (a module counts when lessons + assessments are done)
+  const progressList = await loadMyCourseProgress(supabase, studentId);
   const trackingMap: Record<string, { status: string; pct: number }> = {};
-  let completedCount = 0;
-  let prepCompleted = 0;
+  progressList.forEach((p) => {
+    trackingMap[String(p.id)] = { status: p.status, pct: p.pct };
+  });
+  const completedCount = progressList.filter((p) => p.status === "completed").length;
+  const prepList = progressList.filter((p) => p.courseType === "prep");
+  const prepCompleted = prepList.filter((p) => p.status === "completed").length;
+  const prepTotal = prepList.length;
 
-  if (userProgress) {
-    userProgress.forEach((item) => {
-      const percentage = item.progress_map?.completed_percentage ?? 0;
-      trackingMap[item.course_id] = {
-        status: item.status,
-        pct: percentage,
-      };
-      if (item.status === "completed") {
-        completedCount++;
-        if (item.course_id.startsWith("prep-")) {
-          prepCompleted++;
-        }
-      }
-    });
-  }
-
-  // Earned certs calculation: 1 if all 8 prep modules are done, plus any completed paid main modules
-  const earnedCertificatesCount =
-    (prepCompleted === 8 ? 1 : 0) +
-    (enrollments?.filter(
-      (e) => trackingMap[e.courses?.id]?.status === "completed"
-    ).length || 0);
+  // Certificates earned = official certificates issued by the admin team.
+  const { count: issuedCertificates } = await supabase
+    .from("admin_ledgers")
+    .select("id", { count: "exact", head: true })
+    .eq("user_id", studentId);
+  const earnedCertificatesCount = issuedCertificates ?? 0;
 
   return (
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased selection:bg-[#512d7c]/10">
@@ -174,9 +160,7 @@ export default async function StudentDashboard() {
                 Active In-Progress
               </span>
               <span className="text-2xl font-black text-slate-900 block mt-0.5">
-                {(enrollments?.length || 0) +
-                  (userProgress?.filter((p) => p.status === "in_progress")
-                    .length || 0)}
+                {progressList.filter((p) => p.status === "in_progress").length}
               </span>
             </div>
           </div>
@@ -201,16 +185,16 @@ export default async function StudentDashboard() {
                 <p className="text-sm font-medium text-slate-500">
                   No core premium training tracks mapped onto your profile yet.
                 </p>
-                <a
+                <Link
                   href="/dashboard/courses"
                   className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#512d7c] text-white text-xs font-black uppercase tracking-wider rounded-xl hover:bg-[#3f2160] transition border-0 cursor-pointer"
                 >
                   Browse Academy Tracks <ArrowRight size={12} />
-                </a>
+                </Link>
               </div>
             ) : (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                {enrollments?.map((enrollment: any) => {
+                {enrollments?.map((enrollment) => {
                   const courseIdKey = enrollment.courses?.id;
                   const progressState = trackingMap[courseIdKey] || {
                     status: "not_started",
@@ -225,8 +209,8 @@ export default async function StudentDashboard() {
                       <div className="space-y-3">
                         <div className="flex items-center justify-between">
                           <span className="text-[9px] font-mono font-black text-white bg-[#512d7c] px-2 py-0.5 rounded-md uppercase tracking-wider">
-                            {enrollment.courses?.type
-                              ? enrollment.courses.type.replace("_", " ")
+                            {enrollment.courses?.course_type
+                              ? enrollment.courses.course_type.replace("_", " ")
                               : "Core Module"}
                           </span>
                           <span
@@ -301,16 +285,16 @@ export default async function StudentDashboard() {
               <div className="p-3 bg-purple-50/40 rounded-xl border border-purple-100/50 flex justify-between items-center text-[11px] font-bold text-slate-500 font-mono">
                 <span>Completed Sequence Node Tracks:</span>
                 <span className="text-[#512d7c] font-black text-sm">
-                  {prepCompleted}/8
+                  {prepCompleted}/{prepTotal}
                 </span>
               </div>
 
-              <a
+              <Link
                 href="/dashboard/precourse"
                 className="inline-flex w-full items-center justify-center gap-1.5 py-3 bg-[#f2b42c] hover:bg-[#d9a123] text-black text-xs font-black uppercase tracking-widest rounded-xl transition border-0 shadow-2xs cursor-pointer"
               >
                 Access Prep Portal <ArrowRight size={13} />
-              </a>
+              </Link>
             </div>
           </div>
         </div>

@@ -5,20 +5,16 @@ import { redirect } from "next/navigation";
 export default async function Dashboard() {
   const supabase = await createServer();
 
+  // getUser() validates the token with Supabase Auth (getSession() only reads the cookie).
   const {
-    data: { session },
-    error: sessionError,
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (sessionError) {
-    console.error("Dashboard session error:", sessionError);
-  }
-
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
-  const authUserId = session.user.id;
+  const authUserId = user.id;
 
   const { data: profile, error: profileError } = await supabase
     .from("profiles")
@@ -27,7 +23,10 @@ export default async function Dashboard() {
     .maybeSingle();
 
   if (profileError) {
+    // Never guess a role when the database errors: that is how admins and
+    // tutors used to land on the student dashboard. Surface it instead.
     console.error("Error loading profile for dashboard:", profileError);
+    throw new Error("We couldn't load your account. Please refresh, or contact support.");
   }
 
   const role = profile?.role;

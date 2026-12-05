@@ -40,20 +40,26 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
     setLoading(true);
     const supabase = createBrowser();
 
-    // 1) Create auth user with comprehensive user metadata targets
+    // Everything is sent as signup metadata. The database's handle_new_user()
+    // trigger creates the profile (role, status 'under_review', student details)
+    // and the tutor application at account creation. This works even though
+    // the user is not logged in until they confirm their email.
+    const isTutor = roleChoice === "tutor";
     const { data: authData, error: authError } = await supabase.auth.signUp({
       email,
       password,
       options: {
         data: {
           full_name: fullName,
-          role: roleChoice === "student" ? "student" : "pending_tutor",
-          ...(roleChoice === "student" && {
-            whatsapp_number: whatsappNumber,
-            institution_name: institutionName,
-            discipline: discipline,
-            education_level: educationLevel,
-          }),
+          role: isTutor ? "pending_tutor" : "student",
+          ...(isTutor
+            ? { experience, qualifications, motivation }
+            : {
+                whatsapp_number: whatsappNumber,
+                institution_name: institutionName,
+                discipline: discipline,
+                education_level: educationLevel,
+              }),
         },
         emailRedirectTo: `${process.env.NEXT_PUBLIC_SITE_URL}/dashboard`,
       },
@@ -65,63 +71,11 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
       return;
     }
 
-    const userId = authData.user.id;
-
-    // 2) If they chose tutor, create tutor_application + set profile.role = 'pending_tutor'
-    if (roleChoice === "tutor") {
-      const { error: appError } = await supabase
-        .from("tutor_applications")
-        .insert({
-          user_id: userId,
-          experience,
-          qualifications,
-          motivation,
-          status: "pending",
-        });
-
-      if (appError) {
-        toast.error("Application failed: " + appError.message);
-        setLoading(false);
-        return;
-      }
-
-      const { error: profileError } = await supabase
-        .from("profiles")
-        .update({
-          role: "pending_tutor",
-          status: "under_review",
-        })
-        .eq("id", userId);
-
-      if (profileError) {
-        toast.error("Could not update role: " + profileError.message);
-        setLoading(false);
-        return;
-      }
-
-      toast.success("Tutor application submitted! Check your email to confirm.");
-    } else {
-      // Explicitly sync student details and enforce 'under_review' gate until Admin approval
-      const { error: studentProfileError } = await supabase
-        .from("profiles")
-        .update({
-          whatsapp_number: whatsappNumber,
-          institution_name: institutionName,
-          discipline: discipline,
-          education_level: educationLevel,
-          status: "under_review",
-        })
-        .eq("id", userId);
-
-      if (studentProfileError) {
-        console.warn(
-          "Profile table sync failed, fallback to auth meta:",
-          studentProfileError.message
-        );
-      }
-
-      toast.success("Check your email to confirm signup!");
-    }
+    toast.success(
+      isTutor
+        ? "Tutor application submitted! Check your email to confirm."
+        : "Check your email to confirm signup!"
+    );
 
     router.push("/login");
     setLoading(false);

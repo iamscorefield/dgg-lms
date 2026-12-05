@@ -17,6 +17,7 @@ import {
   Plus,
   Trash2,
 } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type TutorProfile = {
   full_name: string;
@@ -135,7 +136,6 @@ export default function TutorProfilePage() {
       const rawSchool =
         data?.school_institution ??
         data?.institution_name ??
-        data?.school ??
         "";
 
       setProfile({
@@ -208,9 +208,9 @@ export default function TutorProfilePage() {
 
       setProfile((prev) => ({ ...prev, avatar_url: publicUrl }));
       setSuccess("Profile photo updated!");
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      setError(err.message || "Failed to upload photo.");
+      setError(errorMessage(err, "Failed to upload photo."));
     } finally {
       setUploadingAvatar(false);
     }
@@ -308,8 +308,8 @@ export default function TutorProfilePage() {
       setNewModule("");
       setSuccess("Faculty profile updated successfully.");
       setIsEditing(false);
-    } catch (err: any) {
-      setError(err.message || "Something went wrong");
+    } catch (err) {
+      setError(errorMessage(err, "Something went wrong"));
     } finally {
       setSaving(false);
     }

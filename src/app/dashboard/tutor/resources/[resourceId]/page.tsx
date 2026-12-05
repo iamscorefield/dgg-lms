@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
@@ -20,10 +21,10 @@ async function createModule(formData: FormData) {
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -62,10 +63,10 @@ async function createItem(formData: FormData) {
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -111,10 +112,10 @@ export default async function TutorResourceDetailPage(
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -122,7 +123,7 @@ export default async function TutorResourceDetailPage(
     .from("tutor_resources")
     .select("id, title, content, video_url, pdf_url, created_at")
     .eq("id", resourceId)
-    .eq("tutor_id", session.user.id)
+    .eq("tutor_id", user.id)
     .maybeSingle();
 
   if (resourceError || !resource) {
@@ -153,13 +154,13 @@ export default async function TutorResourceDetailPage(
     console.error("Error loading tutor resource modules:", modulesError);
   }
 
-  const modules: ModuleRow[] = (modulesData || []).map((m: any) => ({
+  const modules: ModuleRow[] = (modulesData || []).map((m) => ({
     id: m.id,
     title: m.title,
     summary: m.summary,
     sort_order: m.sort_order,
     items:
-      (m.tutor_resource_items || []).map((it: any) => ({
+      (m.tutor_resource_items || []).map((it) => ({
         id: it.id,
         item_type: it.item_type,
         title: it.title,
@@ -186,12 +187,12 @@ export default async function TutorResourceDetailPage(
                 Created on {new Date(resource.created_at).toLocaleDateString()}
               </p>
             </div>
-            <a
+            <Link
               href="/dashboard/tutor/resources"
               className="inline-flex items-center justify-center rounded-full border border-gray-300 bg-white px-4 py-2 text-[11px] font-medium text-gray-700 hover:bg-gray-50"
             >
               ← Back to resources
-            </a>
+            </Link>
           </div>
 
           {/* Resource overview */}

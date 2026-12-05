@@ -7,17 +7,17 @@ async function saveAssignment(formData: FormData) {
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
   const { data: profile } = await supabase
     .from("profiles")
     .select("role")
-    .eq("id", session.user.id)
+    .eq("id", user.id)
     .maybeSingle();
 
   if (!profile || profile.role !== "admin") {
@@ -40,29 +40,13 @@ async function saveAssignment(formData: FormData) {
     .order("id", { ascending: false })
     .limit(1);
 
-  let enrollmentId: number | string;
-
-  if (existingEnrollments && existingEnrollments.length > 0) {
-    enrollmentId = existingEnrollments[0].id;
-  } else {
-    const { data: insertedEnrollment, error: insertEnrError } = await supabase
-      .from("enrollments")
-      .insert({
-        student_id: studentId,
-        payment_status: "admin_assigned",
-        access_tier: "one_on_one",
-        unlocked_modules: 1,
-      })
-      .select("id")
-      .single();
-
-    if (insertEnrError || !insertedEnrollment) {
-      console.error("Error creating enrollment for assignment:", insertEnrError);
-      return;
-    }
-
-    enrollmentId = insertedEnrollment.id;
+  // A 1-to-1 assignment hangs off a course enrollment. The old code tried to
+  // invent an enrollment with no course and an invalid status, which the
+  // database always rejected, so the assignment silently failed.
+  if (!existingEnrollments || existingEnrollments.length === 0) {
+    redirect("/dashboard/admin/assignments?error=no_enrollment");
   }
+  const enrollmentId = existingEnrollments[0].id;
 
   if (assignmentIdRaw) {
     const { error: updateError } = await supabase
@@ -77,6 +61,7 @@ async function saveAssignment(formData: FormData) {
 
     if (updateError) {
       console.error("Error switching tutor assignment:", updateError);
+      redirect("/dashboard/admin/assignments?error=save_failed");
     }
   } else {
     const { error: insertError } = await supabase
@@ -90,26 +75,40 @@ async function saveAssignment(formData: FormData) {
 
     if (insertError) {
       console.error("Error creating 1-on-1 assignment:", insertError);
+      redirect("/dashboard/admin/assignments?error=save_failed");
     }
   }
 
-  redirect("/dashboard/admin/assignments");
+  redirect("/dashboard/admin/assignments?saved=1");
 }
 
-export default async function AdminAssignmentsPage() {
+const ASSIGNMENT_MESSAGES: Record<string, string> = {
+  no_enrollment:
+    "This student has no course enrollment yet. Enroll them in a course first, then assign a tutor.",
+  save_failed: "The assignment could not be saved. Please try again.",
+};
+
+export default async function AdminAssignmentsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ error?: string; saved?: string }>;
+}) {
+  const { error: errorKey, saved } = await searchParams;
+  const errorMessage = errorKey ? ASSIGNMENT_MESSAGES[errorKey] : null;
+
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
   const { data: profile } = await supabase
     .from("profiles")
     .select("role")
-    .eq("id", session.user.id)
+    .eq("id", user.id)
     .maybeSingle();
 
   if (profile?.role !== "admin") {
@@ -143,7 +142,7 @@ export default async function AdminAssignmentsPage() {
   }
 
   const enrollmentIds = Array.from(
-    new Set((assignments || []).map((a: any) => a.enrollment_id).filter(Boolean))
+    new Set((assignments || []).map((a) => a.enrollment_id).filter(Boolean))
   );
 
   const { data: enrollmentsList } =
@@ -152,25 +151,25 @@ export default async function AdminAssignmentsPage() {
           .from("enrollments")
           .select("id, student_id, course_id")
           .in("id", enrollmentIds)
-      : { data: [] as any[] };
+      : { data: [] as never[] };
 
   const courseIds = Array.from(
-    new Set((enrollmentsList || []).map((e: any) => e.course_id).filter(Boolean))
+    new Set((enrollmentsList || []).map((e) => e.course_id).filter(Boolean))
   );
 
   const { data: coursesList } =
     courseIds.length > 0
       ? await supabase.from("courses").select("id, title").in("id", courseIds)
-      : { data: [] as any[] };
+      : { data: [] as never[] };
 
   const studentMap = new Map(
-    (students || []).map((s: any) => [s.id, s.full_name || s.email || s.id])
+    (students || []).map((s) => [s.id, s.full_name || s.email || s.id])
   );
   const enrollmentMap = new Map(
-    (enrollmentsList || []).map((e: any) => [e.id, e])
+    (enrollmentsList || []).map((e) => [e.id, e])
   );
   const courseMap = new Map(
-    (coursesList || []).map((c: any) => [c.id, c.title])
+    (coursesList || []).map((c) => [c.id, c.title])
   );
 
   return (
@@ -185,6 +184,17 @@ export default async function AdminAssignmentsPage() {
           Select a student and a tutor from the dropdowns to assign or switch a
           tutor in <code className="text-xs">one_on_one_assignments</code>.
         </p>
+
+        {errorMessage && (
+          <div role="alert" className="mb-6 max-w-2xl rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
+            {errorMessage}
+          </div>
+        )}
+        {saved && !errorMessage && (
+          <div role="status" className="mb-6 max-w-2xl rounded-xl border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-700">
+            Tutor assignment saved.
+          </div>
+        )}
 
         <div className="bg-white rounded-2xl shadow-sm p-6 mb-8 border border-gray-100">
           <h2 className="text-lg font-bold text-[#512d7c] mb-4">
@@ -207,7 +217,7 @@ export default async function AdminAssignmentsPage() {
                 <option value="" disabled>
                   Select a student...
                 </option>
-                {(students || []).map((st: any) => (
+                {(students || []).map((st) => (
                   <option key={st.id} value={st.id}>
                     {st.full_name || st.email || st.id}
                   </option>
@@ -228,7 +238,7 @@ export default async function AdminAssignmentsPage() {
                 <option value="" disabled>
                   Select a tutor...
                 </option>
-                {(tutors || []).map((tu: any) => (
+                {(tutors || []).map((tu) => (
                   <option key={tu.id} value={tu.id}>
                     {tu.full_name || tu.email || tu.id}
                     {tu.status && tu.status !== "active" ? ` (${tu.status})` : ""}
@@ -289,7 +299,7 @@ export default async function AdminAssignmentsPage() {
                 </tr>
               </thead>
               <tbody>
-                {assignments.map((item: any) => {
+                {assignments.map((item) => {
                   const enr = enrollmentMap.get(item.enrollment_id);
                   const stName = enr?.student_id
                     ? studentMap.get(enr.student_id) || enr.student_id
@@ -334,7 +344,7 @@ export default async function AdminAssignmentsPage() {
                             defaultValue={item.tutor_id}
                             className="px-2.5 py-1.5 border border-gray-300 rounded-lg text-xs text-black bg-white"
                           >
-                            {(tutors || []).map((tu: any) => (
+                            {(tutors || []).map((tu) => (
                               <option key={tu.id} value={tu.id}>
                                 {tu.full_name || tu.email || tu.id}
                               </option>

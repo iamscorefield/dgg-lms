@@ -1,4 +1,6 @@
+/* eslint-disable @next/next/no-img-element -- plain <img> on purpose: logo sized by responsive height classes with auto width. */
 "use client";
+import Link from "next/link";
 
 import { useState, useEffect, useRef, FormEvent } from "react";
 import { createClient } from "@supabase/supabase-js";
@@ -240,13 +242,13 @@ export default function NavBar() {
         >
           {/* 1. LEFT SEGMENT: BRAND LOGO */}
           <div className="flex items-center flex-shrink-0">
-            <a href="/" className="flex items-center">
+            <Link href="/" className="flex items-center">
               <img
                 src="/images/logo.png"
                 alt="DGG Academy"
                 className="h-6 xs:h-7 sm:h-10 object-contain"
               />
-            </a>
+            </Link>
           </div>
 
           {/* 2. MIDDLE SEGMENT: CENTRAL HUB CONSOLE */}

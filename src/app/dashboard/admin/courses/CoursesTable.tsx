@@ -3,6 +3,7 @@
 import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { createBrowser } from "@/lib/supabase-client";
+import { errorMessage } from "@/lib/errors";
 
 type Course = {
   id: string | number;
@@ -62,7 +63,7 @@ export default function CoursesTable({ initialCourses }: Props) {
       const { error: deleteError } = await supabase
         .from("courses")
         .delete()
-        .eq("id", deleteId);
+        .eq("id", Number(deleteId));
 
       if (deleteError) {
         console.error(deleteError);
@@ -76,8 +77,8 @@ export default function CoursesTable({ initialCourses }: Props) {
       startTransition(() => {
         router.refresh();
       });
-    } catch (err: any) {
-      setError(err.message || "Something went wrong while deleting");
+    } catch (err) {
+      setError(errorMessage(err, "Something went wrong while deleting"));
     } finally {
       setIsDeleting(false);
     }

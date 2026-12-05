@@ -15,6 +15,7 @@ import {
   PlayCircle,
   ExternalLink,
 } from "lucide-react";
+import { errorMessage } from "@/lib/errors";
 
 type PendingProfile = {
   id: string;
@@ -134,9 +135,9 @@ export default function StudentPendingApprovalPage() {
       setMessage(
         "Terms of Service acceptance recorded. Watch the LMS walkthrough below while your profile awaits Academic Admin approval."
       );
-    } catch (err: any) {
+    } catch (err) {
       console.error(err);
-      setError(err.message || "Failed to record Terms acceptance.");
+      setError(errorMessage(err, "Failed to record Terms acceptance."));
     } finally {
       setSubmitting(false);
     }

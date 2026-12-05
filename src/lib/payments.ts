@@ -1,0 +1,169 @@
+// src/lib/payments.ts
+// Single source of truth for turning a *verified* Paystack charge into access.
+// Used by both the Paystack webhook and the /api/paystack/verify route, so a
+// payment is applied identically whichever arrives first (idempotent).
+import "server-only";
+import { createAdminClient } from "@/lib/supabase-admin";
+import type { TablesInsert } from "@/lib/database.types";
+
+const PAYSTACK_BASE_URL = "https://api.paystack.co";
+
+/** Fixed-price bundles, in NGN. Keep in sync with the intro pages. */
+export const BUNDLE_PRICES_NGN = {
+  prep: 75_000,
+  business: 100_000,
+} as const;
+
+export type Bundle = keyof typeof BUNDLE_PRICES_NGN;
+export type MainTier = "basic" | "standard" | "advance";
+
+export type PaystackTransaction = {
+  status?: string;
+  reference: string;
+  amount: number; // kobo
+  currency?: string;
+  metadata?: Record<string, unknown> | string | null;
+};
+
+export type ApplyResult =
+  | { ok: true; applied: string }
+  | { ok: false; status: number; error: string };
+
+export function normalizeMainTier(raw: unknown): MainTier | null {
+  const val = String(raw ?? "").toLowerCase().trim();
+  return val === "basic" || val === "standard" || val === "advance" ? val : null;
+}
+
+export function unlockedModulesForTier(tier: MainTier): number {
+  if (tier === "basic") return 2;
+  if (tier === "standard") return 4;
+  return 7;
+}
+
+function parseMetadata(raw: PaystackTransaction["metadata"]): Record<string, unknown> {
+  if (!raw) return {};
+  if (typeof raw === "string") {
+    try {
+      return JSON.parse(raw) as Record<string, unknown>;
+    } catch {
+      return {};
+    }
+  }
+  return raw;
+}
+
+/** Recognises both the legacy `tier` field and the `course_bundle` field the intro pages send. */
+function resolveBundle(meta: Record<string, unknown>): Bundle | null {
+  const tier = String(meta.tier ?? "").toLowerCase();
+  const bundle = String(meta.course_bundle ?? "").toLowerCase();
+  if (tier === "prep" || bundle === "dgg_prep_main") return "prep";
+  if (tier === "business" || bundle === "dgg_business_main") return "business";
+  return null;
+}
+
+/** Server-to-server check with Paystack; never trust the browser's word that a payment succeeded. */
+export async function fetchVerifiedTransaction(
+  reference: string
+): Promise<PaystackTransaction | null> {
+  const secret = process.env.PAYSTACK_SECRET_KEY;
+  if (!secret) throw new Error("PAYSTACK_SECRET_KEY is not configured");
+
+  const res = await fetch(
+    `${PAYSTACK_BASE_URL}/transaction/verify/${encodeURIComponent(reference)}`,
+    { headers: { Authorization: `Bearer ${secret}` }, cache: "no-store" }
+  );
+  if (!res.ok) return null;
+
+  const json = (await res.json()) as { status?: boolean; data?: PaystackTransaction };
+  if (!json.status || !json.data || json.data.status !== "success") return null;
+  return json.data;
+}
+
+/**
+ * Apply a successful Paystack charge. `expectedUserId`, when given, must match
+ * the charge's metadata (stops one user claiming another user's payment).
+ */
+export async function applySuccessfulCharge(
+  tx: PaystackTransaction,
+  expectedUserId?: string
+): Promise<ApplyResult> {
+  const meta = parseMetadata(tx.metadata);
+  const userId = typeof meta.user_id === "string" ? meta.user_id : null;
+  const amountKobo = Number(tx.amount || 0);
+
+  if (!userId) return { ok: false, status: 400, error: "Missing user_id in metadata" };
+  if (expectedUserId && expectedUserId !== userId) {
+    return { ok: false, status: 403, error: "Payment belongs to a different user" };
+  }
+  if (tx.currency && tx.currency !== "NGN") {
+    return { ok: false, status: 400, error: "Unsupported currency" };
+  }
+
+  const db = createAdminClient();
+
+  // CASE 1: fixed-price bundle (Prep / Business)
+  const bundle = resolveBundle(meta);
+  if (bundle) {
+    if (amountKobo < BUNDLE_PRICES_NGN[bundle] * 100) {
+      return { ok: false, status: 400, error: "Amount mismatch" };
+    }
+    const field = bundle === "prep" ? { prep_paid: true } : { business_paid: true };
+    const { error } = await db.from("profiles").update(field).eq("id", userId);
+    if (error) {
+      console.error("applySuccessfulCharge: bundle update failed", error);
+      return { ok: false, status: 500, error: "Database update failed" };
+    }
+    return { ok: true, applied: bundle };
+  }
+
+  // CASE 2: course enrollment (optionally tiered)
+  const courseId = Number(meta.course_id);
+  if (!Number.isFinite(courseId) || courseId <= 0) {
+    return { ok: false, status: 400, error: "Missing course_id metadata" };
+  }
+
+  const { data: course, error: courseError } = await db
+    .from("courses")
+    .select("id, course_type, price, basic_price, standard_price, advance_price")
+    .eq("id", courseId)
+    .maybeSingle();
+
+  if (courseError || !course) return { ok: false, status: 404, error: "Course not found" };
+
+  const isMain = String(course.course_type ?? "").toLowerCase() === "main";
+  const tier = isMain ? normalizeMainTier(meta.main_tier ?? meta.tier) : null;
+
+  let expectedNgn = Number(course.price ?? 0);
+  if (tier === "basic") expectedNgn = Number(course.basic_price ?? course.price ?? 0);
+  if (tier === "standard") expectedNgn = Number(course.standard_price ?? 0);
+  if (tier === "advance") expectedNgn = Number(course.advance_price ?? 0);
+
+  if (expectedNgn > 0 && amountKobo !== Math.round(expectedNgn * 100)) {
+    return { ok: false, status: 400, error: "Amount mismatch" };
+  }
+
+  const fields: TablesInsert<"enrollments"> = {
+    student_id: userId,
+    course_id: courseId,
+    payment_status: "paid",
+    payment_reference: tx.reference,
+    enrolled_at: new Date().toISOString(),
+  };
+  if (tier) {
+    fields.access_tier = tier;
+    fields.unlocked_modules = unlockedModulesForTier(tier);
+  }
+
+  // Upsert on the (student_id, course_id) unique key, so a missing pending row
+  // can never cause a paid student to be left without an enrollment.
+  const { error: upsertError } = await db
+    .from("enrollments")
+    .upsert(fields, { onConflict: "student_id,course_id" });
+
+  if (upsertError) {
+    console.error("applySuccessfulCharge: enrollment upsert failed", upsertError);
+    return { ok: false, status: 500, error: "Database update failed" };
+  }
+
+  return { ok: true, applied: `course:${courseId}${tier ? `:${tier}` : ""}` };
+}

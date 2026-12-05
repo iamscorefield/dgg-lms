@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
+import { errorMessage } from "@/lib/errors";
 
 type Lesson = {
   id: string;
@@ -27,7 +28,7 @@ type Assessment = {
 type ModuleInfo = {
   id: string;
   title: string;
-  course_id: string;
+  course_id: number;
 };
 
 export default function AdminModulePage() {
@@ -102,8 +103,8 @@ export default function AdminModulePage() {
         }
 
         setAssessments((assessmentsData || []) as Assessment[]);
-      } catch (err: any) {
-        setError(err.message || "Something went wrong loading module");
+      } catch (err) {
+        setError(errorMessage(err, "Something went wrong loading module"));
       } finally {
         setLoading(false);
       }
@@ -149,8 +150,8 @@ export default function AdminModulePage() {
       setNewLessonDescription("");
       setNewLessonVideoUrl("");
       setNewLessonPdfUrl("");
-    } catch (err: any) {
-      setError(err.message || "Something went wrong saving lesson");
+    } catch (err) {
+      setError(errorMessage(err, "Something went wrong saving lesson"));
     } finally {
       setSaving(false);
     }
@@ -193,8 +194,8 @@ export default function AdminModulePage() {
       setNewAssessmentType("assignment");
       setNewAssessmentPoints("");
       setNewAssessmentPdfUrl("");
-    } catch (err: any) {
-      setError(err.message || "Something went wrong saving assessment");
+    } catch (err) {
+      setError(errorMessage(err, "Something went wrong saving assessment"));
     } finally {
       setSaving(false);
     }

@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback } from "react";
 import { format, addDays, startOfWeek, isSameDay } from "date-fns";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
+import { errorMessage } from "@/lib/errors";
 
 interface StudySlot {
   id?: string;
@@ -26,7 +27,7 @@ export default function CalendarSlider() {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [editingIndex, setEditingIndex] = useState<number | null>(null);
   
-  const [inputLabel, setInputLabel] = useState("");
+  const [, setInputLabel] = useState("");
   const [inputCourse, setInputCourse] = useState("");
   const [inputModule, setInputModule] = useState(1);
   const [inputLesson, setInputLesson] = useState(1);
@@ -66,7 +67,7 @@ export default function CalendarSlider() {
       if (error) throw error;
 
       if (data && data.length > 0) {
-        const mappedGrid: StudySlot[] = data.map((row: any) => {
+        const mappedGrid: StudySlot[] = data.map((row) => {
           // Helper to convert 24h format database time back to frontend display range string
           const dbTime = row.start_time.substring(0, 5);
           let timeRangeString = `${dbTime} Allocation Unit`;
@@ -92,8 +93,8 @@ export default function CalendarSlider() {
       } else {
         setScheduleGrid(defaultBlueprint());
       }
-    } catch (err: any) {
-      console.error("Database fetch error:", err.message);
+    } catch (err) {
+      console.error("Database fetch error:", errorMessage(err));
     } finally {
       setLoading(false);
     }
@@ -177,8 +178,8 @@ export default function CalendarSlider() {
       toast.success("Schedule committed securely to database!");
       setIsModalOpen(false);
       fetchDaySchedule(selectedDate);
-    } catch (err: any) {
-      toast.error(`Database error: ${err.message}`);
+    } catch (err) {
+      toast.error(`Database error: ${errorMessage(err)}`);
     }
   };
 
@@ -201,8 +202,8 @@ export default function CalendarSlider() {
       updated[index].email_reminder_enabled = !currentVal;
       setScheduleGrid(updated);
       toast.success(!currentVal ? "Hourly Email Alert Active via Resend Node" : "Email alerts paused.");
-    } catch (err: any) {
-      toast.error(err.message);
+    } catch (err) {
+      toast.error(errorMessage(err));
     }
   };
 
@@ -227,8 +228,8 @@ export default function CalendarSlider() {
 
       toast.success("DGG 4-Hour Matrix written successfully!");
       fetchDaySchedule(selectedDate);
-    } catch (err: any) {
-      toast.error(err.message);
+    } catch (err) {
+      toast.error(errorMessage(err));
     }
   };
 

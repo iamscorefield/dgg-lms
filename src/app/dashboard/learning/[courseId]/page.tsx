@@ -53,10 +53,10 @@ export default async function LearningPage(
 
   const supabase = await createServer();
   const {
-    data: { session },
-  } = await supabase.auth.getSession();
+    data: { user },
+  } = await supabase.auth.getUser();
 
-  if (!session) {
+  if (!user) {
     redirect("/login");
   }
 
@@ -69,7 +69,7 @@ export default async function LearningPage(
   const { data: profile, error: profileError } = await supabase
     .from("profiles")
     .select("prep_paid, business_paid")
-    .eq("id", session.user.id)
+    .eq("id", user.id)
     .single();
 
   if (profileError || !profile) {
@@ -88,28 +88,13 @@ export default async function LearningPage(
   }
 
   // 3) Check paid enrollment (including optional tier columns)
-  let paidEnrollment: Record<string, any> | null = null;
-
-  const tieredEnrollRes = await supabase
+  const { data: paidEnrollment } = await supabase
     .from("enrollments")
     .select("id, payment_status, access_tier, unlocked_modules")
-    .eq("student_id", session.user.id)
+    .eq("student_id", user.id)
     .eq("course_id", id)
     .eq("payment_status", "paid")
     .maybeSingle();
-
-  if (tieredEnrollRes.error) {
-    const basicEnrollRes = await supabase
-      .from("enrollments")
-      .select("id, payment_status")
-      .eq("student_id", session.user.id)
-      .eq("course_id", id)
-      .eq("payment_status", "paid")
-      .maybeSingle();
-    paidEnrollment = basicEnrollRes.data;
-  } else {
-    paidEnrollment = tieredEnrollRes.data;
-  }
 
   const hasPaidEnrollment = !!paidEnrollment;
 
@@ -151,7 +136,7 @@ export default async function LearningPage(
   const { data: modulesData, error: modulesError } = await supabase
     .from("course_modules")
     .select("id, title, summary, sort_order")
-    .or(`course_id.eq.${id},course_id.eq.${courseId}`)
+    .eq("course_id", Number(courseId))
     .order("sort_order", { ascending: true });
 
   if (modulesError) {
@@ -169,7 +154,7 @@ export default async function LearningPage(
 
   // 6) Query lesson_slides and assessment_banks using module position index ("1", "2", etc.)
   const modules: ModuleWithCounts[] = await Promise.all(
-    rawModulesList.map(async (m: any, index: number) => {
+    rawModulesList.map(async (m, index) => {
       const moduleNumOneBased = index + 1;
       const moduleNumStr = String(moduleNumOneBased);
 
@@ -187,10 +172,10 @@ export default async function LearningPage(
       ]);
 
       const uniqueLessons = new Set(
-        (slidesRes.data || []).map((s: any) => s.lesson_number)
+        (slidesRes.data || []).map((s) => s.lesson_number)
       );
       const uniqueAssessments = new Set(
-        (assessmentsRes.data || []).map((a: any) => a.lesson_number)
+        (assessmentsRes.data || []).map((a) => a.lesson_number)
       );
 
       const isLocked = isMainTieredCourse && moduleNumOneBased > unlockedCount;

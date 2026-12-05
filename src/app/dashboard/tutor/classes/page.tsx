@@ -63,7 +63,7 @@ export default function TutorClassesPage() {
 
     const enrollmentIds = Array.from(
       new Set(
-        (assignmentsData || []).map((a: any) => a.enrollment_id).filter(Boolean)
+        (assignmentsData || []).map((a) => a.enrollment_id).filter(Boolean)
       )
     );
 
@@ -73,11 +73,11 @@ export default function TutorClassesPage() {
             .from("enrollments")
             .select("id, course_id, student_id")
             .in("id", enrollmentIds)
-        : { data: [] as any[] };
+        : { data: [] as never[] };
 
     const assignedCourseIds = Array.from(
       new Set(
-        (enrollmentsData || []).map((e: any) => e.course_id).filter(Boolean)
+        (enrollmentsData || []).map((e) => e.course_id).filter(Boolean)
       )
     );
 
@@ -87,11 +87,11 @@ export default function TutorClassesPage() {
             .from("courses")
             .select("*")
             .in("id", assignedCourseIds)
-        : { data: [] as any[] };
+        : { data: [] as never[] };
 
     // Count students per course from this tutor's assigned enrollments
     const studentsByCourse = new Map<string, Set<string>>();
-    (enrollmentsData || []).forEach((e: any) => {
+    (enrollmentsData || []).forEach((e) => {
       if (e?.course_id === undefined || e?.course_id === null) return;
       const key = String(e.course_id);
       if (!studentsByCourse.has(key)) {
@@ -104,7 +104,7 @@ export default function TutorClassesPage() {
 
     const mergedMap = new Map<string, TutorClassCard>();
     [...(directCourses || []), ...(assignedCoursesData || [])].forEach(
-      (c: any) => {
+      (c) => {
         if (!c || c.id === undefined || c.id === null) return;
         const key = String(c.id);
         if (mergedMap.has(key)) return;
@@ -113,7 +113,7 @@ export default function TutorClassesPage() {
           id: c.id,
           title: c.title || "Untitled Class",
           description: c.description || null,
-          type: c.type || c.category || "course_track",
+          type: c.course_type || c.category || "course_track",
           level: c.level || "All levels",
           price: c.price ?? null,
           studentCount: studentsByCourse.get(key)?.size || 0,
