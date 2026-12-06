@@ -12,7 +12,12 @@ export async function POST(req) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
 
-  // Move the initialization inside the function so it doesn't run during build time
+  // Without the Resend key no email can be sent; say so clearly in the logs
+  // instead of crashing (the Resend constructor throws on a missing key).
+  if (!process.env.RESEND_API_KEY) {
+    console.error("Welcome email not sent: RESEND_API_KEY is not set on this deployment.");
+    return NextResponse.json({ error: "Email service not configured" }, { status: 500 });
+  }
   const resend = new Resend(process.env.RESEND_API_KEY);
 
   try {
