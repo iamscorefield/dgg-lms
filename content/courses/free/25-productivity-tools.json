@@ -1,0 +1,1495 @@
+{
+  "course_id": 25,
+  "course_title": "Everyday Workspace Productivity Tools: Microsoft Office & Google Apps",
+  "what_you_learn": [
+    "Create, format and export professional documents in Word and Google Docs",
+    "Write letters and CVs and share them as PDFs",
+    "Organise data in Excel and Google Sheets with rows, columns and tables",
+    "Use everyday formulas: SUM, AVERAGE, MIN, MAX and COUNT",
+    "Build simple trackers with sorting, filtering and charts",
+    "Organise cloud storage, create presentations and collaborate safely"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Documents & Everyday Writing (Docs & Word)",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Getting Started with Word & Google Docs",
+          "subtitle": "Create, save and find your documents with confidence.",
+          "minutes": 25,
+          "objectives": [
+            "Compare Microsoft Word and Google Docs",
+            "Create, name and save a document",
+            "Find your way around the menus, toolbar and ribbon",
+            "Type and edit text efficiently"
+          ],
+          "pages": [
+            {
+              "title": "Word vs Google Docs",
+              "blocks": [
+                { "type": "lead", "text": "Word and Google Docs are both word processors — tools for writing letters, CVs, reports and notes. Learn one and the other feels familiar." },
+                {
+                  "type": "table",
+                  "headers": ["", "Microsoft Word", "Google Docs"],
+                  "rows": [
+                    ["Cost", "Paid Microsoft 365 (free web version at office.com)", "Free with a Google account"],
+                    ["Where it runs", "Installed app, web and mobile", "Browser and mobile app"],
+                    ["Saving", "You save the file (or AutoSave on OneDrive)", "Saves automatically to Google Drive"],
+                    ["Best for", "Offices, formal documents, offline work", "Collaboration and working on any device"],
+                    ["File type", ".docx", "Google Doc (download as .docx or .pdf)"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "You can open and edit Word files in Google Docs and download Google Docs as Word files — they work together." }
+              ]
+            },
+            {
+              "title": "Create & Save a Document",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Task", "Word", "Google Docs"],
+                  "rows": [
+                    ["New document", "File → New → Blank document (Ctrl + N)", "docs.google.com → Blank, or type docs.new"],
+                    ["Name it", "File → Save As → type a name", "Click \"Untitled document\" at the top"],
+                    ["Save", "Ctrl + S", "Automatic (\"Saved to Drive\")"],
+                    ["Open recent", "File → Open → Recent", "docs.google.com home list"]
+                  ]
+                },
+                { "type": "tip", "text": "Name the document **before** you start typing, using the naming pattern from Computer Basics: e.g. 2026-12-08_Cover_Letter_Access_Bank.docx." },
+                { "type": "warning", "text": "In Word, press **Ctrl + S** often — unsaved work is lost if power goes off and your battery dies." }
+              ]
+            },
+            {
+              "title": "Finding Your Way Around",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Area", "Word", "Google Docs"],
+                  "rows": [
+                    ["Main commands", "Ribbon tabs: Home, Insert, Layout, Review…", "Menu bar: File, Edit, View, Insert, Format, Tools"],
+                    ["Quick formatting", "Home tab", "Toolbar below the menu"],
+                    ["Search commands", "Search box at the top", "Help → Search the menus (Alt + /)"],
+                    ["Page view", "View → Print Layout", "View → Print layout"]
+                  ]
+                },
+                { "type": "tip", "text": "Can't find a button? Use the search box (Word) or **Alt + /** (Docs) and type what you want, e.g. \"page number\"." }
+              ]
+            },
+            {
+              "title": "Typing & Editing Like a Pro",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Action", "Shortcut"],
+                  "rows": [
+                    ["Select all", "Ctrl + A"],
+                    ["Select a word / paragraph", "Double-click / triple-click"],
+                    ["Copy, cut, paste", "Ctrl + C, Ctrl + X, Ctrl + V"],
+                    ["Paste without formatting", "Ctrl + Shift + V"],
+                    ["Undo / redo", "Ctrl + Z / Ctrl + Y"],
+                    ["Find / find and replace", "Ctrl + F / Ctrl + H"],
+                    ["Jump to start / end of document", "Ctrl + Home / Ctrl + End"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "**Ctrl + Shift + V** pastes plain text — perfect when copying from websites or WhatsApp, so strange fonts and colours don't come along." }
+              ]
+            },
+            {
+              "title": "Spelling, Grammar & Voice Typing",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Red underline = possible spelling mistake; blue/double underline = grammar or style. Right-click for suggestions.",
+                    "Word: **Review → Editor** for a full check. Docs: **Tools → Spelling and grammar**.",
+                    "Set the language to **English (UK)** if you write with British spelling (colour, organise), common in Nigeria.",
+                    "**Voice typing:** Docs → Tools → Voice typing; Word → Home → Dictate."
+                  ]
+                },
+                { "type": "tip", "text": "Spell-check doesn't catch everything — \"from\" vs \"form\", or wrong names. Read your document once aloud before sending." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Shortcut sprint",
+                  "steps": [
+                    "Type a short paragraph about your goals.",
+                    "Use Ctrl + F to find a word, and Ctrl + H to replace it.",
+                    "Paste text from a website using Ctrl + Shift + V."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My first professional document",
+                  "steps": [
+                    "Create a new document in Word or Google Docs.",
+                    "Name it using the date-what-who pattern.",
+                    "Type a 150-word introduction about yourself (who you are, what you're learning, your goal).",
+                    "Run a spelling and grammar check and fix any issues."
+                  ],
+                  "deliverable": "A saved, correctly named, error-free introduction document."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Google Docs — Getting Started",
+            "youtube": "LLtqkw6o-UY",
+            "intro": "GCF LearnFree introduces the Google Docs interface and how to create your first document.",
+            "caption": "Google Docs: Getting Started — GCF LearnFree",
+            "watch_for": ["Creating and naming a document", "The menus and toolbar", "How saving works in Docs"],
+            "task": ["Create a Google Doc and give it a proper name.", "Find two menu items shown in the video."]
+          },
+          "back": {
+            "covered": [
+              "Word vs Google Docs",
+              "Creating, naming and saving documents",
+              "Ribbon, menus and command search",
+              "Editing shortcuts including paste without formatting",
+              "Spelling, grammar and voice typing"
+            ],
+            "tips": ["Name documents before typing", "Ctrl + Shift + V pastes clean text", "Read aloud before sending"],
+            "next": "Lesson 2 — Formatting Documents That Look Professional."
+          },
+          "quiz": [
+            { "q": "Which tool saves automatically to the cloud by default?", "options": ["Notepad", "Google Docs", "Paint", "Calculator"], "answer": 1, "why": "Google Docs saves every change to Google Drive automatically." },
+            { "q": "What's the quickest way to create a new Google Doc in the browser?", "options": ["Type docs.new in the address bar", "Press F5", "Open Excel", "Restart Chrome"], "answer": 0, "why": "docs.new opens a blank document instantly." },
+            { "q": "Which shortcut saves a Word document?", "options": ["Ctrl + S", "Ctrl + P", "Ctrl + W", "Ctrl + D"], "answer": 0, "why": "Ctrl + S saves your work." },
+            { "q": "Which shortcut pastes text without its original formatting?", "options": ["Ctrl + V", "Ctrl + Shift + V", "Ctrl + B", "Ctrl + Alt + Delete"], "answer": 1, "why": "Ctrl + Shift + V pastes plain text." },
+            { "q": "What does Ctrl + H do in Word and Docs?", "options": ["Opens history", "Find and replace", "Makes text bold", "Prints"], "answer": 1, "why": "Ctrl + H opens find and replace." },
+            { "q": "A red underline under a word usually means…", "options": ["The word is bold", "A possible spelling mistake", "A link", "The word is deleted"], "answer": 1, "why": "Red underlines flag possible spelling errors." },
+            { "q": "What file type does Word normally use?", "options": [".xlsx", ".docx", ".pptx", ".mp4"], "answer": 1, "why": ".docx is the standard Word document format." },
+            { "q": "Why read your document aloud before sending?", "options": ["Spell-check catches everything", "Spell-check can miss correctly spelled wrong words, like form/from", "It saves the file", "It adds page numbers"], "answer": 1, "why": "Reading aloud catches errors that checkers miss." },
+            { "type": "theory", "q": "Explain when you would choose Microsoft Word and when you would choose Google Docs. Give one real situation for each.", "why": "A strong answer contrasts features: Word for formal/offline work or when an employer requires .docx; Docs for free access, automatic saving and real-time collaboration on any device — with a realistic example for each (e.g. offline report vs a group assignment)." }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Formatting Documents That Look Professional",
+          "subtitle": "Fonts, headings, lists, tables and spacing that make documents easy to read.",
+          "minutes": 30,
+          "objectives": [
+            "Format text with fonts, sizes, bold and colour professionally",
+            "Use headings and styles for structure",
+            "Create bulleted and numbered lists and simple tables",
+            "Control alignment, spacing, margins and page numbers"
+          ],
+          "pages": [
+            {
+              "title": "Text Formatting Basics",
+              "blocks": [
+                { "type": "lead", "text": "Good formatting is invisible: the reader simply finds your document easy to read." },
+                {
+                  "type": "table",
+                  "headers": ["Format", "Shortcut", "Use it for"],
+                  "rows": [
+                    ["Bold", "Ctrl + B", "Key words, headings"],
+                    ["Italic", "Ctrl + I", "Titles of books, emphasis"],
+                    ["Underline", "Ctrl + U", "Rarely — it looks like a link"],
+                    ["Bigger / smaller text", "Ctrl + ] / Ctrl + [ (Word), Ctrl + Shift + . / , (Docs)", "Adjusting size quickly"]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Use one or two professional fonts: Calibri, Arial, Aptos or Times New Roman.",
+                    "Body text size 11–12; headings larger.",
+                    "Use black or dark grey for body text — avoid bright colours.",
+                    "Don't use all capital letters for paragraphs; it reads like shouting."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Headings & Styles",
+              "blocks": [
+                { "type": "paragraph", "text": "**Styles** are saved formats like Title, Heading 1 and Normal text. Using them instead of manually making text bigger gives a consistent look — and lets the computer build a table of contents automatically." },
+                {
+                  "type": "table",
+                  "headers": ["Style", "Use for", "Where"],
+                  "rows": [
+                    ["Title", "Document title", "Word: Home → Styles; Docs: \"Normal text\" drop-down"],
+                    ["Heading 1", "Main sections", "Same"],
+                    ["Heading 2", "Sub-sections", "Same"],
+                    ["Normal text", "Body paragraphs", "Same"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "Headings appear in the **Navigation pane** (Word: View → Navigation Pane) and **Document outline** (Docs: View → Show outline), letting you jump around long documents." },
+                { "type": "tip", "text": "Insert a table of contents in Word with References → Table of Contents, or in Docs with Insert → Table of contents." }
+              ]
+            },
+            {
+              "title": "Lists & Tables",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Bulleted list:** for items in no particular order (skills, features).",
+                    "**Numbered list:** for steps or ranked items.",
+                    "Press **Tab** to indent a sub-point and **Shift + Tab** to move it back.",
+                    "**Insert a table:** Word → Insert → Table; Docs → Insert → Table, then choose rows and columns."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "title": "Example: price list table",
+                  "headers": ["Item", "Size", "Price (₦)"],
+                  "rows": [
+                    ["Small chops pack", "Small", "5,000"],
+                    ["Small chops pack", "Large", "9,500"],
+                    ["Jollof rice tray", "Family", "18,000"]
+                  ]
+                },
+                { "type": "tip", "text": "Make the header row bold and shaded so readers instantly understand the columns." }
+              ]
+            },
+            {
+              "title": "Alignment, Spacing & Page Setup",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Setting", "Recommendation"],
+                  "rows": [
+                    ["Alignment", "Left for most documents; centre for titles; justify for formal reports"],
+                    ["Line spacing", "1.15 or 1.5 for readability"],
+                    ["Space after paragraphs", "6–8 pt instead of pressing Enter twice"],
+                    ["Margins", "Normal (2.54 cm / 1 inch)"],
+                    ["Paper size", "A4 — the standard in Nigeria (not US Letter)"]
+                  ]
+                },
+                { "type": "warning", "text": "Google Docs and some Word installs default to **US Letter** size. Change to **A4** (Docs: File → Page setup; Word: Layout → Size) before printing in Nigeria." },
+                { "type": "tip", "text": "Add **page numbers** to anything longer than two pages: Insert → Page numbers." }
+              ]
+            },
+            {
+              "title": "Images, Headers & Footers",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Insert an image:** Insert → Pictures (Word) or Insert → Image (Docs).",
+                    "Set image wrapping to **In line** or **Wrap text** so it doesn't jump around.",
+                    "Put your business name or logo in the **header**, and page numbers or contact details in the **footer**.",
+                    "Use **Format Painter** (Word) or **Paint format** (Docs) to copy formatting from one piece of text to another."
+                  ]
+                },
+                { "type": "example", "title": "A professional invoice", "text": "Halima created a one-page invoice template for her tailoring business: logo in the header, a table for items and prices, bold totals and bank details in the footer. Customers now trust her more — and she reuses the template every time." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Before and after",
+                  "steps": [
+                    "Type a short notice in plain text (event name, date, venue, three rules).",
+                    "Apply a Title style, a heading, a numbered list and centred alignment for the title.",
+                    "Compare before and after."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Business price list or study notes",
+                  "steps": [
+                    "Create a one-page document with a title and two headings.",
+                    "Add a bulleted list and a table with at least three rows.",
+                    "Set the page to A4, line spacing 1.15, and add page numbers.",
+                    "Add your name or business name in the header."
+                  ],
+                  "deliverable": "A neatly formatted one-page document using styles, a list and a table."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Formatting Text in Google Docs",
+            "youtube": "w73qjYtq0sg",
+            "intro": "GCF LearnFree demonstrates formatting text, fonts and alignment in Google Docs.",
+            "caption": "Google Docs: Formatting Text — GCF LearnFree",
+            "watch_for": ["Changing fonts and sizes", "Alignment and line spacing", "Using the toolbar efficiently"],
+            "task": ["Apply three formatting changes from the video to your practical document."]
+          },
+          "back": {
+            "covered": [
+              "Professional fonts, sizes and emphasis",
+              "Headings, styles and automatic tables of contents",
+              "Bulleted lists, numbered lists and tables",
+              "Alignment, spacing, A4 page setup and page numbers",
+              "Images, headers, footers and copying formats"
+            ],
+            "tips": ["Use styles, not manual formatting", "Switch to A4 before printing", "Use spacing settings instead of extra Enters"],
+            "next": "Lesson 3 — Letters, CVs & Sharing as PDF."
+          },
+          "quiz": [
+            { "q": "Which shortcut makes text bold?", "options": ["Ctrl + B", "Ctrl + I", "Ctrl + U", "Ctrl + P"], "answer": 0, "why": "Ctrl + B toggles bold." },
+            { "q": "Why use Heading styles instead of just making text bigger?", "options": ["They look random", "They keep formatting consistent and allow an automatic table of contents", "They use less ink", "They are required by law"], "answer": 1, "why": "Styles give structure the software can use." },
+            { "q": "Which list is best for step-by-step instructions?", "options": ["Bulleted list", "Numbered list", "Table", "Header"], "answer": 1, "why": "Steps have an order, so numbers make sense." },
+            { "q": "What is the standard paper size in Nigeria?", "options": ["US Letter", "A4", "A3", "Legal"], "answer": 1, "why": "A4 is the international and Nigerian standard." },
+            { "q": "Which line spacing is generally easy to read?", "options": ["0.5", "1.15–1.5", "3.0", "5.0"], "answer": 1, "why": "1.15–1.5 spacing gives text room to breathe." },
+            { "q": "Which key indents a sub-point in a list?", "options": ["Tab", "Esc", "F1", "Delete"], "answer": 0, "why": "Tab indents; Shift + Tab moves back out." },
+            { "q": "What does Format Painter / Paint format do?", "options": ["Draws pictures", "Copies formatting from one text to another", "Changes the page colour only", "Prints in colour"], "answer": 1, "why": "It applies the same formatting quickly to other text." },
+            { "q": "Where should page numbers usually go?", "options": ["In the footer or header", "In the middle of paragraphs", "In the title", "Nowhere"], "answer": 0, "why": "Headers and footers repeat on every page — ideal for page numbers." },
+            { "type": "theory", "q": "Describe how you would format a two-page report so it looks professional. Mention at least five specific settings or features.", "why": "A strong answer covers several of: Title and Heading styles; a professional font at 11–12 pt; 1.15–1.5 line spacing with paragraph spacing; A4 paper and normal margins; bulleted/numbered lists; a table for data; page numbers and a header/footer; consistent alignment; and a final spelling check." }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Letters, CVs & Sharing as PDF",
+          "subtitle": "Create real-world documents and send them the professional way.",
+          "minutes": 30,
+          "objectives": [
+            "Use templates to save time",
+            "Structure a formal letter and a modern CV",
+            "Export documents as PDF",
+            "Share documents and track changes or suggestions"
+          ],
+          "pages": [
+            {
+              "title": "Templates: Don't Start from Zero",
+              "blocks": [
+                { "type": "lead", "text": "Templates are ready-made designs for CVs, letters, invoices and reports. You just replace the text." },
+                {
+                  "type": "table",
+                  "headers": ["Where", "How"],
+                  "rows": [
+                    ["Word", "File → New → search \"resume\", \"letter\" or \"invoice\""],
+                    ["Google Docs", "docs.google.com → Template gallery"],
+                    ["Canva", "Search \"CV\" — export as PDF"]
+                  ]
+                },
+                { "type": "tip", "text": "Choose simple, clean CV templates. Many employers use software to scan CVs, and heavy graphics or text boxes can confuse it." }
+              ]
+            },
+            {
+              "title": "Writing a Formal Letter",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Your Name\nYour Address\nPhone | Email\n\n8 December 2026\n\nThe HR Manager\nCompany Name\nCompany Address\n\nDear Sir/Madam,\n\nAPPLICATION FOR THE POSITION OF CUSTOMER SERVICE OFFICER\n\nParagraph 1: why you're writing.\nParagraph 2: your relevant skills and experience.\nParagraph 3: what you'll bring; request for interview.\n\nYours faithfully,\n\n(Signature)\nYour Name"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "\"Dear Sir/Madam\" → **Yours faithfully**; \"Dear Mrs Okoro\" → **Yours sincerely**.",
+                    "Keep it to one page, three or four short paragraphs.",
+                    "A bold, capitalised subject line helps the reader."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "A Modern CV",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Section", "What to include"],
+                  "rows": [
+                    ["Header", "Name, phone, professional email, city, LinkedIn link"],
+                    ["Profile summary", "2–3 lines: who you are and what you offer"],
+                    ["Skills", "Relevant skills from the job description (e.g. Excel, customer service)"],
+                    ["Experience", "Role, organisation, dates and achievements with numbers"],
+                    ["Education & certifications", "Degrees, DGG certificates, other courses"],
+                    ["Projects / portfolio", "Links to work samples"]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Keep it to 1–2 pages.",
+                    "Use action verbs: managed, created, increased, organised.",
+                    "Show results: \"Handled 60+ customer enquiries daily\".",
+                    "Leave out unnecessary details such as religion or full home address."
+                  ]
+                },
+                { "type": "tip", "text": "Tailor your CV for each application by matching keywords from the job description." }
+              ]
+            },
+            {
+              "title": "Export & Send as PDF",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["App", "How to create a PDF"],
+                  "rows": [
+                    ["Word", "File → Save As → choose PDF (or File → Export → Create PDF)"],
+                    ["Google Docs", "File → Download → PDF document (.pdf)"],
+                    ["Phone (Docs app)", "⋮ → Share & export → Save as → PDF"]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Name it clearly: Firstname_Lastname_CV.pdf.",
+                    "Open the PDF and check every page before sending.",
+                    "Write a short, polite email body — don't send an empty email with an attachment."
+                  ]
+                },
+                { "type": "did-you-know", "text": "A PDF keeps your fonts and layout the same on every device, so the recruiter sees exactly what you designed." }
+              ]
+            },
+            {
+              "title": "Sharing, Comments & Suggestions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Feature", "Word", "Google Docs"],
+                  "rows": [
+                    ["Share", "Share button (file saved to OneDrive)", "Share button → add emails or copy link"],
+                    ["Comment", "Review → New Comment", "Insert → Comment (Ctrl + Alt + M)"],
+                    ["Track edits", "Review → Track Changes", "Editing mode → Suggesting"],
+                    ["Past versions", "File → Info → Version History", "File → Version history"]
+                  ]
+                },
+                { "type": "example", "title": "Getting CV feedback", "text": "Daniel shared his CV with his DGG tutor using \"Commenter\" access. The tutor added suggestions; Daniel accepted the good ones with one click and kept full control of his document." },
+                { "type": "warning", "text": "Choose **Viewer** or **Commenter** access unless someone truly needs to edit." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Letter check",
+                  "steps": [
+                    "Write the opening and closing of a formal letter to \"Dear Sir/Madam\".",
+                    "Write a subject line for an internship application.",
+                    "Swap with a classmate and check each other's work."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My CV, ready to send",
+                  "steps": [
+                    "Choose a simple CV template in Word or Google Docs.",
+                    "Fill in every section, using action verbs and at least one number.",
+                    "Export it as a PDF with a clear file name.",
+                    "Share the original with a friend or tutor as Commenter and ask for feedback."
+                  ],
+                  "deliverable": "A one- to two-page CV saved as PDF, ready for applications."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Word — Applying and Modifying Styles",
+            "youtube": "w2lES-5Ynbk",
+            "intro": "GCF LearnFree shows how styles keep long documents consistent — useful for CVs, letters and reports.",
+            "caption": "Word: Applying and Modifying Styles — GCF LearnFree",
+            "watch_for": ["Applying a style set", "Modifying a style", "Why styles save time"],
+            "task": ["Apply heading styles to your CV sections."]
+          },
+          "back": {
+            "covered": [
+              "Using templates in Word, Docs and Canva",
+              "The structure of a formal letter",
+              "Building a modern, tailored CV",
+              "Exporting and sending PDFs professionally",
+              "Sharing, comments, suggestions and version history"
+            ],
+            "tips": ["Send CVs as PDF", "Yours faithfully for Sir/Madam", "Share as Commenter for feedback"],
+            "next": "Module 2 — Spreadsheets & Simple Tracking.",
+            "closing": "Module 1 complete! You can now produce professional documents for school, work and business."
+          },
+          "quiz": [
+            { "q": "Where can you find ready-made CV designs in Google Docs?", "options": ["Template gallery", "Recycle Bin", "Settings", "Version history"], "answer": 0, "why": "The Template gallery holds CVs, letters and more." },
+            { "q": "A letter starting \"Dear Sir/Madam\" should end with…", "options": ["Yours sincerely", "Yours faithfully", "Cheers", "Bye"], "answer": 1, "why": "Use \"Yours faithfully\" when you don't know the recipient's name." },
+            { "q": "Which CV bullet is strongest?", "options": ["Did customer service", "Handled 60+ customer enquiries daily with 95% satisfaction", "Worked hard", "Was at the shop"], "answer": 1, "why": "It uses an action verb and measurable results." },
+            { "q": "How do you download a Google Doc as a PDF?", "options": ["File → Download → PDF document", "Edit → Copy", "Insert → Image", "Tools → Voice typing"], "answer": 0, "why": "File → Download offers PDF and other formats." },
+            { "q": "Why send a CV as PDF?", "options": ["It's bigger", "Layout and fonts stay the same on every device", "Recruiters can edit it easily", "It hides spelling errors"], "answer": 1, "why": "PDFs preserve your design exactly." },
+            { "q": "Which Google Docs mode lets others propose edits you can accept or reject?", "options": ["Viewing", "Suggesting", "Printing", "Outline"], "answer": 1, "why": "Suggesting mode works like Word's Track Changes." },
+            { "q": "What access should you give a friend reviewing your CV?", "options": ["Owner", "Commenter", "Editor of all your files", "No access"], "answer": 1, "why": "Commenter lets them give feedback without changing your document." },
+            { "q": "What should you include in a CV header?", "options": ["Name, phone, professional email, city, LinkedIn", "Your BVN", "Your religion and full family history", "Your passwords"], "answer": 0, "why": "Contact details are needed; sensitive personal data is not." },
+            { "type": "theory", "q": "Write a three-paragraph cover letter outline for a job you'd like. Describe what you would put in each paragraph.", "why": "A strong answer shows: paragraph 1 — the role applied for and where it was seen; paragraph 2 — relevant skills/experience with specific examples or numbers matched to the job; paragraph 3 — what the applicant will bring, enthusiasm and a polite request for an interview, followed by the correct closing." }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Spreadsheets & Simple Tracking (Sheets & Excel)",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Spreadsheet Basics: Rows, Columns & Cells",
+          "subtitle": "Understand the grid that runs businesses, budgets and data careers.",
+          "minutes": 30,
+          "objectives": [
+            "Explain workbooks, sheets, rows, columns and cells",
+            "Enter and edit text, numbers, dates and currency",
+            "Adjust columns and rows, and freeze headers",
+            "Structure data correctly from the start"
+          ],
+          "pages": [
+            {
+              "title": "Why Spreadsheets Matter",
+              "blocks": [
+                { "type": "lead", "text": "Spreadsheets are the most used business tool in the world. Shops track sales, schools record results and analysts build reports — all in grids of cells." },
+                {
+                  "type": "table",
+                  "headers": ["", "Microsoft Excel", "Google Sheets"],
+                  "rows": [
+                    ["Cost", "Paid Microsoft 365 (free web version at office.com)", "Free with a Google account"],
+                    ["Strength", "Powerful features, the office standard", "Easy sharing and real-time collaboration"],
+                    ["File", ".xlsx", "Google Sheet (download as .xlsx, .csv, .pdf)"],
+                    ["Start fast", "File → New → Blank workbook", "Type sheets.new in your browser"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "Excel skills appear in a huge share of office job adverts — from admin assistant to data analyst. It's one of the highest-value skills you can learn." }
+              ]
+            },
+            {
+              "title": "The Spreadsheet Grid",
+              "blocks": [
+                {
+                  "type": "key-terms",
+                  "items": [
+                    { "term": "Workbook / spreadsheet file", "meaning": "The whole file." },
+                    { "term": "Sheet (tab)", "meaning": "One page inside the file, shown as tabs at the bottom." },
+                    { "term": "Column", "meaning": "Vertical, labelled with letters: A, B, C…" },
+                    { "term": "Row", "meaning": "Horizontal, labelled with numbers: 1, 2, 3…" },
+                    { "term": "Cell", "meaning": "Where a row and column meet, e.g. B3." },
+                    { "term": "Range", "meaning": "A group of cells, e.g. A1:D10." }
+                  ]
+                },
+                { "type": "tip", "text": "The **Name Box** (top-left) shows the address of the selected cell. Type a cell address there, like D25, to jump straight to it." }
+              ]
+            },
+            {
+              "title": "Entering Data the Right Way",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Type", "Example", "Tip"],
+                  "rows": [
+                    ["Text", "Ankara gown", "Aligns left by default"],
+                    ["Number", "15000", "Type without commas; format later"],
+                    ["Currency", "₦15,000", "Format → Number → Currency (choose NGN)"],
+                    ["Date", "08/12/2026", "Use a consistent date format"],
+                    ["Percentage", "15%", "Format → Percent"]
+                  ]
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Press **Enter** to move down, **Tab** to move right.",
+                    "Press **F2** (Excel) or double-click to edit inside a cell.",
+                    "**Ctrl + ;** inserts today's date in Excel."
+                  ]
+                },
+                { "type": "warning", "text": "Don't type \"₦15k\" or \"fifteen thousand\" — the spreadsheet then can't calculate. Enter numbers as numbers." }
+              ]
+            },
+            {
+              "title": "Columns, Rows & Freezing Headers",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Task", "How"],
+                  "rows": [
+                    ["Auto-fit column width", "Double-click the line between column letters"],
+                    ["Insert a row/column", "Right-click a row number or column letter → Insert"],
+                    ["Delete a row/column", "Right-click → Delete"],
+                    ["Freeze the header row", "Excel: View → Freeze Panes → Freeze Top Row; Sheets: View → Freeze → 1 row"],
+                    ["Rename a sheet", "Double-click the tab at the bottom"]
+                  ]
+                },
+                { "type": "tip", "text": "Freezing the header row keeps column titles visible while you scroll through hundreds of rows." },
+                { "type": "did-you-know", "text": "**AutoFill:** type Monday in a cell, then drag the small square at its corner down — Excel and Sheets fill in Tuesday, Wednesday… automatically." }
+              ]
+            },
+            {
+              "title": "Structure Data Like an Analyst",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Put **one header row** at the top with clear column names.",
+                    "One row = one record (one sale, one student, one expense).",
+                    "One column = one type of information (Date, Item, Quantity, Price).",
+                    "No blank rows or columns inside your data.",
+                    "Don't merge cells inside data tables."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "title": "Example: a well-structured sales sheet",
+                  "headers": ["Date", "Item", "Qty", "Unit price (₦)", "Customer"],
+                  "rows": [
+                    ["2026-12-01", "Phone case", "3", "2,500", "Walk-in"],
+                    ["2026-12-01", "Charger", "1", "6,000", "Ada"],
+                    ["2026-12-02", "Earbuds", "2", "12,000", "Musa"]
+                  ]
+                },
+                { "type": "tip", "text": "Well-structured data makes formulas, sorting, filtering and charts work perfectly in the next lessons." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Cell address game",
+                  "steps": [
+                    "Type your name in B2, your city in C2 and today's date in D2.",
+                    "Use the Name Box to jump to cell H50 and back to A1.",
+                    "Use AutoFill to create the months January to December."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My first data table",
+                  "steps": [
+                    "Create a spreadsheet named Sales_Tracker_[YourName].",
+                    "Add headers: Date, Item, Qty, Unit price, Customer.",
+                    "Enter at least 10 rows of realistic data.",
+                    "Format prices as Naira currency, auto-fit columns and freeze the header row."
+                  ],
+                  "deliverable": "A clean, well-structured 10-row data table you'll use in the next lesson."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Google Sheets — Getting Started",
+            "youtube": "HLp6nbp8VIc",
+            "intro": "GCF LearnFree introduces the Google Sheets interface and the basics of working with cells.",
+            "caption": "Google Sheets: Getting Started — GCF LearnFree",
+            "watch_for": ["Rows, columns and cells", "Entering and editing data", "Navigating sheets"],
+            "task": ["Recreate one example from the video in your own sheet."]
+          },
+          "back": {
+            "covered": [
+              "Excel vs Google Sheets",
+              "Workbooks, sheets, rows, columns, cells and ranges",
+              "Entering text, numbers, currency and dates correctly",
+              "Resizing, inserting, freezing and AutoFill",
+              "Structuring data like an analyst"
+            ],
+            "tips": ["Enter numbers as numbers", "Freeze your header row", "One row per record, one column per field"],
+            "next": "Lesson 2 — Formulas That Do the Maths for You."
+          },
+          "quiz": [
+            { "q": "In a spreadsheet, what is cell C5?", "options": ["Column 5, row C", "Column C, row 5", "Sheet C, page 5", "A formula"], "answer": 1, "why": "Cells are named by column letter then row number." },
+            { "q": "How are columns labelled?", "options": ["With numbers", "With letters", "With colours", "With dates"], "answer": 1, "why": "Columns use letters (A, B, C…); rows use numbers." },
+            { "q": "What's the fastest way to create a new Google Sheet?", "options": ["Type sheets.new in the address bar", "Press F2", "Open Word", "Restart"], "answer": 0, "why": "sheets.new creates a blank spreadsheet instantly." },
+            { "q": "Which entry can the spreadsheet calculate with?", "options": ["₦15k", "fifteen thousand", "15000", "15 thousand naira"], "answer": 2, "why": "Numbers must be entered as numbers; currency formatting is applied separately." },
+            { "q": "What does freezing the top row do?", "options": ["Locks the file", "Keeps headers visible while you scroll", "Deletes row 1", "Makes text blue"], "answer": 1, "why": "Frozen rows stay on screen as you scroll down." },
+            { "q": "How do you auto-fit a column's width?", "options": ["Double-click the line between column letters", "Press Ctrl + S", "Delete the column", "Type in capital letters"], "answer": 0, "why": "Double-clicking the border resizes the column to fit its content." },
+            { "q": "In well-structured data, what should one row represent?", "options": ["One record, e.g. one sale", "Random notes", "A whole month of sales in one cell", "Nothing"], "answer": 0, "why": "One record per row makes data easy to analyse." },
+            { "q": "What is a range like A1:D10?", "options": ["A chart", "A group of cells from A1 to D10", "A sheet name", "A formula error"], "answer": 1, "why": "A range is a rectangle of cells between two addresses." },
+            { "type": "theory", "q": "Design a spreadsheet to track something real in your life (expenses, sales, study hours or inventory). List the column headers and explain why each is needed.", "why": "A strong answer lists sensible headers (e.g. Date, Category, Description, Amount, Payment method), follows one-row-per-record structure, explains how each column helps later calculations or analysis, and mentions correct data types (dates, numbers, currency)." }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Formulas That Do the Maths for You",
+          "subtitle": "SUM, AVERAGE, MIN, MAX, COUNT and simple calculations — explained simply.",
+          "minutes": 30,
+          "objectives": [
+            "Write formulas using cell references",
+            "Use SUM, AVERAGE, MIN, MAX and COUNT",
+            "Copy formulas with the fill handle",
+            "Understand relative and absolute references and common errors"
+          ],
+          "pages": [
+            {
+              "title": "Formulas Start with =",
+              "blocks": [
+                { "type": "lead", "text": "A formula tells the spreadsheet to calculate. Every formula starts with an equals sign (=)." },
+                {
+                  "type": "table",
+                  "headers": ["Operator", "Meaning", "Example"],
+                  "rows": [
+                    ["+", "Add", "=B2+C2"],
+                    ["-", "Subtract", "=B2-C2"],
+                    ["*", "Multiply", "=C2*D2"],
+                    ["/", "Divide", "=B2/4"],
+                    ["( )", "Do this first", "=(B2+C2)*0.075"]
+                  ]
+                },
+                { "type": "tip", "text": "Use **cell references** (=C2*D2) instead of typing numbers (=3*2500). When the data changes, the answer updates automatically." }
+              ]
+            },
+            {
+              "title": "The Five Everyday Functions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Function", "What it does", "Example"],
+                  "rows": [
+                    ["SUM", "Adds numbers", "=SUM(E2:E11) — total sales"],
+                    ["AVERAGE", "Finds the average", "=AVERAGE(E2:E11) — average sale"],
+                    ["MIN", "Smallest value", "=MIN(E2:E11) — smallest sale"],
+                    ["MAX", "Largest value", "=MAX(E2:E11) — biggest sale"],
+                    ["COUNT", "Counts cells with numbers", "=COUNT(E2:E11) — number of sales"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "**AutoSum** (Excel: Home → Σ, or Alt + =) writes a SUM formula for you. Select the cell below your numbers and press **Alt + =**." },
+                { "type": "tip", "text": "Select some numbers and look at the bottom-right of the screen — Excel and Sheets instantly show their Sum, Average and Count without any formula." }
+              ]
+            },
+            {
+              "title": "Build a Line Total",
+              "blocks": [
+                { "type": "paragraph", "text": "In your sales tracker, add a **Total** column that multiplies quantity by unit price." },
+                {
+                  "type": "table",
+                  "headers": ["", "A: Item", "B: Qty", "C: Unit price", "D: Total"],
+                  "rows": [
+                    ["Row 2", "Phone case", "3", "2,500", "=B2*C2 → 7,500"],
+                    ["Row 3", "Charger", "1", "6,000", "=B3*C3 → 6,000"],
+                    ["Row 4", "Earbuds", "2", "12,000", "=B4*C4 → 24,000"],
+                    ["Row 6", "", "", "Grand total", "=SUM(D2:D4) → 37,500"]
+                  ]
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Type =B2*C2 in D2 and press Enter.",
+                    "Select D2 and **double-click the fill handle** (small square at the bottom-right) to copy the formula down.",
+                    "Notice the formula changes automatically: =B3*C3, =B4*C4…"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Relative vs Absolute References",
+              "blocks": [
+                { "type": "paragraph", "text": "When you copy a formula, references normally move with it (**relative**). Sometimes you need one cell to stay fixed (**absolute**) — add **$** signs." },
+                {
+                  "type": "table",
+                  "headers": ["Reference", "When copied down", "Use for"],
+                  "rows": [
+                    ["C2", "Changes to C3, C4…", "Row-by-row calculations"],
+                    ["$G$1", "Always stays G1", "A fixed rate, e.g. VAT or discount"]
+                  ]
+                },
+                { "type": "example", "title": "Adding VAT", "text": "Put the VAT rate 7.5% in G1. In E2 type =D2*$G$1 and fill down. Every row uses the same rate. If the rate changes, update G1 once and all rows recalculate." },
+                { "type": "tip", "text": "Press **F4** (Excel) while your cursor is on a reference to add the $ signs automatically." }
+              ]
+            },
+            {
+              "title": "Common Errors & Fixes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Error", "Meaning", "Fix"],
+                  "rows": [
+                    ["#DIV/0!", "Dividing by zero or an empty cell", "Check the divisor has a value"],
+                    ["#VALUE!", "Wrong type — e.g. text in a maths formula", "Make sure numbers are numbers, not text"],
+                    ["#NAME?", "Function name misspelled", "Check spelling: SUM, not SUMM"],
+                    ["#REF!", "A referenced cell was deleted", "Rewrite the formula"],
+                    ["######", "Column too narrow", "Widen the column"]
+                  ]
+                },
+                { "type": "tip", "text": "Click any formula cell and read it in the **formula bar** to see exactly what it's calculating." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Formula warm-up",
+                  "steps": [
+                    "In a new sheet, enter 10 numbers in A1:A10.",
+                    "Calculate their SUM, AVERAGE, MIN, MAX and COUNT in column C.",
+                    "Change one number and watch every result update."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Power up your sales tracker",
+                  "steps": [
+                    "Open your Sales_Tracker from Lesson 1.",
+                    "Add a Total column with =Qty*Unit price and fill it down.",
+                    "Add a summary area: total sales, average sale, biggest sale and number of sales.",
+                    "Put a discount rate in a cell and calculate a discounted total using an absolute reference."
+                  ],
+                  "deliverable": "A sales tracker with line totals, a summary area and one absolute-reference formula."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Excel — Intro to Formulas",
+            "youtube": "xc14gFFyiTw",
+            "intro": "GCF LearnFree explains how formulas and cell references work in Excel.",
+            "caption": "Excel: Intro to Formulas — GCF LearnFree",
+            "watch_for": ["Starting with =", "Using cell references", "Copying formulas"],
+            "task": ["Recreate the video's example formula in your own sheet."]
+          },
+          "back": {
+            "covered": [
+              "Formulas, operators and cell references",
+              "SUM, AVERAGE, MIN, MAX and COUNT",
+              "Copying formulas with the fill handle",
+              "Relative vs absolute ($) references",
+              "Fixing common formula errors"
+            ],
+            "tips": ["Every formula starts with =", "Alt + = inserts AutoSum", "Use $ to lock a fixed rate cell"],
+            "next": "Lesson 3 — Trackers, Sorting, Filtering & Charts."
+          },
+          "quiz": [
+            { "q": "Every formula must start with…", "options": ["+", "=", "#", "$"], "answer": 1, "why": "The equals sign tells the spreadsheet to calculate." },
+            { "q": "Which formula adds the values in E2 to E11?", "options": ["=ADD(E2:E11)", "=SUM(E2:E11)", "=TOTAL E2-E11", "SUM E2 E11"], "answer": 1, "why": "SUM with a range adds all the numbers in it." },
+            { "q": "Which function finds the largest value?", "options": ["MIN", "MAX", "COUNT", "AVERAGE"], "answer": 1, "why": "MAX returns the biggest number." },
+            { "q": "What does the * symbol do in a formula?", "options": ["Adds", "Multiplies", "Divides", "Deletes"], "answer": 1, "why": "* is multiplication." },
+            { "q": "Why use cell references instead of typed numbers?", "options": ["Results update automatically when data changes", "They look nicer", "They use less storage", "They're required"], "answer": 0, "why": "Referenced formulas recalculate whenever the source cells change." },
+            { "q": "What does $G$1 mean in a formula?", "options": ["Money in G1", "An absolute reference that stays fixed when copied", "An error", "A sheet name"], "answer": 1, "why": "The $ signs lock the column and row." },
+            { "q": "What does #DIV/0! mean?", "options": ["The file is broken", "You're dividing by zero or an empty cell", "Text is too long", "A function is misspelled"], "answer": 1, "why": "Division by zero is undefined." },
+            { "q": "Which shortcut inserts AutoSum in Excel?", "options": ["Alt + =", "Ctrl + S", "Ctrl + Z", "F5"], "answer": 0, "why": "Alt + = writes a SUM formula automatically." },
+            { "type": "theory", "q": "Explain how you would calculate the total sales, the average sale and the biggest sale for a month of shop records. Write the formulas you would use and say what each does.", "why": "A strong answer assumes a structured table (e.g. totals in column D, rows 2–31), writes =SUM(D2:D31), =AVERAGE(D2:D31) and =MAX(D2:D31) (optionally COUNT/MIN), explains each function, and mentions computing line totals with =Qty*Price filled down first." }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Trackers, Sorting, Filtering & Charts",
+          "subtitle": "Turn rows of numbers into answers and pictures.",
+          "minutes": 30,
+          "objectives": [
+            "Build a personal or business tracker",
+            "Sort and filter data to answer questions",
+            "Use simple conditional formatting",
+            "Create a clear chart from your data"
+          ],
+          "pages": [
+            {
+              "title": "Trackers That Run Your Life & Business",
+              "blocks": [
+                { "type": "lead", "text": "A tracker is a simple spreadsheet you update regularly to see where you stand." },
+                {
+                  "type": "table",
+                  "headers": ["Tracker", "Columns"],
+                  "rows": [
+                    ["Personal budget", "Date, Category, Description, Amount, Payment method"],
+                    ["Shop inventory", "Item, Stock in, Stock out, Balance, Reorder level"],
+                    ["Study planner", "Date, Course, Lesson, Time spent, Quiz score"],
+                    ["Job applications", "Company, Role, Date applied, Status, Follow-up date"]
+                  ]
+                },
+                { "type": "tip", "text": "Turn your data into a proper table: Excel → **Insert → Table** (Ctrl + T); Sheets → **Format → Convert to table**. Tables add filters and banded rows automatically." }
+              ]
+            },
+            {
+              "title": "Sorting Data",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Question", "Sort by"],
+                  "rows": [
+                    ["What was our biggest sale?", "Total — largest to smallest"],
+                    ["Show items alphabetically", "Item — A to Z"],
+                    ["Show newest first", "Date — newest to oldest"]
+                  ]
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Click any cell inside your data.",
+                    "Excel: **Data → Sort**; Sheets: **Data → Sort range** (tick \"Data has header row\").",
+                    "Choose the column and order."
+                  ]
+                },
+                { "type": "warning", "text": "Never sort just one selected column on its own — the rows get mixed up. Always sort the whole table." }
+              ]
+            },
+            {
+              "title": "Filtering Data",
+              "blocks": [
+                { "type": "paragraph", "text": "Filters **hide** rows that don't match, so you can focus — nothing is deleted." },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Excel: **Data → Filter** (Ctrl + Shift + L). Sheets: **Data → Create a filter**.",
+                    "Click the arrow in a header and tick only the values you want, e.g. Category = Transport.",
+                    "Use **Number filters** like \"greater than 10,000\".",
+                    "Select the filtered numbers and look at the status bar to see their sum."
+                  ]
+                },
+                { "type": "example", "title": "Where did the money go?", "text": "Ngozi filtered her budget tracker by Category = Data & Airtime and discovered she spent ₦18,000 that month — more than she spent on transport. She switched to a monthly bundle and saved a third." }
+              ]
+            },
+            {
+              "title": "Conditional Formatting",
+              "blocks": [
+                { "type": "paragraph", "text": "**Conditional formatting** colours cells automatically based on rules — making problems jump out." },
+                {
+                  "type": "table",
+                  "headers": ["Rule", "Use"],
+                  "rows": [
+                    ["Highlight cells less than 5", "Low stock in inventory"],
+                    ["Text contains \"Overdue\"", "Late tasks or payments"],
+                    ["Colour scale", "See high and low sales at a glance"],
+                    ["Data bars", "Mini bar charts inside cells"]
+                  ]
+                },
+                { "type": "tip", "text": "Excel: Home → Conditional Formatting. Sheets: Format → Conditional formatting. Keep colours meaningful: red for problems, green for good." }
+              ]
+            },
+            {
+              "title": "Charts That Tell a Story",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Chart", "Best for", "Example"],
+                  "rows": [
+                    ["Column / bar", "Comparing categories", "Sales by product"],
+                    ["Line", "Change over time", "Monthly revenue"],
+                    ["Pie", "Parts of a whole (few categories)", "Budget split by category"]
+                  ]
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Select your data including headers.",
+                    "Excel: **Insert → Recommended Charts**; Sheets: **Insert → Chart**.",
+                    "Give it a clear title, e.g. \"Sales by Product — December 2026\".",
+                    "Remove clutter: unnecessary gridlines, 3D effects and legends you don't need."
+                  ]
+                },
+                { "type": "did-you-know", "text": "Pie charts become hard to read with more than about five slices — use a bar chart instead." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Ask the data",
+                  "steps": [
+                    "Using your sales tracker: sort to find the biggest sale.",
+                    "Filter to show only one product and note its total.",
+                    "Highlight totals above ₦10,000 with conditional formatting."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Build a monthly tracker with a chart",
+                  "steps": [
+                    "Choose a tracker type: budget, inventory, study or job applications.",
+                    "Enter at least 15 rows and convert it to a table.",
+                    "Add totals with SUM and one conditional formatting rule.",
+                    "Create one chart with a clear title."
+                  ],
+                  "deliverable": "A complete tracker with a table, totals, a formatting rule and a chart — a real portfolio piece."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Sorting, Filtering & a Basic Chart",
+            "youtube": "xG_qDkOS7Uo",
+            "intro": "A beginner walkthrough of sorting, filtering and creating a simple chart in Excel.",
+            "caption": "Excel for Beginners — Sorting, Filtering and Basic Chart — Data Science with Cyril",
+            "watch_for": ["Sorting the whole table", "Using filter arrows", "Inserting and labelling a chart"],
+            "task": ["Repeat each step on your own tracker."]
+          },
+          "back": {
+            "covered": [
+              "Practical trackers for life and business",
+              "Converting data to tables",
+              "Sorting the whole table safely",
+              "Filtering to answer questions",
+              "Conditional formatting and choosing the right chart"
+            ],
+            "tips": ["Ctrl + T makes a table in Excel", "Filters hide — they don't delete", "Line charts for time, bar charts for comparisons"],
+            "next": "Module 3 — Cloud Storage, Presentations & Smart Sharing.",
+            "closing": "Module 2 complete! You can now organise, calculate and visualise data — a skill employers value highly."
+          },
+          "quiz": [
+            { "q": "What does filtering do?", "options": ["Deletes rows permanently", "Hides rows that don't match so you can focus", "Changes the font", "Prints the sheet"], "answer": 1, "why": "Filters hide non-matching rows; the data is still there." },
+            { "q": "Why should you never sort one column on its own?", "options": ["It's slower", "Rows get mixed up and data no longer matches", "It deletes the header", "It changes colours"], "answer": 1, "why": "Each row must stay together; sort the whole table." },
+            { "q": "Which chart is best for showing change over time?", "options": ["Line chart", "Pie chart", "Table", "Map"], "answer": 0, "why": "Line charts show trends across time." },
+            { "q": "Which chart is best for comparing sales by product?", "options": ["Column/bar chart", "Line chart", "Scatter of dates", "None"], "answer": 0, "why": "Bars compare categories clearly." },
+            { "q": "What does conditional formatting do?", "options": ["Colours cells automatically based on rules", "Writes formulas for you", "Sorts data", "Shares the file"], "answer": 0, "why": "It highlights cells that meet conditions, like low stock." },
+            { "q": "Which shortcut creates a table in Excel?", "options": ["Ctrl + T", "Ctrl + P", "Ctrl + B", "Ctrl + J"], "answer": 0, "why": "Ctrl + T converts a data range into a formatted table." },
+            { "q": "When do pie charts become hard to read?", "options": ["With more than about five slices", "With two slices", "When they have a title", "Always"], "answer": 0, "why": "Too many slices make comparison difficult — use bars instead." },
+            { "q": "Which columns suit a job application tracker?", "options": ["Company, Role, Date applied, Status, Follow-up date", "Song, Artist, Album", "Colour, Size, Weight", "None"], "answer": 0, "why": "These columns track progress on each application." },
+            { "type": "theory", "q": "Describe a tracker you would build for your life or business. Explain its columns, one formula, one conditional formatting rule and the chart you'd create — and what decision it would help you make.", "why": "A strong answer describes a relevant tracker with sensible columns, a suitable formula (e.g. SUM of amounts or Balance = In − Out), a meaningful formatting rule (e.g. highlight low stock or overspending), an appropriate chart type with a clear title, and links the insight to a real decision (e.g. reorder stock, cut spending)." }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "Cloud Storage, Presentations & Smart Sharing",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Organising Google Drive & OneDrive",
+          "subtitle": "Keep every file safe, tidy and reachable from any device.",
+          "minutes": 25,
+          "objectives": [
+            "Upload, create and organise files and folders in the cloud",
+            "Search, star and preview files quickly",
+            "Use offline access and manage storage space",
+            "Recover deleted files and previous versions"
+          ],
+          "pages": [
+            {
+              "title": "Your Cloud Workspace",
+              "blocks": [
+                { "type": "lead", "text": "Cloud storage keeps your files online so you can reach them from your phone, laptop or any computer — and keep them safe if a device is lost." },
+                {
+                  "type": "table",
+                  "headers": ["", "Google Drive", "Microsoft OneDrive"],
+                  "rows": [
+                    ["Address", "drive.google.com", "onedrive.live.com / office.com"],
+                    ["Free space", "15 GB (shared with Gmail and Photos)", "5 GB"],
+                    ["Works best with", "Docs, Sheets, Slides, Android", "Word, Excel, PowerPoint, Windows"],
+                    ["Desktop app", "Google Drive for desktop", "Built into Windows"]
+                  ]
+                },
+                { "type": "tip", "text": "Pick one main cloud service for your work so you always know where your files are." }
+              ]
+            },
+            {
+              "title": "Upload, Create & Organise",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**New → Folder** to create folders; **New → File upload** or drag files from your computer into the browser.",
+                    "Create Docs, Sheets and Slides directly inside a folder so they're organised from the start.",
+                    "Right-click → **Organise → Move** (Drive) or **Move to** (OneDrive) to relocate files.",
+                    "Use the same numbered structure from Computer Basics: 01_Learning, 02_Career, 03_Business, 04_Personal."
+                  ]
+                },
+                { "type": "tip", "text": "Colour-code important folders in Google Drive (right-click → Organise → Folder colour)." },
+                { "type": "did-you-know", "text": "Google Drive can scan paper documents: in the Drive mobile app tap **+ → Scan** to save receipts and certificates as PDFs." }
+              ]
+            },
+            {
+              "title": "Find Files Fast",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Feature", "How it helps"],
+                  "rows": [
+                    ["Search bar", "Searches file names and even text inside documents and PDFs"],
+                    ["Search filters", "Filter by type (PDF, spreadsheet), owner or date modified"],
+                    ["Starred / Favourites", "Quick access to files you use often"],
+                    ["Recent", "Files you opened or edited lately"],
+                    ["Preview", "Double-click to view without downloading — saves data"]
+                  ]
+                },
+                { "type": "tip", "text": "Search tricks: type **type:pdf** or **owner:me** in the Google Drive search box." }
+              ]
+            },
+            {
+              "title": "Offline Access & Storage Space",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Google Docs offline:** Drive Settings → turn on Offline (needs Chrome and the Docs Offline extension). Edits sync when you reconnect.",
+                    "**Phones:** in the Drive app, tap ⋮ → **Make available offline** on important files.",
+                    "**OneDrive:** right-click a file → **Always keep on this device**."
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Check storage: Drive → Storage (left menu), sorted by size.",
+                    "Delete large videos you don't need, then empty Trash.",
+                    "Remember Gmail attachments and Google Photos share the same 15 GB."
+                  ]
+                },
+                { "type": "did-you-know", "text": "Native Google Docs, Sheets and Slides files you create count towards storage, but they're usually tiny compared with photos and videos." }
+              ]
+            },
+            {
+              "title": "Recover Deleted Files & Old Versions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Need", "Google Drive", "OneDrive"],
+                  "rows": [
+                    ["Recover a deleted file", "Trash → right-click → Restore (kept about 30 days)", "Recycle bin → Restore"],
+                    ["Go back to an earlier version", "Open the file → File → Version history", "Right-click → Version history"]
+                  ]
+                },
+                { "type": "example", "title": "The overwritten assignment", "text": "Bisi's group member accidentally deleted half of their shared report. Using Version history, Bisi restored yesterday's version in seconds — no panic, no redo." },
+                { "type": "tip", "text": "Name important versions in Google Docs: File → Version history → Name current version, e.g. \"Submitted draft\"." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Cloud tour",
+                  "steps": [
+                    "Open Google Drive or OneDrive and check how much storage you're using.",
+                    "Star two files you use often.",
+                    "Search for all PDFs in your cloud storage."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Organise your cloud",
+                  "steps": [
+                    "Create your four numbered main folders in the cloud.",
+                    "Upload your CV PDF and sales tracker into the right folders.",
+                    "Scan one paper document with the mobile app (or upload a photo of it).",
+                    "Make one important file available offline."
+                  ],
+                  "deliverable": "An organised cloud drive with your course work saved in the right folders."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Managing and Organizing Files in Google Drive",
+            "youtube": "0pdda2TS0M0",
+            "intro": "GCF LearnFree shows how to sort, organise, preview and delete files in Google Drive.",
+            "caption": "Google Drive: Managing and Organizing Files — GCF LearnFree",
+            "watch_for": ["Creating folders and moving files", "Sorting and previewing", "Deleting and restoring"],
+            "task": ["Organise five files in your Drive using what you saw."]
+          },
+          "back": {
+            "covered": [
+              "Google Drive vs OneDrive",
+              "Uploading, creating and organising files in folders",
+              "Searching, starring and previewing files",
+              "Offline access and managing storage",
+              "Restoring deleted files and earlier versions"
+            ],
+            "tips": ["Search with type:pdf in Drive", "Scan receipts with the Drive app", "Use Version history to undo big mistakes"],
+            "next": "Lesson 2 — Presentations with PowerPoint & Google Slides."
+          },
+          "quiz": [
+            { "q": "How much free storage does a Google account include?", "options": ["5 GB", "15 GB", "100 GB", "1 TB"], "answer": 1, "why": "Google gives 15 GB shared across Drive, Gmail and Photos." },
+            { "q": "What's the benefit of creating a Doc directly inside a Drive folder?", "options": ["It's organised from the start", "It becomes a PDF", "It can't be shared", "It uses no storage"], "answer": 0, "why": "Files created in the right folder don't need moving later." },
+            { "q": "Which search finds only PDFs in Google Drive?", "options": ["type:pdf", "pdf only please", "#pdf", "find pdf"], "answer": 0, "why": "type:pdf filters search results by file type." },
+            { "q": "How long does Google Drive usually keep files in Trash?", "options": ["About 30 days", "1 hour", "Forever", "1 year"], "answer": 0, "why": "Trashed files are removed permanently after about 30 days." },
+            { "q": "A teammate deleted part of your shared document. What's the best fix?", "options": ["Rewrite everything", "Use Version history to restore an earlier version", "Delete the file", "Create a new account"], "answer": 1, "why": "Version history lets you restore earlier content." },
+            { "q": "How can you scan a paper receipt into Drive?", "options": ["Drive mobile app → + → Scan", "Print it", "Email it to yourself only", "It's impossible"], "answer": 0, "why": "The Drive app can scan documents as PDFs." },
+            { "q": "What does \"Make available offline\" do?", "options": ["Deletes the file online", "Lets you open the file without internet", "Shares it publicly", "Converts it to Word"], "answer": 1, "why": "Offline files are stored on the device for use without a connection." },
+            { "q": "What shares Google's 15 GB free storage?", "options": ["Drive, Gmail and Google Photos", "Only Drive", "YouTube videos you watch", "Chrome bookmarks"], "answer": 0, "why": "All three services draw from the same quota." },
+            { "type": "theory", "q": "Describe how you would organise your cloud storage for school, career and business. Include folder names, how you'll name files and how you'll protect important documents.", "why": "A strong answer gives a clear folder structure (numbered main folders with subfolders), a consistent file naming pattern (date-what-who), and protection measures such as version history, offline copies of critical files, an extra backup location, strong password and 2-step verification on the account." }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Presentations with PowerPoint & Google Slides",
+          "subtitle": "Design clear, attractive slides and present with confidence.",
+          "minutes": 30,
+          "objectives": [
+            "Create a presentation with layouts and themes",
+            "Apply simple design rules for readable slides",
+            "Add images, icons, charts and speaker notes",
+            "Present and share your slides professionally"
+          ],
+          "pages": [
+            {
+              "title": "Getting Started",
+              "blocks": [
+                { "type": "lead", "text": "Presentations help you pitch a business, defend a project or train a team. Good slides support your message — they don't replace it." },
+                {
+                  "type": "table",
+                  "headers": ["Task", "PowerPoint", "Google Slides"],
+                  "rows": [
+                    ["New presentation", "File → New → Blank or a design", "slides.new"],
+                    ["New slide", "Ctrl + M", "Ctrl + M"],
+                    ["Change layout", "Home → Layout", "Slide → Apply layout"],
+                    ["Theme", "Design tab", "Slide → Change theme"],
+                    ["Present", "F5", "Ctrl + F5 or the Slideshow button"]
+                  ]
+                },
+                { "type": "tip", "text": "Use slide **layouts** (Title, Title and Content, Two Content) instead of drawing your own text boxes — everything stays aligned." }
+              ]
+            },
+            {
+              "title": "Design Rules for Clear Slides",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "**One main idea per slide.**",
+                    "Short phrases, not paragraphs — aim for six lines or fewer.",
+                    "Large text: at least 24 pt for body, 36 pt+ for titles.",
+                    "High contrast: dark text on light background or light on dark.",
+                    "Use one font family and two or three brand colours.",
+                    "Leave white space — crowded slides are hard to read."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": ["Instead of…", "Try…"],
+                  "rows": [
+                    ["A paragraph about your sales growth", "\"Sales up 40% since June\" + a simple chart"],
+                    ["Five fonts and bright colours", "One font, brand colours"],
+                    ["Reading the slide aloud", "Telling the story behind it"]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Images, Icons & Charts",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Insert → Pictures / Image** — use your own photos or free sources such as Unsplash or Pexels.",
+                    "**Icons:** PowerPoint → Insert → Icons; Slides → use simple icons from free libraries.",
+                    "**Charts:** paste a chart from Excel or Sheets — linked charts in Slides can update from the sheet.",
+                    "Use high-quality images; stretched or blurry pictures look unprofessional."
+                  ]
+                },
+                { "type": "warning", "text": "Don't copy random images from Google search for business use — many are copyrighted. Use your own or free-to-use libraries." },
+                { "type": "did-you-know", "text": "PowerPoint's **Designer** (Design → Designer) suggests professional layouts for your content automatically." }
+              ]
+            },
+            {
+              "title": "Speaker Notes & Practice",
+              "blocks": [
+                { "type": "paragraph", "text": "**Speaker notes** sit under each slide and are visible only to you in Presenter view — perfect for key points, statistics and reminders." },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Write 2–4 bullet reminders per slide in the notes area.",
+                    "Use **Presenter view** to see notes, the next slide and a timer.",
+                    "Practise aloud at least twice; time yourself.",
+                    "Prepare for questions you're likely to be asked."
+                  ]
+                },
+                { "type": "tip", "text": "A common guide: about **one minute per slide**. A 10-minute pitch needs roughly 8–10 slides." }
+              ]
+            },
+            {
+              "title": "Presenting & Sharing",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Situation", "Best approach"],
+                  "rows": [
+                    ["In person with a projector", "Connect HDMI → Windows key + P → Extend; use Presenter view"],
+                    ["Online (Zoom/Meet)", "Share only the presentation window, not your whole screen"],
+                    ["Send to someone", "Export as PDF (File → Download/Export → PDF)"],
+                    ["Collaborate", "Share link with Editor or Commenter access"]
+                  ]
+                },
+                { "type": "example", "title": "The pitch that worked", "text": "Tobi pitched his laundry delivery idea at a startup competition with just eight slides: problem, solution, customers, pricing, traction, team, ask and thank-you. Clear slides and practised notes earned him first place." },
+                { "type": "tip", "text": "Always have a PDF backup on a flash drive and in the cloud in case the venue's computer can't open your file." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Fix the slide",
+                  "steps": [
+                    "Imagine a slide with a full paragraph, five colours and tiny text.",
+                    "Write how you'd redesign it using the design rules.",
+                    "Compare ideas with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Five-slide pitch",
+                  "steps": [
+                    "Create a five-slide presentation about yourself or a business idea: Title, Problem/About me, Solution/Skills, Proof (chart or image), Thank you + contact.",
+                    "Apply a clean theme and consistent fonts.",
+                    "Add speaker notes to every slide.",
+                    "Export a PDF copy."
+                  ],
+                  "deliverable": "A five-slide presentation with speaker notes and a PDF backup."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Google Slides — Getting Started",
+            "youtube": "1ENtPjEp_5c",
+            "intro": "GCF LearnFree introduces Google Slides: creating presentations, slides and themes.",
+            "caption": "Google Slides: Getting Started — GCF LearnFree",
+            "watch_for": ["Creating a presentation", "Adding slides and layouts", "Changing the theme and presenting"],
+            "task": ["Create your pitch's title slide following the video."]
+          },
+          "back": {
+            "covered": [
+              "Creating presentations, layouts and themes",
+              "Design rules for clear, readable slides",
+              "Using images, icons and charts responsibly",
+              "Speaker notes, Presenter view and practice",
+              "Presenting in person and online, and sharing as PDF"
+            ],
+            "tips": ["One idea per slide", "Ctrl + M adds a slide", "Keep a PDF backup"],
+            "next": "Lesson 3 — Sharing, Permissions & Real-Time Collaboration."
+          },
+          "quiz": [
+            { "q": "Which shortcut adds a new slide in PowerPoint and Google Slides?", "options": ["Ctrl + M", "Ctrl + N", "Ctrl + S", "F2"], "answer": 0, "why": "Ctrl + M inserts a new slide in both." },
+            { "q": "What is a good rule for slide text?", "options": ["Paste whole paragraphs", "One main idea per slide with short phrases", "Use as many fonts as possible", "Make text tiny to fit more"], "answer": 1, "why": "Simple, focused slides are easier to follow." },
+            { "q": "Who can see speaker notes during a presentation?", "options": ["Everyone", "Only the presenter in Presenter view", "Nobody", "Only online viewers"], "answer": 1, "why": "Presenter view shows notes privately to the speaker." },
+            { "q": "Which key starts a slideshow in PowerPoint?", "options": ["F5", "F1", "Esc", "Delete"], "answer": 0, "why": "F5 starts the slideshow from the beginning." },
+            { "q": "Roughly how many slides suit a 10-minute pitch?", "options": ["2", "8–10", "40", "100"], "answer": 1, "why": "About one minute per slide is a good guide." },
+            { "q": "Where should you get images for business presentations?", "options": ["Any Google image", "Your own photos or free-to-use libraries like Unsplash or Pexels", "Competitors' websites", "Random WhatsApp statuses"], "answer": 1, "why": "Many web images are copyrighted; use your own or properly licensed ones." },
+            { "q": "When presenting on Zoom, what should you share?", "options": ["Your whole screen with all tabs", "Only the presentation window", "Your email inbox", "Your desktop files"], "answer": 1, "why": "Sharing just the window protects your privacy." },
+            { "q": "Why keep a PDF backup of your slides?", "options": ["The venue computer may not open your file", "PDFs are animated", "It's required by PowerPoint", "To save battery"], "answer": 0, "why": "PDFs open almost anywhere, so you're never stuck." },
+            { "type": "theory", "q": "Plan a five-slide presentation for a business idea or yourself. Give the title and key point of each slide and one design rule you'll apply.", "why": "A strong answer lists five logical slides (e.g. Title; Problem; Solution; Proof/traction with a chart; Call to action/contact), gives a clear key message for each, and applies at least one design rule such as one idea per slide, large readable fonts, consistent colours or using visuals instead of paragraphs." }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Sharing, Permissions & Real-Time Collaboration",
+          "subtitle": "Work with classmates, clients and colleagues — without losing control of your files.",
+          "minutes": 30,
+          "objectives": [
+            "Share files with the right permission level",
+            "Use comments, mentions, suggestions and assigned tasks",
+            "Collaborate in real time without overwriting each other",
+            "Protect sensitive files and stop sharing when needed"
+          ],
+          "pages": [
+            {
+              "title": "Permission Levels",
+              "blocks": [
+                { "type": "lead", "text": "Sharing is powerful — but the wrong permission can expose private information or let someone delete your work." },
+                {
+                  "type": "table",
+                  "headers": ["Permission", "Can they…", "Use for"],
+                  "rows": [
+                    ["Viewer", "Read only", "Price lists, final reports, notices"],
+                    ["Commenter", "Read and add comments/suggestions", "CV feedback, client reviews"],
+                    ["Editor", "Change, delete and share (unless restricted)", "Team members working on the file"],
+                    ["Owner", "Full control, including deleting the file", "You"]
+                  ]
+                },
+                { "type": "tip", "text": "Start with the **lowest** permission someone needs. You can always upgrade it later." }
+              ]
+            },
+            {
+              "title": "Share by Email vs Link",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Option", "Who can open", "When to use"],
+                  "rows": [
+                    ["Specific people (emails)", "Only people you add", "Private, sensitive or client work"],
+                    ["Restricted link", "Only added people, even if the link spreads", "Default safe choice"],
+                    ["Anyone with the link", "Anyone who gets the link", "Public flyers, price lists, open resources"]
+                  ]
+                },
+                { "type": "warning", "text": "Never set ID scans, bank statements, payroll or customer data to **\"Anyone with the link\"**. Links get forwarded." },
+                { "type": "did-you-know", "text": "In Google Drive you can stop editors from re-sharing and stop viewers from downloading: click the ⚙ settings icon in the Share dialog." }
+              ]
+            },
+            {
+              "title": "Comments, Mentions & Assigned Tasks",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Select text → **Comment** (Docs: Ctrl + Alt + M) to ask a question or give feedback.",
+                    "Type **@name** or **+email** in a comment to notify someone.",
+                    "Tick **Assign to** in Google Docs to turn a comment into a task.",
+                    "Click **Resolve** when the issue is fixed to keep the document clean."
+                  ]
+                },
+                { "type": "example", "title": "The group assignment", "text": "Kunle's study group split their report into sections, assigned each person a comment task and used Suggesting mode for edits. The lecturer could see everyone's contributions in Version history." },
+                { "type": "tip", "text": "Use **Suggesting** mode (Docs) or **Track Changes** (Word) when editing someone else's work — they decide what to accept." }
+              ]
+            },
+            {
+              "title": "Real-Time Collaboration Etiquette",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Agree who edits which section before starting.",
+                    "Don't delete others' work — comment instead.",
+                    "Use clear, kind comments: \"Could we add a figure here?\" not \"This is wrong\".",
+                    "Check Version history before big changes.",
+                    "Keep one shared file instead of emailing copies (\"final_v3_REAL\")."
+                  ]
+                },
+                { "type": "did-you-know", "text": "You can see who's in a Google file right now by their coloured cursor and profile picture at the top — click a picture to jump to where they're working." }
+              ]
+            },
+            {
+              "title": "Review & Stop Sharing",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Open the file → **Share** to see everyone with access.",
+                    "Change someone's role or click **Remove access**.",
+                    "Change the link back to **Restricted** when a project ends.",
+                    "Use Drive's **Shared with me** to clean up files others shared with you.",
+                    "Transfer ownership of business files before leaving a job or project."
+                  ]
+                },
+                { "type": "warning", "text": "Removing someone's access doesn't remove copies they already downloaded. Think before sharing sensitive files at all." },
+                { "type": "quote", "text": "Alone we can do so little; together we can do so much.", "author": "Helen Keller" }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Choose the permission",
+                  "steps": [
+                    "Choose Viewer, Commenter or Editor for: (a) your CV sent to a mentor; (b) a public price list; (c) a group assignment teammate; (d) your accountant receiving sales records.",
+                    "Choose the link setting for each and explain why."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Collaborate for real",
+                  "steps": [
+                    "Share your five-slide presentation or tracker with a classmate as Commenter.",
+                    "Ask them to leave two comments; reply and resolve them.",
+                    "Make one edit in Suggesting mode on their file.",
+                    "Review your sharing settings and set any public links back to Restricted."
+                  ],
+                  "deliverable": "A file with resolved comments and safe sharing settings."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Google Drive — Sharing and Collaborating",
+            "youtube": "xapBM5iOnn4",
+            "intro": "GCF LearnFree explains sharing settings and how to collaborate on files in Google Drive.",
+            "caption": "Google Drive: Sharing and Collaborating — GCF LearnFree",
+            "watch_for": ["Sharing with specific people", "Link-sharing options", "Commenting and collaborating"],
+            "task": ["Review the sharing settings on three of your files."]
+          },
+          "back": {
+            "covered": [
+              "Viewer, Commenter, Editor and Owner permissions",
+              "Sharing by email vs link, and restricting downloads",
+              "Comments, mentions, assigned tasks and suggestions",
+              "Collaboration etiquette in shared files",
+              "Reviewing and removing access"
+            ],
+            "tips": ["Give the lowest permission needed", "Never make sensitive files public", "Use Suggesting mode on others' work"],
+            "next": "You've completed Everyday Workspace Productivity Tools! Next: the Prep programme.",
+            "closing": "Congratulations — you can now write, calculate, present and collaborate like a modern professional."
+          },
+          "quiz": [
+            { "q": "Which permission lets someone add comments but not change the text?", "options": ["Viewer", "Commenter", "Editor", "Owner"], "answer": 1, "why": "Commenters can suggest and comment without editing directly." },
+            { "q": "Which link setting is safest for private files?", "options": ["Anyone with the link", "Restricted (only people added)", "Public on the web", "No password"], "answer": 1, "why": "Restricted links only work for people you've added." },
+            { "q": "What should you NEVER share with \"Anyone with the link\"?", "options": ["A public price list", "Bank statements and ID scans", "An event flyer", "A free study guide"], "answer": 1, "why": "Links can be forwarded to anyone." },
+            { "q": "How do you notify a teammate in a Google Docs comment?", "options": ["Type @name or +email", "Use bold text", "Change the font colour", "Press F5"], "answer": 0, "why": "Mentions send the person a notification." },
+            { "q": "Which mode should you use when editing someone else's document?", "options": ["Suggesting / Track Changes", "Delete mode", "Print preview", "Outline"], "answer": 0, "why": "Suggestions let the owner accept or reject your changes." },
+            { "q": "What's the best way to avoid confusing file copies like \"final_v3_REAL\"?", "options": ["Email copies to everyone", "Keep one shared cloud file", "Print it", "Rename it more often"], "answer": 1, "why": "One shared file keeps everyone on the same version." },
+            { "q": "What does removing someone's access NOT undo?", "options": ["Their ability to open the file now", "Copies they already downloaded", "Their comments", "The file's name"], "answer": 1, "why": "Downloaded copies remain on their device." },
+            { "q": "When should you change a link back to Restricted?", "options": ["When the project ends", "Never", "Only on weekends", "When the file is empty"], "answer": 0, "why": "Closing access after a project reduces risk." },
+            { "type": "theory", "q": "You're leading a four-person group project in Google Docs. Explain how you'll set up sharing, divide the work and keep the document organised and safe.", "why": "A strong answer covers: sharing with specific emails as Editors (restricted link), agreeing section owners, using headings/outline, comments with @mentions and assigned tasks, Suggesting mode for edits to others' sections, naming versions in Version history, kind collaboration etiquette, and removing or reducing access after submission." }
+          ]
+        }
+      ]
+    }
+  ]
+}

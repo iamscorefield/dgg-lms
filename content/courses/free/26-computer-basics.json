@@ -1322,6 +1322,2165 @@
           ]
         }
       ]
+    },
+    {
+      "module": 2,
+      "title": "Operating Systems & File Management Mastery",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Meet Your Operating System",
+          "subtitle": "Find your way around Windows like a confident everyday user.",
+          "minutes": 30,
+          "objectives": [
+            "Explain what an operating system does for you",
+            "Use the desktop, Start menu, taskbar and notification area",
+            "Open, switch, snap and close apps and windows",
+            "Change key settings and keep Windows updated"
+          ],
+          "pages": [
+            {
+              "title": "What an Operating System Does",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The operating system (OS) is the manager of your computer. It starts the machine, controls the hardware, runs your apps and keeps your files in order."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Without an operating system, a computer is just expensive metal. The OS gives you the screen you see, the mouse pointer you move and the buttons you click. It also decides which app gets memory and which one can use the internet."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Operating system",
+                    "Made by",
+                    "Where you'll see it"
+                  ],
+                  "rows": [
+                    [
+                      "Windows 11",
+                      "Microsoft",
+                      "Most laptops and office computers in Nigeria"
+                    ],
+                    [
+                      "macOS",
+                      "Apple",
+                      "MacBooks and iMacs"
+                    ],
+                    [
+                      "ChromeOS",
+                      "Google",
+                      "Chromebooks, popular in schools"
+                    ],
+                    [
+                      "Linux (e.g. Ubuntu)",
+                      "Open-source community",
+                      "Servers, developers and older PCs"
+                    ],
+                    [
+                      "Android / iOS",
+                      "Google / Apple",
+                      "Phones and tablets"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Most of the world's websites run on servers powered by **Linux** — a free operating system anyone can download."
+                },
+                {
+                  "type": "tip",
+                  "text": "This course uses **Windows 11** for examples because it is the most common in Nigerian offices. The ideas are the same on a Mac or Chromebook; only the button names change."
+                }
+              ]
+            },
+            {
+              "title": "The Windows Desktop Tour",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When Windows finishes starting, you see the **desktop**. Think of it as the top of your work table."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Where it is",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Desktop",
+                      "The whole background",
+                      "Holds shortcuts and files you place there"
+                    ],
+                    [
+                      "Taskbar",
+                      "The bar at the bottom",
+                      "Shows pinned and open apps"
+                    ],
+                    [
+                      "Start button",
+                      "Windows logo on the taskbar",
+                      "Opens your apps, settings and power options"
+                    ],
+                    [
+                      "Search box",
+                      "Next to Start",
+                      "Finds apps, files and settings by typing"
+                    ],
+                    [
+                      "Notification area",
+                      "Bottom-right corner",
+                      "Wi-Fi, volume, battery, time and alerts"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep your desktop clean. A desktop covered with files slows you down when searching and looks unprofessional when you share your screen in a meeting."
+                },
+                {
+                  "type": "example",
+                  "title": "Screen-sharing surprise",
+                  "text": "During a Zoom interview, Ngozi shared her screen and the panel saw dozens of messy files, including one named \"bank statement\". She now keeps her desktop clean and closes private files before every call."
+                }
+              ]
+            },
+            {
+              "title": "Working with Apps & Windows",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Every app opens inside a **window**. The three buttons at the top-right of a window control it."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Button",
+                    "Name",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "—",
+                      "Minimise",
+                      "Hides the window to the taskbar (it keeps running)"
+                    ],
+                    [
+                      "☐",
+                      "Maximise / Restore",
+                      "Fills the screen, or returns it to a smaller size"
+                    ],
+                    [
+                      "✕",
+                      "Close",
+                      "Closes the window (save first!)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Snap layouts:** hover over the maximise button and pick a layout to place two or more windows side by side — perfect for reading notes while typing.",
+                    "**Windows key + ← or →** snaps the current window to one half of the screen.",
+                    "**Alt + Tab** switches between open windows.",
+                    "**Pin to taskbar:** right-click an app and choose *Pin to taskbar* to open it with one click."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Closing a window is not the same as shutting down. Apps you minimise keep using memory (RAM), so close the ones you're not using to keep your computer fast."
+                }
+              ]
+            },
+            {
+              "title": "Settings You Should Know",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Open **Settings** with **Windows key + I**. These are the areas a beginner uses most."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Settings area",
+                    "What you can change"
+                  ],
+                  "rows": [
+                    [
+                      "System",
+                      "Display brightness, sound, notifications, storage, power and battery"
+                    ],
+                    [
+                      "Bluetooth & devices",
+                      "Mouse, printer, headphones and phones"
+                    ],
+                    [
+                      "Network & internet",
+                      "Wi-Fi, mobile hotspot and metered connection"
+                    ],
+                    [
+                      "Personalisation",
+                      "Wallpaper, colours, dark mode and taskbar"
+                    ],
+                    [
+                      "Accounts",
+                      "Your user account, password and sign-in options (PIN, fingerprint)"
+                    ],
+                    [
+                      "Windows Update",
+                      "Security and feature updates"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "title": "Save data",
+                  "text": "If you use a phone hotspot, open Network & internet → Wi-Fi → your network and turn on **Metered connection**. Windows will then avoid big automatic downloads that finish your data."
+                }
+              ]
+            },
+            {
+              "title": "Accounts, Sign-in & Updates",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Your **user account** keeps your files and settings separate from other people who use the same computer. Always protect it with a password or PIN."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Set a **PIN or password** so nobody can open your files if your laptop is lost.",
+                    "Lock your screen with **Windows key + L** whenever you step away.",
+                    "Create a separate account for family members instead of sharing yours.",
+                    "Install **Windows updates** — they fix security holes that criminals use."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never switch off the power while Windows says \"Working on updates\". Interrupting an update can stop the computer from starting. Plug in your charger before updating."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Windows Security (the built-in antivirus) is free and switched on by default in Windows 11. For most home users it is enough protection when combined with careful habits."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Desktop tour",
+                  "steps": [
+                    "Point to the Start button, search box, taskbar and notification area on your computer.",
+                    "Check your battery level, Wi-Fi name and the time from the notification area.",
+                    "Open Settings with Windows key + I and find which version of Windows you use (System → About)."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Set up a smart workspace",
+                  "steps": [
+                    "Pin three apps you use most (e.g. Chrome, Word, File Explorer) to the taskbar.",
+                    "Open two apps and use Snap layouts to place them side by side.",
+                    "Turn on Night light (System → Display) for evening study.",
+                    "Press Windows key + L to lock your screen, then sign back in."
+                  ],
+                  "deliverable": "A tidy taskbar with your pinned apps and two windows snapped side by side."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Getting Started with Windows",
+            "youtube": "BPZ94SwJoJo",
+            "intro": "This GCF LearnFree video introduces the Windows desktop, Start menu and taskbar.",
+            "caption": "Computer Basics: Getting Started with Windows — GCF LearnFree",
+            "watch_for": [
+              "Where the Start menu and taskbar are",
+              "How to open and switch between apps",
+              "How to shut down properly"
+            ],
+            "task": [
+              "Repeat every action in the video on your own computer.",
+              "Write down one shortcut or feature you'll use every day."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The operating system manages the hardware, apps and files",
+              "Desktop, taskbar, Start, search and notification area",
+              "Minimise, maximise, close, snap and switch windows",
+              "Important Settings areas and metered connections",
+              "Protecting your account and installing updates safely"
+            ],
+            "tips": [
+              "Windows key + L locks your screen instantly",
+              "Windows key + I opens Settings",
+              "Keep your desktop clean before screen-sharing"
+            ],
+            "next": "Lesson 2 — Files, Folders & File Explorer: organise your work so nothing gets lost."
+          },
+          "quiz": [
+            {
+              "q": "What is the main job of an operating system?",
+              "options": [
+                "To print documents",
+                "To manage the hardware, run apps and organise files",
+                "To connect to Wi-Fi only",
+                "To play videos"
+              ],
+              "answer": 1,
+              "why": "The OS is the manager: it controls the hardware, runs every app and keeps your files organised."
+            },
+            {
+              "q": "Which of these is NOT an operating system?",
+              "options": [
+                "Windows 11",
+                "macOS",
+                "Microsoft Word",
+                "Android"
+              ],
+              "answer": 2,
+              "why": "Word is an application that runs on top of an operating system."
+            },
+            {
+              "q": "Where is the Windows taskbar usually found?",
+              "options": [
+                "At the top of the screen",
+                "At the bottom of the screen",
+                "Inside File Explorer",
+                "In the Recycle Bin"
+              ],
+              "answer": 1,
+              "why": "The taskbar runs along the bottom of the screen and shows pinned and open apps."
+            },
+            {
+              "q": "What does the Minimise button do?",
+              "options": [
+                "Closes the app and loses your work",
+                "Hides the window to the taskbar while it keeps running",
+                "Makes the window fill the screen",
+                "Deletes the file"
+              ],
+              "answer": 1,
+              "why": "Minimising hides the window but the app keeps running in the background."
+            },
+            {
+              "q": "Which shortcut opens Windows Settings?",
+              "options": [
+                "Windows key + I",
+                "Ctrl + S",
+                "Alt + F4",
+                "Windows key + D"
+              ],
+              "answer": 0,
+              "why": "Windows key + I is the quickest way to open Settings."
+            },
+            {
+              "q": "Why turn on \"Metered connection\" when using a phone hotspot?",
+              "options": [
+                "To make the internet faster",
+                "To stop Windows from making big automatic downloads that use up data",
+                "To change your password",
+                "To turn off the screen"
+              ],
+              "answer": 1,
+              "why": "A metered connection tells Windows to limit large background downloads, saving your data."
+            },
+            {
+              "q": "Which shortcut locks your screen when you step away?",
+              "options": [
+                "Ctrl + L",
+                "Windows key + L",
+                "Alt + Tab",
+                "Ctrl + Z"
+              ],
+              "answer": 1,
+              "why": "Windows key + L locks the computer instantly so nobody can see or use your work."
+            },
+            {
+              "q": "What should you NEVER do while Windows is installing updates?",
+              "options": [
+                "Plug in the charger",
+                "Wait patiently",
+                "Switch off the power",
+                "Leave the room"
+              ],
+              "answer": 2,
+              "why": "Cutting power during an update can damage Windows and stop it from starting."
+            },
+            {
+              "type": "theory",
+              "q": "Describe three things you would do to make a shared family laptop safer and more organised, and explain why each one helps.",
+              "why": "A strong answer mentions ideas such as: separate user accounts for each person (keeps files private), a PIN or password and locking the screen (stops others opening your work), installing updates and keeping Windows Security on (protects against viruses), and a clean desktop with pinned apps (saves time)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Files, Folders & File Explorer",
+          "subtitle": "Build a simple folder system so you can always find your work.",
+          "minutes": 30,
+          "objectives": [
+            "Explain files, folders, paths and file extensions",
+            "Use File Explorer to create, rename, copy, move and delete",
+            "Name files clearly using a professional naming pattern",
+            "Set up a folder structure for study, work or business"
+          ],
+          "pages": [
+            {
+              "title": "Files & Folders Explained",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A file is one piece of saved work — a CV, a photo, a song. A folder is a container that holds files (and other folders) so they stay organised."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Imagine a filing cabinet: each drawer is a folder, each document inside is a file. Folders inside folders are called **subfolders**."
+                },
+                {
+                  "type": "key-terms",
+                  "items": [
+                    {
+                      "term": "File",
+                      "meaning": "A single saved item, e.g. CV.docx or receipt.pdf."
+                    },
+                    {
+                      "term": "Folder",
+                      "meaning": "A container that groups related files."
+                    },
+                    {
+                      "term": "Path",
+                      "meaning": "The address of a file, e.g. Documents › DGG › Module 1."
+                    },
+                    {
+                      "term": "Extension",
+                      "meaning": "The letters after the dot that show the file type, e.g. .pdf, .jpg."
+                    }
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Windows hides file extensions by default. In File Explorer choose **View → Show → File name extensions** to see them — it helps you spot fake files like \"invoice.pdf.exe\"."
+                }
+              ]
+            },
+            {
+              "title": "Common File Types",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Extension",
+                    "Type",
+                    "Opens with"
+                  ],
+                  "rows": [
+                    [
+                      ".docx",
+                      "Word document",
+                      "Microsoft Word, Google Docs"
+                    ],
+                    [
+                      ".xlsx",
+                      "Spreadsheet",
+                      "Microsoft Excel, Google Sheets"
+                    ],
+                    [
+                      ".pptx",
+                      "Presentation",
+                      "PowerPoint, Google Slides"
+                    ],
+                    [
+                      ".pdf",
+                      "Fixed document",
+                      "Any browser or PDF reader"
+                    ],
+                    [
+                      ".jpg / .png",
+                      "Image",
+                      "Photos app, browsers"
+                    ],
+                    [
+                      ".mp4",
+                      "Video",
+                      "Media player, browsers"
+                    ],
+                    [
+                      ".zip",
+                      "Compressed folder",
+                      "File Explorer (Extract all)"
+                    ],
+                    [
+                      ".exe",
+                      "Program installer",
+                      "Windows — only run from trusted sources!"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never open an **.exe** file that came as an email or WhatsApp attachment. Real documents are .pdf or .docx, not programs."
+                },
+                {
+                  "type": "tip",
+                  "text": "Send CVs and official letters as **PDF**. A PDF looks the same on every device, while a Word file can move around on a different computer."
+                }
+              ]
+            },
+            {
+              "title": "Using File Explorer",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Open File Explorer with **Windows key + E** or the folder icon on the taskbar."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Navigation pane (left)",
+                      "Quick links: Home, Desktop, Downloads, Documents, Pictures, OneDrive, This PC"
+                    ],
+                    [
+                      "Address bar (top)",
+                      "Shows the path of the folder you're in"
+                    ],
+                    [
+                      "Search box (top right)",
+                      "Searches inside the current folder"
+                    ],
+                    [
+                      "Main area",
+                      "Shows files and folders; change View to see details or large icons"
+                    ],
+                    [
+                      "Toolbar",
+                      "New, Cut, Copy, Paste, Rename, Share, Delete, Sort and View"
+                    ]
+                  ]
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Create a folder:** click New → Folder (or Ctrl + Shift + N) and type a name.",
+                    "**Rename:** select the item and press **F2**.",
+                    "**Copy:** Ctrl + C, then open the destination and Ctrl + V — you now have two copies.",
+                    "**Move:** Ctrl + X (cut), then Ctrl + V — the file leaves the old place.",
+                    "**Delete:** press Delete; it goes to the Recycle Bin."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Naming Files Like a Professional",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "\"Document1\", \"final final\" and \"new new\" are how files get lost. A good name tells you **what** the file is, **who** it's for and **when**."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Bad name",
+                    "Good name"
+                  ],
+                  "rows": [
+                    [
+                      "CV final 2",
+                      "Adaeze_Okafor_CV_2026-12.pdf"
+                    ],
+                    [
+                      "receipt",
+                      "2026-12-03_Jumia_Receipt_Laptop.pdf"
+                    ],
+                    [
+                      "New Document",
+                      "DGG_Module2_Lesson2_Notes.docx"
+                    ],
+                    [
+                      "IMG_20261203",
+                      "Shop_Price_List_Dec2026.jpg"
+                    ]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Start dates with the year: **2026-12-03** — files then sort in date order.",
+                    "Use underscores or dashes instead of spaces.",
+                    "Avoid symbols like / \\ : * ? \" < > | — Windows won't allow them.",
+                    "Add a version number when you edit often: _v1, _v2."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Build Your Folder System",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Create a few main folders and put everything in its place. Here is a simple structure many professionals use."
+                },
+                {
+                  "type": "code",
+                  "text": "Documents\n├── 01_Learning\n│   ├── DGG_Free_Courses\n│   └── Certificates\n├── 02_Career\n│   ├── CV_and_Cover_Letters\n│   └── Job_Applications\n├── 03_Business\n│   ├── Invoices\n│   ├── Receipts\n│   └── Price_Lists\n└── 04_Personal\n    ├── ID_Documents\n    └── Bank_Statements"
+                },
+                {
+                  "type": "tip",
+                  "text": "Numbering top folders (01_, 02_) keeps them in the order you choose instead of alphabetical order."
+                },
+                {
+                  "type": "example",
+                  "title": "Finding receipts at tax time",
+                  "text": "Tunde runs a small phone accessories shop. Because every receipt is saved as 2026-MM-DD_Supplier_Receipt.pdf inside Business › Receipts, he found all December receipts in seconds when his accountant asked."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Rename challenge",
+                  "steps": [
+                    "Find three badly named files on your computer or phone.",
+                    "Write a better name for each using the date-what-who pattern.",
+                    "Rename them in File Explorer with F2."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Create your folder system",
+                  "steps": [
+                    "In Documents, create the four numbered main folders from page 5.",
+                    "Add at least two subfolders inside each.",
+                    "Move five existing files from Downloads or Desktop into the right folders.",
+                    "Turn on File name extensions in View → Show."
+                  ],
+                  "deliverable": "A clean folder structure in Documents with real files inside the right folders."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Working with Files and Folders",
+            "youtube": "wFv_mIozZYs",
+            "intro": "GCF LearnFree shows how to open, move, copy and organise files and folders in Windows.",
+            "caption": "Windows Basics: Working with Files and Folders — GCF LearnFree",
+            "watch_for": [
+              "The difference between copying and moving",
+              "How the Recycle Bin works",
+              "How to create a new folder"
+            ],
+            "task": [
+              "Copy one file and move another, then explain the difference.",
+              "Delete a test file and restore it from the Recycle Bin."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Files, folders, paths and file extensions",
+              "Common file types and which ones are dangerous",
+              "File Explorer: create, rename (F2), copy, move and delete",
+              "A professional file naming pattern",
+              "A simple folder system for learning, career, business and personal files"
+            ],
+            "tips": [
+              "Windows key + E opens File Explorer",
+              "Send CVs as PDF",
+              "Start file names with the date: 2026-12-03"
+            ],
+            "next": "Lesson 3 — Find Files Fast & Protect Your Work with backups."
+          },
+          "quiz": [
+            {
+              "q": "What is a folder?",
+              "options": [
+                "A program that edits photos",
+                "A container that groups files and other folders",
+                "A type of virus",
+                "A printer setting"
+              ],
+              "answer": 1,
+              "why": "Folders hold files (and subfolders) to keep work organised."
+            },
+            {
+              "q": "In the file name \"Budget.xlsx\", what does .xlsx tell you?",
+              "options": [
+                "The file's size",
+                "That it's a spreadsheet",
+                "Who created it",
+                "That it's a video"
+              ],
+              "answer": 1,
+              "why": "The extension .xlsx is the spreadsheet format used by Excel and Google Sheets."
+            },
+            {
+              "q": "Which file should you NEVER open from an unknown email attachment?",
+              "options": [
+                "notes.pdf",
+                "photo.jpg",
+                "invoice.exe",
+                "song.mp3"
+              ],
+              "answer": 2,
+              "why": ".exe files are programs. A real invoice is never a program, so it is almost certainly malware."
+            },
+            {
+              "q": "Which key renames a selected file in File Explorer?",
+              "options": [
+                "F2",
+                "F5",
+                "Delete",
+                "Esc"
+              ],
+              "answer": 0,
+              "why": "F2 puts the selected file name into edit mode."
+            },
+            {
+              "q": "What is the difference between copy and move (cut)?",
+              "options": [
+                "There is no difference",
+                "Copy leaves the original in place; move takes it away from the old place",
+                "Move makes two copies",
+                "Copy deletes the file"
+              ],
+              "answer": 1,
+              "why": "Copy duplicates the file; cut + paste moves it so only one copy remains."
+            },
+            {
+              "q": "Which file name is the most professional?",
+              "options": [
+                "final final 2",
+                "Document1",
+                "Chioma_Eze_CV_2026-12.pdf",
+                "cv"
+              ],
+              "answer": 2,
+              "why": "It says who, what and when, and uses a safe, shareable format."
+            },
+            {
+              "q": "Why start file names with the date as 2026-12-03 (year first)?",
+              "options": [
+                "It looks nicer",
+                "Files sort in correct date order automatically",
+                "Windows requires it",
+                "It makes files smaller"
+              ],
+              "answer": 1,
+              "why": "Year-month-day order sorts alphabetically in the same order as time."
+            },
+            {
+              "q": "Which shortcut opens File Explorer?",
+              "options": [
+                "Windows key + E",
+                "Windows key + L",
+                "Ctrl + P",
+                "Alt + Tab"
+              ],
+              "answer": 0,
+              "why": "Windows key + E opens File Explorer instantly."
+            },
+            {
+              "type": "theory",
+              "q": "Design a simple folder structure for a small business (e.g. a fashion shop or food vendor). List the main folders and at least two subfolders each, and explain how it saves time.",
+              "why": "A strong answer lists clear main folders (e.g. Sales, Purchases/Receipts, Customers, Marketing, Staff) with sensible subfolders (e.g. Invoices, Price lists, Social media designs), uses a consistent naming pattern, and explains that it makes files quick to find, easy to back up and easy to share with an accountant."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Find Files Fast & Protect Your Work",
+          "subtitle": "Search like a pro, recover mistakes and make sure you never lose important files.",
+          "minutes": 30,
+          "objectives": [
+            "Find any file quickly with search, sorting and Recent files",
+            "Restore deleted files from the Recycle Bin",
+            "Compress and extract ZIP files",
+            "Back up your work with the 3-2-1 rule and cloud sync"
+          ],
+          "pages": [
+            {
+              "title": "Search Like a Pro",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You don't need to remember where you saved something — you need to remember something about it."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Press the **Windows key** and start typing part of the file name — results appear instantly.",
+                    "In File Explorer, type in the **search box** to search the current folder and its subfolders.",
+                    "Search by type: type **.pdf** to see only PDF files.",
+                    "Open **Home → Recent** in File Explorer to see files you used lately."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Sort or filter by",
+                    "Useful when"
+                  ],
+                  "rows": [
+                    [
+                      "Date modified",
+                      "You worked on it recently but forgot the name"
+                    ],
+                    [
+                      "Name",
+                      "You know roughly what it's called"
+                    ],
+                    [
+                      "Type",
+                      "You want only PDFs, photos or spreadsheets"
+                    ],
+                    [
+                      "Size",
+                      "You're freeing up space and want the biggest files"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Most downloaded files land in the **Downloads** folder. If you can't find something you got from email, WhatsApp Web or a website, look there first."
+                }
+              ]
+            },
+            {
+              "title": "The Recycle Bin: Your Safety Net",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When you delete a file from your computer's drive, Windows moves it to the **Recycle Bin** instead of destroying it immediately."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Double-click the Recycle Bin on the desktop.",
+                    "Find the file (sort by Date deleted).",
+                    "Right-click it and choose **Restore** — it returns to its original folder."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Files deleted from a **flash drive** or memory card, or with **Shift + Delete**, skip the Recycle Bin and are gone for good. Double-check before deleting from removable drives."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Emptying the Recycle Bin frees up storage space. Do it only after you're sure you don't need anything inside."
+                }
+              ]
+            },
+            {
+              "title": "ZIP Files: Pack & Unpack",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **ZIP** file packs many files into one smaller file. It's perfect for emailing a set of documents or submitting assignments."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Task",
+                    "How to do it in Windows 11"
+                  ],
+                  "rows": [
+                    [
+                      "Create a ZIP",
+                      "Select the files → right-click → Compress to → ZIP file"
+                    ],
+                    [
+                      "Open a ZIP",
+                      "Double-click it to look inside"
+                    ],
+                    [
+                      "Extract (unpack)",
+                      "Right-click the ZIP → Extract All → Extract"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Always **Extract All** before editing files from a ZIP. Editing directly inside a ZIP often fails to save your changes."
+                }
+              ]
+            },
+            {
+              "title": "Backups: The 3-2-1 Rule",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Laptops get stolen, phones fall into water and drives fail without warning. A **backup** is a second copy of your files kept somewhere else."
+                },
+                {
+                  "type": "table",
+                  "title": "The 3-2-1 backup rule",
+                  "headers": [
+                    "Number",
+                    "Meaning",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "3",
+                      "Keep 3 copies of important files",
+                      "The original + 2 backups"
+                    ],
+                    [
+                      "2",
+                      "On 2 different types of storage",
+                      "Laptop drive + external drive or flash"
+                    ],
+                    [
+                      "1",
+                      "With 1 copy somewhere else (off-site)",
+                      "Google Drive or OneDrive in the cloud"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The stolen laptop",
+                  "text": "Kemi's laptop was stolen at a bus park two weeks before her final project was due. Because her project folder synced to OneDrive, she logged in on a friend's computer and continued from where she stopped."
+                },
+                {
+                  "type": "tip",
+                  "text": "Back up the things you can't replace first: CVs, certificates, ID scans, business records, school projects and family photos."
+                }
+              ]
+            },
+            {
+              "title": "Cloud Sync Made Simple",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Cloud sync keeps a folder on your computer and a copy online in step. Change a file on one, and the other updates automatically when you're online."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "How to set it up",
+                    "Free space"
+                  ],
+                  "rows": [
+                    [
+                      "OneDrive (built into Windows)",
+                      "Sign in with a Microsoft account → choose folders to back up (Desktop, Documents, Pictures)",
+                      "5 GB"
+                    ],
+                    [
+                      "Google Drive for desktop",
+                      "Install from google.com/drive → sign in → choose folders",
+                      "15 GB (shared with Gmail and Photos)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Back up only important folders if your free space is small.",
+                    "Check the cloud icon on the taskbar — a tick means files are synced.",
+                    "Use Wi-Fi for the first big upload to save mobile data."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Sync is not a perfect backup: if you delete a synced file, it's deleted in the cloud too. Both services keep deleted files in their own recycle bin for a limited time, so act quickly."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Find it fast",
+                  "steps": [
+                    "Use Windows search to find a file you used last week.",
+                    "In File Explorer, sort your Downloads folder by Date modified, then by Size.",
+                    "Search your Documents folder for all .pdf files."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My backup plan",
+                  "steps": [
+                    "List your five most important files or folders.",
+                    "Create a ZIP of one folder and extract it again to test.",
+                    "Turn on OneDrive or Google Drive backup for your Documents folder (or upload your 01_Learning folder manually).",
+                    "Write your personal 3-2-1 plan: where are your 3 copies?"
+                  ],
+                  "deliverable": "Important files backed up to the cloud and a written 3-2-1 plan."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Finding Files on Your Computer",
+            "youtube": "06XFPYtcL2Y",
+            "intro": "GCF LearnFree demonstrates quick ways to find files in Windows.",
+            "caption": "Windows Basics: Finding Files on Your Computer — GCF LearnFree",
+            "watch_for": [
+              "Using the search box",
+              "Where downloaded files go",
+              "How Recent files help"
+            ],
+            "task": [
+              "Find three files using only search.",
+              "Explain to a friend where downloads are saved."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Searching with the Start menu and File Explorer",
+              "Sorting by date, name, type and size",
+              "Restoring files from the Recycle Bin",
+              "Creating and extracting ZIP files",
+              "The 3-2-1 backup rule and cloud sync with OneDrive or Google Drive"
+            ],
+            "tips": [
+              "Check Downloads first for missing files",
+              "Shift + Delete skips the Recycle Bin",
+              "Back up what you can't replace first"
+            ],
+            "next": "Module 3 — Daily Operations & Basic Troubleshooting.",
+            "closing": "Module 2 complete! Your files are now organised, findable and protected."
+          },
+          "quiz": [
+            {
+              "q": "What is the fastest way to search for a file by name in Windows?",
+              "options": [
+                "Open every folder one by one",
+                "Press the Windows key and type part of the name",
+                "Restart the computer",
+                "Open the Recycle Bin"
+              ],
+              "answer": 1,
+              "why": "Windows search starts as soon as you press the Windows key and type."
+            },
+            {
+              "q": "Where do files downloaded from websites usually go?",
+              "options": [
+                "Pictures",
+                "Downloads",
+                "Recycle Bin",
+                "Music"
+              ],
+              "answer": 1,
+              "why": "Browsers save downloads to the Downloads folder by default."
+            },
+            {
+              "q": "How do you get back a file you deleted by mistake from your laptop drive?",
+              "options": [
+                "Open the Recycle Bin and choose Restore",
+                "Buy a new laptop",
+                "Press F5",
+                "It's impossible"
+              ],
+              "answer": 0,
+              "why": "Deleted files go to the Recycle Bin until it is emptied; Restore puts them back."
+            },
+            {
+              "q": "Which deleted files skip the Recycle Bin?",
+              "options": [
+                "Files deleted from the Desktop",
+                "Files deleted with Shift + Delete or from a flash drive",
+                "Photos",
+                "Word documents"
+              ],
+              "answer": 1,
+              "why": "Shift + Delete and deletions from removable drives are permanent."
+            },
+            {
+              "q": "What is a ZIP file?",
+              "options": [
+                "A virus",
+                "A compressed file that packs many files into one",
+                "A type of image",
+                "A printer driver"
+              ],
+              "answer": 1,
+              "why": "ZIP compresses and bundles files, making them easier to send."
+            },
+            {
+              "q": "In the 3-2-1 backup rule, what does the \"1\" stand for?",
+              "options": [
+                "One password",
+                "One copy kept off-site, e.g. in the cloud",
+                "One flash drive",
+                "One backup per year"
+              ],
+              "answer": 1,
+              "why": "Keeping one copy somewhere else protects you from theft, fire or flood."
+            },
+            {
+              "q": "How much free storage does OneDrive give with a Microsoft account?",
+              "options": [
+                "5 GB",
+                "15 GB",
+                "50 GB",
+                "1 TB"
+              ],
+              "answer": 0,
+              "why": "OneDrive's free plan gives 5 GB."
+            },
+            {
+              "q": "Why is cloud sync alone not a perfect backup?",
+              "options": [
+                "It is too expensive",
+                "If you delete a synced file, it is deleted in the cloud too",
+                "It only works on phones",
+                "It changes file names"
+              ],
+              "answer": 1,
+              "why": "Sync mirrors changes — including deletions — so keep another copy of critical files."
+            },
+            {
+              "type": "theory",
+              "q": "Write your personal 3-2-1 backup plan for your most important files. Say what the files are and where each of the three copies will be.",
+              "why": "A strong answer names the important files (e.g. CV, certificates, business records), then lists three copies on two types of storage with one off-site — e.g. original on the laptop, a copy on an external drive or flash, and a copy in Google Drive/OneDrive — and says how often it will be updated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "Daily Operations & Basic Troubleshooting",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Healthy Daily Computer Habits",
+          "subtitle": "Small daily habits that keep your computer fast, safe and long-lasting.",
+          "minutes": 25,
+          "objectives": [
+            "Start up, sleep, restart and shut down correctly",
+            "Care for your laptop battery in a country with unstable power",
+            "Keep your computer protected from viruses and scams",
+            "Clean your device safely"
+          ],
+          "pages": [
+            {
+              "title": "Start Up, Sleep, Restart & Shut Down",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "How you turn your computer on and off affects its speed and lifespan more than most people think."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Option",
+                    "What it does",
+                    "Use it when"
+                  ],
+                  "rows": [
+                    [
+                      "Sleep",
+                      "Pauses everything using very little power; wakes in seconds",
+                      "Short breaks — lunch, a quick errand"
+                    ],
+                    [
+                      "Restart",
+                      "Closes everything and starts Windows fresh",
+                      "After updates, or when the computer feels slow or strange"
+                    ],
+                    [
+                      "Shut down",
+                      "Turns the computer fully off",
+                      "End of the day, travelling, or during storms"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Holding the power button to force the computer off is an **emergency step only**. It can corrupt files that were being saved."
+                },
+                {
+                  "type": "tip",
+                  "text": "Restart at least once or twice a week. Many \"my computer is slow\" problems disappear after a simple restart."
+                }
+              ]
+            },
+            {
+              "title": "Battery Care for Nigerian Power Realities",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "With frequent outages, your laptop battery is your lifeline. Treat it well and it will last for years."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Avoid letting the battery drop to 0% often — charge from about 20%.",
+                    "Use **battery saver** (Settings → System → Power & battery) when power is out.",
+                    "Keep the laptop on a hard surface; beds and pillows block the fan and cause overheating.",
+                    "Use the original charger or a quality replacement with the same wattage.",
+                    "Unplug chargers when power is very unstable or during storms."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Heat is a battery's biggest enemy. A laptop left in a hot car or used on a pillow ages its battery much faster."
+                },
+                {
+                  "type": "tip",
+                  "text": "Lower screen brightness and close unused apps during outages — the screen is one of the biggest power users."
+                }
+              ]
+            },
+            {
+              "title": "Staying Protected Every Day",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Threat",
+                    "What it is",
+                    "Protection"
+                  ],
+                  "rows": [
+                    [
+                      "Virus / malware",
+                      "Harmful software that damages files or spies on you",
+                      "Keep Windows Security on; don't run unknown programs"
+                    ],
+                    [
+                      "Ransomware",
+                      "Locks your files and demands payment",
+                      "Backups and updates"
+                    ],
+                    [
+                      "Phishing",
+                      "Fake messages that trick you into giving passwords",
+                      "Check links and senders carefully"
+                    ],
+                    [
+                      "Infected flash drives",
+                      "USB sticks carrying viruses between computers",
+                      "Scan flash drives from cyber cafés before opening files"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "To scan a flash drive: open File Explorer, right-click the drive → **Show more options → Scan with Microsoft Defender**."
+                },
+                {
+                  "type": "warning",
+                  "text": "Pop-ups saying \"Your computer is infected — call this number\" are scams. Close the browser tab; never call or pay."
+                }
+              ]
+            },
+            {
+              "title": "Cleaning Your Device Safely",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Shut down and unplug the computer first.",
+                    "Wipe the screen gently with a soft, dry microfibre cloth.",
+                    "For stubborn marks, lightly dampen the cloth with water — never spray liquid directly on the screen.",
+                    "Turn the keyboard upside down and tap gently to remove crumbs; use a soft brush between keys.",
+                    "Keep air vents free of dust so the fan can cool the computer."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't use kitchen cleaners, methylated spirit or rough cloths on screens. They can remove the screen coating permanently."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Harmattan dust can clog laptop fans and cause overheating. A quick vent clean during the dry season helps your laptop run cooler."
+                }
+              ]
+            },
+            {
+              "title": "A Simple Weekly Routine",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ten minutes a week keeps most problems away. Copy this routine into your planner."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Day",
+                    "Task",
+                    "Time"
+                  ],
+                  "rows": [
+                    [
+                      "Monday",
+                      "Restart and install any waiting updates",
+                      "5 min"
+                    ],
+                    [
+                      "Wednesday",
+                      "Tidy Desktop and Downloads into your folders",
+                      "5 min"
+                    ],
+                    [
+                      "Friday",
+                      "Check backups are synced (cloud icon shows a tick)",
+                      "2 min"
+                    ],
+                    [
+                      "Saturday",
+                      "Clean screen and keyboard",
+                      "3 min"
+                    ],
+                    [
+                      "Monthly",
+                      "Empty Recycle Bin and check free storage",
+                      "5 min"
+                    ]
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+                  "author": "Will Durant"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Power choices",
+                  "steps": [
+                    "For each situation, choose Sleep, Restart or Shut down: (a) 15-minute break, (b) after installing updates, (c) thunderstorm approaching, (d) laptop feels very slow.",
+                    "Explain each choice in one sentence."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Health check",
+                  "steps": [
+                    "Open Windows Security and run a **Quick scan**.",
+                    "Open Settings → System → Power & battery and switch on Battery saver to see what changes.",
+                    "Check Windows Update for waiting updates.",
+                    "Clean your screen and keyboard safely."
+                  ],
+                  "deliverable": "A clean, scanned and updated computer, and your weekly routine written down."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Protecting Your Computer",
+            "youtube": "6mMZFoXbKqI",
+            "intro": "GCF LearnFree explains the most common threats and the everyday habits that protect your computer.",
+            "caption": "Computer Basics: Protecting Your Computer — GCF LearnFree",
+            "watch_for": [
+              "Types of malware",
+              "Why updates matter",
+              "Safe habits online"
+            ],
+            "task": [
+              "List three protection habits you will start this week.",
+              "Check that Windows Security is switched on."
+            ]
+          },
+          "back": {
+            "covered": [
+              "When to sleep, restart or shut down",
+              "Battery care during outages",
+              "Everyday protection from malware, ransomware and phishing",
+              "Cleaning screens, keyboards and vents safely",
+              "A ten-minute weekly maintenance routine"
+            ],
+            "tips": [
+              "Restart once or twice a week",
+              "Never use your laptop on a pillow",
+              "Scan flash drives from cyber cafés"
+            ],
+            "next": "Lesson 2 — Storage Care & Speed: make a slow computer fast again."
+          },
+          "quiz": [
+            {
+              "q": "Which option is best for a 15-minute break?",
+              "options": [
+                "Shut down",
+                "Sleep",
+                "Hold the power button",
+                "Unplug the battery"
+              ],
+              "answer": 1,
+              "why": "Sleep uses very little power and wakes in seconds — perfect for short breaks."
+            },
+            {
+              "q": "When should you restart your computer?",
+              "options": [
+                "Never",
+                "After updates or when it feels slow or strange",
+                "Every 10 minutes",
+                "Only when buying a new one"
+              ],
+              "answer": 1,
+              "why": "A restart clears memory and finishes updates, fixing many small problems."
+            },
+            {
+              "q": "Why should you avoid using a laptop on a pillow or bed?",
+              "options": [
+                "It makes the screen dim",
+                "It blocks the air vents and causes overheating",
+                "It deletes files",
+                "It drains Wi-Fi"
+              ],
+              "answer": 1,
+              "why": "Soft surfaces block airflow; heat damages the battery and other parts."
+            },
+            {
+              "q": "What is ransomware?",
+              "options": [
+                "Free antivirus",
+                "Software that locks your files and demands payment",
+                "A type of keyboard",
+                "A backup tool"
+              ],
+              "answer": 1,
+              "why": "Ransomware encrypts files and asks for money — backups are the best defence."
+            },
+            {
+              "q": "A pop-up says your computer is infected and asks you to call a number. What should you do?",
+              "options": [
+                "Call immediately",
+                "Pay to fix it",
+                "Close the tab — it's a scam",
+                "Give them your password"
+              ],
+              "answer": 2,
+              "why": "Real security warnings never ask you to call a phone number. It's a tech-support scam."
+            },
+            {
+              "q": "What is the safest way to clean a laptop screen?",
+              "options": [
+                "Spray kitchen cleaner on it",
+                "Use a soft, dry microfibre cloth (slightly damp with water if needed)",
+                "Use methylated spirit",
+                "Scrub with tissue and soap"
+              ],
+              "answer": 1,
+              "why": "Harsh chemicals and rough materials damage the screen coating."
+            },
+            {
+              "q": "How can you save battery during an outage?",
+              "options": [
+                "Increase screen brightness",
+                "Turn on Battery saver and lower brightness",
+                "Open more apps",
+                "Play videos"
+              ],
+              "answer": 1,
+              "why": "Battery saver and lower brightness reduce power use significantly."
+            },
+            {
+              "q": "Why should you scan flash drives used at cyber cafés?",
+              "options": [
+                "They might carry viruses from other computers",
+                "To make them faster",
+                "To format them",
+                "To change their name"
+              ],
+              "answer": 0,
+              "why": "Shared flash drives commonly spread malware between computers."
+            },
+            {
+              "type": "theory",
+              "q": "Create a weekly computer-care routine that fits your own schedule. Include at least four tasks and explain why each one matters.",
+              "why": "A strong answer includes tasks such as restarting and updating (security fixes), tidying Downloads/Desktop (organisation and speed), checking backups (protection against loss), cleaning hardware (prevents overheating and damage) and checking storage (keeps the system fast), each with a clear reason and a realistic day or time."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Storage Care & Speed: Make a Slow Computer Fast",
+          "subtitle": "Free up space, tame startup apps and use Task Manager like a technician.",
+          "minutes": 30,
+          "objectives": [
+            "Find out what is filling your storage",
+            "Free up space safely with built-in Windows tools",
+            "Uninstall apps you don't need and control startup apps",
+            "Use Task Manager to close frozen apps and spot slow-downs"
+          ],
+          "pages": [
+            {
+              "title": "Why Computers Slow Down",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Most computers don't become slow because they are old — they become slow because they are full and overloaded."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Cause",
+                    "Sign",
+                    "Fix (this lesson)"
+                  ],
+                  "rows": [
+                    [
+                      "Storage almost full",
+                      "Red bar on the C: drive, apps fail to save",
+                      "Storage Sense and cleanup"
+                    ],
+                    [
+                      "Too many startup apps",
+                      "Takes ages to become usable after sign-in",
+                      "Disable startup apps"
+                    ],
+                    [
+                      "Too many open apps and tabs",
+                      "Fan loud, everything lags",
+                      "Close what you're not using"
+                    ],
+                    [
+                      "Unwanted programs",
+                      "Strange toolbars and pop-ups",
+                      "Uninstall them"
+                    ],
+                    [
+                      "Overdue updates or restart",
+                      "Random errors",
+                      "Update and restart"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep at least **15–20%** of your storage free. Windows needs room to work."
+                }
+              ]
+            },
+            {
+              "title": "See What's Using Your Storage",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Open **Settings → System → Storage**.",
+                    "Look at the bar: it shows Apps, Temporary files, Documents, Pictures, Videos and more.",
+                    "Click a category to see details — e.g. Temporary files or Other.",
+                    "In File Explorer, open Downloads and sort by **Size** to find big forgotten files."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "WhatsApp Desktop, Telegram and browsers can quietly save gigabytes of videos and cache. Check their media folders when space runs low."
+                },
+                {
+                  "type": "example",
+                  "title": "Found 40 GB",
+                  "text": "Sola's 256 GB laptop was almost full. Sorting Downloads by size revealed old movie files and duplicate software installers — 40 GB of space she didn't need."
+                }
+              ]
+            },
+            {
+              "title": "Free Up Space Safely",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "Where",
+                    "What it removes"
+                  ],
+                  "rows": [
+                    [
+                      "Temporary files",
+                      "Settings → System → Storage → Temporary files",
+                      "Update leftovers, thumbnails, temp files"
+                    ],
+                    [
+                      "Storage Sense",
+                      "Settings → System → Storage → Storage Sense",
+                      "Automatically cleans temp files and old Recycle Bin items"
+                    ],
+                    [
+                      "Cleanup recommendations",
+                      "Settings → System → Storage → Cleanup recommendations",
+                      "Large unused files, unused apps, synced cloud files"
+                    ],
+                    [
+                      "Recycle Bin",
+                      "Desktop",
+                      "Files you already deleted"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never delete files inside **C:\\Windows** or **Program Files** by hand, and don't download random \"PC cleaner\" or \"booster\" apps — many are adware. Windows' built-in tools are enough."
+                },
+                {
+                  "type": "tip",
+                  "text": "Move big videos and photos you rarely open to an external drive or the cloud, then delete them from the laptop."
+                }
+              ]
+            },
+            {
+              "title": "Uninstall Apps & Control Startup",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Uninstall what you don't use"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Open **Settings → Apps → Installed apps**, sort by size, click the three dots next to an app you don't need and choose **Uninstall**."
+                },
+                {
+                  "type": "heading",
+                  "text": "Stop apps from starting automatically"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Open **Settings → Apps → Startup** and switch off apps you don't need the moment you sign in (e.g. game launchers, music apps, update helpers)."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Usually safe to turn off at startup",
+                    "Keep on"
+                  ],
+                  "rows": [
+                    [
+                      "Spotify, Steam, game launchers",
+                      "Windows Security"
+                    ],
+                    [
+                      "Zoom / Teams (open them when needed)",
+                      "Your cloud backup (OneDrive / Google Drive)"
+                    ],
+                    [
+                      "Printer and app \"helper\" tools",
+                      "Touchpad or audio drivers"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If you're unsure what an app is, search its exact name online before uninstalling."
+                }
+              ]
+            },
+            {
+              "title": "Task Manager: Your Control Room",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Open Task Manager with **Ctrl + Shift + Esc**. It shows every running app and how much CPU, memory (RAM) and disk each one uses."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Click **Processes** and sort by **Memory** or **CPU** to find the heaviest apps.",
+                    "If an app is frozen (\"Not responding\"), select it and click **End task**.",
+                    "Open **Performance** to see whether CPU, memory or disk is at 100%."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only end apps you recognise. Ending Windows system processes can crash the computer — if in doubt, restart instead."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A single browser with dozens of tabs can use more RAM than every other app combined. Bookmark tabs you need later and close them."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Diagnose the slowdown",
+                  "steps": [
+                    "Open Task Manager and write down the three apps using the most memory.",
+                    "Open Settings → System → Storage and write down how much free space you have.",
+                    "Decide which of the five causes on page 1 might be affecting your computer."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Speed-up session",
+                  "steps": [
+                    "Clear temporary files and turn on Storage Sense.",
+                    "Uninstall at least one app you no longer use.",
+                    "Disable two unnecessary startup apps.",
+                    "Restart and notice how long it takes to become usable."
+                  ],
+                  "deliverable": "More free storage, fewer startup apps and a faster sign-in — note the before and after free space."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Clean Up & Speed Up Windows 11",
+            "youtube": "VcmVSF1mrt0",
+            "intro": "A short walkthrough of built-in Windows 11 tools that clean storage and improve speed.",
+            "caption": "Clean Up Storage & Speed Up Windows 11 in 5 Minutes — My Computer Works",
+            "watch_for": [
+              "Where temporary files are cleaned",
+              "How Storage Sense is switched on",
+              "Which steps match this lesson"
+            ],
+            "task": [
+              "Follow the steps on your own computer.",
+              "Record how much space you freed."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The five common causes of a slow computer",
+              "Checking what fills your storage",
+              "Cleaning safely with Temporary files, Storage Sense and cleanup recommendations",
+              "Uninstalling apps and turning off startup apps",
+              "Using Task Manager to end frozen apps and check performance"
+            ],
+            "tips": [
+              "Keep 15–20% of storage free",
+              "Ctrl + Shift + Esc opens Task Manager",
+              "Avoid \"PC booster\" apps"
+            ],
+            "next": "Lesson 3 — Fixing Common Computer Problems calmly and confidently."
+          },
+          "quiz": [
+            {
+              "q": "About how much storage should you keep free for Windows to run well?",
+              "options": [
+                "0%",
+                "1–2%",
+                "15–20%",
+                "90%"
+              ],
+              "answer": 2,
+              "why": "Windows needs working space; keeping 15–20% free prevents slowdowns."
+            },
+            {
+              "q": "Where can you see what is using your storage in Windows 11?",
+              "options": [
+                "Settings → System → Storage",
+                "The Start menu",
+                "Task Manager → Startup",
+                "Control + P"
+              ],
+              "answer": 0,
+              "why": "The Storage page breaks down usage by category."
+            },
+            {
+              "q": "What does Storage Sense do?",
+              "options": [
+                "Speeds up the internet",
+                "Automatically removes temporary files and old Recycle Bin items",
+                "Deletes your documents",
+                "Installs games"
+              ],
+              "answer": 1,
+              "why": "Storage Sense cleans junk automatically on a schedule."
+            },
+            {
+              "q": "Which of these should you NOT do to free up space?",
+              "options": [
+                "Empty the Recycle Bin",
+                "Delete files inside C:\\Windows by hand",
+                "Move old videos to the cloud",
+                "Uninstall unused apps"
+              ],
+              "answer": 1,
+              "why": "Deleting Windows system files can stop the computer from working."
+            },
+            {
+              "q": "Which shortcut opens Task Manager?",
+              "options": [
+                "Ctrl + Shift + Esc",
+                "Ctrl + C",
+                "Windows key + E",
+                "Alt + F4"
+              ],
+              "answer": 0,
+              "why": "Ctrl + Shift + Esc opens Task Manager directly."
+            },
+            {
+              "q": "An app says \"Not responding\". What's the right fix in Task Manager?",
+              "options": [
+                "Select it and click End task",
+                "Uninstall Windows",
+                "Delete the Downloads folder",
+                "Turn off Wi-Fi"
+              ],
+              "answer": 0,
+              "why": "End task closes the frozen app so you can reopen it."
+            },
+            {
+              "q": "Why disable unnecessary startup apps?",
+              "options": [
+                "To make the computer usable faster after sign-in",
+                "To delete them",
+                "To get more Wi-Fi",
+                "To change the wallpaper"
+              ],
+              "answer": 0,
+              "why": "Fewer startup apps means less work for the computer when it starts."
+            },
+            {
+              "q": "What's a safe choice about \"PC booster\" or \"cleaner\" apps from random websites?",
+              "options": [
+                "Install several",
+                "Avoid them — many are adware; use Windows' built-in tools",
+                "Pay for the most expensive one",
+                "Install them on every computer"
+              ],
+              "answer": 1,
+              "why": "Many cleaner apps add ads or malware. Windows already includes safe tools."
+            },
+            {
+              "type": "theory",
+              "q": "A friend says their laptop is \"too slow to use\". Describe, step by step, what you would check and do to speed it up.",
+              "why": "A strong answer follows a logical order: restart and install updates; check free storage and clean temporary files / Storage Sense; uninstall unused apps; disable unnecessary startup apps; open Task Manager to find heavy apps or tabs; avoid unknown cleaner apps; and suggest an SSD or more RAM if the hardware is very old."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Fixing Common Computer Problems",
+          "subtitle": "A calm, step-by-step method for solving everyday problems yourself.",
+          "minutes": 30,
+          "objectives": [
+            "Use a simple troubleshooting method for any problem",
+            "Fix common sound, display, Wi-Fi and printer issues",
+            "Recover from frozen apps and failed USB devices",
+            "Know when to call a technician and how to describe the problem"
+          ],
+          "pages": [
+            {
+              "title": "The Troubleshooting Mindset",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Professionals don't guess — they follow steps. The same calm method works for almost every computer problem."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Stay calm** and read any error message carefully (take a photo of it).",
+                    "**Check the simple things:** power, cables, volume, Wi-Fi, airplane mode.",
+                    "**Restart** the app, then the computer.",
+                    "**Change one thing at a time** and test after each change.",
+                    "**Search the exact error message** online.",
+                    "**Ask for help** with clear notes of what you tried."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Remember the IPOS cycle from Module 1: is it an input, processing, output or storage problem? That tells you where to look."
+                }
+              ]
+            },
+            {
+              "title": "No Sound or No Display",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Quick checks"
+                  ],
+                  "rows": [
+                    [
+                      "No sound",
+                      "Volume up and not muted; correct output chosen (click the speaker icon → choose speakers or headphones); headphones fully plugged in; Bluetooth headphones connected"
+                    ],
+                    [
+                      "Microphone not working in meetings",
+                      "Settings → Privacy & security → Microphone allowed; correct mic chosen in Zoom/Meet; not muted in the app"
+                    ],
+                    [
+                      "Blank screen",
+                      "Is the power light on? Increase brightness; press Windows + Ctrl + Shift + B to reset the graphics driver; check monitor cable"
+                    ],
+                    [
+                      "Projector / TV shows nothing",
+                      "Check HDMI cable; press Windows key + P and choose Duplicate"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "**Windows + Ctrl + Shift + B** restarts the graphics driver. The screen flickers and beeps — often fixing a black screen without restarting."
+                }
+              ]
+            },
+            {
+              "title": "Wi-Fi & Internet Problems",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Check **airplane mode** is off and Wi-Fi is on (notification area).",
+                    "Check your **data balance** or router — is the internet working on your phone?",
+                    "Forget and reconnect: Settings → Network & internet → Wi-Fi → Manage known networks.",
+                    "Restart the router or hotspot (switch off for 30 seconds).",
+                    "Run Settings → System → Troubleshoot → Other troubleshooters → **Network and Internet**."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "\"Connected, no internet\"",
+                  "text": "Bayo's laptop showed Wi-Fi connected but no websites loaded. The problem wasn't the laptop at all — his MiFi data had finished. Checking the simple things first saved him a trip to the technician."
+                },
+                {
+                  "type": "tip",
+                  "text": "If one website fails but others work, the problem is that website, not your computer."
+                }
+              ]
+            },
+            {
+              "title": "Frozen Apps, USB Devices & Printers",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "What to do"
+                  ],
+                  "rows": [
+                    [
+                      "App frozen",
+                      "Wait 30 seconds → Ctrl + Shift + Esc → End task → reopen"
+                    ],
+                    [
+                      "Whole computer frozen",
+                      "Wait a minute → Ctrl + Alt + Delete → Restart; force power-off only as a last resort"
+                    ],
+                    [
+                      "Flash drive not showing",
+                      "Try another USB port; check This PC; try it on another computer"
+                    ],
+                    [
+                      "Printer not printing",
+                      "Power and paper on; correct printer selected; Settings → Bluetooth & devices → Printers → open queue and cancel stuck jobs; restart printer"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Always use **Eject** (right-click the drive → Eject) before removing a flash drive. Pulling it out while files copy can corrupt them."
+                }
+              ]
+            },
+            {
+              "title": "When to Call a Technician",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Burning smell, smoke, swollen battery or liquid spilled inside — switch off and unplug immediately.",
+                    "Clicking or grinding noises from the computer (possible failing hard drive).",
+                    "The computer won't power on at all with a known-good charger.",
+                    "Problems continue after all the steps in this lesson."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "title": "Describe the problem like a pro",
+                  "headers": [
+                    "Tell them",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "What happens",
+                      "Screen goes black after 10 minutes"
+                    ],
+                    [
+                      "When it started",
+                      "After a Windows update on Monday"
+                    ],
+                    [
+                      "Error message",
+                      "\"Your PC ran into a problem\" (photo attached)"
+                    ],
+                    [
+                      "What you tried",
+                      "Restarted, updated driver, checked cable"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Back up your files before handing your computer to anyone for repairs, and sign out of sensitive accounts."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Troubleshooting role-play",
+                  "steps": [
+                    "Pair up (or use a family member). One person describes a problem: no sound, no internet or frozen app.",
+                    "The other solves it out loud using the six-step method on page 1.",
+                    "Swap roles."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My troubleshooting toolkit",
+                  "steps": [
+                    "Find the Troubleshoot page: Settings → System → Troubleshoot → Other troubleshooters.",
+                    "Practise Windows key + P to see the display options.",
+                    "Practise safely ejecting a flash drive.",
+                    "Write a one-page \"Fix it\" sheet with the shortcuts and steps from this lesson."
+                  ],
+                  "deliverable": "A personal one-page Fix-It sheet you can use any time."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Basic Troubleshooting Tips",
+            "youtube": "snmk0HJrP_A",
+            "intro": "A friendly guide to solving common computer problems without panic.",
+            "caption": "Basic Computer Troubleshooting Tips — Mississippi Library Commission",
+            "watch_for": [
+              "What to do when the screen is blank",
+              "How to handle \"Not responding\"",
+              "Why restarting works so often"
+            ],
+            "task": [
+              "Add any new tip from the video to your Fix-It sheet."
+            ]
+          },
+          "back": {
+            "covered": [
+              "A calm six-step troubleshooting method",
+              "Fixing sound, microphone, screen and projector issues",
+              "Solving Wi-Fi and internet problems",
+              "Frozen apps, USB drives and printer queues",
+              "When to call a technician and how to describe the problem"
+            ],
+            "tips": [
+              "Check the simple things first",
+              "Windows + Ctrl + Shift + B resets the display driver",
+              "Always eject flash drives safely"
+            ],
+            "next": "You've completed Computer Basics! Continue with Mastering the Internet & Web Browsers.",
+            "closing": "Congratulations — you've finished the whole Computer Basics course. You now understand, organise and care for a computer with confidence."
+          },
+          "quiz": [
+            {
+              "q": "What is the first step of good troubleshooting?",
+              "options": [
+                "Buy a new computer",
+                "Stay calm and read the error message",
+                "Delete random files",
+                "Call everyone you know"
+              ],
+              "answer": 1,
+              "why": "Error messages often tell you exactly what's wrong; staying calm helps you follow the steps."
+            },
+            {
+              "q": "Your laptop has no sound. Which is a sensible first check?",
+              "options": [
+                "Reinstall Windows",
+                "Check the volume isn't muted and the right output device is selected",
+                "Replace the speakers",
+                "Turn off Wi-Fi"
+              ],
+              "answer": 1,
+              "why": "Muted volume or the wrong output device causes most sound problems."
+            },
+            {
+              "q": "Which shortcut resets the graphics driver when the screen goes black?",
+              "options": [
+                "Windows + Ctrl + Shift + B",
+                "Ctrl + Z",
+                "Alt + Tab",
+                "Windows + L"
+              ],
+              "answer": 0,
+              "why": "This shortcut restarts the display driver without restarting the computer."
+            },
+            {
+              "q": "Wi-Fi shows \"Connected, no internet\". What should you check early?",
+              "options": [
+                "Your data balance or router",
+                "Your printer",
+                "The keyboard",
+                "Screen brightness"
+              ],
+              "answer": 0,
+              "why": "Connected without internet usually means the router or data plan has a problem."
+            },
+            {
+              "q": "Your projector shows nothing. Which shortcut helps?",
+              "options": [
+                "Windows key + P",
+                "Ctrl + P",
+                "Windows key + E",
+                "Ctrl + S"
+              ],
+              "answer": 0,
+              "why": "Windows key + P opens display options such as Duplicate and Extend."
+            },
+            {
+              "q": "What should you do before removing a flash drive?",
+              "options": [
+                "Nothing",
+                "Eject it safely",
+                "Restart the computer",
+                "Delete its files"
+              ],
+              "answer": 1,
+              "why": "Ejecting makes sure no files are still being written."
+            },
+            {
+              "q": "Which situation needs a technician immediately?",
+              "options": [
+                "A swollen battery or burning smell",
+                "Muted volume",
+                "A frozen browser tab",
+                "Low brightness"
+              ],
+              "answer": 0,
+              "why": "Swollen batteries and burning smells are fire risks — switch off and get professional help."
+            },
+            {
+              "q": "Why should you change only one thing at a time when troubleshooting?",
+              "options": [
+                "It's faster to change everything",
+                "So you know which change fixed the problem",
+                "Windows requires it",
+                "To save battery"
+              ],
+              "answer": 1,
+              "why": "Testing after each change shows you the real cause and fix."
+            },
+            {
+              "type": "theory",
+              "q": "Your microphone isn't working during an online class. Write the steps you would take, in order, to fix it.",
+              "why": "A strong answer checks: the mic isn't muted in the app; the correct microphone is selected in Zoom/Meet settings; Windows privacy settings allow microphone access; the headset is plugged in properly or Bluetooth is connected; close other apps that use the mic; test in Windows sound settings; restart the app and then the computer; and finally try another headset or ask for help with notes of what was tried."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

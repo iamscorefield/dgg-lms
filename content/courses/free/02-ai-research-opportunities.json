@@ -1,0 +1,1451 @@
+{
+  "course_id": 2,
+  "course_title": "Introduction to AI, Smart Online Research & Digital Opportunities",
+  "what_you_learn": [
+    "Understand what AI is, how it works and where you already use it",
+    "Write clear prompts that get useful results from AI tools",
+    "Use AI responsibly: privacy, accuracy, bias and honesty",
+    "Search the web like a researcher and evaluate sources",
+    "Fact-check claims, images and videos before you share",
+    "Spot real digital opportunities, avoid scams and plan your next step"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "How AI Works & Using It Responsibly",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "What AI Really Is (and Isn't)",
+          "subtitle": "Cut through the hype and understand AI in plain language.",
+          "minutes": 25,
+          "objectives": [
+            "Explain artificial intelligence and machine learning simply",
+            "Recognise AI you already use every day",
+            "Understand how generative AI tools like ChatGPT and Gemini produce answers",
+            "Separate real AI abilities from myths"
+          ],
+          "pages": [
+            {
+              "title": "AI in Plain Language",
+              "blocks": [
+                { "type": "lead", "text": "Artificial intelligence (AI) is software that learns patterns from huge amounts of examples, then uses those patterns to make predictions, decisions or new content." },
+                { "type": "paragraph", "text": "Traditional software follows exact rules a programmer writes. AI is different: instead of being told every rule, it is **trained** on examples — millions of photos, sentences or transactions — until it can recognise patterns by itself." },
+                {
+                  "type": "key-terms",
+                  "items": [
+                    { "term": "Artificial intelligence", "meaning": "Computer systems that perform tasks that normally need human intelligence." },
+                    { "term": "Machine learning", "meaning": "The method of teaching computers by showing them examples instead of writing every rule." },
+                    { "term": "Generative AI", "meaning": "AI that creates new text, images, audio or video." },
+                    { "term": "Model", "meaning": "The trained \"brain\" of an AI system, e.g. the model behind ChatGPT or Gemini." }
+                  ]
+                },
+                { "type": "did-you-know", "text": "The term \"artificial intelligence\" was first used in 1956 — but AI only became part of everyday life recently, thanks to cheap computing power and huge amounts of online data." }
+              ]
+            },
+            {
+              "title": "AI You Already Use",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Everyday tool", "How AI helps"],
+                  "rows": [
+                    ["Phone keyboard", "Predicts your next word and corrects spelling"],
+                    ["Google Maps", "Predicts traffic and the fastest route"],
+                    ["Bank and fintech apps", "Flag unusual transactions as possible fraud"],
+                    ["TikTok, YouTube, Instagram", "Recommend what to watch next"],
+                    ["Face unlock", "Recognises your face"],
+                    ["Google Translate", "Translates between languages, including Yoruba, Igbo and Hausa"],
+                    ["Meta AI in WhatsApp", "Answers questions and drafts messages in chat"]
+                  ]
+                },
+                { "type": "tip", "text": "Notice how many of these you used today. AI isn't the future — it's already in your pocket." }
+              ]
+            },
+            {
+              "title": "How Chatbots Like ChatGPT Work",
+              "blocks": [
+                { "type": "paragraph", "text": "Generative AI chatbots — such as **ChatGPT, Google Gemini, Claude, Microsoft Copilot and Meta AI** — are built on **large language models (LLMs)**." },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "The model is trained on a massive amount of text from books, websites and other sources.",
+                    "It learns how words and ideas usually connect.",
+                    "When you type a question (a **prompt**), it predicts the most likely helpful response, word by word.",
+                    "Extra training teaches it to follow instructions and be helpful and safe."
+                  ]
+                },
+                { "type": "warning", "text": "Because chatbots predict likely words, they can sound confident while being **wrong**. This is called a **hallucination**. You'll learn to handle it in Lesson 3." },
+                { "type": "did-you-know", "text": "Many AI tools can now also read images, listen to voice notes, search the web and analyse documents you upload." }
+              ]
+            },
+            {
+              "title": "What AI Can and Can't Do",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["AI is good at", "AI is weak at"],
+                  "rows": [
+                    ["Drafting emails, CVs and social posts", "Knowing facts it was never trained on or can't look up"],
+                    ["Explaining topics in simple words", "Being 100% accurate every time"],
+                    ["Summarising long documents", "Understanding your personal situation without details"],
+                    ["Brainstorming ideas and names", "Taking responsibility for decisions"],
+                    ["Translating and rewriting", "Local, very recent or niche information"]
+                  ]
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Myth:** AI \"thinks\" and \"feels\" like a human. **Reality:** it processes patterns; it has no human feelings or lived experience.",
+                    "**Myth:** AI will replace everyone. **Reality:** people who use AI well are replacing people who don't.",
+                    "**Myth:** If AI said it, it's true. **Reality:** always verify important facts."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AI and Work in Nigeria",
+              "blocks": [
+                { "type": "paragraph", "text": "Across Nigeria, small businesses, freelancers and students use AI to work faster and compete globally." },
+                {
+                  "type": "table",
+                  "headers": ["Who", "How they use AI"],
+                  "rows": [
+                    ["Fashion vendor", "Writes Instagram captions and product descriptions"],
+                    ["Virtual assistant", "Drafts emails and summarises client meetings"],
+                    ["Student", "Gets difficult topics explained and creates study quizzes"],
+                    ["Content creator", "Brainstorms video ideas and scripts"],
+                    ["Job seeker", "Tailors a CV to each job description"]
+                  ]
+                },
+                { "type": "example", "title": "Chiamaka's catering business", "text": "Chiamaka used an AI chatbot to create a weekly menu post, a price list and polite replies to customer enquiries. What used to take her three hours each Sunday now takes forty minutes — she checks and personalises every message before posting." },
+                { "type": "quote", "text": "AI won't replace you. A person using AI will.", "author": "Popular saying in tech" }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "AI around me",
+                  "steps": [
+                    "List five apps or services you used this week that use AI.",
+                    "For each one, write what the AI is predicting or deciding."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "First conversation with AI",
+                  "steps": [
+                    "Open a free AI assistant (ChatGPT, Gemini, Copilot or Meta AI in WhatsApp).",
+                    "Ask: \"Explain artificial intelligence to a secondary school student in Nigeria in 5 sentences.\"",
+                    "Ask a follow-up: \"Give me three examples from daily life in Lagos.\"",
+                    "Write down one thing it explained well and one thing you'd want to check."
+                  ],
+                  "deliverable": "A short note comparing what the AI said with what you learned in this lesson."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: What Is Artificial Intelligence?",
+            "youtube": "gVB9Adyp1g0",
+            "intro": "A clear beginner explanation of what AI is and how it works.",
+            "caption": "What Is Artificial Intelligence? (AI Explained for Beginners) — Destin Learning",
+            "watch_for": ["The difference between AI and machine learning", "Everyday examples of AI", "What AI can't do"],
+            "task": ["Explain AI to a friend in two sentences after watching."]
+          },
+          "back": {
+            "covered": [
+              "AI, machine learning, generative AI and models explained simply",
+              "Everyday AI in phones, maps, banking and social media",
+              "How chatbots predict answers — and why they can hallucinate",
+              "What AI can and can't do",
+              "How Nigerian businesses and learners use AI"
+            ],
+            "tips": ["AI predicts; it doesn't know for sure", "Always check important facts", "Use AI as an assistant, not a boss"],
+            "next": "Lesson 2 — Prompting: how to talk to AI and get great results."
+          },
+          "quiz": [
+            { "q": "What is machine learning?", "options": ["Repairing machines", "Teaching computers by showing them examples instead of writing every rule", "Typing faster", "A type of keyboard"], "answer": 1, "why": "Machine learning lets systems learn patterns from data." },
+            { "q": "Which of these is a generative AI tool?", "options": ["Calculator", "ChatGPT", "File Explorer", "Recycle Bin"], "answer": 1, "why": "ChatGPT generates new text based on your prompt." },
+            { "q": "What is a \"prompt\"?", "options": ["A virus", "The instruction or question you give an AI", "A type of cookie", "A computer part"], "answer": 1, "why": "A prompt is what you type or say to guide the AI." },
+            { "q": "What is an AI \"hallucination\"?", "options": ["A dream the AI has", "A confident-sounding answer that is false or made up", "A slow computer", "A broken screen"], "answer": 1, "why": "Models predict likely words, so they can produce convincing errors." },
+            { "q": "Which everyday tool uses AI to suggest your next word?", "options": ["Phone keyboard", "Printer", "USB cable", "Mouse pad"], "answer": 0, "why": "Predictive text uses language models to suggest words." },
+            { "q": "Which is something AI is generally GOOD at?", "options": ["Being 100% accurate always", "Drafting and summarising text", "Taking responsibility for decisions", "Knowing your private situation without details"], "answer": 1, "why": "Drafting, rewriting and summarising are core strengths of language models." },
+            { "q": "Which statement is most accurate?", "options": ["AI feels emotions like humans", "If AI said it, it must be true", "People who use AI well have an advantage at work", "AI cannot be used by small businesses"], "answer": 2, "why": "AI is a productivity tool; those who learn it gain an edge." },
+            { "q": "What does LLM stand for?", "options": ["Large Language Model", "Local Learning Machine", "Long Link Memory", "Limited Language Mode"], "answer": 0, "why": "Chatbots are built on large language models trained on huge amounts of text." },
+            { "type": "theory", "q": "Describe two ways AI could help you in your studies, work or business, and one risk you must watch out for.", "why": "A strong answer gives two specific, realistic uses (e.g. explaining hard topics, drafting a CV or captions, summarising documents) and names a real risk such as hallucinated facts, privacy of personal data, or over-dependence/academic dishonesty, with how to manage it (verify, don't share sensitive data, personalise and review output)." }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Prompting: How to Talk to AI",
+          "subtitle": "The skill that turns average AI answers into excellent ones.",
+          "minutes": 30,
+          "objectives": [
+            "Use a simple prompt formula: role, task, context, format",
+            "Improve answers with follow-up prompts",
+            "Use AI for study, career and business tasks",
+            "Avoid common prompting mistakes"
+          ],
+          "pages": [
+            {
+              "title": "Why Prompts Matter",
+              "blocks": [
+                { "type": "lead", "text": "AI gives you what you ask for — not what you meant. Clear prompts get clear results." },
+                {
+                  "type": "table",
+                  "headers": ["Vague prompt", "Better prompt"],
+                  "rows": [
+                    ["Write a CV", "Write a one-page CV for a fresh graduate in Accounting from UNILAG applying for an audit trainee role. Use clear headings and bullet points."],
+                    ["Explain inflation", "Explain inflation to a market trader in Ibadan using examples of food prices. Keep it under 150 words."],
+                    ["Give me business ideas", "Give me 5 low-cost online business ideas for a student in Abuja with ₦50,000 and a smartphone. Put them in a table with startup cost and skills needed."]
+                  ]
+                },
+                { "type": "tip", "text": "If the answer is poor, the fix is usually a clearer prompt — not a different AI tool." }
+              ]
+            },
+            {
+              "title": "The RTCF Prompt Formula",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Letter", "Stands for", "Example"],
+                  "rows": [
+                    ["R", "Role — who should the AI act as?", "\"Act as a friendly career coach…\""],
+                    ["T", "Task — what exactly do you want?", "\"…write a cover letter…\""],
+                    ["C", "Context — the details it needs", "\"…for a customer service role at a Lagos bank; I have 2 years' retail experience…\""],
+                    ["F", "Format — how should it look?", "\"…under 250 words, professional tone, three paragraphs.\""]
+                  ]
+                },
+                { "type": "code", "text": "Act as an experienced social media manager.\nWrite 5 Instagram captions for my small chops business in Port Harcourt.\nWe sell party packs from ₦5,000 and deliver within the city.\nUse a warm, fun tone, include 2-3 relevant hashtags each, and keep each caption under 40 words." },
+                { "type": "did-you-know", "text": "You can paste the job description, your notes or a document into the prompt as context. More relevant context usually means a better answer." }
+              ]
+            },
+            {
+              "title": "Follow-ups: Refine, Don't Restart",
+              "blocks": [
+                { "type": "paragraph", "text": "The first answer is a draft. Great results come from a short conversation." },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "\"Make it shorter and more formal.\"",
+                    "\"Rewrite for a 12-year-old.\"",
+                    "\"Put that in a table.\"",
+                    "\"Give me three different versions.\"",
+                    "\"What questions should I answer to make this better?\"",
+                    "\"Explain your reasoning step by step.\""
+                  ]
+                },
+                { "type": "tip", "text": "Ask the AI to **ask you questions first**: \"Before you write my business plan, ask me 5 questions you need answered.\"" }
+              ]
+            },
+            {
+              "title": "Prompts for Study, Career & Business",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Goal", "Prompt idea"],
+                  "rows": [
+                    ["Understand a topic", "\"Explain [topic] simply, then give me 5 quiz questions with answers.\""],
+                    ["Revise notes", "\"Summarise these notes into 10 key points and a mnemonic.\""],
+                    ["Job application", "\"Compare my CV with this job description and list missing skills and keywords.\""],
+                    ["Interview prep", "\"Act as an interviewer for a junior data analyst role. Ask me one question at a time and give feedback.\""],
+                    ["Business", "\"Draft a polite reply to a customer whose delivery is late, offering a 10% discount.\""],
+                    ["Planning", "\"Create a 4-week study plan for 1 hour a day to learn Excel basics.\""]
+                  ]
+                },
+                { "type": "example", "title": "Interview practice", "text": "Yusuf used AI as a mock interviewer every evening for a week before his bank interview. He practised answers aloud, asked for feedback, and walked in calm and prepared — he got the job." }
+              ]
+            },
+            {
+              "title": "Common Prompting Mistakes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Mistake", "Fix"],
+                  "rows": [
+                    ["Too vague", "Add role, task, context and format"],
+                    ["Copying the answer without reading", "Read, check facts and personalise"],
+                    ["Sharing private data", "Remove names, account numbers, BVN, passwords"],
+                    ["Giving up after one try", "Use follow-up prompts"],
+                    ["Asking for very recent news", "Use a tool with web search, and check the sources"]
+                  ]
+                },
+                { "type": "warning", "text": "Never paste passwords, BVN, card numbers or confidential client information into an AI chatbot." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Upgrade the prompt",
+                  "steps": [
+                    "Rewrite these vague prompts using RTCF: (a) \"Write a letter\" (b) \"Help me study\" (c) \"Business name ideas\".",
+                    "Share your best version with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Prompt lab",
+                  "steps": [
+                    "Choose a real task you have this week (a message, a plan, a caption or a study topic).",
+                    "Write an RTCF prompt and run it in an AI tool.",
+                    "Improve the result with at least three follow-up prompts.",
+                    "Edit the final answer in your own voice."
+                  ],
+                  "deliverable": "Your original prompt, your follow-ups and the final edited result."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: 5 Rules for Better Prompts",
+            "youtube": "tw2AEYdrL_A",
+            "intro": "Five practical rules for writing prompts, with side-by-side examples.",
+            "caption": "Prompt Engineering: 5 Rules to Write Perfect AI Prompts — Alex, PhD AI",
+            "watch_for": ["How context changes the answer", "Why format instructions help", "Examples of before-and-after prompts"],
+            "task": ["Apply one rule from the video to improve a prompt you wrote today."]
+          },
+          "back": {
+            "covered": [
+              "Why clear prompts get better answers",
+              "The RTCF formula: Role, Task, Context, Format",
+              "Refining answers with follow-up prompts",
+              "Ready-made prompts for study, career and business",
+              "Common mistakes, including sharing private data"
+            ],
+            "tips": ["Treat the first answer as a draft", "Ask the AI to ask you questions first", "Never paste passwords or BVN"],
+            "next": "Lesson 3 — Using AI Responsibly: accuracy, privacy, bias and honesty."
+          },
+          "quiz": [
+            { "q": "In the RTCF formula, what does C stand for?", "options": ["Cost", "Context", "Code", "Copy"], "answer": 1, "why": "Context gives the AI the details it needs to tailor the answer." },
+            { "q": "Which prompt is best?", "options": ["Write a CV", "CV please", "Write a one-page CV for a fresh Accounting graduate applying for an audit trainee role, with clear headings", "Help"], "answer": 2, "why": "It includes the task, context and format." },
+            { "q": "The AI's first answer is too long. What should you do?", "options": ["Give up", "Ask a follow-up: \"Make it shorter\"", "Switch off the computer", "Copy it anyway"], "answer": 1, "why": "Follow-up prompts refine the answer without starting over." },
+            { "q": "What is a good way to get a more tailored answer?", "options": ["Ask the AI to ask you questions first", "Type in capital letters", "Use only one word", "Add random emojis"], "answer": 0, "why": "Letting the AI gather details first leads to more personalised results." },
+            { "q": "Which information should you NEVER paste into an AI chatbot?", "options": ["A public job description", "Your BVN or passwords", "Your study notes", "A topic you want explained"], "answer": 1, "why": "Sensitive personal and financial data should never be shared." },
+            { "q": "What does \"Format\" mean in a prompt?", "options": ["Formatting your hard drive", "How the answer should look — length, tone, table, bullets", "The AI tool's name", "Your internet speed"], "answer": 1, "why": "Format instructions shape the structure and style of the output." },
+            { "q": "Which is a good AI use for interview preparation?", "options": ["Ask it to attend the interview for you", "Ask it to act as an interviewer and give feedback on your answers", "Copy answers word for word", "Ask it for the company's secret questions"], "answer": 1, "why": "Mock interviews with feedback build real skill and confidence." },
+            { "q": "You need today's news. What should you keep in mind?", "options": ["All AI tools know today's news", "Use a tool with web search and check the sources", "AI is never useful for news", "Ask twice and trust it"], "answer": 1, "why": "Models may not know recent events unless they can search, and sources must be checked." },
+            { "type": "theory", "q": "Write a complete RTCF prompt for a real task in your life (study, job or business). Then write two follow-up prompts you would use to improve the result.", "why": "A strong answer contains a clear Role, a specific Task, relevant Context (who, where, constraints) and a Format (length, tone, structure), followed by two sensible follow-ups such as making it shorter, changing the tone, adding examples or putting it in a table." }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Using AI Responsibly",
+          "subtitle": "Get the benefits of AI without the risks: accuracy, privacy, bias and honesty.",
+          "minutes": 30,
+          "objectives": [
+            "Check AI answers for hallucinations and errors",
+            "Protect your privacy and other people's data",
+            "Recognise bias in AI outputs",
+            "Use AI honestly in school and at work"
+          ],
+          "pages": [
+            {
+              "title": "Hallucinations: Trust, but Verify",
+              "blocks": [
+                { "type": "lead", "text": "AI can invent facts, quotes, statistics, laws and even references that look completely real." },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Ask for sources and **open them** — check they exist and say what the AI claims.",
+                    "Cross-check numbers, dates, names and laws with official websites.",
+                    "Be extra careful with health, legal, financial and exam information.",
+                    "Ask: \"How confident are you, and what might be wrong in this answer?\""
+                  ]
+                },
+                { "type": "example", "title": "The fake references", "text": "A student submitted an assignment with five references suggested by AI. Her lecturer checked them — three journal articles didn't exist. She lost marks, not for using AI, but for not checking." }
+              ]
+            },
+            {
+              "title": "Privacy: What Not to Share",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Never share", "Why"],
+                  "rows": [
+                    ["Passwords, PINs, OTPs", "Gives access to your accounts"],
+                    ["BVN, NIN, card and account numbers", "Can be used for fraud"],
+                    ["Clients' or employer's confidential data", "May break contracts and data protection law"],
+                    ["Other people's private photos or details", "Violates their privacy"],
+                    ["Medical records with names", "Highly sensitive personal data"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "Nigeria has a data protection law — the **Nigeria Data Protection Act 2023** — which requires organisations to protect personal data. Pasting customers' details into public tools can put a business at risk." },
+                { "type": "tip", "text": "Remove or replace names and numbers before asking AI for help: \"Customer A\" instead of a real name." }
+              ]
+            },
+            {
+              "title": "Bias & Fairness",
+              "blocks": [
+                { "type": "paragraph", "text": "AI learns from data created by people — and that data can contain stereotypes and gaps. AI may then repeat unfair assumptions." },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Images of \"a CEO\" or \"a nurse\" may show only one gender or skin colour.",
+                    "AI may know much more about Western countries than about Nigerian towns, languages or culture.",
+                    "Automated hiring or lending tools can treat some groups unfairly if not checked."
+                  ]
+                },
+                { "type": "tip", "text": "Ask for diverse and local examples: \"Use Nigerian names and examples from Kano, Enugu and Lagos.\"" }
+              ]
+            },
+            {
+              "title": "Honest Use in School & Work",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Usually acceptable", "Not acceptable"],
+                  "rows": [
+                    ["Explaining a topic you're stuck on", "Submitting AI-written work as your own when it's not allowed"],
+                    ["Generating practice questions", "Using AI during exams or tests"],
+                    ["Checking grammar and clarity", "Inventing data, references or experience"],
+                    ["Brainstorming ideas you then develop", "Hiding AI use when your school or employer requires you to disclose it"]
+                  ]
+                },
+                { "type": "warning", "text": "Every school, employer and client sets its own AI rules. When unsure, **ask** and **disclose** how you used AI." },
+                { "type": "quote", "text": "Use AI to help you learn — not to avoid learning.", "author": "DGG Academy" }
+              ]
+            },
+            {
+              "title": "Deepfakes & Voice Cloning",
+              "blocks": [
+                { "type": "paragraph", "text": "AI can now create realistic fake videos (**deepfakes**) and copy voices from a short recording. Scammers use these to impersonate celebrities, bosses and family members." },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Be suspicious of videos of famous people promoting investments or \"giveaways\".",
+                    "If a relative calls asking for urgent money, hang up and call them back on their saved number.",
+                    "Agree a family \"safe word\" for emergencies.",
+                    "Never use AI to create fake content of real people — it can be illegal and harmful."
+                  ]
+                },
+                { "type": "did-you-know", "text": "Fake videos of well-known business leaders \"promoting\" crypto or forex schemes have circulated widely online. Real leaders don't promise guaranteed returns in social media ads." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Acceptable or not?",
+                  "steps": [
+                    "Decide whether each is responsible: (a) using AI to explain photosynthesis; (b) pasting a client's bank statement into a chatbot; (c) asking AI to write your exam answers; (d) asking AI to check your grammar.",
+                    "Explain each decision."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Fact-check the AI",
+                  "steps": [
+                    "Ask an AI tool: \"Give me 3 facts about the Nigerian population with sources.\"",
+                    "Open each source and check the numbers.",
+                    "Compare with an official source such as the National Bureau of Statistics or the National Population Commission.",
+                    "Write what was correct, what was wrong and what you couldn't confirm."
+                  ],
+                  "deliverable": "A short fact-check report on the AI's answer."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: AI Hallucinations Explained",
+            "youtube": "oOB25_6sZ8E",
+            "intro": "A quick explanation of why AI sometimes makes things up — and how to protect yourself.",
+            "caption": "AI Hallucinations Explained in 150 Seconds — Spokio Studio",
+            "watch_for": ["Why hallucinations happen", "Why they sound so convincing", "How to check AI answers"],
+            "task": ["Write two questions you'll ask yourself before trusting an AI answer."]
+          },
+          "back": {
+            "covered": [
+              "Hallucinations and how to verify AI answers",
+              "Privacy: what never to share with AI tools",
+              "Bias and how to ask for fair, local examples",
+              "Honest AI use in school and work",
+              "Deepfakes, voice cloning and family safe words"
+            ],
+            "tips": ["Open every source the AI gives you", "Replace real names with placeholders", "Disclose AI use when required"],
+            "next": "Module 2 — Smart Online Research & Information Verification.",
+            "closing": "Module 1 complete! You now understand AI and how to use it wisely."
+          },
+          "quiz": [
+            { "q": "An AI gives you five references for an assignment. What should you do?", "options": ["Copy them directly", "Open and check each one exists and says what the AI claims", "Delete your assignment", "Ask a different AI to confirm"], "answer": 1, "why": "AI can invent realistic-looking references; only real checks confirm them." },
+            { "q": "Which of these is safe to paste into an AI chatbot?", "options": ["Your BVN", "A public article you want summarised", "Your client's bank details", "Your email password"], "answer": 1, "why": "Public information is fine; personal and confidential data is not." },
+            { "q": "What is AI bias?", "options": ["AI preferring certain colours", "Unfair patterns or stereotypes the AI learned from its data", "A computer virus", "Slow internet"], "answer": 1, "why": "AI can repeat stereotypes and gaps present in its training data." },
+            { "q": "Which law protects personal data in Nigeria?", "options": ["Nigeria Data Protection Act 2023", "The Copyright Act only", "The Traffic Act", "No law exists"], "answer": 0, "why": "The NDPA 2023 sets rules for handling personal data." },
+            { "q": "Which use of AI is usually acceptable for students?", "options": ["Writing exam answers during a test", "Generating practice questions to revise", "Inventing data for a project", "Copying an essay and claiming it as your own"], "answer": 1, "why": "Using AI to practise and learn is responsible use." },
+            { "q": "A relative calls urgently asking for money, but the voice sounds slightly odd. What's the safest step?", "options": ["Send the money quickly", "Hang up and call them back on their saved number", "Give your bank PIN", "Post about it online"], "answer": 1, "why": "Voice cloning scams rely on urgency; calling back verifies who it is." },
+            { "q": "What is a deepfake?", "options": ["A very deep website", "An AI-generated fake video, image or audio of a real person", "A type of password", "A browser extension"], "answer": 1, "why": "Deepfakes use AI to fake someone's face or voice." },
+            { "q": "How can you get fairer, more local examples from AI?", "options": ["Ask for diverse and Nigerian examples in your prompt", "Use capital letters", "Ask fewer questions", "Turn off the internet"], "answer": 0, "why": "Clear context in the prompt guides the AI towards relevant, inclusive examples." },
+            { "type": "theory", "q": "Write three personal rules for using AI responsibly in your studies or work, and explain why each rule matters.", "why": "A strong answer gives three clear rules — e.g. verify facts and sources before using them; never share passwords, BVN or confidential data; follow school/employer AI rules and disclose use; review and personalise AI output — each with a sensible reason linked to accuracy, privacy, honesty or fairness." }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Smart Online Research & Information Verification",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Search Like a Researcher",
+          "subtitle": "Find exactly what you need in seconds with smart search techniques.",
+          "minutes": 30,
+          "objectives": [
+            "Choose strong keywords for any question",
+            "Use search operators to narrow results",
+            "Use Google's filters, tools and specialised searches",
+            "Combine AI tools and search engines wisely"
+          ],
+          "pages": [
+            {
+              "title": "Keywords: Think Like the Answer",
+              "blocks": [
+                { "type": "lead", "text": "Search engines match words. The best searches use the words that would appear on the page with the answer." },
+                {
+                  "type": "table",
+                  "headers": ["Weak search", "Strong search"],
+                  "rows": [
+                    ["how can I get money for my small business please", "small business grants Nigeria 2026"],
+                    ["what is the thing that stores data in computers", "computer storage types SSD HDD"],
+                    ["jobs", "remote customer support jobs Nigeria entry level"]
+                  ]
+                },
+                { "type": "tip", "text": "Remove filler words (please, how can I, the) and keep the important nouns: topic + place + year + type." }
+              ]
+            },
+            {
+              "title": "Search Operators",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Operator", "Example", "What it does"],
+                  "rows": [
+                    ["\"quotes\"", "\"digital marketing internship\"", "Finds the exact phrase"],
+                    ["- (minus)", "jaguar -car", "Removes a word from results"],
+                    ["site:", "scholarship site:gov.ng", "Searches only one website or domain type"],
+                    ["filetype:", "business plan template filetype:pdf", "Finds a specific file type"],
+                    ["OR", "Lagos OR Abuja tech hub", "Finds either word"],
+                    ["before: / after:", "fuel price after:2026-01-01", "Limits by date"]
+                  ]
+                },
+                { "type": "code", "text": "\"graduate trainee\" 2026 site:ng -scam\nNYSC registration guide site:nysc.gov.ng\nExcel cheat sheet filetype:pdf" },
+                { "type": "did-you-know", "text": "**site:gov.ng** limits results to Nigerian government websites — great for official information on policies, exams and registration." }
+              ]
+            },
+            {
+              "title": "Filters & Search Tools",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Tabs:** switch between All, News, Images, Videos, Books and Shopping.",
+                    "**Tools → Any time:** choose Past week, Past year or a custom range for recent information.",
+                    "**Google Scholar (scholar.google.com):** academic papers and citations.",
+                    "**Google Books:** search inside books.",
+                    "**Google Lens / image search:** search with a photo."
+                  ]
+                },
+                { "type": "tip", "text": "For fast-changing topics like prices, exchange rates, policies or job openings, always filter by **date**." },
+                { "type": "example", "title": "Finding scholarships", "text": "Aisha searched \"undergraduate scholarship Nigeria 2026 site:edu OR site:gov.ng\" and filtered to the past month. She found three official programmes with real deadlines instead of old blog posts." }
+              ]
+            },
+            {
+              "title": "Reading Search Results Wisely",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Result type", "What to know"],
+                  "rows": [
+                    ["Sponsored / Ad", "Paid placement — not necessarily the best or safest"],
+                    ["AI overview / summary", "Helpful start, but check the linked sources"],
+                    ["Official websites (.gov.ng, .edu)", "Usually the most reliable for rules and dates"],
+                    ["News sites", "Check the date and whether other outlets report it"],
+                    ["Forums and blogs", "Useful experiences, but opinions — verify facts"]
+                  ]
+                },
+                { "type": "warning", "text": "Scam sites sometimes buy ads that look like banks or government agencies. Look for the \"Sponsored\" label and check the domain." }
+              ]
+            },
+            {
+              "title": "AI Tools vs Search Engines",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Use a search engine when…", "Use an AI assistant when…"],
+                  "rows": [
+                    ["You need official sources, dates and links", "You need a topic explained simply"],
+                    ["You need the latest information", "You want to brainstorm or draft"],
+                    ["You want to compare many websites", "You want to summarise what you've found"],
+                    ["You need to cite where facts came from", "You want questions to guide your research"]
+                  ]
+                },
+                { "type": "tip", "text": "Best workflow: **AI to understand and plan → search to find sources → AI to summarise → you to verify and decide.**" }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Operator challenge",
+                  "steps": [
+                    "Write a search to find PDF templates for a business plan.",
+                    "Write a search that finds only Nigerian government pages about NIN registration.",
+                    "Write a search for the exact phrase \"remote internship\" excluding the word \"unpaid\"."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Research mission",
+                  "steps": [
+                    "Pick a real question (a scholarship, a course, a job role or a business idea).",
+                    "Search using at least three operators or filters.",
+                    "Save three useful, official or reputable sources as bookmarks.",
+                    "Write a five-line summary of what you found, with links."
+                  ],
+                  "deliverable": "A mini research note with three trustworthy sources."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Get More Out of Google Search",
+            "youtube": "aF-xg2UTzKI",
+            "intro": "GCF LearnFree shares practical techniques for getting better search results.",
+            "caption": "Get More Out of Google Search — GCF LearnFree",
+            "watch_for": ["Choosing better keywords", "Using quotation marks and other tricks", "Using search tools and filters"],
+            "task": ["Try two techniques from the video on your research question."]
+          },
+          "back": {
+            "covered": [
+              "Choosing keywords that match the answer",
+              "Search operators: quotes, minus, site:, filetype:, OR, dates",
+              "Filters, Scholar, Books and image search",
+              "Reading ads, AI summaries and official results wisely",
+              "When to use AI and when to use a search engine"
+            ],
+            "tips": ["site:gov.ng finds official Nigerian information", "Filter by date for fast-changing topics", "Check the domain on sponsored results"],
+            "next": "Lesson 2 — Evaluating Sources: Who Can You Trust?"
+          },
+          "quiz": [
+            { "q": "Which search finds an exact phrase?", "options": ["data analyst jobs", "\"data analyst jobs\"", "data-analyst-jobs", "data analyst jobs?"], "answer": 1, "why": "Quotation marks search for the exact phrase." },
+            { "q": "What does site:gov.ng do?", "options": ["Opens a government website", "Limits results to Nigerian government websites", "Removes government sites", "Translates the page"], "answer": 1, "why": "The site: operator restricts results to a domain." },
+            { "q": "How do you remove a word from search results?", "options": ["Put a minus sign before it", "Put it in capitals", "Put it in brackets", "Type it twice"], "answer": 0, "why": "The minus operator excludes a word, e.g. jaguar -car." },
+            { "q": "Which search finds PDF files only?", "options": ["business plan pdf please", "business plan filetype:pdf", "business plan site:pdf", "\"pdf\""], "answer": 1, "why": "filetype:pdf limits results to PDF documents." },
+            { "q": "Which tool is best for academic papers?", "options": ["Google Scholar", "Google Maps", "YouTube Shorts", "WhatsApp"], "answer": 0, "why": "Scholar indexes academic articles and citations." },
+            { "q": "Why filter results by date for exchange rates or job openings?", "options": ["Old pages may be out of date", "It makes the page colourful", "It's required by Google", "It saves battery"], "answer": 0, "why": "Fast-changing information goes stale quickly." },
+            { "q": "What should you remember about \"Sponsored\" results?", "options": ["They are always the official site", "They are paid placements and can even be scams", "They are free", "They are AI-generated"], "answer": 1, "why": "Ads appear because someone paid, not because they're the best or real." },
+            { "q": "What's the best research workflow?", "options": ["Trust the first AI answer", "Use AI to understand, search to find sources, then verify and decide yourself", "Use only social media", "Ask friends only"], "answer": 1, "why": "Combining tools and verifying gives reliable results." },
+            { "type": "theory", "q": "Write three search queries (using operators) for a real question you have, and explain what each operator does.", "why": "A strong answer gives realistic queries using at least three different operators/filters (e.g. quotes, site:, filetype:, minus, OR, date tools) and correctly explains how each narrows or improves the results." }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Evaluating Sources: Who Can You Trust?",
+          "subtitle": "Use the SIFT method to judge information like a professional fact-checker.",
+          "minutes": 30,
+          "objectives": [
+            "Apply the SIFT method to any claim or source",
+            "Use lateral reading to check a website's reputation",
+            "Tell facts from opinions and adverts",
+            "Choose reliable sources for study and decisions"
+          ],
+          "pages": [
+            {
+              "title": "Why Source Checking Matters",
+              "blocks": [
+                { "type": "lead", "text": "Anyone can publish anything online. Your job is not to believe or reject — it's to check." },
+                { "type": "paragraph", "text": "False information spreads quickly because it is often emotional, surprising or shared by people we trust. Bad information can cost money, health and reputation — and getting it right makes you valuable at school and work." },
+                { "type": "did-you-know", "text": "Professional fact-checkers spend very little time on the website itself. They quickly leave it and check what **other** trusted sources say about it." }
+              ]
+            },
+            {
+              "title": "The SIFT Method",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Step", "Meaning", "Ask yourself"],
+                  "rows": [
+                    ["S — Stop", "Pause before you believe or share", "How does this make me feel? Do I know this source?"],
+                    ["I — Investigate the source", "Find out who is behind it", "Who wrote it? What's their expertise or agenda?"],
+                    ["F — Find better coverage", "Look for trusted reporting on the same claim", "Do reliable outlets confirm it?"],
+                    ["T — Trace to the original", "Find where the claim, quote or image first came from", "Is the context the same as the original?"]
+                  ]
+                },
+                { "type": "tip", "text": "SIFT can take as little as 60 seconds. Use it on anything surprising, emotional or important before you share." }
+              ]
+            },
+            {
+              "title": "Lateral Reading",
+              "blocks": [
+                { "type": "paragraph", "text": "**Lateral reading** means opening new tabs to search **about** the source instead of only reading **the source itself**." },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Copy the website or author's name.",
+                    "Search it with words like \"review\", \"scam\", \"who owns\" or \"Wikipedia\".",
+                    "Check what independent, reputable sites say.",
+                    "Return to the original only if it passes."
+                  ]
+                },
+                { "type": "example", "title": "The investment \"news\" site", "text": "Ola saw an article on \"naija-finance-news.com\" about an app paying 30% weekly returns. Searching the site's name showed warnings from the SEC and many scam reports. The \"news site\" was really an advert." }
+              ]
+            },
+            {
+              "title": "Facts, Opinions & Adverts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Type", "Signs", "Example"],
+                  "rows": [
+                    ["Fact", "Can be checked; has evidence", "\"The exam holds on 12 May\" (on the official site)"],
+                    ["Opinion", "Feelings, judgements, \"best\", \"worst\"", "\"This is the best course in Nigeria\""],
+                    ["Advert / sponsored", "Selling something, \"limited offer\", affiliate links", "\"Join now and earn ₦1m monthly!\""],
+                    ["Satire", "Joke news from comedy sites", "Exaggerated headlines that sound absurd"]
+                  ]
+                },
+                { "type": "warning", "text": "Influencers often promote products for payment. Look for words like \"ad\", \"sponsored\" or \"partner\", and remember their opinion isn't evidence." }
+              ]
+            },
+            {
+              "title": "Choosing Reliable Sources",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["For…", "Good sources"],
+                  "rows": [
+                    ["Government rules and deadlines", "Official .gov.ng websites (e.g. JAMB, NYSC, NIMC, CBN)"],
+                    ["Health", "WHO, NCDC, Nigerian hospitals and licensed professionals"],
+                    ["Academic topics", "Google Scholar, university websites, textbooks"],
+                    ["News", "Established news organisations — compare more than one"],
+                    ["Fact-checks", "Africa Check, Dubawa, FactCheckHub"]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Is the author or organisation named and qualified?",
+                    "Is the information dated and current?",
+                    "Does it cite evidence you can check?",
+                    "Do other reliable sources agree?"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Fact, opinion or advert?",
+                  "steps": [
+                    "Classify: (a) \"JAMB registration closes on [date]\" from jamb.gov.ng (b) \"This laptop is the best ever!\" (c) \"Earn $500 daily — limited slots!\" (d) \"Nigeria's population is estimated at over 200 million\" from an official agency.",
+                    "Explain how you decided."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "SIFT a real post",
+                  "steps": [
+                    "Find a viral claim on WhatsApp, X, TikTok or Facebook.",
+                    "Apply all four SIFT steps and note what you found at each step.",
+                    "Use lateral reading on the source.",
+                    "Decide: share, don't share, or share with a correction."
+                  ],
+                  "deliverable": "A SIFT worksheet with your evidence and final decision."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Using SIFT to Evaluate Sources",
+            "youtube": "qsrXJGpxwIE",
+            "intro": "Vanderbilt University Libraries demonstrate the SIFT method step by step.",
+            "caption": "Using SIFT to Evaluate Sources for Credibility — Vanderbilt Libraries",
+            "watch_for": ["Each step of SIFT", "How lateral reading works", "How long checking actually takes"],
+            "task": ["Use SIFT on one link you received today."]
+          },
+          "back": {
+            "covered": [
+              "Why checking sources matters",
+              "The SIFT method: Stop, Investigate, Find, Trace",
+              "Lateral reading like a fact-checker",
+              "Separating facts, opinions, adverts and satire",
+              "Reliable sources for rules, health, academics and news"
+            ],
+            "tips": ["Pause when a post makes you emotional", "Search about the source, not just the source", "Compare at least two reliable sources"],
+            "next": "Lesson 3 — Fact-Checking Images, Videos & Viral Claims."
+          },
+          "quiz": [
+            { "q": "What does the S in SIFT stand for?", "options": ["Search", "Stop", "Share", "Save"], "answer": 1, "why": "The first step is to pause before believing or sharing." },
+            { "q": "What is lateral reading?", "options": ["Reading sideways on your phone", "Opening new tabs to check what others say about a source", "Reading only headlines", "Reading in two languages"], "answer": 1, "why": "Fact-checkers verify sources by searching about them elsewhere." },
+            { "q": "Which is an opinion?", "options": ["\"The deadline is 30 June\" on an official site", "\"This is the best phone ever made\"", "\"Water boils at 100°C at sea level\"", "\"The office opens at 8am\""], "answer": 1, "why": "\"Best ever\" is a judgement, not a checkable fact." },
+            { "q": "Where is the best place to confirm NYSC registration dates?", "options": ["A random blog", "A WhatsApp broadcast", "The official NYSC website", "A TikTok comment"], "answer": 2, "why": "Official government websites are the primary source for such rules." },
+            { "q": "Which is a Nigerian fact-checking organisation?", "options": ["Dubawa", "Jumia", "Paystack", "Konga"], "answer": 0, "why": "Dubawa (and Africa Check, FactCheckHub) verify claims in Nigeria and Africa." },
+            { "q": "What does \"Trace to the original\" mean?", "options": ["Draw the picture", "Find where a claim, quote or image first appeared and check its context", "Print the page", "Delete the post"], "answer": 1, "why": "Claims often lose or change context as they're shared." },
+            { "q": "An influencer says a product changed their life, with #ad in the caption. How should you treat it?", "options": ["As independent evidence", "As a paid promotion — look for other evidence", "As government approval", "As a scientific study"], "answer": 1, "why": "#ad means they were paid; it's marketing, not proof." },
+            { "q": "Which question is NOT part of checking a source?", "options": ["Who wrote it?", "Is it dated and current?", "Does it have a nice font?", "Do other reliable sources agree?"], "answer": 2, "why": "Design doesn't tell you whether information is accurate." },
+            { "type": "theory", "q": "Choose a claim you've seen online recently. Explain how you would check it using each step of SIFT.", "why": "A strong answer names a specific claim and walks through Stop (pause, notice emotion), Investigate the source (who/expertise/agenda via lateral reading), Find better coverage (reliable outlets or fact-checkers), and Trace to the original (first appearance and context), ending with a reasoned decision on whether to share." }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Fact-Checking Images, Videos & Viral Claims",
+          "subtitle": "Become the friend in the group chat who checks before sharing.",
+          "minutes": 30,
+          "objectives": [
+            "Use reverse image search to find an image's origin",
+            "Spot signs of edited, AI-generated or out-of-context media",
+            "Check viral claims with fact-checking tools",
+            "Correct misinformation kindly and effectively"
+          ],
+          "pages": [
+            {
+              "title": "Misinformation vs Disinformation",
+              "blocks": [
+                { "type": "lead", "text": "Not everyone sharing false information is lying — many people simply didn't check." },
+                {
+                  "type": "table",
+                  "headers": ["Term", "Meaning", "Example"],
+                  "rows": [
+                    ["Misinformation", "False information shared by mistake", "An aunt forwards an old flood video thinking it's new"],
+                    ["Disinformation", "False information spread on purpose to deceive", "Fake election results posted to cause confusion"],
+                    ["Malinformation", "True information used to harm", "Sharing someone's private details to embarrass them"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "Old photos and videos re-shared with a new, false caption are among the most common types of misinformation — the image is real, but the story isn't." }
+              ]
+            },
+            {
+              "title": "Reverse Image Search",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Tool", "How to use it"],
+                  "rows": [
+                    ["Google Lens (Chrome or Google app)", "Right-click an image → Search with Google Lens, or upload a screenshot"],
+                    ["Bing Visual Search", "bing.com/images → camera icon → upload"],
+                    ["TinEye", "tineye.com → upload or paste the image link; sort by oldest"]
+                  ]
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Screenshot or save the image.",
+                    "Run a reverse search.",
+                    "Look for the **earliest** appearance and the original caption.",
+                    "Compare: same place, same date, same event?"
+                  ]
+                },
+                { "type": "example", "title": "The \"new\" flood photo", "text": "A dramatic photo of a flooded road was shared as \"today in Lagos\". A reverse search showed it was taken years earlier in another country. Checking took under two minutes." }
+              ]
+            },
+            {
+              "title": "Spotting Edited & AI-Generated Media",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Look at hands, teeth, ears, jewellery and text in the background — AI often gets these wrong.",
+                    "Watch lips and voice in videos — do they match perfectly?",
+                    "Look for unnatural skin, lighting or blurry edges around faces.",
+                    "Check whether reputable outlets show the same footage.",
+                    "Find the original uploader and earliest version."
+                  ]
+                },
+                { "type": "warning", "text": "AI tools improve quickly, so visual clues are becoming harder to see. **Source and context checks** matter more than spotting glitches." },
+                { "type": "tip", "text": "Many AI images now carry labels such as \"AI info\" or \"Made with AI\" on social platforms — but missing labels don't prove an image is real." }
+              ]
+            },
+            {
+              "title": "Checking Viral Claims Fast",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Tool", "Use it for"],
+                  "rows": [
+                    ["Google Fact Check Explorer", "Search claims already checked by fact-checkers worldwide"],
+                    ["Africa Check / Dubawa / FactCheckHub", "Nigerian and African claims"],
+                    ["Official agencies (NCDC, INEC, CBN, NIMC)", "Health, election, money and identity information"],
+                    ["Search with \"fact check\" or \"hoax\"", "Quick check for well-known false stories"]
+                  ]
+                },
+                { "type": "code", "text": "\"free data\" MTN fact check\n\"CBN\" new naira notes hoax site:dubawa.org OR site:africacheck.org" },
+                { "type": "tip", "text": "Broadcasts that say \"Forward to 10 groups\" or \"Share before it's deleted\" are classic misinformation signs." }
+              ]
+            },
+            {
+              "title": "Correcting Misinformation Kindly",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Reply privately when possible — nobody likes being corrected in public.",
+                    "Be kind: \"I almost shared this too, but I checked and…\"",
+                    "Share the link to the fact-check or official source.",
+                    "Repeat the **truth**, not the myth, in your message.",
+                    "Encourage the habit: \"Let's always check before forwarding.\""
+                  ]
+                },
+                { "type": "quote", "text": "A lie can travel halfway around the world while the truth is putting on its shoes.", "author": "Popular saying" },
+                { "type": "did-you-know", "text": "WhatsApp marks frequently forwarded messages with a double-arrow \"Forwarded many times\" label — a signal to check before you share." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Mis-, dis- or mal-?",
+                  "steps": [
+                    "Classify: (a) a fake bank announcement made to steal logins; (b) a grandmother sharing an old video believing it's new; (c) sharing a classmate's private chat to shame them.",
+                    "Explain each answer."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Verify a viral image",
+                  "steps": [
+                    "Find an image or video that is widely shared right now.",
+                    "Run a reverse image search with Google Lens or TinEye.",
+                    "Search Google Fact Check Explorer and a Nigerian fact-checker.",
+                    "Write a short, kind correction message (or confirmation) you could send to a group."
+                  ],
+                  "deliverable": "A verification note with your evidence and a ready-to-send message."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Spot Fake News and Deepfakes",
+            "youtube": "tPbZnL4DXcc",
+            "intro": "A practical guide to recognising fake news and manipulated videos.",
+            "caption": "How To Spot Fake News and Deepfake Videos — The Public Investigator (Clicknetwork)",
+            "watch_for": ["Signs of fake stories", "How deepfakes are made and spotted", "Checks you can do on your phone"],
+            "task": ["List three checks from the video you'll use before forwarding anything."]
+          },
+          "back": {
+            "covered": [
+              "Misinformation, disinformation and malinformation",
+              "Reverse image search with Google Lens, Bing and TinEye",
+              "Spotting edited and AI-generated media",
+              "Fast fact-checking tools for Nigeria and the world",
+              "Correcting misinformation kindly"
+            ],
+            "tips": ["Search for the earliest version of an image", "Be wary of \"forward to 10 groups\"", "Correct privately and share the evidence"],
+            "next": "Module 3 — Exploring Digital & Business Opportunities.",
+            "closing": "Module 2 complete! You can now research and verify like a professional."
+          },
+          "quiz": [
+            { "q": "What is disinformation?", "options": ["False information shared by mistake", "False information spread on purpose to deceive", "True information", "Old news"], "answer": 1, "why": "Disinformation is deliberate; misinformation is accidental." },
+            { "q": "What does a reverse image search help you find?", "options": ["A bigger version of your wallpaper", "Where an image first appeared and its original context", "The photographer's password", "A filter for photos"], "answer": 1, "why": "It shows earlier copies of the image and where they came from." },
+            { "q": "Which is a reverse image search tool?", "options": ["TinEye", "Excel", "Zoom", "Notepad"], "answer": 0, "why": "TinEye (and Google Lens, Bing Visual Search) search by image." },
+            { "q": "Which detail often reveals AI-generated images?", "options": ["Hands, teeth and background text", "The file size", "The number of likes", "The time of day"], "answer": 0, "why": "AI frequently struggles with fine details like hands and text." },
+            { "q": "Which tool searches claims already checked by fact-checkers?", "options": ["Google Fact Check Explorer", "Google Docs", "Paint", "Calculator"], "answer": 0, "why": "Fact Check Explorer collects published fact-checks worldwide." },
+            { "q": "A broadcast says \"Forward to 10 groups before it's deleted!\" What does this suggest?", "options": ["It's official", "It's a common sign of misinformation", "It's urgent government news", "It's from your bank"], "answer": 1, "why": "Pressure to forward quickly is a typical tactic of hoaxes." },
+            { "q": "What's the best way to correct a relative who shared false news?", "options": ["Mock them in the group", "Message them kindly and share the fact-check link", "Ignore it forever", "Block them"], "answer": 1, "why": "Kind, private corrections with evidence are most effective." },
+            { "q": "An old real photo is shared with a new false caption. Which type of problem is this?", "options": ["Out-of-context misinformation", "A deepfake", "A computer virus", "Satire"], "answer": 0, "why": "The image is genuine but the story attached to it is false." },
+            { "type": "theory", "q": "A video in your family group claims a new government policy will take money from everyone's bank accounts next week. Explain how you would check it and what you would reply.", "why": "A strong answer uses SIFT/lateral reading, checks official sources (CBN, the relevant ministry, major news outlets), searches fact-checkers (Dubawa, Africa Check), traces the video's origin or reverse searches key frames, and writes a calm, kind reply with the verified facts and link, encouraging others to check before forwarding." }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "Exploring Digital & Business Opportunities",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Mapping Digital Opportunities",
+          "subtitle": "Discover the real ways people learn, earn and build careers online.",
+          "minutes": 30,
+          "objectives": [
+            "Describe the main types of digital careers and online businesses",
+            "Understand remote work, freelancing and digital entrepreneurship",
+            "Match opportunities to your interests and current skills",
+            "Know where to find legitimate opportunities"
+          ],
+          "pages": [
+            {
+              "title": "The Digital Opportunity Landscape",
+              "blocks": [
+                { "type": "lead", "text": "Digital skills open doors to jobs, freelancing and businesses that don't depend on where you live." },
+                {
+                  "type": "table",
+                  "headers": ["Path", "What it means", "Examples"],
+                  "rows": [
+                    ["Digital job (local or remote)", "Salaried role using digital skills", "Data analyst, customer support, social media officer"],
+                    ["Freelancing", "Paid per project for different clients", "Graphic design, writing, video editing, virtual assistance"],
+                    ["Online business", "Selling products or services online", "Fashion store on Instagram, online tutoring, digital templates"],
+                    ["Content creation", "Earning from audience and brand deals", "YouTube, TikTok, podcasts, newsletters"],
+                    ["Tech careers", "Building or securing technology", "Software development, cybersecurity, cloud"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "Nigeria has one of Africa's largest tech ecosystems, with hubs in Lagos, Abuja, Ibadan, Enugu, Kano and beyond — and many roles can now be done remotely." }
+              ]
+            },
+            {
+              "title": "In-Demand Digital Skills",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Skill area", "Entry-level roles", "Where to start at DGG"],
+                  "rows": [
+                    ["Data & analytics", "Junior data analyst, reporting assistant", "Excel basics → Data Analysis main track"],
+                    ["Digital marketing", "Social media assistant, content marketer", "Free courses → Marketing & Growth track"],
+                    ["Design & creative", "Graphic designer, UI/UX intern", "Design & Creative track"],
+                    ["Customer & operations", "Customer support, virtual assistant", "Productivity tools course → Business track"],
+                    ["Software & cloud", "Junior developer, IT support", "Computer basics → Software Engineering track"],
+                    ["Cybersecurity", "Security analyst trainee", "Internet safety course → Cyber Security track"]
+                  ]
+                },
+                { "type": "tip", "text": "You don't need every skill. Pick **one** area, get good at it, and build proof of your work." }
+              ]
+            },
+            {
+              "title": "Remote Work & Freelancing Basics",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["", "Remote job", "Freelancing"],
+                  "rows": [
+                    ["Income", "Regular salary", "Varies by project"],
+                    ["Clients", "One employer", "Many clients"],
+                    ["Freedom", "Set hours and tasks", "Choose your projects and rates"],
+                    ["Responsibility", "Employer handles tools, sometimes benefits", "You handle marketing, contracts, payments"]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "A laptop or capable smartphone and reliable internet (plus a backup plan for power).",
+                    "Professional email and a LinkedIn profile.",
+                    "A portfolio showing real or practice work.",
+                    "Communication skills: clear writing, video calls, meeting deadlines.",
+                    "A legitimate way to receive payment."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Where to Find Real Opportunities",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Type", "Examples"],
+                  "rows": [
+                    ["Professional networking", "LinkedIn jobs and posts from real recruiters"],
+                    ["Nigerian job boards", "Jobberman, MyJobMag, company career pages"],
+                    ["Freelance marketplaces", "Upwork, Fiverr, Contra"],
+                    ["Government and NGO programmes", "Official skills and grant programmes on .gov.ng sites"],
+                    ["Communities", "Tech communities, DGG community, alumni groups"]
+                  ]
+                },
+                { "type": "warning", "text": "Legitimate employers don't charge you to apply. Any \"job\" that asks for a registration, training or activation fee is a red flag — more in Lesson 2." },
+                { "type": "tip", "text": "Your network is a source of opportunities. Share your learning progress online — people hire those they've seen grow." }
+              ]
+            },
+            {
+              "title": "Find Your Fit",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["If you enjoy…", "Consider exploring"],
+                  "rows": [
+                    ["Numbers and patterns", "Data analysis, accounting tech"],
+                    ["Talking and helping people", "Customer success, sales, virtual assistance"],
+                    ["Drawing, colours and visuals", "Graphic design, UI/UX, video editing"],
+                    ["Writing and storytelling", "Content writing, copywriting, social media"],
+                    ["Solving puzzles and building things", "Software development, IT support, cybersecurity"],
+                    ["Selling and running things", "E-commerce, digital business"]
+                  ]
+                },
+                { "type": "example", "title": "From POS attendant to data analyst", "text": "Grace worked at a POS stand and kept transaction records in a notebook. Curious about numbers, she learned spreadsheets, then data analysis. A year later she works remotely as a junior analyst for a logistics company — her first portfolio project used her own POS data." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Interest map",
+                  "steps": [
+                    "Write five things you enjoy doing and three things you're good at.",
+                    "Match them to two possible digital paths from this lesson."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Opportunity research",
+                  "steps": [
+                    "Search LinkedIn or Jobberman for three entry-level roles in one path you like.",
+                    "List the skills that appear in all three job descriptions.",
+                    "Mark which skills you already have and which you need to learn.",
+                    "Find the DGG course or track that teaches the missing skills."
+                  ],
+                  "deliverable": "A one-page skills gap list for one digital career path."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Top Digital Skills for Your Career",
+            "youtube": "Zvc9vTv8uB4",
+            "intro": "A short overview of digital skills employers value and how to start building them.",
+            "caption": "The Top 3 Digital Skills for Your Career — Stephen Shortt",
+            "watch_for": ["Which skills employers want", "How to start learning", "How to show your skills"],
+            "task": ["Write the one skill you'll focus on for the next 30 days."]
+          },
+          "back": {
+            "covered": [
+              "Digital jobs, freelancing, online business, content and tech careers",
+              "In-demand skills and matching DGG tracks",
+              "Remote work vs freelancing",
+              "Where to find legitimate opportunities",
+              "Matching paths to your interests"
+            ],
+            "tips": ["Pick one skill and build proof", "Real employers don't charge application fees", "Share your learning journey online"],
+            "next": "Lesson 2 — Spotting Online Scams & Fake Opportunities."
+          },
+          "quiz": [
+            { "q": "What is freelancing?", "options": ["Working for free", "Being paid per project by different clients", "A government job", "Online gaming"], "answer": 1, "why": "Freelancers work on projects for multiple clients." },
+            { "q": "Which is a legitimate place to look for jobs?", "options": ["A WhatsApp broadcast asking for a fee", "LinkedIn and official company career pages", "A random pop-up ad", "An unknown Telegram channel promising ₦1m weekly"], "answer": 1, "why": "Professional platforms and company sites list real roles." },
+            { "q": "What should you do if a \"job\" asks for a registration fee?", "options": ["Pay quickly before slots finish", "Treat it as a red flag and verify — real employers don't charge to apply", "Borrow money to pay", "Share it with friends"], "answer": 1, "why": "Upfront fees are a classic job-scam tactic." },
+            { "q": "Which path suits someone who enjoys numbers and patterns?", "options": ["Data analysis", "Video editing", "Fashion modelling", "Event decoration"], "answer": 0, "why": "Data roles work with numbers, patterns and insights." },
+            { "q": "What is a portfolio?", "options": ["A bag for documents", "A collection of work samples that proves your skills", "A bank account", "A type of CV font"], "answer": 1, "why": "Portfolios show employers and clients what you can actually do." },
+            { "q": "Which is a freelance marketplace?", "options": ["Upwork", "Google Maps", "Windows Settings", "Recycle Bin"], "answer": 0, "why": "Upwork connects freelancers and clients." },
+            { "q": "What's the best strategy for a beginner?", "options": ["Learn a little of everything at once", "Focus on one skill area and build proof of work", "Wait until you're perfect", "Pay someone to get you a job"], "answer": 1, "why": "Focus plus evidence of work builds credibility fastest." },
+            { "q": "Which is a basic requirement for remote work?", "options": ["Reliable internet and clear communication", "A private office building", "A foreign passport", "Ten years' experience"], "answer": 0, "why": "Remote roles depend on connectivity and communication." },
+            { "type": "theory", "q": "Choose one digital career path that interests you. Explain why it fits you, the skills it needs and three steps you'll take in the next three months.", "why": "A strong answer names a specific path, links it to the learner's interests and strengths, lists key skills from real job descriptions, and gives three concrete, time-bound steps (e.g. complete a specific course, build two portfolio projects, apply to internships or update LinkedIn)." }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Spotting Online Scams & Fake Opportunities",
+          "subtitle": "Protect your money, data and time from the most common schemes.",
+          "minutes": 30,
+          "objectives": [
+            "Recognise Ponzi schemes and \"too good to be true\" investments",
+            "Identify fake job and task-earning scams",
+            "Spot marketplace, romance and recovery scams",
+            "Know how to verify and report scams in Nigeria"
+          ],
+          "pages": [
+            {
+              "title": "The Universal Scam Formula",
+              "blocks": [
+                { "type": "lead", "text": "Almost every scam uses the same ingredients — learn them once and you'll recognise new scams instantly." },
+                {
+                  "type": "table",
+                  "headers": ["Ingredient", "What it sounds like"],
+                  "rows": [
+                    ["Big promise", "\"Guaranteed 40% monthly returns\", \"₦300k weekly from home\""],
+                    ["Urgency", "\"Only 10 slots left\", \"Offer ends tonight\""],
+                    ["Upfront payment", "\"Pay ₦15,000 registration to start earning\""],
+                    ["Secrecy or pressure", "\"Don't tell anyone\", \"Recruit 3 people to withdraw\""],
+                    ["Fake proof", "Screenshots of payouts, testimonials, luxury photos"]
+                  ]
+                },
+                { "type": "warning", "text": "**Guaranteed high returns** do not exist in legitimate investing. Higher returns always come with higher risk." }
+              ]
+            },
+            {
+              "title": "Ponzi Schemes & Fake Investments",
+              "blocks": [
+                { "type": "paragraph", "text": "A **Ponzi scheme** pays early members with money from new members — not from real profit. It collapses when new money slows down, and most people lose everything." },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Is the company registered with the **CAC**? (Search on the CAC public portal.)",
+                    "Is it licensed to manage investments by the **SEC Nigeria** — or, for banking, the **CBN**?",
+                    "Can they clearly explain **how** profit is made?",
+                    "Do withdrawals depend on recruiting new people?",
+                    "Are returns fixed and unusually high?"
+                  ]
+                },
+                { "type": "example", "title": "When the app froze", "text": "Thousands of Nigerians have lost savings when investment apps that promised large, steady returns suddenly froze withdrawals. Many victims had been paid small returns at first — the classic Ponzi pattern that builds trust before collapse." },
+                { "type": "tip", "text": "If you can't explain how the money is made, don't put your money in." }
+              ]
+            },
+            {
+              "title": "Fake Jobs & Task Scams",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Scam", "How it works", "Red flag"],
+                  "rows": [
+                    ["Registration-fee job", "\"Hired\" after a short chat, asked to pay for training or ID card", "Paying to get a job"],
+                    ["Task scam", "Paid small amounts to like videos or rate products, then asked to \"top up\" to unlock bigger earnings", "Depositing money to earn money"],
+                    ["Fake cheque / overpayment", "\"Client\" overpays and asks you to refund the difference", "Refunding before money truly clears"],
+                    ["Data harvesting", "\"Application\" asks for BVN, NIN, bank login", "Sensitive data before any real interview"]
+                  ]
+                },
+                { "type": "warning", "text": "Recruiters from real companies use official email domains (name@company.com), not free emails, and never ask for your bank PIN or OTP." }
+              ]
+            },
+            {
+              "title": "Marketplace, Romance & Recovery Scams",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Marketplace:** cheap phones or laptops on social media; you pay, nothing arrives. Use pay-on-delivery or trusted platforms, and inspect items in person in safe places.",
+                    "**Fake payment alerts:** a buyer shows a fake transfer screenshot or SMS. Confirm in your actual bank app before releasing goods.",
+                    "**Romance scams:** an online partner you've never met needs money for an emergency or travel.",
+                    "**Recovery scams:** after you lose money, someone offers to \"recover\" it — for a fee. It's a second scam."
+                  ]
+                },
+                { "type": "tip", "text": "Always confirm payments in your **bank app**, never by SMS alerts or screenshots alone." }
+              ]
+            },
+            {
+              "title": "Verify, Protect & Report",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Action", "How"],
+                  "rows": [
+                    ["Verify a company", "Search the CAC public portal; check SEC Nigeria's warnings and registered operators"],
+                    ["Research the name", "Search \"[company name] scam\" or \"[name] review\""],
+                    ["Report fraud on your account", "Call your bank immediately via official numbers"],
+                    ["Report cybercrime", "Nigeria Police (NPF) cybercrime unit and the EFCC's official reporting channels"],
+                    ["Report on platforms", "Use Report buttons on WhatsApp, Facebook, Instagram, TikTok, X"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "Scammers often re-target the same victims. After a scam, be extra careful with anyone offering help, refunds or recovery." },
+                { "type": "quote", "text": "If you're not sure how they make money, you might be how they make money." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Scam or legit?",
+                  "steps": [
+                    "Evaluate: (a) \"Earn ₦20,000 daily liking TikToks — pay ₦5,000 to activate\"; (b) an internship posted on a company's LinkedIn page with an interview process; (c) \"Invest ₦100,000, get ₦160,000 in 30 days guaranteed\".",
+                    "List the red flags or green flags for each."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Investigate an offer",
+                  "steps": [
+                    "Find an investment or earning offer advertised online.",
+                    "Search its name with \"scam\" and \"review\".",
+                    "Check for CAC registration and SEC warnings or registration.",
+                    "Write your verdict with evidence."
+                  ],
+                  "deliverable": "A scam investigation report with your evidence and verdict."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: 10 Red Flags of Job Scams",
+            "youtube": "olP7pMTe7zA",
+            "intro": "Learn the warning signs of fake job offers before you apply or pay anything.",
+            "caption": "10 Red Flags of Job Scams And How to Avoid Fake Job Offers — Tyler Talks",
+            "watch_for": ["Upfront fees and equipment cheques", "Unprofessional communication", "Requests for personal data"],
+            "task": ["Add three new red flags from the video to your scam checklist."]
+          },
+          "back": {
+            "covered": [
+              "The universal scam formula",
+              "Ponzi schemes and fake investments",
+              "Fake jobs, task scams and overpayment tricks",
+              "Marketplace, romance and recovery scams",
+              "How to verify companies and report fraud in Nigeria"
+            ],
+            "tips": ["Never pay to get a job", "Confirm payments in your bank app", "Check CAC and SEC before investing"],
+            "next": "Lesson 3 — Planning Your Next Step with SMART goals."
+          },
+          "quiz": [
+            { "q": "How does a Ponzi scheme pay early members?", "options": ["From real business profit", "With money from newer members", "From government grants", "From bank interest"], "answer": 1, "why": "Ponzi schemes recycle new investors' money until they collapse." },
+            { "q": "Which is a red flag in a job offer?", "options": ["A structured interview", "An official company email address", "A fee to activate your account or get training", "A clear job description"], "answer": 2, "why": "Real employers don't charge applicants." },
+            { "q": "In a task scam, what usually happens after small payments?", "options": ["You get promoted", "You're asked to deposit money to unlock bigger earnings", "The company registers with CAC", "You receive a certificate"], "answer": 1, "why": "Small payouts build trust before asking you to \"top up\"." },
+            { "q": "A buyer sends a screenshot of a transfer. What should you do before releasing goods?", "options": ["Trust the screenshot", "Confirm the money in your bank app", "Accept an SMS alert", "Ask for another screenshot"], "answer": 1, "why": "Screenshots and SMS alerts can be faked; your bank app shows real balances." },
+            { "q": "Which agency regulates investment operators in Nigeria?", "options": ["SEC Nigeria", "NYSC", "JAMB", "NIMC"], "answer": 0, "why": "The Securities and Exchange Commission oversees capital market operators." },
+            { "q": "Where can you check if a company is registered in Nigeria?", "options": ["The CAC public portal", "TikTok", "A WhatsApp status", "The company's own Instagram bio only"], "answer": 0, "why": "The Corporate Affairs Commission keeps official company records." },
+            { "q": "After losing money, someone offers to recover it for a fee. What is this likely to be?", "options": ["A government refund", "A recovery scam", "Bank insurance", "A free service"], "answer": 1, "why": "Scammers target past victims with fake recovery services." },
+            { "q": "Which promise is impossible in legitimate investing?", "options": ["Some risk", "Guaranteed high fixed returns with no risk", "Returns that vary", "Long-term growth"], "answer": 1, "why": "No genuine investment guarantees high returns without risk." },
+            { "type": "theory", "q": "A friend wants to put their savings into an app promising 35% monthly returns. Write a message explaining the risks and the checks they should make first.", "why": "A strong answer explains that guaranteed high returns are a Ponzi red flag, describes how such schemes collapse, and lists checks: CAC registration, SEC Nigeria licensing/warnings, clear explanation of how profit is made, searching reviews/scam reports, and not depending on recruitment — ending with safer alternatives or advice to speak to a licensed adviser." }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Planning Your Next Step",
+          "subtitle": "Turn what you've learned into a clear, realistic action plan.",
+          "minutes": 25,
+          "objectives": [
+            "Set SMART goals for learning and earning",
+            "Build a simple weekly learning routine",
+            "Start a portfolio and online presence",
+            "Choose your next DGG Academy pathway"
+          ],
+          "pages": [
+            {
+              "title": "SMART Goals",
+              "blocks": [
+                { "type": "lead", "text": "A goal without a plan is just a wish. SMART goals turn wishes into steps." },
+                {
+                  "type": "table",
+                  "headers": ["Letter", "Meaning", "Example"],
+                  "rows": [
+                    ["S", "Specific", "Learn Excel formulas for data analysis"],
+                    ["M", "Measurable", "Complete 3 modules and build 1 tracker"],
+                    ["A", "Achievable", "1 hour a day, 5 days a week"],
+                    ["R", "Relevant", "Supports my goal of becoming a data analyst"],
+                    ["T", "Time-bound", "By 31 March"]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": ["Vague goal", "SMART goal"],
+                  "rows": [
+                    ["\"I want to learn tech\"", "\"I will complete the 4 DGG free courses in 6 weeks, studying 45 minutes every weekday evening.\""],
+                    ["\"I want to make money online\"", "\"I will create a Fiverr profile with 3 design samples and send 10 proposals by the end of next month.\""]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your Weekly Learning Routine",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Day", "Activity", "Time"],
+                  "rows": [
+                    ["Mon–Thu", "One lesson + quiz on the DGG LMS", "45–60 min"],
+                    ["Friday", "Practical task or portfolio work", "60 min"],
+                    ["Saturday", "Group study or community discussion", "60 min"],
+                    ["Sunday", "Review the week and plan the next", "20 min"]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Study at the same time daily — habits beat motivation.",
+                    "Download lessons or study on Wi-Fi to save data.",
+                    "Keep a learning journal of what you learned and questions you have.",
+                    "Find an accountability partner or join group study."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Start Your Portfolio & Online Presence",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Create a **professional email**: firstname.lastname@gmail.com.",
+                    "Set up **LinkedIn**: clear photo, headline (e.g. \"Aspiring Data Analyst | Excel | Learning SQL\"), and an About section.",
+                    "Save every practical task from your courses as **portfolio pieces**.",
+                    "Share what you learn weekly in a short post — it builds credibility.",
+                    "Collect your **certificates** in one folder and add them to LinkedIn."
+                  ]
+                },
+                { "type": "example", "title": "Learning in public", "text": "Emeka posted one short lesson summary on LinkedIn each week while learning. Three months later, a recruiter who had followed his posts invited him to interview for a junior role." },
+                { "type": "tip", "text": "Your practical tasks from these free courses — your folder system, your fact-check report, your skills gap list — are early portfolio pieces. Keep them." }
+              ]
+            },
+            {
+              "title": "Your DGG Academy Pathway",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Stage", "What it gives you"],
+                  "rows": [
+                    ["Free courses (you're here)", "Digital foundations: computers, internet, productivity, AI and research"],
+                    ["Prep programme", "Learning habits, digital mindset, career navigation and portfolio basics"],
+                    ["Business track", "Running and growing a business with digital tools and compliance"],
+                    ["Main / advanced tracks", "Job-ready skills in data, design, marketing, software, cloud, cybersecurity and more — with tutor support"]
+                  ]
+                },
+                { "type": "tip", "text": "Finish all four free courses first — they make every later course easier." },
+                { "type": "quote", "text": "The best time to plant a tree was 20 years ago. The second best time is now.", "author": "Proverb" }
+              ]
+            },
+            {
+              "title": "Staying Motivated",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Expect hard days** — progress isn't a straight line.",
+                    "**Track small wins** — every finished lesson and passed quiz counts.",
+                    "**Protect your time** — mute distractions during study.",
+                    "**Learn with others** — group study keeps you consistent.",
+                    "**Remember your why** — write it down and keep it visible."
+                  ]
+                },
+                { "type": "did-you-know", "text": "Writing down your goals and sharing progress with someone else makes you much more likely to follow through than keeping them in your head." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Make it SMART",
+                  "steps": [
+                    "Rewrite these as SMART goals: (a) \"I want to be good at computers\"; (b) \"I want a remote job\"; (c) \"I want to grow my business online\".",
+                    "Check each letter of SMART is covered."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My 90-day action plan",
+                  "steps": [
+                    "Write one main SMART goal for the next 90 days.",
+                    "Break it into three monthly milestones.",
+                    "Create your weekly learning routine.",
+                    "Set up or update your LinkedIn profile.",
+                    "Choose your next DGG course or track."
+                  ],
+                  "deliverable": "A written 90-day plan with goal, milestones, routine and next course."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Setting SMART Goals",
+            "youtube": "Iyl_v-O_Cds",
+            "intro": "A short, clear explanation of SMART goals with simple examples.",
+            "caption": "Setting SMART Goals — Responsive Classroom",
+            "watch_for": ["What each letter means", "How to turn a vague goal into a SMART one"],
+            "task": ["Check your 90-day goal against each SMART letter."]
+          },
+          "back": {
+            "covered": [
+              "Writing SMART goals",
+              "Building a realistic weekly learning routine",
+              "Starting your portfolio, LinkedIn and learning in public",
+              "Your DGG pathway from free courses to main tracks",
+              "Staying motivated for the long run"
+            ],
+            "tips": ["Habits beat motivation", "Keep every practical task as a portfolio piece", "Share your progress weekly"],
+            "next": "You've completed this course! Continue with the other free courses, then move to the Prep programme.",
+            "closing": "Congratulations — you now understand AI, research like a professional and have a clear plan for your digital future."
+          },
+          "quiz": [
+            { "q": "What does the T in SMART stand for?", "options": ["Tough", "Time-bound", "Technical", "Trendy"], "answer": 1, "why": "A SMART goal has a deadline." },
+            { "q": "Which goal is SMART?", "options": ["I want to learn tech", "I will finish 4 free courses in 6 weeks by studying 45 minutes every weekday", "Make money online", "Be successful"], "answer": 1, "why": "It's specific, measurable, achievable, relevant and time-bound." },
+            { "q": "Why study at the same time each day?", "options": ["It builds a habit that doesn't depend on motivation", "The LMS only works then", "It uses less data", "It's required"], "answer": 0, "why": "Routines make consistent progress easier." },
+            { "q": "What is a good LinkedIn headline for a learner?", "options": ["\"Unemployed\"", "\"Aspiring Data Analyst | Excel | Learning SQL\"", "\"Hi\"", "Nothing"], "answer": 1, "why": "It shows direction and skills to recruiters." },
+            { "q": "What counts as an early portfolio piece?", "options": ["Practical tasks you completed in your courses", "Only paid client work", "Your phone wallpaper", "Nothing until you're an expert"], "answer": 0, "why": "Practical course projects show real skills." },
+            { "q": "What does \"learning in public\" mean?", "options": ["Studying in a market", "Sharing what you learn online regularly", "Reading aloud", "Posting answers to quizzes"], "answer": 1, "why": "Sharing progress builds visibility and credibility." },
+            { "q": "What comes after the free courses in the DGG pathway?", "options": ["The Prep programme, then Business and Main tracks", "Nothing", "Only exams", "A different school"], "answer": 0, "why": "Free courses build foundations for Prep, Business and Main tracks." },
+            { "q": "Which habit helps you stay motivated?", "options": ["Track small wins", "Study only when you feel like it", "Keep goals secret", "Avoid other learners"], "answer": 0, "why": "Recognising progress keeps you going." },
+            { "type": "theory", "q": "Write your 90-day plan: one SMART goal, three monthly milestones and your weekly study routine.", "why": "A strong answer has one goal that meets every SMART letter, three logical and measurable monthly milestones building toward it, and a realistic weekly routine with days, times and activities (lessons, practicals, group study, review)." }
+          ]
+        }
+      ]
+    }
+  ]
+}

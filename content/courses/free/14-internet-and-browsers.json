@@ -1,0 +1,1002 @@
+{
+  "course_id": 14,
+  "course_title": "Mastering the Internet & Web Browsers",
+  "what_you_learn": [
+    "Understand how the internet and web browsers work",
+    "Master tabs, bookmarks, history and downloads",
+    "Set up your browser for speed, data saving and focus",
+    "Recognise secure websites, phishing and fake links",
+    "Protect accounts with strong passwords, password managers and 2-step verification",
+    "Control cookies, tracking, permissions and public Wi-Fi risks"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Browser Navigation, Organization & Settings",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "How the Internet & Web Browsers Work",
+          "subtitle": "Understand what happens when you type a web address — and choose the right browser.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the internet, the web, websites and browsers in plain language",
+            "Read a web address (URL) and understand each part",
+            "Use the address bar, navigation buttons and search",
+            "Choose and update a modern browser"
+          ],
+          "pages": [
+            {
+              "title": "Internet vs the Web",
+              "blocks": [
+                { "type": "lead", "text": "The internet is the giant network of cables, towers and satellites connecting computers worldwide. The web is the collection of websites you visit using that network." },
+                {
+                  "type": "key-terms",
+                  "items": [
+                    { "term": "Internet", "meaning": "The global network that connects devices (the roads)." },
+                    { "term": "World Wide Web", "meaning": "Websites and pages you open with a browser (the shops along the roads)." },
+                    { "term": "Browser", "meaning": "The app you use to visit websites, e.g. Chrome, Edge, Safari, Firefox." },
+                    { "term": "Search engine", "meaning": "A website that finds other websites, e.g. Google or Bing." }
+                  ]
+                },
+                { "type": "did-you-know", "text": "WhatsApp, email and online banking apps all use the internet — but not all of them use the web. The web is just one part of the internet." },
+                { "type": "tip", "text": "Google is a search engine; Chrome is a browser. People often mix them up — now you won't." }
+              ]
+            },
+            {
+              "title": "Reading a Web Address (URL)",
+              "blocks": [
+                { "type": "paragraph", "text": "Every web page has an address called a **URL**. Reading it carefully is one of your best protections against scams." },
+                { "type": "code", "text": "https://www.dglobalgrowthfield.com/courses?type=free\n└─┬──┘   └──────────┬───────────┘└──┬──┘└────┬────┘\n protocol        domain name       path    query" },
+                {
+                  "type": "table",
+                  "headers": ["Part", "Example", "Meaning"],
+                  "rows": [
+                    ["Protocol", "https://", "Secure connection (the \"s\" means encrypted)"],
+                    ["Domain", "dglobalgrowthfield.com", "The website's real name — check this part!"],
+                    ["Ending (TLD)", ".com, .ng, .gov.ng, .edu", "Type or country of the site"],
+                    ["Path", "/courses", "The page inside the website"]
+                  ]
+                },
+                { "type": "warning", "text": "Scammers use look-alike domains such as **gtbank-secure-login.com** or **firstbanc.com**. The real domain is the part just before the first single slash — read it slowly." }
+              ]
+            },
+            {
+              "title": "Choosing Your Browser",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Browser", "Made by", "Strengths"],
+                  "rows": [
+                    ["Google Chrome", "Google", "Most popular; syncs with your Google account; huge extension store"],
+                    ["Microsoft Edge", "Microsoft", "Built into Windows; efficiency mode saves battery"],
+                    ["Safari", "Apple", "Default on iPhone and Mac; battery friendly"],
+                    ["Mozilla Firefox", "Mozilla (non-profit)", "Strong privacy features"],
+                    ["Opera / Opera Mini", "Opera", "Data-saving features popular on phones"]
+                  ]
+                },
+                { "type": "tip", "text": "Pick one main browser and sign in to it. Your bookmarks and saved settings then follow you to any device." },
+                { "type": "warning", "text": "Internet Explorer is retired. If an old computer still uses it, install Edge or Chrome — outdated browsers are unsafe." }
+              ]
+            },
+            {
+              "title": "Address Bar, Buttons & Search",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Control", "What it does", "Shortcut"],
+                  "rows": [
+                    ["Back / Forward", "Move through pages you visited", "Alt + ← / Alt + →"],
+                    ["Reload", "Load the page again", "F5 or Ctrl + R"],
+                    ["Address bar", "Type a web address or a search", "Ctrl + L to jump to it"],
+                    ["Home", "Go to your start page", "Alt + Home"],
+                    ["Menu (⋮ or …)", "Settings, history, downloads, print", "—"]
+                  ]
+                },
+                { "type": "paragraph", "text": "You can type a question directly into the address bar — the browser sends it to your search engine. To visit a known site, type its address exactly." },
+                { "type": "tip", "text": "For banks and important accounts, type the address yourself or use a bookmark — don't click ads at the top of search results." }
+              ]
+            },
+            {
+              "title": "Keep Your Browser Updated",
+              "blocks": [
+                { "type": "paragraph", "text": "Browsers update every few weeks to fix security holes. An old browser is like a house with a broken lock." },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Chrome:** Menu ⋮ → Help → About Google Chrome.",
+                    "**Edge:** Menu … → Help and feedback → About Microsoft Edge.",
+                    "**Firefox:** Menu ☰ → Help → About Firefox.",
+                    "Click **Relaunch** if an update is waiting."
+                  ]
+                },
+                { "type": "did-you-know", "text": "A coloured \"Update\" button near the top-right of Chrome means an update is ready. Relaunch soon — your tabs come back after restarting." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Real or fake domain?",
+                  "steps": [
+                    "Look at these: (a) https://www.cbn.gov.ng (b) https://cbn-grant-payout.com (c) https://jumia.com.ng (d) https://jumia-promo.win",
+                    "Decide which are likely real and which look suspicious.",
+                    "Explain what clue helped you decide."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Browser check-up",
+                  "steps": [
+                    "Open your browser and check its version in the About page; update if needed.",
+                    "Use Ctrl + L, type a web address and press Enter.",
+                    "Practise Back, Forward and Reload with the keyboard shortcuts.",
+                    "Sign in to your browser (Chrome/Edge) so bookmarks sync."
+                  ],
+                  "deliverable": "An updated browser you are signed in to, and confidence using the address bar and shortcuts."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Web Browser Basics",
+            "youtube": "0OOe18OzSFc",
+            "intro": "A clear beginner's walkthrough of what a browser is and how to use it.",
+            "caption": "Web Browser Basics — Beginners and Seniors Guide to Computers",
+            "watch_for": ["The parts of the browser window", "How to type a web address", "Using back, forward and reload"],
+            "task": ["Copy every step on your own browser.", "Write the difference between a browser and a search engine."]
+          },
+          "back": {
+            "covered": [
+              "The internet vs the web; browsers vs search engines",
+              "Reading the parts of a URL and spotting look-alike domains",
+              "Choosing a modern browser",
+              "Address bar, navigation buttons and shortcuts",
+              "Keeping your browser updated"
+            ],
+            "tips": ["Ctrl + L jumps to the address bar", "Read the domain before you log in", "Type bank addresses yourself"],
+            "next": "Lesson 2 — Tabs, Bookmarks, History & Downloads."
+          },
+          "quiz": [
+            { "q": "Which of these is a web browser?", "options": ["Google Search", "Microsoft Edge", "WhatsApp", "Windows 11"], "answer": 1, "why": "Edge is a browser. Google Search is a search engine; Windows is an operating system." },
+            { "q": "In https://www.jumia.com.ng/phones, what is the domain name?", "options": ["https://", "jumia.com.ng", "/phones", "www"], "answer": 1, "why": "The domain is the site's real name, just before the first single slash." },
+            { "q": "What does the \"s\" in https mean?", "options": ["Speed", "The connection is secure (encrypted)", "Search", "Saved"], "answer": 1, "why": "HTTPS encrypts data between you and the website." },
+            { "q": "Which web address looks most suspicious?", "options": ["https://www.cbn.gov.ng", "https://jumia.com.ng", "https://gtbank-refund-alert.com", "https://www.google.com"], "answer": 2, "why": "It uses a bank's name in a different domain — a common phishing trick." },
+            { "q": "Which shortcut reloads a web page?", "options": ["F5", "F2", "Ctrl + S", "Alt + F4"], "answer": 0, "why": "F5 (or Ctrl + R) reloads the current page." },
+            { "q": "Which shortcut jumps to the address bar?", "options": ["Ctrl + L", "Ctrl + B", "Ctrl + Z", "Ctrl + A"], "answer": 0, "why": "Ctrl + L selects the address bar so you can type immediately." },
+            { "q": "Why should you keep your browser updated?", "options": ["Updates fix security holes", "To change the colour", "To delete bookmarks", "To make it heavier"], "answer": 0, "why": "Updates patch weaknesses that criminals try to exploit." },
+            { "q": "What is the safest way to open your bank's website?", "options": ["Click the first ad in search results", "Click a link from an SMS", "Type the address yourself or use a saved bookmark", "Ask a stranger for the link"], "answer": 2, "why": "Ads and messages can lead to fake look-alike sites." },
+            { "type": "theory", "q": "Explain the difference between the internet, the web, a browser and a search engine to someone who has never used a computer. Use an everyday comparison.", "why": "A strong answer gives clear definitions and a comparison, e.g. the internet is the road network; the web is the shops along the roads; the browser is the vehicle you drive; the search engine is the map or guide that helps you find the shop you need." }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Tabs, Bookmarks, History & Downloads",
+          "subtitle": "Stay organised online and find anything you've seen before.",
+          "minutes": 30,
+          "objectives": [
+            "Open, switch, pin, group and restore tabs",
+            "Save and organise bookmarks in folders",
+            "Search and clear your browsing history",
+            "Find, open and manage downloaded files"
+          ],
+          "pages": [
+            {
+              "title": "Mastering Tabs",
+              "blocks": [
+                { "type": "lead", "text": "Tabs let you keep several pages open in one window — like having many books open on your desk." },
+                {
+                  "type": "table",
+                  "headers": ["Action", "Shortcut"],
+                  "rows": [
+                    ["New tab", "Ctrl + T"],
+                    ["Close tab", "Ctrl + W"],
+                    ["Reopen a closed tab", "Ctrl + Shift + T"],
+                    ["Next / previous tab", "Ctrl + Tab / Ctrl + Shift + Tab"],
+                    ["Open link in new tab", "Ctrl + click (or middle-click)"],
+                    ["Jump to tab 1–8", "Ctrl + 1 … Ctrl + 8"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "**Ctrl + Shift + T** brings back tabs you closed by mistake — even a whole window after the browser crashes." }
+              ]
+            },
+            {
+              "title": "Pinned Tabs & Tab Groups",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Pin a tab:** right-click the tab → *Pin*. It shrinks to an icon and stays on the left — great for Gmail or your LMS.",
+                    "**Tab groups (Chrome/Edge):** right-click a tab → *Add tab to new group*, give it a name and colour, e.g. \"Job search\" or \"DGG Course\".",
+                    "**Collapse a group** by clicking its name to hide tabs you're not using right now.",
+                    "**Vertical tabs (Edge):** shows tabs down the side — easier when you have many."
+                  ]
+                },
+                { "type": "tip", "text": "Too many tabs slow your computer and drain your battery. Bookmark what you need later and close the rest." },
+                { "type": "example", "title": "Organised job hunting", "text": "Femi keeps three tab groups: \"Applications\" (job boards), \"CV\" (Google Docs) and \"Research\" (company websites). He switches focus quickly and never loses a page." }
+              ]
+            },
+            {
+              "title": "Bookmarks That Actually Help",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Press **Ctrl + D** (or click the ☆ star in the address bar) to bookmark the page.",
+                    "Choose a folder or create one, e.g. Learning, Work, Banking.",
+                    "Show the bookmarks bar with **Ctrl + Shift + B** for your favourite sites.",
+                    "Manage everything in the bookmarks manager: **Ctrl + Shift + O**."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": ["Suggested folder", "Examples"],
+                  "rows": [
+                    ["Learning", "DGG LMS, YouTube playlists, Google Scholar"],
+                    ["Career", "LinkedIn, Jobberman, company career pages"],
+                    ["Money", "Your bank's real website, payment platforms"],
+                    ["Tools", "Google Drive, Canva, Gmail"]
+                  ]
+                },
+                { "type": "tip", "text": "Bookmark your bank's real website once and always use that bookmark — it protects you from fake links." }
+              ]
+            },
+            {
+              "title": "Browsing History",
+              "blocks": [
+                { "type": "paragraph", "text": "Your **history** is a list of pages you visited. Open it with **Ctrl + H**." },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the search box in History to find a page you saw last week.",
+                    "Delete a single entry by clicking ⋮ or ✕ next to it.",
+                    "Clear browsing data with **Ctrl + Shift + Delete** (choose a time range).",
+                    "Signed-in browsers can sync history between your phone and computer."
+                  ]
+                },
+                { "type": "warning", "text": "On shared or cyber café computers, history and saved logins can expose your accounts. Use a guest or private window there, and sign out when finished." }
+              ]
+            },
+            {
+              "title": "Managing Downloads",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Task", "How"],
+                  "rows": [
+                    ["See downloads", "Ctrl + J or the download icon in the toolbar"],
+                    ["Open the file", "Click it in the downloads list"],
+                    ["Show in folder", "Click the folder icon next to the download"],
+                    ["Choose where files save", "Settings → Downloads → Location, or turn on \"Ask where to save each file\""]
+                  ]
+                },
+                { "type": "warning", "text": "If a website suddenly downloads a file you didn't ask for — especially .exe, .apk or .zip — delete it without opening." },
+                { "type": "tip", "text": "Turn on \"Ask where to save each file\" so assignments and receipts go straight into the right folder from Module 2 of Computer Basics." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Tab speed drill",
+                  "steps": [
+                    "Open five tabs with Ctrl + T and visit five different websites.",
+                    "Close two with Ctrl + W, then bring them back with Ctrl + Shift + T.",
+                    "Jump between tabs using Ctrl + 1 to Ctrl + 5."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Organise your browser",
+                  "steps": [
+                    "Pin the DGG LMS tab.",
+                    "Create bookmark folders: Learning, Career, Money and Tools — add at least two sites to each.",
+                    "Create one tab group with a name and colour.",
+                    "Open Downloads (Ctrl + J) and move one file into the correct folder on your computer."
+                  ],
+                  "deliverable": "A bookmarks bar with four organised folders and a pinned LMS tab."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Bookmarking in Chrome",
+            "youtube": "SIaOgLDTFM0",
+            "intro": "GCF LearnFree shows how to create, organise and use bookmarks in Google Chrome.",
+            "caption": "Chrome: Bookmarking in Chrome — GCF LearnFree",
+            "watch_for": ["How to add a bookmark", "How to use the bookmarks bar", "How to organise bookmarks into folders"],
+            "task": ["Create one new bookmark folder while watching.", "Move three bookmarks into it."]
+          },
+          "back": {
+            "covered": [
+              "Opening, closing, restoring and switching tabs",
+              "Pinned tabs and tab groups",
+              "Bookmarks, folders and the bookmarks bar",
+              "Searching and clearing history",
+              "Finding and managing downloads safely"
+            ],
+            "tips": ["Ctrl + Shift + T reopens closed tabs", "Ctrl + D bookmarks a page", "Ctrl + J opens downloads"],
+            "next": "Lesson 3 — Browser Settings for Speed, Data Saving & Focus."
+          },
+          "quiz": [
+            { "q": "Which shortcut reopens a tab you closed by mistake?", "options": ["Ctrl + T", "Ctrl + Shift + T", "Ctrl + W", "Ctrl + J"], "answer": 1, "why": "Ctrl + Shift + T restores recently closed tabs." },
+            { "q": "What does Ctrl + W do?", "options": ["Opens a new window", "Closes the current tab", "Saves the page", "Opens Word"], "answer": 1, "why": "Ctrl + W closes the tab you're on." },
+            { "q": "Which shortcut bookmarks the current page?", "options": ["Ctrl + B", "Ctrl + D", "Ctrl + H", "Ctrl + K"], "answer": 1, "why": "Ctrl + D (or the star icon) saves a bookmark." },
+            { "q": "What is a pinned tab?", "options": ["A deleted tab", "A small tab that stays on the left for sites you use all the time", "A tab that cannot load", "A virus"], "answer": 1, "why": "Pinned tabs stay open in a compact form for frequently used sites." },
+            { "q": "Which shortcut opens your browsing history?", "options": ["Ctrl + H", "Ctrl + J", "Ctrl + D", "Ctrl + T"], "answer": 0, "why": "Ctrl + H opens History." },
+            { "q": "Which shortcut shows your downloads?", "options": ["Ctrl + J", "Ctrl + D", "Ctrl + L", "Ctrl + P"], "answer": 0, "why": "Ctrl + J opens the downloads list." },
+            { "q": "Why bookmark your bank's real website?", "options": ["It makes the site load slower", "So you don't fall for fake links in messages or ads", "Banks require it", "To save data"], "answer": 1, "why": "Using your own trusted bookmark avoids look-alike phishing sites." },
+            { "q": "A website suddenly downloads an .apk or .exe file you didn't ask for. What should you do?", "options": ["Open it to see what it is", "Delete it without opening", "Send it to friends", "Rename it"], "answer": 1, "why": "Unexpected program files are a common way to spread malware." },
+            { "type": "theory", "q": "Describe how you would organise your browser for a busy week of studying and job hunting. Mention tabs, tab groups and bookmarks.", "why": "A strong answer describes pinning key sites (LMS, email), creating named tab groups (e.g. Study, Applications), bookmark folders for repeat sites (Learning, Career, Money, Tools), closing or bookmarking unused tabs to keep the computer fast, and using shortcuts to switch quickly." }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Browser Settings for Speed, Data & Focus",
+          "subtitle": "Tune your browser so it's faster, uses less data and helps you concentrate.",
+          "minutes": 30,
+          "objectives": [
+            "Set your start-up pages, default search engine and default browser",
+            "Use profiles to separate work, study and personal browsing",
+            "Install extensions safely and remove risky ones",
+            "Save data and battery, and clear cache to fix problem pages"
+          ],
+          "pages": [
+            {
+              "title": "Start-up, Search & Default Browser",
+              "blocks": [
+                { "type": "lead", "text": "A few settings changes make every browsing session faster and smoother." },
+                {
+                  "type": "table",
+                  "headers": ["Setting", "Where (Chrome)", "Suggestion"],
+                  "rows": [
+                    ["On start-up", "Settings → On start-up", "\"Continue where you left off\" or open your LMS"],
+                    ["Search engine", "Settings → Search engine", "Choose your preferred engine"],
+                    ["Default browser", "Settings → Default browser", "Make your main browser the default so links open there"],
+                    ["Appearance", "Settings → Appearance", "Show home button and bookmarks bar"]
+                  ]
+                },
+                { "type": "tip", "text": "Open Settings quickly by typing **chrome://settings** (or **edge://settings**) in the address bar." }
+              ]
+            },
+            {
+              "title": "Profiles: Separate Work, Study & Personal",
+              "blocks": [
+                { "type": "paragraph", "text": "A **profile** is a separate browser identity with its own bookmarks, history, passwords and signed-in accounts." },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Click your profile picture (top-right) → **Add** to create a new profile.",
+                    "Give each a name and colour: e.g. **Study** (purple), **Business** (gold), **Personal** (green).",
+                    "Each profile keeps its own Gmail login — no more signing in and out."
+                  ]
+                },
+                { "type": "example", "title": "Two businesses, one laptop", "text": "Amaka sells hair products and also works as a virtual assistant. With two Chrome profiles, her client's Google account and her shop's Instagram never mix, and she shares her screen without exposing personal tabs." },
+                { "type": "tip", "text": "On a shared family computer, give each person their own profile, or use a **Guest window** for visitors." }
+              ]
+            },
+            {
+              "title": "Extensions: Powerful but Use Carefully",
+              "blocks": [
+                { "type": "paragraph", "text": "**Extensions** add features to your browser — grammar checking, password managers, ad blockers, screenshot tools." },
+                {
+                  "type": "table",
+                  "headers": ["Useful extension type", "Example"],
+                  "rows": [
+                    ["Grammar and writing", "Grammarly, LanguageTool"],
+                    ["Password manager", "Bitwarden, Google Password Manager (built in)"],
+                    ["Ad and tracker blocking", "uBlock Origin (Firefox), built-in tracking prevention (Edge)"],
+                    ["Screenshots", "Built-in: Windows + Shift + S"]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Install only from the official Chrome Web Store, Edge Add-ons or Firefox Add-ons.",
+                    "Check ratings, number of users and the publisher.",
+                    "Be careful with extensions asking to \"read and change all your data on all websites\".",
+                    "Remove extensions you don't use: chrome://extensions → Remove."
+                  ]
+                },
+                { "type": "warning", "text": "Fake \"coupon\", \"video downloader\" and \"free VPN\" extensions often steal data or inject ads. Fewer extensions = safer and faster." }
+              ]
+            },
+            {
+              "title": "Save Data & Battery",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": ["Feature", "Browser", "What it does"],
+                  "rows": [
+                    ["Memory Saver", "Chrome (Settings → Performance)", "Frees memory from inactive tabs"],
+                    ["Energy Saver", "Chrome (Settings → Performance)", "Reduces background activity on battery"],
+                    ["Efficiency mode / Sleeping tabs", "Edge (Settings → System and performance)", "Puts unused tabs to sleep"],
+                    ["Lite / data saver", "Some mobile browsers", "Compresses pages on phones"]
+                  ]
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Turn off autoplay videos on sites where you can.",
+                    "Set YouTube to a lower quality (480p) when on mobile data.",
+                    "Download large files on Wi-Fi, not your data plan."
+                  ]
+                },
+                { "type": "did-you-know", "text": "Streaming video is usually the biggest data user. One hour of HD streaming can use more data than a whole week of normal browsing." }
+              ]
+            },
+            {
+              "title": "Cache, Cookies & Fixing Problem Pages",
+              "blocks": [
+                { "type": "paragraph", "text": "Your browser stores copies of website files (**cache**) to load pages faster. Sometimes old cache makes a page look broken or stuck." },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Try a **hard reload** first: **Ctrl + Shift + R** (or Ctrl + F5).",
+                    "Still broken? Press **Ctrl + Shift + Delete**.",
+                    "Choose a time range, tick **Cached images and files** (and Cookies if needed).",
+                    "Click **Delete data** and reload the page."
+                  ]
+                },
+                { "type": "warning", "text": "Clearing **cookies** signs you out of websites. Make sure you know your passwords first." },
+                { "type": "tip", "text": "Use **Ctrl + +** and **Ctrl + −** to zoom pages, and **Ctrl + 0** to reset — great for small text." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Settings scavenger hunt",
+                  "steps": [
+                    "Find where to change your start-up pages.",
+                    "Find the Performance or Efficiency settings.",
+                    "Find the list of installed extensions and count them."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Tune your browser",
+                  "steps": [
+                    "Set start-up to continue where you left off (or open the LMS).",
+                    "Create a second profile for Study or Business.",
+                    "Remove at least one extension you don't use.",
+                    "Turn on Memory Saver / Sleeping tabs.",
+                    "Practise a hard reload with Ctrl + Shift + R."
+                  ],
+                  "deliverable": "A faster, cleaner browser with separate profiles and only the extensions you trust."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Customize Chrome's Settings",
+            "youtube": "ftTE4zJm1po",
+            "intro": "Google's official help video shows how to customise Chrome settings your way.",
+            "caption": "Customize Chrome's settings, your way — Google Help",
+            "watch_for": ["Where Settings lives", "Appearance and start-up options", "Privacy and performance options"],
+            "task": ["Change one setting shown in the video.", "Write down which setting helped you most."]
+          },
+          "back": {
+            "covered": [
+              "Start-up pages, search engine and default browser",
+              "Profiles for study, work and personal browsing",
+              "Choosing and removing extensions safely",
+              "Memory Saver, Energy Saver and data-saving habits",
+              "Hard reload and clearing cache to fix problem pages"
+            ],
+            "tips": ["Ctrl + Shift + R hard-reloads a page", "Fewer extensions = safer and faster", "Use profiles to keep accounts separate"],
+            "next": "Module 2 — Online Safety, Privacy & Smart Browsing Habits.",
+            "closing": "Module 1 complete! Your browser is now organised, fast and set up your way."
+          },
+          "quiz": [
+            { "q": "What is a browser profile?", "options": ["A photo of you", "A separate browser identity with its own bookmarks, history and logins", "A type of virus", "An extension"], "answer": 1, "why": "Profiles keep different accounts and data separate in one browser." },
+            { "q": "Where should you install browser extensions from?", "options": ["Any website offering free tools", "The official Chrome Web Store, Edge Add-ons or Firefox Add-ons", "WhatsApp links", "Pop-up ads"], "answer": 1, "why": "Official stores review extensions; random sites often host malicious ones." },
+            { "q": "Which extension permission should make you cautious?", "options": ["Display a notification", "Read and change all your data on all websites", "Change the theme", "Show an icon"], "answer": 1, "why": "Broad access lets an extension see everything you type, including passwords." },
+            { "q": "What does Chrome's Memory Saver do?", "options": ["Deletes your files", "Frees memory from inactive tabs", "Blocks all websites", "Increases data usage"], "answer": 1, "why": "It puts inactive tabs to rest so active ones run smoothly." },
+            { "q": "A website looks broken after an update. What should you try first?", "options": ["Hard reload with Ctrl + Shift + R", "Buy a new computer", "Uninstall the browser", "Turn off the monitor"], "answer": 0, "why": "A hard reload downloads fresh copies of the page's files." },
+            { "q": "What happens when you clear cookies?", "options": ["Nothing", "You are signed out of websites", "Your files are deleted", "Your bookmarks are removed"], "answer": 1, "why": "Cookies hold your login sessions, so clearing them signs you out." },
+            { "q": "What's usually the biggest user of mobile data?", "options": ["Reading emails", "Streaming video", "Viewing text pages", "Bookmarking"], "answer": 1, "why": "Video uses far more data than text or images." },
+            { "q": "How do you reset page zoom to normal?", "options": ["Ctrl + 0", "Ctrl + Z", "Ctrl + R", "Ctrl + 9"], "answer": 0, "why": "Ctrl + 0 resets zoom to 100%." },
+            { "type": "theory", "q": "You share a laptop with a sibling and also do freelance work on it. Explain how you would set up your browser to stay organised, private and fast.", "why": "A strong answer suggests separate profiles (Personal, Work, Sibling) or guest mode, signing in to the right accounts in each, removing unnecessary extensions, enabling Memory/Energy Saver, using bookmarks and tab groups, and signing out / locking when finished to protect client data." }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Online Safety, Privacy & Smart Browsing Habits",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Secure Websites, Phishing & Fake Links",
+          "subtitle": "Spot scams before they cost you money or accounts.",
+          "minutes": 30,
+          "objectives": [
+            "Check whether a website connection is secure",
+            "Recognise phishing emails, SMS and WhatsApp messages",
+            "Inspect links before clicking",
+            "Know what to do if you clicked a bad link"
+          ],
+          "pages": [
+            {
+              "title": "Is This Website Safe?",
+              "blocks": [
+                { "type": "lead", "text": "A secure connection protects your data while it travels. But a secure connection doesn't prove the website is honest." },
+                {
+                  "type": "table",
+                  "headers": ["What you see", "What it means"],
+                  "rows": [
+                    ["https:// and the site-info icon", "Data is encrypted between you and the site"],
+                    ["\"Not secure\" warning", "Don't type passwords or card details"],
+                    ["Red full-page warning", "The browser knows the site is dangerous — go back"],
+                    ["Correct domain (e.g. jumia.com.ng)", "You're on the real site — always check this too"]
+                  ]
+                },
+                { "type": "warning", "text": "Scam sites can also use **https**. The padlock means *private*, not *trustworthy*. Always read the domain name." },
+                { "type": "did-you-know", "text": "Many phishing websites now use https, because certificates are free and easy to get. That's why checking the domain matters more than the padlock." }
+              ]
+            },
+            {
+              "title": "What Phishing Looks Like",
+              "blocks": [
+                { "type": "paragraph", "text": "**Phishing** is when criminals pretend to be a trusted company or person to trick you into giving passwords, OTPs, BVN or card details." },
+                {
+                  "type": "table",
+                  "headers": ["Red flag", "Example"],
+                  "rows": [
+                    ["Urgency or threats", "\"Your account will be blocked in 24 hours!\""],
+                    ["Too good to be true", "\"Congratulations! You won ₦500,000 — claim now\""],
+                    ["Asks for secret codes", "\"Send the OTP we just sent you\""],
+                    ["Wrong sender", "bank-support@gmail.com instead of the bank's domain"],
+                    ["Strange links", "bit.ly links or misspelled domains"],
+                    ["Poor grammar and generic greeting", "\"Dear Costumer\""]
+                  ]
+                },
+                { "type": "warning", "text": "No real bank, telco or employer will ever ask for your **PIN, OTP or password**. Anyone who asks is a scammer." }
+              ]
+            },
+            {
+              "title": "Check Links Before You Click",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**On a computer:** hover your mouse over a link — the real address appears at the bottom-left of the browser or email app.",
+                    "**On a phone:** press and hold the link to preview the address without opening it.",
+                    "Read the domain carefully — letter by letter.",
+                    "When in doubt, don't click. Open the official app or type the website yourself."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": ["Looks like", "Actually is"],
+                  "rows": [
+                    ["paypal.com", "paypa1.com (number 1, not letter l)"],
+                    ["accessbankplc.com", "accessbank-plc-verify.net"],
+                    ["mtn.ng", "mtn-free-data.top"]
+                  ]
+                },
+                { "type": "tip", "text": "Shortened links (bit.ly, tinyurl) hide the real address. Be extra careful with them in unexpected messages." }
+              ]
+            },
+            {
+              "title": "Phishing on WhatsApp & SMS",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Fake job offers:** \"Earn ₦50,000 daily liking videos — pay registration fee first.\"",
+                    "**Account takeover:** \"I sent you a code by mistake, please forward it.\" (It's your WhatsApp verification code!)",
+                    "**Impersonation:** a \"friend\" with a new number urgently needs money.",
+                    "**Fake delivery:** \"Your package is held, pay ₦1,500 customs fee via this link.\""
+                  ]
+                },
+                { "type": "example", "title": "The forwarded code", "text": "Ifeoma received a message from a friend's account asking her to forward a six-digit code. She did — and lost her own WhatsApp account, which the scammer then used to ask her contacts for money. The friend's account had been hijacked the same way." },
+                { "type": "tip", "text": "Turn on **two-step verification** in WhatsApp (Settings → Account → Two-step verification). It adds a PIN that stops this attack." }
+              ]
+            },
+            {
+              "title": "If You Clicked a Bad Link",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Don't panic and don't enter anything else.",
+                    "Close the page. If you typed a password, **change it immediately** from the real website or app.",
+                    "If you shared bank details, **call your bank** using the number on your card or official app.",
+                    "Turn on 2-step verification for that account.",
+                    "Run a security scan on your device.",
+                    "Warn friends if your account was used to message them."
+                  ]
+                },
+                { "type": "did-you-know", "text": "Speed matters: banks can often block a transaction or card if you report fraud quickly." },
+                { "type": "quote", "text": "If it sounds too good to be true, it probably is.", "author": "Common wisdom" }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Spot the scam",
+                  "steps": [
+                    "Read: \"Dear Customer, your BVN is suspended. Click https://bvn-restore-ng.com within 2 hours to avoid account closure.\"",
+                    "List every red flag you can find.",
+                    "Write the correct action to take."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Phishing defence setup",
+                  "steps": [
+                    "Hover over five links in your email inbox and read the real addresses.",
+                    "Turn on WhatsApp two-step verification.",
+                    "Save your bank's official customer-care number in your contacts.",
+                    "Bookmark the real websites of your bank and email provider."
+                  ],
+                  "deliverable": "WhatsApp two-step verification switched on and trusted bookmarks saved."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Understanding Spam and Phishing",
+            "youtube": "NI37JI7KnSc",
+            "intro": "GCF LearnFree explains how spam and phishing work and how to avoid them.",
+            "caption": "Understanding Spam and Phishing — GCF LearnFree",
+            "watch_for": ["The difference between spam and phishing", "Common phishing tricks", "How to check before you click"],
+            "task": ["Find one example of spam in your inbox or SMS and identify its red flags."]
+          },
+          "back": {
+            "covered": [
+              "What the padlock and https really mean",
+              "Red flags of phishing messages",
+              "Checking links before clicking",
+              "WhatsApp and SMS scams common in Nigeria",
+              "What to do immediately if you clicked a bad link"
+            ],
+            "tips": ["Never share PIN, OTP or passwords", "Hover or long-press to preview links", "Turn on WhatsApp two-step verification"],
+            "next": "Lesson 2 — Passwords, Password Managers & 2-Step Verification."
+          },
+          "quiz": [
+            { "q": "What does the padlock / https really tell you?", "options": ["The website is honest", "The connection is encrypted", "The website is government-approved", "The site has no ads"], "answer": 1, "why": "HTTPS means the connection is private. Scam sites can have it too." },
+            { "q": "Which message is most likely phishing?", "options": ["Your exam timetable from your school's official portal", "\"Your account will be blocked in 2 hours — send your OTP now\"", "A receipt for something you bought", "A friend's birthday photo"], "answer": 1, "why": "Urgency plus a request for an OTP are classic phishing signs." },
+            { "q": "Who should you share your bank OTP with?", "options": ["Your bank's customer care", "Anyone who calls from the bank", "No one", "Your best friend"], "answer": 2, "why": "Real organisations never ask for OTPs. Sharing it lets criminals approve transactions." },
+            { "q": "How can you see where a link really goes on a computer?", "options": ["Hover over it and read the address at the bottom", "Click it quickly", "Copy it into WhatsApp", "Zoom in"], "answer": 0, "why": "Hovering shows the real destination before you click." },
+            { "q": "Which domain looks fake?", "options": ["paypal.com", "paypa1.com", "google.com", "jumia.com.ng"], "answer": 1, "why": "It uses the number 1 instead of the letter l — a common trick." },
+            { "q": "Someone asks you to forward a six-digit code they \"sent by mistake\". What is it likely to be?", "options": ["A lottery number", "Your WhatsApp verification code — they want your account", "A discount", "Their phone number"], "answer": 1, "why": "Forwarding the code lets them register your WhatsApp on their phone." },
+            { "q": "You typed your password into a fake site. What should you do first?", "options": ["Ignore it", "Change the password immediately from the real site or app", "Delete your browser", "Wait a week"], "answer": 1, "why": "Changing the password quickly stops the scammer from using it." },
+            { "q": "Why be careful with shortened links like bit.ly?", "options": ["They are slower", "They hide the real address", "They cost money", "They only work on phones"], "answer": 1, "why": "Short links disguise where you'll actually land." },
+            { "type": "theory", "q": "Your aunt received an SMS saying her BVN is blocked and she must click a link to restore it. Explain to her, step by step, how to tell it's a scam and what to do.", "why": "A strong answer points out the red flags (urgency, unknown sender/link, request for BVN details, odd domain), explains that banks don't unblock BVNs via SMS links, advises not clicking or replying, calling the bank on the official number or visiting a branch, deleting/reporting the message, and turning on extra security on her accounts." }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Passwords, Password Managers & 2-Step Verification",
+          "subtitle": "Lock your accounts so even a stolen password isn't enough.",
+          "minutes": 30,
+          "objectives": [
+            "Create strong, memorable passphrases",
+            "Use a password manager safely",
+            "Turn on 2-step verification for key accounts",
+            "Control site permissions such as camera, location and notifications"
+          ],
+          "pages": [
+            {
+              "title": "What Makes a Password Strong",
+              "blocks": [
+                { "type": "lead", "text": "Length beats complexity. A long passphrase is stronger and easier to remember than a short jumble of symbols." },
+                {
+                  "type": "table",
+                  "headers": ["Weak", "Why it's weak", "Strong alternative"],
+                  "rows": [
+                    ["123456", "Most common password in the world", "Jollof-Rice-At-7pm-Sunday!"],
+                    ["Chinedu1990", "Name + birth year are easy to guess", "Purple-Mango-Rides-Okada-42"],
+                    ["password@1", "Common pattern", "MyShop#Sells#Ankara#Bags"],
+                    ["Same password everywhere", "One leak opens every account", "A unique password for each account"]
+                  ]
+                },
+                { "type": "tip", "text": "Use **four or more random words** plus a number or symbol. Aim for at least **12–16 characters**." },
+                { "type": "warning", "text": "Never reuse your email password anywhere else. Your email resets every other account." }
+              ]
+            },
+            {
+              "title": "Password Managers",
+              "blocks": [
+                { "type": "paragraph", "text": "A **password manager** stores all your passwords in an encrypted vault. You remember one strong master password; it remembers the rest and fills them in for you." },
+                {
+                  "type": "table",
+                  "headers": ["Option", "Cost", "Notes"],
+                  "rows": [
+                    ["Google Password Manager", "Free", "Built into Chrome and Android"],
+                    ["Microsoft Edge / Authenticator", "Free", "Built into Edge and Windows"],
+                    ["Apple Passwords (iCloud Keychain)", "Free", "Built into iPhone and Mac"],
+                    ["Bitwarden", "Free plan", "Works on every browser and device"]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Protect the manager with a strong master passphrase and 2-step verification.",
+                    "Let it generate random passwords for new accounts.",
+                    "Run its password checkup to find reused or leaked passwords."
+                  ]
+                },
+                { "type": "did-you-know", "text": "Password managers only fill passwords on the real website — so they can also protect you from look-alike phishing sites." }
+              ]
+            },
+            {
+              "title": "2-Step Verification (2SV / 2FA)",
+              "blocks": [
+                { "type": "paragraph", "text": "**2-step verification** asks for a second proof after your password — so a stolen password alone can't open your account." },
+                {
+                  "type": "table",
+                  "headers": ["Second step", "Security", "Notes"],
+                  "rows": [
+                    ["SMS code", "Good", "Better than nothing; can be intercepted by SIM-swap fraud"],
+                    ["Authenticator app (Google/Microsoft Authenticator)", "Better", "Codes are made on your phone, works offline"],
+                    ["Passkey or security key", "Best", "Uses your fingerprint/face/PIN; resists phishing"]
+                  ]
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Google account:** myaccount.google.com → Security → 2-Step Verification.",
+                    "**WhatsApp:** Settings → Account → Two-step verification.",
+                    "**Facebook / Instagram:** Accounts Centre → Password and security → Two-factor authentication.",
+                    "Save the **backup codes** somewhere safe offline."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Passkeys: The Future of Sign-in",
+              "blocks": [
+                { "type": "paragraph", "text": "A **passkey** lets you sign in with your fingerprint, face or phone PIN instead of a password. Google, Microsoft, Apple, WhatsApp and many others support them." },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Nothing to remember or type.",
+                    "Can't be phished — the passkey only works on the real website.",
+                    "Set it up in your account's security settings (look for \"Passkeys\")."
+                  ]
+                },
+                { "type": "tip", "text": "If you lose your phone, you can still sign in with backup methods — always keep a recovery email and phone number up to date." }
+              ]
+            },
+            {
+              "title": "Site Permissions",
+              "blocks": [
+                { "type": "paragraph", "text": "Websites can ask to use your camera, microphone, location or send notifications. Only allow what you truly need." },
+                {
+                  "type": "table",
+                  "headers": ["Permission", "Allow for", "Block for"],
+                  "rows": [
+                    ["Camera / microphone", "Google Meet, Zoom, the LMS live class", "Random websites"],
+                    ["Location", "Maps, delivery apps", "News or shopping sites that don't need it"],
+                    ["Notifications", "Your email or LMS", "Sites that ask on the first visit"],
+                    ["Pop-ups", "Payment pages you trust", "Everything else"]
+                  ]
+                },
+                { "type": "tip", "text": "Review permissions: click the site-info icon left of the address, or go to Settings → Privacy and security → Site settings." },
+                { "type": "warning", "text": "\"Click Allow to prove you're not a robot\" is a trick to make you accept spam notifications. Click **Block**." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Passphrase workshop",
+                  "steps": [
+                    "Create three example passphrases of four random words each (don't use real ones you'll keep).",
+                    "Rate these as weak or strong: Lagos2024, Blue-Tiger-Eats-Suya-9!, ada123, Kano#Rain#Bus#Market.",
+                    "Explain your ratings."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Lock down your accounts",
+                  "steps": [
+                    "Turn on 2-step verification for your email account.",
+                    "Run a password checkup in your browser's password manager.",
+                    "Change any reused password on your most important account.",
+                    "Review site permissions and block notifications from sites you don't trust."
+                  ],
+                  "deliverable": "Email protected with 2-step verification and no reused password on key accounts."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Create Strong Passwords",
+            "youtube": "4Osmmur_3yU",
+            "intro": "Learn what makes a password secure and practical ways to protect every account.",
+            "caption": "Create Strong Passwords: How to Secure Your Accounts — Safety Detectives",
+            "watch_for": ["Why length matters", "Why reusing passwords is dangerous", "How password managers help"],
+            "task": ["Write one new tip from the video.", "Check that your email password is unique."]
+          },
+          "back": {
+            "covered": [
+              "Strong passphrases beat short complex passwords",
+              "Using a password manager safely",
+              "2-step verification options from SMS to passkeys",
+              "Passkeys and account recovery",
+              "Managing camera, location, notification and pop-up permissions"
+            ],
+            "tips": ["Never reuse your email password", "Prefer an authenticator app or passkey to SMS", "Block notification requests from unknown sites"],
+            "next": "Lesson 3 — Privacy, Tracking & Public Wi-Fi."
+          },
+          "quiz": [
+            { "q": "Which password is strongest?", "options": ["Adebayo1995", "123456789", "Blue-Tiger-Eats-Suya-9!", "password@1"], "answer": 2, "why": "It's long and made of random words, so it is very hard to guess." },
+            { "q": "Why is reusing one password everywhere dangerous?", "options": ["It's hard to type", "One leak lets criminals into all your accounts", "Websites don't allow it", "It uses more data"], "answer": 1, "why": "Criminals try leaked passwords on many other websites." },
+            { "q": "What does a password manager do?", "options": ["Shares your passwords publicly", "Stores passwords in an encrypted vault and fills them for you", "Deletes old accounts", "Speeds up the internet"], "answer": 1, "why": "It remembers unique strong passwords so you don't have to." },
+            { "q": "What does 2-step verification add?", "options": ["A second proof after your password", "A second email address", "A faster login", "A new username"], "answer": 0, "why": "Even with your password, a criminal still needs the second step." },
+            { "q": "Which second step is most resistant to phishing?", "options": ["SMS code", "Passkey or security key", "Security question", "Email reminder"], "answer": 1, "why": "Passkeys only work on the genuine website, so fake sites can't use them." },
+            { "q": "Where do you turn on WhatsApp's extra PIN protection?", "options": ["Settings → Account → Two-step verification", "Settings → Chats → Wallpaper", "Status tab", "Calls tab"], "answer": 0, "why": "Two-step verification sets a PIN that protects your account from takeover." },
+            { "q": "A random site says \"Click Allow to prove you're not a robot\". What should you do?", "options": ["Click Allow", "Click Block", "Restart your computer", "Share the link"], "answer": 1, "why": "It's a trick to get permission to send spam notifications." },
+            { "q": "Which site should get camera and microphone permission?", "options": ["A random news site", "Your online class or video-call platform", "A shopping coupon site", "Every site that asks"], "answer": 1, "why": "Only sites that genuinely need them, like live classes, should have access." },
+            { "type": "theory", "q": "Create a step-by-step plan to secure your three most important online accounts this week. Name the accounts and the protections you'll add.", "why": "A strong answer names priority accounts (email, bank/fintech app, WhatsApp or social media), and for each adds a unique long passphrase stored in a password manager, 2-step verification (preferably authenticator app or passkey), updated recovery email/phone, saved backup codes, and a review of logged-in devices." }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Privacy, Tracking & Public Wi-Fi",
+          "subtitle": "Understand who's watching online — and take back control.",
+          "minutes": 30,
+          "objectives": [
+            "Explain cookies, tracking and targeted ads",
+            "Use private/incognito windows correctly",
+            "Adjust browser privacy settings",
+            "Stay safe on public Wi-Fi and when downloading files"
+          ],
+          "pages": [
+            {
+              "title": "Cookies & Tracking Explained",
+              "blocks": [
+                { "type": "lead", "text": "Websites remember you using small files called cookies. Some are helpful; others follow you around the web to show you ads." },
+                {
+                  "type": "table",
+                  "headers": ["Type", "Purpose", "Example"],
+                  "rows": [
+                    ["First-party cookies", "Remember you on that site", "Keeping you logged in; saving your cart"],
+                    ["Third-party cookies", "Track you across many sites", "Seeing shoe ads everywhere after viewing shoes once"],
+                    ["Fingerprinting", "Identifies your device by its settings", "Tracking even without cookies"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "When you click \"Accept all\" on a cookie banner, you often allow dozens of advertising companies to track you. Look for **Reject all** or **Manage choices**." }
+              ]
+            },
+            {
+              "title": "Private / Incognito Mode: What It Does (and Doesn't)",
+              "blocks": [
+                { "type": "paragraph", "text": "Open a private window with **Ctrl + Shift + N** (Chrome/Edge) or **Ctrl + Shift + P** (Firefox)." },
+                {
+                  "type": "table",
+                  "headers": ["Private mode DOES", "Private mode DOES NOT"],
+                  "rows": [
+                    ["Not save your history on that device", "Hide your activity from your school, employer or internet provider"],
+                    ["Delete cookies when you close the window", "Make you anonymous to websites you log in to"],
+                    ["Sign you out of everything when closed", "Protect you from viruses or phishing"]
+                  ]
+                },
+                { "type": "tip", "text": "Use private mode on shared or cyber café computers, when buying a gift on a family laptop, or to log in to a second account briefly." }
+              ]
+            },
+            {
+              "title": "Privacy Settings to Change Today",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Chrome: Settings → Privacy and security → **Third-party cookies** → block in private mode (or always).",
+                    "Edge: Settings → Privacy, search and services → **Tracking prevention → Balanced or Strict**.",
+                    "Turn on **Safe Browsing / Enhanced protection** to warn about dangerous sites.",
+                    "Google account: myaccount.google.com → Data & privacy → review **Web & App Activity** and ad settings.",
+                    "Run your browser's **Safety Check** to find leaked passwords and outdated extensions."
+                  ]
+                },
+                { "type": "tip", "text": "Strict tracking prevention can break some websites. If a site misbehaves, allow it as an exception rather than turning protection off everywhere." }
+              ]
+            },
+            {
+              "title": "Public Wi-Fi Safety",
+              "blocks": [
+                { "type": "paragraph", "text": "Free Wi-Fi at airports, hotels, malls and campuses is convenient — but you don't know who else is connected or who runs it." },
+                {
+                  "type": "table",
+                  "headers": ["Do", "Don't"],
+                  "rows": [
+                    ["Confirm the exact network name with staff", "Join look-alike networks like \"Free_Airport_WiFi2\""],
+                    ["Use sites with https and your official apps", "Do banking on networks you don't trust"],
+                    ["Use your phone's mobile hotspot for sensitive tasks", "Leave file sharing turned on"],
+                    ["Forget the network when you leave", "Auto-connect to open networks"]
+                  ]
+                },
+                { "type": "did-you-know", "text": "A trusted **VPN** encrypts all your traffic on public Wi-Fi. Avoid unknown \"free VPN\" apps — some sell your data. Use well-known providers or your organisation's VPN." }
+              ]
+            },
+            {
+              "title": "Safe Downloads & Your Digital Footprint",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Download apps only from official websites or app stores.",
+                    "Avoid \"cracked\" software and modded APKs — they often contain malware.",
+                    "Check the file type before opening: a \"PDF\" that ends in .exe is malware.",
+                    "Google yourself occasionally to see what's public about you.",
+                    "Think before posting: employers check social media."
+                  ]
+                },
+                { "type": "example", "title": "The free movie download", "text": "Seun downloaded a \"free movie\" from a pop-up site. It was an .exe that installed adware, slowed his laptop and changed his search engine. He learnt to use official streaming apps and to check file types." },
+                { "type": "quote", "text": "Privacy is not about having something to hide. It's about having something to protect." }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "True or false?",
+                  "steps": [
+                    "Incognito mode hides my browsing from my internet provider. (True/False?)",
+                    "A cookie banner's \"Reject all\" can reduce tracking. (True/False?)",
+                    "Public Wi-Fi is fine for mobile banking if the network name sounds official. (True/False?)",
+                    "Explain each answer."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Privacy tune-up",
+                  "steps": [
+                    "Run your browser's Safety Check.",
+                    "Turn on tracking prevention or block third-party cookies.",
+                    "Open a private window and notice what's different.",
+                    "Review your Google account's Data & privacy page.",
+                    "Search your own name and note what appears."
+                  ],
+                  "deliverable": "Safer privacy settings and a short note about your digital footprint."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Understanding Digital Tracking",
+            "youtube": "6EHSlhnE6Ck",
+            "intro": "GCF LearnFree explains how websites and advertisers track you, and how to limit it.",
+            "caption": "Understanding Digital Tracking — GCF LearnFree",
+            "watch_for": ["How cookies track you", "What private browsing does", "Settings that reduce tracking"],
+            "task": ["Change one privacy setting mentioned in the video."]
+          },
+          "back": {
+            "covered": [
+              "First-party cookies, third-party cookies and fingerprinting",
+              "What private/incognito mode does and doesn't do",
+              "Key browser and Google account privacy settings",
+              "Public Wi-Fi do's and don'ts, and trusted VPNs",
+              "Safe downloads and managing your digital footprint"
+            ],
+            "tips": ["Choose \"Reject all\" on cookie banners", "Use your hotspot for banking in public", "Run your browser's Safety Check monthly"],
+            "next": "You've completed Mastering the Internet & Web Browsers! Continue with Everyday Workspace Productivity Tools.",
+            "closing": "Congratulations — you can now browse faster, smarter and safer than most internet users."
+          },
+          "quiz": [
+            { "q": "What do third-party cookies mainly do?", "options": ["Keep you logged in", "Track you across many websites for ads", "Speed up your computer", "Store your files"], "answer": 1, "why": "Third-party cookies follow you between sites to build an advertising profile." },
+            { "q": "Which shortcut opens an incognito window in Chrome?", "options": ["Ctrl + Shift + N", "Ctrl + N", "Ctrl + Shift + T", "Ctrl + I"], "answer": 0, "why": "Ctrl + Shift + N opens a new incognito window." },
+            { "q": "What does incognito mode NOT do?", "options": ["Avoid saving history on the device", "Hide your activity from your employer or internet provider", "Delete cookies when closed", "Sign you out when closed"], "answer": 1, "why": "Your network provider and the sites you visit can still see your activity." },
+            { "q": "What's the safest choice on most cookie banners?", "options": ["Accept all", "Reject all or Manage choices", "Ignore the website", "Turn off your computer"], "answer": 1, "why": "Rejecting non-essential cookies reduces advertising tracking." },
+            { "q": "Which is safest for mobile banking in a mall?", "options": ["Free mall Wi-Fi", "A network called \"Free_WiFi_Fast\"", "Your own mobile data or hotspot", "Any open network"], "answer": 2, "why": "Your own mobile connection avoids unknown public networks." },
+            { "q": "What should you be careful about with free VPN apps?", "options": ["They are always perfect", "Some sell your data or contain malware", "They make the internet free", "They delete cookies"], "answer": 1, "why": "Unknown free VPNs may log and sell your activity." },
+            { "q": "A file called \"invoice.pdf.exe\" arrives. What is it?", "options": ["A safe PDF", "A program disguised as a PDF — likely malware", "A photo", "A spreadsheet"], "answer": 1, "why": "The real extension is .exe, which runs a program." },
+            { "q": "Which tool checks for leaked passwords and outdated extensions in your browser?", "options": ["Safety Check", "Bookmarks manager", "Downloads", "Zoom"], "answer": 0, "why": "Browser Safety Check reviews passwords, updates and extensions." },
+            { "type": "theory", "q": "You're travelling and need to work from a hotel's free Wi-Fi. Explain how you would stay safe while checking email and paying a bill.", "why": "A strong answer confirms the network name with staff, uses https sites or official apps only, avoids sensitive payments on public Wi-Fi (switching to mobile data/hotspot or a trusted VPN instead), turns off file sharing and auto-connect, has 2-step verification on accounts, signs out afterwards and forgets the network." }
+          ]
+        }
+      ]
+    }
+  ]
+}
