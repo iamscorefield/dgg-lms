@@ -310,7 +310,7 @@ function FrontCover({
     <Leather>
       <div className="text-center">
         <Crest />
-        <p className="mt-4 text-[11px] font-black uppercase tracking-[0.3em] text-[#f2b42c]">D-Global Growthfield Academy</p>
+        <p className="mt-4 text-[11px] font-black uppercase tracking-[0.3em] text-[#f2b42c]">DGG Academy</p>
         <p className="mt-1 line-clamp-2 text-xs font-medium text-purple-100/70">{courseTitle}</p>
 
         <div className="mx-auto my-6 h-px w-24 bg-gradient-to-r from-transparent via-[#f2b42c] to-transparent" />
@@ -403,7 +403,7 @@ function BackCover({ data, lessonTitle }: { data: BackData; lessonTitle: string 
           {data.closing || "Keep going — every page you finish is a step forward."}
         </p>
         <p className="mt-4 text-[11px] font-black uppercase tracking-[0.25em] text-[#f2b42c]">
-          Published by D-Global Growthfield Academy
+          Published by DGG Academy
         </p>
         <p className="mt-1 text-[11px] text-purple-200/60">…Inspired by Growth · Curriculum Team</p>
       </div>
@@ -435,7 +435,7 @@ function PaperPage({
       <div className="px-6 py-6 sm:px-12 sm:py-9">
         <header className="flex items-center justify-between gap-4 border-b border-[#512d7c]/10 pb-3 text-[10px] font-bold uppercase tracking-[0.18em] text-slate-400">
           <span className="truncate">{runningHead}</span>
-          <span className="shrink-0 text-[#512d7c]">D-Global Growthfield Academy</span>
+          <span className="shrink-0 text-[#512d7c]">DGG Academy</span>
         </header>
 
         <div className="pt-6">

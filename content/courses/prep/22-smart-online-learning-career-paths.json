@@ -1,0 +1,4924 @@
+{
+  "course_id": 22,
+  "course_title": "Smart Online Learning & Navigating Digital Career Paths",
+  "what_you_learn": [
+    "Study smartly despite data costs, power cuts and a busy schedule",
+    "Plan weekly study blocks, take notes that stick and use feedback well",
+    "Understand support, operations, creative, data and web/no-code roles",
+    "Choose a realistic first lane based on your strengths, resources and goals",
+    "Turn lessons into deliberate practice with a clear learning roadmap",
+    "Plan your next step into DGG Business or Main training"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Studying Smart on Nigerian Data & Power",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Data-Saving Habits for Online Learners",
+          "subtitle": "Learn more while spending less on data.",
+          "minutes": 25,
+          "objectives": [
+            "Check and understand your data usage",
+            "Apply phone and browser settings that save data",
+            "Download learning materials for offline use",
+            "Plan a monthly data budget for learning"
+          ],
+          "pages": [
+            {
+              "title": "Where Does Your Data Go?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Many learners run out of data before the month ends — not because of lessons, but because of background apps and video autoplay."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Activity",
+                    "Approximate data use"
+                  ],
+                  "rows": [
+                    [
+                      "Reading web pages / DGG book pages",
+                      "Low: a few MB per page"
+                    ],
+                    [
+                      "WhatsApp messages",
+                      "Very low (voice notes and media are higher)"
+                    ],
+                    [
+                      "YouTube at 360p",
+                      "About 250–300 MB per hour"
+                    ],
+                    [
+                      "YouTube at 1080p",
+                      "About 1.5–3 GB per hour"
+                    ],
+                    [
+                      "Video calls (Zoom/Meet)",
+                      "About 0.5–1.5 GB per hour"
+                    ],
+                    [
+                      "App and system updates",
+                      "Can be hundreds of MB to several GB"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Video quality is the biggest data factor. Watching a lesson at 360p instead of 1080p can use about one-fifth of the data."
+                }
+              ]
+            },
+            {
+              "title": "Check Your Usage",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Device",
+                    "Where to check"
+                  ],
+                  "rows": [
+                    [
+                      "Android",
+                      "Settings → Network & internet → Data usage (or Connections → Data usage)"
+                    ],
+                    [
+                      "iPhone",
+                      "Settings → Mobile Data — scroll to see each app"
+                    ],
+                    [
+                      "Windows laptop",
+                      "Settings → Network & internet → Data usage"
+                    ],
+                    [
+                      "Network provider",
+                      "Dial your network's USSD balance code or use their app"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Check once a week. You'll quickly spot the apps that waste your data."
+                }
+              ]
+            },
+            {
+              "title": "Settings That Save Data",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Turn on **Data Saver** (Android) or **Low Data Mode** (iPhone).",
+                    "Set YouTube to a lower quality: Settings → Video quality preferences → Data saver.",
+                    "Turn off autoplay on YouTube, Facebook and Instagram.",
+                    "WhatsApp: Settings → Storage and data → turn off auto-download on mobile data.",
+                    "Allow app updates only on Wi-Fi (Play Store/App Store settings).",
+                    "On Windows, set your hotspot connection as **Metered** to pause big updates."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Laptops connected to a phone hotspot can download huge Windows updates in the background. Set the connection to metered first."
+                }
+              ]
+            },
+            {
+              "title": "Download Once, Learn Many Times",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Download PDFs and notes when you have Wi-Fi or cheap night data.",
+                    "Use YouTube's **Download** feature (where available) for lesson videos.",
+                    "Make Google Docs available offline (Drive settings → Offline).",
+                    "Save important web pages as PDF: Ctrl + P → Save as PDF."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Musa's night-plan routine",
+                  "text": "Musa buys a night data plan and downloads the week's videos and PDFs between midnight and 5 a.m. During the day, he studies offline and uses his daytime data only for submitting work and messages."
+                }
+              ]
+            },
+            {
+              "title": "Your Monthly Data Budget",
+              "blocks": [
+                {
+                  "type": "table",
+                  "title": "Example: ₦5,000 monthly learning budget",
+                  "headers": [
+                    "Item",
+                    "Plan"
+                  ],
+                  "rows": [
+                    [
+                      "Main data bundle",
+                      "Monthly plan for lessons and messages"
+                    ],
+                    [
+                      "Night or weekend bundle",
+                      "For downloading videos and updates"
+                    ],
+                    [
+                      "Emergency top-up",
+                      "Small reserve for important calls"
+                    ],
+                    [
+                      "Free Wi-Fi",
+                      "Libraries, hubs, campuses, some offices — use for heavy downloads"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Compare bundle prices across networks — plans change often. Some learners use two SIMs to get the best deals."
+                },
+                {
+                  "type": "warning",
+                  "text": "Avoid unknown public Wi-Fi for banking or passwords. Use it for downloads and lessons only."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Data detective",
+                  "steps": [
+                    "Open your phone's data usage screen.",
+                    "Write your top five data-using apps this month.",
+                    "Choose two settings to change today."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My data-smart setup",
+                  "steps": [
+                    "Turn on Data Saver/Low Data Mode and lower video quality on YouTube.",
+                    "Turn off WhatsApp media auto-download on mobile data.",
+                    "Download one DGG-related video or document for offline study.",
+                    "Write a monthly data budget for your learning."
+                  ],
+                  "deliverable": "Screenshots of your updated settings and a written monthly data budget."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Lower Mobile Data Usage on Android",
+            "youtube": "wZwiYsLNktA",
+            "intro": "A quick walkthrough of Android settings that reduce mobile data usage.",
+            "caption": "How To Lower Mobile Data Usage On ANY Android! — LoFi Alpaca",
+            "watch_for": [
+              "Data saver settings",
+              "App background data",
+              "Usage warnings"
+            ],
+            "task": [
+              "Apply each setting shown in the video on your phone."
+            ]
+          },
+          "back": {
+            "covered": [
+              "How much data different activities use",
+              "Checking data usage on phones and laptops",
+              "Settings that save data",
+              "Downloading for offline learning",
+              "Planning a monthly data budget"
+            ],
+            "tips": [
+              "Lower video quality",
+              "Set hotspots as metered",
+              "Download at night"
+            ],
+            "next": "Lesson 2 — Power-Ready & Offline Study."
+          },
+          "quiz": [
+            {
+              "q": "What usually uses the most data?",
+              "options": [
+                "High-quality video",
+                "Text messages",
+                "Reading a PDF",
+                "Typing notes"
+              ],
+              "answer": 0,
+              "why": "HD video consumes the most data."
+            },
+            {
+              "q": "Roughly how much data does an hour of YouTube at 360p use?",
+              "options": [
+                "About 250–300 MB",
+                "About 10 GB",
+                "1 KB",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Low quality uses far less data."
+            },
+            {
+              "q": "What does setting a Windows connection as metered do?",
+              "options": [
+                "Limits background downloads like big updates",
+                "Makes internet faster",
+                "Deletes files",
+                "Turns off Wi-Fi"
+              ],
+              "answer": 0,
+              "why": "Metered connections pause heavy background data."
+            },
+            {
+              "q": "Which WhatsApp setting saves data?",
+              "options": [
+                "Turn off media auto-download on mobile data",
+                "Turn on HD media upload",
+                "Download all statuses",
+                "Auto-play videos"
+              ],
+              "answer": 0,
+              "why": "Media auto-downloads use lots of data."
+            },
+            {
+              "q": "When is it smart to download lesson videos?",
+              "options": [
+                "With Wi-Fi or cheap night data",
+                "During expensive daytime data",
+                "Never",
+                "During video calls"
+              ],
+              "answer": 0,
+              "why": "Cheaper data stretches your budget."
+            },
+            {
+              "q": "How can you save a web page for offline reading?",
+              "options": [
+                "Ctrl + P → Save as PDF",
+                "Ctrl + Z",
+                "Close the tab",
+                "Turn off the laptop"
+              ],
+              "answer": 0,
+              "why": "PDFs can be read without internet."
+            },
+            {
+              "q": "What should you avoid on unknown public Wi-Fi?",
+              "options": [
+                "Banking and entering passwords",
+                "Reading lessons",
+                "Downloading PDFs",
+                "Watching tutorials"
+              ],
+              "answer": 0,
+              "why": "Public networks can be insecure."
+            },
+            {
+              "q": "Where do you check data usage on Android?",
+              "options": [
+                "Settings → Network & internet → Data usage",
+                "Camera app",
+                "Calculator",
+                "Gallery"
+              ],
+              "answer": 0,
+              "why": "Data usage is in network settings."
+            },
+            {
+              "type": "theory",
+              "q": "Create a data plan for one month of DGG learning. Explain which settings you'll change, when you'll download materials and how you'll budget your money.",
+              "why": "A strong answer lists specific data-saving settings (data saver, lower video quality, auto-download off, metered connection), a download strategy (night/weekend bundles, Wi-Fi, offline files), and a realistic budget split across main, night and emergency data, plus safe use of public Wi-Fi."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Power-Ready & Offline Study",
+          "subtitle": "Keep learning when the light goes off.",
+          "minutes": 25,
+          "objectives": [
+            "Extend phone and laptop battery life",
+            "Choose affordable backup power options",
+            "Prepare offline study materials and tasks",
+            "Protect devices from power surges"
+          ],
+          "pages": [
+            {
+              "title": "Power Is Part of Your Study Plan",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Unstable power is a reality for many Nigerian learners. Successful learners don't wait for light — they plan around it."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Smart response"
+                  ],
+                  "rows": [
+                    [
+                      "Power is on",
+                      "Charge everything; do online and heavy tasks"
+                    ],
+                    [
+                      "Power is off, battery full",
+                      "Offline study: notes, reading, practising downloaded tasks"
+                    ],
+                    [
+                      "Battery low",
+                      "Switch to paper: plan, review notes, write drafts"
+                    ],
+                    [
+                      "Long outage expected",
+                      "Use a hub, library or business centre for key tasks"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Make Your Battery Last Longer",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Lower screen brightness — it's one of the biggest battery drains.",
+                    "Turn on **Battery Saver** (Windows and phone).",
+                    "Close apps and browser tabs you aren't using.",
+                    "Turn off Bluetooth and location when not needed.",
+                    "Use dark mode on phones with OLED screens.",
+                    "Unplug unused USB devices from your laptop."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "On Windows, choose **Best power efficiency** under Settings → System → Power & battery."
+                }
+              ]
+            },
+            {
+              "title": "Backup Power Options",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Option",
+                    "Good for",
+                    "Notes"
+                  ],
+                  "rows": [
+                    [
+                      "Power bank (10,000–20,000 mAh)",
+                      "Phones, some laptops via USB-C",
+                      "Affordable; check it supports your laptop"
+                    ],
+                    [
+                      "Rechargeable fan/lamp",
+                      "Comfort while studying",
+                      "Keeps you focused at night"
+                    ],
+                    [
+                      "Small inverter + battery",
+                      "Laptop, router, light",
+                      "Bigger cost, long-term value"
+                    ],
+                    [
+                      "Solar charger/kit",
+                      "Areas with very poor supply",
+                      "Higher upfront cost, cheap to run"
+                    ],
+                    [
+                      "Hubs and co-working spaces",
+                      "Heavy tasks and calls",
+                      "Pay per day or month"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Buy power banks from trusted sellers. Fake products may have lower capacity than labelled and can be unsafe."
+                }
+              ]
+            },
+            {
+              "title": "Offline Study Toolkit",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Downloaded videos and PDFs (see Lesson 1).",
+                    "Google Docs/Sheets offline mode for writing and practice.",
+                    "A paper notebook for planning, summaries and practice questions.",
+                    "A printed or saved list of \"offline tasks\" for outages.",
+                    "Typing practice apps that work offline."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Amina's outage list",
+                  "text": "Amina keeps a note titled \"No light? Do this\": review notes, write a case study draft, practise Excel formulas offline, plan next week. She never wastes outage time wondering what to do."
+                }
+              ]
+            },
+            {
+              "title": "Protect Your Devices",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Use a surge protector or stabiliser for laptops and chargers.",
+                    "Unplug devices when power returns unstable or during storms.",
+                    "Don't use cheap, damaged or wrong chargers.",
+                    "Avoid leaving phones charging on beds or pillows (heat).",
+                    "Back up your work to the cloud regularly."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Sudden power surges when electricity returns are a common cause of damaged chargers and laptops in Nigeria."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Battery boost",
+                  "steps": [
+                    "Turn on battery saver and lower brightness on your device.",
+                    "Check which apps use the most battery (Settings → Battery).",
+                    "Share one surprising finding with the class."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My power plan",
+                  "steps": [
+                    "Write your \"No light? Do this\" offline task list.",
+                    "Set up Google Docs offline mode on your device.",
+                    "List your current backup power and one affordable upgrade.",
+                    "Identify one hub, library or centre near you for heavy tasks."
+                  ],
+                  "deliverable": "An offline task list, offline mode enabled and a written power plan."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Maximise Laptop Battery Life",
+            "youtube": "XQtx3fVd7DM",
+            "intro": "Simple settings and habits that help any laptop's battery last longer.",
+            "caption": "How to get MAX Battery Life out of ANY Laptop — Crimson Tech",
+            "watch_for": [
+              "Power settings",
+              "Brightness and background apps",
+              "Battery health habits"
+            ],
+            "task": [
+              "Apply three tips from the video on your laptop or phone."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Planning study around power availability",
+              "Extending battery life",
+              "Backup power options",
+              "Building an offline study toolkit",
+              "Protecting devices from surges"
+            ],
+            "tips": [
+              "Charge everything when power is on",
+              "Keep a \"No light? Do this\" list",
+              "Use a surge protector"
+            ],
+            "next": "Lesson 3 — Realistic Study Routines for Real Life."
+          },
+          "quiz": [
+            {
+              "q": "What should you do when power is on?",
+              "options": [
+                "Charge everything and do online/heavy tasks",
+                "Sleep",
+                "Nothing",
+                "Turn off devices"
+              ],
+              "answer": 0,
+              "why": "Use power time wisely."
+            },
+            {
+              "q": "Which is a major battery drain?",
+              "options": [
+                "High screen brightness",
+                "Dark mode",
+                "Battery saver",
+                "Closing apps"
+              ],
+              "answer": 0,
+              "why": "Brightness uses lots of power."
+            },
+            {
+              "q": "What is a power bank good for?",
+              "options": [
+                "Charging phones and some USB-C laptops",
+                "Powering a whole house",
+                "Cooking",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Portable power for small devices."
+            },
+            {
+              "q": "What protects laptops when power returns suddenly?",
+              "options": [
+                "A surge protector or stabiliser",
+                "A bigger screen",
+                "Dark mode",
+                "More apps"
+              ],
+              "answer": 0,
+              "why": "Surges can damage devices."
+            },
+            {
+              "q": "What's a good offline study task?",
+              "options": [
+                "Reviewing notes or drafting a case study",
+                "Video calling",
+                "Downloading updates",
+                "Streaming HD video"
+              ],
+              "answer": 0,
+              "why": "These don't need internet."
+            },
+            {
+              "q": "Why buy power banks from trusted sellers?",
+              "options": [
+                "Fakes may have lower capacity and be unsafe",
+                "They're always cheaper",
+                "It doesn't matter",
+                "Trusted ones don't work"
+              ],
+              "answer": 0,
+              "why": "Quality matters for safety."
+            },
+            {
+              "q": "Where can you go for heavy tasks during long outages?",
+              "options": [
+                "Hubs, libraries or co-working spaces",
+                "Nowhere",
+                "Only home",
+                "The market"
+              ],
+              "answer": 0,
+              "why": "They often have power and internet."
+            },
+            {
+              "q": "Which Windows setting improves battery life?",
+              "options": [
+                "Best power efficiency / Battery Saver",
+                "Best performance always",
+                "Maximum brightness",
+                "Keep all apps open"
+              ],
+              "answer": 0,
+              "why": "Efficiency modes reduce power use."
+            },
+            {
+              "type": "theory",
+              "q": "Describe your plan to keep studying during a two-day power outage. Include battery-saving steps, backup power, offline tasks and device protection.",
+              "why": "A strong answer covers pre-charging, battery-saving settings, realistic backup power (power bank, inverter, hub), a prepared offline task list with downloaded materials and offline docs, surge protection when power returns, and cloud backup."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Realistic Study Routines for Real Life",
+          "subtitle": "Design a study routine that fits your job, family and device.",
+          "minutes": 25,
+          "objectives": [
+            "Identify your real available study time",
+            "Study effectively on a phone or laptop",
+            "Use evidence-based study techniques",
+            "Create a realistic weekly study routine"
+          ],
+          "pages": [
+            {
+              "title": "Know Your Real Time",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Many study plans fail because they're built for an imaginary life. Start with your real week."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Learner type",
+                    "Typical free time",
+                    "Best study slots"
+                  ],
+                  "rows": [
+                    [
+                      "Full-time worker",
+                      "Evenings, weekends",
+                      "Early morning or 8–10 p.m.; Saturday"
+                    ],
+                    [
+                      "Student",
+                      "Between lectures, evenings",
+                      "Short daily blocks + weekend sessions"
+                    ],
+                    [
+                      "Parent/caregiver",
+                      "When children sleep",
+                      "Early morning or naptime"
+                    ],
+                    [
+                      "Business owner",
+                      "Quiet business hours",
+                      "Mid-morning lull or late evening"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Track how you spend your time for three days. Most people discover hidden hours lost to scrolling or waiting."
+                }
+              ]
+            },
+            {
+              "title": "Phone vs Laptop Learning",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Task",
+                    "Phone",
+                    "Laptop"
+                  ],
+                  "rows": [
+                    [
+                      "Reading lesson books",
+                      "✔ Good",
+                      "✔ Good"
+                    ],
+                    [
+                      "Watching videos",
+                      "✔ Good",
+                      "✔ Good"
+                    ],
+                    [
+                      "Quizzes",
+                      "✔ Good",
+                      "✔ Good"
+                    ],
+                    [
+                      "Spreadsheets and documents",
+                      "Possible but slow",
+                      "✔ Best"
+                    ],
+                    [
+                      "Design and portfolio work",
+                      "Limited (Canva works)",
+                      "✔ Best"
+                    ],
+                    [
+                      "Typing practice",
+                      "✘",
+                      "✔ Essential"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use your phone for reading, videos and quizzes in short gaps (on the bus, during breaks). Save practical work for laptop sessions."
+                }
+              ]
+            },
+            {
+              "title": "Study Techniques That Work",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Technique",
+                    "How to do it"
+                  ],
+                  "rows": [
+                    [
+                      "Active recall",
+                      "Close the book and try to explain or write what you learned"
+                    ],
+                    [
+                      "Spaced repetition",
+                      "Review topics after 1 day, 3 days, 1 week"
+                    ],
+                    [
+                      "Practice first",
+                      "Do the practical immediately after reading"
+                    ],
+                    [
+                      "Teach someone",
+                      "Explain the lesson to a friend or family member"
+                    ],
+                    [
+                      "Mix topics",
+                      "Alternate between related skills to deepen understanding"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Re-reading notes feels productive but is one of the weakest study methods. Testing yourself is much more effective."
+                }
+              ]
+            },
+            {
+              "title": "Using the DGG Platform Well",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Read the lesson book page by page — don't skip the tables and tips.",
+                    "Watch the lesson video and note the \"watch for\" points.",
+                    "Complete the class work and practical before the quiz.",
+                    "Take the quiz; read every \"Why\" in your results review.",
+                    "Ask your tutor about anything you got wrong."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Segun's bus routine",
+                  "text": "Segun spends 50 minutes on a BRT bus daily. He reads lesson pages and watches downloaded videos on his phone during the ride, then does the practical work on his laptop in the evening. He finishes a lesson every two days."
+                }
+              ]
+            },
+            {
+              "title": "Your Study Space",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "A consistent spot — even a corner of a room.",
+                    "Good light (or a rechargeable lamp).",
+                    "Chair and table at a comfortable height.",
+                    "Earphones for videos and to block noise.",
+                    "Water, notebook and pen within reach."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Small daily improvements over time lead to stunning results.",
+                  "author": "Robin Sharma"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Time audit",
+                  "steps": [
+                    "Write how you spent yesterday hour by hour.",
+                    "Circle hidden time you could use for learning.",
+                    "Share one discovery with a partner."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My real-life routine",
+                  "steps": [
+                    "Choose your best study slots based on your real week.",
+                    "Decide which tasks you'll do on phone and which on laptop.",
+                    "Pick two study techniques to use (e.g. active recall + spaced repetition).",
+                    "Write your weekly routine and follow it for one week."
+                  ],
+                  "deliverable": "A written weekly routine and a one-week log showing how it went."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: 3 Tips on How to Study Effectively",
+            "youtube": "TjPFZaMe2yw",
+            "intro": "TED-Ed explains research-backed tips for studying more effectively.",
+            "caption": "3 tips on how to study effectively — TED-Ed",
+            "watch_for": [
+              "Testing yourself",
+              "Spacing practice",
+              "Avoiding cramming"
+            ],
+            "task": [
+              "Use one technique from the video in your next study session."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Finding your real available study time",
+              "Phone vs laptop learning",
+              "Evidence-based study techniques",
+              "Using the DGG platform effectively",
+              "Setting up your study space"
+            ],
+            "tips": [
+              "Phone for reading, laptop for practice",
+              "Test yourself, don't just re-read",
+              "Read every \"Why\" in quiz results"
+            ],
+            "next": "Module 2 — Study Schedules, Notes & Feedback.",
+            "closing": "Module 1 complete! You can now learn smartly despite data, power and time challenges."
+          },
+          "quiz": [
+            {
+              "q": "What is active recall?",
+              "options": [
+                "Testing yourself by explaining what you learned without looking",
+                "Re-reading notes many times",
+                "Highlighting everything",
+                "Sleeping on your book"
+              ],
+              "answer": 0,
+              "why": "Retrieval strengthens memory."
+            },
+            {
+              "q": "Which is weak as a study method?",
+              "options": [
+                "Only re-reading notes",
+                "Active recall",
+                "Spaced repetition",
+                "Teaching someone"
+              ],
+              "answer": 0,
+              "why": "Re-reading gives false confidence."
+            },
+            {
+              "q": "Which task is best done on a laptop?",
+              "options": [
+                "Typing practice and spreadsheets",
+                "Reading short lessons",
+                "Watching videos",
+                "Taking quizzes"
+              ],
+              "answer": 0,
+              "why": "They need a keyboard and bigger screen."
+            },
+            {
+              "q": "What is spaced repetition?",
+              "options": [
+                "Reviewing topics at increasing intervals",
+                "Studying everything in one night",
+                "Never reviewing",
+                "Studying in space"
+              ],
+              "answer": 0,
+              "why": "Spacing helps long-term memory."
+            },
+            {
+              "q": "What should you do after a DGG quiz?",
+              "options": [
+                "Read every \"Why\" in the results review",
+                "Close it immediately",
+                "Delete your account",
+                "Ignore mistakes"
+              ],
+              "answer": 0,
+              "why": "Reviews explain correct answers."
+            },
+            {
+              "q": "Why track your time for a few days?",
+              "options": [
+                "To discover hidden time for learning",
+                "To feel bad",
+                "It's useless",
+                "To impress others"
+              ],
+              "answer": 0,
+              "why": "Awareness reveals opportunities."
+            },
+            {
+              "q": "What makes a good study space?",
+              "options": [
+                "Consistent, well-lit and comfortable",
+                "Noisy and changing daily",
+                "In bed with TV on",
+                "Dark corner"
+              ],
+              "answer": 0,
+              "why": "A good space supports focus."
+            },
+            {
+              "q": "When should you do the practical work?",
+              "options": [
+                "Right after reading the lesson",
+                "Never",
+                "Only after the course ends",
+                "Before reading anything"
+              ],
+              "answer": 0,
+              "why": "Immediate practice deepens learning."
+            },
+            {
+              "type": "theory",
+              "q": "Describe your realistic weekly study routine. Include your study slots, what you'll do on your phone vs laptop, and two study techniques you'll use.",
+              "why": "A strong answer matches study slots to the student's real schedule, sensibly splits phone tasks (reading, videos, quizzes) from laptop tasks (practicals, typing), and correctly describes and applies two evidence-based techniques like active recall and spaced repetition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Study Schedules, Notes & Feedback",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Planning Weekly Study Blocks",
+          "subtitle": "Build a study timetable you'll actually follow.",
+          "minutes": 25,
+          "objectives": [
+            "Create a weekly study timetable with time blocks",
+            "Balance new lessons, practice and review",
+            "Use Google Calendar for reminders",
+            "Adjust your timetable when life changes"
+          ],
+          "pages": [
+            {
+              "title": "Why a Timetable?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Without a plan, study happens \"when I have time\" — which often means never. A timetable turns intentions into appointments."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Without a timetable",
+                    "With a timetable"
+                  ],
+                  "rows": [
+                    [
+                      "Study randomly",
+                      "Study at fixed times"
+                    ],
+                    [
+                      "Forget to review",
+                      "Review is scheduled"
+                    ],
+                    [
+                      "Cram before deadlines",
+                      "Steady progress every week"
+                    ],
+                    [
+                      "Feel guilty",
+                      "Feel in control"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The Three Types of Study Block",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Block",
+                    "Purpose",
+                    "Share of time"
+                  ],
+                  "rows": [
+                    [
+                      "Learn",
+                      "New lesson pages and videos",
+                      "40%"
+                    ],
+                    [
+                      "Practise",
+                      "Class work, practicals, projects",
+                      "40%"
+                    ],
+                    [
+                      "Review",
+                      "Quizzes, notes, spaced repetition",
+                      "20%"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Many learners spend all their time on \"learn\" and skip practice. Skills come from practising."
+                }
+              ]
+            },
+            {
+              "title": "Build Your Timetable",
+              "blocks": [
+                {
+                  "type": "table",
+                  "title": "Example: 6 hours per week",
+                  "headers": [
+                    "Day",
+                    "Time",
+                    "Block"
+                  ],
+                  "rows": [
+                    [
+                      "Monday",
+                      "8–9 p.m.",
+                      "Learn: new lesson"
+                    ],
+                    [
+                      "Tuesday",
+                      "8–9 p.m.",
+                      "Practise: lesson practical"
+                    ],
+                    [
+                      "Thursday",
+                      "8–9 p.m.",
+                      "Learn: next lesson"
+                    ],
+                    [
+                      "Friday",
+                      "8–8:30 p.m.",
+                      "Review: quiz + notes"
+                    ],
+                    [
+                      "Saturday",
+                      "10 a.m.–12 p.m.",
+                      "Practise: portfolio project"
+                    ],
+                    [
+                      "Sunday",
+                      "6–6:30 p.m.",
+                      "Review week + plan next"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Shorter, regular sessions usually beat one long weekly session for remembering what you learn."
+                }
+              ]
+            },
+            {
+              "title": "Set It Up in Google Calendar",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Open calendar.google.com or the Calendar app.",
+                    "Click a time slot → add a title like \"DGG: Learn\".",
+                    "Choose **Does not repeat → Weekly on [day]**.",
+                    "Add a notification 10 minutes before.",
+                    "Give study events their own colour."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Share your calendar with an accountability partner so they can see your commitments."
+                }
+              ]
+            },
+            {
+              "title": "When Life Changes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Change",
+                    "Adjustment"
+                  ],
+                  "rows": [
+                    [
+                      "Exams or busy work week",
+                      "Switch to your minimum routine"
+                    ],
+                    [
+                      "Missed a session",
+                      "Move it to the next free slot — don't double up"
+                    ],
+                    [
+                      "New job hours",
+                      "Rebuild timetable around new free time"
+                    ],
+                    [
+                      "Festive season / travel",
+                      "Phone-based learning only"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Ngozi's Christmas plan",
+                  "text": "Ngozi travels to her village each December with poor network. She downloads two lessons before leaving and reads them on her phone, then catches up on practicals in January."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Block balance",
+                  "steps": [
+                    "List how you spent your last week's study time.",
+                    "Label each as Learn, Practise or Review.",
+                    "Calculate the percentages and compare with 40/40/20."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My timetable",
+                  "steps": [
+                    "Create a weekly timetable with Learn, Practise and Review blocks.",
+                    "Add all blocks to Google Calendar as repeating events with reminders.",
+                    "Colour-code study events.",
+                    "Follow it for one week and note any changes needed."
+                  ],
+                  "deliverable": "A screenshot of your calendar with repeating study blocks and a one-week reflection."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Make an Effective Study Timetable",
+            "youtube": "687p04jRDd4",
+            "intro": "A practical guide to building a study timetable that actually works.",
+            "caption": "How To Make An EFFECTIVE STUDY TIMETABLE — Thriver: The Mental Fitness Gym",
+            "watch_for": [
+              "Planning around your energy",
+              "Balancing subjects",
+              "Building in breaks"
+            ],
+            "task": [
+              "Improve your timetable with one tip from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why timetables beat random study",
+              "Learn, Practise and Review blocks",
+              "Building a realistic weekly timetable",
+              "Setting up repeating events in Google Calendar",
+              "Adjusting when life changes"
+            ],
+            "tips": [
+              "40% learn, 40% practise, 20% review",
+              "Short, regular sessions",
+              "Move missed sessions — don't double up"
+            ],
+            "next": "Lesson 2 — Taking Notes That Help You Remember."
+          },
+          "quiz": [
+            {
+              "q": "What are the three types of study block?",
+              "options": [
+                "Learn, Practise, Review",
+                "Eat, Sleep, Repeat",
+                "Read, Watch, Scroll",
+                "Start, Stop, Quit"
+              ],
+              "answer": 0,
+              "why": "Balanced blocks build real skills."
+            },
+            {
+              "q": "Which block do many learners skip?",
+              "options": [
+                "Practise",
+                "Learn",
+                "Watching videos",
+                "Opening the app"
+              ],
+              "answer": 0,
+              "why": "Practice is often neglected."
+            },
+            {
+              "q": "Which is generally better?",
+              "options": [
+                "Short, regular sessions",
+                "One huge session a month",
+                "Cramming",
+                "No sessions"
+              ],
+              "answer": 0,
+              "why": "Regular practice aids memory."
+            },
+            {
+              "q": "How do you make a Google Calendar event repeat weekly?",
+              "options": [
+                "Change \"Does not repeat\" to \"Weekly\"",
+                "Copy it manually every week",
+                "It's impossible",
+                "Use Excel"
+              ],
+              "answer": 0,
+              "why": "Repeating events save time."
+            },
+            {
+              "q": "You missed a session. What should you do?",
+              "options": [
+                "Move it to the next free slot",
+                "Double up and burn out",
+                "Quit the course",
+                "Ignore it forever"
+              ],
+              "answer": 0,
+              "why": "Rescheduling keeps balance."
+            },
+            {
+              "q": "What share of time is suggested for review?",
+              "options": [
+                "About 20%",
+                "0%",
+                "90%",
+                "100%"
+              ],
+              "answer": 0,
+              "why": "Review strengthens memory."
+            },
+            {
+              "q": "During travel with poor network, you should…",
+              "options": [
+                "Download lessons beforehand and read offline",
+                "Stop learning for months",
+                "Use expensive roaming",
+                "Do nothing"
+              ],
+              "answer": 0,
+              "why": "Preparation keeps learning going."
+            },
+            {
+              "q": "Why add reminders to study events?",
+              "options": [
+                "To prompt you to start on time",
+                "To annoy you",
+                "They waste data",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Reminders support consistency."
+            },
+            {
+              "type": "theory",
+              "q": "Create your weekly study timetable with Learn, Practise and Review blocks, and explain how you'll keep it going during a busy week.",
+              "why": "A strong answer shows realistic time slots with roughly balanced learn/practise/review blocks, uses calendar reminders, and describes a fallback (minimum routine, rescheduling, phone learning) for busy periods."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Taking Notes That Help You Remember",
+          "subtitle": "Use proven note-taking methods on paper and in the cloud.",
+          "minutes": 25,
+          "objectives": [
+            "Use the Cornell note-taking method",
+            "Organise digital notes in Google Docs, Keep or Notion",
+            "Turn notes into self-test questions",
+            "Build a personal knowledge library"
+          ],
+          "pages": [
+            {
+              "title": "Why Take Notes?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Writing in your own words forces your brain to process information — and gives you something to review later."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Bad notes",
+                    "Good notes"
+                  ],
+                  "rows": [
+                    [
+                      "Copying everything word for word",
+                      "Key ideas in your own words"
+                    ],
+                    [
+                      "No structure",
+                      "Headings, bullets and examples"
+                    ],
+                    [
+                      "Never reviewed",
+                      "Reviewed and turned into questions"
+                    ],
+                    [
+                      "Scattered in many places",
+                      "One organised system"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The Cornell Method",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Section",
+                    "What goes there"
+                  ],
+                  "rows": [
+                    [
+                      "Right column (notes)",
+                      "Main ideas, facts, examples during the lesson"
+                    ],
+                    [
+                      "Left column (cues)",
+                      "Questions and keywords added after the lesson"
+                    ],
+                    [
+                      "Bottom (summary)",
+                      "2–3 sentence summary in your own words"
+                    ]
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "CUES                  | NOTES\nWhat is SUM?          | =SUM(range) adds numbers e.g. =SUM(D2:D10)\nWhen use $?           | Absolute ref: $G$1 stays fixed when copied\n----------------------------------------------------------\nSUMMARY: Formulas start with =. Use SUM for totals and $ to lock a cell like a VAT rate."
+                },
+                {
+                  "type": "tip",
+                  "text": "Cover the right column and use the cues to test yourself — that's active recall built into your notes."
+                }
+              ]
+            },
+            {
+              "title": "Digital Note Tools",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "Best for",
+                    "Cost"
+                  ],
+                  "rows": [
+                    [
+                      "Google Keep",
+                      "Quick notes, checklists, photos of whiteboards",
+                      "Free"
+                    ],
+                    [
+                      "Google Docs",
+                      "Structured course notes, one doc per course",
+                      "Free"
+                    ],
+                    [
+                      "Notion",
+                      "Organised knowledge library with pages and databases",
+                      "Free plan"
+                    ],
+                    [
+                      "Phone notes app",
+                      "Capturing ideas on the go",
+                      "Free"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Choose one main tool. Notes spread across five apps are notes you'll never find."
+                }
+              ]
+            },
+            {
+              "title": "Organise Your Notes",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "📁 DGG Notes\n   📄 Prep 1 – Computer Foundations\n       Module 1 – Lesson 1: Hardware basics\n       Module 1 – Lesson 2: Operating systems\n   📄 Prep 2 – Digital Mindset\n   📄 Quick Tips & Shortcuts\n   📄 Questions for my tutor"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "One document or page per course.",
+                    "Headings for each module and lesson (use Heading styles for navigation).",
+                    "A running \"Questions for my tutor\" list.",
+                    "A \"Quick Tips & Shortcuts\" page for things you use often."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "From Notes to Memory",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "After each lesson, write 3–5 questions from your notes.",
+                    "Next day, answer them without looking.",
+                    "Mark questions you got wrong and review those first.",
+                    "Re-test after 3 days and 1 week."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Ibrahim's question bank",
+                  "text": "Ibrahim adds five questions to a Google Sheet after every lesson. Before each quiz, he tests himself for 10 minutes. His average DGG quiz score rose from 70% to 92%."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Turning notes into questions uses the \"testing effect\" — one of the most reliable ways to improve memory."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Cornell practice",
+                  "steps": [
+                    "Take Cornell notes on this lesson's page 2.",
+                    "Add three cue questions on the left.",
+                    "Swap with a partner and test each other using the cues."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My notes system",
+                  "steps": [
+                    "Choose your main notes tool.",
+                    "Create the folder/page structure shown on page 5.",
+                    "Take Cornell-style notes for one DGG lesson.",
+                    "Write five self-test questions and answer them the next day."
+                  ],
+                  "deliverable": "An organised notes system with one lesson's Cornell notes and five self-test questions."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Use Cornell Notes",
+            "youtube": "nX-xshA_0m8",
+            "intro": "Cornell University's Learning Strategies Center explains how to take and use Cornell notes.",
+            "caption": "How to Use Cornell Notes — Learning Strategies Center, Cornell",
+            "watch_for": [
+              "Setting up the page",
+              "Adding cues",
+              "Writing summaries"
+            ],
+            "task": [
+              "Set up a Cornell page exactly as shown in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why good notes matter",
+              "The Cornell note-taking method",
+              "Digital note tools",
+              "Organising a personal notes library",
+              "Turning notes into self-test questions"
+            ],
+            "tips": [
+              "Write in your own words",
+              "One main notes tool",
+              "Turn notes into questions"
+            ],
+            "next": "Lesson 3 — Working With Tutors & Using Feedback."
+          },
+          "quiz": [
+            {
+              "q": "In Cornell notes, what goes in the left column?",
+              "options": [
+                "Cues: questions and keywords",
+                "The full lesson text",
+                "Drawings only",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Cues help you test yourself."
+            },
+            {
+              "q": "What goes at the bottom of a Cornell page?",
+              "options": [
+                "A short summary in your own words",
+                "Your phone number",
+                "A shopping list",
+                "Random doodles"
+              ],
+              "answer": 0,
+              "why": "Summaries consolidate learning."
+            },
+            {
+              "q": "Which is a good note-taking habit?",
+              "options": [
+                "Writing key ideas in your own words",
+                "Copying everything word for word",
+                "Never reviewing",
+                "Using ten different apps"
+              ],
+              "answer": 0,
+              "why": "Processing ideas aids memory."
+            },
+            {
+              "q": "Why choose one main notes tool?",
+              "options": [
+                "So you can always find your notes",
+                "Because others are illegal",
+                "To save battery",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Scattered notes get lost."
+            },
+            {
+              "q": "What is the testing effect?",
+              "options": [
+                "Self-testing improves memory",
+                "Tests make you forget",
+                "Testing is useless",
+                "Only teachers test"
+              ],
+              "answer": 0,
+              "why": "Retrieval strengthens learning."
+            },
+            {
+              "q": "Which tool is good for quick notes and checklists?",
+              "options": [
+                "Google Keep",
+                "Paint",
+                "Calculator",
+                "Camera only"
+              ],
+              "answer": 0,
+              "why": "Keep is built for quick notes."
+            },
+            {
+              "q": "When should you re-test yourself?",
+              "options": [
+                "After 1 day, 3 days and 1 week",
+                "Never",
+                "Only the night before an exam",
+                "Once a year"
+              ],
+              "answer": 0,
+              "why": "Spaced testing builds long-term memory."
+            },
+            {
+              "q": "What's a useful page to keep in your notes?",
+              "options": [
+                "Questions for my tutor",
+                "Gossip",
+                "Passwords",
+                "Bank PINs"
+              ],
+              "answer": 0,
+              "why": "It helps you get answers to confusing topics."
+            },
+            {
+              "type": "theory",
+              "q": "Describe your personal note-taking system: the tool, structure, method and how you'll use your notes to prepare for DGG quizzes.",
+              "why": "A strong answer picks one main tool, describes a clear course/module/lesson structure, applies a method like Cornell notes in own words, and explains turning notes into questions with spaced self-testing before quizzes."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Working With Tutors & Using Feedback",
+          "subtitle": "Get the most from your tutor, classmates and every piece of feedback.",
+          "minutes": 25,
+          "objectives": [
+            "Ask for help confidently and clearly",
+            "Prepare for tutor sessions and group study",
+            "Use quiz results and tutor feedback to improve",
+            "Give helpful feedback to classmates"
+          ],
+          "pages": [
+            {
+              "title": "Asking for Help Is a Skill",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Many learners stay stuck for days because they're shy to ask. Asking early is one of the fastest ways to learn."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Myth",
+                    "Truth"
+                  ],
+                  "rows": [
+                    [
+                      "\"Asking shows I'm weak.\"",
+                      "Asking shows you're serious about learning."
+                    ],
+                    [
+                      "\"The tutor will think I'm slow.\"",
+                      "Tutors prefer questions to silent confusion."
+                    ],
+                    [
+                      "\"I'll figure it out alone.\"",
+                      "Sometimes — but a 2-minute answer can save 2 days."
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Research by psychologist Heidi Grant shows people are generally more willing to help than we expect — if we ask clearly."
+                }
+              ]
+            },
+            {
+              "title": "How to Ask Your Tutor",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Hi Mr Adebayo,\nIn Prep 1, Module 5, Lesson 2, I'm stuck on absolute references.\nI tried =D2*G1 and filled it down, but the results are wrong after row 2 (screenshot attached).\nShould I be using $G$1 here?\nThank you!\nFatima"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Say exactly where you are (course, module, lesson).",
+                    "Explain what you tried.",
+                    "Attach a screenshot.",
+                    "Ask one clear question."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Group Study That Works",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Do",
+                    "Don't"
+                  ],
+                  "rows": [
+                    [
+                      "Come prepared with questions",
+                      "Turn up without reading the lesson"
+                    ],
+                    [
+                      "Explain concepts to each other",
+                      "Let one person do all the talking"
+                    ],
+                    [
+                      "Set an agenda and time limit",
+                      "Drift into unrelated chat"
+                    ],
+                    [
+                      "Share resources and tips",
+                      "Copy each other's practical work"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "DGG group study lets classmates under the same tutor meet. Propose a session in your dashboard and invite others."
+                }
+              ]
+            },
+            {
+              "title": "Learning From Quiz Results",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Read every question in the results review — even ones you got right.",
+                    "For wrong answers, read the \"Why\" explanation carefully.",
+                    "Note which pages the topics came from and re-read them.",
+                    "For theory answers, compare yours with \"What a strong answer includes\".",
+                    "Retake the quiz after reviewing."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Chika's mistake list",
+                  "text": "Chika writes every quiz mistake in her notes with the correct answer and the reason. Before each new quiz, she reviews the list. She rarely makes the same mistake twice."
+                }
+              ]
+            },
+            {
+              "title": "Giving Helpful Feedback",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When classmates share work, helpful feedback makes everyone better. Use the **Glow–Grow** method."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Glow (what's good)",
+                      "\"Your table is clear and the totals are correct.\""
+                    ],
+                    [
+                      "Grow (one improvement)",
+                      "\"A chart title would help readers understand what it shows.\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Be kind and specific. \"It's rubbish\" helps nobody; \"The text is hard to read on mobile — try a bigger font\" helps a lot."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Glow and grow",
+                  "steps": [
+                    "Share one piece of your work with a partner.",
+                    "Give each other one glow and one grow.",
+                    "Discuss how it felt to give and receive feedback."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Feedback loop",
+                  "steps": [
+                    "Review your last DGG quiz results and record every mistake with the correct answer and why.",
+                    "Send your tutor one clear question using the template.",
+                    "Join or propose a group study session.",
+                    "Retake a quiz after reviewing and record your new score."
+                  ],
+                  "deliverable": "A mistake list, a question sent to your tutor, a group study plan and a retake score."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Ask for Help — and Get a \"Yes\"",
+            "youtube": "h-TIRIxhq6E",
+            "intro": "Social psychologist Heidi Grant explains why asking for help feels hard and how to ask in a way people want to say yes to.",
+            "caption": "How to ask for help -- and get a \"yes\" — Heidi Grant, TED",
+            "watch_for": [
+              "Why we avoid asking",
+              "Being specific",
+              "Following up"
+            ],
+            "task": [
+              "Rewrite your question to your tutor using tips from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why asking for help matters",
+              "How to ask your tutor clearly",
+              "Running effective group study",
+              "Learning from quiz results",
+              "Giving glow–grow feedback"
+            ],
+            "tips": [
+              "Where + what I tried + screenshot + one question",
+              "Read every \"Why\"",
+              "One glow, one grow"
+            ],
+            "next": "Module 3 — Understanding Digital & Tech Roles.",
+            "closing": "Module 2 complete! You now plan, take notes and use feedback like a top learner."
+          },
+          "quiz": [
+            {
+              "q": "What does asking for help show?",
+              "options": [
+                "You're serious about learning",
+                "You're weak",
+                "You're lazy",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Asking speeds up learning."
+            },
+            {
+              "q": "What should a question to your tutor include?",
+              "options": [
+                "Location in the course, what you tried, a screenshot and one question",
+                "Only \"help me\"",
+                "Ten unrelated questions",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Clear context gets faster answers."
+            },
+            {
+              "q": "What should you do with wrong quiz answers?",
+              "options": [
+                "Read the \"Why\" and re-read the related pages",
+                "Ignore them",
+                "Blame the quiz",
+                "Delete the results"
+              ],
+              "answer": 0,
+              "why": "Reviewing mistakes prevents repeats."
+            },
+            {
+              "q": "What is the Glow–Grow method?",
+              "options": [
+                "One thing that's good and one improvement",
+                "Two insults",
+                "Only praise",
+                "Only criticism"
+              ],
+              "answer": 0,
+              "why": "It's balanced and useful."
+            },
+            {
+              "q": "Which is good group study behaviour?",
+              "options": [
+                "Come prepared and explain concepts to each other",
+                "Copy each other's practicals",
+                "Chat about unrelated things",
+                "Let one person talk"
+              ],
+              "answer": 0,
+              "why": "Active participation helps everyone."
+            },
+            {
+              "q": "For theory answers, what should you compare yours with?",
+              "options": [
+                "\"What a strong answer includes\"",
+                "Your friend's answer only",
+                "Nothing",
+                "A random website"
+              ],
+              "answer": 0,
+              "why": "It shows what a full answer needs."
+            },
+            {
+              "q": "What does research suggest about asking for help?",
+              "options": [
+                "People are often more willing to help than we expect",
+                "Nobody ever helps",
+                "Asking always annoys people",
+                "Help is only for children"
+              ],
+              "answer": 0,
+              "why": "We underestimate others' willingness."
+            },
+            {
+              "q": "Why keep a mistake list?",
+              "options": [
+                "To avoid repeating the same mistakes",
+                "To feel bad",
+                "For decoration",
+                "It's required"
+              ],
+              "answer": 0,
+              "why": "Reviewing mistakes builds mastery."
+            },
+            {
+              "type": "theory",
+              "q": "Explain how you'll use your tutor, classmates and quiz results to improve over the next month. Include an example question you'd send your tutor.",
+              "why": "A strong answer describes asking clear questions early (with a well-structured example), participating in prepared group study, reviewing quiz explanations and keeping a mistake list, retaking quizzes, and giving/receiving glow-grow feedback."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "Understanding Digital & Tech Roles",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Support & Operations Roles",
+          "subtitle": "Virtual assistants, customer support and operations — the most common entry doors.",
+          "minutes": 30,
+          "objectives": [
+            "Describe what virtual assistants, customer support and operations staff do",
+            "Identify the skills and tools each role needs",
+            "Understand typical growth paths from entry level",
+            "Judge whether these roles suit your strengths"
+          ],
+          "pages": [
+            {
+              "title": "Why Start Here?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Support and operations roles are often the most accessible entry points into digital work — they reward reliability, organisation and communication more than advanced technical skill."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "In one sentence"
+                  ],
+                  "rows": [
+                    [
+                      "Virtual assistant (VA)",
+                      "Handles admin tasks remotely: emails, calendars, documents, research"
+                    ],
+                    [
+                      "Customer support agent",
+                      "Helps customers by chat, email or phone to solve problems"
+                    ],
+                    [
+                      "Operations assistant",
+                      "Keeps processes running: records, scheduling, inventory, reports"
+                    ],
+                    [
+                      "Project coordinator",
+                      "Tracks tasks, deadlines and team updates"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "A Day in the Life",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Typical tasks"
+                  ],
+                  "rows": [
+                    [
+                      "VA",
+                      "Sort inbox, schedule meetings, update spreadsheets, prepare documents, book travel"
+                    ],
+                    [
+                      "Customer support",
+                      "Answer tickets and chats, process refunds, update records, escalate issues"
+                    ],
+                    [
+                      "Operations",
+                      "Track orders, update inventory, prepare weekly reports, coordinate suppliers"
+                    ],
+                    [
+                      "Project coordinator",
+                      "Update task boards, send reminders, take meeting notes, track deadlines"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many Nigerian VAs and support agents work for clients in the US, UK and Canada — often working partly in those countries' time zones."
+                }
+              ]
+            },
+            {
+              "title": "Skills & Tools",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Skills",
+                    "Common tools"
+                  ],
+                  "rows": [
+                    [
+                      "Clear writing and polite communication",
+                      "Gmail, Outlook, Slack, WhatsApp Business"
+                    ],
+                    [
+                      "Organisation and attention to detail",
+                      "Google Workspace, Microsoft 365"
+                    ],
+                    [
+                      "Problem solving and patience",
+                      "Zendesk, Freshdesk, Intercom (help desks)"
+                    ],
+                    [
+                      "Time management",
+                      "Trello, Asana, Notion, Google Calendar"
+                    ],
+                    [
+                      "Basic spreadsheets",
+                      "Excel, Google Sheets"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Many help-desk and project tools offer free plans or trials — practise with them to add real tool experience to your CV."
+                }
+              ]
+            },
+            {
+              "title": "Growth Paths",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Start as…",
+                    "Can grow into…"
+                  ],
+                  "rows": [
+                    [
+                      "Virtual assistant",
+                      "Executive assistant, operations manager, online business manager"
+                    ],
+                    [
+                      "Customer support agent",
+                      "Team lead, customer success manager, support operations, QA"
+                    ],
+                    [
+                      "Operations assistant",
+                      "Operations manager, supply chain analyst, business analyst"
+                    ],
+                    [
+                      "Project coordinator",
+                      "Project manager, product operations"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Blessing's path",
+                  "text": "Blessing started as a part-time customer support agent for a fintech. After a year of strong ratings, she became a team lead, then moved into customer success — managing key accounts and earning much more."
+                }
+              ]
+            },
+            {
+              "title": "Is This Lane for You?",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "I enjoy helping people and solving problems.",
+                    "I'm organised and like keeping things tidy.",
+                    "I communicate clearly and politely in writing.",
+                    "I stay calm with difficult people.",
+                    "I can work steady hours and respond quickly."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If you ticked four or more, support and operations roles could be a strong starting lane for you."
+                },
+                {
+                  "type": "warning",
+                  "text": "Some \"VA jobs\" are scams asking for upfront fees. Use what you learned about red flags before applying."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Role match",
+                  "steps": [
+                    "Your tutor reads out daily tasks.",
+                    "Match each to VA, customer support, operations or project coordinator.",
+                    "Discuss which tasks you'd enjoy most."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Role research",
+                  "steps": [
+                    "Find three real job adverts for support or operations roles.",
+                    "List the skills and tools each requires.",
+                    "Mark which skills you already have and which you need.",
+                    "Complete the \"Is this lane for you?\" checklist and write your score."
+                  ],
+                  "deliverable": "A skills-gap table from three adverts and your lane checklist score."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: What Is a Virtual Assistant?",
+            "youtube": "IMrRZBejMV4",
+            "intro": "An introduction to the virtual assistant role, the tasks involved and the skills needed.",
+            "caption": "What is a Virtual Assistant? — The Virtual Savvy",
+            "watch_for": [
+              "Common VA tasks",
+              "Skills clients want",
+              "How VAs find work"
+            ],
+            "task": [
+              "Add two tasks from the video to your role research."
+            ]
+          },
+          "back": {
+            "covered": [
+              "VA, customer support, operations and coordinator roles",
+              "A day in the life of each role",
+              "Key skills and tools",
+              "Growth paths from entry level",
+              "Self-check for this lane"
+            ],
+            "tips": [
+              "Reliability is your superpower here",
+              "Practise with free tool plans",
+              "Beware of fee-charging \"VA jobs\""
+            ],
+            "next": "Lesson 2 — Content & Design Roles."
+          },
+          "quiz": [
+            {
+              "q": "What does a virtual assistant do?",
+              "options": [
+                "Handles admin tasks remotely",
+                "Builds cars",
+                "Performs surgery",
+                "Flies planes"
+              ],
+              "answer": 0,
+              "why": "VAs support clients with admin work online."
+            },
+            {
+              "q": "Which tool is a help desk?",
+              "options": [
+                "Zendesk",
+                "Canva",
+                "Photoshop",
+                "Spotify"
+              ],
+              "answer": 0,
+              "why": "Zendesk manages support tickets."
+            },
+            {
+              "q": "What's a key skill for customer support?",
+              "options": [
+                "Patience and clear communication",
+                "Advanced coding",
+                "Video editing",
+                "Painting"
+              ],
+              "answer": 0,
+              "why": "Support is about helping people clearly."
+            },
+            {
+              "q": "A customer support agent can grow into…",
+              "options": [
+                "Team lead or customer success manager",
+                "Only the same role forever",
+                "Nothing",
+                "A pilot"
+              ],
+              "answer": 0,
+              "why": "Support roles have clear growth paths."
+            },
+            {
+              "q": "Which tool helps track project tasks?",
+              "options": [
+                "Trello or Asana",
+                "Calculator",
+                "Camera",
+                "Radio"
+              ],
+              "answer": 0,
+              "why": "They're task management tools."
+            },
+            {
+              "q": "Why are support/operations roles good entry points?",
+              "options": [
+                "They reward reliability and communication over advanced technical skills",
+                "They need a PhD",
+                "They pay the most at entry",
+                "They need no work"
+              ],
+              "answer": 0,
+              "why": "They're accessible to motivated beginners."
+            },
+            {
+              "q": "What should you watch for in \"VA job\" adverts?",
+              "options": [
+                "Upfront fee scams",
+                "Nothing",
+                "Good spelling only",
+                "Bright colours"
+              ],
+              "answer": 0,
+              "why": "Fake VA jobs are common."
+            },
+            {
+              "q": "Which task belongs to operations?",
+              "options": [
+                "Updating inventory and weekly reports",
+                "Designing logos",
+                "Writing code",
+                "Editing films"
+              ],
+              "answer": 0,
+              "why": "Operations keeps processes running."
+            },
+            {
+              "type": "theory",
+              "q": "Choose one support or operations role. Describe its daily tasks, the skills and tools needed, and explain whether it suits you and why.",
+              "why": "A strong answer accurately describes the role's tasks, names relevant skills and specific tools, and gives an honest self-assessment linked to personal strengths, preferences and current skill gaps."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Content & Design Roles",
+          "subtitle": "Social media, writing, graphic design and video — creative digital careers.",
+          "minutes": 30,
+          "objectives": [
+            "Describe social media, content writing, design and video roles",
+            "Identify the skills and tools each creative role needs",
+            "Understand how creatives build portfolios and find clients",
+            "Judge whether creative roles suit you"
+          ],
+          "pages": [
+            {
+              "title": "The Creative Lane",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Every business needs content — posts, articles, graphics and videos. Creative digital roles turn ideas into content that attracts customers."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "In one sentence"
+                  ],
+                  "rows": [
+                    [
+                      "Social media manager",
+                      "Plans, creates and manages a brand's social media presence"
+                    ],
+                    [
+                      "Content writer / copywriter",
+                      "Writes blogs, website text, captions, emails and adverts"
+                    ],
+                    [
+                      "Graphic designer",
+                      "Creates visuals: logos, flyers, social posts, brand materials"
+                    ],
+                    [
+                      "Video editor / content creator",
+                      "Edits and produces videos for social media, YouTube and ads"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What They Actually Do",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Typical tasks"
+                  ],
+                  "rows": [
+                    [
+                      "Social media manager",
+                      "Content calendars, posting, replying to comments, tracking analytics, running ads"
+                    ],
+                    [
+                      "Content writer",
+                      "Research topics, write drafts, edit, optimise for search (SEO)"
+                    ],
+                    [
+                      "Graphic designer",
+                      "Design posts and flyers, create brand kits, revise based on feedback"
+                    ],
+                    [
+                      "Video editor",
+                      "Cut footage, add captions and music, create short-form clips (Reels/TikTok)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Short-form video skills (Reels, TikTok, YouTube Shorts) are in high demand from Nigerian small businesses selling online."
+                }
+              ]
+            },
+            {
+              "title": "Skills & Tools",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Key skills",
+                    "Beginner-friendly tools"
+                  ],
+                  "rows": [
+                    [
+                      "Social media",
+                      "Strategy, copywriting, analytics",
+                      "Meta Business Suite, Canva, Buffer"
+                    ],
+                    [
+                      "Writing",
+                      "Clear writing, research, grammar, SEO basics",
+                      "Google Docs, Grammarly, Hemingway"
+                    ],
+                    [
+                      "Design",
+                      "Layout, colour, typography, branding",
+                      "Canva, Figma (free), Adobe Express"
+                    ],
+                    [
+                      "Video",
+                      "Storytelling, editing, captions",
+                      "CapCut, InShot, DaVinci Resolve (free)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "You can start creative work on a smartphone with Canva and CapCut, then move to a laptop as you grow."
+                }
+              ]
+            },
+            {
+              "title": "Building a Creative Portfolio",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create content for fictional or local brands (clearly labelled as concepts).",
+                    "Redesign an existing flyer or post (before and after).",
+                    "Start your own page or blog to show consistent work.",
+                    "Publish on Behance (design), Medium (writing) or Instagram/TikTok (content).",
+                    "Collect results: engagement numbers, client feedback."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Tolu's 30-day challenge",
+                  "text": "Tolu designed one social media post every day for 30 days for imaginary Lagos businesses and shared them on Instagram. By day 30 she had a portfolio — and two small businesses had messaged her for paid work."
+                }
+              ]
+            },
+            {
+              "title": "Is This Lane for You?",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "I enjoy creating — writing, designing or filming.",
+                    "I notice good and bad design or writing around me.",
+                    "I can accept feedback and revise my work many times.",
+                    "I follow trends on social media with a curious eye.",
+                    "I'm willing to build a portfolio before getting paid well."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Creative fields are competitive. Specialise (e.g. \"social media for restaurants\") to stand out."
+                },
+                {
+                  "type": "quote",
+                  "text": "Creativity is intelligence having fun.",
+                  "author": "Often attributed to Albert Einstein"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Spot the role",
+                  "steps": [
+                    "Look at a brand's Instagram page together.",
+                    "Identify the work of the social media manager, writer, designer and video editor.",
+                    "Discuss what you'd improve."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Creative test drive",
+                  "steps": [
+                    "Choose one creative role to test.",
+                    "Create one sample: a designed post (Canva), a 150-word caption/blog intro, or a 15-second video (CapCut).",
+                    "Get one glow and one grow from a classmate or tutor.",
+                    "Complete the lane checklist and write your score."
+                  ],
+                  "deliverable": "One creative sample, feedback received and your lane checklist score."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: What Does a Social Media Manager Actually Do?",
+            "youtube": "WP4e6BeTa08",
+            "intro": "A realistic look at the daily work of a social media manager.",
+            "caption": "What Does a Social Media Manager ACTUALLY Do?! — Milou Pietersz",
+            "watch_for": [
+              "Daily tasks",
+              "Skills needed",
+              "Tools used"
+            ],
+            "task": [
+              "Note three tasks from the video you'd enjoy or not enjoy."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Social media, writing, design and video roles",
+              "What creative professionals actually do",
+              "Key skills and beginner tools",
+              "Building a creative portfolio",
+              "Self-check for the creative lane"
+            ],
+            "tips": [
+              "Start with Canva and CapCut",
+              "Specialise to stand out",
+              "Show before-and-after work"
+            ],
+            "next": "Lesson 3 — Data, Web & No-Code Roles."
+          },
+          "quiz": [
+            {
+              "q": "What does a social media manager do?",
+              "options": [
+                "Plans and manages a brand's social presence",
+                "Repairs phones",
+                "Audits banks",
+                "Drives deliveries"
+              ],
+              "answer": 0,
+              "why": "They handle content, posting and engagement."
+            },
+            {
+              "q": "Which is a beginner-friendly design tool?",
+              "options": [
+                "Canva",
+                "Excel",
+                "Zendesk",
+                "Trello"
+              ],
+              "answer": 0,
+              "why": "Canva makes design accessible."
+            },
+            {
+              "q": "Which tool is used for video editing on phones?",
+              "options": [
+                "CapCut",
+                "Google Sheets",
+                "Gmail",
+                "Notion"
+              ],
+              "answer": 0,
+              "why": "CapCut is a popular mobile editor."
+            },
+            {
+              "q": "What does SEO help a content writer do?",
+              "options": [
+                "Help content get found on search engines",
+                "Design logos",
+                "Edit videos",
+                "Send invoices"
+              ],
+              "answer": 0,
+              "why": "SEO improves search visibility."
+            },
+            {
+              "q": "Where do designers often showcase work?",
+              "options": [
+                "Behance",
+                "Jobberman only",
+                "Calculator",
+                "Bank app"
+              ],
+              "answer": 0,
+              "why": "Behance is a design portfolio site."
+            },
+            {
+              "q": "How can you stand out in a competitive creative field?",
+              "options": [
+                "Specialise in a niche",
+                "Copy others' work",
+                "Charge nothing forever",
+                "Avoid feedback"
+              ],
+              "answer": 0,
+              "why": "Specialisation makes you memorable."
+            },
+            {
+              "q": "Which skill is important for all creative roles?",
+              "options": [
+                "Accepting feedback and revising",
+                "Never changing work",
+                "Ignoring clients",
+                "Working without a brief"
+              ],
+              "answer": 0,
+              "why": "Revision is part of creative work."
+            },
+            {
+              "q": "Which content is in high demand from small businesses?",
+              "options": [
+                "Short-form video like Reels and TikTok",
+                "Fax messages",
+                "Printed letters only",
+                "Radio jingles only"
+              ],
+              "answer": 0,
+              "why": "Short video drives online sales."
+            },
+            {
+              "type": "theory",
+              "q": "Choose one creative role. Describe its tasks, the skills and tools you'd need, and how you'd build a portfolio for it in 30 days.",
+              "why": "A strong answer accurately describes the chosen role, lists relevant skills and accessible tools, and gives a concrete 30-day portfolio plan (concept projects, before/after redesigns, publishing platform, feedback and results)."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Data, Web & No-Code Roles",
+          "subtitle": "Explore analytical and building roles — and what they really require.",
+          "minutes": 30,
+          "objectives": [
+            "Describe data analyst, web/no-code and QA testing roles",
+            "Identify the skills and tools each role needs",
+            "Understand realistic learning time for technical roles",
+            "Judge whether technical roles suit you"
+          ],
+          "pages": [
+            {
+              "title": "The Technical Lane",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Technical roles often pay well and are in demand — but they need more learning time, problem-solving and patience."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "In one sentence"
+                  ],
+                  "rows": [
+                    [
+                      "Data analyst",
+                      "Turns raw data into insights and reports that guide decisions"
+                    ],
+                    [
+                      "No-code / web builder",
+                      "Builds websites and apps with visual tools instead of code"
+                    ],
+                    [
+                      "Web developer",
+                      "Writes code (HTML, CSS, JavaScript) to build websites and apps"
+                    ],
+                    [
+                      "QA tester",
+                      "Tests software to find bugs before customers do"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What They Actually Do",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Typical tasks"
+                  ],
+                  "rows": [
+                    [
+                      "Data analyst",
+                      "Clean data, build dashboards, answer business questions, present findings"
+                    ],
+                    [
+                      "No-code builder",
+                      "Build websites (Wix, WordPress), apps (Glide, Bubble), automations (Zapier)"
+                    ],
+                    [
+                      "Web developer",
+                      "Write and test code, fix bugs, work with designers"
+                    ],
+                    [
+                      "QA tester",
+                      "Follow test cases, report bugs clearly, re-test fixes"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many data analysts started with Excel skills from roles like admin or sales — then added SQL and dashboards."
+                }
+              ]
+            },
+            {
+              "title": "Skills & Tools",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Key skills",
+                    "Tools"
+                  ],
+                  "rows": [
+                    [
+                      "Data analyst",
+                      "Spreadsheets, SQL, visualisation, curiosity",
+                      "Excel, Google Sheets, SQL, Power BI, Looker Studio"
+                    ],
+                    [
+                      "No-code builder",
+                      "Logic, design sense, problem solving",
+                      "WordPress, Wix, Webflow, Glide, Zapier"
+                    ],
+                    [
+                      "Web developer",
+                      "Coding, debugging, patience",
+                      "VS Code, GitHub, browser dev tools"
+                    ],
+                    [
+                      "QA tester",
+                      "Attention to detail, clear reporting",
+                      "Jira, test checklists, browsers and devices"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A laptop is essential for most technical roles. Check your device before choosing this lane."
+                }
+              ]
+            },
+            {
+              "title": "Realistic Learning Time",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Typical time to job-ready (part-time study)"
+                  ],
+                  "rows": [
+                    [
+                      "No-code website builder",
+                      "2–4 months"
+                    ],
+                    [
+                      "QA tester (manual)",
+                      "2–4 months"
+                    ],
+                    [
+                      "Data analyst",
+                      "4–9 months"
+                    ],
+                    [
+                      "Web developer",
+                      "6–12+ months"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Ignore promises like \"Become a data scientist in 2 weeks\". Real skills take consistent practice. These timelines vary widely by effort and background."
+                },
+                {
+                  "type": "example",
+                  "title": "Musa's data journey",
+                  "text": "Musa, a shop sales clerk, spent six months learning Excel, SQL and Power BI in the evenings. He analysed public Nigerian datasets for his portfolio and landed a junior analyst role at a logistics company."
+                }
+              ]
+            },
+            {
+              "title": "Is This Lane for You?",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "I enjoy puzzles and figuring out why something doesn't work.",
+                    "I like numbers, patterns or building things step by step.",
+                    "I'm patient when things break and need fixing.",
+                    "I have (or can get) a reliable laptop.",
+                    "I can commit to several months of steady learning."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Without data, you're just another person with an opinion.",
+                  "author": "W. Edwards Deming"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Technical taster",
+                  "steps": [
+                    "In Google Sheets, sort a small dataset and calculate a total — a mini data task.",
+                    "Discuss: did you enjoy it or find it frustrating?",
+                    "Compare feelings with classmates."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Tech test drive",
+                  "steps": [
+                    "Choose one technical role to test.",
+                    "Do a 1-hour taster: build a simple one-page Google Site, analyse a small dataset, or test a website and write 3 bug reports.",
+                    "Write what you enjoyed and what was hard.",
+                    "Complete the lane checklist and write your score."
+                  ],
+                  "deliverable": "One technical taster output, a reflection and your lane checklist score."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: What Does a Data Analyst Actually Do?",
+            "youtube": "ywZXpfdqg1o",
+            "intro": "Alex the Analyst explains the real day-to-day work of a data analyst.",
+            "caption": "What Does a Data Analyst Actually Do? — Alex The Analyst",
+            "watch_for": [
+              "Daily tasks",
+              "Tools analysts use",
+              "Skills that matter most"
+            ],
+            "task": [
+              "Compare the video with your technical taster experience."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Data analyst, no-code, web developer and QA roles",
+              "What technical professionals actually do",
+              "Key skills and tools",
+              "Realistic learning timelines",
+              "Self-check for the technical lane"
+            ],
+            "tips": [
+              "A laptop is essential",
+              "Ignore \"2-week expert\" promises",
+              "Test before you commit"
+            ],
+            "next": "Module 4 — Choosing Your First Realistic Lane.",
+            "closing": "Module 3 complete! You now understand the main digital and tech roles and what each really requires."
+          },
+          "quiz": [
+            {
+              "q": "What does a data analyst do?",
+              "options": [
+                "Turns raw data into insights and reports",
+                "Designs logos",
+                "Answers phone calls only",
+                "Repairs laptops"
+              ],
+              "answer": 0,
+              "why": "Analysts make data useful for decisions."
+            },
+            {
+              "q": "What is a no-code builder?",
+              "options": [
+                "Someone who builds websites/apps with visual tools instead of code",
+                "Someone who can't use computers",
+                "A hacker",
+                "A typist"
+              ],
+              "answer": 0,
+              "why": "No-code tools allow building without programming."
+            },
+            {
+              "q": "What does a QA tester do?",
+              "options": [
+                "Tests software to find bugs",
+                "Writes marketing emails",
+                "Edits videos",
+                "Manages social media"
+              ],
+              "answer": 0,
+              "why": "QA ensures quality before release."
+            },
+            {
+              "q": "Which tool is used by data analysts?",
+              "options": [
+                "Power BI",
+                "CapCut",
+                "Canva",
+                "WhatsApp"
+              ],
+              "answer": 0,
+              "why": "Power BI builds data dashboards."
+            },
+            {
+              "q": "Which promise is unrealistic?",
+              "options": [
+                "Become a data scientist in 2 weeks",
+                "Learn Excel basics in a few weeks",
+                "Build a simple website in a month",
+                "Improve with daily practice"
+              ],
+              "answer": 0,
+              "why": "Deep technical skills take months."
+            },
+            {
+              "q": "What device is essential for most technical roles?",
+              "options": [
+                "A reliable laptop",
+                "A radio",
+                "A feature phone",
+                "A calculator"
+              ],
+              "answer": 0,
+              "why": "Technical tools need a computer."
+            },
+            {
+              "q": "Which tool builds automations without code?",
+              "options": [
+                "Zapier",
+                "Paint",
+                "Calculator",
+                "Notepad"
+              ],
+              "answer": 0,
+              "why": "Zapier connects apps automatically."
+            },
+            {
+              "q": "Which trait suits technical roles?",
+              "options": [
+                "Patience when things break",
+                "Avoiding problems",
+                "Hating puzzles",
+                "Giving up quickly"
+              ],
+              "answer": 0,
+              "why": "Debugging requires patience."
+            },
+            {
+              "type": "theory",
+              "q": "Compare one technical role with one support or creative role. Discuss tasks, learning time, device needs and which suits you better right now.",
+              "why": "A strong answer accurately contrasts the two roles' daily tasks, realistic learning timelines and device requirements, and makes a reasoned, honest choice based on personal interests, resources and time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 4,
+      "title": "Choosing Your First Realistic Lane",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Know Yourself: Strengths, Interests & Values",
+          "subtitle": "Start your career choice from who you are, not from hype.",
+          "minutes": 25,
+          "objectives": [
+            "Identify your strengths and natural abilities",
+            "Clarify your interests and work preferences",
+            "Understand your values and what you need from work",
+            "Use the Ikigai model to explore good-fit lanes"
+          ],
+          "pages": [
+            {
+              "title": "Why Self-Knowledge Comes First",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Many people choose a lane because it's trending or because a friend is earning from it. Then they quit after a few months because it doesn't fit them."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Choosing by hype",
+                    "Choosing by fit"
+                  ],
+                  "rows": [
+                    [
+                      "\"Everyone is doing data analysis\"",
+                      "\"I enjoy numbers and puzzles\""
+                    ],
+                    [
+                      "\"I heard VAs earn in dollars\"",
+                      "\"I'm organised and love helping people\""
+                    ],
+                    [
+                      "Quits when it gets hard",
+                      "Pushes through because it feels right"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Discover Your Strengths",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What do people often ask you for help with?",
+                    "Which school subjects or tasks came easily?",
+                    "What did you do well in past jobs, businesses or volunteering?",
+                    "Which DGG lessons and practicals did you enjoy most?",
+                    "Ask three people: \"What do you think I'm good at?\""
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Strength",
+                    "Fits well with"
+                  ],
+                  "rows": [
+                    [
+                      "Organised, reliable",
+                      "VA, operations, project coordination"
+                    ],
+                    [
+                      "Patient, good listener",
+                      "Customer support, customer success"
+                    ],
+                    [
+                      "Creative, visual",
+                      "Graphic design, social media, video"
+                    ],
+                    [
+                      "Good with words",
+                      "Content writing, copywriting, communications"
+                    ],
+                    [
+                      "Logical, likes numbers",
+                      "Data analysis, QA, no-code/web"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your Work Preferences",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Question",
+                    "Option A",
+                    "Option B"
+                  ],
+                  "rows": [
+                    [
+                      "Work with…",
+                      "People (talking, helping)",
+                      "Things/data (building, analysing)"
+                    ],
+                    [
+                      "Prefer tasks that are…",
+                      "Routine and predictable",
+                      "Varied and creative"
+                    ],
+                    [
+                      "Energy from…",
+                      "Teamwork and calls",
+                      "Quiet focused work"
+                    ],
+                    [
+                      "Like to…",
+                      "Follow clear processes",
+                      "Invent new ideas"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "There's no right answer — knowing your preferences helps you choose a role you'll enjoy daily."
+                }
+              ]
+            },
+            {
+              "title": "Your Values",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Values are what matter most to you in work. Rank these from 1 (most important) to 6:"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Income and financial stability",
+                    "Flexibility and working from home",
+                    "Creativity and self-expression",
+                    "Helping people",
+                    "Learning and growth",
+                    "Independence (being your own boss)"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Two different choices",
+                  "text": "Kemi ranked stability first and chose a salaried customer support role. Dayo ranked independence first and chose freelance design. Both were right — for themselves."
+                }
+              ]
+            },
+            {
+              "title": "The Ikigai Model",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Ikigai** is a Japanese idea meaning \"reason for being\". A great lane sits where four circles overlap:"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Circle",
+                    "Question"
+                  ],
+                  "rows": [
+                    [
+                      "What you love",
+                      "What do I enjoy doing?"
+                    ],
+                    [
+                      "What you're good at",
+                      "What are my strengths?"
+                    ],
+                    [
+                      "What the world needs",
+                      "What problems do people and businesses have?"
+                    ],
+                    [
+                      "What you can be paid for",
+                      "Which skills do employers and clients pay for?"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "You don't need a perfect match now. Aim for a lane that hits at least three circles — the fourth can grow."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Ask three people",
+                  "steps": [
+                    "Message three people who know you well.",
+                    "Ask: \"What do you think I'm good at?\"",
+                    "Share the answers that surprised you."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My self-profile",
+                  "steps": [
+                    "List your top five strengths with evidence.",
+                    "Complete the work preferences table.",
+                    "Rank your six values.",
+                    "Draw your Ikigai circles and write two lanes that fit at least three circles."
+                  ],
+                  "deliverable": "A one-page self-profile with strengths, preferences, values and two possible lanes."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Ikigai",
+            "youtube": "pk-PcJS2QaU",
+            "intro": "Tim Tamashiro explains the Ikigai idea and how to use it to find meaningful work.",
+            "caption": "How to Ikigai — Tim Tamashiro, TEDxYYC",
+            "watch_for": [
+              "The four elements",
+              "Finding your overlap"
+            ],
+            "task": [
+              "Update your Ikigai circles after watching."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why self-knowledge beats hype",
+              "Discovering your strengths",
+              "Understanding work preferences",
+              "Ranking your values",
+              "Using Ikigai to find good-fit lanes"
+            ],
+            "tips": [
+              "Ask others what you're good at",
+              "Choose by fit, not hype",
+              "Aim for three of four Ikigai circles"
+            ],
+            "next": "Lesson 2 — Reality Check: Time, Device & Budget."
+          },
+          "quiz": [
+            {
+              "q": "Why is choosing a lane by hype risky?",
+              "options": [
+                "You may quit when it doesn't fit you",
+                "Hype is always right",
+                "It guarantees money",
+                "It's illegal"
+              ],
+              "answer": 0,
+              "why": "Fit sustains commitment."
+            },
+            {
+              "q": "Which strength fits customer support?",
+              "options": [
+                "Patient, good listener",
+                "Hates people",
+                "Avoids talking",
+                "Dislikes problems"
+              ],
+              "answer": 0,
+              "why": "Support needs patience and listening."
+            },
+            {
+              "q": "Which strength fits data analysis?",
+              "options": [
+                "Logical, likes numbers",
+                "Hates numbers",
+                "Avoids computers",
+                "Dislikes puzzles"
+              ],
+              "answer": 0,
+              "why": "Analysis requires logic and numbers."
+            },
+            {
+              "q": "What does Ikigai mean?",
+              "options": [
+                "Reason for being",
+                "Fast money",
+                "Japanese food",
+                "A software tool"
+              ],
+              "answer": 0,
+              "why": "It's about meaningful purpose."
+            },
+            {
+              "q": "Which is NOT one of the Ikigai circles?",
+              "options": [
+                "What's trending on TikTok",
+                "What you love",
+                "What you're good at",
+                "What you can be paid for"
+              ],
+              "answer": 0,
+              "why": "Trends aren't part of Ikigai."
+            },
+            {
+              "q": "What are values in career choice?",
+              "options": [
+                "What matters most to you in work",
+                "Your bank balance",
+                "Your phone model",
+                "Your grades only"
+              ],
+              "answer": 0,
+              "why": "Values guide satisfying choices."
+            },
+            {
+              "q": "How can you discover strengths you're unaware of?",
+              "options": [
+                "Ask people who know you well",
+                "Ignore everyone",
+                "Guess randomly",
+                "Copy a friend"
+              ],
+              "answer": 0,
+              "why": "Others often see our strengths clearly."
+            },
+            {
+              "q": "How many Ikigai circles should your first lane hit?",
+              "options": [
+                "At least three",
+                "Exactly zero",
+                "Only one",
+                "Four perfectly or nothing"
+              ],
+              "answer": 0,
+              "why": "Three is a strong start; the fourth can grow."
+            },
+            {
+              "type": "theory",
+              "q": "Describe your strengths, work preferences and top three values, then name the lane that fits you best using the Ikigai model.",
+              "why": "A strong answer lists evidence-backed strengths, clear preferences and ranked values, then maps them onto the four Ikigai circles to justify a specific lane, acknowledging any circle still to develop."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Reality Check: Time, Device & Budget",
+          "subtitle": "Match your lane to the resources you actually have — without hype.",
+          "minutes": 25,
+          "objectives": [
+            "Assess your available time honestly",
+            "Check whether your device suits your lane",
+            "Estimate learning and setup costs",
+            "Adjust your lane choice to your current resources"
+          ],
+          "pages": [
+            {
+              "title": "Dreams Meet Resources",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A great lane on paper can fail in real life if you don't have the time, device or money it needs right now. A realistic start beats an impossible one."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Resource",
+                    "Key question"
+                  ],
+                  "rows": [
+                    [
+                      "Time",
+                      "How many hours per week can I truly commit?"
+                    ],
+                    [
+                      "Device",
+                      "Do I have a phone, laptop or access to one?"
+                    ],
+                    [
+                      "Internet & power",
+                      "How reliable are they where I live?"
+                    ],
+                    [
+                      "Budget",
+                      "What can I spend on data, tools and training?"
+                    ],
+                    [
+                      "Urgency",
+                      "How soon do I need income?"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Device Requirements by Lane",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Lane",
+                    "Phone only?",
+                    "Laptop needed?"
+                  ],
+                  "rows": [
+                    [
+                      "Social media content (basic)",
+                      "✔ Possible (Canva, CapCut)",
+                      "Helpful"
+                    ],
+                    [
+                      "Customer support (chat)",
+                      "Limited",
+                      "✔ Usually required"
+                    ],
+                    [
+                      "Virtual assistant",
+                      "Limited",
+                      "✔ Required"
+                    ],
+                    [
+                      "Graphic design",
+                      "Basic with Canva",
+                      "✔ For professional work"
+                    ],
+                    [
+                      "Data analysis",
+                      "✘",
+                      "✔ Required"
+                    ],
+                    [
+                      "Web / no-code",
+                      "✘",
+                      "✔ Required"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "No laptop yet? Start with a phone-friendly lane or use a cyber café, hub or library for practical work while you save."
+                }
+              ]
+            },
+            {
+              "title": "Time & Urgency",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Your situation",
+                    "Smart approach"
+                  ],
+                  "rows": [
+                    [
+                      "Need income in 1–3 months",
+                      "Choose a faster-to-learn lane (VA, support, basic social media)"
+                    ],
+                    [
+                      "Can study 6–12 months",
+                      "Consider deeper lanes (data, web development)"
+                    ],
+                    [
+                      "Only 5 hours/week",
+                      "Choose one focused skill; expect a longer timeline"
+                    ],
+                    [
+                      "20+ hours/week",
+                      "You can progress faster — still stay consistent"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many people take a faster entry role first for income, then study for a deeper role in their spare time."
+                }
+              ]
+            },
+            {
+              "title": "Estimate Your Costs",
+              "blocks": [
+                {
+                  "type": "table",
+                  "title": "Example monthly learning budget",
+                  "headers": [
+                    "Item",
+                    "Notes"
+                  ],
+                  "rows": [
+                    [
+                      "Data",
+                      "Lessons, videos, research"
+                    ],
+                    [
+                      "Power",
+                      "Fuel, charging, hub fees"
+                    ],
+                    [
+                      "Tools",
+                      "Most beginner tools have free plans"
+                    ],
+                    [
+                      "Training",
+                      "DGG programmes and certificates"
+                    ],
+                    [
+                      "Device savings",
+                      "Monthly amount toward a laptop if needed"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't borrow heavily or sell essentials for expensive courses promising guaranteed jobs. Start with what you can afford and grow."
+                }
+              ]
+            },
+            {
+              "title": "Adjusting Your Choice",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Chidera's two-step plan",
+                  "text": "Chidera dreamed of becoming a data analyst but had only a phone and needed income soon. She started as a social media assistant using Canva on her phone, saved for a laptop for six months, and then began learning Excel and SQL in the evenings."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Is my chosen lane possible with my current device?",
+                    "Can I reach job-ready within the time I have?",
+                    "Can I afford the data, power and training?",
+                    "If not, what's a stepping-stone lane I can start now?"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Resource rating",
+                  "steps": [
+                    "Rate your time, device, internet/power, budget and urgency from 1–5.",
+                    "Compare with a partner.",
+                    "Discuss which resource limits you most."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My reality check",
+                  "steps": [
+                    "Write your weekly hours, device, internet/power situation, budget and income urgency.",
+                    "Check your two possible lanes against the device and time tables.",
+                    "Estimate your monthly learning costs.",
+                    "Decide: start directly, or use a stepping-stone lane first?"
+                  ],
+                  "deliverable": "A written reality check and an adjusted lane decision (direct or stepping-stone)."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Pick the Best Tech Career for You",
+            "youtube": "sLRJAgPsMLM",
+            "intro": "A Nigerian tech professional explains what to consider — pay, skills and personal fit — when picking a tech career.",
+            "caption": "HOW TO PICK THE BEST TECH CAREER FOR YOU: What to consider, Pay, Skills — Majemuoluwa O.",
+            "watch_for": [
+              "Factors to consider",
+              "Matching skills to roles",
+              "Avoiding hype"
+            ],
+            "task": [
+              "Add one factor from the video to your reality check."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Matching dreams with resources",
+              "Device requirements by lane",
+              "Time and income urgency",
+              "Estimating learning costs",
+              "Stepping-stone lanes"
+            ],
+            "tips": [
+              "A realistic start beats an impossible one",
+              "Use hubs and libraries",
+              "Don't borrow heavily for courses"
+            ],
+            "next": "Lesson 3 — Decide & Test Your Lane."
+          },
+          "quiz": [
+            {
+              "q": "Which lane can realistically start with just a phone?",
+              "options": [
+                "Basic social media content with Canva/CapCut",
+                "Data analysis",
+                "Web development",
+                "QA automation"
+              ],
+              "answer": 0,
+              "why": "Mobile tools support basic content creation."
+            },
+            {
+              "q": "Which lane requires a laptop?",
+              "options": [
+                "Data analysis",
+                "Reading lessons",
+                "Watching videos",
+                "WhatsApp chats"
+              ],
+              "answer": 0,
+              "why": "Analysis tools need a computer."
+            },
+            {
+              "q": "You need income within 2 months. What's smart?",
+              "options": [
+                "Choose a faster-to-learn entry lane",
+                "Start a 12-month web dev course only",
+                "Wait",
+                "Borrow heavily"
+              ],
+              "answer": 0,
+              "why": "Match urgency with learning time."
+            },
+            {
+              "q": "What is a stepping-stone lane?",
+              "options": [
+                "A role you start now while preparing for a deeper role",
+                "A permanent dead end",
+                "A scam",
+                "A type of shoe"
+              ],
+              "answer": 0,
+              "why": "It builds income and experience first."
+            },
+            {
+              "q": "No laptop yet? A good option is…",
+              "options": [
+                "Use a hub, library or cyber café while saving",
+                "Give up on digital skills",
+                "Buy on expensive credit immediately",
+                "Steal one"
+              ],
+              "answer": 0,
+              "why": "Access options bridge the gap."
+            },
+            {
+              "q": "Should you borrow heavily for a course promising guaranteed jobs?",
+              "options": [
+                "No — start with what you can afford",
+                "Yes, always",
+                "Only if they insist",
+                "Yes, guarantees are real"
+              ],
+              "answer": 0,
+              "why": "Guarantees are often hype."
+            },
+            {
+              "q": "Do most beginner tools cost a lot?",
+              "options": [
+                "No — many have free plans",
+                "Yes, all are expensive",
+                "They're illegal",
+                "Only paid tools work"
+              ],
+              "answer": 0,
+              "why": "Free tiers are widely available."
+            },
+            {
+              "q": "What's the first question about time?",
+              "options": [
+                "How many hours per week can I truly commit?",
+                "What time is it?",
+                "When is lunch?",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Honest time estimates shape plans."
+            },
+            {
+              "type": "theory",
+              "q": "Assess your time, device, internet/power, budget and urgency. Based on this, decide whether to start your preferred lane directly or use a stepping-stone lane, and explain why.",
+              "why": "A strong answer honestly evaluates each resource, compares them with the chosen lane's requirements (device, learning time, cost), and makes a reasoned decision with a concrete plan to close gaps (saving for a laptop, hub access, stepping-stone role)."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Decide & Test Your Lane",
+          "subtitle": "Make a confident choice — then test it with real work before going all in.",
+          "minutes": 25,
+          "objectives": [
+            "Compare lane options with a simple scoring matrix",
+            "Make a clear, committed lane decision",
+            "Run a two-week test project",
+            "Know when to adjust your choice"
+          ],
+          "pages": [
+            {
+              "title": "Avoid Analysis Paralysis",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Some learners spend months researching every career and never start. Choosing a lane isn't a life sentence — it's a starting point."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Skills overlap a lot. Communication, organisation, spreadsheets and tools you learn in one lane transfer to others."
+                },
+                {
+                  "type": "quote",
+                  "text": "You don't have to see the whole staircase, just take the first step.",
+                  "author": "Martin Luther King Jr."
+                }
+              ]
+            },
+            {
+              "title": "The Lane Scoring Matrix",
+              "blocks": [
+                {
+                  "type": "table",
+                  "title": "Score each from 1 (low) to 5 (high)",
+                  "headers": [
+                    "Factor",
+                    "VA",
+                    "Social media",
+                    "Data analysis"
+                  ],
+                  "rows": [
+                    [
+                      "Interest / enjoyment",
+                      "3",
+                      "5",
+                      "3"
+                    ],
+                    [
+                      "Strength fit",
+                      "4",
+                      "4",
+                      "3"
+                    ],
+                    [
+                      "Device fit",
+                      "4",
+                      "5",
+                      "2"
+                    ],
+                    [
+                      "Time to income",
+                      "5",
+                      "4",
+                      "2"
+                    ],
+                    [
+                      "Market demand",
+                      "4",
+                      "4",
+                      "4"
+                    ],
+                    [
+                      "Total",
+                      "20",
+                      "22",
+                      "14"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use your own scores — the highest total isn't automatic, but it's a strong guide."
+                }
+              ]
+            },
+            {
+              "title": "Make the Decision",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "MY LANE DECISION\nI choose: Social media assistant for small food businesses\nBecause: I love creating, I'm visual, it works with my phone, and local businesses need it.\nI'll commit for: 3 months before reviewing\nMy first milestone: 10 portfolio posts in 2 weeks"
+                },
+                {
+                  "type": "tip",
+                  "text": "Commit for a fixed period (e.g. three months) before reconsidering. Switching every few weeks means never building depth."
+                }
+              ]
+            },
+            {
+              "title": "Run a Two-Week Test",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Lane",
+                    "Two-week test project"
+                  ],
+                  "rows": [
+                    [
+                      "VA",
+                      "Organise a real person's inbox/calendar for a week; create 3 email templates"
+                    ],
+                    [
+                      "Customer support",
+                      "Write replies to 10 tough customer messages; learn a free help-desk tool"
+                    ],
+                    [
+                      "Social media",
+                      "Create 10 posts and a content calendar for a local business"
+                    ],
+                    [
+                      "Design",
+                      "Design a logo, flyer and 3 posts for a fictional brand"
+                    ],
+                    [
+                      "Data",
+                      "Clean and analyse a small dataset; build one chart and summary"
+                    ],
+                    [
+                      "No-code",
+                      "Build a one-page website for a local shop"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "At the end, ask: Did I enjoy it? Did I improve? Do I want to do more of this?"
+                }
+              ]
+            },
+            {
+              "title": "When to Adjust",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Signal",
+                    "Meaning"
+                  ],
+                  "rows": [
+                    [
+                      "It's hard but interesting",
+                      "Normal — keep going"
+                    ],
+                    [
+                      "You dread every session after weeks",
+                      "Consider a related lane"
+                    ],
+                    [
+                      "You enjoy one part most (e.g. design within social media)",
+                      "Specialise in that part"
+                    ],
+                    [
+                      "Your resources changed (new laptop, more time)",
+                      "You may move to a deeper lane"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Kunle's pivot",
+                  "text": "Kunle chose VA work, but during his test he loved building the spreadsheets far more than managing emails. He pivoted to data entry and later data analysis — using the skills he'd already started building."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Score your lanes",
+                  "steps": [
+                    "Fill in the scoring matrix for your top 2–3 lanes.",
+                    "Share totals with a partner and explain your highest score.",
+                    "Discuss any surprises."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Decide and test",
+                  "steps": [
+                    "Write your lane decision using the template.",
+                    "Plan a two-week test project for your lane.",
+                    "Complete the test project.",
+                    "Write a reflection: enjoyment, improvement and whether to continue, specialise or adjust."
+                  ],
+                  "deliverable": "A written lane decision, a completed two-week test project and a reflection."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Don't Choose the Wrong Tech Career",
+            "youtube": "nDUyI0zNQXQ",
+            "intro": "Advice on comparing tech careers and choosing one that fits your interests and goals.",
+            "caption": "Don't choose the wrong tech career — Andrew Codesmith",
+            "watch_for": [
+              "Comparing roles",
+              "Testing your interest",
+              "Avoiding common mistakes"
+            ],
+            "task": [
+              "Adjust your scoring matrix after watching."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Avoiding analysis paralysis",
+              "The lane scoring matrix",
+              "Making a committed decision",
+              "Two-week test projects",
+              "Knowing when to adjust or specialise"
+            ],
+            "tips": [
+              "Commit for 3 months",
+              "Test with real work",
+              "Skills transfer between lanes"
+            ],
+            "next": "Module 5 — Building Momentum & Next Steps.",
+            "closing": "Module 4 complete! You've chosen a realistic first lane and tested it with real work."
+          },
+          "quiz": [
+            {
+              "q": "What is analysis paralysis?",
+              "options": [
+                "Researching so much you never start",
+                "A medical condition",
+                "A data tool",
+                "A type of chart"
+              ],
+              "answer": 0,
+              "why": "Over-thinking delays action."
+            },
+            {
+              "q": "What does a lane scoring matrix do?",
+              "options": [
+                "Compares options across key factors",
+                "Picks randomly",
+                "Predicts the lottery",
+                "Deletes options"
+              ],
+              "answer": 0,
+              "why": "It structures the decision."
+            },
+            {
+              "q": "How long should you commit before reconsidering?",
+              "options": [
+                "A fixed period, e.g. 3 months",
+                "One day",
+                "Ten years without review",
+                "Never commit"
+              ],
+              "answer": 0,
+              "why": "Depth needs time."
+            },
+            {
+              "q": "Why run a two-week test project?",
+              "options": [
+                "To check real enjoyment and fit",
+                "To waste time",
+                "To avoid learning",
+                "To impress friends"
+              ],
+              "answer": 0,
+              "why": "Real work reveals true fit."
+            },
+            {
+              "q": "You find a lane hard but interesting. This usually means…",
+              "options": [
+                "Normal — keep going",
+                "Quit immediately",
+                "You chose wrong",
+                "You're not smart"
+              ],
+              "answer": 0,
+              "why": "Challenge is part of learning."
+            },
+            {
+              "q": "You enjoy one part of your lane most. You might…",
+              "options": [
+                "Specialise in that part",
+                "Quit everything",
+                "Ignore it",
+                "Change countries"
+              ],
+              "answer": 0,
+              "why": "Specialising builds on strengths."
+            },
+            {
+              "q": "Do skills transfer between lanes?",
+              "options": [
+                "Yes, many skills overlap",
+                "No, never",
+                "Only in Japan",
+                "Only for experts"
+              ],
+              "answer": 0,
+              "why": "Communication, tools and organisation transfer."
+            },
+            {
+              "q": "Which is a good data analysis test project?",
+              "options": [
+                "Clean and analyse a small dataset with one chart",
+                "Design a logo",
+                "Reply to emails",
+                "Film a TikTok"
+              ],
+              "answer": 0,
+              "why": "It mirrors real analyst work."
+            },
+            {
+              "type": "theory",
+              "q": "Complete a lane scoring matrix for two or three options, state your final decision, and design a two-week test project for it.",
+              "why": "A strong answer scores options honestly across interest, strength, device, time-to-income and demand, explains the decision with a commitment period and first milestone, and proposes a realistic two-week project with clear outputs and reflection criteria."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 5,
+      "title": "Building Momentum & Next Steps",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "From Lessons to Real Practice",
+          "subtitle": "Use deliberate practice to turn knowledge into skill.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the difference between learning and practising",
+            "Apply deliberate practice to your lane",
+            "Design practice projects that grow in difficulty",
+            "Measure skill improvement over time"
+          ],
+          "pages": [
+            {
+              "title": "Knowing vs Doing",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Watching a swimming video doesn't teach you to swim. Digital skills are the same — you only get good by doing."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Passive learning",
+                    "Active practice"
+                  ],
+                  "rows": [
+                    [
+                      "Watching tutorials",
+                      "Rebuilding what you watched without looking"
+                    ],
+                    [
+                      "Reading about Excel formulas",
+                      "Solving 20 formula problems"
+                    ],
+                    [
+                      "Saving design inspiration",
+                      "Recreating designs, then making your own"
+                    ],
+                    [
+                      "Reading about customer support",
+                      "Writing replies to real complaint examples"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "\"Tutorial hell\" is when learners watch tutorial after tutorial but can't build anything alone. The cure is practising without the video."
+                }
+              ]
+            },
+            {
+              "title": "What Is Deliberate Practice?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Element",
+                    "Meaning",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Specific goal",
+                      "Target one sub-skill",
+                      "\"Master VLOOKUP this week\""
+                    ],
+                    [
+                      "Stretch",
+                      "Slightly beyond your comfort zone",
+                      "Harder datasets each time"
+                    ],
+                    [
+                      "Focus",
+                      "Full attention, no multitasking",
+                      "25-minute focused blocks"
+                    ],
+                    [
+                      "Feedback",
+                      "Know what's right and wrong",
+                      "Answer keys, tutor review, quiz explanations"
+                    ],
+                    [
+                      "Repetition with improvement",
+                      "Repeat, adjusting each time",
+                      "Redo the task faster and cleaner"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Ordinary practice repeats what's easy. Deliberate practice targets what's hard."
+                }
+              ]
+            },
+            {
+              "title": "Practice Ladders",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Build practice projects that get harder step by step."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Level",
+                    "Design example",
+                    "Data example"
+                  ],
+                  "rows": [
+                    [
+                      "1. Copy",
+                      "Recreate a professional flyer exactly",
+                      "Recreate a tutorial's spreadsheet"
+                    ],
+                    [
+                      "2. Modify",
+                      "Change the colours and text for a new brand",
+                      "Use the same formulas on new data"
+                    ],
+                    [
+                      "3. Create",
+                      "Design an original flyer from a brief",
+                      "Answer a business question with new data"
+                    ],
+                    [
+                      "4. Real-world",
+                      "Design for a real client",
+                      "Analyse a real business's records"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Measure Your Improvement",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Lane",
+                    "What to measure"
+                  ],
+                  "rows": [
+                    [
+                      "Typing / admin",
+                      "Words per minute, accuracy"
+                    ],
+                    [
+                      "Design",
+                      "Time per design, feedback scores, before/after quality"
+                    ],
+                    [
+                      "Data",
+                      "Speed of cleaning a dataset, number of functions mastered"
+                    ],
+                    [
+                      "Writing",
+                      "Time per article, edits needed, readability"
+                    ],
+                    [
+                      "Support",
+                      "Quality of replies, response time in practice"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Ada's typing log",
+                  "text": "Ada recorded her typing speed every Friday: 18 → 24 → 31 → 38 words per minute over a month. Seeing the numbers climb kept her practising daily."
+                }
+              ]
+            },
+            {
+              "title": "Avoid Practice Traps",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Don't only practise what you're already good at.",
+                    "Don't skip feedback — practise + check.",
+                    "Don't practise for hours without breaks.",
+                    "Don't compare your day 10 with someone's year 5.",
+                    "Don't wait until you feel \"ready\" to do real-world work."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Practice isn't the thing you do once you're good. It's the thing you do that makes you good.",
+                  "author": "Malcolm Gladwell"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Tutorial without the tutorial",
+                  "steps": [
+                    "Pick a task you learned from a DGG lesson.",
+                    "Do it again without looking at the lesson.",
+                    "Note where you got stuck — that's your practice target."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My practice ladder",
+                  "steps": [
+                    "Choose one key sub-skill in your lane.",
+                    "Design a four-level practice ladder (copy, modify, create, real-world).",
+                    "Complete levels 1 and 2 this week.",
+                    "Record one measurable result to track over time."
+                  ],
+                  "deliverable": "A four-level practice ladder, two completed levels and a baseline measurement."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Deliberate Practice",
+            "youtube": "1-sjUoGO250",
+            "intro": "An animated explanation of deliberate practice and how experts really build mastery.",
+            "caption": "Deliberate Practice: Achieve Mastery in Anything — Sprouts",
+            "watch_for": [
+              "How deliberate practice differs from repetition",
+              "The role of feedback"
+            ],
+            "task": [
+              "Add a feedback step to your practice ladder."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Knowing vs doing and tutorial hell",
+              "The five elements of deliberate practice",
+              "Practice ladders: copy, modify, create, real-world",
+              "Measuring improvement",
+              "Common practice traps"
+            ],
+            "tips": [
+              "Practise without the video",
+              "Target what's hard",
+              "Measure weekly"
+            ],
+            "next": "Lesson 2 — Your Learning Roadmap."
+          },
+          "quiz": [
+            {
+              "q": "What is \"tutorial hell\"?",
+              "options": [
+                "Watching many tutorials but being unable to build alone",
+                "A hard exam",
+                "A broken laptop",
+                "A slow internet connection"
+              ],
+              "answer": 0,
+              "why": "Passive watching without practice."
+            },
+            {
+              "q": "What makes practice deliberate?",
+              "options": [
+                "Specific goals, stretch, focus, feedback and repetition",
+                "Doing only easy tasks",
+                "Watching more videos",
+                "Multitasking"
+              ],
+              "answer": 0,
+              "why": "These elements drive improvement."
+            },
+            {
+              "q": "What is the first level of a practice ladder?",
+              "options": [
+                "Copy",
+                "Real-world client work",
+                "Teaching others",
+                "Quitting"
+              ],
+              "answer": 0,
+              "why": "Copying builds technique first."
+            },
+            {
+              "q": "Why is feedback essential in practice?",
+              "options": [
+                "It shows what's right and wrong",
+                "It's optional",
+                "It slows you down",
+                "It replaces practice"
+              ],
+              "answer": 0,
+              "why": "Without feedback, errors repeat."
+            },
+            {
+              "q": "Which is a practice trap?",
+              "options": [
+                "Only practising what you're good at",
+                "Targeting weaknesses",
+                "Measuring progress",
+                "Taking breaks"
+              ],
+              "answer": 0,
+              "why": "Growth needs stretch."
+            },
+            {
+              "q": "What could a designer measure?",
+              "options": [
+                "Time per design and feedback quality",
+                "Words per minute only",
+                "Number of selfies",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "These reflect design skill."
+            },
+            {
+              "q": "What does \"stretch\" mean in deliberate practice?",
+              "options": [
+                "Working slightly beyond your comfort zone",
+                "Physical exercise only",
+                "Doing what's easy",
+                "Giving up"
+              ],
+              "answer": 0,
+              "why": "Growth happens at the edge of ability."
+            },
+            {
+              "q": "Should you wait until you feel ready for real-world work?",
+              "options": [
+                "No — start with small real tasks",
+                "Yes, wait years",
+                "Never do real work",
+                "Only after a degree"
+              ],
+              "answer": 0,
+              "why": "Real work accelerates learning."
+            },
+            {
+              "type": "theory",
+              "q": "Design a four-level practice ladder for a key skill in your lane and explain how you'll get feedback and measure progress.",
+              "why": "A strong answer names a specific sub-skill, gives concrete copy/modify/create/real-world tasks of increasing difficulty, identifies feedback sources (answer keys, tutor, peers, quiz reviews) and a measurable metric tracked over time."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Your Learning Roadmap",
+          "subtitle": "Plan what to learn next, in what order, with trusted resources.",
+          "minutes": 25,
+          "objectives": [
+            "Break your lane into a step-by-step skill roadmap",
+            "Choose trusted, affordable learning resources",
+            "Understand the value of certificates",
+            "Plan learning milestones for the next six months"
+          ],
+          "pages": [
+            {
+              "title": "Why You Need a Roadmap",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "There are thousands of tutorials online. Without a roadmap, you jump randomly between topics and progress slowly."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Without a roadmap",
+                    "With a roadmap"
+                  ],
+                  "rows": [
+                    [
+                      "Learn random topics",
+                      "Learn in a logical order"
+                    ],
+                    [
+                      "Overwhelmed by choices",
+                      "Know exactly what's next"
+                    ],
+                    [
+                      "Gaps in basics",
+                      "Strong foundations first"
+                    ],
+                    [
+                      "Hard to measure progress",
+                      "Clear milestones"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Example Roadmaps",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Stage",
+                    "Virtual assistant",
+                    "Data analyst"
+                  ],
+                  "rows": [
+                    [
+                      "1. Foundations",
+                      "Computer, typing, email etiquette",
+                      "Computer, typing, spreadsheet basics"
+                    ],
+                    [
+                      "2. Core tools",
+                      "Google Workspace, Calendar, Docs, Sheets",
+                      "Excel formulas, pivot tables, charts"
+                    ],
+                    [
+                      "3. Specialist skills",
+                      "Project tools (Trello/Asana), CRM basics",
+                      "SQL, data cleaning, dashboards (Power BI)"
+                    ],
+                    [
+                      "4. Portfolio",
+                      "SOPs, organised calendars, email templates",
+                      "3 analysis projects with insights"
+                    ],
+                    [
+                      "5. Job-ready",
+                      "Apply, interview, starter clients",
+                      "Apply, interview, freelance data tasks"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Don't skip foundations. Weak basics slow everything later."
+                }
+              ]
+            },
+            {
+              "title": "Trusted Learning Resources",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Resource",
+                    "Good for"
+                  ],
+                  "rows": [
+                    [
+                      "DGG Main and Business programmes",
+                      "Structured, tutor-supported training"
+                    ],
+                    [
+                      "Google Skillshop, Microsoft Learn",
+                      "Free official tool training and badges"
+                    ],
+                    [
+                      "GCF LearnFree",
+                      "Free beginner computer and Office tutorials"
+                    ],
+                    [
+                      "YouTube (trusted channels)",
+                      "Visual walkthroughs"
+                    ],
+                    [
+                      "Official tool help centres",
+                      "Accurate how-to guides"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Be careful with \"courses\" sold on social media promising guaranteed income. Check reviews and the creator's real track record."
+                }
+              ]
+            },
+            {
+              "title": "Certificates: Helpful, Not Magic",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Certificates help…",
+                    "Certificates don't replace…"
+                  ],
+                  "rows": [
+                    [
+                      "Show you completed structured learning",
+                      "A portfolio of real work"
+                    ],
+                    [
+                      "Pass initial CV filters",
+                      "Interview performance"
+                    ],
+                    [
+                      "Build confidence",
+                      "Practical skill"
+                    ],
+                    [
+                      "Add credibility to LinkedIn",
+                      "References and testimonials"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Employers often value a strong portfolio with one relevant certificate more than many certificates with no proof of work."
+                }
+              ]
+            },
+            {
+              "title": "Your Six-Month Milestones",
+              "blocks": [
+                {
+                  "type": "table",
+                  "title": "Example: social media assistant",
+                  "headers": [
+                    "Month",
+                    "Milestone"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Complete Prep courses; master Canva basics"
+                    ],
+                    [
+                      "2",
+                      "Content calendar + 20 portfolio posts"
+                    ],
+                    [
+                      "3",
+                      "Learn Meta Business Suite and basic analytics"
+                    ],
+                    [
+                      "4",
+                      "First starter client and testimonial"
+                    ],
+                    [
+                      "5",
+                      "Short-form video basics (CapCut)"
+                    ],
+                    [
+                      "6",
+                      "Apply for paid roles; 2–3 paying clients"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Halima's roadmap wall",
+                  "text": "Halima printed her six-month roadmap and ticked off each milestone. When she felt lost, the roadmap told her exactly what to do next."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Roadmap order",
+                  "steps": [
+                    "Your tutor gives a shuffled list of skills for one lane.",
+                    "Put them in a logical learning order.",
+                    "Compare and discuss with classmates."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My learning roadmap",
+                  "steps": [
+                    "Write the five stages of your lane's roadmap.",
+                    "Choose one trusted resource for each stage.",
+                    "Set six monthly milestones.",
+                    "Put your roadmap where you'll see it often."
+                  ],
+                  "deliverable": "A five-stage roadmap with resources and six monthly milestones."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Teach Yourself Anything",
+            "youtube": "CnufavbVmTc",
+            "intro": "A study coach shares a blueprint for planning and carrying out self-directed learning.",
+            "caption": "How to Teach Yourself Anything (The Self-Study Blueprint) — The Study Coach",
+            "watch_for": [
+              "Planning what to learn",
+              "Structuring self-study",
+              "Staying on track"
+            ],
+            "task": [
+              "Refine your roadmap with one idea from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why a learning roadmap matters",
+              "Example roadmaps for different lanes",
+              "Trusted, affordable resources",
+              "What certificates can and can't do",
+              "Six-month milestones"
+            ],
+            "tips": [
+              "Foundations first",
+              "Portfolio + certificate beats certificates alone",
+              "Check course sellers' track records"
+            ],
+            "next": "Lesson 3 — Your Next Step: Business or Main Training."
+          },
+          "quiz": [
+            {
+              "q": "Why use a learning roadmap?",
+              "options": [
+                "To learn in a logical order with clear milestones",
+                "To learn randomly",
+                "To avoid learning",
+                "To collect certificates only"
+              ],
+              "answer": 0,
+              "why": "Roadmaps focus progress."
+            },
+            {
+              "q": "What is the first stage in most roadmaps?",
+              "options": [
+                "Foundations",
+                "Job-ready",
+                "Specialist skills",
+                "Retirement"
+              ],
+              "answer": 0,
+              "why": "Strong basics support everything else."
+            },
+            {
+              "q": "Which is a free official tool training source?",
+              "options": [
+                "Microsoft Learn or Google Skillshop",
+                "Random WhatsApp forwards",
+                "Scam courses",
+                "None"
+              ],
+              "answer": 0,
+              "why": "They're official and free."
+            },
+            {
+              "q": "What do certificates NOT replace?",
+              "options": [
+                "A portfolio of real work",
+                "Pieces of paper",
+                "LinkedIn badges",
+                "Course completion"
+              ],
+              "answer": 0,
+              "why": "Proof of work still matters most."
+            },
+            {
+              "q": "What should you check before buying a course on social media?",
+              "options": [
+                "Reviews and the creator's track record",
+                "Only the price",
+                "Only the number of likes",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Many are hype-driven."
+            },
+            {
+              "q": "Which skill comes later for a data analyst?",
+              "options": [
+                "SQL and dashboards",
+                "Basic computer use",
+                "Typing",
+                "Turning on a laptop"
+              ],
+              "answer": 0,
+              "why": "Specialist skills build on foundations."
+            },
+            {
+              "q": "Why set monthly milestones?",
+              "options": [
+                "To measure progress and know what's next",
+                "To feel pressure",
+                "No reason",
+                "To impress friends"
+              ],
+              "answer": 0,
+              "why": "Milestones guide action."
+            },
+            {
+              "q": "Which resource offers free beginner Office tutorials?",
+              "options": [
+                "GCF LearnFree",
+                "Netflix",
+                "TikTok dances",
+                "Bank apps"
+              ],
+              "answer": 0,
+              "why": "GCF LearnFree provides free tutorials."
+            },
+            {
+              "type": "theory",
+              "q": "Write a five-stage learning roadmap for your lane with one trusted resource per stage and six monthly milestones.",
+              "why": "A strong answer orders stages logically (foundations → core tools → specialist → portfolio → job-ready), names credible and affordable resources, and sets specific, realistic monthly milestones including portfolio and real-work goals."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Your Next Step: Business or Main Training",
+          "subtitle": "Decide whether to build a business, deepen career skills — or both.",
+          "minutes": 25,
+          "objectives": [
+            "Compare the employee and entrepreneur paths",
+            "Understand DGG's Business and Main tracks",
+            "Choose your next training step with confidence",
+            "Write a personal transition plan"
+          ],
+          "pages": [
+            {
+              "title": "Two Big Paths",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "After Prep, learners usually go one of two ways: build deep career skills to get hired, or build a business. Many do both over time."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "Career (employee/freelancer)",
+                    "Business (entrepreneur)"
+                  ],
+                  "rows": [
+                    [
+                      "Income",
+                      "Salary or client fees",
+                      "Profit — irregular at first"
+                    ],
+                    [
+                      "Risk",
+                      "Lower",
+                      "Higher"
+                    ],
+                    [
+                      "Control",
+                      "Less — follow employer/client needs",
+                      "More — you decide"
+                    ],
+                    [
+                      "Skills focus",
+                      "Deep expertise in one area",
+                      "Sales, marketing, operations, money management"
+                    ],
+                    [
+                      "Best for",
+                      "Stability and mastery",
+                      "Independence and building something"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "DGG Training Paths",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Track",
+                    "What it offers",
+                    "Good if you…"
+                  ],
+                  "rows": [
+                    [
+                      "Main programmes",
+                      "Deep career skills with Basic → Standard → Advance tiers and certificates",
+                      "Want a job or high-skill freelancing"
+                    ],
+                    [
+                      "Business track",
+                      "Starting and growing a business online: marketing, sales, operations",
+                      "Have or want your own business"
+                    ],
+                    [
+                      "Free & Prep courses",
+                      "Foundations and mindset",
+                      "Need to strengthen basics first"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Talk to your DGG tutor about your lane, roadmap and goals — they'll help you choose the right next programme."
+                }
+              ]
+            },
+            {
+              "title": "Questions to Decide",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Do I need steady income soon? (Career may suit first.)",
+                    "Do I already have a business or product idea? (Business track may suit.)",
+                    "Do I enjoy selling and taking risks? (Business.)",
+                    "Do I prefer mastering one skill deeply? (Career.)",
+                    "Can I combine both — a job now, a business later?"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many successful business owners first built skills and savings as employees or freelancers."
+                }
+              ]
+            },
+            {
+              "title": "Planning the Transition",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Finish your Prep courses and claim your Prep certificate.",
+                    "Review your lane decision and roadmap.",
+                    "Choose your next track and programme with your tutor.",
+                    "Plan the cost, time and schedule.",
+                    "Keep your weekly routine running during the transition — don't take a long break."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Two learners, two paths",
+                  "text": "Ifeanyi chose the Main data programme to become a junior analyst. Grace, who sells fabrics, chose the Business track to move her shop online. A year later, both had grown — in different ways."
+                }
+              ]
+            },
+            {
+              "title": "Keep the Momentum",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Start your next programme within two weeks of finishing Prep.",
+                    "Keep building your portfolio between programmes.",
+                    "Stay in touch with your study group and accountability partner.",
+                    "Celebrate finishing Prep — you've built a strong foundation!"
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "The secret of getting ahead is getting started.",
+                  "author": "Often attributed to Mark Twain"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Path debate",
+                  "steps": [
+                    "Split into \"career first\" and \"business first\" groups.",
+                    "Each group lists three advantages of their path.",
+                    "Discuss who each path suits best."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My transition plan",
+                  "steps": [
+                    "Answer the five decision questions honestly.",
+                    "Choose your next track and programme.",
+                    "Write your transition plan: start date, cost, weekly schedule and first goal.",
+                    "Book a conversation with your tutor to confirm your choice."
+                  ],
+                  "deliverable": "A written transition plan with chosen track, start date, budget and first goal."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Entrepreneur vs Employee",
+            "youtube": "jGbzdSSeA9o",
+            "intro": "A comparison of the entrepreneur and employee mindsets and career paths.",
+            "caption": "Entrepreneur vs Employee - How Do Their Mindsets Compare? — MinionNoMore",
+            "watch_for": [
+              "Differences in mindset",
+              "Risk and reward",
+              "Which suits whom"
+            ],
+            "task": [
+              "Write which mindset you relate to most and why."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Career vs business paths",
+              "DGG Main, Business, Free and Prep tracks",
+              "Questions to guide your decision",
+              "Planning your transition",
+              "Keeping momentum between programmes"
+            ],
+            "tips": [
+              "Talk to your tutor",
+              "Start your next step within two weeks",
+              "Job now, business later is a valid plan"
+            ],
+            "next": "You've completed Smart Online Learning & Navigating Digital Career Paths! Next: your chosen Business or Main programme.",
+            "closing": "Congratulations — you now study smart, understand digital careers and have a clear, realistic path forward."
+          },
+          "quiz": [
+            {
+              "q": "Which path usually has lower risk?",
+              "options": [
+                "Career (employee/freelancer)",
+                "Starting a business",
+                "Both equally",
+                "Neither"
+              ],
+              "answer": 0,
+              "why": "Salaries and client work are more predictable."
+            },
+            {
+              "q": "Which DGG track suits someone wanting to move their shop online?",
+              "options": [
+                "Business track",
+                "Only Free courses",
+                "None",
+                "Main data programme only"
+              ],
+              "answer": 0,
+              "why": "Business focuses on growing businesses online."
+            },
+            {
+              "q": "What tiers do DGG Main programmes have?",
+              "options": [
+                "Basic → Standard → Advance",
+                "Gold → Silver",
+                "Red → Blue",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Main programmes progress through three tiers."
+            },
+            {
+              "q": "Who should help confirm your next programme choice?",
+              "options": [
+                "Your DGG tutor",
+                "A random stranger",
+                "Nobody",
+                "A scam recruiter"
+              ],
+              "answer": 0,
+              "why": "Tutors know your progress and strengths."
+            },
+            {
+              "q": "Can you combine career and business?",
+              "options": [
+                "Yes — e.g. a job now, business later",
+                "No, never",
+                "Only if rich",
+                "Only abroad"
+              ],
+              "answer": 0,
+              "why": "Many people do both over time."
+            },
+            {
+              "q": "When should you start your next programme?",
+              "options": [
+                "Within about two weeks of finishing Prep",
+                "After a year-long break",
+                "Never",
+                "Only when perfect"
+              ],
+              "answer": 0,
+              "why": "Short gaps keep momentum."
+            },
+            {
+              "q": "Which skill set is central to business?",
+              "options": [
+                "Sales, marketing, operations and money management",
+                "Only typing",
+                "Only design",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Businesses need these to grow."
+            },
+            {
+              "q": "What should continue during the transition?",
+              "options": [
+                "Your weekly routine and portfolio building",
+                "Nothing",
+                "Only rest",
+                "Only social media"
+              ],
+              "answer": 0,
+              "why": "Consistency keeps progress going."
+            },
+            {
+              "type": "theory",
+              "q": "Decide whether you'll take the Business or Main track next (or both in sequence). Explain your reasons and write your transition plan with start date, budget, schedule and first goal.",
+              "why": "A strong answer compares the two paths against personal circumstances (income needs, risk, interests, existing business), justifies a clear choice, and gives a concrete transition plan including timing, cost, weekly schedule, first goal and tutor consultation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

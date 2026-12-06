@@ -24,7 +24,7 @@ const FAQS = [
     question:
       "4. Does completing the Business Prep Program make me a CAC Accredited Agent?",
     answer:
-      "No. The Business Prep Program teaches practical compliance execution and awards a D-Global Growthfield certificate of competence, but statutory CAC Accredited Agent and Trademark Attorney status under Nigerian law is restricted to qualified lawyers (NBA), chartered accountants (ICAN/ANAN), and chartered secretaries (ICSAN). Non-accredited graduates operate compliantly either by guiding clients through public self-service portals or by partnering with licensed accredited professionals for formal portal submissions.",
+      "No. The Business Prep Program teaches practical compliance execution and awards a DGG Academy certificate of competence, but statutory CAC Accredited Agent and Trademark Attorney status under Nigerian law is restricted to qualified lawyers (NBA), chartered accountants (ICAN/ANAN), and chartered secretaries (ICSAN). Non-accredited graduates operate compliantly either by guiding clients through public self-service portals or by partnering with licensed accredited professionals for formal portal submissions.",
   },
   {
     question:

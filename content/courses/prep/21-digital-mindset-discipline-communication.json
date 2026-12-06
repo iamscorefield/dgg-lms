@@ -1,0 +1,4796 @@
+{
+  "course_id": 21,
+  "course_title": "Digital Mindset, Discipline, Communication & Goal Setting",
+  "what_you_learn": [
+    "Find a lasting reason (your why) and turn it into clear goals and weekly milestones",
+    "Build discipline with systems, focus techniques and habits that stick",
+    "Take ownership of your progress, mistakes and commitments",
+    "Write clear professional emails, updates and smart questions",
+    "Communicate confidently on calls, video meetings and online groups",
+    "Stay consistent through setbacks, criticism and slow seasons without burning out"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Digital Motivation & Goal Setting",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Find Your \"Why\": Motivation That Lasts",
+          "subtitle": "Turn first-day excitement into a reason strong enough to keep you going.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the difference between intrinsic and extrinsic motivation",
+            "Write a personal \"why\" statement for your digital journey",
+            "Recognise the motivation curve and why excitement fades",
+            "Use your why to make better daily choices"
+          ],
+          "pages": [
+            {
+              "title": "Why Motivation Fades",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Almost everyone starts a new course or skill excited. By week three, many have stopped. The difference between those who finish and those who don't is rarely talent — it's having a strong reason."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Stage",
+                    "How it feels",
+                    "What helps"
+                  ],
+                  "rows": [
+                    [
+                      "Week 1: Excitement",
+                      "\"This is it! I'll study every day!\"",
+                      "Plan realistically — don't overcommit"
+                    ],
+                    [
+                      "Weeks 2–4: The dip",
+                      "Lessons get harder; life gets busy",
+                      "Remember your why; lower the bar, don't quit"
+                    ],
+                    [
+                      "Month 2+: Grit",
+                      "Progress becomes visible",
+                      "Track wins, celebrate small progress"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Feeling less excited after a few weeks is normal — it's not a sign you chose the wrong path."
+                }
+              ]
+            },
+            {
+              "title": "Two Kinds of Motivation",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "Extrinsic",
+                    "Intrinsic"
+                  ],
+                  "rows": [
+                    [
+                      "Comes from",
+                      "Outside rewards or pressure",
+                      "Inside: meaning, curiosity, growth"
+                    ],
+                    [
+                      "Examples",
+                      "Money, praise, certificates, fear of failing",
+                      "Love of solving problems, wanting to support family, pride in good work"
+                    ],
+                    [
+                      "Strength",
+                      "Strong push to start",
+                      "Keeps you going long-term"
+                    ],
+                    [
+                      "Weakness",
+                      "Fades when the reward is far away",
+                      "Needs reflection to discover"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use both. Let money and certificates push you, but connect them to a deeper personal reason."
+                }
+              ]
+            },
+            {
+              "title": "Discover Your Why",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ask yourself **\"Why?\" five times** to go from surface reasons to your real one."
+                },
+                {
+                  "type": "code",
+                  "text": "Why do I want digital skills?  → To get a remote job.\nWhy?  → To earn better money.\nWhy?  → So I can stop depending on my parents.\nWhy?  → Because I want to support my younger siblings' education.\nWhy?  → Because I want to be the person who opens doors for my family.\n\nMy WHY: I'm building digital skills to become independent and open doors for my family."
+                },
+                {
+                  "type": "tip",
+                  "text": "Your why should make you feel something. If it doesn't move you, keep digging."
+                }
+              ]
+            },
+            {
+              "title": "Make Your Why Visible",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write it on a sticky note on your laptop or wall.",
+                    "Set it as your phone lock screen.",
+                    "Read it before every study session.",
+                    "Share it with an accountability partner.",
+                    "Add a photo that represents it (family, dream workspace, business)."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Tobi's lock screen",
+                  "text": "Tobi set a photo of his mother's shop as his phone wallpaper with the words \"Build skills to grow Mum's business online.\" Every time he reached for social media, he saw it — and often opened his DGG lesson instead."
+                }
+              ]
+            },
+            {
+              "title": "Using Your Why Daily",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Moment",
+                    "Ask yourself"
+                  ],
+                  "rows": [
+                    [
+                      "Feeling lazy",
+                      "\"Will this choice bring me closer to my why?\""
+                    ],
+                    [
+                      "Tempted to scroll",
+                      "\"Is 30 minutes of scrolling worth more than my goal?\""
+                    ],
+                    [
+                      "Lesson feels hard",
+                      "\"Who am I doing this for?\""
+                    ],
+                    [
+                      "Someone discourages you",
+                      "\"Their opinion doesn't change my reason.\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "He who has a why to live can bear almost any how.",
+                  "author": "Friedrich Nietzsche"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Five whys",
+                  "steps": [
+                    "Write why you joined this course.",
+                    "Ask \"Why?\" five times, writing each answer.",
+                    "Share your final why with a partner (only if comfortable)."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My why, made visible",
+                  "steps": [
+                    "Write your why statement in one or two sentences.",
+                    "List three extrinsic and three intrinsic motivators for your journey.",
+                    "Put your why somewhere you'll see it daily (lock screen, wall, laptop).",
+                    "Read it before each study session this week and note how it affects you."
+                  ],
+                  "deliverable": "A written why statement, a motivator list and a photo of where your why is displayed."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Start With Why",
+            "youtube": "F6CErhagSuI",
+            "intro": "Simon Sinek explains why starting with \"why\" inspires action and commitment.",
+            "caption": "Engage and Inspire: Simon Sinek's Guide to Starting with Why — Simon Sinek",
+            "watch_for": [
+              "Why purpose drives action",
+              "The golden circle idea"
+            ],
+            "task": [
+              "Rewrite your why statement after watching."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why motivation fades and the motivation curve",
+              "Intrinsic vs extrinsic motivation",
+              "The five whys technique",
+              "Making your why visible",
+              "Using your why in daily decisions"
+            ],
+            "tips": [
+              "Ask why five times",
+              "Put your why on your lock screen",
+              "Lower the bar on hard days — don't quit"
+            ],
+            "next": "Lesson 2 — From Big Dreams to Weekly Milestones."
+          },
+          "quiz": [
+            {
+              "q": "What is intrinsic motivation?",
+              "options": [
+                "Motivation from inside — meaning, curiosity, growth",
+                "Motivation from money only",
+                "Fear of punishment",
+                "Peer pressure"
+              ],
+              "answer": 0,
+              "why": "Intrinsic motivation comes from within."
+            },
+            {
+              "q": "Which is an extrinsic motivator?",
+              "options": [
+                "A certificate or salary",
+                "Love of learning",
+                "Personal pride",
+                "Curiosity"
+              ],
+              "answer": 0,
+              "why": "External rewards are extrinsic."
+            },
+            {
+              "q": "What usually happens in weeks 2–4 of learning?",
+              "options": [
+                "A motivation dip as things get harder",
+                "Instant mastery",
+                "Nothing changes",
+                "Motivation always increases"
+              ],
+              "answer": 0,
+              "why": "The dip is normal and expected."
+            },
+            {
+              "q": "What is the five whys technique?",
+              "options": [
+                "Asking \"why\" repeatedly to find your deeper reason",
+                "Five reasons to quit",
+                "A typing test",
+                "A math formula"
+              ],
+              "answer": 0,
+              "why": "It digs from surface reasons to real motivation."
+            },
+            {
+              "q": "Which motivation keeps you going long-term?",
+              "options": [
+                "Intrinsic",
+                "Only extrinsic",
+                "Neither",
+                "Peer pressure"
+              ],
+              "answer": 0,
+              "why": "Inner meaning lasts beyond rewards."
+            },
+            {
+              "q": "What's a good way to keep your why visible?",
+              "options": [
+                "Set it as your phone lock screen",
+                "Hide it in a drawer",
+                "Forget it",
+                "Tell nobody and never write it"
+              ],
+              "answer": 0,
+              "why": "Seeing it daily reminds you."
+            },
+            {
+              "q": "On a hard day, the best response is often to…",
+              "options": [
+                "Lower the bar but still do something",
+                "Quit completely",
+                "Wait for motivation to return",
+                "Blame others"
+              ],
+              "answer": 0,
+              "why": "Small progress keeps momentum alive."
+            },
+            {
+              "q": "Feeling less excited after a few weeks means…",
+              "options": [
+                "It's normal — keep going",
+                "You chose the wrong path",
+                "You should stop",
+                "You're not talented"
+              ],
+              "answer": 0,
+              "why": "Excitement naturally fades; commitment carries you."
+            },
+            {
+              "type": "theory",
+              "q": "Use the five whys to discover your reason for learning digital skills. Write each step and your final why statement, then explain how you'll use it on days you don't feel like studying.",
+              "why": "A strong answer shows five honest, progressively deeper answers, ends with a meaningful personal why statement, and describes practical daily uses (visible reminders, pre-study reading, decision questions, lowering the bar instead of quitting)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "From Big Dreams to Weekly Milestones",
+          "subtitle": "Build a goal ladder from your vision down to what you'll do this week.",
+          "minutes": 30,
+          "objectives": [
+            "Build a goal ladder: vision, yearly, quarterly, weekly",
+            "Break big goals into small, specific tasks",
+            "Prioritise tasks that move you forward most",
+            "Plan a realistic week around your goals"
+          ],
+          "pages": [
+            {
+              "title": "The Goal Ladder",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Big dreams feel overwhelming. A goal ladder connects your dream to what you'll do today."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Level",
+                    "Time frame",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Vision",
+                      "3–5 years",
+                      "Run my own digital marketing agency"
+                    ],
+                    [
+                      "Yearly goal",
+                      "12 months",
+                      "Get 5 regular social media clients"
+                    ],
+                    [
+                      "Quarterly milestone",
+                      "3 months",
+                      "Finish DGG training and complete 3 portfolio projects"
+                    ],
+                    [
+                      "Weekly target",
+                      "7 days",
+                      "Complete 2 lessons and design 5 practice posts"
+                    ],
+                    [
+                      "Daily action",
+                      "Today",
+                      "Study 1 hour and design 1 post"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If you can't see how today's task connects to your vision, ask whether it's worth doing."
+                }
+              ]
+            },
+            {
+              "title": "Breaking Goals Down",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A task is small enough when you know exactly how to start it and can finish it in one sitting."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Too big",
+                    "Broken down"
+                  ],
+                  "rows": [
+                    [
+                      "Learn Excel",
+                      "Watch lesson on SUM → practise 10 formulas → build a budget sheet"
+                    ],
+                    [
+                      "Build a portfolio",
+                      "Choose platform → write bio → add first case study"
+                    ],
+                    [
+                      "Get a client",
+                      "List 10 prospects → write offer → send 3 messages today"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Starting is the hardest part. A tiny first step (\"open the file\") makes the rest much easier."
+                }
+              ]
+            },
+            {
+              "title": "Prioritise What Matters",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Use the **Eisenhower Matrix** to sort tasks by urgency and importance."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "Urgent",
+                    "Not urgent"
+                  ],
+                  "rows": [
+                    [
+                      "Important",
+                      "DO now (assignment due today)",
+                      "SCHEDULE (portfolio project, skill practice)"
+                    ],
+                    [
+                      "Not important",
+                      "DELEGATE or keep short (some messages)",
+                      "DROP (endless scrolling)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Growth lives in **Important but Not Urgent**. Schedule it, or it will never happen."
+                }
+              ]
+            },
+            {
+              "title": "Plan a Realistic Week",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "On Sunday, look at your quarterly milestone.",
+                    "Choose 3 weekly targets that move you toward it.",
+                    "Break each target into daily actions.",
+                    "Put them in your calendar at specific times.",
+                    "Leave buffer time for power cuts, data issues and family duties."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Overplanning is a trap. If you planned 20 hours and only have 8, you'll feel like a failure. Plan for 70–80% of your real available time."
+                }
+              ]
+            },
+            {
+              "title": "Example: Grace's Week",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Day",
+                    "Action",
+                    "Time"
+                  ],
+                  "rows": [
+                    [
+                      "Mon",
+                      "DGG lesson: formulas",
+                      "7–8 p.m."
+                    ],
+                    [
+                      "Tue",
+                      "Practise 10 formulas",
+                      "7–8 p.m."
+                    ],
+                    [
+                      "Wed",
+                      "Rest / family",
+                      "—"
+                    ],
+                    [
+                      "Thu",
+                      "Build budget tracker",
+                      "7–8:30 p.m."
+                    ],
+                    [
+                      "Sat",
+                      "Write case study + LinkedIn post",
+                      "10 a.m.–12 p.m."
+                    ],
+                    [
+                      "Sun",
+                      "Review week, plan next",
+                      "6–6:30 p.m."
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Why it worked",
+                  "text": "Grace planned only six hours because she works in a shop all day. She completed every target and felt proud — instead of planning 20 hours and feeling guilty."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Build the ladder",
+                  "steps": [
+                    "Write your 3–5-year vision in one sentence.",
+                    "Write one yearly goal and one quarterly milestone under it.",
+                    "Compare ladders with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My goal ladder & week plan",
+                  "steps": [
+                    "Complete all five levels of your goal ladder.",
+                    "Sort this week's tasks into the Eisenhower Matrix.",
+                    "Plan next week with 3 targets and daily actions in your calendar.",
+                    "Plan only 70–80% of your available time."
+                  ],
+                  "deliverable": "A five-level goal ladder, a sorted task matrix and a scheduled weekly plan."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Achieve Your Most Ambitious Goals",
+            "youtube": "TQMbvJNRpLE",
+            "intro": "Stephen Duneier explains how breaking big goals into small, manageable decisions leads to extraordinary results.",
+            "caption": "How to Achieve Your Most Ambitious Goals — Stephen Duneier, TEDxTucson",
+            "watch_for": [
+              "Breaking tasks into tiny pieces",
+              "Small changes, big results"
+            ],
+            "task": [
+              "Break one of your weekly targets into even smaller steps."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The goal ladder from vision to daily action",
+              "Breaking big goals into small tasks",
+              "Prioritising with the Eisenhower Matrix",
+              "Planning a realistic week",
+              "A real example of a balanced weekly plan"
+            ],
+            "tips": [
+              "Schedule important-not-urgent work",
+              "Plan 70–80% of your time",
+              "Make the first step tiny"
+            ],
+            "next": "Lesson 3 — Tracking Progress & Staying Motivated."
+          },
+          "quiz": [
+            {
+              "q": "What is the top level of the goal ladder?",
+              "options": [
+                "Vision",
+                "Daily action",
+                "Weekly target",
+                "Monday"
+              ],
+              "answer": 0,
+              "why": "The vision is your long-term destination."
+            },
+            {
+              "q": "When is a task small enough?",
+              "options": [
+                "When you know how to start and can finish it in one sitting",
+                "When it takes a year",
+                "When it's vague",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Clear, finishable tasks are easy to begin."
+            },
+            {
+              "q": "In the Eisenhower Matrix, where does skill practice usually belong?",
+              "options": [
+                "Important, not urgent — schedule it",
+                "Drop it",
+                "Urgent, not important",
+                "Delegate it"
+              ],
+              "answer": 0,
+              "why": "Growth work is important but rarely urgent."
+            },
+            {
+              "q": "What should you do with endless scrolling?",
+              "options": [
+                "Drop it",
+                "Schedule more",
+                "Do it first",
+                "Delegate it"
+              ],
+              "answer": 0,
+              "why": "Not urgent and not important."
+            },
+            {
+              "q": "How much of your available time should you plan?",
+              "options": [
+                "About 70–80%",
+                "150%",
+                "10%",
+                "Every minute"
+              ],
+              "answer": 0,
+              "why": "Buffers handle real-life interruptions."
+            },
+            {
+              "q": "Why leave buffer time?",
+              "options": [
+                "For power cuts, data issues and family duties",
+                "To be lazy",
+                "It's not needed",
+                "To watch more films"
+              ],
+              "answer": 0,
+              "why": "Life in Nigeria needs flexibility."
+            },
+            {
+              "q": "When should you plan your week?",
+              "options": [
+                "Sunday (or a set weekly day)",
+                "Never",
+                "Randomly",
+                "Only on holidays"
+              ],
+              "answer": 0,
+              "why": "A fixed planning day builds a habit."
+            },
+            {
+              "q": "Which is a well-broken-down task?",
+              "options": [
+                "Learn Excel",
+                "Practise 10 SUM formulas today",
+                "Become rich",
+                "Be better"
+              ],
+              "answer": 1,
+              "why": "It's specific and finishable."
+            },
+            {
+              "type": "theory",
+              "q": "Write your complete goal ladder (vision, yearly, quarterly, weekly, daily) and explain how you'll protect time for important-but-not-urgent tasks.",
+              "why": "A strong answer gives a coherent ladder where each level supports the one above with specific, measurable items, and describes scheduling growth work at fixed times, limiting distractions and planning realistic buffers."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Tracking Progress & Staying Motivated",
+          "subtitle": "Make progress visible so motivation grows instead of fading.",
+          "minutes": 25,
+          "objectives": [
+            "Build a simple habit and progress tracker",
+            "Celebrate small wins in healthy ways",
+            "Use accountability to stay on track",
+            "Review progress weekly and adjust"
+          ],
+          "pages": [
+            {
+              "title": "The Progress Principle",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Nothing motivates like seeing yourself move forward. When progress is invisible, people quit — even when they're improving."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Research on workplace motivation found that the single biggest motivator on a good day was making progress in meaningful work — even small progress."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Tick off completed lessons in a tracker.",
+                    "Keep a \"Done\" list, not just a to-do list.",
+                    "Save before-and-after examples of your work.",
+                    "Record your typing speed, quiz scores or project count over time."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Build a Simple Tracker",
+              "blocks": [
+                {
+                  "type": "table",
+                  "title": "Example habit tracker (Google Sheets)",
+                  "headers": [
+                    "Habit",
+                    "Mon",
+                    "Tue",
+                    "Wed",
+                    "Thu",
+                    "Fri",
+                    "Sat",
+                    "Sun"
+                  ],
+                  "rows": [
+                    [
+                      "Study 1 hour",
+                      "✔",
+                      "✔",
+                      "",
+                      "✔",
+                      "✔",
+                      "✔",
+                      ""
+                    ],
+                    [
+                      "Practise skill 30 min",
+                      "✔",
+                      "",
+                      "✔",
+                      "✔",
+                      "",
+                      "✔",
+                      ""
+                    ],
+                    [
+                      "No phone first hour",
+                      "✔",
+                      "✔",
+                      "✔",
+                      "",
+                      "✔",
+                      "✔",
+                      "✔"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use checkboxes (Insert → Checkbox in Google Sheets) and conditional formatting to turn ticked cells green."
+                }
+              ]
+            },
+            {
+              "title": "Celebrate Small Wins",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Win",
+                    "Healthy celebration"
+                  ],
+                  "rows": [
+                    [
+                      "Finished a module",
+                      "Favourite meal or snack"
+                    ],
+                    [
+                      "Kept a 7-day streak",
+                      "A guilt-free movie night"
+                    ],
+                    [
+                      "Published first portfolio piece",
+                      "Share it with family and friends"
+                    ],
+                    [
+                      "Got first client",
+                      "Small treat + thank the people who helped"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Avoid rewards that undo progress — e.g. \"I studied for 1 hour, so I'll scroll for 4\"."
+                }
+              ]
+            },
+            {
+              "title": "Accountability Works",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Accountability partner:** a classmate you check in with weekly.",
+                    "**Study group:** DGG group study sessions keep you on schedule.",
+                    "**Public commitment:** tell people your goal and update them.",
+                    "**Tutor check-ins:** share your progress and ask for guidance."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Ada and Bisi's Sunday check-in",
+                  "text": "Ada and Bisi send each other a three-line WhatsApp every Sunday: what I did, what I'll do next week, where I need help. Neither wants to report \"nothing\" — so both keep going."
+                }
+              ]
+            },
+            {
+              "title": "The Weekly Review",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "What did I complete this week? (Celebrate it.)",
+                    "What did I not complete — and why?",
+                    "What got in my way? (Power, data, time, distractions, mood?)",
+                    "What will I change next week?",
+                    "What are my top 3 targets for next week?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep reviews short — 15–20 minutes. The goal is to adjust, not to judge yourself."
+                },
+                {
+                  "type": "quote",
+                  "text": "What gets measured gets managed.",
+                  "author": "Common management saying"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Done list",
+                  "steps": [
+                    "List everything you've learned or completed since joining DGG.",
+                    "Share three items with the class.",
+                    "Notice how much progress you've already made."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Track it",
+                  "steps": [
+                    "Create a habit tracker in Google Sheets with three habits and checkboxes.",
+                    "Find an accountability partner and agree on a weekly check-in.",
+                    "Choose healthy rewards for three milestones.",
+                    "Complete your first weekly review at the end of the week."
+                  ],
+                  "deliverable": "A working habit tracker, an accountability agreement and one completed weekly review."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Create a Habit Tracker in Google Sheets",
+            "youtube": "S7vsxx83HUg",
+            "intro": "A five-minute tutorial on building a habit tracker with checkboxes in Google Sheets.",
+            "caption": "Create a HABIT TRACKER with Google Sheets! — Jeremy's Tutorials",
+            "watch_for": [
+              "Adding checkboxes",
+              "Calculating progress",
+              "Making it visual"
+            ],
+            "task": [
+              "Build your tracker following the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The progress principle",
+              "Building a simple habit tracker",
+              "Healthy ways to celebrate wins",
+              "Accountability partners, groups and tutors",
+              "The five-question weekly review"
+            ],
+            "tips": [
+              "Keep a Done list",
+              "Check in weekly with a partner",
+              "Review to adjust, not to judge"
+            ],
+            "next": "Module 2 — Discipline & Self-Discipline.",
+            "closing": "Module 1 complete! You now have a clear why, a goal ladder and a system for tracking progress."
+          },
+          "quiz": [
+            {
+              "q": "What is the progress principle?",
+              "options": [
+                "Seeing progress in meaningful work boosts motivation",
+                "Progress is impossible",
+                "Only results matter",
+                "Never track anything"
+              ],
+              "answer": 0,
+              "why": "Visible progress fuels motivation."
+            },
+            {
+              "q": "What is a Done list?",
+              "options": [
+                "A list of what you've completed",
+                "A list of excuses",
+                "A shopping list",
+                "A list of other people's tasks"
+              ],
+              "answer": 0,
+              "why": "It makes progress visible."
+            },
+            {
+              "q": "Which reward undoes progress?",
+              "options": [
+                "Scrolling for 4 hours after studying 1 hour",
+                "A favourite meal",
+                "Sharing your work with family",
+                "A movie night after a 7-day streak"
+              ],
+              "answer": 0,
+              "why": "It wastes the time you gained."
+            },
+            {
+              "q": "What is an accountability partner?",
+              "options": [
+                "Someone you check in with on goals regularly",
+                "A bank officer",
+                "A rival",
+                "A scammer"
+              ],
+              "answer": 0,
+              "why": "Partners keep each other committed."
+            },
+            {
+              "q": "How long should a weekly review take?",
+              "options": [
+                "About 15–20 minutes",
+                "5 hours",
+                "1 second",
+                "All weekend"
+              ],
+              "answer": 0,
+              "why": "Short reviews are sustainable."
+            },
+            {
+              "q": "What is the main purpose of a weekly review?",
+              "options": [
+                "To adjust your plan",
+                "To punish yourself",
+                "To compare with others",
+                "To give up"
+              ],
+              "answer": 0,
+              "why": "Reviews help you improve."
+            },
+            {
+              "q": "In Google Sheets, how do you add tick boxes?",
+              "options": [
+                "Insert → Checkbox",
+                "File → Print",
+                "Edit → Delete",
+                "View → Zoom"
+              ],
+              "answer": 0,
+              "why": "Checkboxes make trackers easy."
+            },
+            {
+              "q": "Which is a good weekly review question?",
+              "options": [
+                "What got in my way and what will I change?",
+                "Why am I useless?",
+                "Who's better than me?",
+                "None"
+              ],
+              "answer": 0,
+              "why": "It focuses on learning and adjustment."
+            },
+            {
+              "type": "theory",
+              "q": "Describe the tracking system you'll use for the next month: what you'll track, how, who will hold you accountable and how you'll reward progress.",
+              "why": "A strong answer names 2–4 meaningful habits/metrics, a concrete tool (e.g. Google Sheets with checkboxes), a specific accountability partner/group and check-in rhythm, healthy rewards tied to milestones, and a weekly review routine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Discipline & Inculcate Self-Discipline",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Discipline vs Motivation: Building Systems",
+          "subtitle": "Learn why discipline — not mood — carries you to your goals.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the difference between motivation and discipline",
+            "Understand why systems beat willpower",
+            "Design a simple daily routine for learning",
+            "Use the two-minute rule to beat procrastination"
+          ],
+          "pages": [
+            {
+              "title": "Motivation Is a Visitor",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Motivation comes and goes like a visitor. Discipline is the resident who stays and keeps the house running."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "Motivation",
+                    "Discipline"
+                  ],
+                  "rows": [
+                    [
+                      "What it is",
+                      "A feeling of wanting to act",
+                      "Doing what you planned, whether you feel like it or not"
+                    ],
+                    [
+                      "Reliability",
+                      "Unpredictable",
+                      "Dependable"
+                    ],
+                    [
+                      "Depends on",
+                      "Mood, energy, inspiration",
+                      "Habits, routines, commitment"
+                    ],
+                    [
+                      "Best use",
+                      "Starting",
+                      "Finishing"
+                    ]
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Discipline is choosing between what you want now and what you want most.",
+                  "author": "Often attributed to Abraham Lincoln"
+                }
+              ]
+            },
+            {
+              "title": "Systems Beat Willpower",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Willpower is like a phone battery — it runs down during the day. **Systems** reduce how much willpower you need by making good choices automatic."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Relying on willpower",
+                    "Using a system"
+                  ],
+                  "rows": [
+                    [
+                      "\"I'll study when I have time\"",
+                      "\"I study 7–8 p.m. every weekday\""
+                    ],
+                    [
+                      "\"I'll try not to use my phone\"",
+                      "Phone charges in another room during study"
+                    ],
+                    [
+                      "\"I'll remember to practise\"",
+                      "Daily alarm + habit tracker"
+                    ],
+                    [
+                      "\"I'll find my notes later\"",
+                      "One folder for every course, always"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Do your most important task early in your planned time, before your willpower battery runs low."
+                }
+              ]
+            },
+            {
+              "title": "Design Your Daily Learning Routine",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Fixed time:** choose a regular slot (e.g. 6–7 a.m. before work, or 8–9 p.m.).",
+                    "**Fixed place:** the same quiet corner or desk.",
+                    "**Start ritual:** e.g. water, open DGG dashboard, read your why.",
+                    "**Focus block:** 25–50 minutes of one task.",
+                    "**End ritual:** write what you did and the first step for tomorrow."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Writing tomorrow's first step before you stop makes it much easier to start the next day."
+                }
+              ]
+            },
+            {
+              "title": "Beating Procrastination",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Reason you delay",
+                    "Fix"
+                  ],
+                  "rows": [
+                    [
+                      "Task feels too big",
+                      "Break it into a tiny first step"
+                    ],
+                    [
+                      "Fear of doing it badly",
+                      "Allow a rough first draft"
+                    ],
+                    [
+                      "Boring task",
+                      "Pair it with music or a reward afterwards"
+                    ],
+                    [
+                      "Unclear what to do",
+                      "Write the next physical action: \"Open the file and type the title\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "**The two-minute rule:** if a habit feels hard, start with a two-minute version — \"open the lesson\" or \"type one formula\". Starting is often all you need."
+                }
+              ]
+            },
+            {
+              "title": "Discipline in Real Life",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Ibrahim, the tricycle rider",
+                  "text": "Ibrahim rides a keke from 7 a.m. to 5 p.m. He decided to study from 9 to 10 p.m. every weekday, phone on silent, in the same corner of his room. Some nights he only managed 20 minutes — but he never skipped. In four months he completed his Prep courses and landed a part-time data entry role."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Never miss twice — if you miss a day, return the next.",
+                    "Shrink the task on bad days instead of skipping.",
+                    "Judge yourself by consistency, not perfection."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Willpower to system",
+                  "steps": [
+                    "Write three \"I'll try to…\" intentions you've had before.",
+                    "Turn each into a system with a time, place or tool.",
+                    "Share one with the class."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My learning routine",
+                  "steps": [
+                    "Choose your fixed study time and place.",
+                    "Write your start ritual and end ritual.",
+                    "Follow the routine for five days and tick it in your habit tracker.",
+                    "Note which day was hardest and what helped you continue."
+                  ],
+                  "deliverable": "A written routine and five days of tracked practice with one reflection."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Motivation vs Discipline",
+            "youtube": "H9ySUK4IY5k",
+            "intro": "South African entrepreneur Vusi Thembekwayo explains why discipline matters more than motivation.",
+            "caption": "Motivation vs Discipline - Vusi Thembekwayo — The Life Motivation",
+            "watch_for": [
+              "Why motivation isn't enough",
+              "What discipline looks like daily"
+            ],
+            "task": [
+              "Write one sentence from the video that inspires you and add it to your routine."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The difference between motivation and discipline",
+              "Why systems beat willpower",
+              "A five-step daily learning routine",
+              "Beating procrastination and the two-minute rule",
+              "Never missing twice"
+            ],
+            "tips": [
+              "Fixed time + fixed place",
+              "Write tomorrow's first step",
+              "Never miss twice"
+            ],
+            "next": "Lesson 2 — Beating Distractions & Building Focus."
+          },
+          "quiz": [
+            {
+              "q": "What is discipline?",
+              "options": [
+                "Doing what you planned whether or not you feel like it",
+                "A feeling of excitement",
+                "Waiting for inspiration",
+                "Working only when happy"
+              ],
+              "answer": 0,
+              "why": "Discipline doesn't depend on mood."
+            },
+            {
+              "q": "Why do systems beat willpower?",
+              "options": [
+                "They make good choices automatic",
+                "Willpower is unlimited",
+                "Systems are expensive",
+                "They're not better"
+              ],
+              "answer": 0,
+              "why": "Systems reduce the need for willpower."
+            },
+            {
+              "q": "Which is a system rather than willpower?",
+              "options": [
+                "Phone charges in another room during study",
+                "I'll try not to use my phone",
+                "I hope to study",
+                "Maybe later"
+              ],
+              "answer": 0,
+              "why": "It changes the environment, not just intention."
+            },
+            {
+              "q": "What is the two-minute rule?",
+              "options": [
+                "Start with a two-minute version of a habit",
+                "Study only two minutes a year",
+                "Take two-minute breaks every minute",
+                "Reply to messages in two minutes"
+              ],
+              "answer": 0,
+              "why": "Tiny starts beat procrastination."
+            },
+            {
+              "q": "What does \"never miss twice\" mean?",
+              "options": [
+                "If you miss a day, get back on track the next day",
+                "Never miss anything ever",
+                "Miss two days in a row",
+                "Skip every second day"
+              ],
+              "answer": 0,
+              "why": "One miss is an accident; two starts a new habit."
+            },
+            {
+              "q": "What's a good end-of-session ritual?",
+              "options": [
+                "Write what you did and tomorrow's first step",
+                "Throw away notes",
+                "Scroll for two hours",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "It makes restarting easy."
+            },
+            {
+              "q": "A task feels too big. The best fix is…",
+              "options": [
+                "Break it into a tiny first step",
+                "Avoid it",
+                "Wait for motivation",
+                "Do it next year"
+              ],
+              "answer": 0,
+              "why": "Small steps are easier to start."
+            },
+            {
+              "q": "On a bad day, you should…",
+              "options": [
+                "Shrink the task instead of skipping",
+                "Quit entirely",
+                "Blame others",
+                "Plan a bigger task"
+              ],
+              "answer": 0,
+              "why": "Small action keeps the habit alive."
+            },
+            {
+              "type": "theory",
+              "q": "Describe your daily learning system: time, place, start ritual, focus block and end ritual. Explain how it will help you study even when you're not motivated.",
+              "why": "A strong answer specifies a realistic fixed time and place, concrete start/end rituals, a focus technique and environmental controls, and explains how routines reduce reliance on mood (automatic cues, tiny starts, never miss twice)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Beating Distractions & Building Focus",
+          "subtitle": "Take back your attention from notifications, scrolling and noise.",
+          "minutes": 30,
+          "objectives": [
+            "Identify your biggest digital and environmental distractions",
+            "Use phone and app settings to reduce interruptions",
+            "Apply the Pomodoro Technique for focused work",
+            "Create a distraction-free study environment"
+          ],
+          "pages": [
+            {
+              "title": "Your Attention Is Valuable",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Social media apps are designed by smart engineers to keep you scrolling. Focus is now a competitive advantage."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Distraction",
+                    "How it steals focus"
+                  ],
+                  "rows": [
+                    [
+                      "Notifications",
+                      "Every ping pulls attention away; refocusing takes minutes"
+                    ],
+                    [
+                      "Endless feeds",
+                      "TikTok, Instagram and X have no natural stopping point"
+                    ],
+                    [
+                      "Multitasking",
+                      "Switching tasks lowers quality and speed"
+                    ],
+                    [
+                      "Noise and interruptions",
+                      "Generators, TV, people asking for favours"
+                    ],
+                    [
+                      "Your own thoughts",
+                      "Worries, to-dos and daydreams"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Research suggests it can take many minutes to fully refocus after an interruption — so ten small interruptions can destroy an hour."
+                }
+              ]
+            },
+            {
+              "title": "Tame Your Phone",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Setting",
+                    "Where"
+                  ],
+                  "rows": [
+                    [
+                      "Do Not Disturb / Focus mode",
+                      "Android: Quick settings; iPhone: Control Centre → Focus"
+                    ],
+                    [
+                      "Turn off non-essential notifications",
+                      "Settings → Notifications → per app"
+                    ],
+                    [
+                      "Screen time limits",
+                      "Android: Digital Wellbeing; iPhone: Screen Time"
+                    ],
+                    [
+                      "Grayscale mode",
+                      "Makes apps less attractive (Accessibility / Bedtime mode)"
+                    ],
+                    [
+                      "Move social apps off home screen",
+                      "Long-press → remove from home screen"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Check your Screen Time report. Seeing \"5 hours on TikTok\" is often the wake-up call people need."
+                }
+              ]
+            },
+            {
+              "title": "The Pomodoro Technique",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Choose one task.",
+                    "Set a timer for **25 minutes** and work only on that task.",
+                    "When distracting thoughts come, jot them on paper and return to the task.",
+                    "Take a **5-minute break** — stand, stretch, drink water.",
+                    "After four rounds, take a longer 15–30-minute break."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Data costs and power cuts? Download lessons or materials first, then do offline Pomodoros."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The technique is named after the tomato-shaped kitchen timer its creator, Francesco Cirillo, used as a student."
+                }
+              ]
+            },
+            {
+              "title": "Design Your Environment",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clear your desk of everything except what you need.",
+                    "Close unrelated browser tabs before starting.",
+                    "Use earphones or quiet background music without lyrics.",
+                    "Tell family your study hours: \"From 8 to 9 I'm studying — please call me after.\"",
+                    "Keep water and notes close so you don't need to get up."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Zainab's door sign",
+                  "text": "Zainab shares a room with two sisters. She made a small sign — \"Studying until 9 p.m. 🙏🏾\" — and hung it on the door. Her sisters respected it, and her focus improved immediately."
+                }
+              ]
+            },
+            {
+              "title": "Single-Tasking & Deep Work",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Deep work** means concentrating fully on a demanding task without distraction. It's how you learn hard skills fast and produce quality work."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shallow work",
+                    "Deep work"
+                  ],
+                  "rows": [
+                    [
+                      "Replying to messages",
+                      "Building a spreadsheet model"
+                    ],
+                    [
+                      "Scrolling for ideas",
+                      "Designing a portfolio piece"
+                    ],
+                    [
+                      "Checking email often",
+                      "Writing a case study"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Batch shallow work: check messages at set times (e.g. 12 p.m. and 5 p.m.) instead of all day."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Screen time truth",
+                  "steps": [
+                    "Open your phone's screen time report.",
+                    "Write your top three apps and daily hours.",
+                    "Decide one realistic limit and set it now."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Focus challenge",
+                  "steps": [
+                    "Turn on Focus/Do Not Disturb mode and silence non-essential notifications.",
+                    "Complete four Pomodoro rounds on a DGG lesson or project.",
+                    "Record how many distractions you wrote down during each round.",
+                    "Write one change you'll make to your environment."
+                  ],
+                  "deliverable": "Four completed Pomodoros, a distraction log and an environment improvement note."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Get Your Brain to Focus",
+            "youtube": "Hu4Yvq-g7_Y",
+            "intro": "Productivity expert Chris Bailey explains why our brains get distracted and how to train attention.",
+            "caption": "How to Get Your Brain to Focus — Chris Bailey, TEDxManchester",
+            "watch_for": [
+              "Why we crave distraction",
+              "Training your attention",
+              "The value of boredom"
+            ],
+            "task": [
+              "Try one focus idea from the video during your next study session."
+            ]
+          },
+          "back": {
+            "covered": [
+              "How distractions steal attention",
+              "Phone settings for focus",
+              "The Pomodoro Technique",
+              "Designing a distraction-free environment",
+              "Deep work vs shallow work"
+            ],
+            "tips": [
+              "25 minutes on, 5 off",
+              "Batch messages at set times",
+              "Tell family your study hours"
+            ],
+            "next": "Lesson 3 — Habits That Stick."
+          },
+          "quiz": [
+            {
+              "q": "How long is one standard Pomodoro focus block?",
+              "options": [
+                "25 minutes",
+                "2 hours",
+                "5 seconds",
+                "1 minute"
+              ],
+              "answer": 0,
+              "why": "25 minutes of focus followed by a short break."
+            },
+            {
+              "q": "What should you do when a distracting thought appears during a Pomodoro?",
+              "options": [
+                "Write it down and return to the task",
+                "Act on it immediately",
+                "End the session",
+                "Open social media"
+              ],
+              "answer": 0,
+              "why": "Capturing it frees your mind."
+            },
+            {
+              "q": "Which phone feature reduces interruptions?",
+              "options": [
+                "Do Not Disturb / Focus mode",
+                "Maximum brightness",
+                "More notifications",
+                "Louder ringtone"
+              ],
+              "answer": 0,
+              "why": "It silences non-essential alerts."
+            },
+            {
+              "q": "What is deep work?",
+              "options": [
+                "Full concentration on a demanding task",
+                "Working underground",
+                "Checking messages constantly",
+                "Multitasking"
+              ],
+              "answer": 0,
+              "why": "Deep work produces quality and learning."
+            },
+            {
+              "q": "Why avoid multitasking?",
+              "options": [
+                "Switching lowers quality and speed",
+                "It's illegal",
+                "It's too easy",
+                "It saves time"
+              ],
+              "answer": 0,
+              "why": "Task-switching wastes focus."
+            },
+            {
+              "q": "How can you study despite power cuts?",
+              "options": [
+                "Download materials first and work offline",
+                "Give up",
+                "Only study with generator on",
+                "Wait for 24-hour power"
+              ],
+              "answer": 0,
+              "why": "Offline preparation keeps you productive."
+            },
+            {
+              "q": "What is batching shallow work?",
+              "options": [
+                "Checking messages at set times",
+                "Replying to every message instantly",
+                "Ignoring all messages forever",
+                "Sending messages in batches of 100"
+              ],
+              "answer": 0,
+              "why": "Batching protects focus time."
+            },
+            {
+              "q": "What's a good way to handle family interruptions?",
+              "options": [
+                "Politely share your study hours",
+                "Shout at them",
+                "Study in the market",
+                "Never study"
+              ],
+              "answer": 0,
+              "why": "Clear communication earns support."
+            },
+            {
+              "type": "theory",
+              "q": "Identify your three biggest distractions and describe a specific plan to beat each, using phone settings, environment changes and focus techniques.",
+              "why": "A strong answer names personal, specific distractions and matches each with practical countermeasures (Focus mode/app limits, environment design, communicating with family, Pomodoro, batching messages, offline preparation)."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Habits That Stick",
+          "subtitle": "Use how habits work to make good behaviour automatic.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the habit loop: cue, craving, response, reward",
+            "Build new habits with habit stacking",
+            "Break bad habits by changing cues and making them harder",
+            "Design an identity-based habit plan"
+          ],
+          "pages": [
+            {
+              "title": "How Habits Work",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Much of what we do every day happens on autopilot. Habits can work for you or against you."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Stage",
+                    "Meaning",
+                    "Example (bad)",
+                    "Example (good)"
+                  ],
+                  "rows": [
+                    [
+                      "Cue",
+                      "Trigger",
+                      "Phone buzzes",
+                      "Finish dinner"
+                    ],
+                    [
+                      "Craving",
+                      "Desire",
+                      "Want to see what's new",
+                      "Want to feel productive"
+                    ],
+                    [
+                      "Response",
+                      "Action",
+                      "Open Instagram",
+                      "Open DGG lesson"
+                    ],
+                    [
+                      "Reward",
+                      "Benefit",
+                      "Entertainment",
+                      "Tick in tracker, pride"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Four Laws to Build Good Habits",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Law",
+                    "How to apply it"
+                  ],
+                  "rows": [
+                    [
+                      "Make it obvious",
+                      "Leave your laptop open on the lesson; put notes on the desk"
+                    ],
+                    [
+                      "Make it attractive",
+                      "Study with a favourite drink; join a study group"
+                    ],
+                    [
+                      "Make it easy",
+                      "Start with 10 minutes; download lessons in advance"
+                    ],
+                    [
+                      "Make it satisfying",
+                      "Tick your tracker; share progress with a partner"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "These four laws come from James Clear's book *Atomic Habits*, one of the most popular habit books in the world."
+                }
+              ]
+            },
+            {
+              "title": "Habit Stacking",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Attach a new habit to something you already do every day."
+                },
+                {
+                  "type": "code",
+                  "text": "After I [current habit], I will [new habit].\n\nAfter I finish evening prayers, I will open my DGG lesson.\nAfter I pour my morning tea, I will practise typing for 10 minutes.\nAfter I eat lunch, I will reply to work messages for 15 minutes."
+                },
+                {
+                  "type": "tip",
+                  "text": "Choose an anchor habit you never miss — like brushing your teeth, prayer or breakfast."
+                }
+              ]
+            },
+            {
+              "title": "Breaking Bad Habits",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Do the opposite",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Make it invisible",
+                      "Remove social apps from your home screen"
+                    ],
+                    [
+                      "Make it unattractive",
+                      "Remember what it costs you: \"3 hours = 3 lessons lost\""
+                    ],
+                    [
+                      "Make it difficult",
+                      "Log out of apps; keep phone in another room"
+                    ],
+                    [
+                      "Make it unsatisfying",
+                      "Tell your partner you'll pay a small forfeit if you break the rule"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't try to change ten habits at once. Choose one new habit and one bad habit to work on this month."
+                }
+              ]
+            },
+            {
+              "title": "Identity-Based Habits",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The deepest change happens when you see yourself differently. Instead of \"I'm trying to study\", say \"I'm a disciplined learner\"."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Outcome goal",
+                    "Identity statement",
+                    "Proof habit"
+                  ],
+                  "rows": [
+                    [
+                      "Finish Prep courses",
+                      "\"I'm someone who finishes what I start.\"",
+                      "One lesson daily"
+                    ],
+                    [
+                      "Get remote job",
+                      "\"I'm a professional.\"",
+                      "Reply to messages clearly and on time"
+                    ],
+                    [
+                      "Be healthy",
+                      "\"I'm someone who cares for my body.\"",
+                      "Walk 15 minutes daily"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Chinedu's identity shift",
+                  "text": "Chinedu used to say \"I'm not a computer person\". He changed it to \"I'm learning to be a tech person\" and practised 20 minutes daily. Three months later, his friends started calling him for help with their laptops."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Habit loop detective",
+                  "steps": [
+                    "Pick one bad habit you have.",
+                    "Identify its cue, craving, response and reward.",
+                    "Suggest one way to change the cue."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "30-day habit plan",
+                  "steps": [
+                    "Write one identity statement for your learning journey.",
+                    "Create one habit stack for a new good habit.",
+                    "Choose one bad habit and apply two \"make it harder\" changes.",
+                    "Track both habits daily for 30 days."
+                  ],
+                  "deliverable": "An identity statement, a habit stack, a bad-habit plan and a 30-day tracker."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How Your Brain Forms Habits",
+            "youtube": "idhDz9miZ3w",
+            "intro": "Psychiatrist Dr. Tracey Marks explains the science of habit formation and how to take control.",
+            "caption": "The Science of How Your Brain Forms Habits (and How to Take Control) — Dr. Tracey Marks",
+            "watch_for": [
+              "The habit loop",
+              "Why habits are hard to break",
+              "Practical strategies"
+            ],
+            "task": [
+              "Apply one strategy from the video to your 30-day plan."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The habit loop: cue, craving, response, reward",
+              "Four laws for good habits",
+              "Habit stacking",
+              "Breaking bad habits",
+              "Identity-based habits"
+            ],
+            "tips": [
+              "After I…, I will…",
+              "One new habit at a time",
+              "Act like the person you want to become"
+            ],
+            "next": "Module 3 — Self-Responsibility & Ownership.",
+            "closing": "Module 2 complete! You now have the systems, focus and habits that make discipline possible."
+          },
+          "quiz": [
+            {
+              "q": "What are the four stages of the habit loop?",
+              "options": [
+                "Cue, craving, response, reward",
+                "Wake, eat, work, sleep",
+                "Plan, do, check, act",
+                "Start, stop, pause, play"
+              ],
+              "answer": 0,
+              "why": "This loop drives automatic behaviour."
+            },
+            {
+              "q": "What is habit stacking?",
+              "options": [
+                "Attaching a new habit to an existing one",
+                "Doing ten habits at once",
+                "Stacking books",
+                "Removing habits"
+              ],
+              "answer": 0,
+              "why": "Existing habits become cues for new ones."
+            },
+            {
+              "q": "Which law makes a habit easier to start?",
+              "options": [
+                "Make it easy",
+                "Make it invisible",
+                "Make it difficult",
+                "Make it unsatisfying"
+              ],
+              "answer": 0,
+              "why": "Lower effort increases follow-through."
+            },
+            {
+              "q": "How do you make a bad habit difficult?",
+              "options": [
+                "Log out of apps or put the phone in another room",
+                "Keep the app on your home screen",
+                "Turn on all notifications",
+                "Reward it"
+              ],
+              "answer": 0,
+              "why": "Friction reduces bad habits."
+            },
+            {
+              "q": "Which is an identity statement?",
+              "options": [
+                "I'm someone who finishes what I start",
+                "I want to pass",
+                "Maybe I'll study",
+                "I hate studying"
+              ],
+              "answer": 0,
+              "why": "It describes who you are becoming."
+            },
+            {
+              "q": "How many habits should you change at once?",
+              "options": [
+                "Start with one or two",
+                "Ten",
+                "Twenty",
+                "All of them"
+              ],
+              "answer": 0,
+              "why": "Focus increases success."
+            },
+            {
+              "q": "What is a good anchor habit for stacking?",
+              "options": [
+                "Something you do daily without fail, like brushing teeth",
+                "Something you do once a year",
+                "A habit you want to quit",
+                "Random activities"
+              ],
+              "answer": 0,
+              "why": "Reliable anchors trigger new habits."
+            },
+            {
+              "q": "Which makes a good habit satisfying?",
+              "options": [
+                "Ticking your tracker",
+                "Hiding your progress",
+                "Punishing yourself",
+                "Ignoring results"
+              ],
+              "answer": 0,
+              "why": "Immediate rewards reinforce habits."
+            },
+            {
+              "type": "theory",
+              "q": "Using the habit loop and the four laws, design a plan to build one good learning habit and break one bad habit.",
+              "why": "A strong answer identifies the cue-craving-response-reward of the bad habit and applies inverse laws (invisible, unattractive, difficult, unsatisfying), and builds the good habit with a habit stack plus obvious/attractive/easy/satisfying strategies, ideally linked to an identity statement and tracking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "Self-Responsibility & Ownership",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "The Ownership Mindset",
+          "subtitle": "Stop waiting for perfect conditions — take charge of what you can control.",
+          "minutes": 25,
+          "objectives": [
+            "Explain internal vs external locus of control",
+            "Separate what you can control from what you can't",
+            "Replace excuses with ownership language",
+            "Apply ownership to learning and work situations"
+          ],
+          "pages": [
+            {
+              "title": "Who's in Charge of Your Progress?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Two people face the same power cut, the same data costs and the same busy schedule. One finishes the course; the other blames the conditions. The difference is ownership."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "External locus of control",
+                    "Internal locus of control"
+                  ],
+                  "rows": [
+                    [
+                      "\"NEPA took light, so I couldn't study.\"",
+                      "\"NEPA took light, so I studied my downloaded notes.\""
+                    ],
+                    [
+                      "\"My tutor didn't explain well.\"",
+                      "\"I'll ask my tutor a specific question.\""
+                    ],
+                    [
+                      "\"There are no jobs in Nigeria.\"",
+                      "\"I'll build skills that are in demand and look wider.\""
+                    ],
+                    [
+                      "Feels powerless",
+                      "Feels responsible and capable"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Circle of Control",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "I control",
+                    "I influence",
+                    "I can't control"
+                  ],
+                  "rows": [
+                    [
+                      "My effort, schedule and attitude",
+                      "My tutor's feedback (by asking)",
+                      "The economy and exchange rate"
+                    ],
+                    [
+                      "How I respond to setbacks",
+                      "Family support (by communicating)",
+                      "Power supply"
+                    ],
+                    [
+                      "What I practise",
+                      "Opportunities (by networking)",
+                      "Other people's choices"
+                    ],
+                    [
+                      "My phone use",
+                      "Clients' decisions (by quality work)",
+                      "The weather"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Spend your energy on the first two columns. Accept and plan around the third."
+                }
+              ]
+            },
+            {
+              "title": "From Excuses to Ownership",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Excuse language",
+                    "Ownership language"
+                  ],
+                  "rows": [
+                    [
+                      "\"I didn't have time.\"",
+                      "\"I didn't make it a priority — I'll schedule it.\""
+                    ],
+                    [
+                      "\"The data finished.\"",
+                      "\"I'll budget data weekly and download lessons in advance.\""
+                    ],
+                    [
+                      "\"It's not my fault.\"",
+                      "\"What part of this was mine to fix?\""
+                    ],
+                    [
+                      "\"I'm just not good at this.\"",
+                      "\"I'm not good at this yet.\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Employers consistently rank \"taking initiative\" and \"ownership\" among the most valued soft skills — often above technical skill for junior roles."
+                }
+              ]
+            },
+            {
+              "title": "Ownership at Work",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Finish what you start** — or communicate early if you can't.",
+                    "**Solve before you ask:** try, search, then ask with what you've tried.",
+                    "**Notice problems** and suggest solutions, not just complaints.",
+                    "**Own your results** — good and bad."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Aisha the VA",
+                  "text": "Aisha noticed her client's calendar had double-bookings every week. Instead of waiting, she suggested a shared booking link and set it up. Her client gave her more responsibility and a raise."
+                }
+              ]
+            },
+            {
+              "title": "Ownership Doesn't Mean Blame",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Taking responsibility is not about guilt or beating yourself up. It's about asking: **\"What can I do now?\"**"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Acknowledge real challenges honestly.",
+                    "Focus on your next action, not on blame.",
+                    "Ask for help when you need it — that's ownership too.",
+                    "Be kind to yourself while holding high standards."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "You are not responsible for everything that happens to you, but you are responsible for how you respond.",
+                  "author": "Common wisdom"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Rewrite the excuse",
+                  "steps": [
+                    "Write three excuses you've used recently.",
+                    "Rewrite each in ownership language.",
+                    "Share one with a partner."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My circle of control",
+                  "steps": [
+                    "Draw three columns: I control, I influence, I can't control.",
+                    "List at least four items in each related to your learning or career.",
+                    "For two \"can't control\" items, write how you'll plan around them.",
+                    "Choose one action from \"I control\" and do it today."
+                  ],
+                  "deliverable": "A completed circle-of-control chart and one action taken."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Extreme Ownership",
+            "youtube": "ljqra3BcqWM",
+            "intro": "Former Navy SEAL commander Jocko Willink explains why taking full ownership leads to success.",
+            "caption": "Extreme Ownership — Jocko Willink, TEDxUniversityofNevada",
+            "watch_for": [
+              "What ownership means",
+              "Not blaming others",
+              "Owning mistakes"
+            ],
+            "task": [
+              "Write one situation in your life where you can take more ownership."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Internal vs external locus of control",
+              "The circle of control",
+              "Replacing excuses with ownership language",
+              "Ownership at work",
+              "Ownership without self-blame"
+            ],
+            "tips": [
+              "Ask \"What can I do now?\"",
+              "Solve before you ask",
+              "Not good at it… yet"
+            ],
+            "next": "Lesson 2 — Owning Mistakes & Learning From Feedback."
+          },
+          "quiz": [
+            {
+              "q": "What is an internal locus of control?",
+              "options": [
+                "Believing your actions shape your results",
+                "Believing luck controls everything",
+                "Blaming others",
+                "Waiting for help"
+              ],
+              "answer": 0,
+              "why": "It focuses on what you can do."
+            },
+            {
+              "q": "Which statement shows ownership?",
+              "options": [
+                "NEPA took light, so I studied my downloaded notes",
+                "NEPA took light, so nothing could be done",
+                "It's my tutor's fault",
+                "There are no jobs"
+              ],
+              "answer": 0,
+              "why": "It adapts instead of blaming."
+            },
+            {
+              "q": "Which is in your control?",
+              "options": [
+                "Your effort and schedule",
+                "The exchange rate",
+                "Power supply",
+                "Other people's choices"
+              ],
+              "answer": 0,
+              "why": "Effort and schedule are yours."
+            },
+            {
+              "q": "What does \"I'm not good at this yet\" show?",
+              "options": [
+                "Belief that you can improve",
+                "Giving up",
+                "Blaming others",
+                "Arrogance"
+              ],
+              "answer": 0,
+              "why": "\"Yet\" signals growth."
+            },
+            {
+              "q": "What does \"solve before you ask\" mean?",
+              "options": [
+                "Try and search first, then ask with what you tried",
+                "Never ask questions",
+                "Ask before trying anything",
+                "Ignore problems"
+              ],
+              "answer": 0,
+              "why": "It shows initiative and respects others' time."
+            },
+            {
+              "q": "Does ownership mean blaming yourself?",
+              "options": [
+                "No — it means focusing on what you can do now",
+                "Yes, always",
+                "Only for big mistakes",
+                "Only at work"
+              ],
+              "answer": 0,
+              "why": "Ownership is action-focused, not guilt-focused."
+            },
+            {
+              "q": "What should you do about things you can't control?",
+              "options": [
+                "Accept them and plan around them",
+                "Worry constantly",
+                "Complain daily",
+                "Give up"
+              ],
+              "answer": 0,
+              "why": "Planning around them reduces their impact."
+            },
+            {
+              "q": "Is asking for help a form of ownership?",
+              "options": [
+                "Yes",
+                "No",
+                "Only for weak people",
+                "Never ask"
+              ],
+              "answer": 0,
+              "why": "Seeking help is taking responsibility for progress."
+            },
+            {
+              "type": "theory",
+              "q": "Describe a recent setback in your learning or work. Explain it first with excuse language, then rewrite it with ownership language and list three actions you can take.",
+              "why": "A strong answer shows a genuine setback, contrasts an externalised explanation with an ownership version, and proposes three specific, controllable actions (e.g. scheduling, data budgeting, asking targeted questions), without self-blame."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Owning Mistakes & Learning From Feedback",
+          "subtitle": "Handle mistakes professionally and turn feedback into growth.",
+          "minutes": 25,
+          "objectives": [
+            "Respond to mistakes quickly and professionally",
+            "Write a clear, sincere professional apology",
+            "Receive feedback without getting defensive",
+            "Turn feedback into a simple improvement plan"
+          ],
+          "pages": [
+            {
+              "title": "Everyone Makes Mistakes",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Mistakes don't define you; how you handle them does. Hiding a mistake usually makes it bigger."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Common beginner mistakes",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Missing a deadline",
+                      "Report delivered a day late"
+                    ],
+                    [
+                      "Wrong data or typo",
+                      "Sending a price list with the wrong amount"
+                    ],
+                    [
+                      "Misunderstood instructions",
+                      "Designing a flyer in the wrong size"
+                    ],
+                    [
+                      "Wrong recipient",
+                      "Sending a message to the wrong WhatsApp group"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Managers often trust people more after a mistake that was handled well, because they've seen how that person behaves under pressure."
+                }
+              ]
+            },
+            {
+              "title": "The 4-Step Mistake Response",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Acknowledge quickly** — tell the person affected before they find out.",
+                    "**Take responsibility** — no excuses, no blaming.",
+                    "**Fix it** — offer a solution or correction immediately.",
+                    "**Prevent it** — explain what you'll do differently next time."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Speed matters. A mistake reported in one hour is much smaller than one discovered after a week."
+                }
+              ]
+            },
+            {
+              "title": "A Professional Apology",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Hi Mr Okoro,\nI made an error in the price list I sent this morning — the large tray should be ₦18,000, not ₦8,000. I'm sorry for the confusion.\nI've attached the corrected version and updated the shared file.\nGoing forward, I'll double-check all prices against the master sheet before sending.\nThank you for your patience.\nAmaka"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Avoid",
+                    "Why"
+                  ],
+                  "rows": [
+                    [
+                      "\"Sorry if you were offended…\"",
+                      "Sounds like you're blaming them"
+                    ],
+                    [
+                      "\"It wasn't really my fault, but…\"",
+                      "Cancels the apology"
+                    ],
+                    [
+                      "Long emotional explanations",
+                      "Focus on the fix, not your feelings"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Receiving Feedback Well",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Listen fully without interrupting.",
+                    "Notice defensive feelings — pause before replying.",
+                    "Ask clarifying questions: \"Could you show me an example?\"",
+                    "Thank the person — feedback is a gift of their time.",
+                    "Decide what to act on; not all feedback is equally useful."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Avoid \"Yes, but…\" replies. They tell the other person you're not really listening."
+                }
+              ]
+            },
+            {
+              "title": "Turn Feedback Into Action",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Feedback",
+                    "Action plan"
+                  ],
+                  "rows": [
+                    [
+                      "\"Your designs are too crowded.\"",
+                      "Use more white space; study 3 clean designs; redo one piece"
+                    ],
+                    [
+                      "\"Your emails are too long.\"",
+                      "Use 3-sentence emails; bullet points for details"
+                    ],
+                    [
+                      "\"You reply late.\"",
+                      "Check messages at 10 a.m., 1 p.m. and 4 p.m. daily"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Emeka's feedback file",
+                  "text": "Emeka keeps a simple Google Doc called \"Feedback I've received\". Each month he reviews it and picks one area to improve. His tutor noticed his work improving faster than his classmates'."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Fix the apology",
+                  "steps": [
+                    "Your tutor shares a poor apology message.",
+                    "Rewrite it using the 4-step mistake response.",
+                    "Compare versions with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Feedback in action",
+                  "steps": [
+                    "Ask a tutor, classmate or client for feedback on one piece of your work.",
+                    "Listen without defending; write down exactly what they said.",
+                    "Create an action plan with two specific changes.",
+                    "Start a \"Feedback I've received\" document."
+                  ],
+                  "deliverable": "Written feedback, a two-point action plan and a feedback log document."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: What to Do If You Make a Mistake at Work",
+            "youtube": "VwmMaXrLI8o",
+            "intro": "Career coach Cass Thompson explains how to handle workplace mistakes professionally.",
+            "caption": "What to Do If You Make a Mistake at Work [How to Handle It] — Cass Thompson",
+            "watch_for": [
+              "Owning the mistake",
+              "Communicating with your manager",
+              "Preventing repeats"
+            ],
+            "task": [
+              "Write one personal rule for handling mistakes."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Common beginner mistakes",
+              "The 4-step mistake response",
+              "Writing a professional apology",
+              "Receiving feedback without defensiveness",
+              "Turning feedback into action plans"
+            ],
+            "tips": [
+              "Report mistakes early",
+              "No \"Yes, but…\"",
+              "Keep a feedback log"
+            ],
+            "next": "Lesson 3 — Keeping Commitments & Being Reliable."
+          },
+          "quiz": [
+            {
+              "q": "What is the first step after making a mistake?",
+              "options": [
+                "Acknowledge it quickly",
+                "Hide it",
+                "Blame someone",
+                "Wait to see if anyone notices"
+              ],
+              "answer": 0,
+              "why": "Early honesty limits damage."
+            },
+            {
+              "q": "Which is a weak apology?",
+              "options": [
+                "Sorry if you were offended",
+                "I made an error and here's the corrected version",
+                "I'm sorry for the confusion; I've fixed it",
+                "I'll double-check prices before sending"
+              ],
+              "answer": 0,
+              "why": "It shifts blame to the other person."
+            },
+            {
+              "q": "What should a professional apology include?",
+              "options": [
+                "Acknowledgement, fix and prevention plan",
+                "Long emotional excuses",
+                "Blame",
+                "Nothing specific"
+              ],
+              "answer": 0,
+              "why": "It shows responsibility and solutions."
+            },
+            {
+              "q": "Why do speed and honesty matter with mistakes?",
+              "options": [
+                "Early reporting makes problems smaller",
+                "They don't matter",
+                "Hiding is better",
+                "Managers prefer surprises"
+              ],
+              "answer": 0,
+              "why": "Small issues grow when hidden."
+            },
+            {
+              "q": "What does \"Yes, but…\" in response to feedback suggest?",
+              "options": [
+                "You're not really listening",
+                "You agree fully",
+                "You're grateful",
+                "You're taking notes"
+              ],
+              "answer": 0,
+              "why": "It signals defensiveness."
+            },
+            {
+              "q": "How should you treat feedback?",
+              "options": [
+                "As a gift — thank the person",
+                "As an attack",
+                "Ignore it",
+                "Argue every point"
+              ],
+              "answer": 0,
+              "why": "Feedback helps you grow."
+            },
+            {
+              "q": "What turns feedback into improvement?",
+              "options": [
+                "A specific action plan",
+                "Feeling bad",
+                "Forgetting it",
+                "Complaining"
+              ],
+              "answer": 0,
+              "why": "Specific actions create change."
+            },
+            {
+              "q": "Must you act on all feedback equally?",
+              "options": [
+                "No — decide what's useful to act on",
+                "Yes, all of it",
+                "None of it",
+                "Only from strangers"
+              ],
+              "answer": 0,
+              "why": "Use judgement about feedback."
+            },
+            {
+              "type": "theory",
+              "q": "You sent a client a report with wrong totals. Write the message you'd send, then explain how you'll prevent this mistake in future.",
+              "why": "A strong answer quickly acknowledges the specific error without excuses, apologises sincerely, provides the corrected report or timeline, and proposes concrete prevention steps (checklists, formula checks, peer review, double-checking against source)."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Keeping Commitments & Being Reliable",
+          "subtitle": "Build a reputation as someone people can count on.",
+          "minutes": 25,
+          "objectives": [
+            "Explain why reliability builds trust and opportunities",
+            "Make realistic commitments and say no when needed",
+            "Communicate early when plans change",
+            "Use accountability partners to keep promises to yourself"
+          ],
+          "pages": [
+            {
+              "title": "Reliability Is a Superpower",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Talent gets you noticed. Reliability gets you trusted — and trusted people get the best opportunities."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Reliable people…",
+                    "Unreliable people…"
+                  ],
+                  "rows": [
+                    [
+                      "Do what they say, when they say",
+                      "Over-promise and under-deliver"
+                    ],
+                    [
+                      "Communicate early about delays",
+                      "Go silent when things go wrong"
+                    ],
+                    [
+                      "Show up on time",
+                      "Make excuses repeatedly"
+                    ],
+                    [
+                      "Keep promises to themselves",
+                      "Start many things, finish few"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "In remote work, managers can't see you working — so reliability (responsiveness, meeting deadlines) is how they judge you."
+                }
+              ]
+            },
+            {
+              "title": "Make Realistic Commitments",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Check your calendar before saying yes.",
+                    "Estimate time honestly, then add 25–50% buffer.",
+                    "Say \"Let me check and confirm by 5 p.m.\" instead of instant yes.",
+                    "Clarify what \"done\" means before starting."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "**Under-promise, over-deliver:** say Friday, deliver Thursday — never the other way round."
+                }
+              ]
+            },
+            {
+              "title": "The Power of a Polite No",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Saying yes to everything means letting someone down eventually. A polite no protects your existing commitments."
+                },
+                {
+                  "type": "code",
+                  "text": "\"Thank you for thinking of me! I'm fully committed to my current projects this week, so I can't take this on without affecting quality. Could I help next Wednesday instead?\""
+                },
+                {
+                  "type": "warning",
+                  "text": "Saying yes to avoid awkwardness and then failing to deliver damages your reputation more than a polite no."
+                }
+              ]
+            },
+            {
+              "title": "When Plans Change",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Reliable response"
+                  ],
+                  "rows": [
+                    [
+                      "You'll miss a deadline",
+                      "Tell them as early as possible with a new date"
+                    ],
+                    [
+                      "Power/data problem",
+                      "Inform immediately and share your workaround"
+                    ],
+                    [
+                      "Task is bigger than expected",
+                      "Explain and agree on scope or timeline changes"
+                    ],
+                    [
+                      "You're sick",
+                      "Notify, hand over if needed, give an update when back"
+                    ]
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "\"Hi Mrs Bello, quick update: the design is 80% done, but a power outage has delayed me. I'll deliver by 10 a.m. tomorrow instead of tonight. Sorry for the change — I'll keep you posted.\""
+                }
+              ]
+            },
+            {
+              "title": "Keeping Promises to Yourself",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Treat study time like an appointment with an important client — you.",
+                    "Start with small promises you can keep, then grow them.",
+                    "Use an accountability partner with weekly check-ins.",
+                    "Track promises kept in your habit tracker."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Yvonne's accountability group",
+                  "text": "Four DGG students formed a WhatsApp group. Every Monday they post their week's commitments; every Friday they report results. In two months, all four completed their courses on time."
+                },
+                {
+                  "type": "quote",
+                  "text": "Self-trust is built one kept promise at a time.",
+                  "author": "Common wisdom"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Practise the polite no",
+                  "steps": [
+                    "Your partner asks you to take on an extra task at a busy time.",
+                    "Respond with a polite no and an alternative.",
+                    "Swap roles."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Reliability week",
+                  "steps": [
+                    "List every commitment you have this week (study, work, family).",
+                    "Add buffer time to each estimate.",
+                    "Find an accountability partner and share three weekly commitments.",
+                    "At the end of the week, report results and note any early-update messages you sent."
+                  ],
+                  "deliverable": "A commitments list with buffers, an accountability check-in and an end-of-week report."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Rules for Having an Accountability Partner",
+            "youtube": "Xhle0wErNbs",
+            "intro": "Yvonne Ruke Akpoveta shares five practical rules for making an accountability partnership work.",
+            "caption": "5 Rules for having an Accountability Partner — Yvonne Ruke Akpoveta",
+            "watch_for": [
+              "Choosing a partner",
+              "Regular check-ins",
+              "Honest feedback"
+            ],
+            "task": [
+              "Agree on two rules with your accountability partner."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why reliability builds trust",
+              "Making realistic commitments",
+              "Saying a polite no",
+              "Communicating early when plans change",
+              "Keeping promises to yourself"
+            ],
+            "tips": [
+              "Under-promise, over-deliver",
+              "Update early, not late",
+              "Small promises kept build self-trust"
+            ],
+            "next": "Module 4 — Clear & Professional Communication.",
+            "closing": "Module 3 complete! You now take ownership, handle mistakes well and keep your word."
+          },
+          "quiz": [
+            {
+              "q": "Why is reliability especially important in remote work?",
+              "options": [
+                "Managers judge you by responsiveness and deadlines",
+                "It isn't important",
+                "Nobody checks",
+                "Only talent matters"
+              ],
+              "answer": 0,
+              "why": "Remote managers can't see you work."
+            },
+            {
+              "q": "What does \"under-promise, over-deliver\" mean?",
+              "options": [
+                "Promise realistically and deliver early or better",
+                "Promise a lot and deliver little",
+                "Never promise anything",
+                "Deliver late"
+              ],
+              "answer": 0,
+              "why": "It builds trust."
+            },
+            {
+              "q": "How much buffer should you add to time estimates?",
+              "options": [
+                "About 25–50%",
+                "0%",
+                "500%",
+                "Never estimate"
+              ],
+              "answer": 0,
+              "why": "Buffers absorb surprises."
+            },
+            {
+              "q": "You'll miss a deadline. What should you do?",
+              "options": [
+                "Tell the person early with a new date",
+                "Stay silent",
+                "Deliver whenever",
+                "Block them"
+              ],
+              "answer": 0,
+              "why": "Early updates preserve trust."
+            },
+            {
+              "q": "Why can saying no be better than yes?",
+              "options": [
+                "It protects existing commitments and quality",
+                "It's rude",
+                "It's lazy",
+                "It always loses clients"
+              ],
+              "answer": 0,
+              "why": "Over-committing leads to failure."
+            },
+            {
+              "q": "What is a good response before committing?",
+              "options": [
+                "Let me check and confirm by 5 p.m.",
+                "Yes to everything instantly",
+                "Ignore the request",
+                "Maybe, someday"
+              ],
+              "answer": 0,
+              "why": "Checking first prevents over-commitment."
+            },
+            {
+              "q": "How do you build self-trust?",
+              "options": [
+                "Keep small promises to yourself consistently",
+                "Make huge promises",
+                "Never plan",
+                "Rely on luck"
+              ],
+              "answer": 0,
+              "why": "Each kept promise builds confidence."
+            },
+            {
+              "q": "What should a plan-change message include?",
+              "options": [
+                "Status, reason, new date and apology",
+                "Only an emoji",
+                "Nothing",
+                "Blame"
+              ],
+              "answer": 0,
+              "why": "Clear updates reassure the other person."
+            },
+            {
+              "type": "theory",
+              "q": "Your client expects a design tonight, but a power outage has stopped your work. Write the message you'd send and explain three habits that make you reliable.",
+              "why": "A strong answer sends a prompt, polite update with progress status, the reason, a realistic new delivery time and an apology/next update; then names reliability habits such as buffer estimates, early communication, backup power/data plans, under-promising and tracking commitments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 4,
+      "title": "Clear & Professional Communication",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Writing Professional Emails & Chat Messages",
+          "subtitle": "Write messages that are clear, polite and get results.",
+          "minutes": 30,
+          "objectives": [
+            "Structure a professional email",
+            "Write clear subject lines and concise messages",
+            "Adapt tone between email, WhatsApp and Slack",
+            "Avoid common professional writing mistakes"
+          ],
+          "pages": [
+            {
+              "title": "Why Writing Matters Online",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "In digital work, most communication is written. Your messages are often the first — and main — impression people have of you."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Unclear message",
+                    "Clear message"
+                  ],
+                  "rows": [
+                    [
+                      "\"Pls did u see wat I sent\"",
+                      "\"Hi Tunde, did you get a chance to review the sales report I sent on Monday?\""
+                    ],
+                    [
+                      "\"I need it urgently\"",
+                      "\"Could you send the logo files by 3 p.m. today? I need them for the client presentation at 4.\""
+                    ],
+                    [
+                      "\"Ok\"",
+                      "\"Thanks — I'll update the sheet and send it by Friday.\""
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Email Structure",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Tips",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Subject",
+                      "Specific and short",
+                      "\"Request: Updated price list by Friday\""
+                    ],
+                    [
+                      "Greeting",
+                      "Match formality",
+                      "\"Dear Mrs Okafor,\" / \"Hi Chidi,\""
+                    ],
+                    [
+                      "Purpose",
+                      "State why you're writing in the first line",
+                      "\"I'm writing to request…\""
+                    ],
+                    [
+                      "Details",
+                      "Short paragraphs or bullets",
+                      "Dates, files, numbers"
+                    ],
+                    [
+                      "Action",
+                      "What you need and by when",
+                      "\"Could you confirm by Thursday?\""
+                    ],
+                    [
+                      "Closing",
+                      "Polite sign-off + name",
+                      "\"Kind regards, Amina Yusuf\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Put the most important information in the first two lines. Many people read only the beginning."
+                }
+              ]
+            },
+            {
+              "title": "Tone Across Channels",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Channel",
+                    "Tone",
+                    "Tips"
+                  ],
+                  "rows": [
+                    [
+                      "Email",
+                      "Formal to semi-formal",
+                      "Full sentences, proper greeting and sign-off"
+                    ],
+                    [
+                      "WhatsApp (work)",
+                      "Friendly but professional",
+                      "No voice notes unless agreed; no slang; respond within working hours"
+                    ],
+                    [
+                      "Slack/Teams",
+                      "Short, direct, friendly",
+                      "Use threads; tag people only when needed"
+                    ],
+                    [
+                      "LinkedIn messages",
+                      "Professional, warm",
+                      "Personalise; keep short"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Long voice notes to clients or managers can be frustrating — they can't skim them. Write unless they prefer voice."
+                }
+              ]
+            },
+            {
+              "title": "Clear Writing Rules",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "One message, one main purpose.",
+                    "Short sentences (under 20 words where possible).",
+                    "Use bullet points for lists and steps.",
+                    "Avoid textspeak: \"u\", \"pls\", \"wat\", \"d\".",
+                    "Avoid all caps — it reads like shouting.",
+                    "Read it once before sending; check names and attachments."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "\"Please find attached\" is fine, but many modern writers simply say \"I've attached the report.\" — clearer and friendlier."
+                }
+              ]
+            },
+            {
+              "title": "Common Email Mistakes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Mistake",
+                    "Fix"
+                  ],
+                  "rows": [
+                    [
+                      "Forgetting the attachment",
+                      "Attach first, then write the email"
+                    ],
+                    [
+                      "\"Reply all\" to everyone",
+                      "Reply only to those who need it"
+                    ],
+                    [
+                      "Unprofessional email address",
+                      "Use firstname.lastname@gmail.com"
+                    ],
+                    [
+                      "No subject line",
+                      "Always add a specific subject"
+                    ],
+                    [
+                      "Emotional replies",
+                      "Wait 30 minutes before replying when upset"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Adaeze's subject line",
+                  "text": "Adaeze changed her subject lines from \"Hello\" to \"Application: Customer Support Officer — Adaeze Nwosu\". Her application response rate improved noticeably."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Message makeover",
+                  "steps": [
+                    "Rewrite: \"pls i need d file urgent send it now\" professionally.",
+                    "Write a clear subject line for it as an email.",
+                    "Compare versions with a partner."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Three professional messages",
+                  "steps": [
+                    "Write a formal email requesting information from a company.",
+                    "Write a professional WhatsApp message updating a client on progress.",
+                    "Write a short Slack-style message asking a teammate for a file.",
+                    "Check each against the clear writing rules."
+                  ],
+                  "deliverable": "Three polished messages for different channels."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Email Etiquette Tips",
+            "youtube": "1XctnF7C74s",
+            "intro": "Harvard Business Review shares eight practical tips for writing better emails at work.",
+            "caption": "8 Email Etiquette Tips - How to Write Better Emails at Work — Harvard Business Review",
+            "watch_for": [
+              "Subject lines",
+              "Being concise",
+              "Tone and timing"
+            ],
+            "task": [
+              "Apply two tips from the video to your practical emails."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why written communication matters online",
+              "The structure of a professional email",
+              "Adapting tone across channels",
+              "Clear writing rules",
+              "Common email mistakes and fixes"
+            ],
+            "tips": [
+              "Purpose in the first line",
+              "Attach first, write second",
+              "No textspeak at work"
+            ],
+            "next": "Lesson 2 — Updates, Smart Questions & Following Up."
+          },
+          "quiz": [
+            {
+              "q": "Which subject line is best?",
+              "options": [
+                "Hello",
+                "Request: Updated price list by Friday",
+                "Urgent!!!",
+                "(no subject)"
+              ],
+              "answer": 1,
+              "why": "It's specific and tells the reader what's needed."
+            },
+            {
+              "q": "Where should the most important information go?",
+              "options": [
+                "First two lines",
+                "The very end",
+                "In an attachment only",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Many people only read the beginning."
+            },
+            {
+              "q": "Which is professional?",
+              "options": [
+                "pls send d file",
+                "Could you send the file by 3 p.m.?",
+                "SEND IT NOW",
+                "u there?"
+              ],
+              "answer": 1,
+              "why": "It's clear, polite and specific."
+            },
+            {
+              "q": "How should you avoid forgetting attachments?",
+              "options": [
+                "Attach first, then write",
+                "Never attach files",
+                "Send twice",
+                "Use voice notes"
+              ],
+              "answer": 0,
+              "why": "Attaching first prevents the mistake."
+            },
+            {
+              "q": "What does writing in ALL CAPS suggest?",
+              "options": [
+                "Shouting",
+                "Politeness",
+                "Professionalism",
+                "Calm"
+              ],
+              "answer": 0,
+              "why": "Capitals read as shouting."
+            },
+            {
+              "q": "What should you do when upset by an email?",
+              "options": [
+                "Wait before replying",
+                "Reply immediately in anger",
+                "Reply all angrily",
+                "Block everyone"
+              ],
+              "answer": 0,
+              "why": "Waiting prevents regretful replies."
+            },
+            {
+              "q": "Which email address is professional?",
+              "options": [
+                "amina.yusuf@gmail.com",
+                "sexyamina99@gmail.com",
+                "bigboss@yahoo.com",
+                "lovelygurl@gmail.com"
+              ],
+              "answer": 0,
+              "why": "Name-based addresses look professional."
+            },
+            {
+              "q": "Why avoid long voice notes to clients?",
+              "options": [
+                "They can't skim them",
+                "They're illegal",
+                "They're always clearer",
+                "They cost nothing"
+              ],
+              "answer": 0,
+              "why": "Written messages are faster to read."
+            },
+            {
+              "type": "theory",
+              "q": "Write a professional email asking a company for an internship opportunity. Include a subject line, greeting, purpose, details, action and closing.",
+              "why": "A strong answer contains a specific subject line, appropriate greeting, a clear purpose in the first line, brief relevant details (skills, portfolio link), a polite specific request with timeline, and a professional sign-off — concise and error-free."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Updates, Smart Questions & Following Up",
+          "subtitle": "Keep people informed and get the answers you need — without wasting time.",
+          "minutes": 25,
+          "objectives": [
+            "Give clear progress updates using a simple format",
+            "Ask smart questions that show effort",
+            "Follow up politely and effectively",
+            "Confirm understanding to avoid mistakes"
+          ],
+          "pages": [
+            {
+              "title": "Why Updates Matter",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Silence makes people nervous. Regular, short updates build trust — especially in remote work."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Without updates",
+                    "With updates"
+                  ],
+                  "rows": [
+                    [
+                      "Manager wonders if you're working",
+                      "Manager knows exactly where things stand"
+                    ],
+                    [
+                      "Surprises at the deadline",
+                      "Problems spotted early"
+                    ],
+                    [
+                      "Micromanagement",
+                      "More trust and freedom"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many remote teams use a daily \"stand-up\" message — a 3-line update — instead of meetings."
+                }
+              ]
+            },
+            {
+              "title": "The 3-Part Update",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "✅ Done: Finished cleaning the January–March sales data.\n🔄 Next: Building the summary chart today; report ready by Thursday.\n⚠️ Blockers: I need access to the April data file — could you share it?"
+                },
+                {
+                  "type": "tip",
+                  "text": "Send updates at predictable times — e.g. end of each day or each Monday — so people don't have to chase you."
+                }
+              ]
+            },
+            {
+              "title": "Asking Smart Questions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Weak question",
+                    "Smart question"
+                  ],
+                  "rows": [
+                    [
+                      "\"How do I do this?\"",
+                      "\"I'm trying to remove duplicates in Sheets. I tried Data → Data cleanup but it removed too much. Should I select only column A?\""
+                    ],
+                    [
+                      "\"It's not working.\"",
+                      "\"The VLOOKUP returns #N/A for rows 5–10. I checked spelling. Could extra spaces be the cause?\""
+                    ],
+                    [
+                      "\"What should I do?\"",
+                      "\"Should I prioritise the report or the flyer today?\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Say what you're trying to do.",
+                    "Say what you've already tried.",
+                    "Include a screenshot or link.",
+                    "Ask one specific question."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Following Up",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "When to follow up"
+                  ],
+                  "rows": [
+                    [
+                      "No reply to a work request",
+                      "1–2 working days"
+                    ],
+                    [
+                      "Job application",
+                      "7–10 days"
+                    ],
+                    [
+                      "Unpaid invoice",
+                      "On due date, then weekly"
+                    ],
+                    [
+                      "Proposal to a client",
+                      "3–5 days"
+                    ]
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "\"Hi Mrs Bello, just following up on my message from Monday about the April data. Could you share it when you have a moment? Thank you!\""
+                },
+                {
+                  "type": "tip",
+                  "text": "Reply to your original message (or quote it) so they have the context."
+                }
+              ]
+            },
+            {
+              "title": "Confirm Understanding",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Many mistakes come from misunderstanding. Repeat key details back in writing."
+                },
+                {
+                  "type": "code",
+                  "text": "\"Just to confirm: you'd like 5 Instagram posts in your brand colours, sized 1080×1080, by Friday 12 noon. I'll send drafts on Wednesday for feedback. Is that correct?\""
+                },
+                {
+                  "type": "example",
+                  "title": "The wrong-size flyer",
+                  "text": "Daniel designed a flyer in A4 when the client wanted a square Instagram post. One confirmation message would have saved him a full day of rework."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Upgrade the question",
+                  "steps": [
+                    "Rewrite \"It's not working, help\" as a smart question for a real problem you've had.",
+                    "Include what you tried and one specific question.",
+                    "Share with a classmate for feedback."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Communication drill",
+                  "steps": [
+                    "Send your tutor or accountability partner a 3-part update on your learning this week.",
+                    "Write one smart question about a lesson you found difficult.",
+                    "Write a confirmation message for an imaginary client task.",
+                    "Write a polite follow-up message."
+                  ],
+                  "deliverable": "One update, one smart question, one confirmation and one follow-up message."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Give a Project Update",
+            "youtube": "-5q6tNovay8",
+            "intro": "A clear guide to giving professional project updates at work, with useful phrases.",
+            "caption": "How to Give a Project Update in English at Work — Speak Confident English",
+            "watch_for": [
+              "Update structure",
+              "Useful phrases",
+              "Reporting problems"
+            ],
+            "task": [
+              "Use two phrases from the video in your next update."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why regular updates build trust",
+              "The 3-part update: Done, Next, Blockers",
+              "Asking smart questions",
+              "Following up politely and on time",
+              "Confirming understanding"
+            ],
+            "tips": [
+              "Done / Next / Blockers",
+              "Say what you've tried",
+              "Confirm details in writing"
+            ],
+            "next": "Lesson 3 — Calls, Video Meetings & Online Etiquette."
+          },
+          "quiz": [
+            {
+              "q": "What are the three parts of a good update?",
+              "options": [
+                "Done, Next, Blockers",
+                "Hello, Bye, Thanks",
+                "Past, Present, Future tense",
+                "Problem, Blame, Excuse"
+              ],
+              "answer": 0,
+              "why": "It tells people progress, plans and needs."
+            },
+            {
+              "q": "Why send regular updates in remote work?",
+              "options": [
+                "They build trust and catch problems early",
+                "They waste time",
+                "Nobody reads them",
+                "To show off"
+              ],
+              "answer": 0,
+              "why": "Visibility builds trust."
+            },
+            {
+              "q": "Which is a smart question?",
+              "options": [
+                "It's not working",
+                "VLOOKUP returns #N/A for rows 5–10; I checked spelling — could spaces be the cause?",
+                "Help!",
+                "What do I do?"
+              ],
+              "answer": 1,
+              "why": "It shows effort and is specific."
+            },
+            {
+              "q": "What should a smart question include?",
+              "options": [
+                "Goal, what you tried and one specific question",
+                "Only \"help\"",
+                "Ten questions at once",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Context makes answering easy."
+            },
+            {
+              "q": "When should you follow up on a job application?",
+              "options": [
+                "After 7–10 days",
+                "After 1 hour",
+                "Never",
+                "Every day"
+              ],
+              "answer": 0,
+              "why": "It gives time without being forgotten."
+            },
+            {
+              "q": "Why confirm task details in writing?",
+              "options": [
+                "To avoid misunderstandings and rework",
+                "To annoy the client",
+                "It's not useful",
+                "To delay work"
+              ],
+              "answer": 0,
+              "why": "Confirmation prevents costly errors."
+            },
+            {
+              "q": "What does a \"blocker\" mean in an update?",
+              "options": [
+                "Something stopping your progress",
+                "A finished task",
+                "A holiday",
+                "A compliment"
+              ],
+              "answer": 0,
+              "why": "Blockers need help to resolve."
+            },
+            {
+              "q": "How should you follow up?",
+              "options": [
+                "Politely, referencing your original message",
+                "Angrily",
+                "With many messages per hour",
+                "By calling at midnight"
+              ],
+              "answer": 0,
+              "why": "Context and politeness get responses."
+            },
+            {
+              "type": "theory",
+              "q": "A client asked for \"a few social media posts for next week\". Write a confirmation message to clarify the task, and a 3-part progress update you'd send midweek.",
+              "why": "A strong answer asks/confirms specifics (number of posts, platforms, sizes, brand colours, content, deadline, review rounds) in a polite message, and gives a clear Done/Next/Blockers update with dates and any needs."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Calls, Video Meetings & Online Etiquette",
+          "subtitle": "Sound confident on calls and behave professionally in online spaces.",
+          "minutes": 25,
+          "objectives": [
+            "Prepare for and run effective calls",
+            "Participate professionally in video meetings",
+            "Use helpful phrases in online meetings",
+            "Follow good etiquette in groups and online communities"
+          ],
+          "pages": [
+            {
+              "title": "Before a Call",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Good calls start before you dial. Preparation makes you sound confident."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Know the purpose: what should be decided or learned?",
+                    "Write 3–5 points or questions.",
+                    "Check time zones if calling abroad.",
+                    "Test your mic, data and battery.",
+                    "Have a pen and paper or notes app ready."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "For first-time calls, send a short agenda beforehand: \"I'd like to discuss the project scope, timeline and payment.\""
+                }
+              ]
+            },
+            {
+              "title": "Phone Call Basics",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Moment",
+                    "What to say"
+                  ],
+                  "rows": [
+                    [
+                      "Answering",
+                      "\"Good morning, this is Amina speaking.\""
+                    ],
+                    [
+                      "Introducing yourself",
+                      "\"Hello, my name is Tunde from DGG. Is this a good time to talk?\""
+                    ],
+                    [
+                      "Didn't hear clearly",
+                      "\"Sorry, the line broke up — could you repeat that?\""
+                    ],
+                    [
+                      "Ending",
+                      "\"Thank you for your time. I'll send a summary by email today.\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Smiling while you speak changes your voice — people can hear warmth over the phone."
+                }
+              ]
+            },
+            {
+              "title": "Video Meeting Etiquette",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Do",
+                    "Don't"
+                  ],
+                  "rows": [
+                    [
+                      "Join on time with your full name displayed",
+                      "Join late as \"iPhone 11\""
+                    ],
+                    [
+                      "Mute when not speaking in group calls",
+                      "Leave noisy background on"
+                    ],
+                    [
+                      "Camera on when expected",
+                      "Eat or walk around on camera"
+                    ],
+                    [
+                      "Use \"raise hand\" or chat to contribute",
+                      "Interrupt others repeatedly"
+                    ],
+                    [
+                      "Look at the camera when speaking",
+                      "Read other messages during the meeting"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Before sharing your screen, close personal chats, bank tabs and anything private."
+                }
+              ]
+            },
+            {
+              "title": "Useful Meeting Phrases",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Purpose",
+                    "Phrase"
+                  ],
+                  "rows": [
+                    [
+                      "Joining in",
+                      "\"Could I add something here?\""
+                    ],
+                    [
+                      "Clarifying",
+                      "\"Just to clarify, do you mean…?\""
+                    ],
+                    [
+                      "Agreeing",
+                      "\"That makes sense — I agree.\""
+                    ],
+                    [
+                      "Disagreeing politely",
+                      "\"I see your point. Another option might be…\""
+                    ],
+                    [
+                      "Technical issue",
+                      "\"Sorry, I think I lost you for a moment.\""
+                    ],
+                    [
+                      "Action items",
+                      "\"So I'll send the report by Friday — is that right?\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "After every meeting, send a short summary of decisions and who's doing what."
+                }
+              ]
+            },
+            {
+              "title": "Etiquette in Online Groups",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Read the group rules before posting.",
+                    "Stay on topic — no forwarded chain messages or unrelated adverts.",
+                    "Don't add people to groups without permission.",
+                    "Respect time: avoid messaging work groups late at night.",
+                    "Disagree respectfully; never insult or shame people publicly.",
+                    "Handle personal issues in private messages."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The DGG study group",
+                  "text": "In one DGG study group, members agreed on simple rules: questions with screenshots, no late-night messages and celebrate each other's wins. It became the most helpful group in the cohort."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Phrase practice",
+                  "steps": [
+                    "In pairs, hold a 5-minute mock meeting about a group project.",
+                    "Each person must use at least four phrases from the table.",
+                    "End by summarising action items."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Real meeting run",
+                  "steps": [
+                    "Schedule a 15-minute Google Meet with a classmate or study group.",
+                    "Send a short agenda beforehand.",
+                    "Run the meeting using good etiquette and useful phrases.",
+                    "Send a written summary with action items afterward."
+                  ],
+                  "deliverable": "An agenda, a held meeting and a written meeting summary."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Phrases for Online Meetings",
+            "youtube": "PLhAzAymMsY",
+            "intro": "Forty useful English phrases for taking part confidently in online meetings.",
+            "caption": "40 English Phrases You Need for Online Meetings — Maria Sheeran",
+            "watch_for": [
+              "Opening and closing phrases",
+              "Handling technical problems",
+              "Polite interruptions"
+            ],
+            "task": [
+              "Add five phrases from the video to your notes."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Preparing for calls",
+              "Phone call basics",
+              "Video meeting etiquette",
+              "Useful meeting phrases",
+              "Etiquette in online groups"
+            ],
+            "tips": [
+              "Send an agenda first",
+              "Close private tabs before screen-sharing",
+              "Send a summary after every meeting"
+            ],
+            "next": "Module 5 — Consistency Through Setbacks.",
+            "closing": "Module 4 complete! You can now communicate clearly and professionally in writing, on calls and in meetings."
+          },
+          "quiz": [
+            {
+              "q": "What should you prepare before a call?",
+              "options": [
+                "Purpose, key points and tested equipment",
+                "Nothing",
+                "Only snacks",
+                "A long speech"
+              ],
+              "answer": 0,
+              "why": "Preparation builds confidence."
+            },
+            {
+              "q": "How should you answer a work call?",
+              "options": [
+                "Good morning, this is Amina speaking",
+                "Who dis?",
+                "Yes?",
+                "Silence"
+              ],
+              "answer": 0,
+              "why": "It's polite and identifies you."
+            },
+            {
+              "q": "What should you do before sharing your screen?",
+              "options": [
+                "Close private chats and tabs",
+                "Open bank details",
+                "Nothing",
+                "Turn off your computer"
+              ],
+              "answer": 0,
+              "why": "Protect your privacy."
+            },
+            {
+              "q": "When should you mute in a group meeting?",
+              "options": [
+                "When not speaking",
+                "Never",
+                "Only when speaking",
+                "Always, even when talking"
+              ],
+              "answer": 0,
+              "why": "It prevents background noise."
+            },
+            {
+              "q": "Which phrase disagrees politely?",
+              "options": [
+                "I see your point. Another option might be…",
+                "You're wrong",
+                "That's stupid",
+                "No"
+              ],
+              "answer": 0,
+              "why": "It respects the other person."
+            },
+            {
+              "q": "What should you send after a meeting?",
+              "options": [
+                "A summary of decisions and action items",
+                "Nothing",
+                "A meme",
+                "A complaint"
+              ],
+              "answer": 0,
+              "why": "Summaries prevent confusion."
+            },
+            {
+              "q": "Which is good group etiquette?",
+              "options": [
+                "Stay on topic and respect time",
+                "Forward chain messages",
+                "Add people without permission",
+                "Post adverts everywhere"
+              ],
+              "answer": 0,
+              "why": "Respectful groups stay useful."
+            },
+            {
+              "q": "Why smile while speaking on the phone?",
+              "options": [
+                "People can hear warmth in your voice",
+                "It's required",
+                "It saves data",
+                "It doesn't matter"
+              ],
+              "answer": 0,
+              "why": "Smiling changes your tone."
+            },
+            {
+              "type": "theory",
+              "q": "You'll lead a 20-minute online meeting with three classmates about a group project. Describe how you'll prepare, run and follow up the meeting professionally.",
+              "why": "A strong answer includes a clear purpose and agenda sent in advance, tech checks, starting on time, inviting each person to contribute, using polite phrases, managing time, confirming action items with owners and deadlines, and sending a written summary afterwards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 5,
+      "title": "Consistency Through Setbacks",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Growth Mindset & Resilience",
+          "subtitle": "See challenges as training, not as proof you can't do it.",
+          "minutes": 25,
+          "objectives": [
+            "Explain fixed vs growth mindset",
+            "Recognise fixed-mindset thoughts and reframe them",
+            "Understand resilience and how to build it",
+            "Use setbacks as data for improvement"
+          ],
+          "pages": [
+            {
+              "title": "Two Mindsets",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Psychologist Carol Dweck found that people who believe abilities can grow handle challenges better and achieve more."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "Fixed mindset",
+                    "Growth mindset"
+                  ],
+                  "rows": [
+                    [
+                      "Belief",
+                      "Talent is fixed — you have it or you don't",
+                      "Abilities grow with effort and good strategies"
+                    ],
+                    [
+                      "Challenges",
+                      "Avoid them",
+                      "Embrace them"
+                    ],
+                    [
+                      "Mistakes",
+                      "Proof of failure",
+                      "Information for learning"
+                    ],
+                    [
+                      "Effort",
+                      "Pointless if you're not talented",
+                      "The path to mastery"
+                    ],
+                    [
+                      "Others' success",
+                      "Threatening",
+                      "Inspiring"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Reframe Your Thoughts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Fixed thought",
+                    "Growth reframe"
+                  ],
+                  "rows": [
+                    [
+                      "\"I'm not a tech person.\"",
+                      "\"I'm becoming a tech person by practising.\""
+                    ],
+                    [
+                      "\"This is too hard.\"",
+                      "\"This will take more time and effort.\""
+                    ],
+                    [
+                      "\"I failed the quiz, I'm useless.\"",
+                      "\"The quiz showed me what to review.\""
+                    ],
+                    [
+                      "\"She's just naturally good.\"",
+                      "\"What is she doing that I can learn from?\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Add the word **\"yet\"**: \"I can't build a dashboard — yet.\""
+                }
+              ]
+            },
+            {
+              "title": "What Is Resilience?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Resilience** is the ability to recover from difficulties and keep going. It's not about never falling — it's about getting up."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Perspective:** \"This is a setback, not the end.\"",
+                    "**Support:** talking to friends, family, tutors or mentors.",
+                    "**Self-care:** sleep, food, rest and movement.",
+                    "**Problem solving:** focusing on next steps.",
+                    "**Purpose:** remembering your why."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Resilience is a skill, not a fixed trait — it grows each time you face and recover from difficulty."
+                }
+              ]
+            },
+            {
+              "title": "Setbacks as Data",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Setback",
+                    "What the data says",
+                    "Next action"
+                  ],
+                  "rows": [
+                    [
+                      "Failed a quiz (60%)",
+                      "Weak on formulas",
+                      "Re-read pages 3–4, practise 10 formulas, retake"
+                    ],
+                    [
+                      "No reply to 15 applications",
+                      "CV/portfolio or targeting may need work",
+                      "Ask tutor for review; tailor applications"
+                    ],
+                    [
+                      "Missed study days",
+                      "Schedule unrealistic",
+                      "Reduce to 45 minutes, fixed time"
+                    ],
+                    [
+                      "Client rejected design",
+                      "Brief wasn't clear",
+                      "Confirm requirements in writing next time"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Fola's quiz retake",
+                  "text": "Fola scored 50% on her first spreadsheet quiz and almost quit. Her tutor showed her the review page — she was weak on just two topics. She practised those for two days and scored 90% on the retake."
+                }
+              ]
+            },
+            {
+              "title": "Learning From Others",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "I have not failed. I've just found 10,000 ways that won't work.",
+                  "author": "Thomas Edison (attributed)"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Follow people a few steps ahead in your lane and study their journey.",
+                    "Ask successful classmates what they did differently.",
+                    "Read or watch stories of people who overcame similar challenges.",
+                    "Remember: everyone you admire was once a beginner."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Thought reframing",
+                  "steps": [
+                    "Write three fixed-mindset thoughts you've had about learning.",
+                    "Rewrite each as a growth-mindset thought.",
+                    "Share one with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My setback analysis",
+                  "steps": [
+                    "Choose a recent setback in learning or work.",
+                    "Analyse it using the Setback → Data → Next action table.",
+                    "Take the first action within 48 hours.",
+                    "Write a short note on what you learned."
+                  ],
+                  "deliverable": "A completed setback analysis and evidence of one action taken."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Growth Mindset vs Fixed Mindset",
+            "youtube": "KUWn_TJTrnU",
+            "intro": "An animated explanation of Carol Dweck's research on fixed and growth mindsets.",
+            "caption": "Growth Mindset vs. Fixed Mindset — Sprouts",
+            "watch_for": [
+              "How mindsets shape behaviour",
+              "How to develop a growth mindset"
+            ],
+            "task": [
+              "Write one growth-mindset statement you'll repeat this week."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Fixed vs growth mindset",
+              "Reframing negative thoughts",
+              "What resilience is and how to build it",
+              "Using setbacks as data",
+              "Learning from others' journeys"
+            ],
+            "tips": [
+              "Add \"yet\"",
+              "A setback is data, not a verdict",
+              "Everyone started as a beginner"
+            ],
+            "next": "Lesson 2 — Handling Corrections & Criticism."
+          },
+          "quiz": [
+            {
+              "q": "What does a growth mindset believe?",
+              "options": [
+                "Abilities can grow with effort and strategy",
+                "Talent is fixed",
+                "Effort is pointless",
+                "Mistakes prove failure"
+              ],
+              "answer": 0,
+              "why": "Growth mindset sees ability as developable."
+            },
+            {
+              "q": "Which is a growth-mindset reframe?",
+              "options": [
+                "I can't do this yet",
+                "I'm useless",
+                "I'm not a tech person",
+                "Others are just lucky"
+              ],
+              "answer": 0,
+              "why": "\"Yet\" shows room to grow."
+            },
+            {
+              "q": "Who researched fixed and growth mindsets?",
+              "options": [
+                "Carol Dweck",
+                "Bill Gates",
+                "Simon Sinek",
+                "Elon Musk"
+              ],
+              "answer": 0,
+              "why": "Carol Dweck's research popularised the idea."
+            },
+            {
+              "q": "What is resilience?",
+              "options": [
+                "The ability to recover and keep going",
+                "Never failing",
+                "Avoiding challenges",
+                "Being lucky"
+              ],
+              "answer": 0,
+              "why": "Resilience is bouncing back."
+            },
+            {
+              "q": "How should you view a failed quiz?",
+              "options": [
+                "As data showing what to review",
+                "As proof you should quit",
+                "As the tutor's fault",
+                "As unimportant"
+              ],
+              "answer": 0,
+              "why": "Results guide improvement."
+            },
+            {
+              "q": "How does a growth mindset view others' success?",
+              "options": [
+                "As inspiration to learn from",
+                "As a threat",
+                "As unfair",
+                "As irrelevant"
+              ],
+              "answer": 0,
+              "why": "Others' success shows what's possible."
+            },
+            {
+              "q": "Can resilience be learned?",
+              "options": [
+                "Yes, it's a skill that grows",
+                "No, you're born with it",
+                "Only by athletes",
+                "Only after age 40"
+              ],
+              "answer": 0,
+              "why": "Resilience grows through practice."
+            },
+            {
+              "q": "Which supports resilience?",
+              "options": [
+                "Sleep, support and focusing on next steps",
+                "Isolation",
+                "Ignoring problems",
+                "Overworking without rest"
+              ],
+              "answer": 0,
+              "why": "Self-care and support help recovery."
+            },
+            {
+              "type": "theory",
+              "q": "Describe a time you faced a setback. Explain how a fixed mindset and a growth mindset would each respond, and what you'll do next time.",
+              "why": "A strong answer describes a real setback, contrasts fixed (avoidance, self-blame, giving up) and growth responses (learning, strategy change, seeking help), and outlines specific resilient actions and supports for the future."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Handling Corrections & Criticism",
+          "subtitle": "Stay calm, learn fast and grow from tough feedback.",
+          "minutes": 25,
+          "objectives": [
+            "Separate your work from your worth",
+            "Respond calmly to corrections and criticism",
+            "Tell constructive feedback apart from unhelpful criticism",
+            "Bounce back emotionally after harsh feedback"
+          ],
+          "pages": [
+            {
+              "title": "Your Work Is Not Your Worth",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When someone criticises your work, they're commenting on one piece of output — not on your value as a person."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "What they say",
+                    "What it really means"
+                  ],
+                  "rows": [
+                    [
+                      "\"This design is too busy.\"",
+                      "This design needs simplifying."
+                    ],
+                    [
+                      "\"Your report has errors.\"",
+                      "This report needs checking."
+                    ],
+                    [
+                      "\"This isn't what I asked for.\"",
+                      "We need clearer requirements."
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Mentally replace \"you\" with \"this piece of work\". It lowers the emotional sting."
+                }
+              ]
+            },
+            {
+              "title": "The Calm Response",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Pause:** breathe; don't reply instantly.",
+                    "**Listen/read fully:** understand before responding.",
+                    "**Clarify:** \"Could you show me which part needs changing?\"",
+                    "**Thank:** \"Thanks for pointing that out.\"",
+                    "**Act:** fix it and confirm when done."
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "\"Thanks for the feedback, Mrs Ade. To make sure I get it right — would you like fewer words on each slide, or fewer slides overall? I'll send the revised version by 3 p.m.\""
+                }
+              ]
+            },
+            {
+              "title": "Constructive vs Unhelpful",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Constructive feedback",
+                    "Unhelpful criticism"
+                  ],
+                  "rows": [
+                    [
+                      "Specific: \"The font is too small to read on mobile.\"",
+                      "Vague: \"It's bad.\""
+                    ],
+                    [
+                      "Focused on the work",
+                      "Attacks the person"
+                    ],
+                    [
+                      "Offers direction",
+                      "Offers nothing to act on"
+                    ],
+                    [
+                      "Given to help",
+                      "Given to hurt or show off"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Even unhelpful criticism can contain something useful. Ask: \"Is there a grain of truth I can learn from?\" Then let the rest go."
+                },
+                {
+                  "type": "warning",
+                  "text": "If criticism becomes insults, harassment or discrimination, it's not feedback. Calmly set boundaries and report it to your tutor, manager or platform."
+                }
+              ]
+            },
+            {
+              "title": "Managing Emotions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "It's normal to feel hurt, embarrassed or angry.",
+                    "Wait before replying — 30 minutes or overnight for big issues.",
+                    "Talk it through with a trusted friend or mentor.",
+                    "Move your body: a short walk resets your mood.",
+                    "Return to the feedback with fresh eyes and pull out the useful parts."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Strong emotions make it harder to think clearly. That's why a pause leads to better responses."
+                }
+              ]
+            },
+            {
+              "title": "Growth Through Correction",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Kelechi's design journey",
+                  "text": "Kelechi's first five designs were heavily corrected by her tutor. She felt like quitting but kept a \"lessons learned\" list. By her twentieth design, the tutor shared it with the whole class as an example."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Keep a feedback log with lessons learned.",
+                    "Look for patterns across corrections.",
+                    "Celebrate when the same correction stops appearing.",
+                    "Thank people whose feedback helped you grow."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "We all need people who will give us feedback. That's how we improve.",
+                  "author": "Bill Gates"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Respond calmly",
+                  "steps": [
+                    "Your tutor reads out sample criticisms.",
+                    "Write a calm, professional reply to each using the 5-step response.",
+                    "Discuss which ones were constructive and which were not."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Correction cycle",
+                  "steps": [
+                    "Submit a piece of work to a tutor or peer and ask for honest feedback.",
+                    "Respond using the calm response steps.",
+                    "Make the changes and send the improved version.",
+                    "Add the lessons to your feedback log."
+                  ],
+                  "deliverable": "Original work, feedback received, your calm reply, the improved version and an updated feedback log."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Take Criticism Without Getting Defensive",
+            "youtube": "16CNY7LV9-A",
+            "intro": "Practical advice on receiving criticism calmly and using it to grow.",
+            "caption": "How To Take Criticism Without Getting Defensive — Live On Purpose TV",
+            "watch_for": [
+              "Why we get defensive",
+              "Responding calmly",
+              "Learning from criticism"
+            ],
+            "task": [
+              "Choose one technique from the video to use next time you're corrected."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Separating your work from your worth",
+              "The 5-step calm response",
+              "Constructive feedback vs unhelpful criticism",
+              "Managing emotions after harsh feedback",
+              "Growing through repeated correction"
+            ],
+            "tips": [
+              "Pause before replying",
+              "Ask \"Which part exactly?\"",
+              "Feedback is about the work, not you"
+            ],
+            "next": "Lesson 3 — Slow Seasons, Rest & Long-Term Consistency."
+          },
+          "quiz": [
+            {
+              "q": "When your work is criticised, it means…",
+              "options": [
+                "That piece of work needs improvement",
+                "You're worthless",
+                "You should quit",
+                "Nothing at all"
+              ],
+              "answer": 0,
+              "why": "Criticism targets the work, not your worth."
+            },
+            {
+              "q": "What is the first step of the calm response?",
+              "options": [
+                "Pause",
+                "Argue",
+                "Delete the work",
+                "Block the person"
+              ],
+              "answer": 0,
+              "why": "Pausing prevents emotional reactions."
+            },
+            {
+              "q": "Which is constructive feedback?",
+              "options": [
+                "The font is too small to read on mobile",
+                "It's bad",
+                "You're terrible",
+                "Whatever"
+              ],
+              "answer": 0,
+              "why": "It's specific and actionable."
+            },
+            {
+              "q": "What should you do with unhelpful criticism?",
+              "options": [
+                "Look for any useful truth, then let the rest go",
+                "Argue publicly",
+                "Quit",
+                "Copy the critic"
+              ],
+              "answer": 0,
+              "why": "Extract value without being harmed."
+            },
+            {
+              "q": "What if criticism becomes insults or harassment?",
+              "options": [
+                "Set boundaries and report it",
+                "Accept it silently",
+                "Insult back",
+                "Delete your account"
+              ],
+              "answer": 0,
+              "why": "Harassment isn't feedback."
+            },
+            {
+              "q": "Why wait before replying to harsh feedback?",
+              "options": [
+                "Strong emotions cloud judgement",
+                "To be rude",
+                "To ignore it",
+                "It's not useful"
+              ],
+              "answer": 0,
+              "why": "Calm replies are better replies."
+            },
+            {
+              "q": "Which question helps clarify feedback?",
+              "options": [
+                "Could you show me which part needs changing?",
+                "Why do you hate me?",
+                "Are you sure?",
+                "Who asked you?"
+              ],
+              "answer": 0,
+              "why": "It makes feedback actionable."
+            },
+            {
+              "q": "What does a feedback log help you see?",
+              "options": [
+                "Patterns in corrections and your progress",
+                "Who to blame",
+                "Nothing",
+                "Others' mistakes"
+              ],
+              "answer": 0,
+              "why": "Patterns guide focused improvement."
+            },
+            {
+              "type": "theory",
+              "q": "A client says, \"This isn't good at all. I expected better.\" Write your calm, professional reply and explain how you'd turn this into improvement.",
+              "why": "A strong answer replies calmly without defensiveness, thanks the client, asks specific clarifying questions about what to change, commits to a revision with a timeline, and explains logging the lesson, confirming requirements earlier and checking work before delivery in future."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Slow Seasons, Rest & Long-Term Consistency",
+          "subtitle": "Keep moving through slow periods without burning out.",
+          "minutes": 25,
+          "objectives": [
+            "Recognise signs of burnout early",
+            "Plan rest as part of your routine",
+            "Keep a minimum routine during slow or difficult seasons",
+            "Commit to long-term consistency"
+          ],
+          "pages": [
+            {
+              "title": "Seasons Are Normal",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Some months you'll fly. Other months — exams, illness, family duties, no replies from clients — you'll crawl. Both are part of the journey."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Season",
+                    "What it feels like",
+                    "Best strategy"
+                  ],
+                  "rows": [
+                    [
+                      "Growth",
+                      "Energy, progress, opportunities",
+                      "Push forward, build momentum"
+                    ],
+                    [
+                      "Slow",
+                      "Few replies, less progress",
+                      "Keep a minimum routine, improve skills"
+                    ],
+                    [
+                      "Hard",
+                      "Illness, family crisis, burnout",
+                      "Rest, protect health, do the smallest step"
+                    ],
+                    [
+                      "Recovery",
+                      "Returning energy",
+                      "Restart gently, rebuild habits"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Signs of Burnout",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Constant tiredness, even after sleep.",
+                    "Losing interest in things you used to enjoy.",
+                    "Irritability and difficulty concentrating.",
+                    "Feeling that nothing you do matters.",
+                    "Headaches, poor sleep or changes in appetite."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "If these signs last for weeks, talk to someone you trust, and consider seeing a health professional. Your health comes before any course or job."
+                }
+              ]
+            },
+            {
+              "title": "Rest Is Productive",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type of rest",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Physical",
+                      "Sleep 7–8 hours; short naps"
+                    ],
+                    [
+                      "Mental",
+                      "Breaks between study sessions; one day off weekly"
+                    ],
+                    [
+                      "Digital",
+                      "Phone-free time; no screens before bed"
+                    ],
+                    [
+                      "Social",
+                      "Time with people who energise you"
+                    ],
+                    [
+                      "Creative",
+                      "Music, nature, hobbies"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Schedule rest like you schedule work. A planned rest day prevents an unplanned breakdown."
+                }
+              ]
+            },
+            {
+              "title": "The Minimum Routine",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "In hard seasons, shrink your routine instead of stopping completely. Decide your **minimum** in advance."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Normal routine",
+                    "Minimum routine"
+                  ],
+                  "rows": [
+                    [
+                      "1 hour study daily",
+                      "15 minutes or one page"
+                    ],
+                    [
+                      "5 applications weekly",
+                      "1 application weekly"
+                    ],
+                    [
+                      "Weekly LinkedIn post",
+                      "One comment on someone's post"
+                    ],
+                    [
+                      "Portfolio project",
+                      "Review one old project"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Hauwa's exam season",
+                  "text": "During university exams, Hauwa paused new DGG lessons but kept 15 minutes of typing practice daily. When exams ended, she restarted easily because the habit never fully stopped."
+                }
+              ]
+            },
+            {
+              "title": "Consistency for the Long Term",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Think in years, not days:** small daily progress compounds.",
+                    "**Focus on the process,** not only results.",
+                    "**Review monthly:** look at how far you've come.",
+                    "**Refresh your why** when motivation drops.",
+                    "**Stay connected** to your learning community."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Improving just 1% each day adds up to massive change over a year — that's the power of compounding."
+                },
+                {
+                  "type": "quote",
+                  "text": "It does not matter how slowly you go as long as you do not stop.",
+                  "author": "Confucius"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Season check",
+                  "steps": [
+                    "Identify which season you're in now.",
+                    "Discuss with a partner what strategy fits that season.",
+                    "Share one sign of burnout to watch for in yourself."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My consistency plan",
+                  "steps": [
+                    "Write your normal routine and your minimum routine.",
+                    "Schedule one full rest day per week.",
+                    "Write three personal warning signs that you need rest.",
+                    "Write a letter to your future self about why you started and what you'll do when things get hard."
+                  ],
+                  "deliverable": "A normal + minimum routine, a scheduled rest day, warning signs list and a letter to your future self."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Be Consistent",
+            "youtube": "Sw-Onb-CKTY",
+            "intro": "Practical ideas for staying consistent even when you don't feel like it.",
+            "caption": "how to be CONSISTENT (even if you don't feel like it) — Mike and Matty",
+            "watch_for": [
+              "Why consistency beats intensity",
+              "Lowering the bar on hard days"
+            ],
+            "task": [
+              "Add one idea from the video to your consistency plan."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Growth, slow, hard and recovery seasons",
+              "Recognising burnout early",
+              "Five types of rest",
+              "The minimum routine",
+              "Long-term consistency and compounding"
+            ],
+            "tips": [
+              "Schedule rest",
+              "Shrink, don't stop",
+              "Think in years, not days"
+            ],
+            "next": "You've completed Digital Mindset, Discipline, Communication & Goal Setting! Continue to the next Prep course.",
+            "closing": "Congratulations — you now have the mindset, discipline and communication skills that turn learning into lasting results."
+          },
+          "quiz": [
+            {
+              "q": "What should you do in a slow season?",
+              "options": [
+                "Keep a minimum routine and improve skills",
+                "Quit",
+                "Work 20 hours daily",
+                "Ignore everything"
+              ],
+              "answer": 0,
+              "why": "Small consistent action keeps momentum."
+            },
+            {
+              "q": "Which is a sign of burnout?",
+              "options": [
+                "Constant tiredness even after sleep",
+                "Feeling energised",
+                "Enjoying hobbies",
+                "Sleeping well"
+              ],
+              "answer": 0,
+              "why": "Persistent exhaustion is a warning sign."
+            },
+            {
+              "q": "What is a minimum routine?",
+              "options": [
+                "A smaller version of your routine for hard times",
+                "No routine at all",
+                "Your maximum effort",
+                "A weekly holiday"
+              ],
+              "answer": 0,
+              "why": "It keeps habits alive during difficulty."
+            },
+            {
+              "q": "Why schedule rest?",
+              "options": [
+                "Planned rest prevents breakdown",
+                "Rest is laziness",
+                "It's not needed",
+                "Only weekends matter"
+              ],
+              "answer": 0,
+              "why": "Rest sustains performance."
+            },
+            {
+              "q": "Which is digital rest?",
+              "options": [
+                "Phone-free time",
+                "Scrolling before bed",
+                "More screen time",
+                "Gaming all night"
+              ],
+              "answer": 0,
+              "why": "Breaks from screens refresh the mind."
+            },
+            {
+              "q": "What does 1% daily improvement show?",
+              "options": [
+                "Small progress compounds over time",
+                "Nothing",
+                "Only big leaps matter",
+                "Progress is impossible"
+              ],
+              "answer": 0,
+              "why": "Compounding creates big change."
+            },
+            {
+              "q": "If burnout signs last for weeks, you should…",
+              "options": [
+                "Talk to someone and consider a health professional",
+                "Ignore them",
+                "Work harder",
+                "Hide it"
+              ],
+              "answer": 0,
+              "why": "Health comes first."
+            },
+            {
+              "q": "What's the best strategy in a hard season?",
+              "options": [
+                "Rest, protect health and do the smallest step",
+                "Push harder than ever",
+                "Give up forever",
+                "Start five new projects"
+              ],
+              "answer": 0,
+              "why": "Recovery prevents long-term damage."
+            },
+            {
+              "type": "theory",
+              "q": "Write your long-term consistency plan: your normal routine, your minimum routine for hard seasons, how you'll rest and the signs that tell you to slow down.",
+              "why": "A strong answer gives realistic normal and minimum routines, scheduled rest covering several rest types, personal burnout warning signs with planned responses (including seeking support), and links consistency to the student's why and long-term goals."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

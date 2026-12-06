@@ -47,7 +47,7 @@ export default function TrainingStrategy() {
             Our Core Training Infrastructure
           </h2>
           <p className="text-sm text-slate-600 leading-relaxed">
-            We don’t just hand you video materials and leave you isolated. D-Global Growthfield Academy deploys active quality monitoring nodes to safeguard your transition into a professional contractor.
+            We don’t just hand you video materials and leave you isolated. DGG Academy deploys active quality monitoring nodes to safeguard your transition into a professional contractor.
           </p>
         </div>
 

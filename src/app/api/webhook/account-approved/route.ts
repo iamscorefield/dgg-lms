@@ -19,8 +19,8 @@ function escapeHtml(value: string): string {
 function approvalEmailHtml(name: string, role: "student" | "tutor", loginUrl: string): string {
   const isTutor = role === "tutor";
   const intro = isTutor
-    ? "Great news! Your application to teach at D-Global Growthfield Academy has been approved. Your tutor dashboard is now open."
-    : "Great news! Your D-Global Growthfield Academy account has been approved. Your student dashboard is now open.";
+    ? "Great news! Your application to teach at DGG Academy has been approved. Your tutor dashboard is now open."
+    : "Great news! Your DGG Academy account has been approved. Your student dashboard is now open.";
   const steps = isTutor
     ? [
         "Log in and accept the tutor terms (one-time step).",
@@ -56,7 +56,7 @@ function approvalEmailHtml(name: string, role: "student" | "tutor", loginUrl: st
         <a href="${loginUrl}" style="display:inline-block;background-color:#512d7c;color:#ffffff;text-decoration:none;font-weight:800;padding:14px 32px;border-radius:12px;font-size:14px;letter-spacing:0.05em;">Log in to your dashboard</a>
       </div>
       <p style="font-size:13px;color:#64748b;">If the button doesn't work, copy this link into your browser:<br><a href="${loginUrl}" style="color:#512d7c;">${loginUrl}</a></p>
-      <p style="margin-top:28px;">Welcome aboard,<br><strong>The D-Global Growthfield Team</strong></p>
+      <p style="margin-top:28px;">Welcome aboard,<br><strong>The DGG Academy Team</strong></p>
     </div>
   </div>
 </body>
@@ -99,12 +99,12 @@ export async function POST(req: NextRequest) {
   const name = profile.full_name?.trim() || (role === "tutor" ? "Tutor" : "Learner");
 
   const { error: sendError } = await new Resend(process.env.RESEND_API_KEY).emails.send({
-    from: "D-Global Growthfield <no-reply@dglobalgrowthfield.com>",
+    from: "DGG Academy <no-reply@dglobalgrowthfield.com>",
     to: [profile.email],
     subject:
       role === "tutor"
-        ? "You're approved to teach at D-Global Growthfield 🎉"
-        : "Your D-Global Growthfield account is approved 🎉",
+        ? "You're approved to teach at DGG Academy 🎉"
+        : "Your DGG Academy account is approved 🎉",
     html: approvalEmailHtml(name, role, `${siteUrl}/login`),
   });
 

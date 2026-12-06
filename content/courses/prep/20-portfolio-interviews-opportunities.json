@@ -1,0 +1,4698 @@
+{
+  "course_id": 20,
+  "course_title": "Portfolio Building, Starting From Zero, Interviews & Online Opportunities",
+  "what_you_learn": [
+    "Build a starter portfolio with honest, convincing case studies",
+    "Gain real proof through ethical starter work and testimonials",
+    "Use mutual connections and referrals to open doors",
+    "Answer interview questions confidently with the STAR method",
+    "Find genuine online opportunities and avoid job scams",
+    "Create a 90-day action plan and a personal brand that keeps you growing"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Building a Starter Portfolio From Scratch",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Proof Beats Promises: Why You Need a Portfolio",
+          "subtitle": "Understand what a portfolio is and why it opens doors before experience does.",
+          "minutes": 25,
+          "objectives": [
+            "Explain what a portfolio is and how it differs from a CV",
+            "Describe how employers and clients use portfolios to decide",
+            "Identify portfolio pieces you can create for your chosen lane",
+            "Break the \"no experience, no job\" cycle with proof of work"
+          ],
+          "pages": [
+            {
+              "title": "The \"No Experience, No Job\" Wall",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Every beginner meets the same wall: jobs ask for experience, but you need a job to get experience. A portfolio is the door in that wall."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **portfolio** is a collection of real work samples that shows what you can do. Instead of saying \"I'm good at Excel\", you show a clean sales tracker you built. Instead of \"I can manage social media\", you show a month of posts you designed."
+                },
+                {
+                  "type": "quote",
+                  "text": "Show me, don't tell me.",
+                  "author": "Every recruiter, ever"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many hiring managers spend less than a minute on a CV — but they click links to work samples because they're more interesting and more honest than claims."
+                }
+              ]
+            },
+            {
+              "title": "Portfolio vs CV",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "CV",
+                    "Portfolio"
+                  ],
+                  "rows": [
+                    [
+                      "What it shows",
+                      "Where you've been: education, jobs, dates",
+                      "What you can do: real work samples"
+                    ],
+                    [
+                      "Format",
+                      "1–2 page document",
+                      "Folder, website, Notion page, Behance, GitHub or PDF"
+                    ],
+                    [
+                      "Beginner problem",
+                      "Looks empty without experience",
+                      "Can be filled with practice and starter projects"
+                    ],
+                    [
+                      "Best use",
+                      "Formal applications",
+                      "Proving your skill and standing out"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "You need both. Put your portfolio link at the top of your CV, on LinkedIn and in your email signature."
+                }
+              ]
+            },
+            {
+              "title": "What Counts as Portfolio Work?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Practice projects** — e.g. redesigning a local restaurant's menu or building a budget tracker.",
+                    "**Course projects** — the practicals you complete at DGG count!",
+                    "**Volunteer work** — helping your church, mosque, association or a friend's small business.",
+                    "**Starter tasks** — small paid or free jobs for real people (Module 2).",
+                    "**Personal projects** — a blog, a YouTube channel, a data analysis of Nigerian fuel prices."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never present practice work as paid client work. Label it honestly: \"Concept project\" or \"Practice project\". Honesty builds trust; lies get discovered."
+                }
+              ]
+            },
+            {
+              "title": "Portfolio Ideas by Lane",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Lane",
+                    "Starter portfolio pieces"
+                  ],
+                  "rows": [
+                    [
+                      "Virtual assistant / admin",
+                      "Email templates, a calendar plan, a cleaned-up spreadsheet, an SOP document"
+                    ],
+                    [
+                      "Social media / content",
+                      "10 designed posts for a local brand, a content calendar, captions"
+                    ],
+                    [
+                      "Graphic design",
+                      "Logos, flyers, a brand style sheet for a fictional business"
+                    ],
+                    [
+                      "Data analysis",
+                      "A dashboard from public data, a short insight report"
+                    ],
+                    [
+                      "Web / no-code",
+                      "A simple website for a local shop built on a no-code tool"
+                    ],
+                    [
+                      "Customer support",
+                      "Sample replies to tough customer messages, an FAQ page"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Start with **three strong pieces**, not twenty weak ones. Quality wins."
+                }
+              ]
+            },
+            {
+              "title": "What Makes a Portfolio Convincing",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "It matches the job you want — focus beats variety.",
+                    "Each piece explains the problem, what you did and the result.",
+                    "It looks clean, organised and easy to open on a phone.",
+                    "Links work and files open without special software.",
+                    "Your name and contact details are easy to find."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Amaka's first break",
+                  "text": "Amaka had no job experience, but her portfolio held three social media designs for a fictional bakery, a content calendar and a short write-up of her process. A real bakery owner saw it on LinkedIn and paid her to run their page for one month."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Pick your lane",
+                  "steps": [
+                    "Write the one job or service you most want to be paid for in the next six months.",
+                    "List three portfolio pieces that would prove you can do it.",
+                    "Share your list with a classmate and improve each other's ideas."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Portfolio plan",
+                  "steps": [
+                    "Create a document named Portfolio_Plan_[YourName].",
+                    "Write your lane, your target employer or client type, and three planned pieces.",
+                    "For each piece, write the tools you'll use and a deadline within the next three weeks.",
+                    "Create a folder called Portfolio in your Google Drive or OneDrive."
+                  ],
+                  "deliverable": "A one-page portfolio plan and an empty Portfolio folder ready for your work."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Building a Portfolio With No Experience",
+            "youtube": "N-uTdAwC1fc",
+            "intro": "Adeife Adeoye explains how she would build a freelance portfolio with no experience and no clients.",
+            "caption": "Here's how I'd build a freelance portfolio (with no experience or clients) — Adeife Adeoye",
+            "watch_for": [
+              "Creating samples without clients",
+              "Choosing what to show",
+              "Where to share your portfolio"
+            ],
+            "task": [
+              "Add one new idea from the video to your portfolio plan."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The \"no experience, no job\" wall and how portfolios break it",
+              "The difference between a CV and a portfolio",
+              "What counts as honest portfolio work",
+              "Portfolio ideas for different digital lanes",
+              "What makes a portfolio convincing"
+            ],
+            "tips": [
+              "Three strong pieces beat twenty weak ones",
+              "Label practice work honestly",
+              "Put your portfolio link everywhere"
+            ],
+            "next": "Lesson 2 — Creating Work Samples & Simple Case Studies."
+          },
+          "quiz": [
+            {
+              "q": "What is a portfolio?",
+              "options": [
+                "A list of your school grades",
+                "A collection of real work samples that shows what you can do",
+                "A bank account",
+                "A job advert"
+              ],
+              "answer": 1,
+              "why": "A portfolio proves your skills with real examples."
+            },
+            {
+              "q": "How does a portfolio differ from a CV?",
+              "options": [
+                "They are the same",
+                "A CV shows where you've been; a portfolio shows what you can do",
+                "A portfolio only lists dates",
+                "A CV contains work samples only"
+              ],
+              "answer": 1,
+              "why": "CVs summarise history; portfolios demonstrate ability."
+            },
+            {
+              "q": "Which is acceptable portfolio work for a beginner?",
+              "options": [
+                "Copying someone else's design",
+                "A practice project clearly labelled as a concept",
+                "Claiming fake clients",
+                "Nothing until you get a job"
+              ],
+              "answer": 1,
+              "why": "Honest practice projects are valid proof of skill."
+            },
+            {
+              "q": "How many strong pieces should a starter portfolio begin with?",
+              "options": [
+                "About three",
+                "At least fifty",
+                "Zero",
+                "One hundred"
+              ],
+              "answer": 0,
+              "why": "A few high-quality, relevant pieces are more convincing."
+            },
+            {
+              "q": "Which piece suits a virtual assistant portfolio?",
+              "options": [
+                "A cleaned-up spreadsheet and email templates",
+                "A football jersey",
+                "A song lyric",
+                "A random selfie"
+              ],
+              "answer": 0,
+              "why": "They show real admin skills employers need."
+            },
+            {
+              "q": "What should each portfolio piece explain?",
+              "options": [
+                "Only the colour used",
+                "The problem, what you did and the result",
+                "Your date of birth",
+                "Nothing — just the image"
+              ],
+              "answer": 1,
+              "why": "Context shows your thinking, not just the output."
+            },
+            {
+              "q": "Where should you put your portfolio link?",
+              "options": [
+                "Hidden away",
+                "On your CV, LinkedIn and email signature",
+                "Only on a paper",
+                "Nowhere"
+              ],
+              "answer": 1,
+              "why": "Make it easy for employers to find your proof."
+            },
+            {
+              "q": "Why focus your portfolio on one lane?",
+              "options": [
+                "Focus shows clear fit for the job you want",
+                "Variety is always bad",
+                "It uses less storage",
+                "Employers like confusion"
+              ],
+              "answer": 0,
+              "why": "A focused portfolio makes it obvious what you can be hired for."
+            },
+            {
+              "type": "theory",
+              "q": "Choose a digital lane you'd like to work in. Describe three portfolio pieces you could create in the next three weeks without any paid experience, and explain how each proves a skill an employer needs.",
+              "why": "A strong answer names a clear lane, proposes three realistic and honest pieces (practice, volunteer or course projects), names the tools to be used, and links each piece directly to a skill the employer or client values (e.g. accuracy, design, communication, analysis)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Creating Work Samples & Simple Case Studies",
+          "subtitle": "Turn practice projects into proof that tells a story.",
+          "minutes": 30,
+          "objectives": [
+            "Choose realistic project briefs to practise on",
+            "Structure a simple case study: problem, process, result",
+            "Write clear project notes with before-and-after evidence",
+            "Present samples professionally with screenshots and links"
+          ],
+          "pages": [
+            {
+              "title": "Give Yourself a Real Brief",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Great practice projects start with a realistic brief — the kind of task a real employer or client would give you."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Lane",
+                    "Example brief"
+                  ],
+                  "rows": [
+                    [
+                      "Social media",
+                      "\"Create 6 Instagram posts to promote Mama T's Kitchen's new weekend delivery.\""
+                    ],
+                    [
+                      "Data",
+                      "\"Analyse 3 months of sales from a phone accessories shop and find the best-selling item.\""
+                    ],
+                    [
+                      "VA / admin",
+                      "\"Organise a busy founder's week and draft 3 polite follow-up emails.\""
+                    ],
+                    [
+                      "Design",
+                      "\"Design a logo and flyer for a fictional Abuja laundry startup.\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Base fictional briefs on real local businesses and problems you see around you — it makes your work feel real and relevant."
+                }
+              ]
+            },
+            {
+              "title": "The Simple Case Study Formula",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **case study** is a short story about one project. It shows *how you think*, which is what employers really want to know."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Section",
+                    "Question it answers",
+                    "Length"
+                  ],
+                  "rows": [
+                    [
+                      "1. Problem",
+                      "What needed solving and for whom?",
+                      "2–3 sentences"
+                    ],
+                    [
+                      "2. Goal",
+                      "What did success look like?",
+                      "1 sentence"
+                    ],
+                    [
+                      "3. Process",
+                      "What steps and tools did you use? Why?",
+                      "4–6 bullets"
+                    ],
+                    [
+                      "4. Result",
+                      "What was delivered? Any numbers or feedback?",
+                      "2–3 sentences + images"
+                    ],
+                    [
+                      "5. Lesson",
+                      "What would you improve next time?",
+                      "1–2 sentences"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Including a short \"what I'd do differently\" section shows maturity and a growth mindset — interviewers love it."
+                }
+              ]
+            },
+            {
+              "title": "Show Before & After",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Screenshots** of the messy original and the improved version.",
+                    "**Numbers** where possible: \"reduced the report from 12 pages to 2\", \"cleaned 450 rows of data\".",
+                    "**Short captions** under every image explaining what the viewer is seeing.",
+                    "**Links** to the live file (view-only) for people who want to explore."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Tunde's spreadsheet makeover",
+                  "text": "Tunde took his uncle's messy shop records (written in a notebook), typed them into Google Sheets, added totals and a chart, and showed the before photo next to the after screenshot. That single case study got him two interview invitations."
+                },
+                {
+                  "type": "warning",
+                  "text": "Get permission before sharing real business data, and hide names, phone numbers and prices if the owner asks."
+                }
+              ]
+            },
+            {
+              "title": "Writing Project Notes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Keep simple notes while you work — they make writing your case study easy later."
+                },
+                {
+                  "type": "code",
+                  "text": "PROJECT: Weekend delivery campaign – Mama T's Kitchen (concept)\nDATE: 2–9 Dec 2026\nTOOLS: Canva, Google Sheets\nSTEPS:\n- Researched 3 competitor pages\n- Planned 6 posts in a content calendar\n- Designed posts with brand colours\n- Wrote captions with clear calls to action\nRESULT: 6 posts + calendar; shared with 2 mentors – feedback: \"clear and appetising\"\nNEXT TIME: test video posts"
+                },
+                {
+                  "type": "tip",
+                  "text": "Write notes on the same day you work — memories fade fast."
+                }
+              ]
+            },
+            {
+              "title": "Present It Professionally",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Give each project a clear title and a one-line summary.",
+                    "Use a cover image that shows the best part of the work.",
+                    "Keep fonts and layout consistent across all case studies.",
+                    "Proofread — spelling errors damage trust.",
+                    "End with your contact details or a link to hire you."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Your work speaks for you when you're not in the room.",
+                  "author": "Career proverb"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Brief writing",
+                  "steps": [
+                    "Write a realistic brief for one portfolio piece in your lane.",
+                    "Name the fictional or real business, the problem and the deliverable.",
+                    "Swap briefs with a classmate and check they're realistic."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My first case study",
+                  "steps": [
+                    "Complete one small project from your portfolio plan.",
+                    "Write a case study using the five-section formula.",
+                    "Add at least two screenshots with captions.",
+                    "Save it as a PDF in your Portfolio folder."
+                  ],
+                  "deliverable": "One complete case study (PDF) with problem, goal, process, result and lesson."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Case Studies Without Real Clients",
+            "youtube": "20j3xv6ttDw",
+            "intro": "Omobolaji Ajibare shows how to craft case studies for a portfolio even before you have real clients.",
+            "caption": "How to Build a Social Media Manager Portfolio Without Real Clients (Crafting Case Studies) — Omobolaji Ajibare",
+            "watch_for": [
+              "Creating realistic briefs",
+              "Structuring a case study",
+              "Presenting results"
+            ],
+            "task": [
+              "Improve one section of your case study using a tip from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Writing realistic project briefs",
+              "The five-part case study formula",
+              "Before-and-after evidence and numbers",
+              "Keeping project notes while you work",
+              "Presenting work samples professionally"
+            ],
+            "tips": [
+              "Problem → Goal → Process → Result → Lesson",
+              "Use numbers wherever you can",
+              "Ask permission before sharing real data"
+            ],
+            "next": "Lesson 3 — Publishing Your Portfolio Online."
+          },
+          "quiz": [
+            {
+              "q": "What is a case study in a portfolio?",
+              "options": [
+                "A long school essay",
+                "A short story about one project showing how you think",
+                "A list of hobbies",
+                "A bank statement"
+              ],
+              "answer": 1,
+              "why": "Case studies explain your process and results."
+            },
+            {
+              "q": "Which is the correct case study order?",
+              "options": [
+                "Result → Problem → Lesson",
+                "Problem → Goal → Process → Result → Lesson",
+                "Tools → Name → Date",
+                "Lesson → Problem"
+              ],
+              "answer": 1,
+              "why": "This order tells a clear, logical story."
+            },
+            {
+              "q": "Why include before-and-after screenshots?",
+              "options": [
+                "They make the file bigger",
+                "They show the improvement you made clearly",
+                "They are required by law",
+                "To hide your work"
+              ],
+              "answer": 1,
+              "why": "Visual contrast proves the value you added."
+            },
+            {
+              "q": "Which result statement is strongest?",
+              "options": [
+                "I did some work",
+                "Cleaned 450 rows of data and cut the report from 12 pages to 2",
+                "It was nice",
+                "I tried my best"
+              ],
+              "answer": 1,
+              "why": "Specific numbers make results believable."
+            },
+            {
+              "q": "What should you do before sharing a real business's data?",
+              "options": [
+                "Nothing",
+                "Get permission and hide sensitive details if asked",
+                "Post it publicly",
+                "Change the numbers secretly"
+              ],
+              "answer": 1,
+              "why": "Respecting privacy builds trust."
+            },
+            {
+              "q": "When is the best time to write project notes?",
+              "options": [
+                "Months later",
+                "On the same day you work",
+                "Never",
+                "Only after getting paid"
+              ],
+              "answer": 1,
+              "why": "Fresh notes are accurate and save time later."
+            },
+            {
+              "q": "Why add a \"what I'd do differently\" section?",
+              "options": [
+                "It shows weakness",
+                "It shows maturity and a growth mindset",
+                "It's filler",
+                "Recruiters hate it"
+              ],
+              "answer": 1,
+              "why": "Reflection shows you learn and improve."
+            },
+            {
+              "q": "What makes a fictional brief feel real?",
+              "options": [
+                "Basing it on real local businesses and problems",
+                "Making it impossible",
+                "Leaving out the deliverable",
+                "Using no tools"
+              ],
+              "answer": 0,
+              "why": "Realistic context makes your work relevant."
+            },
+            {
+              "type": "theory",
+              "q": "Write a short case study outline for a project in your lane using the five sections: problem, goal, process, result and lesson.",
+              "why": "A strong answer fills each section concretely: a specific problem and audience, a measurable goal, 4–6 process steps with tools, a result with evidence or numbers, and an honest improvement for next time."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Publishing Your Portfolio Online",
+          "subtitle": "Choose a free platform, publish your work and share one link everywhere.",
+          "minutes": 30,
+          "objectives": [
+            "Compare free portfolio platforms for different lanes",
+            "Build a simple one-page portfolio structure",
+            "Set correct sharing permissions for portfolio files",
+            "Share your portfolio link professionally"
+          ],
+          "pages": [
+            {
+              "title": "Choosing a Free Platform",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You don't need to pay for a website to have a professional portfolio. Pick one free platform that suits your lane."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Platform",
+                    "Best for",
+                    "Cost"
+                  ],
+                  "rows": [
+                    [
+                      "Google Drive folder / Google Sites",
+                      "Any lane; quick and simple",
+                      "Free"
+                    ],
+                    [
+                      "Notion page",
+                      "VAs, writers, operations, project managers",
+                      "Free"
+                    ],
+                    [
+                      "Behance",
+                      "Designers, illustrators, social media creatives",
+                      "Free"
+                    ],
+                    [
+                      "GitHub",
+                      "Developers and data analysts",
+                      "Free"
+                    ],
+                    [
+                      "LinkedIn Featured section",
+                      "Everyone — show your best 3 pieces",
+                      "Free"
+                    ],
+                    [
+                      "Canva website",
+                      "Creatives wanting a quick one-page site",
+                      "Free tier"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Choose the platform your future employers use. Designers are searched on Behance; developers on GitHub."
+                }
+              ]
+            },
+            {
+              "title": "One-Page Portfolio Structure",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Header:** your name, lane title (e.g. \"Virtual Assistant & Admin Support\") and a professional photo.",
+                    "**Short intro:** 2–3 sentences on what you do and who you help.",
+                    "**Featured work:** 3 case studies with cover images and links.",
+                    "**Skills & tools:** e.g. Google Workspace, Canva, Excel, Trello.",
+                    "**Testimonials:** even one short quote helps (Module 2).",
+                    "**Contact:** professional email, LinkedIn and WhatsApp business number."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Most people will view your portfolio on a phone. Always preview it on mobile before sharing."
+                }
+              ]
+            },
+            {
+              "title": "Sharing Permissions That Work",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Item",
+                    "Correct setting"
+                  ],
+                  "rows": [
+                    [
+                      "Portfolio folder or Google Site",
+                      "Anyone with the link — Viewer"
+                    ],
+                    [
+                      "Case study PDFs",
+                      "Anyone with the link — Viewer"
+                    ],
+                    [
+                      "Your editable originals",
+                      "Restricted (only you)"
+                    ],
+                    [
+                      "Client data",
+                      "Never public"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "The most common beginner mistake: a recruiter clicks your link and sees \"You need access\". Test every link in a private/incognito window before sending."
+                }
+              ]
+            },
+            {
+              "title": "Your Professional Bio",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Your bio is the short introduction at the top of your portfolio. Use this formula:"
+                },
+                {
+                  "type": "code",
+                  "text": "I'm [Name], a [lane] who helps [type of client] [achieve result] using [tools/skills].\n\nExample:\nI'm Zainab, a virtual assistant who helps busy small-business owners stay organised by managing emails, calendars and spreadsheets with Google Workspace."
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep the same bio on your portfolio, LinkedIn headline area and social profiles so your personal brand is consistent."
+                }
+              ]
+            },
+            {
+              "title": "Share Your Link Everywhere",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Add it to the top of your CV beside your email and phone.",
+                    "Add it to your LinkedIn Featured section and contact info.",
+                    "Put it in your email signature.",
+                    "Add it to your WhatsApp Business profile.",
+                    "Mention it in cover letters and proposals: \"You can see examples of my work here: [link]\"."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Long Google Drive links look messy. Use a short, clear title in your text (\"View my portfolio\") with the link behind it, or a free link shortener."
+                },
+                {
+                  "type": "example",
+                  "title": "Ibrahim's email signature",
+                  "text": "Ibrahim added \"Portfolio: View my work\" to his email signature. Every email he sent — even simple enquiries — became a chance for someone to see his skills. One HR officer replied asking for his CV."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Bio in one breath",
+                  "steps": [
+                    "Write your professional bio using the formula.",
+                    "Read it aloud to a classmate in under 15 seconds.",
+                    "Improve it based on their feedback."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Go live",
+                  "steps": [
+                    "Choose a free platform that suits your lane.",
+                    "Build your one-page portfolio with header, bio, featured work, skills and contact.",
+                    "Set sharing to \"Anyone with the link — Viewer\" and test it in an incognito window.",
+                    "Add the link to your CV and LinkedIn."
+                  ],
+                  "deliverable": "A live portfolio link that opens correctly for anyone, featuring at least one case study."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: A Portfolio That Gets You Hired",
+            "youtube": "b1oRBNXes3U",
+            "intro": "A step-by-step walkthrough of building a professional portfolio that clients take seriously.",
+            "caption": "Virtual Assistant Portfolio That Gets You Hired (Step by Step) — Omowunmi's Virtual Assistant Academy",
+            "watch_for": [
+              "Portfolio sections",
+              "Presenting samples",
+              "Sharing your link"
+            ],
+            "task": [
+              "Compare your portfolio with the one in the video and improve one section."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Free portfolio platforms for every lane",
+              "A clear one-page portfolio structure",
+              "Correct sharing permissions and link testing",
+              "Writing a professional bio",
+              "Sharing your portfolio link everywhere"
+            ],
+            "tips": [
+              "Test links in incognito",
+              "Preview on a phone",
+              "Same bio everywhere"
+            ],
+            "next": "Module 2 — Starting Free & Leveraging Mutuals.",
+            "closing": "Module 1 complete! You now have a live portfolio — real proof that you can do the work."
+          },
+          "quiz": [
+            {
+              "q": "Which platform is best known for designers' portfolios?",
+              "options": [
+                "Behance",
+                "GitHub",
+                "Excel",
+                "Gmail"
+              ],
+              "answer": 0,
+              "why": "Behance is the leading showcase for creative work."
+            },
+            {
+              "q": "Which platform suits developers and data analysts?",
+              "options": [
+                "GitHub",
+                "TikTok",
+                "Behance only",
+                "WhatsApp status"
+              ],
+              "answer": 0,
+              "why": "GitHub hosts code and data projects."
+            },
+            {
+              "q": "What sharing setting should portfolio files use?",
+              "options": [
+                "Restricted",
+                "Anyone with the link — Viewer",
+                "Anyone — Editor",
+                "Private"
+              ],
+              "answer": 1,
+              "why": "Viewers can see but not change your work."
+            },
+            {
+              "q": "How should you test your portfolio link?",
+              "options": [
+                "Open it in an incognito/private window",
+                "Don't test it",
+                "Only open it while logged in",
+                "Ask a stranger to edit it"
+              ],
+              "answer": 0,
+              "why": "Incognito shows what someone without access sees."
+            },
+            {
+              "q": "Which bio follows the formula?",
+              "options": [
+                "I'm Zainab, a VA who helps small-business owners stay organised using Google Workspace",
+                "Hi",
+                "I do everything",
+                "Call me"
+              ],
+              "answer": 0,
+              "why": "It names the role, client, result and tools."
+            },
+            {
+              "q": "Why preview your portfolio on a phone?",
+              "options": [
+                "Most people view it on mobile",
+                "Phones are faster",
+                "It's required",
+                "To save data"
+              ],
+              "answer": 0,
+              "why": "Mobile viewing is the norm."
+            },
+            {
+              "q": "Where should your portfolio link appear?",
+              "options": [
+                "CV, LinkedIn, email signature and proposals",
+                "Only in your diary",
+                "Nowhere",
+                "Only on paper"
+              ],
+              "answer": 0,
+              "why": "More visibility means more opportunities."
+            },
+            {
+              "q": "What should never be set to public?",
+              "options": [
+                "Your portfolio page",
+                "Client data",
+                "Your case study PDF",
+                "Your bio"
+              ],
+              "answer": 1,
+              "why": "Client data must stay private."
+            },
+            {
+              "type": "theory",
+              "q": "Describe the platform you'll use for your portfolio and why, list the sections it will contain, and explain how you'll make sure employers can open it.",
+              "why": "A strong answer justifies a platform suited to the lane, lists the core sections (header, bio, featured work, skills, testimonials, contact), and explains correct viewer permissions, incognito testing, mobile preview and placing the link on the CV, LinkedIn and signature."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Starting Free & Leveraging Mutuals",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Ethical Starter Work: Free, Low-Cost & Volunteer Tasks",
+          "subtitle": "Use small starter jobs to earn real proof — without being exploited.",
+          "minutes": 30,
+          "objectives": [
+            "Explain when free or low-cost work makes sense",
+            "Find genuine starter opportunities around you",
+            "Set clear boundaries and scope for starter tasks",
+            "Use virtual work experience programmes to build proof"
+          ],
+          "pages": [
+            {
+              "title": "Why Start Small?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your first real client or employer is the hardest to get. Small starter tasks give you real results, real feedback and real recommendations."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Starter work gives you…",
+                    "Why it matters"
+                  ],
+                  "rows": [
+                    [
+                      "Real-world results",
+                      "Stronger case studies than practice projects"
+                    ],
+                    [
+                      "A testimonial",
+                      "Social proof that someone trusted you"
+                    ],
+                    [
+                      "A reference",
+                      "Someone who can speak for you"
+                    ],
+                    [
+                      "Confidence",
+                      "You learn how real clients communicate"
+                    ]
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Start where you are. Use what you have. Do what you can.",
+                  "author": "Arthur Ashe"
+                }
+              ]
+            },
+            {
+              "title": "Good vs Exploitative Free Work",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Healthy starter work",
+                    "Red flag"
+                  ],
+                  "rows": [
+                    [
+                      "Small, clearly defined task (e.g. 5 designs)",
+                      "Open-ended \"just keep helping us\""
+                    ],
+                    [
+                      "Short time frame (1–2 weeks)",
+                      "Months of unpaid work"
+                    ],
+                    [
+                      "You get a testimonial or reference",
+                      "No acknowledgement at all"
+                    ],
+                    [
+                      "Friends, NGOs, community groups, small startups",
+                      "Big companies avoiding paying staff"
+                    ],
+                    [
+                      "You can share the work in your portfolio",
+                      "They forbid you from showing it"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never pay money to \"get experience\" or to start a job. Real opportunities don't charge you."
+                }
+              ]
+            },
+            {
+              "title": "Where to Find Starter Opportunities",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**People you know:** family businesses, friends' startups, your religious centre, alumni groups.",
+                    "**Local businesses** with weak online presence — a bakery with no Instagram, a shop with messy records.",
+                    "**NGOs and community projects** that need admin, social media or data help.",
+                    "**Virtual work experience** programmes like Forage — free, self-paced tasks from real companies.",
+                    "**Student and youth programmes,** hackathons and challenges."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Free virtual job simulations from companies (e.g. on theforage.com) give you a certificate and a real project you can add to your CV and portfolio."
+                }
+              ]
+            },
+            {
+              "title": "Set the Scope Before You Start",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Always agree the details in writing — even a simple WhatsApp message counts."
+                },
+                {
+                  "type": "code",
+                  "text": "Hi Mrs Adeyemi, thank you for the opportunity!\nTo confirm:\n- I'll design 5 Instagram posts for your shop's Christmas sale\n- Delivery: by Friday 19 December\n- One round of changes included\n- In return: a short testimonial and permission to show the designs in my portfolio\nDoes that work for you?"
+                },
+                {
+                  "type": "tip",
+                  "text": "A clear scope protects both of you and makes you look professional from day one."
+                }
+              ]
+            },
+            {
+              "title": "From Free to Paid",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Deliver excellent work on time — over-communicate progress.",
+                    "Collect a testimonial and permission to share.",
+                    "Ask: \"Would you like help with this every month? My rate would be ₦X.\"",
+                    "Offer a small, affordable package for your next clients.",
+                    "Raise your prices as your portfolio grows."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Chidi's first ₦30,000",
+                  "text": "Chidi cleaned up a church's member spreadsheet for free over one weekend. The pastor recommended him to a member who owned a pharmacy, and Chidi was paid ₦30,000 to organise their stock records."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Opportunity map",
+                  "steps": [
+                    "List ten people or organisations you know who might need your skill.",
+                    "Circle three that are most likely to say yes.",
+                    "Discuss with a classmate what task you could offer each."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Secure one starter task",
+                  "steps": [
+                    "Choose one person or organisation from your map.",
+                    "Send a short, polite offer with a clear scope (use the template).",
+                    "Alternatively, start one free virtual work experience programme in your lane.",
+                    "Record the agreement and deadline in your project notes."
+                  ],
+                  "deliverable": "One agreed starter task or virtual work experience programme in progress."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Build Real Work Experience Free",
+            "youtube": "sgKHeMTL8v0",
+            "intro": "Deborah Dosunmu explains how free virtual work experience programmes help you gain real experience with no prior job.",
+            "caption": "No Experience? Build Real Work Experience FREE With Forage — Deborah Dosunmu",
+            "watch_for": [
+              "How virtual work experience works",
+              "Adding it to your CV",
+              "Choosing a programme"
+            ],
+            "task": [
+              "Find one free programme in your lane and save the link."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why small starter work matters",
+              "Healthy starter work vs exploitation",
+              "Where to find starter opportunities",
+              "Agreeing scope in writing",
+              "Turning free work into paid work"
+            ],
+            "tips": [
+              "Never pay to get a job",
+              "Agree scope in writing",
+              "Ask for a testimonial every time"
+            ],
+            "next": "Lesson 2 — Leveraging Mutuals & Referrals."
+          },
+          "quiz": [
+            {
+              "q": "What is the main benefit of a small starter task?",
+              "options": [
+                "Real results, feedback and a testimonial",
+                "Getting rich quickly",
+                "Avoiding work",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Starter tasks give genuine proof and recommendations."
+            },
+            {
+              "q": "Which is a red flag in free work?",
+              "options": [
+                "A clearly defined 5-design task",
+                "Months of unpaid open-ended work",
+                "A testimonial in return",
+                "A one-week deadline"
+              ],
+              "answer": 1,
+              "why": "Open-ended unpaid work is exploitation."
+            },
+            {
+              "q": "Should you ever pay money to get a job or experience?",
+              "options": [
+                "Yes, always",
+                "No — real opportunities don't charge you",
+                "Only online",
+                "Only on Fridays"
+              ],
+              "answer": 1,
+              "why": "Requests for payment are a classic scam sign."
+            },
+            {
+              "q": "What should a starter task agreement include?",
+              "options": [
+                "Task, deadline, revisions and what you get in return",
+                "Nothing — just start",
+                "Your BVN",
+                "Only the price of data"
+              ],
+              "answer": 0,
+              "why": "Clear scope protects both sides."
+            },
+            {
+              "q": "What is Forage?",
+              "options": [
+                "A free virtual work experience platform",
+                "A bank",
+                "A scam",
+                "A social network for games"
+              ],
+              "answer": 0,
+              "why": "Forage offers free job simulations from real companies."
+            },
+            {
+              "q": "After a successful free task, what should you do?",
+              "options": [
+                "Disappear",
+                "Ask for a testimonial and offer a paid package",
+                "Delete the work",
+                "Work free forever"
+              ],
+              "answer": 1,
+              "why": "This converts proof into paid opportunities."
+            },
+            {
+              "q": "Which is a good place to find starter work?",
+              "options": [
+                "A local business with no online presence",
+                "Someone asking for a registration fee",
+                "A random DM promising $500 a day",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Businesses with clear needs benefit from your help."
+            },
+            {
+              "q": "Why agree scope in writing, even on WhatsApp?",
+              "options": [
+                "It avoids misunderstandings and looks professional",
+                "It's illegal not to",
+                "It's slower",
+                "To make it longer"
+              ],
+              "answer": 0,
+              "why": "Written scope prevents endless extra requests."
+            },
+            {
+              "type": "theory",
+              "q": "Write a short message offering a starter task to a real person or business you know. Include the task, deadline, number of revisions and what you'd like in return, then explain why this approach is fair to both sides.",
+              "why": "A strong answer contains a polite, specific offer with a clearly defined deliverable, date, revision limit and a request for a testimonial/portfolio permission, and explains that it limits unpaid time, sets expectations and gives value to both parties."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Leveraging Mutuals & Referrals",
+          "subtitle": "Turn the people you know — and the people they know — into opportunities.",
+          "minutes": 30,
+          "objectives": [
+            "Explain why referrals are so powerful in Nigeria and online",
+            "Map your network of mutual connections",
+            "Ask for introductions and referrals politely",
+            "Network online without being pushy"
+          ],
+          "pages": [
+            {
+              "title": "Why Mutuals Matter",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Many jobs and clients are never advertised. They're filled by someone who knows someone. Your network is your hidden job board."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **mutual** is a person you and someone else both know. When a mutual introduces you, you arrive with borrowed trust — the employer trusts you a little because they trust the person who referred you."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many companies pay staff a bonus for referring good candidates because referred hires often stay longer and perform well."
+                }
+              ]
+            },
+            {
+              "title": "Map Your Network",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Circle",
+                    "Examples"
+                  ],
+                  "rows": [
+                    [
+                      "Close",
+                      "Family, close friends, mentors"
+                    ],
+                    [
+                      "School & learning",
+                      "Classmates, lecturers, DGG tutors and fellow students, alumni"
+                    ],
+                    [
+                      "Community",
+                      "Religious groups, associations, neighbours"
+                    ],
+                    [
+                      "Work & business",
+                      "Former bosses, colleagues, customers"
+                    ],
+                    [
+                      "Online",
+                      "LinkedIn connections, X (Twitter), professional WhatsApp/Telegram groups"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "You don't need to know the CEO. You need to know someone who knows someone in the industry you want."
+                }
+              ]
+            },
+            {
+              "title": "How to Ask for an Introduction",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Hi Uncle Femi, I hope you're well.\nI'm now training as a data analyst and have built a small portfolio (link).\nI noticed you know Mr Bello at XYZ Logistics. Would you be comfortable introducing me? I'd love 15 minutes to learn how his team uses data.\nNo pressure at all if it's not convenient. Thank you!"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Be specific about who you want to meet and why.",
+                    "Share your portfolio so they can refer you with confidence.",
+                    "Make it easy to say no.",
+                    "Thank them — whatever the outcome."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Asking for a Referral",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **referral** is when someone recommends you for a specific job. Ask only people who know your work or character."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Find the specific role and share the link.",
+                    "Explain briefly why you fit, with your CV and portfolio.",
+                    "Ask: \"Would you be comfortable referring me for this role?\"",
+                    "Follow up once politely if you hear nothing after a week.",
+                    "Update them on the outcome and thank them."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't ask strangers for referrals in your first message. Build a relationship first — comment on their posts, ask for advice, show your work."
+                }
+              ]
+            },
+            {
+              "title": "Networking Online the Right Way",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Do",
+                    "Don't"
+                  ],
+                  "rows": [
+                    [
+                      "Personalise connection requests",
+                      "Send blank requests to hundreds of people"
+                    ],
+                    [
+                      "Comment thoughtfully on posts",
+                      "Spam \"Pls help me get a job\""
+                    ],
+                    [
+                      "Share your learning journey and work",
+                      "Only post when you need something"
+                    ],
+                    [
+                      "Offer help or value first",
+                      "Ask for money or favours immediately"
+                    ],
+                    [
+                      "Join professional groups in your lane",
+                      "Post irrelevant content in groups"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Fatima's LinkedIn posts",
+                  "text": "Fatima posted one short update every week about what she learned at DGG, with screenshots of her practice dashboards. After two months, a recruiter who had been following her posts invited her to apply for a junior data role."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Network map",
+                  "steps": [
+                    "Draw five circles: close, school, community, work, online.",
+                    "Write at least three names in each circle.",
+                    "Star two people who could introduce you to your target industry."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Two warm messages",
+                  "steps": [
+                    "Write and send one introduction request to a mutual (use the template).",
+                    "Send three personalised LinkedIn connection requests to people in your lane.",
+                    "Post one short update about your learning with a portfolio screenshot.",
+                    "Record responses in a simple networking tracker."
+                  ],
+                  "deliverable": "Messages sent, one post published and a networking tracker started."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Master Networking",
+            "youtube": "5BesUAyNvFY",
+            "intro": "A practical guide to networking — starting conversations, building relationships and following up.",
+            "caption": "How to Master Networking in 14 Minutes — jayhoovy",
+            "watch_for": [
+              "Starting conversations",
+              "Giving before asking",
+              "Following up"
+            ],
+            "task": [
+              "Apply one networking tip from the video this week."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why mutual connections and referrals matter",
+              "Mapping your network in five circles",
+              "Asking for introductions politely",
+              "Asking for job referrals step by step",
+              "Online networking do's and don'ts"
+            ],
+            "tips": [
+              "Make it easy to say no",
+              "Give before you ask",
+              "Post your learning weekly"
+            ],
+            "next": "Lesson 3 — Testimonials, References & Social Proof."
+          },
+          "quiz": [
+            {
+              "q": "What is a mutual connection?",
+              "options": [
+                "A person you and someone else both know",
+                "A bank loan",
+                "A type of phone",
+                "A job advert"
+              ],
+              "answer": 0,
+              "why": "Mutuals connect you to new people with borrowed trust."
+            },
+            {
+              "q": "Why are referrals powerful?",
+              "options": [
+                "The employer trusts you a bit because they trust the referrer",
+                "They guarantee a job",
+                "They replace skills",
+                "They're paid adverts"
+              ],
+              "answer": 0,
+              "why": "Referrals transfer trust."
+            },
+            {
+              "q": "What should a good introduction request include?",
+              "options": [
+                "Who you want to meet, why, your portfolio and an easy way to say no",
+                "A demand",
+                "Money",
+                "Nothing specific"
+              ],
+              "answer": 0,
+              "why": "Specific and polite requests get better responses."
+            },
+            {
+              "q": "Who should you ask for a referral?",
+              "options": [
+                "People who know your work or character",
+                "Random strangers in your first message",
+                "Nobody",
+                "Only celebrities"
+              ],
+              "answer": 0,
+              "why": "Referrers need confidence in you."
+            },
+            {
+              "q": "Which is good online networking?",
+              "options": [
+                "Commenting thoughtfully and sharing your work",
+                "Spamming \"help me get a job\"",
+                "Blank mass connection requests",
+                "Asking for money"
+              ],
+              "answer": 0,
+              "why": "Value-first behaviour builds relationships."
+            },
+            {
+              "q": "What should you do after someone helps you?",
+              "options": [
+                "Update and thank them",
+                "Ignore them",
+                "Block them",
+                "Ask for more immediately"
+              ],
+              "answer": 0,
+              "why": "Gratitude keeps relationships strong."
+            },
+            {
+              "q": "How often should you follow up on a referral request?",
+              "options": [
+                "Once politely after about a week",
+                "Every hour",
+                "Never",
+                "Daily for a month"
+              ],
+              "answer": 0,
+              "why": "One polite follow-up is respectful."
+            },
+            {
+              "q": "Which circle includes DGG tutors and classmates?",
+              "options": [
+                "School & learning",
+                "Close family",
+                "Work only",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Learning communities are part of your network."
+            },
+            {
+              "type": "theory",
+              "q": "Map your network for your chosen lane. Name the types of people in at least three circles who could help you, and write the first message you'd send to one of them.",
+              "why": "A strong answer identifies realistic contacts across several circles, explains how each could help (introduction, referral, advice), and includes a polite, specific, low-pressure message that shares the portfolio and makes it easy to say no."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Testimonials, References & Social Proof",
+          "subtitle": "Collect the words of others that make strangers trust you.",
+          "minutes": 25,
+          "objectives": [
+            "Explain social proof and why it builds trust",
+            "Ask for strong, specific testimonials",
+            "Prepare references who can speak for you",
+            "Display social proof in your portfolio and profiles"
+          ],
+          "pages": [
+            {
+              "title": "What Is Social Proof?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "People trust what others say about you more than what you say about yourself. That's social proof."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Testimonial",
+                      "\"Kemi organised our records in two days — highly recommended!\""
+                    ],
+                    [
+                      "Reference",
+                      "A former supervisor who will speak to an employer"
+                    ],
+                    [
+                      "LinkedIn recommendation",
+                      "A written endorsement on your profile"
+                    ],
+                    [
+                      "Certificates",
+                      "DGG certificates, virtual work experience certificates"
+                    ],
+                    [
+                      "Results",
+                      "\"Page followers grew from 200 to 900 in one month\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Most people read reviews before buying online. Clients and employers do the same before hiring."
+                }
+              ]
+            },
+            {
+              "title": "Asking for a Testimonial",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Hi Mrs Adeyemi, I really enjoyed working on your Christmas posts!\nWould you write 2–3 sentences about the experience for my portfolio?\nIt would help if you mention:\n- What you needed help with\n- What I did\n- Any result or how it felt working with me\nThank you so much!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask right after delivering good work, while the client is happiest. Guide them with questions — vague testimonials (\"She is nice\") are less powerful."
+                }
+              ]
+            },
+            {
+              "title": "Weak vs Strong Testimonials",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Weak",
+                    "Strong"
+                  ],
+                  "rows": [
+                    [
+                      "\"Good work.\"",
+                      "\"Musa cleaned 600 rows of messy sales data and built a dashboard we now check every Monday.\""
+                    ],
+                    [
+                      "\"Very nice person.\"",
+                      "\"Always replied quickly, met every deadline and explained things clearly.\""
+                    ],
+                    [
+                      "No name",
+                      "Name, role and business: \"— Ngozi Eze, Owner, Ngozi's Fabrics\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never write fake testimonials or invent clients. It's dishonest, and it can destroy your reputation instantly."
+                }
+              ]
+            },
+            {
+              "title": "Preparing Your References",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Choose 2–3 people who've seen your work or character: tutors, supervisors, starter clients.",
+                    "Ask permission before listing them.",
+                    "Send them your CV and the job description so they know what to highlight.",
+                    "Confirm their correct phone number and email.",
+                    "Thank them and update them after the interview."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write \"References available on request\" on your CV and keep a separate reference sheet ready."
+                }
+              ]
+            },
+            {
+              "title": "Show Your Social Proof",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Add a Testimonials section to your portfolio.",
+                    "Put one testimonial beside the related case study.",
+                    "Ask for LinkedIn recommendations from tutors and clients.",
+                    "Add certificates to the Licences & Certifications section of LinkedIn.",
+                    "Screenshot kind WhatsApp feedback (with permission) and add it to your portfolio."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Kemi's testimonial wall",
+                  "text": "Kemi collected four short testimonials from starter clients and placed them under her case studies. A new client said the testimonials were why she trusted Kemi with a paid project."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Upgrade the testimonial",
+                  "steps": [
+                    "Rewrite the weak testimonial \"Good job\" into a strong one with details.",
+                    "Compare with a classmate's version.",
+                    "Agree on what makes a testimonial believable."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Gather your proof",
+                  "steps": [
+                    "Request one testimonial from a starter client, tutor or person you've helped.",
+                    "Ask one person to be your reference and create a reference sheet.",
+                    "Add a Testimonials section to your portfolio.",
+                    "Add any certificates to LinkedIn."
+                  ],
+                  "deliverable": "At least one testimonial request sent, a reference sheet and a Testimonials section in your portfolio."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Asking for Client Testimonials",
+            "youtube": "RQd-atDDtdM",
+            "intro": "Robyn Bradley shares scripts and timing for asking clients for testimonials.",
+            "caption": "How to Ask for Client Testimonials (Scripts Included!) — Robyn Bradley",
+            "watch_for": [
+              "When to ask",
+              "Guiding questions",
+              "Using testimonials"
+            ],
+            "task": [
+              "Adapt one script from the video to your situation."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Social proof and why it builds trust",
+              "How to ask for specific testimonials",
+              "Weak vs strong testimonials",
+              "Preparing and briefing references",
+              "Displaying social proof in your portfolio and LinkedIn"
+            ],
+            "tips": [
+              "Ask right after good work",
+              "Guide clients with questions",
+              "Never fake proof"
+            ],
+            "next": "Module 3 — Interview Preparation & Self-Presentation.",
+            "closing": "Module 2 complete! You now know how to gain real experience and let others vouch for you."
+          },
+          "quiz": [
+            {
+              "q": "What is social proof?",
+              "options": [
+                "What others say about you that builds trust",
+                "Your selfie",
+                "Your bank balance",
+                "Your password"
+              ],
+              "answer": 0,
+              "why": "Others' words are more trusted than your own claims."
+            },
+            {
+              "q": "When is the best time to ask for a testimonial?",
+              "options": [
+                "Right after delivering good work",
+                "A year later",
+                "Before starting",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Clients are happiest and remember details."
+            },
+            {
+              "q": "Which testimonial is strongest?",
+              "options": [
+                "\"Good work\"",
+                "\"Musa cleaned 600 rows of data and built a dashboard we use weekly.\" — Ngozi Eze, Owner",
+                "\"Nice\"",
+                "No name, no details"
+              ],
+              "answer": 1,
+              "why": "Specific results and a named source are convincing."
+            },
+            {
+              "q": "Is writing fake testimonials acceptable?",
+              "options": [
+                "Yes, everyone does it",
+                "No — it's dishonest and damages your reputation",
+                "Only for beginners",
+                "Only on LinkedIn"
+              ],
+              "answer": 1,
+              "why": "Fake proof destroys trust."
+            },
+            {
+              "q": "What should you do before listing someone as a reference?",
+              "options": [
+                "Ask their permission",
+                "Nothing",
+                "Pay them",
+                "Change their name"
+              ],
+              "answer": 0,
+              "why": "References must agree and be prepared."
+            },
+            {
+              "q": "What should you send your references?",
+              "options": [
+                "Your CV and the job description",
+                "Your passwords",
+                "Nothing",
+                "A bill"
+              ],
+              "answer": 0,
+              "why": "It helps them highlight relevant strengths."
+            },
+            {
+              "q": "Where can certificates be added on LinkedIn?",
+              "options": [
+                "Licences & Certifications section",
+                "Profile photo",
+                "Messages only",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "That section is designed for certificates."
+            },
+            {
+              "q": "How should you use kind WhatsApp feedback?",
+              "options": [
+                "Screenshot it with permission for your portfolio",
+                "Edit it to say more",
+                "Ignore it",
+                "Post it without asking"
+              ],
+              "answer": 0,
+              "why": "Real feedback is powerful when shared with permission."
+            },
+            {
+              "type": "theory",
+              "q": "Write the message you'd send to ask someone for a testimonial, and explain how you would display testimonials and references to win the trust of new clients or employers.",
+              "why": "A strong answer includes a polite, timely request with guiding questions (need, action, result), and explains placing named testimonials beside case studies, LinkedIn recommendations, certificates, and a prepared reference sheet with permission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "Interview Preparation & Self-Presentation",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "\"Tell Me About Yourself\" & Your Personal Pitch",
+          "subtitle": "Nail the first question of every interview with a confident, structured answer.",
+          "minutes": 30,
+          "objectives": [
+            "Understand what interviewers want from \"Tell me about yourself\"",
+            "Use the Present–Past–Future formula to structure your pitch",
+            "Research a company before the interview",
+            "Prepare answers to common beginner interview questions"
+          ],
+          "pages": [
+            {
+              "title": "Why the First Question Matters",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "\"Tell me about yourself\" is almost always the first question. Your answer sets the tone for the whole interview."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The interviewer isn't asking for your life story. They want to know: **Who are you professionally? Why are you here? Why should we care?**"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Avoid",
+                    "Do instead"
+                  ],
+                  "rows": [
+                    [
+                      "Starting from primary school",
+                      "Start with who you are now professionally"
+                    ],
+                    [
+                      "Family details, religion, hometown history",
+                      "Skills, projects and goals related to the role"
+                    ],
+                    [
+                      "Reading your CV word for word",
+                      "Tell a short, connected story"
+                    ],
+                    [
+                      "Talking for 5 minutes",
+                      "Keep it to 60–90 seconds"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The Present–Past–Future Formula",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "What to say",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Present",
+                      "Who you are and what you do now",
+                      "\"I'm a customer support trainee at DGG, focused on clear communication and tools like Google Workspace.\""
+                    ],
+                    [
+                      "Past",
+                      "Relevant experience, projects, achievements",
+                      "\"I recently organised a pharmacy's stock records and built a weekly tracker they still use.\""
+                    ],
+                    [
+                      "Future",
+                      "Why this role and company excite you",
+                      "\"I'm excited about this role because your team values fast, friendly service — and I'd love to grow with you.\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "End on the **future** — it naturally links you to the job and invites the next question."
+                }
+              ]
+            },
+            {
+              "title": "Research the Company",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Read their website: what they sell, who they serve, their mission.",
+                    "Check their LinkedIn and social pages for recent news.",
+                    "Re-read the job description and highlight key skills.",
+                    "Find your interviewer on LinkedIn if you know their name.",
+                    "Prepare one sentence on why you want to work **there**, not just anywhere."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "\"What do you know about us?\" is a common question. Candidates who did their research stand out immediately."
+                }
+              ]
+            },
+            {
+              "title": "Common Beginner Questions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Question",
+                    "What they're really asking",
+                    "Good approach"
+                  ],
+                  "rows": [
+                    [
+                      "Why do you want this job?",
+                      "Are you genuinely interested?",
+                      "Link your skills and goals to their mission"
+                    ],
+                    [
+                      "What are your strengths?",
+                      "Can you help us?",
+                      "Two strengths + proof from a project"
+                    ],
+                    [
+                      "What is your weakness?",
+                      "Are you self-aware?",
+                      "A real weakness + what you're doing to improve"
+                    ],
+                    [
+                      "You have no experience. Why hire you?",
+                      "Can you still deliver?",
+                      "Your portfolio, starter work and fast learning"
+                    ],
+                    [
+                      "Where do you see yourself in 3 years?",
+                      "Will you stay and grow?",
+                      "Growing skills and responsibility in this field"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Avoid fake weaknesses like \"I work too hard\". Interviewers have heard it a thousand times."
+                }
+              ]
+            },
+            {
+              "title": "Questions to Ask Them",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "At the end, you'll hear: \"Do you have any questions for us?\" Always say yes."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "\"What would success look like in the first three months?\"",
+                    "\"What tools does the team use day to day?\"",
+                    "\"How does the team give feedback and support new staff?\"",
+                    "\"What are the next steps in the process?\""
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Avoid asking about salary or leave in the first interview unless they raise it."
+                },
+                {
+                  "type": "example",
+                  "title": "Blessing's closing question",
+                  "text": "Blessing asked, \"What would success look like in the first three months?\" The interviewer smiled and said nobody had asked that all day. She got the job."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "60-second pitch",
+                  "steps": [
+                    "Write your answer using Present–Past–Future.",
+                    "Say it aloud to a classmate while they time you.",
+                    "Cut anything that doesn't relate to the job."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Interview prep sheet",
+                  "steps": [
+                    "Choose a real job advert in your lane.",
+                    "Write your pitch, two strengths with proof and one honest weakness.",
+                    "Write three facts about the company and three questions to ask.",
+                    "Record yourself giving the pitch on your phone and watch it back."
+                  ],
+                  "deliverable": "A one-page interview prep sheet and a recorded 60–90-second pitch."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Tell Me About Yourself",
+            "youtube": "kayOhGRcNt4",
+            "intro": "Career coach Linda Raynier explains how to structure a strong answer to \"Tell me about yourself\".",
+            "caption": "Tell Me About Yourself - A Good Answer to This Interview Question — Linda Raynier",
+            "watch_for": [
+              "What to include",
+              "What to leave out",
+              "How to link to the role"
+            ],
+            "task": [
+              "Improve your pitch using one idea from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What interviewers want from the first question",
+              "The Present–Past–Future pitch formula",
+              "Researching the company",
+              "Answering common beginner questions",
+              "Smart questions to ask the interviewer"
+            ],
+            "tips": [
+              "Keep your pitch to 60–90 seconds",
+              "End on why this role",
+              "Always ask a question at the end"
+            ],
+            "next": "Lesson 2 — The STAR Method & Walking Through Your Work."
+          },
+          "quiz": [
+            {
+              "q": "What does the interviewer want from \"Tell me about yourself\"?",
+              "options": [
+                "Your full life story",
+                "Who you are professionally and why you fit the role",
+                "Your family history",
+                "Your salary demand"
+              ],
+              "answer": 1,
+              "why": "It's a professional introduction linked to the job."
+            },
+            {
+              "q": "What is the Present–Past–Future formula?",
+              "options": [
+                "Now, relevant experience, why this role",
+                "Childhood, school, retirement",
+                "Morning, afternoon, night",
+                "Salary, leave, bonus"
+              ],
+              "answer": 0,
+              "why": "It gives a short, connected professional story."
+            },
+            {
+              "q": "How long should your pitch be?",
+              "options": [
+                "About 60–90 seconds",
+                "10 minutes",
+                "5 seconds",
+                "As long as possible"
+              ],
+              "answer": 0,
+              "why": "Concise answers keep attention."
+            },
+            {
+              "q": "Which weakness answer is best?",
+              "options": [
+                "\"I work too hard\"",
+                "A real weakness and what you're doing to improve it",
+                "\"I have no weaknesses\"",
+                "Refusing to answer"
+              ],
+              "answer": 1,
+              "why": "It shows honesty and self-awareness."
+            },
+            {
+              "q": "Why research the company?",
+              "options": [
+                "To answer \"What do you know about us?\" and show genuine interest",
+                "To copy their logo",
+                "It's not useful",
+                "To ask for a discount"
+              ],
+              "answer": 0,
+              "why": "Research shows preparation and interest."
+            },
+            {
+              "q": "When asked \"Do you have any questions?\", you should…",
+              "options": [
+                "Say no",
+                "Ask a thoughtful question about the role or team",
+                "Ask only about salary",
+                "Leave"
+              ],
+              "answer": 1,
+              "why": "Good questions show engagement."
+            },
+            {
+              "q": "How should you answer \"You have no experience — why hire you?\"",
+              "options": [
+                "Apologise",
+                "Point to your portfolio, starter work and ability to learn fast",
+                "Get angry",
+                "Lie about experience"
+              ],
+              "answer": 1,
+              "why": "Proof of work answers the experience gap."
+            },
+            {
+              "q": "What should you avoid in your pitch?",
+              "options": [
+                "Relevant skills",
+                "Irrelevant personal details like family history",
+                "Your projects",
+                "Your goals"
+              ],
+              "answer": 1,
+              "why": "Keep it professional and relevant."
+            },
+            {
+              "type": "theory",
+              "q": "Write your own \"Tell me about yourself\" answer for a role in your lane using the Present–Past–Future formula.",
+              "why": "A strong answer is 120–200 words, opens with a clear professional identity, cites one or two relevant projects or achievements with specifics, and closes by linking motivation to the specific role and company — without irrelevant personal details."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "The STAR Method & Walking Through Your Work",
+          "subtitle": "Answer behavioural questions with stories that prove your skills.",
+          "minutes": 30,
+          "objectives": [
+            "Use the STAR method to structure answers",
+            "Build a bank of stories from projects and life",
+            "Walk an interviewer through a portfolio piece",
+            "Handle questions you don't know how to answer"
+          ],
+          "pages": [
+            {
+              "title": "Behavioural Questions",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "\"Tell me about a time when…\" questions test how you've behaved in real situations — because past behaviour predicts future behaviour."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "\"Tell me about a time you solved a difficult problem.\"",
+                    "\"Describe a time you worked with someone difficult.\"",
+                    "\"Give an example of when you met a tight deadline.\"",
+                    "\"Tell me about a mistake you made and what you learned.\""
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "No job experience? Use stories from school, DGG projects, volunteering, family businesses or community work."
+                }
+              ]
+            },
+            {
+              "title": "The STAR Method",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Letter",
+                    "Meaning",
+                    "Share of answer"
+                  ],
+                  "rows": [
+                    [
+                      "S — Situation",
+                      "Set the scene briefly",
+                      "10%"
+                    ],
+                    [
+                      "T — Task",
+                      "Your responsibility or goal",
+                      "10%"
+                    ],
+                    [
+                      "A — Action",
+                      "What you did, step by step",
+                      "60%"
+                    ],
+                    [
+                      "R — Result",
+                      "The outcome, ideally with numbers, and what you learned",
+                      "20%"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The most common mistake is spending too long on the situation. Interviewers care most about your **actions** and **results**."
+                }
+              ]
+            },
+            {
+              "title": "A STAR Answer in Action",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Q: Tell me about a time you met a tight deadline.\n\nS: My church needed flyers for an event in three days, and the designer had travelled.\nT: I volunteered to design and print 200 flyers on time.\nA: I gathered the event details the same evening, designed two options in Canva, got feedback from the pastor, fixed the details and arranged printing in Yaba.\nR: The flyers were ready a day early, attendance was the highest that year, and I learned to confirm details before designing."
+                },
+                {
+                  "type": "tip",
+                  "text": "Use \"I\", not \"we\", for the actions. The interviewer is hiring you, not your team."
+                }
+              ]
+            },
+            {
+              "title": "Build Your Story Bank",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Prepare 5–6 stories that can answer many questions. One good story can show several skills."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Skill",
+                    "Your story idea"
+                  ],
+                  "rows": [
+                    [
+                      "Problem solving",
+                      "Fixing messy records for a business"
+                    ],
+                    [
+                      "Teamwork",
+                      "A group project at school or DGG"
+                    ],
+                    [
+                      "Deadline pressure",
+                      "Delivering a task quickly for a client or event"
+                    ],
+                    [
+                      "Handling mistakes",
+                      "An error you made and how you fixed it"
+                    ],
+                    [
+                      "Customer service",
+                      "Calming an unhappy customer at a family shop"
+                    ],
+                    [
+                      "Learning fast",
+                      "Teaching yourself a new tool for a project"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Walking Through Your Portfolio",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Open the piece on screen and give a one-line summary.",
+                    "Explain the problem and who it was for.",
+                    "Walk through two or three key decisions you made and why.",
+                    "Show the result and any feedback.",
+                    "Say what you'd improve next time."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "If you don't know an answer, don't bluff. Say: \"I haven't used that yet, but here's how I'd learn it quickly…\" and give an example of learning something fast."
+                },
+                {
+                  "type": "example",
+                  "title": "Yusuf's honest answer",
+                  "text": "Asked about Power BI, Yusuf said he'd only used Excel charts but showed how he learned pivot tables in a week. The interviewer valued his honesty and learning speed."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "STAR swap",
+                  "steps": [
+                    "Write one STAR story about solving a problem.",
+                    "Read it to a classmate; they identify each STAR part.",
+                    "Improve the Action and Result sections."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My story bank",
+                  "steps": [
+                    "Write five STAR stories covering different skills.",
+                    "Add numbers or clear outcomes to each Result.",
+                    "Practise walking through one portfolio piece in under two minutes.",
+                    "Record the walkthrough and note two improvements."
+                  ],
+                  "deliverable": "A five-story STAR bank and a recorded two-minute portfolio walkthrough."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: The STAR Technique",
+            "youtube": "PuZw3PEECIU",
+            "intro": "Indeed explains how to ace interviews using the STAR technique with clear examples.",
+            "caption": "How to Ace Interviews Using the STAR Technique — Indeed",
+            "watch_for": [
+              "Each STAR step",
+              "Keeping situation short",
+              "Strong results"
+            ],
+            "task": [
+              "Rewrite one of your stories using the video's tips."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What behavioural questions test",
+              "The STAR method and how to balance it",
+              "A full STAR example answer",
+              "Building a reusable story bank",
+              "Walking through your portfolio and handling unknowns"
+            ],
+            "tips": [
+              "Spend most time on Action",
+              "Use \"I\" not \"we\"",
+              "Never bluff — show how you learn"
+            ],
+            "next": "Lesson 3 — Virtual Interviews & Professional Presence."
+          },
+          "quiz": [
+            {
+              "q": "What does STAR stand for?",
+              "options": [
+                "Situation, Task, Action, Result",
+                "Start, Talk, Answer, Repeat",
+                "Skill, Time, Ability, Reward",
+                "Salary, Title, Area, Role"
+              ],
+              "answer": 0,
+              "why": "STAR structures behavioural answers."
+            },
+            {
+              "q": "Which STAR part deserves the most time?",
+              "options": [
+                "Situation",
+                "Task",
+                "Action",
+                "None"
+              ],
+              "answer": 2,
+              "why": "Your actions show your skills."
+            },
+            {
+              "q": "Why do interviewers ask \"Tell me about a time…\"?",
+              "options": [
+                "Past behaviour predicts future behaviour",
+                "To waste time",
+                "To test memory only",
+                "To hear jokes"
+              ],
+              "answer": 0,
+              "why": "Real examples are better evidence than claims."
+            },
+            {
+              "q": "No job experience? Which story source is valid?",
+              "options": [
+                "School, DGG projects, volunteering or family business",
+                "Made-up jobs",
+                "None",
+                "Movies"
+              ],
+              "answer": 0,
+              "why": "Real experiences from any setting count."
+            },
+            {
+              "q": "Which word should dominate your Actions?",
+              "options": [
+                "We",
+                "I",
+                "They",
+                "Someone"
+              ],
+              "answer": 1,
+              "why": "Interviewers need to know what you did."
+            },
+            {
+              "q": "What makes a Result strong?",
+              "options": [
+                "Numbers or clear outcomes plus a lesson",
+                "Vague feelings",
+                "Blaming others",
+                "Skipping it"
+              ],
+              "answer": 0,
+              "why": "Concrete outcomes prove impact."
+            },
+            {
+              "q": "If you don't know an answer, you should…",
+              "options": [
+                "Bluff confidently",
+                "Be honest and explain how you'd learn it",
+                "Stay silent",
+                "Change the topic"
+              ],
+              "answer": 1,
+              "why": "Honesty plus a learning plan builds trust."
+            },
+            {
+              "q": "How many stories should your story bank have?",
+              "options": [
+                "About 5–6",
+                "One",
+                "Fifty",
+                "None"
+              ],
+              "answer": 0,
+              "why": "A few versatile stories cover most questions."
+            },
+            {
+              "type": "theory",
+              "q": "Answer this question using the STAR method: \"Tell me about a time you solved a problem.\" Label each part.",
+              "why": "A strong answer is clearly labelled S/T/A/R, keeps the situation brief, details personal actions step by step using \"I\", ends with a measurable or clear result, and includes a short lesson learned."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Virtual Interviews & Professional Presence",
+          "subtitle": "Look, sound and act professional on Zoom, Google Meet and phone interviews.",
+          "minutes": 25,
+          "objectives": [
+            "Prepare your device, internet and space for video interviews",
+            "Present yourself professionally on camera",
+            "Handle technical problems calmly",
+            "Follow up after an interview"
+          ],
+          "pages": [
+            {
+              "title": "Tech Check Before the Call",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Many first interviews in digital roles happen online. Your setup is part of your first impression."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Install and test the app (Zoom, Google Meet, Teams) the day before.",
+                    "Charge your laptop/phone fully and keep a power bank ready.",
+                    "Buy enough data; have a backup hotspot from another network.",
+                    "Test camera and microphone; use earphones to avoid echo.",
+                    "Use a professional display name: \"Aisha Bello\", not \"Aisha 💅🏾\"."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Join 5 minutes early. It shows professionalism and gives time to fix problems."
+                }
+              ]
+            },
+            {
+              "title": "Your Space & Appearance",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Area",
+                    "Best practice"
+                  ],
+                  "rows": [
+                    [
+                      "Lighting",
+                      "Face a window or light; avoid strong light behind you"
+                    ],
+                    [
+                      "Camera",
+                      "At eye level — stack books under your laptop"
+                    ],
+                    [
+                      "Background",
+                      "Plain, tidy wall or a simple blur"
+                    ],
+                    [
+                      "Noise",
+                      "Quiet room; inform family; turn off TV and generator if possible"
+                    ],
+                    [
+                      "Dress",
+                      "Dress as you would for an in-person interview — at least from the waist up"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Looking at the camera lens (not the screen) when you speak makes the interviewer feel you're making eye contact."
+                }
+              ]
+            },
+            {
+              "title": "Speaking With Confidence",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Speak slightly slower than normal; online audio can lag.",
+                    "Pause briefly before answering to avoid talking over the interviewer.",
+                    "Smile and nod to show you're listening.",
+                    "Keep your prep notes beside the camera — glance, don't read.",
+                    "Mute when not speaking only in group interviews; stay unmuted in one-on-ones."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Confidence comes not from always being right but from not fearing to be wrong.",
+                  "author": "Peter T. McIntyre"
+                }
+              ]
+            },
+            {
+              "title": "When Technology Fails",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "What to do"
+                  ],
+                  "rows": [
+                    [
+                      "Network drops",
+                      "Rejoin quickly; send a short email/WhatsApp: \"Apologies, my connection dropped — rejoining now.\""
+                    ],
+                    [
+                      "Power goes off",
+                      "Switch to phone + mobile data immediately"
+                    ],
+                    [
+                      "Can't hear clearly",
+                      "Politely say: \"Sorry, you broke up — could you repeat that?\""
+                    ],
+                    [
+                      "Camera fails",
+                      "Continue with audio and explain briefly; offer to reschedule if needed"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Save the interviewer's phone number and email before the call so you can reach them if something fails."
+                }
+              ]
+            },
+            {
+              "title": "After the Interview",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Subject: Thank you – Customer Support Officer interview\n\nDear Mrs Okafor,\nThank you for speaking with me today. I enjoyed learning about how your team supports customers across Nigeria, and I'm even more excited about the role.\nAs discussed, here's the link to my portfolio: [link]\nI look forward to hearing from you.\n\nKind regards,\nDavid Ojo\n0803 000 0000"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Send a thank-you email within 24 hours.",
+                    "Note the questions you found difficult and prepare better answers.",
+                    "Follow up politely if you hear nothing after the stated time."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The thank-you that tipped it",
+                  "text": "Two candidates were equally strong. Only David sent a thank-you email with his portfolio link — and the manager chose him."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Setup check",
+                  "steps": [
+                    "Open your camera and check lighting, background and camera height.",
+                    "Change your display name to your full professional name.",
+                    "Ask a classmate to rate your setup out of 10 and suggest one fix."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Mock virtual interview",
+                  "steps": [
+                    "Schedule a 15-minute Google Meet or Zoom with a classmate or friend.",
+                    "Answer \"Tell me about yourself\" and two STAR questions.",
+                    "Record the call (with permission) and review your eye contact, pace and setup.",
+                    "Write and send a practice thank-you email."
+                  ],
+                  "deliverable": "A recorded mock interview, three improvement notes and a thank-you email draft."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Virtual Interview Tips",
+            "youtube": "PpbhaVjV2QI",
+            "intro": "CareerVidz shares ten practical tips for passing online video interviews.",
+            "caption": "TOP 10 VIRTUAL JOB INTERVIEW TIPS! — CareerVidz",
+            "watch_for": [
+              "Setup tips",
+              "Body language on camera",
+              "Common mistakes"
+            ],
+            "task": [
+              "Apply two tips from the video in your mock interview."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Tech checks before online interviews",
+              "Lighting, camera, background and dress",
+              "Speaking confidently on video",
+              "Handling network and power problems",
+              "Thank-you emails and follow-up"
+            ],
+            "tips": [
+              "Join 5 minutes early",
+              "Look at the camera lens",
+              "Thank-you email within 24 hours"
+            ],
+            "next": "Module 4 — The Full Picture of Online Opportunities.",
+            "closing": "Module 3 complete! You're ready to present yourself with confidence in any interview."
+          },
+          "quiz": [
+            {
+              "q": "When should you test your interview app?",
+              "options": [
+                "The day before",
+                "During the interview",
+                "Never",
+                "A month after"
+              ],
+              "answer": 0,
+              "why": "Early testing prevents last-minute problems."
+            },
+            {
+              "q": "Where should your camera be?",
+              "options": [
+                "At eye level",
+                "Pointing at the ceiling",
+                "Below your chin",
+                "Behind you"
+              ],
+              "answer": 0,
+              "why": "Eye level looks natural and professional."
+            },
+            {
+              "q": "What lighting is best?",
+              "options": [
+                "Light in front of you",
+                "Bright window behind you",
+                "Total darkness",
+                "Flashing lights"
+              ],
+              "answer": 0,
+              "why": "Front light shows your face clearly."
+            },
+            {
+              "q": "Your network drops mid-interview. What should you do?",
+              "options": [
+                "Give up",
+                "Rejoin quickly and send a short message",
+                "Wait a week",
+                "Blame the interviewer"
+              ],
+              "answer": 1,
+              "why": "Quick, calm recovery shows professionalism."
+            },
+            {
+              "q": "Which display name is professional?",
+              "options": [
+                "Aisha Bello",
+                "Aisha 💅🏾",
+                "iPhone 12",
+                "Bigboss"
+              ],
+              "answer": 0,
+              "why": "Your full name looks professional."
+            },
+            {
+              "q": "When should you send a thank-you email?",
+              "options": [
+                "Within 24 hours",
+                "After a month",
+                "Never",
+                "Before the interview"
+              ],
+              "answer": 0,
+              "why": "Prompt thanks reinforces a good impression."
+            },
+            {
+              "q": "Where should you look to create eye contact on video?",
+              "options": [
+                "At the camera lens",
+                "At your own image",
+                "At the keyboard",
+                "At the ceiling"
+              ],
+              "answer": 0,
+              "why": "Looking at the lens feels like eye contact."
+            },
+            {
+              "q": "What backup should you have for power cuts?",
+              "options": [
+                "Phone with mobile data and a power bank",
+                "Nothing",
+                "A candle",
+                "A radio"
+              ],
+              "answer": 0,
+              "why": "Backup power and data keep you connected."
+            },
+            {
+              "type": "theory",
+              "q": "Describe how you would prepare for a Zoom interview tomorrow at 10 a.m. in your home, considering power, data, space, appearance and follow-up.",
+              "why": "A strong answer covers testing the app and devices, charging plus power bank, enough data and a backup network, a quiet, well-lit space with eye-level camera and tidy background, professional dress and display name, joining early, saving contacts, plans for failures, and a thank-you email within 24 hours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 4,
+      "title": "The Full Picture of Online Opportunities",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Remote Jobs, Freelancing & Gigs: The Real Landscape",
+          "subtitle": "Understand the genuine ways people earn online — and what each really requires.",
+          "minutes": 30,
+          "objectives": [
+            "Compare remote jobs, freelancing, gig work and local digital jobs",
+            "Identify beginner-friendly online roles",
+            "Understand how international payments work for Nigerians",
+            "Set realistic expectations about income and time"
+          ],
+          "pages": [
+            {
+              "title": "Four Ways to Work Digitally",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "\"Online work\" isn't one thing. Knowing the differences helps you choose the right path and avoid hype."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "What it is",
+                    "Pros",
+                    "Cons"
+                  ],
+                  "rows": [
+                    [
+                      "Local digital job",
+                      "Employed by a Nigerian company in a digital role (onsite/hybrid)",
+                      "Stable salary, mentorship",
+                      "Commute, competitive"
+                    ],
+                    [
+                      "Remote job",
+                      "Employed by a company anywhere; work from home",
+                      "Salary, flexibility",
+                      "Very competitive, needs strong communication"
+                    ],
+                    [
+                      "Freelancing",
+                      "Self-employed; you serve several clients per project",
+                      "Freedom, growth potential",
+                      "Unstable income at first, you find clients"
+                    ],
+                    [
+                      "Gig / task work",
+                      "Small paid tasks: data labelling, transcription, testing",
+                      "Easy to start",
+                      "Low pay, irregular"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Beginner-Friendly Roles",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Core skills"
+                  ],
+                  "rows": [
+                    [
+                      "Virtual assistant",
+                      "Organisation, email, calendars, Google Workspace"
+                    ],
+                    [
+                      "Customer support",
+                      "Clear writing, patience, help-desk tools"
+                    ],
+                    [
+                      "Social media assistant",
+                      "Canva, captions, scheduling tools"
+                    ],
+                    [
+                      "Data entry / data assistant",
+                      "Accuracy, Excel/Sheets"
+                    ],
+                    [
+                      "Content writer",
+                      "Clear writing, research, SEO basics"
+                    ],
+                    [
+                      "AI data annotator",
+                      "Attention to detail, following guidelines"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Beginner roles pay less, but they're the stepping stones to higher-paid roles once you have experience and testimonials."
+                }
+              ]
+            },
+            {
+              "title": "Getting Paid From Abroad",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Platform payouts:** Upwork, Fiverr and others pay to a local bank account or via payment partners.",
+                    "**Payoneer:** widely used by Nigerian freelancers to receive USD and withdraw to Naira.",
+                    "**Domiciliary (dom) account:** a USD account at a Nigerian bank.",
+                    "**Direct bank transfer / Wise** for some international clients.",
+                    "**Deel / Remote:** platforms some companies use to pay remote staff."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Always compare fees and exchange rates. Never share your banking PIN or one-time passwords (OTP) with a \"client\" or \"agent\"."
+                }
+              ]
+            },
+            {
+              "title": "Realistic Expectations",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Myth",
+                    "Reality"
+                  ],
+                  "rows": [
+                    [
+                      "\"Make $1,000 a week from day one\"",
+                      "Most beginners earn little in the first months while building proof"
+                    ],
+                    [
+                      "\"No skills needed\"",
+                      "Real income comes from real, valuable skills"
+                    ],
+                    [
+                      "\"Just sign up and wait\"",
+                      "You must apply, pitch and follow up consistently"
+                    ],
+                    [
+                      "\"Online work is easy money\"",
+                      "It's real work with deadlines and demanding clients"
+                    ]
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "If it sounds too good to be true, it probably is.",
+                  "author": "Common wisdom"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many successful Nigerian freelancers spent 3–6 months applying and building portfolios before landing steady clients."
+                }
+              ]
+            },
+            {
+              "title": "Power, Data & Device Realities",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "A reliable laptop is ideal; some beginner roles can start on a good smartphone.",
+                    "Budget for data and backup power (power bank, inverter or a co-working space).",
+                    "Know your time zones: a US client's 9 a.m. is 3 p.m. in Nigeria (WAT).",
+                    "Have a quiet place for calls."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Halima's setup",
+                  "text": "Halima started as a customer support assistant using her laptop, two data SIMs and a small inverter. She worked US hours from 2 p.m. to 10 p.m. Nigerian time and saved for a better laptop in four months."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Which path fits?",
+                  "steps": [
+                    "Rate each of the four work types from 1 to 5 for your situation (skills, device, time, need for stable income).",
+                    "Discuss your top choice with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Opportunity research",
+                  "steps": [
+                    "Find five real job or gig listings for a beginner role in your lane.",
+                    "For each, note: type of work, required skills, pay (if shown) and how to apply.",
+                    "Identify the skills that appear most often.",
+                    "Write which path you'll focus on first and why."
+                  ],
+                  "deliverable": "A table of five real opportunities and a short decision note."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Get a Remote Job",
+            "youtube": "uOyrg7iO-dI",
+            "intro": "A step-by-step beginner guide to finding and landing a remote job.",
+            "caption": "How To Get A Remote Job (Step-by-Step Guide for Beginners) — The Remote Chic",
+            "watch_for": [
+              "Where remote jobs are listed",
+              "Preparing your application",
+              "Realistic timelines"
+            ],
+            "task": [
+              "Bookmark two job boards mentioned in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Local digital jobs, remote jobs, freelancing and gig work",
+              "Beginner-friendly online roles",
+              "How Nigerians receive international payments",
+              "Myths vs realities of online income",
+              "Device, power, data and time-zone planning"
+            ],
+            "tips": [
+              "Choose one path to start",
+              "Protect your PIN and OTP",
+              "Expect months, not days"
+            ],
+            "next": "Lesson 2 — Platforms, Profiles & What Clients Look For."
+          },
+          "quiz": [
+            {
+              "q": "What is freelancing?",
+              "options": [
+                "Self-employed work for several clients per project",
+                "A permanent salaried office job",
+                "Unpaid volunteering only",
+                "A government scheme"
+              ],
+              "answer": 0,
+              "why": "Freelancers serve multiple clients independently."
+            },
+            {
+              "q": "Which work type is easiest to start but usually lowest paid?",
+              "options": [
+                "Gig / task work",
+                "Senior remote job",
+                "Management role",
+                "Owning a company"
+              ],
+              "answer": 0,
+              "why": "Micro-tasks are accessible but pay little."
+            },
+            {
+              "q": "Which tool is commonly used by Nigerian freelancers to receive USD?",
+              "options": [
+                "Payoneer",
+                "Paint",
+                "Calculator",
+                "Notepad"
+              ],
+              "answer": 0,
+              "why": "Payoneer is a popular payout option."
+            },
+            {
+              "q": "What should you never share with a client or agent?",
+              "options": [
+                "Your portfolio",
+                "Your banking PIN or OTP",
+                "Your professional email",
+                "Your work samples"
+              ],
+              "answer": 1,
+              "why": "PINs and OTPs give access to your money."
+            },
+            {
+              "q": "If a US client starts work at 9 a.m. Eastern Time, what time is it in Nigeria (WAT) in winter?",
+              "options": [
+                "3 p.m.",
+                "9 a.m.",
+                "3 a.m.",
+                "Midnight"
+              ],
+              "answer": 0,
+              "why": "WAT is 6 hours ahead of US Eastern Standard Time."
+            },
+            {
+              "q": "Which statement is realistic?",
+              "options": [
+                "$1,000 a week from day one",
+                "Beginners often take months to build proof and steady clients",
+                "No skills needed",
+                "Just sign up and wait"
+              ],
+              "answer": 1,
+              "why": "Real progress takes consistent effort."
+            },
+            {
+              "q": "Which is a beginner-friendly remote role?",
+              "options": [
+                "Virtual assistant",
+                "Chief Executive Officer",
+                "Airline pilot",
+                "Surgeon"
+              ],
+              "answer": 0,
+              "why": "VA roles need learnable organisational skills."
+            },
+            {
+              "q": "What is a domiciliary account?",
+              "options": [
+                "A USD (foreign currency) account at a Nigerian bank",
+                "A social media page",
+                "A Fiverr gig",
+                "A loan app"
+              ],
+              "answer": 0,
+              "why": "Dom accounts hold foreign currency."
+            },
+            {
+              "type": "theory",
+              "q": "Compare freelancing and a remote job for your personal situation. Which would you start with, and why? Mention skills, device, income stability and time.",
+              "why": "A strong answer correctly contrasts the two (clients vs employer, income stability, competition, required self-marketing), honestly assesses personal factors (skills, device, power/data, time zone, need for steady income) and justifies a realistic first choice."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Platforms, Profiles & What Clients Look For",
+          "subtitle": "Build profiles that get noticed on LinkedIn and freelance platforms.",
+          "minutes": 30,
+          "objectives": [
+            "Identify genuine job boards and freelance platforms",
+            "Build a strong LinkedIn profile",
+            "Write a winning freelance profile and proposal",
+            "Understand what clients and hiring teams look for"
+          ],
+          "pages": [
+            {
+              "title": "Where Genuine Opportunities Live",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Stick to trusted platforms where employers and clients are verified and payments are protected."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Platform",
+                    "Best for"
+                  ],
+                  "rows": [
+                    [
+                      "LinkedIn Jobs",
+                      "Local and remote jobs; networking"
+                    ],
+                    [
+                      "Jobberman, MyJobMag",
+                      "Nigerian jobs"
+                    ],
+                    [
+                      "Upwork, Fiverr",
+                      "Freelance projects with payment protection"
+                    ],
+                    [
+                      "We Work Remotely, Remote OK",
+                      "Remote jobs worldwide"
+                    ],
+                    [
+                      "Company career pages",
+                      "Applying directly to known companies"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "On freelance platforms, keep all communication and payment **on the platform**. Moving off-platform removes your protection."
+                }
+              ]
+            },
+            {
+              "title": "A LinkedIn Profile That Works",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Section",
+                    "What to do"
+                  ],
+                  "rows": [
+                    [
+                      "Photo",
+                      "Clear, smiling, plain background, face filling most of the frame"
+                    ],
+                    [
+                      "Headline",
+                      "Role + value: \"Virtual Assistant | Helping busy founders stay organised\""
+                    ],
+                    [
+                      "About",
+                      "Your bio, skills, tools and a call to action"
+                    ],
+                    [
+                      "Featured",
+                      "Your portfolio and best 2–3 case studies"
+                    ],
+                    [
+                      "Experience",
+                      "Starter work, volunteering and projects with results"
+                    ],
+                    [
+                      "Skills & certifications",
+                      "Relevant skills and DGG certificates"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Turning on **Open to Work** (visible to recruiters only, if you prefer) helps recruiters find you in searches."
+                }
+              ]
+            },
+            {
+              "title": "Freelance Profile & Proposal",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Title:** specific, e.g. \"Google Sheets Data Cleaning & Dashboards\" — not \"I do everything\".",
+                    "**Overview:** first two lines state the client's problem and how you solve it.",
+                    "**Portfolio:** add your case studies.",
+                    "**Rate:** start modestly, raise as reviews grow."
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "Proposal formula:\n1. Hook: show you read their post (\"You need your 3 months of sales data cleaned before Friday…\")\n2. Solution: how you'll do it (2–3 steps)\n3. Proof: a similar case study link\n4. Question: one smart question about the project\n5. Close: availability and a friendly sign-off"
+                }
+              ]
+            },
+            {
+              "title": "What Clients Really Look For",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Proof you've done similar work (portfolio, reviews).",
+                    "Clear, error-free communication.",
+                    "Fast, reliable responses.",
+                    "Understanding of their specific problem.",
+                    "Professional attitude: deadlines met, updates given."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Copy-paste proposals sent to hundreds of jobs are easy to spot and usually ignored. Personalise every one."
+                },
+                {
+                  "type": "example",
+                  "title": "Emeka's tenth proposal",
+                  "text": "Emeka sent nine generic proposals with no reply. For his tenth, he referred to the client's exact problem and linked a similar case study. He got the job — and a five-star review that brought more work."
+                }
+              ]
+            },
+            {
+              "title": "Track Your Applications",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Date",
+                    "Company/Client",
+                    "Role",
+                    "Platform",
+                    "Status",
+                    "Follow-up"
+                  ],
+                  "rows": [
+                    [
+                      "02 Dec",
+                      "BrightPath Ltd",
+                      "Customer Support",
+                      "LinkedIn",
+                      "Applied",
+                      "09 Dec"
+                    ],
+                    [
+                      "03 Dec",
+                      "Upwork client",
+                      "Data cleaning",
+                      "Upwork",
+                      "Interview",
+                      "—"
+                    ],
+                    [
+                      "04 Dec",
+                      "GreenFarm NG",
+                      "Social media assistant",
+                      "Jobberman",
+                      "Rejected",
+                      "Ask for feedback"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use the job application tracker from your spreadsheet lessons. What gets measured gets improved."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Headline makeover",
+                  "steps": [
+                    "Write three LinkedIn headline options using \"Role | Value\".",
+                    "Vote with classmates on the clearest one."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Profile power-up",
+                  "steps": [
+                    "Update your LinkedIn photo, headline, About and Featured sections.",
+                    "Create or improve a profile on one freelance platform or job board in your lane.",
+                    "Write one personalised proposal or application using the formula.",
+                    "Start an application tracker."
+                  ],
+                  "deliverable": "An updated LinkedIn profile, one platform profile, one personalised application and a tracker."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: LinkedIn Profile Tips for Job Seekers",
+            "youtube": "B4OhuzwLc9o",
+            "intro": "Jeff Su shares five must-know tips to make your LinkedIn profile stand out to recruiters.",
+            "caption": "5 MUST-KNOW LinkedIn Profile Tips for Job Seekers! — Jeff Su",
+            "watch_for": [
+              "Headline tips",
+              "Using the Featured section",
+              "Recruiter visibility"
+            ],
+            "task": [
+              "Apply two tips from the video to your profile today."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Trusted job boards and freelance platforms",
+              "Building a strong LinkedIn profile",
+              "Freelance profiles and the proposal formula",
+              "What clients and hiring teams look for",
+              "Tracking your applications"
+            ],
+            "tips": [
+              "Stay on-platform for protection",
+              "Personalise every proposal",
+              "Track and follow up"
+            ],
+            "next": "Lesson 3 — Spotting Scams & Red Flags."
+          },
+          "quiz": [
+            {
+              "q": "Which is a Nigerian job board?",
+              "options": [
+                "Jobberman",
+                "Behance",
+                "Canva",
+                "Notion"
+              ],
+              "answer": 0,
+              "why": "Jobberman lists jobs in Nigeria."
+            },
+            {
+              "q": "Why keep communication and payment on freelance platforms?",
+              "options": [
+                "It keeps your payment protection",
+                "It's slower",
+                "It hides you from clients",
+                "It's illegal to leave"
+              ],
+              "answer": 0,
+              "why": "Off-platform deals remove protection."
+            },
+            {
+              "q": "Which LinkedIn headline is strongest?",
+              "options": [
+                "Unemployed",
+                "Virtual Assistant | Helping busy founders stay organised",
+                "Looking for anything",
+                "Hello"
+              ],
+              "answer": 1,
+              "why": "It states role and value."
+            },
+            {
+              "q": "What should a proposal start with?",
+              "options": [
+                "A hook showing you read the client's post",
+                "Your life story",
+                "A price only",
+                "A copy-paste template"
+              ],
+              "answer": 0,
+              "why": "Personalisation wins attention."
+            },
+            {
+              "q": "What does \"Open to Work\" on LinkedIn do?",
+              "options": [
+                "Helps recruiters find you",
+                "Deletes your profile",
+                "Charges a fee",
+                "Hides your name"
+              ],
+              "answer": 0,
+              "why": "It signals availability to recruiters."
+            },
+            {
+              "q": "Which freelance title is better?",
+              "options": [
+                "Google Sheets Data Cleaning & Dashboards",
+                "I do everything",
+                "Hire me pls",
+                "Freelancer"
+              ],
+              "answer": 0,
+              "why": "Specific titles attract the right clients."
+            },
+            {
+              "q": "Why track applications?",
+              "options": [
+                "To follow up and improve your results",
+                "It's pointless",
+                "To waste time",
+                "Recruiters require it"
+              ],
+              "answer": 0,
+              "why": "Tracking shows what works."
+            },
+            {
+              "q": "What do clients look for most?",
+              "options": [
+                "Proof of similar work and clear communication",
+                "Fancy fonts",
+                "Long messages",
+                "Lowest price only"
+              ],
+              "answer": 0,
+              "why": "Proof and communication build confidence."
+            },
+            {
+              "type": "theory",
+              "q": "Write a short proposal (100–150 words) for this job post: \"I need someone to clean and organise 3 months of shop sales data in Google Sheets and make a simple chart.\" Use the proposal formula.",
+              "why": "A strong answer opens with a hook referencing the specific need, outlines 2–3 clear steps (clean, organise/total, chart), links a relevant case study, asks one smart question (e.g. data format or deadline), and closes with availability — concise and error-free."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Spotting Scams & Red Flags",
+          "subtitle": "Protect your money, identity and time from fake jobs and fake clients.",
+          "minutes": 25,
+          "objectives": [
+            "Recognise common job and freelance scams in Nigeria and online",
+            "Check whether a company or client is genuine",
+            "Respond safely to suspicious offers",
+            "Report scams and protect others"
+          ],
+          "pages": [
+            {
+              "title": "Why Scammers Target Job Seekers",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "People looking for work are hopeful and sometimes desperate — scammers know this and design offers that feel like answered prayers."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The golden rule: **a real employer pays you; a scammer asks you to pay them** — or asks for information that lets them take your money."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Fake recruiters now use AI-written messages, fake company websites and even AI-generated interview videos. Always verify."
+                }
+              ]
+            },
+            {
+              "title": "Common Scams",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Scam",
+                    "How it works"
+                  ],
+                  "rows": [
+                    [
+                      "Registration/training fee",
+                      "\"Pay ₦15,000 to secure your position or for training\""
+                    ],
+                    [
+                      "Task/like-and-earn apps",
+                      "Paid small amounts at first, then asked to \"deposit\" to unlock bigger earnings"
+                    ],
+                    [
+                      "Fake cheque / equipment",
+                      "They send a fake payment and ask you to send back the \"extra\""
+                    ],
+                    [
+                      "Account takeover",
+                      "\"Send the OTP we sent to verify you\" — they empty your account"
+                    ],
+                    [
+                      "Off-platform freelance trap",
+                      "Client asks you to leave Upwork/Fiverr, then never pays"
+                    ],
+                    [
+                      "Reshipping / money mule",
+                      "You receive and forward goods or money — and become part of a crime"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Red Flags Checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "They ask you to pay anything to get or start the job.",
+                    "Unrealistic pay for little work (\"Earn ₦50,000 daily typing\").",
+                    "Offer without any interview or after a short chat.",
+                    "Communication only via WhatsApp/Telegram from a personal number.",
+                    "Generic email address (e.g. hrdept.jobs@gmail.com) for a \"big company\".",
+                    "Pressure: \"Only 2 slots left — pay today\".",
+                    "Requests for your BVN, card details, PIN or OTP."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "One red flag is enough to stop and verify. Two or more? Walk away."
+                }
+              ]
+            },
+            {
+              "title": "How to Verify an Opportunity",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Search the company name + \"scam\" or \"reviews\".",
+                    "Check the official website and whether the job appears on their careers page.",
+                    "Check the recruiter on LinkedIn: real profile, connections, history at the company.",
+                    "Confirm the email domain matches the company website.",
+                    "Ask your network or DGG tutor: \"Has anyone heard of this company?\"",
+                    "For registered businesses, search the CAC public register."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Legitimate employers don't mind questions. Scammers get angry or push harder when you ask."
+                }
+              ]
+            },
+            {
+              "title": "If You're Targeted",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Action"
+                  ],
+                  "rows": [
+                    [
+                      "Suspicious offer",
+                      "Don't pay, don't share details — stop responding"
+                    ],
+                    [
+                      "You shared bank details/OTP",
+                      "Call your bank immediately and block cards/accounts"
+                    ],
+                    [
+                      "You paid money",
+                      "Report to your bank and the police; keep all evidence"
+                    ],
+                    [
+                      "Scam on a platform",
+                      "Report the account on LinkedIn, Upwork, Fiverr or Jobberman"
+                    ],
+                    [
+                      "Scam spreading in groups",
+                      "Warn your community with screenshots (hide personal details)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Joy's lucky escape",
+                  "text": "Joy was offered a \"remote data entry job\" paying $40/hour after a five-minute Telegram chat. They asked for $50 for \"software\". She searched the company name, found scam reports and blocked them. She then warned her DGG class group."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Scam or genuine?",
+                  "steps": [
+                    "Your tutor shares three sample job messages.",
+                    "Identify every red flag in each.",
+                    "Decide: scam, verify further or genuine — and explain why."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Verification routine",
+                  "steps": [
+                    "Pick one job listing you found in Lesson 1.",
+                    "Run the six-step verification checklist and record results.",
+                    "Write your personal anti-scam rules (at least five).",
+                    "Save your bank's fraud hotline in your phone."
+                  ],
+                  "deliverable": "A completed verification check and your personal anti-scam rules."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How Nigerians Fall for Fake Job Offers",
+            "youtube": "W2VhN08b3tM",
+            "intro": "Channels Television investigates how fake job offers trap Nigerian job seekers.",
+            "caption": "Scammed Into Work: How Nigerians Are Falling for Fake Job Offers — Channels Television",
+            "watch_for": [
+              "How scammers approach victims",
+              "Warning signs",
+              "How to protect yourself"
+            ],
+            "task": [
+              "Add one new red flag from the video to your anti-scam rules."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why scammers target job seekers",
+              "Common job and freelance scams",
+              "Red flags to watch for",
+              "Six steps to verify any opportunity",
+              "What to do if you're targeted"
+            ],
+            "tips": [
+              "Real employers pay you — not the other way round",
+              "Never share PIN, OTP or card details",
+              "Verify before you trust"
+            ],
+            "next": "Module 5 — Your Starter Action & Growth Plan.",
+            "closing": "Module 4 complete! You can now see real opportunities clearly — and avoid the traps."
+          },
+          "quiz": [
+            {
+              "q": "What is the golden rule of job scams?",
+              "options": [
+                "A real employer pays you; a scammer asks you to pay",
+                "All online jobs are scams",
+                "Always pay a registration fee",
+                "Big salaries are always real"
+              ],
+              "answer": 0,
+              "why": "Requests for payment are the clearest sign of a scam."
+            },
+            {
+              "q": "A \"recruiter\" asks for the OTP sent to your phone. What is it?",
+              "options": [
+                "Normal verification",
+                "An account takeover attempt",
+                "A bonus",
+                "A test of honesty"
+              ],
+              "answer": 1,
+              "why": "OTPs let criminals access your accounts."
+            },
+            {
+              "q": "Which is a red flag?",
+              "options": [
+                "A detailed interview process",
+                "Pressure to pay today for one of 2 slots left",
+                "A company careers page listing the job",
+                "A verified LinkedIn recruiter"
+              ],
+              "answer": 1,
+              "why": "Urgency and payment demands are classic scam tactics."
+            },
+            {
+              "q": "A client on Fiverr asks you to continue on WhatsApp and pay you directly. The risk is…",
+              "options": [
+                "You lose platform payment protection",
+                "Nothing",
+                "Faster payment guaranteed",
+                "Better reviews"
+              ],
+              "answer": 0,
+              "why": "Off-platform work often goes unpaid."
+            },
+            {
+              "q": "How can you verify a recruiter?",
+              "options": [
+                "Check their LinkedIn history and the company email domain",
+                "Trust their profile photo",
+                "Send money as a test",
+                "Ask for their BVN"
+              ],
+              "answer": 0,
+              "why": "Real recruiters have verifiable histories and company emails."
+            },
+            {
+              "q": "What should you do first if you shared your bank details with a scammer?",
+              "options": [
+                "Call your bank immediately",
+                "Wait and see",
+                "Send more money",
+                "Delete your email"
+              ],
+              "answer": 0,
+              "why": "Quick action can block further losses."
+            },
+            {
+              "q": "What is a \"money mule\" scam?",
+              "options": [
+                "Being used to receive and forward money or goods for criminals",
+                "A farming job",
+                "A delivery bike loan",
+                "A savings plan"
+              ],
+              "answer": 0,
+              "why": "Mules unknowingly participate in fraud."
+            },
+            {
+              "q": "How many red flags should make you stop and verify?",
+              "options": [
+                "Even one",
+                "At least ten",
+                "None",
+                "Only if they ask for ₦1 million"
+              ],
+              "answer": 0,
+              "why": "One red flag is enough to pause."
+            },
+            {
+              "type": "theory",
+              "q": "You receive this WhatsApp message: \"Congratulations! You've been selected for a remote data entry job at a US company paying $35/hour. Pay ₦20,000 for training materials today to secure your slot.\" List the red flags and explain exactly what you would do.",
+              "why": "A strong answer spots the unsolicited offer, unrealistic pay, no interview, personal WhatsApp contact, upfront fee and urgency; then describes not paying or sharing details, verifying the company (website, careers page, LinkedIn, scam search), blocking/reporting, and warning others."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 5,
+      "title": "Your Starter Action & Growth Plan",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Setting SMART Career Goals & a 90-Day Plan",
+          "subtitle": "Turn \"I want a job\" into clear goals and weekly actions.",
+          "minutes": 30,
+          "objectives": [
+            "Write SMART career goals",
+            "Break a 90-day goal into monthly and weekly targets",
+            "Choose lead measures you can control",
+            "Plan around real constraints: time, data, power and money"
+          ],
+          "pages": [
+            {
+              "title": "From Wish to Goal",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "\"I want a remote job\" is a wish. \"I will send 40 tailored applications and complete 3 portfolio projects by 31 March\" is a goal."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Letter",
+                    "Meaning",
+                    "Question"
+                  ],
+                  "rows": [
+                    [
+                      "S",
+                      "Specific",
+                      "What exactly will I achieve?"
+                    ],
+                    [
+                      "M",
+                      "Measurable",
+                      "How will I know I've done it?"
+                    ],
+                    [
+                      "A",
+                      "Achievable",
+                      "Is it realistic with my time and resources?"
+                    ],
+                    [
+                      "R",
+                      "Relevant",
+                      "Does it move me toward my lane?"
+                    ],
+                    [
+                      "T",
+                      "Time-bound",
+                      "By when?"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SMART Goal Examples",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Vague",
+                    "SMART"
+                  ],
+                  "rows": [
+                    [
+                      "Get better at Excel",
+                      "Complete 3 spreadsheet case studies and post them on LinkedIn by 28 February"
+                    ],
+                    [
+                      "Find clients",
+                      "Send 5 personalised starter-task offers each week in January"
+                    ],
+                    [
+                      "Prepare for interviews",
+                      "Practise 5 STAR stories and do 2 mock interviews before 15 February"
+                    ],
+                    [
+                      "Network more",
+                      "Connect with 10 people in my lane and comment on 3 posts weekly"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write goals as \"I will…\" — not \"I hope to…\". Language shapes commitment."
+                }
+              ]
+            },
+            {
+              "title": "Lead vs Lag Measures",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **lag measure** is the result you want (getting hired). You can't control it directly. A **lead measure** is an action you control that drives the result."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Lag (result)",
+                    "Lead (action you control)"
+                  ],
+                  "rows": [
+                    [
+                      "Get a job offer",
+                      "Tailored applications sent per week"
+                    ],
+                    [
+                      "Get first paid client",
+                      "Proposals and offers sent per week"
+                    ],
+                    [
+                      "Build a strong portfolio",
+                      "Hours of project work per week"
+                    ],
+                    [
+                      "Grow your network",
+                      "Personal messages sent and posts made"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Focusing on lead measures reduces anxiety — you judge yourself on effort you control, not on replies you don't."
+                }
+              ]
+            },
+            {
+              "title": "Your 90-Day Plan",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Month",
+                    "Focus",
+                    "Key outputs"
+                  ],
+                  "rows": [
+                    [
+                      "Month 1",
+                      "Build",
+                      "Portfolio live with 3 pieces; LinkedIn upgraded; network map done"
+                    ],
+                    [
+                      "Month 2",
+                      "Prove",
+                      "2 starter tasks completed; 2 testimonials; story bank ready"
+                    ],
+                    [
+                      "Month 3",
+                      "Apply",
+                      "40+ tailored applications/proposals; mock interviews; follow-ups"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Review your plan every Sunday: what worked, what didn't, what you'll change next week."
+                }
+              ]
+            },
+            {
+              "title": "Plan for Real Life",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Count your real free hours per week (be honest).",
+                    "Budget for data and power each month.",
+                    "Schedule heavy online tasks when power and network are best.",
+                    "Plan offline tasks (writing, planning) for outage times.",
+                    "Build in rest days to avoid burnout."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Sola's 10-hour plan",
+                  "text": "Sola works a day job, so she planned 10 hours weekly: 1 hour on weekday evenings for applications and 5 hours on Saturday for portfolio projects. After 90 days she had 4 case studies, 3 testimonials and her first remote contract."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "SMART upgrade",
+                  "steps": [
+                    "Write three vague goals you've had before.",
+                    "Rewrite each as a SMART goal.",
+                    "Check a classmate's goals against all five letters."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My 90-day plan",
+                  "steps": [
+                    "Write one main 90-day SMART goal.",
+                    "Break it into three monthly focuses and outputs.",
+                    "Set three weekly lead measures with numbers.",
+                    "Put the plan in a spreadsheet or Notion page and schedule a Sunday review."
+                  ],
+                  "deliverable": "A written 90-day plan with SMART goal, monthly outputs and weekly lead measures."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: SMART Goals — Quick Overview",
+            "youtube": "1-SvuFIQjK8",
+            "intro": "A quick, clear explanation of the SMART goal framework with examples.",
+            "caption": "SMART Goals - Quick Overview — DecisionSkills",
+            "watch_for": [
+              "Each SMART letter",
+              "Turning vague goals into SMART ones"
+            ],
+            "task": [
+              "Check your 90-day goal against each letter from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The difference between wishes and goals",
+              "The SMART framework with examples",
+              "Lead vs lag measures",
+              "A three-month Build–Prove–Apply plan",
+              "Planning around time, data and power"
+            ],
+            "tips": [
+              "Write \"I will…\"",
+              "Track lead measures weekly",
+              "Review every Sunday"
+            ],
+            "next": "Lesson 2 — Your Weekly Opportunity Routine."
+          },
+          "quiz": [
+            {
+              "q": "What does the M in SMART stand for?",
+              "options": [
+                "Measurable",
+                "Magical",
+                "Monthly",
+                "Massive"
+              ],
+              "answer": 0,
+              "why": "You must be able to measure progress."
+            },
+            {
+              "q": "Which goal is SMART?",
+              "options": [
+                "Get better at Excel",
+                "Complete 3 spreadsheet case studies and post them by 28 February",
+                "Be successful",
+                "Find clients someday"
+              ],
+              "answer": 1,
+              "why": "It's specific, measurable and time-bound."
+            },
+            {
+              "q": "What is a lead measure?",
+              "options": [
+                "An action you control that drives results",
+                "The final result",
+                "Your salary",
+                "A recruiter's decision"
+              ],
+              "answer": 0,
+              "why": "Lead measures are controllable inputs."
+            },
+            {
+              "q": "Which is a lag measure?",
+              "options": [
+                "Getting a job offer",
+                "Applications sent per week",
+                "Hours of practice",
+                "Messages sent"
+              ],
+              "answer": 0,
+              "why": "The result itself is the lag measure."
+            },
+            {
+              "q": "In the Build–Prove–Apply plan, what happens in Month 2?",
+              "options": [
+                "Starter tasks and testimonials",
+                "Nothing",
+                "Retirement",
+                "Only applications"
+              ],
+              "answer": 0,
+              "why": "Month 2 focuses on earning real proof."
+            },
+            {
+              "q": "How often should you review your plan?",
+              "options": [
+                "Weekly",
+                "Once a year",
+                "Never",
+                "Every hour"
+              ],
+              "answer": 0,
+              "why": "Weekly reviews allow quick adjustments."
+            },
+            {
+              "q": "What should you plan during power outages?",
+              "options": [
+                "Offline tasks like writing and planning",
+                "Nothing — give up",
+                "Online video calls",
+                "Large uploads"
+              ],
+              "answer": 0,
+              "why": "Smart planning keeps progress steady."
+            },
+            {
+              "q": "Why focus on lead measures?",
+              "options": [
+                "You control them and they drive results",
+                "They're easier to fake",
+                "Employers require them",
+                "They don't matter"
+              ],
+              "answer": 0,
+              "why": "Effort you control leads to outcomes."
+            },
+            {
+              "type": "theory",
+              "q": "Write your main 90-day SMART goal and three weekly lead measures. Explain how you'll handle one real-life obstacle (time, data, power or money).",
+              "why": "A strong answer gives a goal meeting all five SMART criteria, three numeric weekly actions linked to the goal, and a practical, specific strategy for one constraint (e.g. scheduling, budgeting data, offline work during outages)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Your Weekly Opportunity Routine",
+          "subtitle": "Build a simple, repeatable routine that keeps opportunities flowing.",
+          "minutes": 25,
+          "objectives": [
+            "Design a weekly routine for learning, building, applying and networking",
+            "Use time blocks and simple tools to stay on track",
+            "Follow up professionally on applications",
+            "Handle rejection and keep momentum"
+          ],
+          "pages": [
+            {
+              "title": "The Four Weekly Pillars",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Opportunities come from consistent action across four areas every week."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Pillar",
+                    "Weekly action",
+                    "Suggested time"
+                  ],
+                  "rows": [
+                    [
+                      "Learn",
+                      "DGG lessons, practice exercises",
+                      "3–4 hours"
+                    ],
+                    [
+                      "Build",
+                      "Portfolio project or starter task",
+                      "3–4 hours"
+                    ],
+                    [
+                      "Apply",
+                      "Tailored applications and proposals",
+                      "2–3 hours"
+                    ],
+                    [
+                      "Connect",
+                      "Messages, comments, one LinkedIn post",
+                      "1–2 hours"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Adjust the hours to your life, but touch all four pillars every week."
+                }
+              ]
+            },
+            {
+              "title": "Sample Weekly Schedule",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Day",
+                    "Focus (1–2 hours)"
+                  ],
+                  "rows": [
+                    [
+                      "Monday",
+                      "Find and shortlist 5 opportunities"
+                    ],
+                    [
+                      "Tuesday",
+                      "Send tailored applications/proposals"
+                    ],
+                    [
+                      "Wednesday",
+                      "DGG lesson + practice"
+                    ],
+                    [
+                      "Thursday",
+                      "Networking: messages, comments, follow-ups"
+                    ],
+                    [
+                      "Friday",
+                      "Portfolio project work"
+                    ],
+                    [
+                      "Saturday",
+                      "Longer project session + LinkedIn post"
+                    ],
+                    [
+                      "Sunday",
+                      "Rest + 20-minute weekly review"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Time blocking — giving each task a fixed slot in your calendar — makes you far more likely to actually do it."
+                }
+              ]
+            },
+            {
+              "title": "Tools That Keep You on Track",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Google Calendar:** time blocks with reminders.",
+                    "**Google Sheets:** application and networking tracker.",
+                    "**Trello or Notion:** a simple board — To do, Doing, Done.",
+                    "**Phone alarms:** start and stop times for focused work.",
+                    "**WhatsApp \"note to self\":** capture ideas and opportunities fast."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep your system simple. The best tool is the one you'll actually use daily."
+                }
+              ]
+            },
+            {
+              "title": "Following Up Professionally",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Subject: Following up – Social Media Assistant application\n\nDear Hiring Team,\nI applied for the Social Media Assistant role on 2 December and wanted to follow up. I'm still very interested and would welcome the chance to discuss how my content calendar and design work could support your brand.\nPortfolio: [link]\nThank you for your time.\nKind regards,\nAmina Yusuf"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Wait 7–10 days after applying (or after the stated deadline).",
+                    "Follow up once or twice — not daily.",
+                    "Keep it short, polite and add value (a new project or link)."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Handling Rejection",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Rejection is part of every career. Even experienced professionals get many \"no\"s before a \"yes\"."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Allow yourself to feel disappointed — briefly.",
+                    "Ask for feedback politely when possible.",
+                    "Look for patterns: is it your CV, portfolio, interviews or targeting?",
+                    "Improve one thing and keep applying.",
+                    "Celebrate lead measures you hit, not just offers."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Success is stumbling from failure to failure with no loss of enthusiasm.",
+                  "author": "Often attributed to Winston Churchill"
+                },
+                {
+                  "type": "example",
+                  "title": "Ifeoma's 37 applications",
+                  "text": "Ifeoma got 34 rejections or no replies. She asked for feedback, improved her portfolio and proposals, and her 37th application landed a remote support role."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Routine design",
+                  "steps": [
+                    "Fill in a weekly schedule that fits your real life.",
+                    "Make sure all four pillars appear.",
+                    "Share with a classmate and agree to check on each other weekly."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Launch your routine",
+                  "steps": [
+                    "Add your weekly time blocks to Google Calendar with reminders.",
+                    "Set up a To do / Doing / Done board in Trello, Notion or Sheets.",
+                    "Send one polite follow-up on an earlier application.",
+                    "Run your routine for one week and write a short review."
+                  ],
+                  "deliverable": "A calendar with time blocks, a task board, one follow-up sent and a one-week review."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: A Practical Job Search Strategy",
+            "youtube": "o2sleDy_GAk",
+            "intro": "A job seeker shares the exact weekly strategy and organisation that led to multiple interviews.",
+            "caption": "How I Landed 10 Interviews in 1 Week (My Exact Job Search Strategy) — TechTalk UK",
+            "watch_for": [
+              "Organising the search",
+              "Tailoring applications",
+              "Consistency"
+            ],
+            "task": [
+              "Add one strategy from the video to your weekly routine."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The four weekly pillars: learn, build, apply, connect",
+              "A sample weekly schedule with time blocks",
+              "Simple tools for staying on track",
+              "Professional follow-up emails",
+              "Handling rejection and keeping momentum"
+            ],
+            "tips": [
+              "Touch all four pillars weekly",
+              "Follow up after 7–10 days",
+              "Improve one thing after each rejection"
+            ],
+            "next": "Lesson 3 — Personal Brand & Long-Term Growth."
+          },
+          "quiz": [
+            {
+              "q": "What are the four weekly pillars?",
+              "options": [
+                "Learn, build, apply, connect",
+                "Eat, sleep, scroll, repeat",
+                "Wait, hope, pray, wish",
+                "Buy, sell, borrow, spend"
+              ],
+              "answer": 0,
+              "why": "Consistent action across these drives opportunities."
+            },
+            {
+              "q": "What is time blocking?",
+              "options": [
+                "Giving each task a fixed calendar slot",
+                "Blocking people on WhatsApp",
+                "Turning off the clock",
+                "Working without breaks"
+              ],
+              "answer": 0,
+              "why": "Scheduled tasks are more likely to get done."
+            },
+            {
+              "q": "When should you follow up on an application?",
+              "options": [
+                "After 7–10 days",
+                "Every day",
+                "After 1 hour",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "This gives time for review without being forgotten."
+            },
+            {
+              "q": "How many times should you follow up?",
+              "options": [
+                "Once or twice",
+                "Daily",
+                "Twenty times",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Persistent but not annoying."
+            },
+            {
+              "q": "What should you do after a rejection?",
+              "options": [
+                "Ask for feedback and improve one thing",
+                "Quit forever",
+                "Send an angry reply",
+                "Stop learning"
+              ],
+              "answer": 0,
+              "why": "Learning from rejection improves results."
+            },
+            {
+              "q": "Which tool is good for a To do / Doing / Done board?",
+              "options": [
+                "Trello",
+                "Calculator",
+                "Paint",
+                "Camera"
+              ],
+              "answer": 0,
+              "why": "Trello uses boards and cards for tasks."
+            },
+            {
+              "q": "Which is a good weekly review question?",
+              "options": [
+                "What worked, what didn't and what will I change?",
+                "Who should I blame?",
+                "Why bother?",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Reflection leads to improvement."
+            },
+            {
+              "q": "What should you celebrate besides job offers?",
+              "options": [
+                "Hitting your lead measures",
+                "Nothing",
+                "Rejections only",
+                "Other people's failures"
+              ],
+              "answer": 0,
+              "why": "Celebrating effort sustains motivation."
+            },
+            {
+              "type": "theory",
+              "q": "Design your weekly opportunity routine. Show what you'll do each day, how much time, which tools you'll use and how you'll review your progress.",
+              "why": "A strong answer covers all four pillars with realistic daily time blocks fitting the student's life, names concrete tools (calendar, tracker, board), includes follow-ups and a weekly review with specific questions, plus rest."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Personal Brand & Long-Term Growth",
+          "subtitle": "Become known for something — and keep growing after your first opportunity.",
+          "minutes": 25,
+          "objectives": [
+            "Define your personal brand in one clear sentence",
+            "Share your work and learning consistently online",
+            "Plan continuous learning and skill growth",
+            "Map your next step into Business or Main DGG training"
+          ],
+          "pages": [
+            {
+              "title": "What Is a Personal Brand?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your personal brand is what people say about you when you're not in the room. Online, it's what they find when they search your name."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Element",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "What you're known for",
+                      "\"Kunle — the spreadsheet guy who makes messy data simple\""
+                    ],
+                    [
+                      "Who you help",
+                      "Small-business owners in Lagos"
+                    ],
+                    [
+                      "How you show up",
+                      "Helpful posts, reliable work, friendly communication"
+                    ],
+                    [
+                      "Where",
+                      "LinkedIn, portfolio, X, WhatsApp Business"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write your brand statement: \"I help [who] with [what] so they can [result].\""
+                }
+              ]
+            },
+            {
+              "title": "Share Your Journey",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Lessons learned:** \"3 Excel shortcuts that saved me an hour this week.\"",
+                    "**Behind the scenes:** screenshots of a project in progress.",
+                    "**Wins:** a finished case study, a certificate, a testimonial.",
+                    "**Helpful tips** for people one step behind you.",
+                    "**Questions** that start conversations in your lane."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "You don't need to be an expert to post. Sharing what you're learning attracts people who are a few steps behind and employers who value growth."
+                },
+                {
+                  "type": "warning",
+                  "text": "Never post confidential client information, and keep your public content respectful — employers check social media."
+                }
+              ]
+            },
+            {
+              "title": "Consistency Over Perfection",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Frequency",
+                    "Realistic plan"
+                  ],
+                  "rows": [
+                    [
+                      "Weekly",
+                      "One LinkedIn post or short update"
+                    ],
+                    [
+                      "Daily",
+                      "Comment thoughtfully on 2–3 posts in your lane"
+                    ],
+                    [
+                      "Monthly",
+                      "Add one new piece to your portfolio"
+                    ],
+                    [
+                      "Quarterly",
+                      "Refresh your CV, LinkedIn and portfolio"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Musa's 12 posts",
+                  "text": "Musa posted once a week for 12 weeks about learning data analysis. By week 12, two people had asked him for help with spreadsheets — and one became his first paying client."
+                }
+              ]
+            },
+            {
+              "title": "Keep Growing",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Pick one new skill or tool to learn every quarter.",
+                    "Ask for feedback after every project.",
+                    "Find a mentor one or two steps ahead of you.",
+                    "Join a community of learners in your lane.",
+                    "Raise your rates or aim for bigger roles as proof grows."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "The capacity to learn is a gift; the ability to learn is a skill; the willingness to learn is a choice.",
+                  "author": "Brian Herbert"
+                }
+              ]
+            },
+            {
+              "title": "Your Next Step at DGG",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "If you want to…",
+                    "Next path"
+                  ],
+                  "rows": [
+                    [
+                      "Start or grow your own business online",
+                      "DGG Business track"
+                    ],
+                    [
+                      "Build deep, job-ready skills in a career",
+                      "DGG Main programmes (Basic → Standard → Advance)"
+                    ],
+                    [
+                      "Strengthen foundations first",
+                      "Other Prep and Free courses"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Discuss your next step with your DGG tutor — they've seen your work and can guide your choice."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Brand statement",
+                  "steps": [
+                    "Write your brand statement using the formula.",
+                    "Share it with two classmates and ask what they'd remember about you.",
+                    "Refine it."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Launch your brand",
+                  "steps": [
+                    "Update your LinkedIn headline and About with your brand statement.",
+                    "Publish one post sharing what you've learned in this course with a portfolio screenshot.",
+                    "Plan four weeks of post ideas in a simple content calendar.",
+                    "Write your next learning step and discuss it with your tutor."
+                  ],
+                  "deliverable": "Updated profile, one published post, a four-week content plan and a next-step decision."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Building a Personal Brand You Feel Good About",
+            "youtube": "ozMCb0wOnMU",
+            "intro": "TED's The Way We Work series shares five steps to building an authentic personal brand.",
+            "caption": "5 Steps to Building a Personal Brand You Feel Good About — TED",
+            "watch_for": [
+              "Defining your brand",
+              "Being authentic",
+              "Sharing consistently"
+            ],
+            "task": [
+              "Apply one of the five steps to your brand statement."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What a personal brand is and your brand statement",
+              "Sharing your learning journey online",
+              "Consistency over perfection",
+              "Continuous learning and growth habits",
+              "Your next step at DGG"
+            ],
+            "tips": [
+              "I help [who] with [what] so they can [result]",
+              "Post weekly, comment daily",
+              "Learn one new skill each quarter"
+            ],
+            "next": "You've completed Portfolio Building, Starting From Zero, Interviews & Online Opportunities! Next: continue to Business or Main training.",
+            "closing": "Congratulations — you've moved from beginner to opportunity-ready. Keep building, keep proving and keep growing."
+          },
+          "quiz": [
+            {
+              "q": "What is a personal brand?",
+              "options": [
+                "What people say and find about you professionally",
+                "A company logo",
+                "Your phone brand",
+                "A clothing label"
+              ],
+              "answer": 0,
+              "why": "It's your professional reputation."
+            },
+            {
+              "q": "Which brand statement follows the formula?",
+              "options": [
+                "I help small-business owners organise their data so they can make better decisions",
+                "I'm cool",
+                "Hire me",
+                "I do stuff"
+              ],
+              "answer": 0,
+              "why": "It names who, what and result."
+            },
+            {
+              "q": "Do you need to be an expert to post online?",
+              "options": [
+                "No — sharing what you're learning is valuable",
+                "Yes, always",
+                "Only with a degree",
+                "Only after 10 years"
+              ],
+              "answer": 0,
+              "why": "Learning-in-public attracts peers and employers."
+            },
+            {
+              "q": "What should you never post?",
+              "options": [
+                "Your learning tips",
+                "Confidential client information",
+                "Your certificates",
+                "Your portfolio"
+              ],
+              "answer": 1,
+              "why": "Client confidentiality must be protected."
+            },
+            {
+              "q": "Which matters more for personal branding?",
+              "options": [
+                "Consistency",
+                "Perfection",
+                "Going viral once",
+                "Buying followers"
+              ],
+              "answer": 0,
+              "why": "Regular presence builds recognition."
+            },
+            {
+              "q": "How often should you refresh your CV, LinkedIn and portfolio?",
+              "options": [
+                "Quarterly",
+                "Never",
+                "Every hour",
+                "Once in a lifetime"
+              ],
+              "answer": 0,
+              "why": "Regular updates keep them current."
+            },
+            {
+              "q": "Which DGG path suits someone wanting job-ready career skills?",
+              "options": [
+                "Main programmes",
+                "None",
+                "Only Free courses forever",
+                "Business only"
+              ],
+              "answer": 0,
+              "why": "Main programmes build deep career skills."
+            },
+            {
+              "q": "Who can best guide your next learning step?",
+              "options": [
+                "Your DGG tutor who's seen your work",
+                "A random stranger",
+                "Nobody",
+                "A scam recruiter"
+              ],
+              "answer": 0,
+              "why": "Tutors understand your strengths."
+            },
+            {
+              "type": "theory",
+              "q": "Write your personal brand statement and a four-week posting plan (one post idea per week). Explain how this will help you find opportunities.",
+              "why": "A strong answer gives a clear \"I help [who] with [what] so they can [result]\" statement, four relevant and varied post ideas (lesson learned, project, tip, win), and explains how consistent visible proof builds trust, attracts recruiters/clients and grows the network."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

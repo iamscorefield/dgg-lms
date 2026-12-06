@@ -293,8 +293,8 @@ export default function StudentPendingApprovalPage() {
               <p>
                 <strong>1. Authorized Platform Use &amp; On-Platform Conduct:</strong>{" "}
                 All tuition payments, cohort assignments, and 1-on-1 mentorship
-                bookings must be processed exclusively through D-Global
-                Growthfield&apos;s official LMS portal. Direct off-platform
+                bookings must be processed exclusively through DGG
+                Academy&apos;s official LMS portal. Direct off-platform
                 solicitation or unauthorized payment arrangements with
                 facilitators are strictly prohibited.
               </p>
@@ -302,7 +302,7 @@ export default function StudentPendingApprovalPage() {
                 <strong>2. Intellectual Property &amp; Course Materials:</strong>{" "}
                 Video lessons, syllabus matrices, project repositories, and
                 assessment templates remain the proprietary intellectual
-                property of D-Global Growthfield and may not be redistributed,
+                property of DGG Academy and may not be redistributed,
                 resold, or shared outside your enrolled account.
               </p>
               <p>

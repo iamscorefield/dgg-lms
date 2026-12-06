@@ -33,16 +33,16 @@ export async function POST(req) {
 
     // Fire the custom HTML onboarding matrix through the verified Resend pipe
     const data = await resend.emails.send({
-      from: 'D-Global Growthfield <no-reply@dglobalgrowthfield.com>',
+      from: 'DGG Academy <no-reply@dglobalgrowthfield.com>',
       to: [email],
-      subject: 'Welcome to D-Global Growthfield! Your Digital Roadmap Architecture 🚀',
+      subject: 'Welcome to DGG Academy! Your Digital Roadmap Architecture 🚀',
       html: `
         <!DOCTYPE html>
         <html>
         <head>
             <meta charset="utf-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>Welcome to D-Global Growthfield</title>
+            <title>Welcome to DGG Academy</title>
         </head>
         <body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f7f5fa; padding: 20px; margin: 0; color: #1a1a1a; -webkit-font-smoothing: antialiased;">
             <div style="max-width: 650px; margin: 0 auto; background: #ffffff; border-radius: 24px; border: 1px solid #e9e3f0; overflow: hidden; box-shadow: 0 10px 15px -3px rgba(81, 45, 124, 0.05);">
@@ -167,7 +167,7 @@ export async function POST(req) {
                     <div style="margin-top: 45px; padding-top: 25px; border-top: 1px solid #e9e3f0;">
                         <p style="margin: 0; font-size: 16px; font-weight: 800; color: #512d7c; letter-spacing: -0.3px;">Scorefield</p>
                         <p style="margin: 3px 0 0 0; font-size: 12px; color: #7f8c8d; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Chief Executive Officer</p>
-                        <p style="margin: 1px 0 0 0; font-size: 12px; color: #a2a2a2; font-weight: 500;">D-Global Growthfield Ecosystem</p>
+                        <p style="margin: 1px 0 0 0; font-size: 12px; color: #a2a2a2; font-weight: 500;">DGG Academy Ecosystem</p>
                     </div>
                 </div>
                 
@@ -179,7 +179,7 @@ export async function POST(req) {
                         <strong>Abeokuta Physical Hub:</strong> Office 5, Silver Cross, Leme
                     </p>
                     <p style="margin: 0; font-size: 10px; color: #bdc3c7;">
-                        &copy; 2026 D-Global Growthfield. All system parameters and organizational onboarding pathways are structurally protected.
+                        &copy; 2026 DGG Academy. All system parameters and organizational onboarding pathways are structurally protected.
                     </p>
                 </div>
             </div>

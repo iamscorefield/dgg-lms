@@ -109,7 +109,7 @@ export default function TrainingSchedule() {
             Internship &amp; Volunteer Cohorts
           </h2>
           <p className="text-sm text-slate-600 leading-relaxed">
-            Gain hands-on delivery experience on live D-Global Growthfield
+            Gain hands-on delivery experience on live DGG Academy
             initiatives. Reserve your spot for the next internship batch or
             apply to join our upcoming volunteer cohort.
           </p>

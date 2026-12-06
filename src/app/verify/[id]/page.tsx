@@ -119,7 +119,7 @@ export default async function PublicVerificationPage({ params }: VerifyPageProps
             rel="noopener noreferrer"
             className="text-xs font-black uppercase tracking-widest text-[#512d7c] hover:text-[#f2b42c] hover:underline transition-colors focus:outline-none"
           >
-            ← Return to D-Global Growthfield
+            ← Return to DGG Academy
           </a>
         </div>
 

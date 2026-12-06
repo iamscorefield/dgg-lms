@@ -937,7 +937,7 @@ export default function AdminCertificateGeneratorPage() {
                       {!logoError ? (
                         <img
                           src="/images/logo.png"
-                          alt="D-Global Growthfield Academy Logo"
+                          alt="DGG Academy Logo"
                           className="brand-logo-img"
                           onError={() => setLogoError(true)}
                         />

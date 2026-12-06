@@ -41,7 +41,7 @@ export default function TutorCTA() {
               {/* Perks Bullet Array Block */}
               <div className="border-t border-slate-100 pt-6">
                 <h3 className="text-[10px] font-black uppercase tracking-wider text-slate-400 mb-4">
-                  Why Teach with D-Global Growthfield?
+                  Why Teach with DGG Academy?
                 </h3>
                 <ul className="space-y-3.5 pl-0">
                   {instructorPerks.map((perk, idx) => (

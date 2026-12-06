@@ -340,7 +340,7 @@ export default function TutorPendingApprovalPage() {
                 </strong>{" "}
                 DGG Academy syllabi, assessment rubrics, student records, and
                 internal teaching resources remain confidential proprietary
-                assets of D-Global Growthfield and may not be copied or
+                assets of DGG Academy and may not be copied or
                 distributed outside the platform.
               </p>
               <p>

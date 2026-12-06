@@ -617,7 +617,7 @@ export default function LearningModulePage() {
           <LessonBook
             key={`${derivedModuleNumberString}-${(progress?.current_lesson_index ?? 0) + 1}`}
             slides={lessonSlides}
-            courseTitle={courseInfo?.title || "D-Global Growthfield Academy"}
+            courseTitle={courseInfo?.title || "DGG Academy"}
             moduleTitle={moduleInfo?.title || `Module ${derivedModuleNumberString}`}
             moduleNumber={derivedModuleNumberString}
             lessonNumber={(progress?.current_lesson_index ?? 0) + 1}

@@ -1,0 +1,4963 @@
+{
+  "course_id": 23,
+  "course_title": "Complete Digital & Computer Foundations: Basics, Keyboard Mastery, Browsers & Office",
+  "what_you_learn": [
+    "Understand computer specs, Windows settings and quick troubleshooting",
+    "Type faster and more accurately with touch typing and shortcuts",
+    "Organise files, back up your work and share safely in the cloud",
+    "Browse smartly with profiles, privacy settings and strong account security",
+    "Recognise and avoid phishing and online scams",
+    "Create tidy documents and budgets, and export and share clean files"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Computer Hardware, OS & Everyday Controls",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Computer Specs That Matter",
+          "subtitle": "Read a spec sheet like a pro and choose the right device for your work.",
+          "minutes": 30,
+          "objectives": [
+            "Explain processor, RAM, storage and screen specs in plain language",
+            "Check your own computer's specs",
+            "Match specs to digital work needs",
+            "Buy a new or used laptop safely in Nigeria"
+          ],
+          "pages": [
+            {
+              "title": "The Four Specs That Matter Most",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When you buy or use a computer for work, four specifications decide most of your experience: processor, memory, storage and screen."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Spec",
+                    "What it does",
+                    "Simple comparison"
+                  ],
+                  "rows": [
+                    [
+                      "Processor (CPU)",
+                      "Does the thinking and calculations",
+                      "The engine of a car"
+                    ],
+                    [
+                      "RAM (memory)",
+                      "Holds what you're working on right now",
+                      "The size of your work desk"
+                    ],
+                    [
+                      "Storage (SSD/HDD)",
+                      "Keeps files and apps permanently",
+                      "Your filing cabinet"
+                    ],
+                    [
+                      "Screen",
+                      "Shows your work",
+                      "Your window — size and clarity matter"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "More RAM lets you keep more browser tabs and apps open without your computer slowing down."
+                }
+              ]
+            },
+            {
+              "title": "Reading a Spec Sheet",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "HP 250 G9 | Intel Core i5-1235U | 8GB DDR4 RAM | 256GB SSD | 15.6\" FHD | Windows 11\n\nIntel Core i5-1235U → mid-range 12th-generation processor (U = power-saving)\n8GB RAM → okay for office work; 16GB is better for heavy multitasking\n256GB SSD → fast storage, but fills up quickly\n15.6\" FHD → 1920×1080 resolution, sharp enough for daily work"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Term",
+                    "Meaning"
+                  ],
+                  "rows": [
+                    [
+                      "Core i3 / i5 / i7 or Ryzen 3 / 5 / 7",
+                      "Higher number = more powerful (within the same generation)"
+                    ],
+                    [
+                      "Generation (e.g. 12th gen)",
+                      "Newer generations are faster and more efficient"
+                    ],
+                    [
+                      "SSD",
+                      "Solid-state drive — much faster than an HDD"
+                    ],
+                    [
+                      "FHD / 1080p",
+                      "Full HD screen resolution"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Specs for Your Kind of Work",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Work",
+                    "Minimum",
+                    "Comfortable"
+                  ],
+                  "rows": [
+                    [
+                      "Office, VA, support, writing",
+                      "Core i3/Ryzen 3, 4–8GB RAM, SSD",
+                      "Core i5/Ryzen 5, 8GB RAM, 256GB SSD"
+                    ],
+                    [
+                      "Data analysis",
+                      "Core i5, 8GB RAM, SSD",
+                      "Core i5/i7, 16GB RAM, 512GB SSD"
+                    ],
+                    [
+                      "Graphic design (Canva/Figma)",
+                      "Core i5, 8GB RAM",
+                      "16GB RAM, good-colour FHD screen"
+                    ],
+                    [
+                      "Video editing",
+                      "Core i5, 16GB RAM",
+                      "Core i7/Ryzen 7, 16–32GB RAM, dedicated graphics"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "An **SSD** makes the biggest everyday difference. An older laptop with an SSD often feels faster than a newer one with an HDD."
+                }
+              ]
+            },
+            {
+              "title": "Check Your Own Computer",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "What",
+                    "Where (Windows 11)"
+                  ],
+                  "rows": [
+                    [
+                      "Processor and RAM",
+                      "Settings → System → About"
+                    ],
+                    [
+                      "Storage",
+                      "Settings → System → Storage"
+                    ],
+                    [
+                      "Windows version",
+                      "Settings → System → About → Windows specifications"
+                    ],
+                    [
+                      "Detailed live usage",
+                      "Task Manager → Performance tab (Ctrl + Shift + Esc)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "On a Mac: Apple menu → About This Mac. On a Chromebook: Settings → About ChromeOS."
+                }
+              ]
+            },
+            {
+              "title": "Buying New or Used in Nigeria",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Buy from reputable shops or sellers with reviews; ask for a receipt and warranty.",
+                    "For used (\"UK-used\"/\"tokunbo\") laptops, test before paying: keyboard, screen, ports, Wi-Fi, webcam, speakers.",
+                    "Check battery health (ask the seller to show battery report, or test unplugged).",
+                    "Confirm the specs yourself in Settings → About — don't trust the sticker alone.",
+                    "Make sure Windows is activated and there's no company/school lock on the device.",
+                    "Avoid deals that are far below market price — they may be stolen or faulty."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Emeka's laptop test",
+                  "text": "Emeka found a Core i5 laptop at a great price. When he opened Settings → About, it showed a Core i3 with 4GB RAM. He walked away — and bought a properly tested laptop elsewhere a week later."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Spec decoding",
+                  "steps": [
+                    "Your tutor shows three laptop adverts.",
+                    "Decode the processor, RAM, storage and screen for each.",
+                    "Decide which is best for data analysis and why."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My device report",
+                  "steps": [
+                    "Find your computer's processor, RAM, storage and Windows version.",
+                    "Open Task Manager → Performance and screenshot CPU and memory use.",
+                    "Compare your specs with the table for your chosen lane.",
+                    "Write whether your device is enough, and what upgrade would help most."
+                  ],
+                  "deliverable": "A one-page device report with screenshots and an upgrade recommendation."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: What Computer Specs Do I Need?",
+            "youtube": "oizjHcs26wg",
+            "intro": "A short guide to what computer specifications mean and how much you need.",
+            "caption": "What Computer Specs do I Need? What do they Mean? — Indigo Software",
+            "watch_for": [
+              "CPU, RAM and storage explained",
+              "Matching specs to tasks"
+            ],
+            "task": [
+              "Check your device against the advice in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Processor, RAM, storage and screen",
+              "Reading laptop spec sheets",
+              "Specs for different kinds of digital work",
+              "Checking your own computer's specs",
+              "Buying new or used laptops safely"
+            ],
+            "tips": [
+              "SSD makes the biggest difference",
+              "Verify specs in Settings → About",
+              "Too-cheap deals are red flags"
+            ],
+            "next": "Lesson 2 — Windows Settings Every Worker Should Know."
+          },
+          "quiz": [
+            {
+              "q": "What does RAM do?",
+              "options": [
+                "Holds what you're working on right now",
+                "Stores files permanently",
+                "Displays images",
+                "Connects to Wi-Fi"
+              ],
+              "answer": 0,
+              "why": "RAM is short-term working memory."
+            },
+            {
+              "q": "Which storage type is much faster?",
+              "options": [
+                "SSD",
+                "HDD",
+                "DVD",
+                "Floppy disk"
+              ],
+              "answer": 0,
+              "why": "SSDs have no moving parts and are fast."
+            },
+            {
+              "q": "Where do you check processor and RAM in Windows 11?",
+              "options": [
+                "Settings → System → About",
+                "Recycle Bin",
+                "Paint",
+                "Calculator"
+              ],
+              "answer": 0,
+              "why": "About shows device specifications."
+            },
+            {
+              "q": "Which is more powerful within the same generation?",
+              "options": [
+                "Core i5",
+                "Core i3",
+                "They're identical",
+                "Neither exists"
+              ],
+              "answer": 0,
+              "why": "Higher tier numbers are more powerful."
+            },
+            {
+              "q": "What does FHD mean?",
+              "options": [
+                "1920×1080 screen resolution",
+                "Fast hard drive",
+                "Free hotspot data",
+                "Full hardware design"
+              ],
+              "answer": 0,
+              "why": "FHD is Full HD resolution."
+            },
+            {
+              "q": "Which shortcut opens Task Manager?",
+              "options": [
+                "Ctrl + Shift + Esc",
+                "Ctrl + P",
+                "Alt + F4",
+                "Windows + L"
+              ],
+              "answer": 0,
+              "why": "It opens Task Manager directly."
+            },
+            {
+              "q": "Before buying a used laptop, you should…",
+              "options": [
+                "Test it and verify specs in Settings",
+                "Trust the sticker",
+                "Pay first, test later",
+                "Buy the cheapest without checking"
+              ],
+              "answer": 0,
+              "why": "Testing avoids faulty or misrepresented devices."
+            },
+            {
+              "q": "How much RAM is comfortable for data analysis?",
+              "options": [
+                "About 16GB",
+                "512MB",
+                "1GB",
+                "No RAM needed"
+              ],
+              "answer": 0,
+              "why": "Data tools benefit from more memory."
+            },
+            {
+              "type": "theory",
+              "q": "Explain the four key computer specs in simple words and recommend a laptop spec for your chosen digital lane, with reasons.",
+              "why": "A strong answer correctly explains CPU, RAM, storage (SSD vs HDD) and screen using clear comparisons, then recommends realistic specs matched to the lane's tools and workload, noting budget and new/used buying precautions."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Windows Settings Every Worker Should Know",
+          "subtitle": "Set up your computer for comfort, speed, privacy and safety.",
+          "minutes": 30,
+          "objectives": [
+            "Navigate Windows 11 Settings confidently",
+            "Adjust display, sound, network and Bluetooth settings",
+            "Manage updates, default apps and startup apps",
+            "Set up accounts, sign-in and Windows Security"
+          ],
+          "pages": [
+            {
+              "title": "Getting Around Settings",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Windows Settings is your control room. Knowing it saves you from calling for help every time something changes."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shortcut",
+                    "Opens"
+                  ],
+                  "rows": [
+                    [
+                      "Windows + I",
+                      "Settings"
+                    ],
+                    [
+                      "Windows + A",
+                      "Quick Settings (Wi-Fi, Bluetooth, volume, brightness)"
+                    ],
+                    [
+                      "Windows + X",
+                      "Power user menu (Device Manager, Task Manager, etc.)"
+                    ],
+                    [
+                      "Search box in Settings",
+                      "Type any setting, e.g. \"night light\""
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "The search box at the top of Settings is the fastest way to find anything."
+                }
+              ]
+            },
+            {
+              "title": "Display & Sound",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Setting",
+                    "Where",
+                    "Why"
+                  ],
+                  "rows": [
+                    [
+                      "Scale (text size)",
+                      "System → Display → Scale",
+                      "Make text easier to read"
+                    ],
+                    [
+                      "Night light",
+                      "System → Display → Night light",
+                      "Reduces eye strain at night"
+                    ],
+                    [
+                      "Multiple displays",
+                      "System → Display (or Windows + P)",
+                      "Connect projectors and monitors"
+                    ],
+                    [
+                      "Output device",
+                      "System → Sound → Output",
+                      "Switch between speakers and earphones"
+                    ],
+                    [
+                      "Microphone test",
+                      "System → Sound → Input",
+                      "Check before calls"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Windows + P lets you choose Duplicate or Extend when presenting on a projector — a must-know for meetings."
+                }
+              ]
+            },
+            {
+              "title": "Network & Bluetooth",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Wi-Fi:** Network & internet → Wi-Fi → Show available networks.",
+                    "**Metered connection:** Wi-Fi → your network → turn on Metered (saves data on hotspots).",
+                    "**Bluetooth devices:** Bluetooth & devices → Add device (mouse, earbuds, speaker).",
+                    "**Airplane mode:** quickly turn off all wireless connections.",
+                    "**Forget a network:** remove old Wi-Fi networks you no longer trust."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If internet stops working: turn Wi-Fi off and on, restart the router/hotspot, then try Settings → Network & internet → Advanced → Network reset (last resort)."
+                }
+              ]
+            },
+            {
+              "title": "Updates, Apps & Startup",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Task",
+                    "Where"
+                  ],
+                  "rows": [
+                    [
+                      "Check for updates",
+                      "Windows Update → Check for updates"
+                    ],
+                    [
+                      "Pause updates (e.g. low data)",
+                      "Windows Update → Pause updates"
+                    ],
+                    [
+                      "Active hours",
+                      "Windows Update → Advanced options → Active hours"
+                    ],
+                    [
+                      "Default apps (browser, PDF reader)",
+                      "Apps → Default apps"
+                    ],
+                    [
+                      "Startup apps",
+                      "Apps → Startup — turn off apps you don't need at startup"
+                    ],
+                    [
+                      "Uninstall apps",
+                      "Apps → Installed apps → ⋯ → Uninstall"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't ignore updates forever. They include security fixes. Pause them briefly if needed, then install when you have power and Wi-Fi."
+                }
+              ]
+            },
+            {
+              "title": "Accounts, Sign-in & Security",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Set a PIN or password: Accounts → Sign-in options.",
+                    "Lock your screen when stepping away: **Windows + L**.",
+                    "Open **Windows Security** to check virus & threat protection is on.",
+                    "Run a quick scan if your computer behaves strangely.",
+                    "Turn on **Find my device** (Privacy & security) for lost laptops."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Bisi's cyber café lesson",
+                  "text": "Bisi left her laptop unlocked for two minutes at a co-working space. Someone sent a prank message from her WhatsApp Web. Now she presses Windows + L every time she stands up."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Settings speed run",
+                  "steps": [
+                    "Your tutor calls out a setting (e.g. Night light, Startup apps).",
+                    "Find it as fast as possible using Windows + I and search.",
+                    "First to find three settings wins."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Work-ready Windows",
+                  "steps": [
+                    "Adjust display scale and turn on Night light schedule.",
+                    "Set your hotspot/Wi-Fi as metered if you use mobile data.",
+                    "Turn off at least two unnecessary startup apps.",
+                    "Set a sign-in PIN, check Windows Security and turn on Find my device."
+                  ],
+                  "deliverable": "Screenshots of your updated display, network, startup and security settings."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Windows Settings You Should Change",
+            "youtube": "AyAO9j_QsK4",
+            "intro": "ThioJoe walks through useful Windows settings that improve comfort, speed and privacy.",
+            "caption": "20 Windows Settings You Should Change Now! — ThioJoe",
+            "watch_for": [
+              "Settings for privacy",
+              "Performance tweaks",
+              "Quality-of-life changes"
+            ],
+            "task": [
+              "Apply three settings from the video that suit you."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Navigating Windows Settings and shortcuts",
+              "Display, projector and sound settings",
+              "Wi-Fi, metered connections and Bluetooth",
+              "Updates, default apps and startup apps",
+              "Sign-in, screen lock and Windows Security"
+            ],
+            "tips": [
+              "Windows + I opens Settings",
+              "Windows + P for projectors",
+              "Windows + L locks your screen"
+            ],
+            "next": "Lesson 3 — Everyday Controls & Quick Troubleshooting."
+          },
+          "quiz": [
+            {
+              "q": "Which shortcut opens Windows Settings?",
+              "options": [
+                "Windows + I",
+                "Windows + L",
+                "Ctrl + C",
+                "Alt + Tab"
+              ],
+              "answer": 0,
+              "why": "Windows + I opens Settings."
+            },
+            {
+              "q": "Which shortcut helps connect a projector?",
+              "options": [
+                "Windows + P",
+                "Windows + D",
+                "Ctrl + S",
+                "F5"
+              ],
+              "answer": 0,
+              "why": "Windows + P shows display options."
+            },
+            {
+              "q": "What does Night light do?",
+              "options": [
+                "Reduces blue light to ease eye strain",
+                "Turns off the screen",
+                "Makes the screen brighter",
+                "Charges the battery"
+              ],
+              "answer": 0,
+              "why": "Warmer colours reduce strain at night."
+            },
+            {
+              "q": "Why set a hotspot connection as metered?",
+              "options": [
+                "To limit background data like big updates",
+                "To speed up downloads",
+                "To delete apps",
+                "To change wallpaper"
+              ],
+              "answer": 0,
+              "why": "It saves mobile data."
+            },
+            {
+              "q": "Where do you stop apps launching at startup?",
+              "options": [
+                "Settings → Apps → Startup",
+                "Recycle Bin",
+                "File Explorer",
+                "Paint"
+              ],
+              "answer": 0,
+              "why": "Startup settings control launch apps."
+            },
+            {
+              "q": "Which shortcut locks your computer?",
+              "options": [
+                "Windows + L",
+                "Windows + E",
+                "Ctrl + Z",
+                "Alt + F4"
+              ],
+              "answer": 0,
+              "why": "Windows + L locks the screen instantly."
+            },
+            {
+              "q": "Should you ignore Windows updates forever?",
+              "options": [
+                "No — they include security fixes",
+                "Yes, always",
+                "Only on Mondays",
+                "They don't matter"
+              ],
+              "answer": 0,
+              "why": "Updates protect your device."
+            },
+            {
+              "q": "Where do you check antivirus protection?",
+              "options": [
+                "Windows Security",
+                "Microsoft Paint",
+                "Calculator",
+                "Sound settings"
+              ],
+              "answer": 0,
+              "why": "Windows Security manages protection."
+            },
+            {
+              "type": "theory",
+              "q": "Describe five Windows settings you'd change to make a new laptop ready for work, and explain why each matters.",
+              "why": "A strong answer names specific settings with correct locations (e.g. display scale, Night light, metered connection, startup apps, default apps, update active hours, PIN, Windows Security, Find my device) and explains the productivity, comfort, data or security benefit of each."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Everyday Controls & Quick Troubleshooting",
+          "subtitle": "Fix common computer problems yourself — calmly and safely.",
+          "minutes": 30,
+          "objectives": [
+            "Use Task Manager to close frozen apps and check performance",
+            "Free up storage space safely",
+            "Fix common problems with Wi-Fi, sound, printers and projectors",
+            "Know when to stop and seek professional help"
+          ],
+          "pages": [
+            {
+              "title": "The Troubleshooting Mindset",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Most computer problems have simple fixes. A calm, step-by-step approach solves the majority of them."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Describe the problem** exactly: what happened, when, any error message?",
+                    "**Try the simplest fix first:** close and reopen, check cables, restart.",
+                    "**Change one thing at a time** and test again.",
+                    "**Search the exact error message** online.",
+                    "**Ask for help** with clear details and screenshots."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "\"Have you tried turning it off and on again?\" is a joke because it works so often — restarting clears temporary glitches."
+                }
+              ]
+            },
+            {
+              "title": "Task Manager: Your Rescue Tool",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Need",
+                    "How"
+                  ],
+                  "rows": [
+                    [
+                      "Open Task Manager",
+                      "Ctrl + Shift + Esc"
+                    ],
+                    [
+                      "Close a frozen app",
+                      "Processes → select app → End task"
+                    ],
+                    [
+                      "See what's slowing the PC",
+                      "Sort Processes by CPU or Memory"
+                    ],
+                    [
+                      "Check performance",
+                      "Performance tab: CPU, memory, disk, Wi-Fi"
+                    ],
+                    [
+                      "Disable startup apps",
+                      "Startup apps tab → Disable"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't end processes you don't recognise, especially Windows system processes. Only close apps you know."
+                }
+              ]
+            },
+            {
+              "title": "Free Up Storage Space",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Settings → System → Storage → see what's using space.",
+                    "Turn on **Storage Sense** to clean temporary files automatically.",
+                    "Empty the Recycle Bin.",
+                    "Clear old files from the Downloads folder.",
+                    "Uninstall apps and games you don't use.",
+                    "Move large videos and photos to cloud or an external drive."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep at least 15–20% of your drive free. A completely full drive makes Windows slow and unstable."
+                }
+              ]
+            },
+            {
+              "title": "Common Problems, Quick Fixes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Try this"
+                  ],
+                  "rows": [
+                    [
+                      "No sound",
+                      "Check volume and output device (Windows + A); unplug/replug earphones"
+                    ],
+                    [
+                      "Wi-Fi connected, no internet",
+                      "Check data balance; restart hotspot/router; reconnect"
+                    ],
+                    [
+                      "Projector shows nothing",
+                      "Check cable; press Windows + P → Duplicate"
+                    ],
+                    [
+                      "Printer not printing",
+                      "Check paper/ink; restart printer; Settings → Printers → set as default"
+                    ],
+                    [
+                      "Computer very slow",
+                      "Restart; close tabs; check Task Manager; free storage"
+                    ],
+                    [
+                      "Keyboard/mouse not working",
+                      "Check batteries/USB; try another port; restart"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Windows has built-in troubleshooters: Settings → System → Troubleshoot → Other troubleshooters."
+                }
+              ]
+            },
+            {
+              "title": "When to Get Professional Help",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Burning smell, smoke or swollen battery — **unplug immediately**.",
+                    "Repeated blue screen errors.",
+                    "Liquid spilled inside the laptop (turn off, unplug, don't switch on).",
+                    "Signs of ransomware: files renamed and a ransom message.",
+                    "Physical damage to the screen or hinges."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Before giving your laptop to a repairer, back up your files and sign out of sensitive accounts if possible. Use trusted, recommended technicians."
+                },
+                {
+                  "type": "example",
+                  "title": "Tunde's swollen battery",
+                  "text": "Tunde's laptop touchpad started bulging. He stopped charging it immediately and took it to a recommended technician, who replaced the swollen battery before it became dangerous."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Troubleshooting role-play",
+                  "steps": [
+                    "Your tutor describes a problem (e.g. \"no sound in a Zoom call\").",
+                    "In pairs, list the steps you'd take in order.",
+                    "Compare with the class."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Computer health check",
+                  "steps": [
+                    "Open Task Manager and identify the top three apps using memory.",
+                    "Check storage and free at least 1–2 GB safely.",
+                    "Turn on Storage Sense.",
+                    "Write a personal \"quick fix\" sheet for your three most common problems."
+                  ],
+                  "deliverable": "Before/after storage screenshots, a Task Manager screenshot and a quick-fix sheet."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Windows Task Manager Tutorial",
+            "youtube": "vJ_vH3p91os",
+            "intro": "A complete beginner tutorial on using Windows Task Manager to monitor and manage your computer.",
+            "caption": "Windows Task Manager | Complete Tutorial for Beginners — Chris' Tutorials",
+            "watch_for": [
+              "Ending frozen tasks",
+              "Reading the Performance tab",
+              "Managing startup apps"
+            ],
+            "task": [
+              "Repeat each Task Manager step from the video on your computer."
+            ]
+          },
+          "back": {
+            "covered": [
+              "A calm, step-by-step troubleshooting method",
+              "Using Task Manager",
+              "Freeing up storage safely",
+              "Quick fixes for common problems",
+              "When to get professional help"
+            ],
+            "tips": [
+              "Restart first",
+              "Keep 15–20% of storage free",
+              "Back up before repairs"
+            ],
+            "next": "Module 2 — Keyboard Mastery & Speed Habits.",
+            "closing": "Module 1 complete! You now understand your computer and can keep it running smoothly."
+          },
+          "quiz": [
+            {
+              "q": "What should you try first for most computer problems?",
+              "options": [
+                "The simplest fix, like restarting",
+                "Buying a new laptop",
+                "Deleting Windows",
+                "Calling a technician immediately"
+              ],
+              "answer": 0,
+              "why": "Simple fixes solve many issues."
+            },
+            {
+              "q": "How do you close a frozen app?",
+              "options": [
+                "Task Manager → select app → End task",
+                "Throw the laptop",
+                "Unplug the monitor",
+                "Delete the app folder"
+              ],
+              "answer": 0,
+              "why": "End task closes unresponsive apps."
+            },
+            {
+              "q": "How much drive space should you keep free?",
+              "options": [
+                "About 15–20%",
+                "0%",
+                "1%",
+                "It doesn't matter"
+              ],
+              "answer": 0,
+              "why": "Full drives slow Windows."
+            },
+            {
+              "q": "What does Storage Sense do?",
+              "options": [
+                "Automatically cleans temporary files",
+                "Adds more RAM",
+                "Speeds up Wi-Fi",
+                "Backs up to the cloud"
+              ],
+              "answer": 0,
+              "why": "It frees space automatically."
+            },
+            {
+              "q": "The projector shows nothing. What's a quick fix?",
+              "options": [
+                "Check the cable and press Windows + P",
+                "Restart the router",
+                "Empty the Recycle Bin",
+                "Uninstall Word"
+              ],
+              "answer": 0,
+              "why": "Display mode and cables are common causes."
+            },
+            {
+              "q": "Your laptop battery is swelling. What should you do?",
+              "options": [
+                "Stop using/charging it and get professional help",
+                "Keep charging",
+                "Press on it",
+                "Ignore it"
+              ],
+              "answer": 0,
+              "why": "Swollen batteries are dangerous."
+            },
+            {
+              "q": "Should you end unknown system processes in Task Manager?",
+              "options": [
+                "No — only close apps you know",
+                "Yes, all of them",
+                "Only red ones",
+                "Always"
+              ],
+              "answer": 0,
+              "why": "System processes keep Windows running."
+            },
+            {
+              "q": "What should you do before giving a laptop for repair?",
+              "options": [
+                "Back up files and sign out of sensitive accounts",
+                "Nothing",
+                "Share your passwords",
+                "Delete Windows"
+              ],
+              "answer": 0,
+              "why": "Protect your data and privacy."
+            },
+            {
+              "type": "theory",
+              "q": "Your computer has become very slow. Describe, step by step, how you'd find and fix the cause.",
+              "why": "A strong answer follows a logical sequence: restart; close tabs/apps; use Task Manager to find heavy processes; check and disable startup apps; check storage and free space (Storage Sense, Downloads, Recycle Bin); check for updates and run a security scan; consider hardware upgrades (SSD/RAM) or professional help if needed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Keyboard Mastery & Speed Habits",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Posture, Home Row & Finger Placement",
+          "subtitle": "Build the foundation of fast, comfortable, accurate typing.",
+          "minutes": 25,
+          "objectives": [
+            "Sit and position your hands correctly for typing",
+            "Place your fingers on the home row keys",
+            "Know which finger presses which key",
+            "Begin touch typing without looking at the keyboard"
+          ],
+          "pages": [
+            {
+              "title": "Why Typing Skill Matters",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Almost every digital job involves typing — emails, chats, reports, data. Faster, accurate typing saves hours every week."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Typing speed",
+                    "Time to type a 500-word report"
+                  ],
+                  "rows": [
+                    [
+                      "15 words per minute (hunt-and-peck)",
+                      "About 33 minutes"
+                    ],
+                    [
+                      "30 wpm",
+                      "About 17 minutes"
+                    ],
+                    [
+                      "45 wpm",
+                      "About 11 minutes"
+                    ],
+                    [
+                      "60 wpm",
+                      "About 8 minutes"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many customer support and data entry job tests check typing speed and accuracy — often 35–45 wpm or more."
+                }
+              ]
+            },
+            {
+              "title": "Healthy Posture",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Sit up straight with your back supported and feet flat on the floor.",
+                    "Elbows bent at about 90°, close to your body.",
+                    "Wrists straight and floating — not resting heavily or bent upward.",
+                    "Screen top at or slightly below eye level, about an arm's length away.",
+                    "Take a short break every 30–60 minutes to stretch."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Typing for hours with bent wrists or hunched shoulders can cause pain and injury over time. Fix your posture early."
+                },
+                {
+                  "type": "tip",
+                  "text": "Using a laptop for long hours? Raise it on books and use an external keyboard and mouse if possible."
+                }
+              ]
+            },
+            {
+              "title": "The Home Row",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The **home row** is the middle row of letters. Your fingers rest there and return there after every keystroke."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Hand",
+                    "Little",
+                    "Ring",
+                    "Middle",
+                    "Index"
+                  ],
+                  "rows": [
+                    [
+                      "Left",
+                      "A",
+                      "S",
+                      "D",
+                      "F"
+                    ],
+                    [
+                      "Right",
+                      ";",
+                      "L",
+                      "K",
+                      "J"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The F and J keys have small bumps so your index fingers can find the home row without looking."
+                },
+                {
+                  "type": "tip",
+                  "text": "Thumbs rest on the space bar."
+                }
+              ]
+            },
+            {
+              "title": "Finger Zones",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Finger",
+                    "Left hand keys",
+                    "Right hand keys"
+                  ],
+                  "rows": [
+                    [
+                      "Index",
+                      "R, T, F, G, V, B (and 4, 5)",
+                      "Y, U, H, J, N, M (and 6, 7)"
+                    ],
+                    [
+                      "Middle",
+                      "E, D, C (and 3)",
+                      "I, K, comma (and 8)"
+                    ],
+                    [
+                      "Ring",
+                      "W, S, X (and 2)",
+                      "O, L, full stop (and 9)"
+                    ],
+                    [
+                      "Little",
+                      "Q, A, Z, Shift, Tab, Caps",
+                      "P, ;, /, Enter, Shift, Backspace (and 0)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use the Shift key on the **opposite** hand: to type capital A (left hand), press right Shift."
+                }
+              ]
+            },
+            {
+              "title": "Start Touch Typing",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Place fingers on ASDF and JKL;.",
+                    "Type slowly without looking down — cover your hands with a cloth if needed.",
+                    "Focus on accuracy, not speed.",
+                    "Practise home row words: \"sad\", \"lads\", \"flask\", \"dash\".",
+                    "Practise 10–15 minutes daily rather than an hour once a week."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Ngozi's two-finger habit",
+                  "text": "Ngozi typed with two fingers at 20 wpm for years. Touch typing felt slower at first, but after three weeks of 15-minute daily practice she passed 35 wpm — and kept improving."
+                },
+                {
+                  "type": "warning",
+                  "text": "Your speed will drop at first when you switch to touch typing. That's normal — keep going."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Posture check",
+                  "steps": [
+                    "Sit at your device and check each posture point.",
+                    "A partner checks your wrists, elbows and screen height.",
+                    "Fix one thing immediately."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Baseline & home row",
+                  "steps": [
+                    "Take a 1-minute typing test on a site like typing.com or monkeytype.com and record your speed and accuracy.",
+                    "Complete the home row lessons on typing.com or keybr.com.",
+                    "Practise 15 minutes daily for five days without looking at the keys.",
+                    "Record your speed again at the end of the week."
+                  ],
+                  "deliverable": "Baseline and end-of-week typing results with accuracy percentages."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Touch Typing — Home Row Essentials",
+            "youtube": "gfFHkqJZ7so",
+            "intro": "Anson Alexander's first touch-typing lesson: posture and home row finger placement.",
+            "caption": "Touch Typing: Home Row Essentials (Lesson 1) — Anson Alexander",
+            "watch_for": [
+              "Hand position",
+              "Home row keys",
+              "Not looking at the keyboard"
+            ],
+            "task": [
+              "Follow along with the video's home row exercises."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why typing speed matters for digital work",
+              "Healthy typing posture",
+              "The home row and finger placement",
+              "Finger zones and opposite-hand Shift",
+              "Starting touch typing"
+            ],
+            "tips": [
+              "Find the bumps on F and J",
+              "Accuracy first, speed later",
+              "15 minutes daily beats 1 hour weekly"
+            ],
+            "next": "Lesson 2 — Building Speed & Accuracy."
+          },
+          "quiz": [
+            {
+              "q": "Which keys form the left-hand home row?",
+              "options": [
+                "A S D F",
+                "Q W E R",
+                "Z X C V",
+                "1 2 3 4"
+              ],
+              "answer": 0,
+              "why": "ASDF is the left home row."
+            },
+            {
+              "q": "Why do F and J have bumps?",
+              "options": [
+                "To find the home row without looking",
+                "Decoration",
+                "They're broken",
+                "To type faster numbers"
+              ],
+              "answer": 0,
+              "why": "Bumps guide your index fingers."
+            },
+            {
+              "q": "Which finger types the letter E?",
+              "options": [
+                "Left middle finger",
+                "Right index",
+                "Left little finger",
+                "Thumb"
+              ],
+              "answer": 0,
+              "why": "E is in the left middle finger's zone."
+            },
+            {
+              "q": "To type a capital A, which Shift should you press?",
+              "options": [
+                "Right Shift",
+                "Left Shift",
+                "Caps Lock always",
+                "No Shift"
+              ],
+              "answer": 0,
+              "why": "Use the opposite hand's Shift."
+            },
+            {
+              "q": "What should your wrists be like while typing?",
+              "options": [
+                "Straight and floating",
+                "Bent upward",
+                "Resting heavily",
+                "Twisted"
+              ],
+              "answer": 0,
+              "why": "Straight wrists prevent strain."
+            },
+            {
+              "q": "When starting touch typing, focus first on…",
+              "options": [
+                "Accuracy",
+                "Maximum speed",
+                "Looking at keys",
+                "Using two fingers"
+              ],
+              "answer": 0,
+              "why": "Accuracy builds correct habits."
+            },
+            {
+              "q": "How often is best to practise?",
+              "options": [
+                "10–15 minutes daily",
+                "Once a month for 5 hours",
+                "Never",
+                "Only before tests"
+              ],
+              "answer": 0,
+              "why": "Short daily practice builds muscle memory."
+            },
+            {
+              "q": "Where should your thumbs rest?",
+              "options": [
+                "On the space bar",
+                "On Enter",
+                "On the mouse",
+                "Under the desk"
+              ],
+              "answer": 0,
+              "why": "Thumbs handle the space bar."
+            },
+            {
+              "type": "theory",
+              "q": "Describe correct typing posture and home row technique, and write your plan to reach 35+ words per minute.",
+              "why": "A strong answer covers seating, feet, elbows, straight wrists and screen height; correct home row placement, finger zones and opposite-hand Shift; and a realistic daily practice plan with baseline measurement, accuracy focus, tools and weekly tracking."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Building Speed & Accuracy",
+          "subtitle": "Practise smartly to type faster with fewer mistakes.",
+          "minutes": 25,
+          "objectives": [
+            "Measure typing speed (WPM) and accuracy",
+            "Use free online typing tools effectively",
+            "Fix common error patterns",
+            "Follow a weekly speed-building routine"
+          ],
+          "pages": [
+            {
+              "title": "Speed and Accuracy Together",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Fast typing full of mistakes isn't fast — every error costs time to fix. Aim for 95%+ accuracy, then increase speed."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Term",
+                    "Meaning"
+                  ],
+                  "rows": [
+                    [
+                      "WPM (words per minute)",
+                      "How many 5-character words you type per minute"
+                    ],
+                    [
+                      "Accuracy",
+                      "Percentage of keystrokes that were correct"
+                    ],
+                    [
+                      "Net WPM",
+                      "Speed after subtracting errors"
+                    ],
+                    [
+                      "Backspace habit",
+                      "Over-correcting slows you down"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many job typing tests report net WPM, so accuracy directly affects your score."
+                }
+              ]
+            },
+            {
+              "title": "Free Typing Tools",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "Best for"
+                  ],
+                  "rows": [
+                    [
+                      "typing.com",
+                      "Structured beginner lessons"
+                    ],
+                    [
+                      "keybr.com",
+                      "Learning weak letters through smart practice"
+                    ],
+                    [
+                      "monkeytype.com",
+                      "Clean speed tests and progress tracking"
+                    ],
+                    [
+                      "10fastfingers.com",
+                      "Common-word speed tests"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "These tools work well with small data use once loaded. Practise on a laptop keyboard — phone typing is a different skill."
+                }
+              ]
+            },
+            {
+              "title": "The Speed Ladder",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Type at a comfortable speed with 95%+ accuracy.",
+                    "Push slightly faster for one minute — accept a few more errors.",
+                    "Slow back down to regain accuracy.",
+                    "Repeat. Your comfortable speed will rise over weeks."
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Week",
+                    "Realistic target (from ~20 wpm)"
+                  ],
+                  "rows": [
+                    [
+                      "Week 1–2",
+                      "Touch typing without looking, 20–25 wpm"
+                    ],
+                    [
+                      "Week 3–4",
+                      "28–32 wpm, 95% accuracy"
+                    ],
+                    [
+                      "Week 5–8",
+                      "35–45 wpm"
+                    ],
+                    [
+                      "Month 3+",
+                      "45–60 wpm with consistent practice"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Fixing Common Errors",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Error pattern",
+                    "Fix"
+                  ],
+                  "rows": [
+                    [
+                      "Swapping letters (teh/the)",
+                      "Slow down on common words; practise them separately"
+                    ],
+                    [
+                      "Wrong finger for a key",
+                      "Drill that key's finger zone on keybr"
+                    ],
+                    [
+                      "Looking at the keyboard",
+                      "Cover your hands; trust muscle memory"
+                    ],
+                    [
+                      "Numbers and symbols slow",
+                      "Practise number-row drills weekly"
+                    ],
+                    [
+                      "Missing capitals",
+                      "Practise opposite-hand Shift"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Most tools show your weakest keys. Spend extra minutes on those."
+                }
+              ]
+            },
+            {
+              "title": "Real-World Typing Practice",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Type your lesson notes instead of handwriting them.",
+                    "Retype a news article or a page of a book for 10 minutes.",
+                    "Practise data entry: type 20 rows of names, phone numbers and amounts into a spreadsheet.",
+                    "Write emails and messages on your laptop, not your phone."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Halima's data entry test",
+                  "text": "Halima applied for a data entry role that required 40 wpm with 98% accuracy. She practised typing names and numbers into Google Sheets daily for a month — and passed the test at 44 wpm."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Class speed test",
+                  "steps": [
+                    "Everyone takes a 1-minute test on monkeytype.",
+                    "Record WPM and accuracy (no names shared if you prefer).",
+                    "Identify your three weakest keys."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Two-week speed plan",
+                  "steps": [
+                    "Practise 15 minutes daily: 5 minutes weak keys, 5 minutes speed ladder, 5 minutes real-world text.",
+                    "Record WPM and accuracy every day in a Google Sheet.",
+                    "Make a line chart of your progress.",
+                    "Write your weakest area and how you'll fix it."
+                  ],
+                  "deliverable": "A two-week typing log with a progress chart."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Type Faster",
+            "youtube": "QAb3ATOpBpE",
+            "intro": "Practical tips for improving typing speed at every stage, from beginner to advanced.",
+            "caption": "How To Type Faster (Tips for every stage 0 - 50 - 100 - 150 WPM) — Mr Chops",
+            "watch_for": [
+              "Tips for beginners",
+              "Accuracy vs speed",
+              "Practice habits"
+            ],
+            "task": [
+              "Add the tip for your current stage to your practice plan."
+            ]
+          },
+          "back": {
+            "covered": [
+              "WPM, accuracy and net WPM",
+              "Free typing tools",
+              "The speed ladder method",
+              "Fixing common errors",
+              "Real-world typing practice"
+            ],
+            "tips": [
+              "95% accuracy first",
+              "Drill your weakest keys",
+              "Track progress in a sheet"
+            ],
+            "next": "Lesson 3 — Shortcuts That Save Hours."
+          },
+          "quiz": [
+            {
+              "q": "What does WPM stand for?",
+              "options": [
+                "Words per minute",
+                "Windows per Mac",
+                "Work per month",
+                "Web page memory"
+              ],
+              "answer": 0,
+              "why": "WPM measures typing speed."
+            },
+            {
+              "q": "What accuracy should you aim for first?",
+              "options": [
+                "95% or more",
+                "50%",
+                "10%",
+                "Accuracy doesn't matter"
+              ],
+              "answer": 0,
+              "why": "Accuracy prevents time lost to corrections."
+            },
+            {
+              "q": "Which site helps target weak letters?",
+              "options": [
+                "keybr.com",
+                "Netflix",
+                "Gmail",
+                "Canva"
+              ],
+              "answer": 0,
+              "why": "Keybr adapts practice to weak keys."
+            },
+            {
+              "q": "What is net WPM?",
+              "options": [
+                "Speed after subtracting errors",
+                "Internet speed",
+                "Speed without spaces",
+                "Mobile typing speed"
+              ],
+              "answer": 0,
+              "why": "Errors reduce effective speed."
+            },
+            {
+              "q": "How does the speed ladder work?",
+              "options": [
+                "Push slightly faster, then slow down to regain accuracy, repeatedly",
+                "Always type as fast as possible",
+                "Never change speed",
+                "Type with eyes closed only"
+              ],
+              "answer": 0,
+              "why": "Gradual stretching raises comfortable speed."
+            },
+            {
+              "q": "Which is real-world typing practice?",
+              "options": [
+                "Typing data rows into a spreadsheet",
+                "Watching typing videos",
+                "Scrolling social media",
+                "Reading only"
+              ],
+              "answer": 0,
+              "why": "It mirrors job tasks."
+            },
+            {
+              "q": "Looking at the keyboard often? Try…",
+              "options": [
+                "Covering your hands",
+                "Looking more",
+                "Using one finger",
+                "Typing on a phone"
+              ],
+              "answer": 0,
+              "why": "It forces touch typing."
+            },
+            {
+              "q": "What's a realistic speed after 5–8 weeks of daily practice from 20 wpm?",
+              "options": [
+                "35–45 wpm",
+                "200 wpm",
+                "5 wpm",
+                "No change"
+              ],
+              "answer": 0,
+              "why": "Consistent practice brings steady gains."
+            },
+            {
+              "type": "theory",
+              "q": "Design a 15-minute daily typing routine to pass a 40 wpm, 98% accuracy job test in one month. Explain how you'll track progress.",
+              "why": "A strong answer splits time across weak-key drills, speed-ladder practice and job-like text/data entry, names suitable tools, prioritises accuracy, and tracks daily WPM/accuracy in a spreadsheet with a chart and weekly targets."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Shortcuts That Save Hours",
+          "subtitle": "Work faster with keyboard shortcuts for Windows, browsers and Office.",
+          "minutes": 25,
+          "objectives": [
+            "Use essential Windows shortcuts",
+            "Navigate and edit text quickly with the keyboard",
+            "Use browser and Office shortcuts",
+            "Build a shortcut habit"
+          ],
+          "pages": [
+            {
+              "title": "Why Shortcuts?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Every time you reach for the mouse, you lose a second or two. Across a day, shortcuts can save many minutes — and make you look like a pro."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Shortcuts also reduce strain from constant mouse use."
+                }
+              ]
+            },
+            {
+              "title": "Essential Windows Shortcuts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shortcut",
+                    "Action"
+                  ],
+                  "rows": [
+                    [
+                      "Windows + E",
+                      "Open File Explorer"
+                    ],
+                    [
+                      "Windows + D",
+                      "Show desktop"
+                    ],
+                    [
+                      "Alt + Tab",
+                      "Switch between open apps"
+                    ],
+                    [
+                      "Windows + ← / →",
+                      "Snap window to left/right half"
+                    ],
+                    [
+                      "Windows + Shift + S",
+                      "Screenshot a selected area"
+                    ],
+                    [
+                      "Windows + V",
+                      "Clipboard history"
+                    ],
+                    [
+                      "Windows + .",
+                      "Emoji panel"
+                    ],
+                    [
+                      "Alt + F4",
+                      "Close the current app"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Turn on clipboard history once (Windows + V → Turn on). Then you can paste items you copied earlier."
+                }
+              ]
+            },
+            {
+              "title": "Text Editing Shortcuts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shortcut",
+                    "Action"
+                  ],
+                  "rows": [
+                    [
+                      "Ctrl + ← / →",
+                      "Jump word by word"
+                    ],
+                    [
+                      "Ctrl + Shift + ← / →",
+                      "Select word by word"
+                    ],
+                    [
+                      "Home / End",
+                      "Start / end of line"
+                    ],
+                    [
+                      "Shift + Home / End",
+                      "Select to start / end of line"
+                    ],
+                    [
+                      "Ctrl + Backspace",
+                      "Delete the previous whole word"
+                    ],
+                    [
+                      "Ctrl + A, C, X, V, Z, Y",
+                      "Select all, copy, cut, paste, undo, redo"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The Ctrl + Backspace trick",
+                  "text": "Kunle used to press Backspace ten times to delete a long word. Ctrl + Backspace deletes it in one press — he now edits emails twice as fast."
+                }
+              ]
+            },
+            {
+              "title": "Browser & Office Shortcuts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shortcut",
+                    "Browser",
+                    "Word / Docs / Sheets"
+                  ],
+                  "rows": [
+                    [
+                      "Ctrl + T / W",
+                      "New tab / close tab",
+                      "—"
+                    ],
+                    [
+                      "Ctrl + Shift + T",
+                      "Reopen closed tab",
+                      "—"
+                    ],
+                    [
+                      "Ctrl + L",
+                      "Jump to address bar",
+                      "—"
+                    ],
+                    [
+                      "Ctrl + F",
+                      "Find on page",
+                      "Find in document"
+                    ],
+                    [
+                      "Ctrl + B / I / U",
+                      "—",
+                      "Bold / italic / underline"
+                    ],
+                    [
+                      "Ctrl + S",
+                      "—",
+                      "Save"
+                    ],
+                    [
+                      "Ctrl + K",
+                      "—",
+                      "Insert link"
+                    ],
+                    [
+                      "Ctrl + Home / End",
+                      "Top / bottom of page",
+                      "Start / end of document"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "In Google Docs and Sheets, press **Ctrl + /** to see all shortcuts."
+                }
+              ]
+            },
+            {
+              "title": "Build the Shortcut Habit",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Choose three new shortcuts each week.",
+                    "Write them on a sticky note beside your screen.",
+                    "Force yourself to use them instead of the mouse.",
+                    "After a week, add three more."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+                  "author": "Will Durant (summarising Aristotle)"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Mouse-free challenge",
+                  "steps": [
+                    "Without using the mouse: open File Explorer, switch apps, open a browser tab, search a word and take a screenshot.",
+                    "Time yourself.",
+                    "Try again and beat your time."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My shortcut sheet",
+                  "steps": [
+                    "Create a one-page shortcut cheat sheet in Docs or Word with 20 shortcuts you'll use.",
+                    "Turn on clipboard history.",
+                    "Use three new shortcuts daily for a week.",
+                    "Record which ones saved you the most time."
+                  ],
+                  "deliverable": "A 20-shortcut cheat sheet and a one-week shortcut log."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Keyboard Shortcuts Every Windows User Needs",
+            "youtube": "uBANd9aVb3Y",
+            "intro": "A walkthrough of essential Windows keyboard shortcuts that speed up everyday work.",
+            "caption": "Keyboard Shortcuts Every Windows User NEEDS to Know! — Brett In Tech",
+            "watch_for": [
+              "Window management",
+              "Screenshots",
+              "Hidden time-savers"
+            ],
+            "task": [
+              "Add three shortcuts from the video to your cheat sheet."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why shortcuts save time and strain",
+              "Essential Windows shortcuts",
+              "Fast text navigation and editing",
+              "Browser and Office shortcuts",
+              "Building a shortcut habit"
+            ],
+            "tips": [
+              "Windows + V clipboard history",
+              "Ctrl + Backspace deletes words",
+              "Learn three shortcuts per week"
+            ],
+            "next": "Module 3 — Files, Folders & Cloud Organization.",
+            "closing": "Module 2 complete! Your keyboard is now a powerful, fast work tool."
+          },
+          "quiz": [
+            {
+              "q": "Which shortcut opens File Explorer?",
+              "options": [
+                "Windows + E",
+                "Windows + L",
+                "Ctrl + E",
+                "Alt + E"
+              ],
+              "answer": 0,
+              "why": "Windows + E opens Explorer."
+            },
+            {
+              "q": "What does Windows + Shift + S do?",
+              "options": [
+                "Takes a screenshot of a selected area",
+                "Shuts down",
+                "Saves a file",
+                "Opens Settings"
+              ],
+              "answer": 0,
+              "why": "It opens the snipping tool."
+            },
+            {
+              "q": "Which shortcut reopens a closed browser tab?",
+              "options": [
+                "Ctrl + Shift + T",
+                "Ctrl + W",
+                "Ctrl + N",
+                "Alt + F4"
+              ],
+              "answer": 0,
+              "why": "It restores the last closed tab."
+            },
+            {
+              "q": "What does Ctrl + Backspace do?",
+              "options": [
+                "Deletes the previous whole word",
+                "Deletes the whole document",
+                "Goes back a page",
+                "Undo"
+              ],
+              "answer": 0,
+              "why": "It removes a word at once."
+            },
+            {
+              "q": "Which shortcut switches between open apps?",
+              "options": [
+                "Alt + Tab",
+                "Ctrl + Tab only",
+                "Windows + D",
+                "Shift + Tab"
+              ],
+              "answer": 0,
+              "why": "Alt + Tab cycles through apps."
+            },
+            {
+              "q": "What does Windows + V show (once enabled)?",
+              "options": [
+                "Clipboard history",
+                "Volume",
+                "Video player",
+                "Virus scan"
+              ],
+              "answer": 0,
+              "why": "It lists recently copied items."
+            },
+            {
+              "q": "How do you see all shortcuts in Google Docs?",
+              "options": [
+                "Ctrl + /",
+                "Ctrl + P",
+                "F12",
+                "Alt + F4"
+              ],
+              "answer": 0,
+              "why": "Ctrl + / shows the shortcut list."
+            },
+            {
+              "q": "What's a good way to learn shortcuts?",
+              "options": [
+                "Learn three per week and force yourself to use them",
+                "Learn 200 in a day",
+                "Never use them",
+                "Only read about them"
+              ],
+              "answer": 0,
+              "why": "Gradual practice builds habits."
+            },
+            {
+              "type": "theory",
+              "q": "List ten keyboard shortcuts you'll use daily in your work and explain how they'll save you time.",
+              "why": "A strong answer lists ten correct shortcuts across Windows, text editing, browser and Office, and links each to a realistic daily task and time saving, plus a plan for building the habit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "Files, Folders & Cloud Organization",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "File Explorer Mastery",
+          "subtitle": "Find, organise and manage files quickly like an office pro.",
+          "minutes": 30,
+          "objectives": [
+            "Navigate File Explorer and Quick access",
+            "Change views, sort and search files",
+            "Understand file extensions and properties",
+            "Compress (zip) and extract files"
+          ],
+          "pages": [
+            {
+              "title": "Your File Explorer Tour",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "File Explorer (Windows + E) is where every file on your computer lives. Mastering it saves time every single day."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Area",
+                    "Use"
+                  ],
+                  "rows": [
+                    [
+                      "Navigation pane (left)",
+                      "Jump to Home, Desktop, Documents, Downloads, OneDrive, drives"
+                    ],
+                    [
+                      "Address bar (top)",
+                      "Shows where you are; click to type a path"
+                    ],
+                    [
+                      "Search box (top right)",
+                      "Search the current folder"
+                    ],
+                    [
+                      "Command bar",
+                      "New, cut, copy, paste, rename, share, delete, sort, view"
+                    ],
+                    [
+                      "Details pane",
+                      "Shows file information (View → Details pane)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Right-click a folder you use often → **Pin to Quick access** so it's always one click away."
+                }
+              ]
+            },
+            {
+              "title": "Views & Sorting",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "View",
+                    "Best for"
+                  ],
+                  "rows": [
+                    [
+                      "Details",
+                      "Seeing size, type and date modified — best for work"
+                    ],
+                    [
+                      "Large icons",
+                      "Photos and designs"
+                    ],
+                    [
+                      "List",
+                      "Many files at once"
+                    ]
+                  ]
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Click column headers (Name, Date modified, Type, Size) to sort.",
+                    "Sort Downloads by **Date modified** to find what you just downloaded.",
+                    "Sort by **Size** to find large files taking up space.",
+                    "Group by type: View → Sort → Group by → Type."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "File Extensions",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The **extension** is the ending after the dot in a file name. It tells Windows which app opens the file."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Extension",
+                    "File type",
+                    "Opens with"
+                  ],
+                  "rows": [
+                    [
+                      ".docx",
+                      "Word document",
+                      "Word, Google Docs"
+                    ],
+                    [
+                      ".xlsx / .csv",
+                      "Spreadsheet / plain data",
+                      "Excel, Google Sheets"
+                    ],
+                    [
+                      ".pptx",
+                      "Presentation",
+                      "PowerPoint, Google Slides"
+                    ],
+                    [
+                      ".pdf",
+                      "Portable document",
+                      "Browser, PDF reader"
+                    ],
+                    [
+                      ".jpg / .png",
+                      "Image",
+                      "Photos, browser"
+                    ],
+                    [
+                      ".mp4",
+                      "Video",
+                      "Media player"
+                    ],
+                    [
+                      ".zip",
+                      "Compressed folder",
+                      "File Explorer"
+                    ],
+                    [
+                      ".exe",
+                      "Program installer",
+                      "Windows — be careful!"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Show extensions: View → Show → **File name extensions**. This helps you spot fake files like \"invoice.pdf.exe\"."
+                },
+                {
+                  "type": "warning",
+                  "text": "Never open .exe files from emails or unknown websites — they can install malware."
+                }
+              ]
+            },
+            {
+              "title": "Search Like a Pro",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Search",
+                    "Finds"
+                  ],
+                  "rows": [
+                    [
+                      "invoice",
+                      "Files with \"invoice\" in the name or content"
+                    ],
+                    [
+                      "*.pdf",
+                      "All PDFs in this folder and subfolders"
+                    ],
+                    [
+                      "datemodified:this week",
+                      "Files changed this week"
+                    ],
+                    [
+                      "size:>100MB",
+                      "Files larger than 100 MB"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Search inside the most specific folder you can — it's faster and more accurate."
+                }
+              ]
+            },
+            {
+              "title": "Zip & Extract",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**To zip:** select files → right-click → Compress to → ZIP file.",
+                    "Rename the zip clearly: Portfolio_Amina_Yusuf.zip.",
+                    "**To extract:** right-click the .zip → Extract All → choose a location.",
+                    "Always extract before editing files inside a zip."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Sending 12 designs at once",
+                  "text": "Instead of attaching 12 images one by one, Tolu zipped them into one file and sent a single attachment. Her client downloaded everything in one click."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Zipping text-based files (documents, spreadsheets) can make them much smaller; photos and videos usually shrink only a little."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Explorer scavenger hunt",
+                  "steps": [
+                    "Find the largest file in your Downloads folder.",
+                    "Find all PDFs on your computer.",
+                    "Turn on file name extensions."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Explorer power-up",
+                  "steps": [
+                    "Pin your three most-used folders to Quick access.",
+                    "Set your Documents folder to Details view and sort by Date modified.",
+                    "Turn on file name extensions.",
+                    "Zip three files, rename the zip properly and extract it to a new folder."
+                  ],
+                  "deliverable": "Screenshots of Quick access, Details view with extensions shown, and your zip/extract result."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: File Explorer Tricks",
+            "youtube": "0ckaAzCM488",
+            "intro": "Fifteen quick File Explorer tricks for Windows 11 in three minutes.",
+            "caption": "Windows 11 File Explorer: 15 Tricks in 3 MINUTES! — Anson Explores Windows",
+            "watch_for": [
+              "Quick access",
+              "Tabs in Explorer",
+              "Hidden features"
+            ],
+            "task": [
+              "Try five tricks from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The File Explorer layout and Quick access",
+              "Views and sorting",
+              "File extensions and safety",
+              "Advanced search",
+              "Zipping and extracting files"
+            ],
+            "tips": [
+              "Windows + E opens Explorer",
+              "Show file extensions",
+              "Zip many files into one"
+            ],
+            "next": "Lesson 2 — Downloads, USB Drives & Backups."
+          },
+          "quiz": [
+            {
+              "q": "Which shortcut opens File Explorer?",
+              "options": [
+                "Windows + E",
+                "Windows + I",
+                "Ctrl + E",
+                "Alt + E"
+              ],
+              "answer": 0,
+              "why": "Windows + E opens Explorer."
+            },
+            {
+              "q": "Which view shows file size and date modified?",
+              "options": [
+                "Details",
+                "Large icons",
+                "Tiles only",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Details shows file information columns."
+            },
+            {
+              "q": "What is a file extension?",
+              "options": [
+                "The ending after the dot that shows file type",
+                "A longer file name",
+                "A USB cable",
+                "A browser add-on"
+              ],
+              "answer": 0,
+              "why": "Extensions identify file types."
+            },
+            {
+              "q": "Why turn on file name extensions?",
+              "options": [
+                "To spot fake files like invoice.pdf.exe",
+                "To make files bigger",
+                "To delete files",
+                "It does nothing"
+              ],
+              "answer": 0,
+              "why": "It reveals disguised malware."
+            },
+            {
+              "q": "Which search finds all PDFs?",
+              "options": [
+                "*.pdf",
+                "pdf please",
+                "#pdf",
+                "find all"
+              ],
+              "answer": 0,
+              "why": "The wildcard matches all .pdf files."
+            },
+            {
+              "q": "How do you zip files?",
+              "options": [
+                "Right-click → Compress to → ZIP file",
+                "Rename to .zip",
+                "Email them",
+                "Print them"
+              ],
+              "answer": 0,
+              "why": "Compress creates a zip archive."
+            },
+            {
+              "q": "What should you do before editing files inside a zip?",
+              "options": [
+                "Extract them",
+                "Delete the zip",
+                "Rename the zip",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Editing inside a zip often fails to save."
+            },
+            {
+              "q": "Which file type should you never open from unknown emails?",
+              "options": [
+                ".exe",
+                ".docx from your tutor",
+                ".jpg you took",
+                ".pdf you created"
+              ],
+              "answer": 0,
+              "why": ".exe files run programs."
+            },
+            {
+              "type": "theory",
+              "q": "Explain how you'd use File Explorer to quickly find, organise and send a client 10 recent design files.",
+              "why": "A strong answer covers navigating to the right folder (Quick access), using Details view sorted by date or searching with filters, checking extensions, organising into a named folder, zipping with a clear name and attaching or uploading the zip."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Downloads, USB Drives & Backups",
+          "subtitle": "Manage downloads safely and protect your work from loss.",
+          "minutes": 25,
+          "objectives": [
+            "Control where downloads go and keep Downloads tidy",
+            "Use USB flash drives and external drives safely",
+            "Apply the 3-2-1 backup rule",
+            "Set up an automatic backup"
+          ],
+          "pages": [
+            {
+              "title": "Tame Your Downloads Folder",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The Downloads folder becomes a junk drawer for most people. A weekly 5-minute tidy keeps it under control."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "After downloading, move files to the correct folder immediately.",
+                    "Delete installers (.exe) after installing the app.",
+                    "Weekly: sort Downloads by date and clear old files.",
+                    "Set your browser to ask where to save each file (Settings → Downloads)."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Turn on Storage Sense to clean Downloads files you haven't opened in 30 or 60 days (only if you're sure you won't need them)."
+                }
+              ]
+            },
+            {
+              "title": "USB Flash Drives Safely",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Do",
+                    "Don't"
+                  ],
+                  "rows": [
+                    [
+                      "Scan unknown drives with Windows Security",
+                      "Open unknown files from shared drives"
+                    ],
+                    [
+                      "Eject safely (taskbar icon → Eject)",
+                      "Pull out the drive while copying"
+                    ],
+                    [
+                      "Keep a copy elsewhere",
+                      "Use a flash drive as your only backup"
+                    ],
+                    [
+                      "Label your drive",
+                      "Plug in drives you found lying around"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Flash drives used in business centres often carry viruses. Scan them before opening any files: right-click the drive → Scan with Microsoft Defender."
+                }
+              ]
+            },
+            {
+              "title": "The 3-2-1 Backup Rule",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Number",
+                    "Meaning",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "3",
+                      "Keep 3 copies of important files",
+                      "Laptop + external drive + cloud"
+                    ],
+                    [
+                      "2",
+                      "On 2 different types of storage",
+                      "Internal drive and external drive/cloud"
+                    ],
+                    [
+                      "1",
+                      "1 copy off-site",
+                      "Google Drive or OneDrive"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Laptops get stolen, drives fail and coffee spills. A backup is the only reliable protection for your work."
+                },
+                {
+                  "type": "example",
+                  "title": "Chika's stolen laptop",
+                  "text": "Chika's laptop was stolen on a bus. Because her portfolio and course work were synced to Google Drive, she logged in on a friend's computer and continued working the same day."
+                }
+              ]
+            },
+            {
+              "title": "Automatic Backups",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Option",
+                    "How"
+                  ],
+                  "rows": [
+                    [
+                      "OneDrive folder backup",
+                      "OneDrive settings → Manage backup → Desktop, Documents, Pictures"
+                    ],
+                    [
+                      "Google Drive for desktop",
+                      "Install → choose folders to back up"
+                    ],
+                    [
+                      "Windows Backup",
+                      "Settings → Accounts → Windows backup"
+                    ],
+                    [
+                      "External drive copy",
+                      "Monthly: copy your work folders to an external drive"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Set it up once — then backups happen without you remembering. Check monthly that it's still working."
+                }
+              ]
+            },
+            {
+              "title": "Recovering Lost Files",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Check the Recycle Bin and restore.",
+                    "Search File Explorer by name or date.",
+                    "Check cloud trash (Drive/OneDrive keep deleted files for a period).",
+                    "Use version history in Docs, Sheets, Word and OneDrive.",
+                    "Restore from your external backup."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "If a drive fails physically (clicking sounds, not detected), stop using it and seek a professional. Repeated attempts can make recovery harder."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Backup audit",
+                  "steps": [
+                    "List your three most important files or folders.",
+                    "Count how many copies of each exist and where.",
+                    "Does each pass the 3-2-1 rule?"
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Protect my work",
+                  "steps": [
+                    "Tidy your Downloads folder: move, delete or archive every file.",
+                    "Set up automatic cloud backup for your Documents and Desktop.",
+                    "Copy your work folder to a flash or external drive.",
+                    "Practise safely ejecting the drive."
+                  ],
+                  "deliverable": "A tidy Downloads folder screenshot, proof of cloud backup and an external copy."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Data Backup — The 3-2-1 Rule",
+            "youtube": "rFO6NyLIP7M",
+            "intro": "ExplainingComputers explains the 3-2-1 backup rule and how to apply it.",
+            "caption": "Data Backup: The 3-2-1 Rule — ExplainingComputers",
+            "watch_for": [
+              "Why three copies",
+              "Different storage types",
+              "Off-site backups"
+            ],
+            "task": [
+              "Check whether your files follow the rule shown."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Keeping Downloads tidy",
+              "Using USB drives safely",
+              "The 3-2-1 backup rule",
+              "Setting up automatic backups",
+              "Recovering lost files"
+            ],
+            "tips": [
+              "Scan unknown flash drives",
+              "Eject safely",
+              "Set backups once, check monthly"
+            ],
+            "next": "Lesson 3 — Cloud Sync & Safe Sharing."
+          },
+          "quiz": [
+            {
+              "q": "What does the 3 in 3-2-1 mean?",
+              "options": [
+                "Three copies of important files",
+                "Three passwords",
+                "Three laptops",
+                "Three folders"
+              ],
+              "answer": 0,
+              "why": "Multiple copies protect against loss."
+            },
+            {
+              "q": "What does the 1 in 3-2-1 mean?",
+              "options": [
+                "One copy off-site, e.g. cloud",
+                "One file only",
+                "One day",
+                "One drive"
+              ],
+              "answer": 0,
+              "why": "Off-site protects against theft/fire."
+            },
+            {
+              "q": "How should you remove a flash drive?",
+              "options": [
+                "Eject safely first",
+                "Pull it out while copying",
+                "Shake it",
+                "Restart the PC"
+              ],
+              "answer": 0,
+              "why": "Safe ejection prevents corruption."
+            },
+            {
+              "q": "What should you do with a flash drive from a business centre?",
+              "options": [
+                "Scan it with Microsoft Defender first",
+                "Open all files immediately",
+                "Format your laptop",
+                "Run any .exe on it"
+              ],
+              "answer": 0,
+              "why": "Shared drives often carry malware."
+            },
+            {
+              "q": "Is a flash drive alone a good backup?",
+              "options": [
+                "No — keep copies elsewhere too",
+                "Yes, always",
+                "Yes, it never fails",
+                "Only if blue"
+              ],
+              "answer": 0,
+              "why": "Flash drives get lost and fail."
+            },
+            {
+              "q": "Where can you set up OneDrive folder backup?",
+              "options": [
+                "OneDrive settings → Manage backup",
+                "Paint",
+                "Calculator",
+                "Control Panel → Mouse"
+              ],
+              "answer": 0,
+              "why": "OneDrive backs up key folders."
+            },
+            {
+              "q": "Where should you look first for a deleted file?",
+              "options": [
+                "Recycle Bin",
+                "Nowhere",
+                "The printer",
+                "Task Manager"
+              ],
+              "answer": 0,
+              "why": "Deleted files usually go there first."
+            },
+            {
+              "q": "A drive makes clicking sounds. What should you do?",
+              "options": [
+                "Stop using it and seek a professional",
+                "Keep using it",
+                "Hit it",
+                "Format it repeatedly"
+              ],
+              "answer": 0,
+              "why": "Continued use can worsen damage."
+            },
+            {
+              "type": "theory",
+              "q": "Design a backup plan for your laptop's important work that follows the 3-2-1 rule, and explain how you'd recover a file you accidentally deleted.",
+              "why": "A strong answer identifies important folders, describes three copies across two storage types with one off-site (laptop + external drive + cloud sync), sets automatic backups with monthly checks, and lists recovery steps (Recycle Bin, search, cloud trash, version history, external backup)."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Cloud Sync & Safe Sharing",
+          "subtitle": "Keep files in sync across devices and share them safely.",
+          "minutes": 25,
+          "objectives": [
+            "Install and use Google Drive for desktop or OneDrive sync",
+            "Understand online-only vs offline files",
+            "Share files and folders with the right access",
+            "Keep shared work organised and secure"
+          ],
+          "pages": [
+            {
+              "title": "What Is Cloud Sync?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Cloud sync keeps a folder on your computer and a copy in the cloud identical. Change a file on your laptop and it updates on your phone and online."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "Works with",
+                    "Free storage"
+                  ],
+                  "rows": [
+                    [
+                      "Google Drive for desktop",
+                      "Google account, Docs/Sheets",
+                      "15 GB (shared with Gmail/Photos)"
+                    ],
+                    [
+                      "OneDrive",
+                      "Microsoft account, Word/Excel; built into Windows",
+                      "5 GB"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Synced files appear in File Explorer like normal folders, so you can save straight into the cloud from any app."
+                }
+              ]
+            },
+            {
+              "title": "Online-Only vs Offline",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Status",
+                    "Meaning",
+                    "Uses space on laptop?"
+                  ],
+                  "rows": [
+                    [
+                      "Online-only / streamed",
+                      "Stored in the cloud; downloads when opened",
+                      "No (until opened)"
+                    ],
+                    [
+                      "Available offline / always keep",
+                      "Stored on your laptop and in the cloud",
+                      "Yes"
+                    ]
+                  ]
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "OneDrive: right-click → **Always keep on this device** or **Free up space**.",
+                    "Google Drive for desktop: right-click → **Offline access → Available offline**.",
+                    "Mark important work files as offline before a trip or outage."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Low on laptop storage? Keep big archives online-only and current work offline."
+                }
+              ]
+            },
+            {
+              "title": "Sharing With the Right Access",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Share as"
+                  ],
+                  "rows": [
+                    [
+                      "Client reviewing a design",
+                      "Specific person — Commenter/Viewer"
+                    ],
+                    [
+                      "Teammate working on a file",
+                      "Specific person — Editor"
+                    ],
+                    [
+                      "Public price list or flyer",
+                      "Anyone with the link — Viewer"
+                    ],
+                    [
+                      "Personal documents (ID, bank)",
+                      "Don't share — or only specific people, Viewer"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Sharing a whole folder shares everything inside it — including files you add later. Double-check folder contents before sharing."
+                }
+              ]
+            },
+            {
+              "title": "Shared Folder Organisation",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "📁 Client – Mama T's Kitchen (shared with client: Viewer)\n   📁 01_Brief & Assets\n   📁 02_Drafts\n   📁 03_Final Deliverables\n   📄 README – how to use this folder"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "One shared folder per client or project.",
+                    "Numbered subfolders for stages.",
+                    "Clear file names with dates/versions.",
+                    "Remove access when the project ends."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Professional delivery",
+                  "text": "Instead of sending ten WhatsApp attachments, Ibrahim shares one organised Drive folder with his client. The client says it feels like working with an agency."
+                }
+              ]
+            },
+            {
+              "title": "Sync Problems & Fixes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Fix"
+                  ],
+                  "rows": [
+                    [
+                      "Files not syncing",
+                      "Check internet; pause and resume sync; restart the app"
+                    ],
+                    [
+                      "Storage full",
+                      "Free space or delete large files in the cloud; empty cloud trash"
+                    ],
+                    [
+                      "Conflict copies (\"file (1)\")",
+                      "Compare both, keep the right one, delete the other"
+                    ],
+                    [
+                      "Using too much data",
+                      "Pause sync on mobile data; sync on Wi-Fi"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "On mobile data, pause sync from the Drive/OneDrive icon in the taskbar and resume when on Wi-Fi."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Access decisions",
+                  "steps": [
+                    "Your tutor lists five files to share.",
+                    "Decide the right access level and link setting for each.",
+                    "Discuss any disagreements."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Synced & shared",
+                  "steps": [
+                    "Install Google Drive for desktop or sign in to OneDrive on your computer.",
+                    "Save a document into the synced folder and confirm it appears on your phone or online.",
+                    "Mark one folder as available offline.",
+                    "Create an organised project folder and share it with a classmate as Viewer."
+                  ],
+                  "deliverable": "Screenshots showing sync working, an offline folder and a correctly shared project folder."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Google Drive for Desktop",
+            "youtube": "Xa1QEp8d3hI",
+            "intro": "A beginner tutorial on installing and using Google Drive for desktop to sync files.",
+            "caption": "How to use Google Drive for Desktop (Tutorial for Beginners) — Simpletivity",
+            "watch_for": [
+              "Streaming vs mirroring",
+              "Offline files",
+              "Backing up folders"
+            ],
+            "task": [
+              "Set up sync exactly as shown in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "How cloud sync works",
+              "Online-only vs offline files",
+              "Sharing with the right access",
+              "Organising shared folders",
+              "Fixing common sync problems"
+            ],
+            "tips": [
+              "Offline for current work, online-only for archives",
+              "Check folder contents before sharing",
+              "Pause sync on mobile data"
+            ],
+            "next": "Module 4 — Smart Browsing, Settings & Online Safety.",
+            "closing": "Module 3 complete! Your files are now organised, backed up and shared professionally."
+          },
+          "quiz": [
+            {
+              "q": "What does cloud sync do?",
+              "options": [
+                "Keeps a local folder and cloud copy identical",
+                "Deletes files",
+                "Speeds up typing",
+                "Prints documents"
+              ],
+              "answer": 0,
+              "why": "Sync mirrors changes across devices."
+            },
+            {
+              "q": "How much free storage does OneDrive offer?",
+              "options": [
+                "5 GB",
+                "15 GB",
+                "1 TB",
+                "100 MB"
+              ],
+              "answer": 0,
+              "why": "OneDrive's free tier is 5 GB."
+            },
+            {
+              "q": "What is an online-only file?",
+              "options": [
+                "Stored in the cloud and downloaded when opened",
+                "A file that can't be opened",
+                "A file on a flash drive",
+                "A deleted file"
+              ],
+              "answer": 0,
+              "why": "It saves laptop space."
+            },
+            {
+              "q": "What should you check before sharing a folder?",
+              "options": [
+                "Everything inside it",
+                "Only the folder colour",
+                "Nothing",
+                "The weather"
+              ],
+              "answer": 0,
+              "why": "All contents get shared."
+            },
+            {
+              "q": "A client reviewing a design should get…",
+              "options": [
+                "Commenter or Viewer access",
+                "Owner access",
+                "Editor of all your files",
+                "No access"
+              ],
+              "answer": 0,
+              "why": "They need to see and comment, not edit."
+            },
+            {
+              "q": "What's a \"conflict copy\"?",
+              "options": [
+                "Duplicate created when two versions clash",
+                "A virus",
+                "A backup drive",
+                "A shortcut"
+              ],
+              "answer": 0,
+              "why": "Sync conflicts create duplicates to review."
+            },
+            {
+              "q": "How can you reduce sync data use on mobile data?",
+              "options": [
+                "Pause sync until on Wi-Fi",
+                "Sync videos constantly",
+                "Turn off Wi-Fi",
+                "Delete the app"
+              ],
+              "answer": 0,
+              "why": "Pausing prevents heavy data use."
+            },
+            {
+              "q": "When a project ends, you should…",
+              "options": [
+                "Remove or reduce access",
+                "Make it public",
+                "Do nothing forever",
+                "Share with everyone"
+              ],
+              "answer": 0,
+              "why": "Closing access reduces risk."
+            },
+            {
+              "type": "theory",
+              "q": "Describe how you'd set up cloud sync and an organised shared folder for a new client project, including access levels and offline needs.",
+              "why": "A strong answer covers installing/configuring Drive or OneDrive sync, a clear numbered folder structure with naming, choosing correct access per person (Viewer/Commenter/Editor, restricted links), marking current work offline, pausing sync on mobile data, and removing access after the project."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 4,
+      "title": "Smart Browsing, Settings & Online Safety",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Tabs, Bookmarks & Browser Profiles",
+          "subtitle": "Organise your browser so work, learning and personal life don't collide.",
+          "minutes": 25,
+          "objectives": [
+            "Manage tabs with pinning, groups and shortcuts",
+            "Organise bookmarks into folders and the bookmarks bar",
+            "Use separate browser profiles for work and personal use",
+            "Sync your browser safely across devices"
+          ],
+          "pages": [
+            {
+              "title": "Tab Overload",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Thirty open tabs slow your computer, drain your battery and scatter your focus. A few simple tools keep tabs under control."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Feature",
+                    "How (Chrome/Edge)",
+                    "Use"
+                  ],
+                  "rows": [
+                    [
+                      "Pin tab",
+                      "Right-click tab → Pin",
+                      "Always-open tools: Gmail, DGG dashboard"
+                    ],
+                    [
+                      "Tab groups",
+                      "Right-click tab → Add to new group",
+                      "Group by project: \"Client A\", \"DGG study\""
+                    ],
+                    [
+                      "Collapse group",
+                      "Click the group name",
+                      "Hide tabs you're not using now"
+                    ],
+                    [
+                      "Search tabs",
+                      "Ctrl + Shift + A (Chrome)",
+                      "Find a tab among many"
+                    ],
+                    [
+                      "Memory/Efficiency mode",
+                      "Settings → Performance",
+                      "Sleeps unused tabs to save memory"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Bookmarks That Work",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Bookmark a page:** Ctrl + D.",
+                    "**Show the bookmarks bar:** Ctrl + Shift + B.",
+                    "Put your top 5–8 sites on the bar; use short names or icons only.",
+                    "Create folders: Learning, Job Search, Tools, Clients.",
+                    "Bookmark all open tabs in a group: right-click group → Save group (Chrome)."
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "Bookmarks bar\n  DGG | Gmail | Drive | Calendar | 📁 Job Search | 📁 Tools | 📁 Learning\n     📁 Job Search: LinkedIn Jobs, Jobberman, Upwork\n     📁 Tools: Canva, Trello, Monkeytype"
+                }
+              ]
+            },
+            {
+              "title": "Browser Profiles",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **profile** is a separate browser space with its own bookmarks, history, passwords and logged-in accounts."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Profile",
+                    "Contains"
+                  ],
+                  "rows": [
+                    [
+                      "Work/Learning",
+                      "Professional email, DGG, LinkedIn, client tools"
+                    ],
+                    [
+                      "Personal",
+                      "Social media, entertainment, family accounts"
+                    ],
+                    [
+                      "Client (optional)",
+                      "Logins a client gave you — kept separate and removable"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Chrome: click your profile picture (top right) → Add. Edge: profile icon → Add profile. Give each a colour."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Separate profiles also reduce distraction — your work profile has no social media logged in."
+                }
+              ]
+            },
+            {
+              "title": "Sync Safely",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Sign in to sync only on your own devices.",
+                    "On shared/public computers, use Guest or Incognito and never sync.",
+                    "Protect the account you sync with using 2-step verification.",
+                    "Review synced devices occasionally and remove old ones."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "If you sign in and sync on a friend's or café computer, your saved passwords and history may be available to the next user. Sign out and remove the profile afterwards."
+                }
+              ]
+            },
+            {
+              "title": "Everyday Browser Shortcuts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shortcut",
+                    "Action"
+                  ],
+                  "rows": [
+                    [
+                      "Ctrl + T / W",
+                      "New tab / close tab"
+                    ],
+                    [
+                      "Ctrl + Shift + T",
+                      "Reopen closed tab"
+                    ],
+                    [
+                      "Ctrl + Tab",
+                      "Next tab"
+                    ],
+                    [
+                      "Ctrl + 1…8",
+                      "Jump to tab 1–8"
+                    ],
+                    [
+                      "Ctrl + L",
+                      "Address bar"
+                    ],
+                    [
+                      "Ctrl + Shift + N",
+                      "Incognito window"
+                    ],
+                    [
+                      "Ctrl + H / J",
+                      "History / Downloads"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Yusuf's two profiles",
+                  "text": "Yusuf created a blue \"Work\" profile with only Gmail, DGG and his client tools pinned. When he opens it, he's in work mode — no Instagram, no distractions."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Tab tidy-up",
+                  "steps": [
+                    "Count your open tabs.",
+                    "Group them into two or three tab groups and pin your main tool.",
+                    "Close everything you don't need."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Organised browser",
+                  "steps": [
+                    "Create a Work/Learning profile in Chrome or Edge.",
+                    "Set up a bookmarks bar with at least five sites and two folders.",
+                    "Create one tab group for your DGG study.",
+                    "Turn on Memory Saver/Efficiency mode."
+                  ],
+                  "deliverable": "Screenshots of your work profile, bookmarks bar and tab group."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Create and Save Tab Groups in Chrome",
+            "youtube": "S3EU6lqKfns",
+            "intro": "How to create, name, colour and save tab groups in Google Chrome.",
+            "caption": "Create and Save Tab Groups in Chrome — Flipped Classroom Tutorials",
+            "watch_for": [
+              "Creating groups",
+              "Saving groups",
+              "Reopening saved groups"
+            ],
+            "task": [
+              "Create and save a tab group for your learning."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Pinning tabs, tab groups and memory saving",
+              "Organising bookmarks and the bookmarks bar",
+              "Separate browser profiles",
+              "Syncing safely",
+              "Everyday browser shortcuts"
+            ],
+            "tips": [
+              "Ctrl + D bookmarks a page",
+              "Separate work and personal profiles",
+              "Never sync on public computers"
+            ],
+            "next": "Lesson 2 — Browser Privacy & Security Settings."
+          },
+          "quiz": [
+            {
+              "q": "Which shortcut bookmarks the current page?",
+              "options": [
+                "Ctrl + D",
+                "Ctrl + B",
+                "Ctrl + P",
+                "Ctrl + Q"
+              ],
+              "answer": 0,
+              "why": "Ctrl + D adds a bookmark."
+            },
+            {
+              "q": "What does a tab group do?",
+              "options": [
+                "Groups related tabs together under a name",
+                "Deletes tabs",
+                "Speeds up internet",
+                "Prints tabs"
+              ],
+              "answer": 0,
+              "why": "Groups organise tabs by project."
+            },
+            {
+              "q": "What is a browser profile?",
+              "options": [
+                "A separate browser space with its own bookmarks, history and logins",
+                "Your profile photo",
+                "A Facebook page",
+                "A virus"
+              ],
+              "answer": 0,
+              "why": "Profiles separate contexts."
+            },
+            {
+              "q": "Which shortcut shows or hides the bookmarks bar?",
+              "options": [
+                "Ctrl + Shift + B",
+                "Ctrl + B",
+                "Alt + B",
+                "F11"
+              ],
+              "answer": 0,
+              "why": "It toggles the bar."
+            },
+            {
+              "q": "What should you do on a public computer?",
+              "options": [
+                "Use Guest/Incognito and never sync",
+                "Sign in and sync everything",
+                "Save passwords",
+                "Leave accounts logged in"
+              ],
+              "answer": 0,
+              "why": "Prevents exposing your data."
+            },
+            {
+              "q": "What does Memory Saver/Efficiency mode do?",
+              "options": [
+                "Sleeps unused tabs to save memory",
+                "Deletes bookmarks",
+                "Blocks websites",
+                "Increases brightness"
+              ],
+              "answer": 0,
+              "why": "It reduces resource use."
+            },
+            {
+              "q": "Which shortcut opens an Incognito window in Chrome?",
+              "options": [
+                "Ctrl + Shift + N",
+                "Ctrl + N",
+                "Ctrl + I",
+                "Alt + N"
+              ],
+              "answer": 0,
+              "why": "It opens a private window."
+            },
+            {
+              "q": "Why pin a tab?",
+              "options": [
+                "To keep an always-used tool open and compact",
+                "To delete it",
+                "To share it",
+                "To print it"
+              ],
+              "answer": 0,
+              "why": "Pinned tabs stay available."
+            },
+            {
+              "type": "theory",
+              "q": "Describe how you'd organise your browser for work and study: profiles, bookmarks, tab groups and safe syncing.",
+              "why": "A strong answer proposes separate work and personal profiles, a clean bookmarks bar with folders, tab groups by project with pinned core tools, memory saving, and safe sync rules (own devices only, 2-step verification, guest mode on public PCs)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Browser Privacy & Security Settings",
+          "subtitle": "Control cookies, permissions, passwords and extensions.",
+          "minutes": 25,
+          "objectives": [
+            "Run a browser safety check",
+            "Manage cookies, site data and site permissions",
+            "Use the browser password manager securely",
+            "Install and review extensions safely"
+          ],
+          "pages": [
+            {
+              "title": "Your Browser Is a Front Door",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your browser holds your logins, history and payment details. A few minutes in its settings can greatly improve your safety."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Chrome: Settings → **Privacy and security → Safety Check** → Check now.",
+                    "Edge: Settings → **Privacy, search, and services**.",
+                    "Fix anything it flags: updates, compromised passwords, harmful extensions."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep your browser updated — updates fix security holes. Chrome: Settings → About Chrome."
+                }
+              ]
+            },
+            {
+              "title": "Cookies & Site Data",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Term",
+                    "Meaning"
+                  ],
+                  "rows": [
+                    [
+                      "Cookies",
+                      "Small files websites store to remember you (logins, carts, preferences)"
+                    ],
+                    [
+                      "Third-party cookies",
+                      "Cookies from other companies, often used for ad tracking"
+                    ],
+                    [
+                      "Cache",
+                      "Saved copies of pages to load faster"
+                    ],
+                    [
+                      "Clear browsing data",
+                      "Ctrl + Shift + Delete — removes history, cookies, cache"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Block third-party cookies for more privacy. If a site breaks, allow cookies for that site only."
+                },
+                {
+                  "type": "warning",
+                  "text": "Clearing all cookies signs you out of websites. Make sure you know your passwords first."
+                }
+              ]
+            },
+            {
+              "title": "Site Permissions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Permission",
+                    "Allow only for…"
+                  ],
+                  "rows": [
+                    [
+                      "Camera & microphone",
+                      "Meet, Zoom, Teams — sites you trust for calls"
+                    ],
+                    [
+                      "Location",
+                      "Maps and delivery sites when needed"
+                    ],
+                    [
+                      "Notifications",
+                      "Very few sites — most are spam"
+                    ],
+                    [
+                      "Pop-ups",
+                      "Block by default"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Click the icon left of the address bar to see and change a site's permissions."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many \"Click Allow to prove you're not a robot\" pages are tricks to get notification permission and then spam you with fake alerts."
+                }
+              ]
+            },
+            {
+              "title": "Password Manager",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Let the browser **suggest strong passwords** when signing up.",
+                    "Use Google Password Manager or Microsoft Edge passwords — protected by your account.",
+                    "Check for **compromised passwords** in the Password Checkup.",
+                    "Protect your Google/Microsoft account with 2-step verification.",
+                    "Never save passwords in a browser on a shared computer."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Ade's password checkup",
+                  "text": "Ade ran Google's Password Checkup and found 11 reused passwords, two of them leaked in data breaches. He changed them using generated passwords in one afternoon."
+                }
+              ]
+            },
+            {
+              "title": "Extensions Safely",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Install only from the official Chrome Web Store or Edge Add-ons.",
+                    "Check reviews, number of users and the developer.",
+                    "Read the permissions — be wary of \"read and change all your data on all websites\".",
+                    "Keep only extensions you actually use.",
+                    "Review extensions monthly: chrome://extensions."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Fake \"free download\", \"video downloader\" or \"coupon\" extensions are common ways malware enters browsers."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Permission check",
+                  "steps": [
+                    "Open Settings → Site settings → Notifications.",
+                    "Count how many sites are allowed to send notifications.",
+                    "Remove any you don't recognise."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Browser lockdown",
+                  "steps": [
+                    "Run Safety Check and fix any issues.",
+                    "Block third-party cookies and review site permissions.",
+                    "Run Password Checkup and change at least one weak or reused password.",
+                    "Review your extensions and remove any you don't use."
+                  ],
+                  "deliverable": "A Safety Check screenshot (all clear) and a short list of changes you made."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Make Google Chrome More Secure",
+            "youtube": "YfZG_2dFVY0",
+            "intro": "A quick walkthrough of Chrome settings that improve security in two minutes.",
+            "caption": "How To Make Google Chrome More Secure in Just 2 Mins! — PrimeGuide",
+            "watch_for": [
+              "Enhanced protection",
+              "Safe Browsing",
+              "Security settings"
+            ],
+            "task": [
+              "Apply each setting shown in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Running a browser safety check",
+              "Cookies, cache and clearing data",
+              "Site permissions",
+              "Using a password manager safely",
+              "Installing and reviewing extensions"
+            ],
+            "tips": [
+              "Run Safety Check monthly",
+              "Allow notifications rarely",
+              "Install extensions only from official stores"
+            ],
+            "next": "Lesson 3 — Staying Safe From Online Scams."
+          },
+          "quiz": [
+            {
+              "q": "Where is Chrome's Safety Check?",
+              "options": [
+                "Settings → Privacy and security",
+                "Bookmarks bar",
+                "History",
+                "Downloads"
+              ],
+              "answer": 0,
+              "why": "It's under privacy settings."
+            },
+            {
+              "q": "What are cookies?",
+              "options": [
+                "Small files websites store to remember you",
+                "Viruses",
+                "Images",
+                "Fonts"
+              ],
+              "answer": 0,
+              "why": "Cookies store preferences and logins."
+            },
+            {
+              "q": "Which shortcut opens Clear browsing data?",
+              "options": [
+                "Ctrl + Shift + Delete",
+                "Ctrl + D",
+                "Alt + F4",
+                "Ctrl + H"
+              ],
+              "answer": 0,
+              "why": "It opens the clear data dialog."
+            },
+            {
+              "q": "Which permission should most sites NOT get?",
+              "options": [
+                "Notifications",
+                "Viewing text",
+                "Loading images",
+                "Displaying pages"
+              ],
+              "answer": 0,
+              "why": "Notifications are often abused for spam."
+            },
+            {
+              "q": "What does a password manager help you do?",
+              "options": [
+                "Create and store strong unique passwords",
+                "Share passwords publicly",
+                "Remove 2-step verification",
+                "Hack accounts"
+              ],
+              "answer": 0,
+              "why": "It enables unique strong passwords."
+            },
+            {
+              "q": "Where should you install extensions from?",
+              "options": [
+                "Official Chrome Web Store or Edge Add-ons",
+                "Random download sites",
+                "WhatsApp links",
+                "Pop-up ads"
+              ],
+              "answer": 0,
+              "why": "Official stores reduce risk."
+            },
+            {
+              "q": "Which extension permission is a warning sign?",
+              "options": [
+                "Read and change all your data on all websites",
+                "Change theme colour",
+                "Show an icon",
+                "None"
+              ],
+              "answer": 0,
+              "why": "It grants broad access."
+            },
+            {
+              "q": "What happens when you clear all cookies?",
+              "options": [
+                "You get signed out of websites",
+                "Your laptop formats",
+                "Internet stops",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Login cookies are removed."
+            },
+            {
+              "type": "theory",
+              "q": "List the steps you'd take to secure your browser today, explaining why each one protects you.",
+              "why": "A strong answer covers updating the browser, running Safety Check, enabling Safe Browsing, blocking third-party cookies, reviewing site permissions (especially notifications/camera), using the password manager with checkup and 2-step verification, and auditing extensions."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Staying Safe From Online Scams",
+          "subtitle": "Recognise phishing, fake sites and social engineering — and protect your accounts.",
+          "minutes": 25,
+          "objectives": [
+            "Recognise phishing emails, SMS and WhatsApp messages",
+            "Check whether a website is genuine",
+            "Turn on 2-step verification on key accounts",
+            "Respond correctly if you're hacked or scammed"
+          ],
+          "pages": [
+            {
+              "title": "How Scammers Trick People",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Most online scams don't hack computers — they hack people, using urgency, fear, greed or trust."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Trick",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Urgency",
+                      "\"Your account will be blocked in 24 hours — verify now!\""
+                    ],
+                    [
+                      "Fear",
+                      "\"Unusual login detected — click here to secure your account.\""
+                    ],
+                    [
+                      "Greed",
+                      "\"You've won ₦500,000 — pay a small processing fee.\""
+                    ],
+                    [
+                      "Fake authority",
+                      "Messages pretending to be your bank, CBN, EFCC or a delivery company"
+                    ],
+                    [
+                      "Fake friend",
+                      "\"Hi, it's me, I changed my number — please send ₦20k urgently.\""
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Spot Phishing Messages",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Sender address doesn't match the real company (e.g. gtbank-support@gmail.com).",
+                    "Generic greeting: \"Dear Customer\".",
+                    "Spelling and grammar errors.",
+                    "Links that don't match the real website (hover to check).",
+                    "Requests for PIN, OTP, BVN, password or card details.",
+                    "Unexpected attachments, especially .exe, .zip or .html."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Your bank will never ask for your PIN, OTP or full card details by phone, SMS, email or WhatsApp."
+                }
+              ]
+            },
+            {
+              "title": "Check Before You Click",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Check",
+                    "How"
+                  ],
+                  "rows": [
+                    [
+                      "Real web address",
+                      "Look carefully: paypa1.com or gt-bank-ng.com are fakes"
+                    ],
+                    [
+                      "Padlock/HTTPS",
+                      "Needed but NOT proof a site is genuine"
+                    ],
+                    [
+                      "Go direct",
+                      "Type the official address yourself instead of clicking links"
+                    ],
+                    [
+                      "Search reviews",
+                      "Search \"[site name] scam\""
+                    ],
+                    [
+                      "Verify by phone",
+                      "Call the company on the number from its official website"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "On a computer, hover over a link to see the real address at the bottom of the browser. On a phone, long-press the link."
+                }
+              ]
+            },
+            {
+              "title": "Lock Down Your Accounts",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Use a unique strong password (or passphrase) for every important account.",
+                    "Turn on **2-step verification** for Gmail, WhatsApp, Facebook/Instagram and banking apps.",
+                    "WhatsApp: Settings → Account → **Two-step verification** → set a PIN.",
+                    "Save backup codes somewhere safe.",
+                    "Never share verification codes — even with \"friends\"."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many WhatsApp hijacks start with a message like \"I sent you a code by mistake, please send it back\". That code is your account."
+                }
+              ]
+            },
+            {
+              "title": "If It Happens to You",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Act fast"
+                  ],
+                  "rows": [
+                    [
+                      "Clicked a link and entered a password",
+                      "Change that password immediately; turn on 2-step verification"
+                    ],
+                    [
+                      "Shared bank details or OTP",
+                      "Call your bank's fraud line immediately; block cards"
+                    ],
+                    [
+                      "WhatsApp hijacked",
+                      "Re-register WhatsApp with your number; tell contacts not to send money"
+                    ],
+                    [
+                      "Downloaded a suspicious file",
+                      "Disconnect internet; run a full Windows Security scan"
+                    ],
+                    [
+                      "Lost money",
+                      "Report to your bank and the police; keep screenshots"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Mrs Okafor's quick call",
+                  "text": "Mrs Okafor shared an OTP with a fake \"bank officer\", then realised her mistake. She called her bank within five minutes and the transfer was blocked. Speed saved her money."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Phish or legit?",
+                  "steps": [
+                    "Your tutor shows five messages (email, SMS, WhatsApp).",
+                    "Identify the red flags in each.",
+                    "Decide: phishing or genuine — and explain."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Account security audit",
+                  "steps": [
+                    "Turn on 2-step verification for your email and WhatsApp.",
+                    "Change one reused password to a strong unique one.",
+                    "Save your bank's official fraud number in your phone.",
+                    "Write your personal \"If I'm scammed\" action list."
+                  ],
+                  "deliverable": "Proof of 2-step verification on two accounts and your written action list."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Spot Phishing Emails",
+            "youtube": "o0btqyGWIQw",
+            "intro": "A short guide to the common signs of phishing emails.",
+            "caption": "Spot Phishing Emails | Here is how — GRC Solutions",
+            "watch_for": [
+              "Sender tricks",
+              "Suspicious links",
+              "Urgent language"
+            ],
+            "task": [
+              "Check your inbox for any messages with these signs."
+            ]
+          },
+          "back": {
+            "covered": [
+              "How scammers use urgency, fear, greed and trust",
+              "Spotting phishing messages",
+              "Checking websites before clicking",
+              "Two-step verification and strong passwords",
+              "What to do if you're scammed or hacked"
+            ],
+            "tips": [
+              "Banks never ask for PIN or OTP",
+              "Type official addresses yourself",
+              "Never share verification codes"
+            ],
+            "next": "Module 5 — Everyday Documents & Spreadsheets.",
+            "closing": "Module 4 complete! You now browse smartly and protect yourself from online threats."
+          },
+          "quiz": [
+            {
+              "q": "Which is a phishing sign?",
+              "options": [
+                "Request for your PIN or OTP",
+                "A message from your tutor about class time",
+                "A newsletter you subscribed to",
+                "A calendar invite you expected"
+              ],
+              "answer": 0,
+              "why": "Legitimate organisations never ask for these."
+            },
+            {
+              "q": "Does a padlock (HTTPS) prove a site is genuine?",
+              "options": [
+                "No — it only means the connection is encrypted",
+                "Yes, always",
+                "Only on Fridays",
+                "Only for banks"
+              ],
+              "answer": 0,
+              "why": "Scam sites can have HTTPS too."
+            },
+            {
+              "q": "How can you check a link's real address on a computer?",
+              "options": [
+                "Hover over it",
+                "Click it quickly",
+                "Forward it",
+                "Print it"
+              ],
+              "answer": 0,
+              "why": "Hovering reveals the destination."
+            },
+            {
+              "q": "Someone says they sent you a WhatsApp code by mistake. You should…",
+              "options": [
+                "Never send it — it's an account hijack attempt",
+                "Send it back",
+                "Post it on your status",
+                "Ignore 2-step verification"
+              ],
+              "answer": 0,
+              "why": "That code gives access to your account."
+            },
+            {
+              "q": "Where do you turn on WhatsApp two-step verification?",
+              "options": [
+                "Settings → Account → Two-step verification",
+                "Chats → Wallpaper",
+                "Status",
+                "Camera"
+              ],
+              "answer": 0,
+              "why": "It adds a PIN to your account."
+            },
+            {
+              "q": "You shared your OTP with a fake bank officer. What first?",
+              "options": [
+                "Call your bank's fraud line immediately",
+                "Wait a week",
+                "Send more details",
+                "Delete WhatsApp"
+              ],
+              "answer": 0,
+              "why": "Speed can block the transfer."
+            },
+            {
+              "q": "Which web address is likely fake?",
+              "options": [
+                "gt-bank-ng-verify.com",
+                "the bank's official address typed yourself",
+                "google.com",
+                "linkedin.com"
+              ],
+              "answer": 0,
+              "why": "Lookalike domains are common scams."
+            },
+            {
+              "q": "What emotion do scammers often use?",
+              "options": [
+                "Urgency",
+                "Calm patience",
+                "Boredom",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Urgency stops people thinking."
+            },
+            {
+              "type": "theory",
+              "q": "You receive an SMS: \"Your bank account has been restricted. Click http://bank-verify-ng.com to update your BVN within 2 hours.\" Explain the red flags and exactly what you'd do.",
+              "why": "A strong answer identifies urgency, a fake/lookalike link, a request for BVN, and generic messaging; then describes not clicking, contacting the bank via its official number/app, reporting the message, deleting it, and warning others — plus enabling 2-step verification as prevention."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 5,
+      "title": "Everyday Documents & Spreadsheets",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Tidy Documents, Fast",
+          "subtitle": "Produce clean letters, memos and reports in minutes.",
+          "minutes": 30,
+          "objectives": [
+            "Use templates and styles to format documents quickly",
+            "Insert and format tables, headers and footers",
+            "Write a professional memo and business letter",
+            "Proofread and check documents before sharing"
+          ],
+          "pages": [
+            {
+              "title": "The Fast Formatting Formula",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Professional documents follow a simple formula: clear structure, consistent styles and plenty of white space."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Element",
+                    "Quick method"
+                  ],
+                  "rows": [
+                    [
+                      "Title and headings",
+                      "Use Title, Heading 1, Heading 2 styles"
+                    ],
+                    [
+                      "Body text",
+                      "Normal style, 11–12 pt, line spacing 1.15"
+                    ],
+                    [
+                      "Lists",
+                      "Bullets for items; numbers for steps"
+                    ],
+                    [
+                      "Data",
+                      "Tables with a bold header row"
+                    ],
+                    [
+                      "Page",
+                      "A4, normal margins, page numbers"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Change a style once (right-click the style → Modify/Update) and every heading using it updates automatically."
+                }
+              ]
+            },
+            {
+              "title": "Tables, Headers & Footers",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Insert table:** Insert → Table → choose rows and columns.",
+                    "**Table design:** Word → Table Design → pick a simple style; Docs → Format → Table → Table properties.",
+                    "**Repeat header row** on long tables (Word: Layout → Repeat Header Rows).",
+                    "**Header:** company name or logo. **Footer:** page numbers, contact details.",
+                    "Double-click the top or bottom of the page to edit header/footer quickly."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Word's Tab key in the last table cell adds a new row automatically."
+                }
+              ]
+            },
+            {
+              "title": "Writing a Memo",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "MEMO\nTo: All Staff\nFrom: Operations Manager\nDate: 8 December 2026\nSubject: New Office Hours from January\n\nFrom 5 January 2027, office hours will be 8:30 a.m. to 4:30 p.m., Monday to Friday.\n\n• Customer calls will be answered from 8:30 a.m.\n• Please update your email signatures.\n• Questions? Contact Operations by 20 December.\n\nThank you."
+                },
+                {
+                  "type": "tip",
+                  "text": "Memos are internal and short: one topic, key facts and clear actions."
+                }
+              ]
+            },
+            {
+              "title": "A Business Letter",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Content"
+                  ],
+                  "rows": [
+                    [
+                      "Letterhead",
+                      "Business name, address, phone, email (in header)"
+                    ],
+                    [
+                      "Date",
+                      "8 December 2026"
+                    ],
+                    [
+                      "Recipient",
+                      "Name, title, company, address"
+                    ],
+                    [
+                      "Salutation",
+                      "Dear Mr Bello,"
+                    ],
+                    [
+                      "Subject line",
+                      "RE: QUOTATION FOR OFFICE SUPPLIES"
+                    ],
+                    [
+                      "Body",
+                      "Purpose → details → action requested"
+                    ],
+                    [
+                      "Closing",
+                      "Yours sincerely, signature, name, title"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Save your letterhead layout as a template: File → Save As → Word Template (.dotx), or in Docs make a copy each time."
+                }
+              ]
+            },
+            {
+              "title": "Proofread Like a Pro",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Run spelling and grammar check.",
+                    "Check names, dates, amounts and phone numbers carefully.",
+                    "Read it aloud — or use Read Aloud (Word: Review → Read Aloud).",
+                    "Check formatting consistency: fonts, spacing, headings.",
+                    "Print preview (Ctrl + P) to see the final layout.",
+                    "Ask someone else to read important documents."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The ₦1,800 vs ₦18,000 mistake",
+                  "text": "A quotation sent with ₦1,800 instead of ₦18,000 cost one small business an awkward correction and a lost customer. A two-minute proofread would have caught it."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Format race",
+                  "steps": [
+                    "Your tutor gives unformatted text.",
+                    "Apply Title, Heading 1, a bulleted list and a table in under 10 minutes.",
+                    "Compare results with classmates."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Office document pack",
+                  "steps": [
+                    "Create a letterhead template with header and footer.",
+                    "Write a one-page memo for a real or imagined business.",
+                    "Write a business letter using your letterhead, including a table of items and prices.",
+                    "Proofread both using the checklist."
+                  ],
+                  "deliverable": "A letterhead template, a memo and a business letter — all proofread."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: 10 Microsoft Word Skills in 10 Minutes",
+            "youtube": "ZNQj2owRymo",
+            "intro": "Erin Wright demonstrates ten essential Microsoft Word skills for everyday documents.",
+            "caption": "How to Use Microsoft Word (10 Skills in 10 Minutes!) — Erin Wright Writing",
+            "watch_for": [
+              "Styles",
+              "Tables",
+              "Time-saving features"
+            ],
+            "task": [
+              "Use three skills from the video in your document pack."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The fast formatting formula",
+              "Tables, headers and footers",
+              "Writing a memo",
+              "Writing a business letter",
+              "Proofreading before sharing"
+            ],
+            "tips": [
+              "Use styles for speed",
+              "Save letterheads as templates",
+              "Always check numbers twice"
+            ],
+            "next": "Lesson 2 — Simple Spreadsheets: Tables & Calculations."
+          },
+          "quiz": [
+            {
+              "q": "What's the fastest way to make headings consistent?",
+              "options": [
+                "Use Heading styles",
+                "Format each heading manually",
+                "Use all caps",
+                "Change fonts randomly"
+              ],
+              "answer": 0,
+              "why": "Styles keep formatting consistent."
+            },
+            {
+              "q": "What is a memo?",
+              "options": [
+                "A short internal business message",
+                "A long novel",
+                "A spreadsheet",
+                "A photo"
+              ],
+              "answer": 0,
+              "why": "Memos communicate within organisations."
+            },
+            {
+              "q": "Where should a letterhead usually go?",
+              "options": [
+                "In the header",
+                "In the middle of the body",
+                "In the footer only",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Headers repeat on every page."
+            },
+            {
+              "q": "How do you repeat a table's header row on each page in Word?",
+              "options": [
+                "Layout → Repeat Header Rows",
+                "Copy and paste",
+                "Press F5",
+                "Not possible"
+              ],
+              "answer": 0,
+              "why": "This keeps headers visible on long tables."
+            },
+            {
+              "q": "Which closing suits \"Dear Mr Bello\"?",
+              "options": [
+                "Yours sincerely",
+                "Yours faithfully",
+                "Bye",
+                "Cheers"
+              ],
+              "answer": 0,
+              "why": "Named recipients take \"Yours sincerely\"."
+            },
+            {
+              "q": "Which shortcut opens print preview?",
+              "options": [
+                "Ctrl + P",
+                "Ctrl + V",
+                "Ctrl + Z",
+                "Ctrl + A"
+              ],
+              "answer": 0,
+              "why": "Print shows a preview."
+            },
+            {
+              "q": "What should you check carefully when proofreading?",
+              "options": [
+                "Names, dates, amounts and numbers",
+                "Only the font colour",
+                "Nothing",
+                "The weather"
+              ],
+              "answer": 0,
+              "why": "Number errors cause real problems."
+            },
+            {
+              "q": "How can you save a letterhead for reuse in Word?",
+              "options": [
+                "Save As → Word Template (.dotx)",
+                "Print it",
+                "Email it",
+                "Delete it"
+              ],
+              "answer": 0,
+              "why": "Templates are reusable starting points."
+            },
+            {
+              "type": "theory",
+              "q": "Describe how you'd create a professional business letter quickly, from template to final check.",
+              "why": "A strong answer covers a letterhead template (header/footer), correct letter structure (date, recipient, salutation, subject, body, closing), styles and a table for details, A4 page setup, proofreading with spell check, number checks, read-aloud and print preview, and exporting/sharing appropriately."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Simple Spreadsheets: Tables & Calculations",
+          "subtitle": "Build a personal or business budget with real formulas.",
+          "minutes": 30,
+          "objectives": [
+            "Set up a clean spreadsheet table",
+            "Use SUM, AVERAGE, percentages and simple formulas",
+            "Format numbers as Naira and percentages",
+            "Build a working monthly budget"
+          ],
+          "pages": [
+            {
+              "title": "Set Up a Clean Table",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A good spreadsheet starts with a clean structure: one header row, one record per row, one type of data per column."
+                },
+                {
+                  "type": "table",
+                  "title": "Example: monthly expenses",
+                  "headers": [
+                    "Date",
+                    "Category",
+                    "Description",
+                    "Amount (₦)"
+                  ],
+                  "rows": [
+                    [
+                      "01/12/2026",
+                      "Transport",
+                      "BRT weekly card",
+                      "6,000"
+                    ],
+                    [
+                      "02/12/2026",
+                      "Data",
+                      "Monthly bundle",
+                      "5,000"
+                    ],
+                    [
+                      "03/12/2026",
+                      "Food",
+                      "Groceries",
+                      "18,500"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Freeze the header row (View → Freeze) and convert to a table (Excel: Ctrl + T; Sheets: Format → Convert to table)."
+                }
+              ]
+            },
+            {
+              "title": "Everyday Formulas",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Need",
+                    "Formula"
+                  ],
+                  "rows": [
+                    [
+                      "Total expenses",
+                      "=SUM(D2:D31)"
+                    ],
+                    [
+                      "Average expense",
+                      "=AVERAGE(D2:D31)"
+                    ],
+                    [
+                      "Biggest expense",
+                      "=MAX(D2:D31)"
+                    ],
+                    [
+                      "Money left",
+                      "=Income − Total, e.g. =G1-G2"
+                    ],
+                    [
+                      "Percentage of income spent",
+                      "=G2/G1 (format as %)"
+                    ],
+                    [
+                      "Total for one category",
+                      "=SUMIF(B2:B31,\"Food\",D2:D31)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "SUMIF adds only the rows that match a condition — perfect for totalling each category."
+                }
+              ]
+            },
+            {
+              "title": "Format Numbers Properly",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Format",
+                    "Excel",
+                    "Google Sheets"
+                  ],
+                  "rows": [
+                    [
+                      "Naira currency",
+                      "Home → Number format → More → Currency → ₦",
+                      "Format → Number → Custom currency → NGN"
+                    ],
+                    [
+                      "Thousands separator",
+                      "Comma style button",
+                      "Format → Number → Number"
+                    ],
+                    [
+                      "Percentage",
+                      "% button",
+                      "Format → Number → Percent"
+                    ],
+                    [
+                      "Dates",
+                      "Number format → Short Date",
+                      "Format → Number → Date"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Type amounts as plain numbers (18500), not \"₦18,500\" or \"18.5k\". Apply the currency format afterwards so formulas still work."
+                }
+              ]
+            },
+            {
+              "title": "Build a Budget Summary",
+              "blocks": [
+                {
+                  "type": "table",
+                  "title": "Budget summary area",
+                  "headers": [
+                    "Item",
+                    "Formula",
+                    "Example result"
+                  ],
+                  "rows": [
+                    [
+                      "Monthly income",
+                      "(type amount)",
+                      "₦150,000"
+                    ],
+                    [
+                      "Total spent",
+                      "=SUM(D2:D31)",
+                      "₦112,400"
+                    ],
+                    [
+                      "Balance",
+                      "=G1-G2",
+                      "₦37,600"
+                    ],
+                    [
+                      "% spent",
+                      "=G2/G1",
+                      "75%"
+                    ],
+                    [
+                      "Food total",
+                      "=SUMIF(B:B,\"Food\",D:D)",
+                      "₦42,000"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Add conditional formatting: turn the Balance cell red if it falls below zero."
+                },
+                {
+                  "type": "example",
+                  "title": "Daniel's savings goal",
+                  "text": "Daniel's budget showed he spent ₦21,000 a month on eating out. He cut it by half and used the difference to save for a better laptop in five months."
+                }
+              ]
+            },
+            {
+              "title": "Check Your Work",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Click formula cells and read the formula bar to confirm ranges.",
+                    "Select a range and compare the status bar Sum with your SUM result.",
+                    "Look for error messages: #VALUE!, #DIV/0!, #NAME?.",
+                    "Check that new rows are included in your ranges (tables do this automatically).",
+                    "Make sure numbers are right-aligned (left-aligned may mean they're text)."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Beware of little expenses; a small leak will sink a great ship.",
+                  "author": "Benjamin Franklin"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Formula drill",
+                  "steps": [
+                    "Enter ten expenses with categories.",
+                    "Calculate total, average, biggest and one SUMIF category total.",
+                    "Check your total using the status bar."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My monthly budget",
+                  "steps": [
+                    "Create a budget sheet with Date, Category, Description and Amount.",
+                    "Enter at least 20 real or realistic expenses.",
+                    "Build a summary with income, total, balance, % spent and three category totals.",
+                    "Format amounts as Naira, add a red rule for negative balance and create a chart of spending by category."
+                  ],
+                  "deliverable": "A working budget spreadsheet with summary formulas, formatting and a chart."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Budget & Expense Tracker in Google Sheets",
+            "youtube": "ndFexNfakf8",
+            "intro": "A full tutorial on building an easy budget and expense tracker in Google Sheets.",
+            "caption": "EASY Budget & Expense Tracker with Google Sheets! — Jeremy's Tutorials",
+            "watch_for": [
+              "Setting up categories",
+              "Summary formulas",
+              "Visualising spending"
+            ],
+            "task": [
+              "Add one feature from the video to your budget."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Setting up a clean spreadsheet table",
+              "SUM, AVERAGE, MAX, percentages and SUMIF",
+              "Formatting Naira, percentages and dates",
+              "Building a budget summary",
+              "Checking spreadsheet accuracy"
+            ],
+            "tips": [
+              "Type numbers plain, format later",
+              "SUMIF totals by category",
+              "Compare with the status bar"
+            ],
+            "next": "Lesson 3 — Export & Share Clean Files."
+          },
+          "quiz": [
+            {
+              "q": "Which formula totals D2 to D31?",
+              "options": [
+                "=SUM(D2:D31)",
+                "=ADD(D2-D31)",
+                "SUM D2 D31",
+                "=TOTAL(D)"
+              ],
+              "answer": 0,
+              "why": "SUM adds a range."
+            },
+            {
+              "q": "What does SUMIF do?",
+              "options": [
+                "Adds only rows matching a condition",
+                "Counts words",
+                "Sorts data",
+                "Deletes rows"
+              ],
+              "answer": 0,
+              "why": "It totals by criteria."
+            },
+            {
+              "q": "How should you enter ₦18,500?",
+              "options": [
+                "18500, then format as currency",
+                "₦18.5k",
+                "eighteen thousand five hundred",
+                "18,500 naira"
+              ],
+              "answer": 0,
+              "why": "Plain numbers allow calculation."
+            },
+            {
+              "q": "Which formula shows the percentage of income spent if income is G1 and total is G2?",
+              "options": [
+                "=G2/G1 formatted as %",
+                "=G1+G2",
+                "=G1*G2",
+                "=G2-G1"
+              ],
+              "answer": 0,
+              "why": "Spent divided by income."
+            },
+            {
+              "q": "What might left-aligned numbers indicate?",
+              "options": [
+                "They're stored as text",
+                "They're correct",
+                "They're negative",
+                "They're dates"
+              ],
+              "answer": 0,
+              "why": "Text doesn't calculate."
+            },
+            {
+              "q": "What does #DIV/0! mean?",
+              "options": [
+                "Dividing by zero or an empty cell",
+                "File error",
+                "Spelling mistake",
+                "Too many rows"
+              ],
+              "answer": 0,
+              "why": "Division by zero is undefined."
+            },
+            {
+              "q": "How can you quickly check a total?",
+              "options": [
+                "Select the range and look at the status bar sum",
+                "Guess",
+                "Print it",
+                "Restart Excel"
+              ],
+              "answer": 0,
+              "why": "The status bar shows instant sums."
+            },
+            {
+              "q": "Why convert data to a table?",
+              "options": [
+                "Formulas and formatting extend to new rows automatically",
+                "It deletes data",
+                "It hides formulas",
+                "It's slower"
+              ],
+              "answer": 0,
+              "why": "Tables grow with your data."
+            },
+            {
+              "type": "theory",
+              "q": "Explain how you'd build a monthly budget spreadsheet, listing the columns, five formulas you'd use and how you'd check it's accurate.",
+              "why": "A strong answer specifies clean columns, plain-number entry with currency formatting, formulas such as SUM, AVERAGE/MAX, balance subtraction, percentage spent and SUMIF by category, plus conditional formatting/chart, and accuracy checks (formula bar, status bar, error codes, ranges, alignment)."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Export & Share Clean Files",
+          "subtitle": "Send files that open correctly, look professional and arrive safely.",
+          "minutes": 25,
+          "objectives": [
+            "Export documents and spreadsheets as PDF",
+            "Reduce file sizes for email and WhatsApp",
+            "Choose between attachments and links",
+            "Print documents correctly"
+          ],
+          "pages": [
+            {
+              "title": "Choose the Right Format",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The format you send depends on what the receiver needs to do with the file."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Receiver needs to…",
+                    "Send as"
+                  ],
+                  "rows": [
+                    [
+                      "Read or print only",
+                      "PDF"
+                    ],
+                    [
+                      "Edit the document",
+                      ".docx or a Google Docs link (Editor)"
+                    ],
+                    [
+                      "Analyse the data",
+                      ".xlsx or .csv"
+                    ],
+                    [
+                      "Comment on it",
+                      "Google Docs/Sheets link (Commenter)"
+                    ],
+                    [
+                      "See images",
+                      ".jpg or .png (or a PDF of designs)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "When unsure, send a PDF — it looks the same on every device."
+                }
+              ]
+            },
+            {
+              "title": "Export to PDF",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "App",
+                    "How"
+                  ],
+                  "rows": [
+                    [
+                      "Word",
+                      "File → Save As → PDF (or File → Export → Create PDF)"
+                    ],
+                    [
+                      "Excel",
+                      "File → Save As → PDF; set print area first"
+                    ],
+                    [
+                      "Google Docs/Sheets",
+                      "File → Download → PDF"
+                    ],
+                    [
+                      "Any app or browser",
+                      "Ctrl + P → Microsoft Print to PDF / Save as PDF"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "For spreadsheets, use Page Layout → Orientation → Landscape and \"Fit All Columns on One Page\" so the PDF isn't cut off."
+                }
+              ]
+            },
+            {
+              "title": "Reduce File Size",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Fix"
+                  ],
+                  "rows": [
+                    [
+                      "Word file large because of images",
+                      "Select an image → Picture Format → Compress Pictures"
+                    ],
+                    [
+                      "PDF too big for email",
+                      "Use \"Minimum size\" when saving, or a trusted PDF compressor"
+                    ],
+                    [
+                      "Phone photos huge",
+                      "Resize before sending, or send as WhatsApp image (not document)"
+                    ],
+                    [
+                      "Many files",
+                      "Zip them into one file"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Gmail attachments are limited to 25 MB. Larger files are automatically shared as a Google Drive link."
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't upload confidential documents (IDs, contracts, bank statements) to unknown online compressors. Use built-in tools instead."
+                }
+              ]
+            },
+            {
+              "title": "Attachment or Link?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Attachment",
+                    "Cloud link"
+                  ],
+                  "rows": [
+                    [
+                      "Works offline after download",
+                      "Always the latest version"
+                    ],
+                    [
+                      "Size limits",
+                      "No size limits for the receiver"
+                    ],
+                    [
+                      "A copy you can't change later",
+                      "You can change or remove access later"
+                    ],
+                    [
+                      "Good for final versions (PDF)",
+                      "Good for collaboration and large files"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Before sending a link, test it in an Incognito window to make sure the receiver can open it."
+                }
+              ]
+            },
+            {
+              "title": "Print Correctly",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Print preview first (Ctrl + P).",
+                    "Choose A4 paper and the right orientation.",
+                    "Select pages (e.g. 1–3) instead of printing everything.",
+                    "For spreadsheets, set a print area and fit columns to one page.",
+                    "Print double-sided when possible to save paper.",
+                    "At a business centre, send a PDF — not an editable file — to avoid layout changes."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Fatima's CV at the business centre",
+                  "text": "Fatima's Word CV printed with broken layout at a business centre because their computer had different fonts. She now always brings a PDF on her phone and flash drive."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Format decision",
+                  "steps": [
+                    "Your tutor names five sharing situations.",
+                    "Decide the best format and method (attachment or link) for each.",
+                    "Explain your choices."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Send it right",
+                  "steps": [
+                    "Export your business letter and budget as PDFs (budget in landscape, fitted to one page).",
+                    "Compress images in one Word document and compare file sizes before and after.",
+                    "Share your budget as a view-only link and test it in Incognito.",
+                    "Send both PDFs to your tutor in a short, professional email."
+                  ],
+                  "deliverable": "Two clean PDFs, before/after file sizes and a professional email with a working link."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Compress a PDF",
+            "youtube": "SDKzt4aPIEg",
+            "intro": "Kevin Stratvert shows ways to reduce PDF file size for easier sharing.",
+            "caption": "How to Compress PDF File Size — Kevin Stratvert",
+            "watch_for": [
+              "Built-in options",
+              "Quality vs size",
+              "Safe compression"
+            ],
+            "task": [
+              "Reduce the size of one of your PDFs."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Choosing the right file format",
+              "Exporting documents and spreadsheets as PDF",
+              "Reducing file sizes",
+              "Attachments vs cloud links",
+              "Printing correctly"
+            ],
+            "tips": [
+              "When unsure, send PDF",
+              "Fit spreadsheets to one page",
+              "Test links in Incognito"
+            ],
+            "next": "You've completed Complete Digital & Computer Foundations! Continue with your next Prep course or move on to Business or Main training.",
+            "closing": "Congratulations — you now have strong, all-round computer, keyboard, browser, file and office skills."
+          },
+          "quiz": [
+            {
+              "q": "Which format is best when the receiver only needs to read or print?",
+              "options": [
+                "PDF",
+                ".exe",
+                ".zip only",
+                ".mp3"
+              ],
+              "answer": 0,
+              "why": "PDF keeps layout everywhere."
+            },
+            {
+              "q": "How do you download a Google Doc as PDF?",
+              "options": [
+                "File → Download → PDF",
+                "Edit → Copy",
+                "Insert → Image",
+                "View → Zoom"
+              ],
+              "answer": 0,
+              "why": "Download offers PDF format."
+            },
+            {
+              "q": "What's Gmail's attachment size limit?",
+              "options": [
+                "25 MB",
+                "1 GB",
+                "5 KB",
+                "No limit"
+              ],
+              "answer": 0,
+              "why": "Larger files become Drive links."
+            },
+            {
+              "q": "How can you shrink a Word file with many images?",
+              "options": [
+                "Compress Pictures",
+                "Add more images",
+                "Change the font",
+                "Print it"
+              ],
+              "answer": 0,
+              "why": "Compression reduces image size."
+            },
+            {
+              "q": "Why use a cloud link instead of an attachment?",
+              "options": [
+                "Always the latest version and access can be changed",
+                "Links never work",
+                "Attachments are illegal",
+                "Links use more data for the sender"
+              ],
+              "answer": 0,
+              "why": "Links support updates and control."
+            },
+            {
+              "q": "What should you bring to a business centre for printing?",
+              "options": [
+                "A PDF",
+                "An editable file only",
+                "Nothing",
+                "A screenshot"
+              ],
+              "answer": 0,
+              "why": "PDFs keep layout intact."
+            },
+            {
+              "q": "How do you stop a spreadsheet PDF being cut off?",
+              "options": [
+                "Landscape + fit all columns on one page",
+                "Use smaller paper",
+                "Delete columns",
+                "Print twice"
+              ],
+              "answer": 0,
+              "why": "Scaling fits the content."
+            },
+            {
+              "q": "Should you upload confidential documents to unknown online compressors?",
+              "options": [
+                "No — use built-in tools",
+                "Yes, always",
+                "Only bank statements",
+                "Only IDs"
+              ],
+              "answer": 0,
+              "why": "Unknown sites may keep your data."
+            },
+            {
+              "type": "theory",
+              "q": "You need to send a client a 3-page proposal and a spreadsheet of prices, and print a copy for a meeting. Explain the formats, methods and checks you'd use.",
+              "why": "A strong answer chooses PDF for the proposal (and PDF or view/comment link for prices), fits spreadsheet columns/landscape, compresses large files, decides attachment vs tested link with correct permissions, writes a professional email, and uses print preview, A4, page selection and a PDF for printing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

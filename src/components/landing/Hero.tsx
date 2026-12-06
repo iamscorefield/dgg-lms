@@ -60,7 +60,7 @@ export default function Hero() {
                 Techie Skills With
               </span>
               <br />
-              D-Global Growthfield
+              DGG Academy
             </h1>
             <p className="text-sm sm:text-base md:text-md text-slate-600 leading-relaxed max-w-xl">
               Learn in the way that fits you best: Master high-demand digital, tech, and business skills through structured modern detailed self-paced lessons, 
