@@ -1,0 +1,4464 @@
+{
+  "course_id": 5,
+  "course_title": "Business Operations, Planning, Pitch Deck & Scale Frameworks",
+  "what_you_learn": [
+    "Map workflows, write SOPs and manage suppliers for reliable operations",
+    "Calculate unit economics and build a 3-year financial model",
+    "Forecast cash flow, burn rate and runway",
+    "Build and deliver an investor-ready pitch deck",
+    "Understand Nigerian funding options, SAFEs, dilution and term sheets",
+    "Plan multi-state expansion, scale your team and prepare for partnerships and exits"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Operational Readiness & Standard Operating Procedures (SOPs)",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Mapping Your Core Business Workflows",
+          "subtitle": "See how work really flows — then fix the bottlenecks before you scale.",
+          "minutes": 25,
+          "objectives": [
+            "Identify the core workflows in a business",
+            "Map a workflow from trigger to outcome",
+            "Spot bottlenecks, delays and single points of failure",
+            "Redesign a workflow for speed and reliability"
+          ],
+          "pages": [
+            {
+              "title": "If It Only Works When You're There, It's Not a System",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Many Nigerian businesses grow until the founder becomes the bottleneck — every order, payment and complaint passes through one phone."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Operational readiness** means your business can deliver consistently, even when you're not in the room. It starts with understanding your **core workflows** — the repeatable sequences of work that create value for customers."
+                }
+              ]
+            },
+            {
+              "title": "Find Your Core Workflows",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Workflow",
+                    "Example in a catering business"
+                  ],
+                  "rows": [
+                    [
+                      "Lead to order",
+                      "Enquiry on WhatsApp → quote → deposit → booking confirmed"
+                    ],
+                    [
+                      "Order to delivery",
+                      "Menu confirmed → shopping → cooking → packaging → delivery"
+                    ],
+                    [
+                      "Delivery to cash",
+                      "Invoice → balance payment → receipt"
+                    ],
+                    [
+                      "Purchasing",
+                      "Stock check → supplier order → receiving → storage"
+                    ],
+                    [
+                      "Hiring and onboarding",
+                      "Job post → interview → offer → training"
+                    ],
+                    [
+                      "Customer support",
+                      "Complaint → response → resolution → follow-up"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Start with the two workflows that touch customers and cash. They usually matter most."
+                }
+              ]
+            },
+            {
+              "title": "How to Map a Workflow",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Name the **trigger** (what starts it) and the **outcome** (what 'done' looks like).",
+                    "List every step in order — ask the people who actually do the work.",
+                    "Mark **who** does each step and **which tool** they use.",
+                    "Note how long each step takes and where work waits.",
+                    "Draw it as boxes and arrows (paper, Google Slides, Miro or Lucidchart)."
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "TRIGGER: Customer orders on WhatsApp\n[Sales rep] confirm order & price (5 min)\n  -> [Sales rep] send payment link (2 min)\n  -> WAIT for payment (avg 3 hrs)  <-- bottleneck\n  -> [Owner] confirm payment in bank app (only owner has access!)  <-- single point of failure\n  -> [Store] pack order (15 min)\n  -> [Rider] deliver (1–3 hrs)\nOUTCOME: Customer receives order, receipt sent"
+                }
+              ]
+            },
+            {
+              "title": "Spotting Problems",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Sign",
+                    "Fix idea"
+                  ],
+                  "rows": [
+                    [
+                      "Bottleneck",
+                      "Work piles up at one step",
+                      "Add capacity, automate or reorder steps"
+                    ],
+                    [
+                      "Single point of failure",
+                      "Only one person can do a step",
+                      "Train a backup; share access safely"
+                    ],
+                    [
+                      "Rework",
+                      "Orders often redone or returned",
+                      "Add a checklist or quality check"
+                    ],
+                    [
+                      "Waiting",
+                      "Long gaps between steps",
+                      "Set response time targets; automate notifications"
+                    ],
+                    [
+                      "Unclear handoffs",
+                      "'I thought you did it'",
+                      "Name the owner of each step"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Faster confirmations",
+                  "text": "A Lagos fashion store found that orders waited hours because only the owner could confirm payments. It switched to a payment gateway with automatic notifications to the sales team. Average order-to-dispatch time fell from 6 hours to 90 minutes."
+                }
+              ]
+            },
+            {
+              "title": "Redesign Before You Scale",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Remove steps that add no value.",
+                    "Automate repetitive steps (payment alerts, receipts, reminders).",
+                    "Give each step one clear owner and a backup.",
+                    "Set a time target for each step.",
+                    "Add a simple quality check before the customer sees the result.",
+                    "Measure: track one number (e.g. order-to-delivery time) weekly."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Don't scale chaos. Fix the process, then add volume.",
+                  "author": "DGG Academy Business Desk"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Map a familiar process",
+                  "steps": [
+                    "In pairs, map how a customer buys airtime or data from a POS agent, from request to receipt.",
+                    "Mark one bottleneck and one single point of failure.",
+                    "Suggest one improvement."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Workflow map",
+                  "steps": [
+                    "List your business's core workflows and pick the most important one.",
+                    "Map it step by step with owners, tools and times.",
+                    "Mark bottlenecks, single points of failure and rework.",
+                    "Draw the improved version and choose one number to track weekly."
+                  ],
+                  "deliverable": "Current and improved workflow maps for one core process."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Business Process Mapping 101",
+            "youtube": "zGB9SScvoQU",
+            "intro": "Toni Debelic of OpsKings explains business process mapping step by step.",
+            "caption": "Business Process Mapping 101 (Step By Step Guide) — Toni Debelic | OpsKings",
+            "watch_for": [
+              "Choosing what to map",
+              "Capturing steps and owners",
+              "Turning maps into improvements"
+            ],
+            "task": [
+              "Improve your workflow map using one technique from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What operational readiness means",
+              "Finding core workflows",
+              "Mapping a workflow",
+              "Spotting bottlenecks and single points of failure",
+              "Redesigning before scaling"
+            ],
+            "tips": [
+              "Map how work really happens",
+              "Every step needs an owner and a backup",
+              "Fix the process, then add volume"
+            ],
+            "next": "Lesson 2 — Writing SOPs Your Team Will Actually Use."
+          },
+          "quiz": [
+            {
+              "q": "A core workflow is:",
+              "options": [
+                "A repeatable sequence of work that creates value",
+                "A one-off party",
+                "A company logo",
+                "A tax form"
+              ],
+              "answer": 0,
+              "why": "Core workflows deliver value to customers repeatedly."
+            },
+            {
+              "q": "A single point of failure is:",
+              "options": [
+                "A step only one person can do",
+                "A cheap supplier",
+                "A fast process",
+                "A loyal customer"
+              ],
+              "answer": 0,
+              "why": "If that person is absent, the process stops."
+            },
+            {
+              "q": "What starts a workflow?",
+              "options": [
+                "A trigger",
+                "An outcome",
+                "A logo",
+                "A tax ID"
+              ],
+              "answer": 0,
+              "why": "Every workflow begins with a triggering event."
+            },
+            {
+              "q": "Work piling up at one step indicates:",
+              "options": [
+                "A bottleneck",
+                "Perfect flow",
+                "Too few customers",
+                "A trademark issue"
+              ],
+              "answer": 0,
+              "why": "Bottlenecks limit the whole process."
+            },
+            {
+              "q": "Who should you ask when mapping a workflow?",
+              "options": [
+                "The people who do the work",
+                "Only competitors",
+                "Nobody",
+                "Random strangers"
+              ],
+              "answer": 0,
+              "why": "They know how work really happens."
+            },
+            {
+              "q": "Automatic payment notifications help remove:",
+              "options": [
+                "Waiting time",
+                "Customers",
+                "Profit",
+                "Staff names"
+              ],
+              "answer": 0,
+              "why": "Automation reduces delays between steps."
+            },
+            {
+              "q": "Before scaling, you should:",
+              "options": [
+                "Fix and simplify the process",
+                "Add volume to a broken process",
+                "Ignore problems",
+                "Fire everyone"
+              ],
+              "answer": 0,
+              "why": "Scaling chaos multiplies problems."
+            },
+            {
+              "q": "Which tool can be used to draw a workflow?",
+              "options": [
+                "Google Slides or Miro",
+                "A calculator only",
+                "A microwave",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Simple diagram tools work well."
+            },
+            {
+              "type": "theory",
+              "q": "Map a core workflow in a business you know from trigger to outcome. Identify at least two problems (bottleneck, single point of failure, rework, waiting or unclear handoffs) and redesign the workflow to fix them.",
+              "why": "A strong answer names the trigger and outcome, lists steps with owners, tools and times, correctly identifies at least two problem types with evidence, and proposes a redesigned flow (remove/automate steps, owners and backups, time targets, quality checks) plus a metric to track."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Writing SOPs Your Team Will Actually Use",
+          "subtitle": "Turn your best way of working into clear, repeatable instructions.",
+          "minutes": 25,
+          "objectives": [
+            "Explain what an SOP is and when you need one",
+            "Write an SOP with a clear structure",
+            "Choose the right SOP format (checklist, steps, video)",
+            "Build and maintain an SOP library"
+          ],
+          "pages": [
+            {
+              "title": "What Is an SOP?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A Standard Operating Procedure (SOP) is a written guide to doing a task the same, correct way every time — no matter who does it."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "It captures your **best way** of doing something.",
+                    "It makes training new staff faster.",
+                    "It reduces mistakes and customer complaints.",
+                    "It lets the owner step back from daily tasks.",
+                    "It is often required by regulators (e.g. NAFDAC hygiene procedures) and investors."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "When You Need an SOP",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "The task is repeated often (daily or weekly).",
+                    "Mistakes are costly (money, safety, reputation).",
+                    "Different people do the task differently.",
+                    "A new staff member will need to learn it.",
+                    "Regulators or clients expect documented procedures."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Start with five SOPs for your most frequent, high-risk tasks — not fifty at once."
+                }
+              ]
+            },
+            {
+              "title": "The SOP Structure",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "SOP-04: Processing a Customer Refund\nPurpose:   Refund customers fairly and keep records accurate\nScope:     All online and in-store refunds below ₦200,000\nOwner:     Customer Service Lead      Version: 1.2   Updated: 06/12/2026\nTools:     Helpdesk, bank app, refund log (Google Sheet)\n\nSTEPS\n1. Confirm order number, payment and reason within 24 hours.\n2. Check refund policy: item returned unused within 7 days?\n3. If yes, log refund in the refund log with evidence.\n4. Request approval from Finance for amounts above ₦50,000.\n5. Process refund to original payment method.\n6. Send confirmation message using Template R1.\n\nQUALITY CHECK: Refund log matches bank record every Friday.\nIF SOMETHING GOES WRONG: Escalate to Operations Manager."
+                }
+              ]
+            },
+            {
+              "title": "Writing Tips",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Start each step with an action verb: 'Check', 'Send', 'Record'.",
+                    "One action per step.",
+                    "Use screenshots, photos or a short screen-recording video for tools.",
+                    "Include amounts, times and limits (e.g. 'within 24 hours', 'above ₦50,000').",
+                    "Test the SOP: ask a new person to follow it and fix any confusion.",
+                    "Keep it short — a checklist is often better than a long document."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The SOP that saved a weekend",
+                  "text": "A bakery owner travelled for a family event. Because the opening, baking and cash-up procedures were written as one-page checklists with photos, the supervisor ran the shop for three days with no calls to the owner and no cash discrepancies."
+                }
+              ]
+            },
+            {
+              "title": "Your SOP Library",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Element",
+                    "How"
+                  ],
+                  "rows": [
+                    [
+                      "Storage",
+                      "One shared folder (Google Drive, Notion or SharePoint) with view access for staff"
+                    ],
+                    [
+                      "Numbering",
+                      "SOP-01, SOP-02… with version numbers"
+                    ],
+                    [
+                      "Ownership",
+                      "Each SOP has an owner who updates it"
+                    ],
+                    [
+                      "Review",
+                      "Review every 6–12 months or when tools change"
+                    ],
+                    [
+                      "Training",
+                      "New staff sign that they've read and practised key SOPs"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "An outdated SOP is worse than none — staff follow wrong steps confidently. Put a 'last updated' date on every SOP."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Fix the SOP",
+                  "steps": [
+                    "Review this SOP: 'Handle customer complaints well and quickly.'",
+                    "List what's missing (owner, steps, times, tools, escalation).",
+                    "Rewrite it as five clear steps."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Write three SOPs",
+                  "steps": [
+                    "Pick three frequent, high-risk tasks in your business.",
+                    "Write an SOP for each using the structure in this lesson.",
+                    "Ask someone else to follow one SOP and note where they got confused.",
+                    "Improve it and save all three in an SOP library folder."
+                  ],
+                  "deliverable": "Three tested SOPs in a numbered SOP library."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Creating SOPs Step by Step",
+            "youtube": "nRhozVH_9EA",
+            "intro": "Jordan Ross explains how to create standard operating procedures step by step.",
+            "caption": "Creating SOPs: How To Write Standard Operating Procedures (Step By Step) — Jordan Ross",
+            "watch_for": [
+              "Which tasks to document first",
+              "Recording processes quickly",
+              "Keeping SOPs updated"
+            ],
+            "task": [
+              "Apply one idea from the video to improve your SOPs."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What SOPs are",
+              "When you need them",
+              "A clear SOP structure",
+              "Writing tips",
+              "Building an SOP library"
+            ],
+            "tips": [
+              "Start with five high-impact SOPs",
+              "One action per step",
+              "Date and review every SOP"
+            ],
+            "next": "Lesson 3 — Vendors, Suppliers and Supply Chain Resilience."
+          },
+          "quiz": [
+            {
+              "q": "An SOP is:",
+              "options": [
+                "A written guide to doing a task the same correct way",
+                "A tax",
+                "A loan",
+                "A logo"
+              ],
+              "answer": 0,
+              "why": "SOPs standardise how work is done."
+            },
+            {
+              "q": "Which task most needs an SOP?",
+              "options": [
+                "A frequent task where mistakes are costly",
+                "A one-time party",
+                "Choosing lunch",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Frequency and risk justify documentation."
+            },
+            {
+              "q": "Each SOP step should begin with:",
+              "options": [
+                "An action verb",
+                "A joke",
+                "A question",
+                "A long story"
+              ],
+              "answer": 0,
+              "why": "Action verbs make steps clear."
+            },
+            {
+              "q": "Why test an SOP with a new person?",
+              "options": [
+                "To find confusing steps",
+                "To embarrass them",
+                "It's required by CAC",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Testing reveals gaps."
+            },
+            {
+              "q": "How often should SOPs be reviewed?",
+              "options": [
+                "Every 6–12 months or when tools change",
+                "Never",
+                "Every 10 years",
+                "Daily"
+              ],
+              "answer": 0,
+              "why": "Regular review keeps them accurate."
+            },
+            {
+              "q": "Why is an outdated SOP dangerous?",
+              "options": [
+                "Staff follow wrong steps confidently",
+                "It costs nothing",
+                "It's always correct",
+                "It looks old"
+              ],
+              "answer": 0,
+              "why": "Wrong instructions cause errors."
+            },
+            {
+              "q": "Each SOP should have:",
+              "options": [
+                "An owner and version number",
+                "No title",
+                "No date",
+                "Secret steps"
+              ],
+              "answer": 0,
+              "why": "Ownership and versions keep control."
+            },
+            {
+              "q": "A short screen-recording is useful for:",
+              "options": [
+                "Showing how to use a tool",
+                "Hiding steps",
+                "Avoiding training",
+                "Tax filing"
+              ],
+              "answer": 0,
+              "why": "Visual guides speed up learning."
+            },
+            {
+              "type": "theory",
+              "q": "Write a complete SOP for a frequent task in a business of your choice, using the structure from this lesson, and explain how you would store, train on and maintain it.",
+              "why": "A strong answer includes title/number, purpose, scope, owner, version/date, tools, numbered action-verb steps with limits/times, a quality check and escalation; then describes a shared SOP library, numbering, owners, training sign-off and 6–12 month reviews."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Vendors, Suppliers and Supply Chain Resilience",
+          "subtitle": "Choose, manage and back up the suppliers your business depends on.",
+          "minutes": 25,
+          "objectives": [
+            "Evaluate and select suppliers using clear criteria",
+            "Set expectations with simple supplier agreements",
+            "Track supplier performance",
+            "Build backup options for critical supplies"
+          ],
+          "pages": [
+            {
+              "title": "Your Suppliers Are Part of Your Product",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "If your packaging supplier is late, your product is late. If your flour supplier cuts quality, your bread gets worse. Customers blame you, not them."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Supplier management** means choosing the right vendors, agreeing clear terms, tracking performance and having backups — so your supply chain can survive shocks like price spikes, scarcity or transport disruptions."
+                }
+              ]
+            },
+            {
+              "title": "Choosing Suppliers",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Criterion",
+                    "Questions to ask"
+                  ],
+                  "rows": [
+                    [
+                      "Quality",
+                      "Do samples meet your standard consistently?"
+                    ],
+                    [
+                      "Price and terms",
+                      "Price, credit period, discounts, delivery costs"
+                    ],
+                    [
+                      "Reliability",
+                      "Can they deliver on time, every time? References?"
+                    ],
+                    [
+                      "Capacity",
+                      "Can they handle your volume as you grow?"
+                    ],
+                    [
+                      "Compliance",
+                      "Registered (CAC), tax compliant, licensed (e.g. NAFDAC/SON) where needed?"
+                    ],
+                    [
+                      "Location and logistics",
+                      "Distance, transport risks, delivery options"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Score each supplier 1–5 on each criterion. Don't choose on price alone — late or poor-quality supply costs more in the end."
+                }
+              ]
+            },
+            {
+              "title": "Set Clear Terms",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Product specifications and quality standards",
+                    "Prices, price review periods and currency",
+                    "Order process and lead times",
+                    "Delivery terms and who bears transport risk",
+                    "Payment terms (e.g. 30 days after delivery) and WHT deduction",
+                    "Returns and replacement of defective goods",
+                    "Confidentiality and exclusivity (if any)",
+                    "Termination and dispute resolution"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Verbal deals work until something goes wrong. Even a two-page supplier agreement or detailed purchase order prevents many disputes."
+                }
+              ]
+            },
+            {
+              "title": "Tracking Supplier Performance",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "SUPPLIER SCORECARD — Q4 2026\nSupplier        | On-time % | Defect % | Price change | Responsiveness | Score /5\nAlpha Packaging | 96%       | 1%       | +4%          | Fast           | 4.6\nBeta Flour Mill | 78%       | 3%       | +12%         | Slow           | 3.1  <-- review\nCity Logistics  | 92%       | 0.5%     | 0%           | Fast           | 4.5"
+                },
+                {
+                  "type": "tip",
+                  "text": "Share scorecards with suppliers quarterly. Good suppliers appreciate feedback; poor ones know they must improve."
+                }
+              ]
+            },
+            {
+              "title": "Building Resilience",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Dual sourcing** — at least two approved suppliers for critical items.",
+                    "**Safety stock** — keep a buffer (e.g. two weeks) of critical inputs.",
+                    "**Local alternatives** — reduce exposure to imported inputs and FX swings.",
+                    "**Forward agreements** — fix prices for a period when possible.",
+                    "**Relationships** — pay on time; reliable payers get priority in scarcity."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Surviving a scarcity",
+                  "text": "During a packaging shortage, a juice company's main supplier could only deliver half its order. Because it had qualified a second supplier and kept two weeks of safety stock, it kept shelves full while competitors ran out."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Choose the supplier",
+                  "steps": [
+                    "Supplier A is 10% cheaper but late 30% of the time. Supplier B costs more but is always on time with low defects.",
+                    "Which would you choose for a critical input, and why?",
+                    "When might Supplier A still be useful?"
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Supplier management kit",
+                  "steps": [
+                    "List your critical inputs and current suppliers.",
+                    "Score each supplier against the six criteria.",
+                    "Draft key supplier terms for your most important supplier.",
+                    "Identify a backup supplier and a safety stock level for each critical input."
+                  ],
+                  "deliverable": "A supplier scorecard, key terms and resilience plan."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Supplier Relationship Management",
+            "youtube": "t1K5xbczWhA",
+            "intro": "Leaders Talk explains supplier relationship management (SRM) and how businesses manage and develop suppliers.",
+            "caption": "What is Supplier Relationship Management (SRM)? Explain in 10 minutes — Leaders Talk",
+            "watch_for": [
+              "Segmenting suppliers",
+              "Measuring performance",
+              "Building long-term relationships"
+            ],
+            "task": [
+              "Add one SRM practice from the video to your supplier management kit."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why suppliers matter",
+              "Choosing suppliers with criteria",
+              "Setting clear terms",
+              "Tracking performance with scorecards",
+              "Building supply chain resilience"
+            ],
+            "tips": [
+              "Don't choose on price alone",
+              "Put terms in writing",
+              "Dual-source critical items"
+            ],
+            "next": "Module 2 — Financial Modeling & Cash Flow Architecture."
+          },
+          "quiz": [
+            {
+              "q": "Dual sourcing means:",
+              "options": [
+                "Having at least two approved suppliers for critical items",
+                "Paying twice",
+                "Selling to two customers",
+                "Two logos"
+              ],
+              "answer": 0,
+              "why": "It reduces dependence on one supplier."
+            },
+            {
+              "q": "Safety stock is:",
+              "options": [
+                "A buffer of critical inputs",
+                "A locked safe",
+                "Shares in a company",
+                "A tax"
+              ],
+              "answer": 0,
+              "why": "Buffers protect against supply disruptions."
+            },
+            {
+              "q": "Why not choose suppliers on price alone?",
+              "options": [
+                "Late or poor supply can cost more overall",
+                "Cheap is always best",
+                "Price doesn't matter",
+                "CAC forbids it"
+              ],
+              "answer": 0,
+              "why": "Reliability and quality affect total cost."
+            },
+            {
+              "q": "Which belongs in supplier terms?",
+              "options": [
+                "Payment terms and defect returns",
+                "Owner's birthday",
+                "Staff hobbies",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Clear terms prevent disputes."
+            },
+            {
+              "q": "A supplier scorecard tracks:",
+              "options": [
+                "On-time delivery, defects and price changes",
+                "Social media likes",
+                "Football scores",
+                "Tax bands"
+              ],
+              "answer": 0,
+              "why": "It measures supplier performance."
+            },
+            {
+              "q": "Local alternatives help reduce:",
+              "options": [
+                "Exposure to imports and FX swings",
+                "Quality",
+                "Sales",
+                "Compliance"
+              ],
+              "answer": 0,
+              "why": "Local inputs reduce currency risk."
+            },
+            {
+              "q": "When paying suppliers, a company may need to deduct:",
+              "options": [
+                "Withholding tax where applicable",
+                "Customs duty",
+                "Nothing ever",
+                "Stamp duty always"
+              ],
+              "answer": 0,
+              "why": "WHT applies to certain payments."
+            },
+            {
+              "q": "Paying suppliers on time helps because:",
+              "options": [
+                "Reliable payers get priority during scarcity",
+                "It's illegal not to",
+                "It lowers taxes",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Good relationships matter in shortages."
+            },
+            {
+              "type": "theory",
+              "q": "Design a supplier management system for a business that depends on three critical inputs. Cover selection criteria, key contract terms, performance tracking and resilience measures.",
+              "why": "A strong answer scores suppliers on quality, price/terms, reliability, capacity, compliance and logistics; lists key terms (specs, prices, lead times, delivery, payment incl. WHT, returns, confidentiality, termination, disputes); describes a scorecard reviewed quarterly; and proposes dual sourcing, safety stock, local alternatives, forward pricing and good payment habits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Financial Modeling & Cash Flow Architecture",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Unit Economics: Does Each Sale Make Money?",
+          "subtitle": "Calculate contribution margin, customer acquisition cost and lifetime value.",
+          "minutes": 30,
+          "objectives": [
+            "Calculate contribution margin per unit",
+            "Calculate customer acquisition cost (CAC)",
+            "Estimate customer lifetime value (LTV)",
+            "Judge whether a business model can scale profitably"
+          ],
+          "pages": [
+            {
+              "title": "Growth Can Hide a Losing Model",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Selling more only helps if each sale makes money. If every order loses ₦200, growing to 10,000 orders loses ₦2 million."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Unit economics** looks at the revenue and costs of a single unit — one product, one order or one customer. It tells you whether growth will build profit or burn cash."
+                }
+              ]
+            },
+            {
+              "title": "Contribution Margin",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Contribution margin** = price − variable costs per unit. Variable costs change with each sale (ingredients, packaging, delivery, payment fees)."
+                },
+                {
+                  "type": "code",
+                  "text": "FOOD DELIVERY BOX — per order\nPrice to customer:              ₦6,500\nIngredients:                  - ₦2,900\nPackaging:                    -   ₦350\nRider delivery:               -   ₦900\nPayment gateway fee (1.5%):   -    ₦98\nContribution margin:            ₦2,252   (34.6% of price)"
+                },
+                {
+                  "type": "tip",
+                  "text": "Contribution margin must cover fixed costs (rent, salaries, software) and still leave profit. If it's negative, fix pricing or costs before spending on marketing."
+                }
+              ]
+            },
+            {
+              "title": "Customer Acquisition Cost (CAC)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**CAC** = total sales and marketing spend ÷ number of new customers gained in the same period."
+                },
+                {
+                  "type": "example",
+                  "title": "Instagram ads vs referrals",
+                  "text": "In November a business spent ₦450,000 on Instagram ads and gained 150 new customers: CAC = ₦3,000. Its referral programme cost ₦60,000 in discounts and brought 40 customers: CAC = ₦1,500. Referrals were twice as efficient."
+                },
+                {
+                  "type": "warning",
+                  "text": "Include all acquisition costs — ad spend, influencer fees, sales commissions, promo discounts and marketing staff time — or CAC will look misleadingly low."
+                }
+              ]
+            },
+            {
+              "title": "Lifetime Value (LTV)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**LTV** estimates the total contribution a customer brings over their relationship with you."
+                },
+                {
+                  "type": "code",
+                  "text": "LTV = contribution per order × orders per year × years retained\n    = ₦2,252 × 10 orders × 2 years\n    = ₦45,040"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "LTV : CAC ratio",
+                    "What it suggests"
+                  ],
+                  "rows": [
+                    [
+                      "Below 1 : 1",
+                      "Losing money on every customer — stop and fix"
+                    ],
+                    [
+                      "1 : 1 to 3 : 1",
+                      "Thin; improve retention, pricing or CAC"
+                    ],
+                    [
+                      "3 : 1 or higher",
+                      "Healthy; scaling acquisition makes sense"
+                    ],
+                    [
+                      "Much higher than 5 : 1",
+                      "You may be under-investing in growth"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Levers to Improve Unit Economics",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Raise price** or create premium bundles.",
+                    "**Cut variable costs** — bulk buying, better packaging, route optimisation.",
+                    "**Increase order size** — add-ons and combos.",
+                    "**Improve retention** — subscriptions, loyalty rewards, great service.",
+                    "**Lower CAC** — referrals, partnerships, content and organic channels."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "A small change, a big effect",
+                  "text": "By batching deliveries by area, the food box business cut delivery cost from ₦900 to ₦650 per order. Contribution rose to ₦2,502, and LTV rose by ₦5,000 per customer — with no price change."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Calculate it",
+                  "steps": [
+                    "A skincare product sells for ₦8,000. Ingredients ₦2,500, packaging ₦700, delivery ₦1,000, fees ₦120.",
+                    "Calculate contribution margin.",
+                    "If CAC is ₦4,000 and customers buy 4 times a year for 2 years, calculate LTV and the LTV:CAC ratio."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Unit economics sheet",
+                  "steps": [
+                    "Build a spreadsheet with your price and every variable cost per unit.",
+                    "Calculate contribution margin and percentage.",
+                    "Estimate CAC from your marketing spend and new customers.",
+                    "Estimate LTV and LTV:CAC, then list two levers you'll pull to improve it."
+                  ],
+                  "deliverable": "A unit economics spreadsheet with an improvement plan."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Unit Economics for Startups",
+            "youtube": "AMKgcBzK7cg",
+            "intro": "Eric Andrews explains unit economics for e-commerce, software and hardware startups.",
+            "caption": "Unit Economics for Startups | eCommerce, Software & Hardware — Eric Andrews",
+            "watch_for": [
+              "Contribution margin by model",
+              "CAC and payback",
+              "LTV assumptions"
+            ],
+            "task": [
+              "Check your unit economics sheet against the method in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why unit economics matters",
+              "Contribution margin",
+              "Customer acquisition cost",
+              "Lifetime value and LTV:CAC",
+              "Levers to improve unit economics"
+            ],
+            "tips": [
+              "Fix negative margins before marketing",
+              "Include all acquisition costs",
+              "Aim for LTV:CAC of 3:1 or better"
+            ],
+            "next": "Lesson 2 — Budgets and a Simple 3-Year Financial Model."
+          },
+          "quiz": [
+            {
+              "q": "Contribution margin equals:",
+              "options": [
+                "Price minus variable costs per unit",
+                "Price plus rent",
+                "Total sales",
+                "Profit after tax"
+              ],
+              "answer": 0,
+              "why": "It shows what each unit contributes to fixed costs and profit."
+            },
+            {
+              "q": "CAC is calculated as:",
+              "options": [
+                "Sales and marketing spend ÷ new customers",
+                "Revenue ÷ staff",
+                "Profit × price",
+                "Rent ÷ days"
+              ],
+              "answer": 0,
+              "why": "It measures the cost to win each customer."
+            },
+            {
+              "q": "If ₦450,000 brings 150 new customers, CAC is:",
+              "options": [
+                "₦3,000",
+                "₦300",
+                "₦30,000",
+                "₦4,500"
+              ],
+              "answer": 0,
+              "why": "450,000 ÷ 150 = 3,000."
+            },
+            {
+              "q": "A healthy LTV:CAC ratio is generally:",
+              "options": [
+                "3:1 or higher",
+                "Below 1:1",
+                "Exactly 0",
+                "1:10"
+              ],
+              "answer": 0,
+              "why": "3:1 indicates acquisition pays back well."
+            },
+            {
+              "q": "Which is a variable cost?",
+              "options": [
+                "Packaging per order",
+                "Monthly office rent",
+                "Annual audit fee",
+                "CEO salary"
+              ],
+              "answer": 0,
+              "why": "It changes with each sale."
+            },
+            {
+              "q": "Improving retention increases:",
+              "options": [
+                "LTV",
+                "CAC",
+                "Variable costs",
+                "Rent"
+              ],
+              "answer": 0,
+              "why": "Longer relationships raise lifetime value."
+            },
+            {
+              "q": "If contribution margin is negative, you should first:",
+              "options": [
+                "Fix pricing or costs",
+                "Spend more on ads",
+                "Hire more staff",
+                "Open new branches"
+              ],
+              "answer": 0,
+              "why": "Scaling a negative margin increases losses."
+            },
+            {
+              "q": "Which usually lowers CAC?",
+              "options": [
+                "Referral programmes",
+                "Ignoring customers",
+                "Raising ad spend blindly",
+                "Removing reviews"
+              ],
+              "answer": 0,
+              "why": "Referrals are often cheaper than paid ads."
+            },
+            {
+              "type": "theory",
+              "q": "For a product or service of your choice, calculate contribution margin, CAC, LTV and the LTV:CAC ratio using realistic Nigerian numbers. Interpret the results and propose three improvements.",
+              "why": "A strong answer lists price and variable costs, correctly computes contribution margin, CAC (all acquisition costs ÷ new customers), LTV (contribution × frequency × retention) and the ratio, interprets health against benchmarks, and proposes specific levers (pricing, cost reduction, order size, retention, cheaper channels)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Budgets and a Simple 3-Year Financial Model",
+          "subtitle": "Turn assumptions into revenue, costs, profit and cash forecasts.",
+          "minutes": 30,
+          "objectives": [
+            "Build a monthly operating budget",
+            "Structure a 3-year model around clear assumptions",
+            "Link revenue drivers to costs and headcount",
+            "Use scenarios to test the plan"
+          ],
+          "pages": [
+            {
+              "title": "From Guesswork to a Model",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A financial model is your business plan written in numbers. Banks and investors read it to judge whether your plan makes sense."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A good model is built on **assumptions** you can explain (prices, customers, costs), and every number flows from them. Change an assumption, and the whole model updates."
+                }
+              ]
+            },
+            {
+              "title": "The Model's Building Blocks",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tab",
+                    "Contents"
+                  ],
+                  "rows": [
+                    [
+                      "Assumptions",
+                      "Prices, growth rates, conversion rates, cost per unit, salaries, inflation, FX"
+                    ],
+                    [
+                      "Revenue",
+                      "Customers/units × price, by month"
+                    ],
+                    [
+                      "Costs",
+                      "Variable costs (linked to units) and fixed costs (rent, salaries, software)"
+                    ],
+                    [
+                      "Headcount",
+                      "Hiring plan with start dates and salaries"
+                    ],
+                    [
+                      "Capex",
+                      "Equipment and other big purchases"
+                    ],
+                    [
+                      "Outputs",
+                      "Profit and loss, cash flow, balance sheet summary, key metrics"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Colour code: assumptions in blue, formulas in black. Never type a number directly into a formula cell."
+                }
+              ]
+            },
+            {
+              "title": "Revenue Drivers",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "SUBSCRIPTION MEAL PLAN — revenue logic\nNew subscribers per month  = marketing budget ÷ CAC (₦3,000)\nActive subscribers         = last month + new − churned (8% monthly churn)\nRevenue                    = active subscribers × ₦45,000 monthly plan\n\nMonth 1:  new 100 | active 100 | revenue ₦4.5m\nMonth 2:  new 120 | active 212 | revenue ₦9.5m\nMonth 3:  new 140 | active 335 | revenue ₦15.1m"
+                },
+                {
+                  "type": "warning",
+                  "text": "Avoid 'hockey-stick' guesses like 'we'll grow 30% every month for three years'. Tie growth to specific drivers you control (budget, sales staff, capacity)."
+                }
+              ]
+            },
+            {
+              "title": "The Operating Budget",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The **budget** is the first year of your model in monthly detail. It becomes your management tool: each month, compare **budget vs actual** and explain big differences."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Line",
+                    "Budget Nov",
+                    "Actual Nov",
+                    "Variance"
+                  ],
+                  "rows": [
+                    [
+                      "Revenue",
+                      "₦9,500,000",
+                      "₦8,700,000",
+                      "−₦800,000 (fewer new subscribers)"
+                    ],
+                    [
+                      "Ingredients",
+                      "₦3,800,000",
+                      "₦3,950,000",
+                      "+₦150,000 (tomato price spike)"
+                    ],
+                    [
+                      "Salaries",
+                      "₦1,600,000",
+                      "₦1,600,000",
+                      "0"
+                    ],
+                    [
+                      "Marketing",
+                      "₦360,000",
+                      "₦420,000",
+                      "+₦60,000 (extra campaign)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Include Nigerian realities in assumptions: inflation on inputs, diesel or power costs, FX for imported items and tax (VAT, PAYE, CIT where applicable)."
+                }
+              ]
+            },
+            {
+              "title": "Scenarios: Hope for the Best, Plan for the Worst",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Scenario",
+                    "Example assumptions"
+                  ],
+                  "rows": [
+                    [
+                      "Base case",
+                      "Expected growth and costs"
+                    ],
+                    [
+                      "Downside",
+                      "Sales 30% lower, input costs 20% higher, slower hiring"
+                    ],
+                    [
+                      "Upside",
+                      "Faster growth from a big partnership"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Raising the right amount",
+                  "text": "A founder's base case showed she needed ₦25 million to break even. Her downside case showed ₦38 million. She raised ₦40 million — and when inflation pushed costs up, the business still reached break-even without an emergency raise."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Spot the bad assumptions",
+                  "steps": [
+                    "Review: 'We'll get 1% of Nigerians in year one'; 'Costs stay flat for 3 years'; 'No staff needed until year 3'.",
+                    "Explain why each is weak and suggest a better assumption."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Your 3-year model",
+                  "steps": [
+                    "Create an assumptions tab with at least ten clearly labelled assumptions.",
+                    "Build monthly revenue and cost tabs for year one and yearly totals for years two and three.",
+                    "Add a headcount plan and capex list.",
+                    "Create base, downside and upside scenarios and note the funding needed in each."
+                  ],
+                  "deliverable": "A simple 3-year financial model with assumptions and scenarios."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Create a Financial Model in 10 Minutes",
+            "youtube": "DBNVhmI6WtQ",
+            "intro": "The Financial Controller shows how to build a simple financial model quickly in a spreadsheet.",
+            "caption": "Create a Financial Model in 10 Minutes! — The Financial Controller",
+            "watch_for": [
+              "Separating assumptions from calculations",
+              "Linking revenue and costs",
+              "Producing outputs"
+            ],
+            "task": [
+              "Restructure your model's tabs using the approach in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What a financial model is",
+              "The model's building blocks",
+              "Revenue drivers",
+              "Operating budget and variance",
+              "Scenario planning"
+            ],
+            "tips": [
+              "Assumptions in blue, formulas in black",
+              "Tie growth to drivers",
+              "Raise for the downside case"
+            ],
+            "next": "Lesson 3 — Cash Flow Architecture: Never Run Out of Cash."
+          },
+          "quiz": [
+            {
+              "q": "A financial model should be built on:",
+              "options": [
+                "Clear assumptions",
+                "Random numbers",
+                "Competitors' accounts",
+                "Hope only"
+              ],
+              "answer": 0,
+              "why": "Assumptions drive every output."
+            },
+            {
+              "q": "Which is a revenue driver?",
+              "options": [
+                "Number of customers × price",
+                "Office paint colour",
+                "Company name",
+                "Tax ID"
+              ],
+              "answer": 0,
+              "why": "Revenue comes from volume and price."
+            },
+            {
+              "q": "Budget vs actual analysis shows:",
+              "options": [
+                "Where results differ from the plan",
+                "Your tax rate",
+                "Your trademark status",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Variances highlight issues to act on."
+            },
+            {
+              "q": "Why avoid 'grow 30% every month for 3 years'?",
+              "options": [
+                "It isn't tied to real drivers",
+                "It's too modest",
+                "Investors require it",
+                "It's the law"
+              ],
+              "answer": 0,
+              "why": "Unrealistic growth undermines credibility."
+            },
+            {
+              "q": "A downside scenario helps you:",
+              "options": [
+                "Plan funding for bad conditions",
+                "Ignore risk",
+                "Pay less tax",
+                "Avoid planning"
+              ],
+              "answer": 0,
+              "why": "It shows how much buffer you need."
+            },
+            {
+              "q": "Monthly churn of 8% means:",
+              "options": [
+                "8% of active customers leave each month",
+                "8 new customers",
+                "8% price rise",
+                "8 staff leave"
+              ],
+              "answer": 0,
+              "why": "Churn measures customer loss."
+            },
+            {
+              "q": "Which belongs in a capex list?",
+              "options": [
+                "Delivery van purchase",
+                "Monthly airtime",
+                "Daily lunch",
+                "Ad spend"
+              ],
+              "answer": 0,
+              "why": "Capex covers significant long-term assets."
+            },
+            {
+              "q": "Which Nigerian factor should be in assumptions?",
+              "options": [
+                "Inflation and FX on inputs",
+                "Weather in London",
+                "Football scores",
+                "None"
+              ],
+              "answer": 0,
+              "why": "They materially affect costs."
+            },
+            {
+              "type": "theory",
+              "q": "Describe how you would build a 3-year financial model for your business, including the key assumptions, revenue logic, cost structure and scenarios, and explain how you'd use the first-year budget to manage the business.",
+              "why": "A strong answer lists tabs (assumptions, revenue, costs, headcount, capex, outputs), gives realistic driver-based revenue logic (customers/units × price, churn), separates variable and fixed costs, includes Nigerian factors (inflation, FX, power, tax), builds base/downside/upside cases with funding needs, and explains monthly budget-vs-actual variance reviews."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Cash Flow Architecture: Never Run Out of Cash",
+          "subtitle": "Profit is opinion; cash is fact. Design your business to keep cash flowing.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the difference between profit and cash",
+            "Build a 13-week cash flow forecast",
+            "Calculate burn rate and runway",
+            "Apply practical tactics to improve cash flow"
+          ],
+          "pages": [
+            {
+              "title": "Profitable but Broke",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Many businesses fail while 'making a profit' — because customers pay late while suppliers, staff and landlords must be paid now."
+                },
+                {
+                  "type": "example",
+                  "title": "The big contract trap",
+                  "text": "A uniform maker won a ₦30 million contract from a large company with 90-day payment terms. To deliver, it paid ₦18 million for fabric and labour upfront. On paper it made a ₦12 million profit, but it ran out of cash in month two and couldn't pay salaries."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Cash flow** is the timing of money coming in and going out. Managing it is as important as making sales."
+                }
+              ]
+            },
+            {
+              "title": "The Cash Conversion Cycle",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Cash conversion cycle = days of stock + days customers take to pay − days you take to pay suppliers\n\nExample: 30 days stock + 60 days receivables − 30 days payables = 60 days\nYou fund 60 days of operations before cash returns."
+                },
+                {
+                  "type": "tip",
+                  "text": "Shorten the cycle: hold less stock, collect faster, and negotiate longer supplier terms — fairly."
+                }
+              ]
+            },
+            {
+              "title": "The 13-Week Cash Forecast",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **13-week (one quarter) cash forecast** lists expected cash in and out week by week. Update it every week with actuals."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Week",
+                    "Opening cash",
+                    "Cash in",
+                    "Cash out",
+                    "Closing cash"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "₦4,000,000",
+                      "₦1,200,000",
+                      "₦1,800,000",
+                      "₦3,400,000"
+                    ],
+                    [
+                      "2",
+                      "₦3,400,000",
+                      "₦900,000",
+                      "₦2,600,000 (salaries)",
+                      "₦1,700,000"
+                    ],
+                    [
+                      "3",
+                      "₦1,700,000",
+                      "₦3,500,000 (client payment)",
+                      "₦1,100,000",
+                      "₦4,100,000"
+                    ],
+                    [
+                      "4",
+                      "₦4,100,000",
+                      "₦800,000",
+                      "₦1,500,000 (VAT, PAYE)",
+                      "₦3,400,000"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Include tax remittances (PAYE, VAT, WHT) in cash out. They are not optional and often catch businesses by surprise."
+                }
+              ]
+            },
+            {
+              "title": "Burn Rate and Runway",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Gross burn** — total cash spent per month.",
+                    "**Net burn** — cash spent minus cash received per month.",
+                    "**Runway** — cash in the bank ÷ net burn = months until cash runs out."
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "Cash in bank: ₦36,000,000\nNet burn:     ₦4,000,000 per month\nRunway:       36 ÷ 4 = 9 months"
+                },
+                {
+                  "type": "tip",
+                  "text": "Start fundraising or cost-cutting when runway falls below 6–9 months. Raising money often takes 3–6 months."
+                }
+              ]
+            },
+            {
+              "title": "Practical Cash Tactics",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Ask for deposits or milestone payments on big orders.",
+                    "Invoice immediately and follow up on due dates.",
+                    "Offer small discounts for early payment.",
+                    "Use invoice financing or supplier credit carefully for large contracts.",
+                    "Keep a cash reserve (e.g. 2–3 months of fixed costs).",
+                    "Separate tax money into its own account.",
+                    "Review subscriptions and recurring costs monthly."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Revenue is vanity, profit is sanity, but cash is king.",
+                  "author": "Common business saying"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Runway check",
+                  "steps": [
+                    "A startup has ₦18 million in the bank. It spends ₦5 million a month and earns ₦2 million a month.",
+                    "Calculate net burn and runway.",
+                    "Suggest two actions to extend the runway."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "13-week cash forecast",
+                  "steps": [
+                    "Build a 13-week cash forecast for your business (or a sample).",
+                    "Include all expected receipts, salaries, suppliers, rent and taxes.",
+                    "Highlight any week where closing cash falls below your minimum reserve.",
+                    "Write three actions to fix the weakest week."
+                  ],
+                  "deliverable": "A 13-week cash forecast with risk weeks and actions."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Manage Cash Flow",
+            "youtube": "hJrhsNr38nc",
+            "intro": "BizMoney Explained shows how small businesses can manage cash flow and how money really moves through a business.",
+            "caption": "How to Manage Cash Flow for Small Business (How Money Really Works) — BizMoney Explained",
+            "watch_for": [
+              "Profit vs cash",
+              "Timing of receipts and payments",
+              "Practical cash habits"
+            ],
+            "task": [
+              "Add one cash habit from the video to your forecast actions."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Profit vs cash",
+              "The cash conversion cycle",
+              "13-week cash forecasting",
+              "Burn rate and runway",
+              "Practical cash tactics"
+            ],
+            "tips": [
+              "Forecast cash weekly",
+              "Include taxes in cash out",
+              "Raise funds before runway gets short"
+            ],
+            "next": "Module 3 — Crafting Winning Pitch Decks."
+          },
+          "quiz": [
+            {
+              "q": "Why can a profitable business run out of cash?",
+              "options": [
+                "Customers pay later than costs are due",
+                "Profit always equals cash",
+                "Taxes don't exist",
+                "It can't"
+              ],
+              "answer": 0,
+              "why": "Timing gaps between inflows and outflows cause shortages."
+            },
+            {
+              "q": "Runway equals:",
+              "options": [
+                "Cash in bank ÷ net burn",
+                "Revenue × price",
+                "Profit ÷ staff",
+                "Rent ÷ days"
+              ],
+              "answer": 0,
+              "why": "It shows months until cash runs out."
+            },
+            {
+              "q": "With ₦36m cash and ₦4m net burn, runway is:",
+              "options": [
+                "9 months",
+                "4 months",
+                "36 months",
+                "1 month"
+              ],
+              "answer": 0,
+              "why": "36 ÷ 4 = 9."
+            },
+            {
+              "q": "A 13-week cash forecast is updated:",
+              "options": [
+                "Weekly",
+                "Every 5 years",
+                "Never",
+                "Only at audit"
+              ],
+              "answer": 0,
+              "why": "Weekly updates keep it accurate."
+            },
+            {
+              "q": "Which shortens the cash conversion cycle?",
+              "options": [
+                "Collecting from customers faster",
+                "Holding more stock",
+                "Paying suppliers earlier than needed",
+                "Longer customer credit"
+              ],
+              "answer": 0,
+              "why": "Faster collection returns cash sooner."
+            },
+            {
+              "q": "Asking for deposits on big orders helps:",
+              "options": [
+                "Fund costs before delivery",
+                "Lose customers always",
+                "Increase taxes",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Deposits reduce upfront cash needs."
+            },
+            {
+              "q": "When should fundraising start?",
+              "options": [
+                "When runway falls below 6–9 months",
+                "When cash is zero",
+                "Never",
+                "After closing"
+              ],
+              "answer": 0,
+              "why": "Raising takes months."
+            },
+            {
+              "q": "Net burn is:",
+              "options": [
+                "Cash spent minus cash received per month",
+                "Total revenue",
+                "Tax paid",
+                "Profit"
+              ],
+              "answer": 0,
+              "why": "It measures the net monthly cash decline."
+            },
+            {
+              "type": "theory",
+              "q": "A company has won a large contract with 90-day payment terms. Explain the cash flow risk, show how a 13-week forecast would reveal it, and propose at least four ways to manage it.",
+              "why": "A strong answer explains upfront costs vs delayed receipts (profit ≠ cash), describes forecasting weekly inflows/outflows including salaries and taxes to reveal the low point, calculates or discusses runway, and proposes deposits/milestones, negotiating terms, invoice financing, supplier credit, cash reserve, cost control and early-payment discounts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "Crafting Winning Pitch Decks",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "The Pitch Deck Structure Investors Expect",
+          "subtitle": "Tell your company's story in 10–12 clear slides.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the purpose of a pitch deck",
+            "List the standard slides and what each must prove",
+            "Write a one-line company description",
+            "Draft a deck outline for your business"
+          ],
+          "pages": [
+            {
+              "title": "A Deck's Real Job",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A pitch deck doesn't close the deal. Its job is to earn the next meeting."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Investors see hundreds of decks. Many spend only a few minutes on each. Your deck must quickly answer: **What do you do? Why now? Why you? How big can this get? What do you need?**"
+                },
+                {
+                  "type": "tip",
+                  "text": "Start with a one-liner: 'We help [customer] [solve problem] by [solution].' Example: 'We help Nigerian SMEs get paid faster by automating invoice reminders on WhatsApp.'"
+                }
+              ]
+            },
+            {
+              "title": "The 12-Slide Structure",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Title** — company name, one-liner, contact.",
+                    "**Problem** — the painful, specific problem and who has it.",
+                    "**Solution** — how your product solves it (show it).",
+                    "**Why now** — what changed (policy, technology, behaviour).",
+                    "**Market size** — TAM, SAM, SOM with bottom-up logic.",
+                    "**Product** — screenshots, demo or photos.",
+                    "**Business model** — how you make money; unit economics.",
+                    "**Traction** — revenue, users, growth, partnerships.",
+                    "**Competition** — landscape and your advantage.",
+                    "**Go-to-market** — how you'll reach customers.",
+                    "**Team** — why you're the people to win.",
+                    "**The ask** — amount, use of funds and milestones."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Problem and Solution That Land",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Weak",
+                    "Strong"
+                  ],
+                  "rows": [
+                    [
+                      "'Payments are hard in Nigeria.'",
+                      "'72% of SMEs we surveyed wait more than 30 days to get paid, costing them working capital.'"
+                    ],
+                    [
+                      "'We built an innovative AI platform.'",
+                      "'Our WhatsApp bot sends invoice reminders and payment links; users get paid 18 days faster.'"
+                    ],
+                    [
+                      "Long paragraphs",
+                      "One message per slide, one visual, few words"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use customer quotes or a short story to make the problem real: 'Mrs Okafor's bakery waited 47 days for a ₦600,000 hotel payment.'"
+                }
+              ]
+            },
+            {
+              "title": "Design Principles",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "One idea per slide with a headline that states the point.",
+                    "Large text (at least 24pt) and few words.",
+                    "Charts instead of tables where possible.",
+                    "Consistent brand colours and fonts.",
+                    "Real product screenshots, not stock photos.",
+                    "Readable on a phone — many investors open decks on mobile.",
+                    "Exported as PDF with your contact on the first and last slide."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't hide bad news. Investors find it in due diligence and lose trust. Address risks honestly with your plan to handle them."
+                }
+              ]
+            },
+            {
+              "title": "Two Versions of Your Deck",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Version",
+                    "Use",
+                    "Style"
+                  ],
+                  "rows": [
+                    [
+                      "Send deck",
+                      "Emailed before a meeting",
+                      "Self-explanatory; more text so it makes sense without you"
+                    ],
+                    [
+                      "Present deck",
+                      "Shown while you speak",
+                      "Very visual; minimal text; you tell the story"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "From 28 slides to 12",
+                  "text": "A Kano agritech founder's first deck had 28 slides of text. After cutting to 12 visual slides with one key number each, she booked four follow-up meetings from ten emails — compared with one from her first twenty."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "One-liner workshop",
+                  "steps": [
+                    "Write a one-liner for your business using the template.",
+                    "Read it to a classmate. Can they explain your business back to you?",
+                    "Rewrite until they can."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Deck outline",
+                  "steps": [
+                    "Create a 12-slide outline with a one-sentence headline for each slide.",
+                    "Note the one number, chart or image that proves each headline.",
+                    "List the data you still need to collect.",
+                    "Build a first rough draft in Google Slides, PowerPoint or Canva."
+                  ],
+                  "deliverable": "A 12-slide pitch deck outline and rough first draft."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Make a Pitch Deck for Investors",
+            "youtube": "SB16xgtFmco",
+            "intro": "Slidebean explains how to build a pitch deck for investors, slide by slide.",
+            "caption": "How to Make a Pitch Deck for Investors - Startups 101 — Slidebean",
+            "watch_for": [
+              "Slide order",
+              "What each slide must prove",
+              "Common design mistakes"
+            ],
+            "task": [
+              "Adjust your deck outline based on the video's slide order."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The real job of a pitch deck",
+              "The 12-slide structure",
+              "Writing problem and solution slides",
+              "Design principles",
+              "Send deck vs present deck"
+            ],
+            "tips": [
+              "Earn the next meeting",
+              "One idea per slide",
+              "Be honest about risks"
+            ],
+            "next": "Lesson 2 — Market Size, Traction and Competitive Moats."
+          },
+          "quiz": [
+            {
+              "q": "What is the main job of a pitch deck?",
+              "options": [
+                "To earn the next meeting",
+                "To replace due diligence",
+                "To list every detail",
+                "To file with CAC"
+              ],
+              "answer": 0,
+              "why": "Decks open doors; meetings close deals."
+            },
+            {
+              "q": "Which slide explains how you make money?",
+              "options": [
+                "Business model",
+                "Team",
+                "Title",
+                "Problem"
+              ],
+              "answer": 0,
+              "why": "The business model slide shows revenue logic."
+            },
+            {
+              "q": "Which is a strong problem statement?",
+              "options": [
+                "A specific, evidenced pain for a clear customer",
+                "'Things are hard'",
+                "A long paragraph",
+                "A stock photo"
+              ],
+              "answer": 0,
+              "why": "Specific evidence makes the problem credible."
+            },
+            {
+              "q": "A 'send deck' should be:",
+              "options": [
+                "Self-explanatory without the founder",
+                "Only images",
+                "100 slides",
+                "Blank"
+              ],
+              "answer": 0,
+              "why": "It must make sense when read alone."
+            },
+            {
+              "q": "Minimum recommended font size for slides is around:",
+              "options": [
+                "24pt",
+                "8pt",
+                "10pt",
+                "4pt"
+              ],
+              "answer": 0,
+              "why": "Large text is readable, including on phones."
+            },
+            {
+              "q": "What should you do with known risks?",
+              "options": [
+                "Address them honestly with a plan",
+                "Hide them",
+                "Lie",
+                "Blame competitors"
+              ],
+              "answer": 0,
+              "why": "Honesty builds trust."
+            },
+            {
+              "q": "The 'ask' slide includes:",
+              "options": [
+                "Amount, use of funds and milestones",
+                "Your favourite food",
+                "Only a thank-you",
+                "Tax rates"
+              ],
+              "answer": 0,
+              "why": "Investors need to know what money will achieve."
+            },
+            {
+              "q": "Why use real product screenshots?",
+              "options": [
+                "They prove the product exists",
+                "Stock photos are better",
+                "They're required by law",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Real visuals add credibility."
+            },
+            {
+              "type": "theory",
+              "q": "Write the headline and key proof point for each of the 12 slides of a pitch deck for your business, and explain how your send deck and present deck would differ.",
+              "why": "A strong answer gives a specific headline and proof (number, chart, image) for title, problem, solution, why now, market, product, business model, traction, competition, go-to-market, team and ask; and explains that the send deck is self-explanatory with more text while the present deck is visual with minimal text."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Market Size, Traction and Competitive Moats",
+          "subtitle": "Prove the opportunity is big, the business is working and you can defend it.",
+          "minutes": 30,
+          "objectives": [
+            "Present a credible bottom-up market size",
+            "Show traction with the right metrics",
+            "Map competitors honestly",
+            "Explain your competitive moat"
+          ],
+          "pages": [
+            {
+              "title": "Market Size That Investors Believe",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Investors want a big opportunity — but they trust numbers they can check."
+                },
+                {
+                  "type": "code",
+                  "text": "BOTTOM-UP MARKET — SME invoicing tool (Nigeria)\nRegistered SMEs that invoice B2B clients (target segment):  400,000\nCan reach in 3 years via partners (SAM):                     120,000\nRealistic paying customers by year 3 (SOM, 5% of SAM):         6,000\nAverage revenue per customer per year:                   ₦180,000\nYear-3 SOM revenue = 6,000 × ₦180,000 = ₦1.08 billion"
+                },
+                {
+                  "type": "tip",
+                  "text": "Show your sources (e.g. SMEDAN surveys, NBS data, industry reports) in small text on the slide."
+                }
+              ]
+            },
+            {
+              "title": "Traction: Proof It's Working",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Business type",
+                    "Strong traction metrics"
+                  ],
+                  "rows": [
+                    [
+                      "Subscription / SaaS",
+                      "Monthly recurring revenue (MRR), growth rate, churn, net revenue retention"
+                    ],
+                    [
+                      "Marketplace",
+                      "Gross merchandise value (GMV), take rate, repeat buyers"
+                    ],
+                    [
+                      "E-commerce / consumer",
+                      "Revenue, repeat purchase rate, contribution margin"
+                    ],
+                    [
+                      "B2B services",
+                      "Signed contracts, pipeline, customer logos, renewals"
+                    ],
+                    [
+                      "Pre-revenue",
+                      "Waitlist, pilots, letters of intent, paid pilots"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Vanity metrics (app downloads, social followers, 'registered users') impress less than revenue, retention and repeat usage."
+                }
+              ]
+            },
+            {
+              "title": "Showing Growth Clearly",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a simple chart: months on the x-axis, revenue or active customers on the y-axis.",
+                    "Label the key number in large text: 'MRR ₦8.4m, +18% month-on-month for 6 months'.",
+                    "Show retention: what share of customers are still active after 3 or 6 months.",
+                    "Add notable customers or partners (with permission)."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Good traction slide",
+                  "text": "'₦8.4m MRR, up from ₦1.2m in 12 months. 93% of customers renew after 6 months. Pilots with 2 commercial banks.' One chart, three facts — investors understood the story in seconds."
+                }
+              ]
+            },
+            {
+              "title": "Mapping the Competition",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Never say 'we have no competition'. Your customers are solving the problem somehow today — with spreadsheets, WhatsApp, a competitor or by doing nothing."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Option",
+                    "Price",
+                    "Ease of use",
+                    "Works on WhatsApp",
+                    "Local payments"
+                  ],
+                  "rows": [
+                    [
+                      "Spreadsheets + manual reminders",
+                      "Free",
+                      "Low",
+                      "No",
+                      "No"
+                    ],
+                    [
+                      "Global invoicing tools",
+                      "High (USD)",
+                      "Medium",
+                      "No",
+                      "Limited"
+                    ],
+                    [
+                      "Local competitor X",
+                      "Medium",
+                      "Medium",
+                      "Partial",
+                      "Yes"
+                    ],
+                    [
+                      "Your product",
+                      "Low (₦)",
+                      "High",
+                      "Yes",
+                      "Yes"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your Moat",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **moat** is what makes it hard for competitors to copy you or take your customers."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Network effects** — the product gets better as more people use it.",
+                    "**Switching costs** — customers' data and workflows live in your product.",
+                    "**Proprietary data or technology** — insights others don't have.",
+                    "**Distribution** — exclusive partnerships (e.g. with banks or associations).",
+                    "**Licences and regulation** — hard-to-get approvals you already hold.",
+                    "**Brand and trust** — especially valuable in Nigerian markets where trust is scarce."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Be honest about where your moat is today and how it will deepen with growth."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Moat debate",
+                  "steps": [
+                    "Pick a well-known Nigerian company (e.g. in payments, e-commerce or telecoms).",
+                    "Identify its moat(s).",
+                    "Debate: how could a new startup compete with it?"
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Three key slides",
+                  "steps": [
+                    "Build a bottom-up market size slide with sources.",
+                    "Build a traction slide with your best real metric (or a pre-revenue proof).",
+                    "Build a competition table with at least four options.",
+                    "Write a moat statement: what protects you today and what will protect you in three years."
+                  ],
+                  "deliverable": "Market, traction and competition slides plus a moat statement."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: What Investors Actually Want in a Pitch Deck",
+            "youtube": "jYWF64Um7pw",
+            "intro": "Matt C Smith explains what investors really look for in a pitch deck, including market, traction and team.",
+            "caption": "What investors ACTUALLY want to see in your PITCH DECK — Matt C Smith",
+            "watch_for": [
+              "How investors judge market size",
+              "Traction that matters",
+              "Red flags in decks"
+            ],
+            "task": [
+              "Check your three slides against the investor expectations in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Credible bottom-up market sizing",
+              "Traction metrics by business type",
+              "Showing growth clearly",
+              "Mapping the competition",
+              "Explaining your moat"
+            ],
+            "tips": [
+              "Cite your sources",
+              "Avoid vanity metrics",
+              "Never claim 'no competition'"
+            ],
+            "next": "Lesson 3 — Delivering the Pitch and Handling Investor Q&A."
+          },
+          "quiz": [
+            {
+              "q": "Which market sizing approach do investors trust most?",
+              "options": [
+                "Bottom-up (customers × price)",
+                "'1% of 200 million people'",
+                "Guessing",
+                "Copying a competitor"
+              ],
+              "answer": 0,
+              "why": "Bottom-up numbers can be checked."
+            },
+            {
+              "q": "MRR stands for:",
+              "options": [
+                "Monthly recurring revenue",
+                "Maximum retail rate",
+                "Market return ratio",
+                "Monthly rent rate"
+              ],
+              "answer": 0,
+              "why": "It measures predictable subscription revenue."
+            },
+            {
+              "q": "Which is a vanity metric?",
+              "options": [
+                "Social media followers",
+                "Revenue",
+                "Retention",
+                "Repeat purchases"
+              ],
+              "answer": 0,
+              "why": "Followers don't prove a working business."
+            },
+            {
+              "q": "What should you say about competition?",
+              "options": [
+                "Show the real alternatives honestly",
+                "'We have no competition'",
+                "Nothing",
+                "Insult competitors"
+              ],
+              "answer": 0,
+              "why": "Customers always have alternatives."
+            },
+            {
+              "q": "A network effect means:",
+              "options": [
+                "The product improves as more people use it",
+                "The network is slow",
+                "Using a mobile network",
+                "Having many staff"
+              ],
+              "answer": 0,
+              "why": "More users increase value for each user."
+            },
+            {
+              "q": "Switching costs as a moat means:",
+              "options": [
+                "Customers find it costly to move to a rival",
+                "Your prices change often",
+                "You switch suppliers",
+                "You switch offices"
+              ],
+              "answer": 0,
+              "why": "Embedded data and workflows keep customers."
+            },
+            {
+              "q": "For a pre-revenue startup, good traction evidence is:",
+              "options": [
+                "Paid pilots or letters of intent",
+                "Logo design",
+                "An office lease",
+                "A trademark only"
+              ],
+              "answer": 0,
+              "why": "They show real demand before revenue."
+            },
+            {
+              "q": "Why cite sources on the market slide?",
+              "options": [
+                "To make numbers verifiable",
+                "To fill space",
+                "CAC requires it",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Sources build credibility."
+            },
+            {
+              "type": "theory",
+              "q": "Prepare the market size, traction and competition content for your pitch deck. Show a bottom-up market calculation, choose the right traction metrics for your business type and explain your moat.",
+              "why": "A strong answer gives a sourced bottom-up TAM/SAM/SOM with realistic numbers, selects appropriate metrics (e.g. MRR/churn, GMV, revenue/retention, contracts or pilots) avoiding vanity metrics, maps at least four real alternatives honestly, and explains current and future moats (network effects, switching costs, data, distribution, licences, brand)."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Delivering the Pitch and Handling Investor Q&A",
+          "subtitle": "Tell a confident story, answer hard questions and follow up well.",
+          "minutes": 25,
+          "objectives": [
+            "Structure a 3-minute and a 10-minute pitch",
+            "Prepare answers to common investor questions",
+            "Handle tough questions honestly and calmly",
+            "Follow up professionally after the pitch"
+          ],
+          "pages": [
+            {
+              "title": "Your Pitch Is a Story",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "People remember stories, not slides. Your pitch should feel like a clear, confident story with numbers that prove it."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Format",
+                    "Structure"
+                  ],
+                  "rows": [
+                    [
+                      "30-second elevator pitch",
+                      "One-liner → biggest proof point → what you're raising"
+                    ],
+                    [
+                      "3-minute pitch (demo day)",
+                      "Problem story → solution → traction → market → team → ask"
+                    ],
+                    [
+                      "10-minute investor meeting",
+                      "Full deck, with time for questions at the end (or throughout)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Practise out loud at least ten times. Time yourself. Record a video and watch it back."
+                }
+              ]
+            },
+            {
+              "title": "Questions You Must Be Ready For",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Why is this problem urgent for customers?",
+                    "How do you acquire customers, and what does it cost (CAC)?",
+                    "What are your unit economics and margins?",
+                    "Who are your competitors, and why will you win?",
+                    "Why is your team the right one?",
+                    "How much are you raising, at what terms, and what milestones will it achieve?",
+                    "What are the biggest risks — regulatory, FX, operational?",
+                    "How does your company structure look (cap table, holding company, IP ownership)?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Prepare a Q&A document with short answers and backup slides (appendix) for detailed questions."
+                }
+              ]
+            },
+            {
+              "title": "Handling Tough Questions",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Listen fully** — don't interrupt.",
+                    "**Answer directly** in the first sentence, then add detail.",
+                    "**Use numbers** where you can.",
+                    "**If you don't know, say so** — and promise to follow up with the answer.",
+                    "**Stay calm** — tough questions often mean the investor is interested."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The FX question",
+                  "text": "An investor asked: 'Your costs are in dollars, revenue in naira. What happens if the naira falls 30%?' The founder answered: 'Our gross margin falls from 42% to 31% — still positive. We've moved 60% of hosting costs to naira-billed providers and reprice quarterly.' Direct, numerical, prepared."
+                }
+              ]
+            },
+            {
+              "title": "After the Pitch",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Send a thank-you email within 24 hours with your deck and promised answers.",
+                    "Record the investor's feedback and questions in a tracker.",
+                    "Agree next steps (data room access, product demo, reference calls).",
+                    "Send short monthly updates to interested investors — traction builds trust.",
+                    "Learn from every 'no' — ask what would change their mind."
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "INVESTOR TRACKER\nInvestor         | Stage          | Last contact | Next step              | Notes\nAngel A          | Meeting held   | 03-12-2026   | Send data room access  | Likes traction\nVC Fund B        | Intro requested| 28-11-2026   | Follow up 05-12        | Focus: fintech seed\nAccelerator C    | Applied        | 20-11-2026   | Await shortlist        | Deadline 15-12"
+                }
+              ]
+            },
+            {
+              "title": "Pitch Etiquette",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Be on time — or early for virtual calls with tested audio and video.",
+                    "Research the investor's portfolio and focus areas.",
+                    "Don't exaggerate numbers; investors verify.",
+                    "Respect confidentiality of other investors' terms.",
+                    "Be clear about who decides in your team (founders agree before meetings)."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Investors invest in lines, not dots. Show them progress over time.",
+                  "author": "Mark Suster, venture capitalist"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Shark tank practice",
+                  "steps": [
+                    "In groups of three: one pitches for 3 minutes, two act as investors asking tough questions for 5 minutes.",
+                    "Rotate roles.",
+                    "Give each pitcher two strengths and one improvement."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Pitch pack",
+                  "steps": [
+                    "Write and time your 30-second and 3-minute pitches.",
+                    "Prepare a Q&A document with answers to at least ten investor questions.",
+                    "Build two appendix slides for detailed questions (e.g. unit economics, cap table).",
+                    "Create an investor tracker with at least five target investors."
+                  ],
+                  "deliverable": "A pitch pack: scripts, Q&A document, appendix slides and investor tracker."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Pitch Your Startup",
+            "youtube": "17XZGUX_9iM",
+            "intro": "Kevin Hale of Y Combinator explains how to pitch a startup clearly and memorably.",
+            "caption": "Kevin Hale - How to Pitch Your Startup — Y Combinator",
+            "watch_for": [
+              "Clarity over cleverness",
+              "Structuring the pitch",
+              "Making it memorable"
+            ],
+            "task": [
+              "Rewrite your 3-minute pitch using one principle from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Pitch formats and structures",
+              "Questions to prepare for",
+              "Handling tough questions",
+              "Following up after the pitch",
+              "Pitch etiquette"
+            ],
+            "tips": [
+              "Practise out loud ten times",
+              "Answer directly, then explain",
+              "Send monthly investor updates"
+            ],
+            "next": "Module 4 — Fundraising Strategies & Venture Capital in Nigeria."
+          },
+          "quiz": [
+            {
+              "q": "In a tough Q&A, you should first:",
+              "options": [
+                "Answer directly, then add detail",
+                "Change the topic",
+                "Argue",
+                "Stay silent"
+              ],
+              "answer": 0,
+              "why": "Direct answers build credibility."
+            },
+            {
+              "q": "If you don't know an answer, you should:",
+              "options": [
+                "Say so and follow up later",
+                "Make something up",
+                "Leave the meeting",
+                "Blame your co-founder"
+              ],
+              "answer": 0,
+              "why": "Honesty is better than guessing."
+            },
+            {
+              "q": "When should you send a thank-you email?",
+              "options": [
+                "Within 24 hours",
+                "After a month",
+                "Never",
+                "Before the meeting"
+              ],
+              "answer": 0,
+              "why": "Prompt follow-up shows professionalism."
+            },
+            {
+              "q": "Monthly investor updates help because:",
+              "options": [
+                "They show progress over time",
+                "They annoy investors",
+                "They are required by CAC",
+                "They replace pitching"
+              ],
+              "answer": 0,
+              "why": "Consistent progress builds trust."
+            },
+            {
+              "q": "A 3-minute pitch usually begins with:",
+              "options": [
+                "The problem story",
+                "The cap table",
+                "Your hobbies",
+                "Tax filings"
+              ],
+              "answer": 0,
+              "why": "The problem hooks the audience."
+            },
+            {
+              "q": "Appendix slides are for:",
+              "options": [
+                "Detailed questions",
+                "Jokes",
+                "Hiding data",
+                "Decoration"
+              ],
+              "answer": 0,
+              "why": "They support deep-dive answers."
+            },
+            {
+              "q": "Before a meeting, you should research:",
+              "options": [
+                "The investor's portfolio and focus",
+                "Their home address",
+                "Their personal finances",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Fit matters to investors."
+            },
+            {
+              "q": "An investor tracker records:",
+              "options": [
+                "Stage, last contact and next step",
+                "Staff salaries",
+                "Customer complaints",
+                "Tax returns"
+              ],
+              "answer": 0,
+              "why": "It manages the fundraising pipeline."
+            },
+            {
+              "type": "theory",
+              "q": "Write your 3-minute pitch script and list five tough investor questions with your prepared answers. Explain how you'd follow up after the meeting.",
+              "why": "A strong answer gives a structured script (problem story, solution, traction, market, team, ask) with specific numbers, five realistic tough questions (CAC, unit economics, competition, risks like FX/regulation, terms/milestones) with direct numerical answers, and a follow-up plan (24-hour thank-you, answers, data room, tracker, monthly updates)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 4,
+      "title": "Fundraising Strategies & Venture Capital in Nigeria",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "The Funding Map: From Bootstrapping to Venture Capital",
+          "subtitle": "Match the right type of money to your stage and business model.",
+          "minutes": 25,
+          "objectives": [
+            "Describe the main funding sources available to Nigerian businesses",
+            "Match funding types to business stage and model",
+            "Compare equity, debt and grants",
+            "Build a target funder list"
+          ],
+          "pages": [
+            {
+              "title": "Not All Money Is the Same",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Some money costs interest, some costs ownership, and some costs time and reporting. The right money depends on what you're building."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A neighbourhood bakery and a pan-African fintech need very different funding. **Venture capital** suits businesses that can grow very fast and very big; most SMEs grow better with revenue, loans, grants and smart partnerships."
+                }
+              ]
+            },
+            {
+              "title": "The Funding Map",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Source",
+                    "What you give",
+                    "Best for"
+                  ],
+                  "rows": [
+                    [
+                      "Bootstrapping (customer revenue)",
+                      "Nothing — but growth may be slower",
+                      "Most businesses at the start"
+                    ],
+                    [
+                      "Friends and family",
+                      "Equity or a loan; relationship risk",
+                      "Very early stage"
+                    ],
+                    [
+                      "Grants and competitions",
+                      "Time, reporting, sometimes training",
+                      "Early-stage founders; impact businesses"
+                    ],
+                    [
+                      "Bank and development finance loans",
+                      "Interest and often collateral",
+                      "Businesses with steady cash flow"
+                    ],
+                    [
+                      "Angel investors",
+                      "Equity (often via SAFE or notes)",
+                      "Pre-seed and seed startups"
+                    ],
+                    [
+                      "Accelerators",
+                      "Small equity stake for funding and support",
+                      "Early startups wanting mentorship and networks"
+                    ],
+                    [
+                      "Venture capital",
+                      "Significant equity, board involvement",
+                      "High-growth, scalable startups"
+                    ],
+                    [
+                      "Revenue-based financing",
+                      "A share of future revenue",
+                      "Businesses with recurring revenue"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Nigerian and African Funding Options",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Grants and programmes** — e.g. the Tony Elumelu Foundation Entrepreneurship Programme and corporate or donor-funded competitions.",
+                    "**Development finance** — e.g. Bank of Industry (BOI) and SMEDAN-linked programmes for SMEs.",
+                    "**Startup Act incentives** — labelled startups under the Nigeria Startup Act 2022 may access support and incentives.",
+                    "**Angel networks** — groups of individual investors who co-invest in early startups.",
+                    "**Local and international VCs and accelerators** active in African tech.",
+                    "**Regulated crowdfunding** — SEC-registered crowdfunding portals under Nigeria's crowdfunding rules."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Beware of 'grant' scams that ask for upfront processing fees. Genuine grants don't require you to pay to receive money."
+                }
+              ]
+            },
+            {
+              "title": "Equity vs Debt vs Grants",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "Equity",
+                    "Debt",
+                    "Grant"
+                  ],
+                  "rows": [
+                    [
+                      "Must be repaid?",
+                      "No",
+                      "Yes, with interest",
+                      "No (if terms met)"
+                    ],
+                    [
+                      "Give up ownership?",
+                      "Yes",
+                      "No",
+                      "No"
+                    ],
+                    [
+                      "Risk to founder",
+                      "Dilution and less control",
+                      "Repayments even in bad months; collateral",
+                      "Reporting and restricted use"
+                    ],
+                    [
+                      "Best when",
+                      "High growth, high uncertainty",
+                      "Predictable cash flow",
+                      "Fits funder's mission"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Matching money to model",
+                  "text": "A Port Harcourt bakery used a BOI-linked loan to buy ovens — cash flow could cover repayments. A logistics app raised angel equity because it needed to grow fast before reaching profit. Each chose money that fit its model."
+                }
+              ]
+            },
+            {
+              "title": "Are You Fundable — and by Whom?",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Your stage: idea, prototype, early revenue or growth?",
+                    "Your growth potential: local SME or regional/global scale?",
+                    "Your cash flow: can you service debt?",
+                    "Your structure: a clean limited company with good records?",
+                    "Your traction: what proof can you show?",
+                    "Your fit: does the funder invest in your sector, stage and country?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Build a target list of 20–40 funders who fit your stage and sector. Fundraising is a numbers game with a quality filter."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Match the money",
+                  "steps": [
+                    "Recommend funding for: a fashion boutique wanting a second shop; an edtech app with 10,000 users and no revenue; a solar installer with steady contracts; a youth NGO.",
+                    "Explain each recommendation."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Funding strategy",
+                  "steps": [
+                    "State your stage, model and how much money you need for the next 18 months.",
+                    "Choose the two or three most suitable funding types and explain why.",
+                    "Build a target list of at least 15 funders (grants, lenders, angels, accelerators or VCs) with focus and contact route.",
+                    "Identify what you must fix before approaching them (structure, records, traction)."
+                  ],
+                  "deliverable": "A funding strategy with a target funder list."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Raise Funds as a Startup in Nigeria",
+            "youtube": "LFzeSOs67lQ",
+            "intro": "NairametricsTV discusses how startups in Nigeria can raise funds, including the options available and what investors look for.",
+            "caption": "How to Raise Funds as a Startup in Nigeria! — NairametricsTV",
+            "watch_for": [
+              "Funding options in Nigeria",
+              "What local investors look for",
+              "Common founder mistakes"
+            ],
+            "task": [
+              "Add any funding source or tip from the video to your strategy."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Different types of money",
+              "The funding map",
+              "Nigerian and African funding options",
+              "Equity vs debt vs grants",
+              "Assessing fundability and fit"
+            ],
+            "tips": [
+              "VC isn't for every business",
+              "Never pay to receive a grant",
+              "Target funders who fit your stage"
+            ],
+            "next": "Lesson 2 — SAFEs, Equity Rounds and Dilution."
+          },
+          "quiz": [
+            {
+              "q": "Which funding must be repaid with interest?",
+              "options": [
+                "Debt",
+                "Equity",
+                "Grant",
+                "Bootstrapping"
+              ],
+              "answer": 0,
+              "why": "Loans are repaid with interest."
+            },
+            {
+              "q": "Venture capital is best suited to:",
+              "options": [
+                "High-growth, scalable startups",
+                "Every small shop",
+                "Hobbies",
+                "Non-profits only"
+              ],
+              "answer": 0,
+              "why": "VCs need very large potential returns."
+            },
+            {
+              "q": "A genuine grant:",
+              "options": [
+                "Doesn't require you to pay a fee to receive it",
+                "Requires an upfront fee",
+                "Is always a loan",
+                "Takes your shares"
+              ],
+              "answer": 0,
+              "why": "Upfront fees are a scam warning sign."
+            },
+            {
+              "q": "Which law created incentives for labelled startups?",
+              "options": [
+                "Nigeria Startup Act 2022",
+                "Land Use Act",
+                "Labour Act",
+                "Evidence Act"
+              ],
+              "answer": 0,
+              "why": "The Startup Act provides support for labelled startups."
+            },
+            {
+              "q": "Equity funding means giving up:",
+              "options": [
+                "Part of the ownership",
+                "Nothing",
+                "Your tax ID",
+                "Your trademark"
+              ],
+              "answer": 0,
+              "why": "Investors receive shares."
+            },
+            {
+              "q": "A business with predictable cash flow buying equipment might prefer:",
+              "options": [
+                "A loan",
+                "VC equity",
+                "Crowdfunding only",
+                "No funding"
+              ],
+              "answer": 0,
+              "why": "Steady cash flow can service debt without dilution."
+            },
+            {
+              "q": "Who regulates crowdfunding portals in Nigeria?",
+              "options": [
+                "SEC",
+                "NAFDAC",
+                "SON",
+                "NCC"
+              ],
+              "answer": 0,
+              "why": "The SEC regulates investment crowdfunding."
+            },
+            {
+              "q": "A target funder list should focus on funders who:",
+              "options": [
+                "Fit your stage, sector and country",
+                "Are the most famous",
+                "Invest only abroad",
+                "Never reply"
+              ],
+              "answer": 0,
+              "why": "Fit drives success rates."
+            },
+            {
+              "type": "theory",
+              "q": "Design a funding strategy for a business of your choice. Identify its stage and model, recommend suitable funding sources (with reasons), and explain what it must fix before approaching funders.",
+              "why": "A strong answer correctly diagnoses stage and growth potential, recommends matched sources (bootstrapping, grants, loans, angels, accelerators, VC, RBF, crowdfunding) with reasoning on cost/control/risk, warns about scams, and lists readiness fixes (clean company structure, records, compliance, traction evidence, financial model)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "SAFEs, Equity Rounds and Dilution",
+          "subtitle": "Understand the instruments investors use — and what they mean for your ownership.",
+          "minutes": 30,
+          "objectives": [
+            "Explain pre-money and post-money valuation",
+            "Calculate dilution from an equity round",
+            "Explain how SAFEs and convertible notes work",
+            "Plan ownership across several rounds"
+          ],
+          "pages": [
+            {
+              "title": "Valuation Basics",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When an investor puts money in, two numbers matter: how much the company is worth before the money, and after."
+                },
+                {
+                  "type": "code",
+                  "text": "Pre-money valuation:   ₦400,000,000\nInvestment:            ₦100,000,000\nPost-money valuation:  ₦500,000,000\nInvestor ownership = investment ÷ post-money = 100 ÷ 500 = 20%"
+                },
+                {
+                  "type": "tip",
+                  "text": "Always confirm whether a valuation quoted is pre-money or post-money — the difference changes your ownership."
+                }
+              ]
+            },
+            {
+              "title": "Dilution Explained",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Dilution** happens when new shares are issued: existing shareholders own a smaller percentage, but of a (hopefully) more valuable company."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shareholder",
+                    "Before",
+                    "After 20% round",
+                    "After 10% option pool top-up"
+                  ],
+                  "rows": [
+                    [
+                      "Founder A",
+                      "60%",
+                      "48%",
+                      "43.2%"
+                    ],
+                    [
+                      "Founder B",
+                      "40%",
+                      "32%",
+                      "28.8%"
+                    ],
+                    [
+                      "Seed investor",
+                      "—",
+                      "20%",
+                      "18%"
+                    ],
+                    [
+                      "Option pool",
+                      "—",
+                      "—",
+                      "10%"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Smaller slice, bigger cake",
+                  "text": "Owning 60% of a company worth ₦100 million is ₦60 million on paper. Owning 43% of a company worth ₦1 billion after growth is ₦430 million. Dilution is fine when the money creates more value."
+                }
+              ]
+            },
+            {
+              "title": "SAFEs and Convertible Notes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "SAFE",
+                    "Convertible note"
+                  ],
+                  "rows": [
+                    [
+                      "What it is",
+                      "Simple Agreement for Future Equity — money now, shares later",
+                      "A loan that converts into shares later"
+                    ],
+                    [
+                      "Interest",
+                      "None",
+                      "Usually yes"
+                    ],
+                    [
+                      "Maturity date",
+                      "None",
+                      "Yes — may need repayment or conversion"
+                    ],
+                    [
+                      "Key terms",
+                      "Valuation cap, discount",
+                      "Valuation cap, discount, interest, maturity"
+                    ],
+                    [
+                      "Used by",
+                      "Many early-stage startups and accelerators",
+                      "Early-stage deals, bridge rounds"
+                    ]
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "SAFE example\nInvestment: $50,000 with a $2,000,000 post-money valuation cap\nAt the next priced round, the SAFE converts at the cap (if the round's valuation is higher)\nInvestor ownership from SAFE ≈ $50,000 ÷ $2,000,000 = 2.5%"
+                }
+              ]
+            },
+            {
+              "title": "Nigerian Considerations",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "SAFEs originated in the US; in Nigeria they should be adapted by a lawyer to work with CAMA 2020 and your articles.",
+                    "Foreign investment should come through a bank so a **Certificate of Capital Importation (CCI)** is issued.",
+                    "When SAFEs convert, the company must allot shares and file returns with CAC (stamp duty on capital increases applies).",
+                    "Some startups use a foreign holding company to raise from international VCs — this has tax, legal and regulatory consequences; get advice before restructuring.",
+                    "Keep the cap table updated with all SAFEs and notes as 'fully diluted' ownership."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Stacking many SAFEs with low caps can lead to heavy, surprising dilution at conversion. Model it before signing."
+                }
+              ]
+            },
+            {
+              "title": "Planning Ownership Across Rounds",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Round",
+                    "Typical dilution",
+                    "Founders' combined stake (example)"
+                  ],
+                  "rows": [
+                    [
+                      "Start",
+                      "—",
+                      "100%"
+                    ],
+                    [
+                      "Pre-seed (SAFE)",
+                      "~10%",
+                      "90%"
+                    ],
+                    [
+                      "Seed + option pool",
+                      "~20–25%",
+                      "~68%"
+                    ],
+                    [
+                      "Series A",
+                      "~20%",
+                      "~54%"
+                    ],
+                    [
+                      "Series B",
+                      "~15%",
+                      "~46%"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Investors like founders to keep meaningful ownership so they stay motivated. Raise what you need to hit clear milestones — not as much as possible."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Do the maths",
+                  "steps": [
+                    "Pre-money ₦300 million; investment ₦75 million. Calculate post-money and investor percentage.",
+                    "If founders owned 100% before, what do they own after?",
+                    "Check answers with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Dilution model",
+                  "steps": [
+                    "Start with your current cap table.",
+                    "Model a pre-seed SAFE (choose amount and cap) and a seed round (amount and pre-money).",
+                    "Add an option pool and calculate fully diluted ownership after each step.",
+                    "Write how much you'd raise in each round and the milestone it would achieve."
+                  ],
+                  "deliverable": "A multi-round dilution model with milestones."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How SAFEs and Convertible Notes Work",
+            "youtube": "PtTDmeU-Kok",
+            "intro": "Carta explains startup financing basics, including how SAFEs and convertible notes work.",
+            "caption": "Startup Financing 101: How SAFEs and Convertible Notes Work — Carta",
+            "watch_for": [
+              "How conversion works",
+              "Valuation caps and discounts",
+              "Differences between SAFEs and notes"
+            ],
+            "task": [
+              "Check your SAFE assumptions in your dilution model against the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Pre-money and post-money valuation",
+              "Dilution",
+              "SAFEs and convertible notes",
+              "Nigerian considerations",
+              "Planning ownership across rounds"
+            ],
+            "tips": [
+              "Confirm pre- vs post-money",
+              "Model SAFE conversion before signing",
+              "Raise for milestones"
+            ],
+            "next": "Lesson 3 — Term Sheets, Due Diligence and Closing the Round."
+          },
+          "quiz": [
+            {
+              "q": "Post-money valuation equals:",
+              "options": [
+                "Pre-money + investment",
+                "Pre-money − investment",
+                "Investment only",
+                "Revenue × 2"
+              ],
+              "answer": 0,
+              "why": "Post-money includes the new money."
+            },
+            {
+              "q": "With ₦100m invested at ₦500m post-money, the investor owns:",
+              "options": [
+                "20%",
+                "10%",
+                "50%",
+                "25%"
+              ],
+              "answer": 0,
+              "why": "100 ÷ 500 = 20%."
+            },
+            {
+              "q": "A SAFE gives the investor:",
+              "options": [
+                "The right to future equity",
+                "Immediate interest payments",
+                "A bank loan",
+                "A trademark"
+              ],
+              "answer": 0,
+              "why": "SAFEs convert into shares later."
+            },
+            {
+              "q": "Which instrument usually carries interest?",
+              "options": [
+                "Convertible note",
+                "SAFE",
+                "Grant",
+                "Bootstrapping"
+              ],
+              "answer": 0,
+              "why": "Convertible notes are debt until converted."
+            },
+            {
+              "q": "A valuation cap sets:",
+              "options": [
+                "The maximum valuation at which a SAFE converts",
+                "The minimum tax",
+                "The founders' salary",
+                "The share price forever"
+              ],
+              "answer": 0,
+              "why": "It protects early investors' conversion price."
+            },
+            {
+              "q": "Foreign investment should come through a bank so you receive:",
+              "options": [
+                "A Certificate of Capital Importation",
+                "A NAFDAC number",
+                "A trademark",
+                "A TCC"
+              ],
+              "answer": 0,
+              "why": "The CCI supports later repatriation."
+            },
+            {
+              "q": "Dilution means:",
+              "options": [
+                "Existing owners' percentage falls when new shares are issued",
+                "The company loses money",
+                "Taxes rise",
+                "Directors resign"
+              ],
+              "answer": 0,
+              "why": "New shares reduce existing percentages."
+            },
+            {
+              "q": "Why model several SAFEs before signing?",
+              "options": [
+                "Stacked SAFEs can cause surprising dilution",
+                "It's illegal not to",
+                "To avoid investors",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Conversion of many SAFEs can heavily dilute founders."
+            },
+            {
+              "type": "theory",
+              "q": "Model a pre-seed SAFE and a seed equity round for your startup. Show the valuations, investment amounts and ownership after each round, and explain the Nigerian legal steps needed when the SAFE converts.",
+              "why": "A strong answer calculates SAFE ownership (investment ÷ cap), seed post-money and investor %, applies dilution to founders and option pool correctly, and explains legal steps: lawyer-adapted SAFE under CAMA, capital importation via bank with CCI for foreign money, increase in share capital and stamp duty, allotment and CAC returns, PSC and cap table updates."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Term Sheets, Due Diligence and Closing the Round",
+          "subtitle": "Read the key terms, survive due diligence and get the money in the bank.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the key economic and control terms in a term sheet",
+            "Prepare for investor due diligence",
+            "Describe the documents signed at closing",
+            "Avoid common fundraising mistakes"
+          ],
+          "pages": [
+            {
+              "title": "What a Term Sheet Is",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A term sheet is a short summary of the main deal terms. Most of it isn't binding — but it shapes everything that follows."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Once signed, lawyers turn the term sheet into full documents (subscription agreement, shareholders' agreement, amended articles). Usually only confidentiality, exclusivity and costs clauses are binding at term sheet stage."
+                }
+              ]
+            },
+            {
+              "title": "Key Economic Terms",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Term",
+                    "Meaning",
+                    "Founder-friendly version"
+                  ],
+                  "rows": [
+                    [
+                      "Valuation",
+                      "Pre- or post-money value of the company",
+                      "Clear and fair for your traction"
+                    ],
+                    [
+                      "Amount",
+                      "How much is invested",
+                      "Enough to reach the next milestone"
+                    ],
+                    [
+                      "Liquidation preference",
+                      "Who gets paid first on a sale or wind-up",
+                      "1x non-participating"
+                    ],
+                    [
+                      "Option pool",
+                      "Shares reserved for staff",
+                      "Sized to the real hiring plan"
+                    ],
+                    [
+                      "Anti-dilution",
+                      "Protection if later rounds are at lower prices",
+                      "Broad-based weighted average (not full ratchet)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Why liquidation preference matters",
+                  "text": "An investor put in ₦200 million with a 1x preference. The company later sold for ₦250 million. The investor received its ₦200 million first; the remaining ₦50 million was shared. With a 2x preference, the investor would have taken everything."
+                }
+              ]
+            },
+            {
+              "title": "Key Control Terms",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Board seats** — who appoints directors (e.g. 2 founders, 1 investor).",
+                    "**Protective provisions / reserved matters** — decisions needing investor consent (selling the company, new share classes, big debts).",
+                    "**Pro-rata rights** — investor's right to invest in future rounds to keep its percentage.",
+                    "**Information rights** — monthly or quarterly reports and annual accounts.",
+                    "**Founder vesting** — founders' shares vest over time (often reset or confirmed at funding).",
+                    "**Drag-along and tag-along** — rules for selling the company."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Founders should keep board control at early stages where possible. Negotiate the list of reserved matters carefully — too many can slow every decision."
+                }
+              ]
+            },
+            {
+              "title": "Due Diligence and Closing",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Sign the term sheet (with exclusivity for a set period).",
+                    "Open your data room: corporate, ownership, compliance, IP, contracts, financials.",
+                    "Answer legal, financial and commercial due diligence questions.",
+                    "Fix issues found (e.g. missing filings, unassigned IP).",
+                    "Negotiate and sign final documents: subscription agreement, shareholders' agreement, amended articles, board resolutions.",
+                    "Receive funds (through a bank, with CCI for foreign investment).",
+                    "Allot shares, pay stamp duty and file returns with CAC; update PSC and cap table."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Deals often slow down or fail in due diligence because of messy records. Clean up before you raise (see the legal vault lessons in course 4)."
+                }
+              ]
+            },
+            {
+              "title": "Common Fundraising Mistakes",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Raising without a clear use of funds and milestones.",
+                    "Signing a term sheet without a lawyer.",
+                    "Accepting high valuations with harsh terms (e.g. 2x participating preference, full ratchet).",
+                    "Stopping customer work during fundraising — traction drops.",
+                    "Talking to one investor at a time for months.",
+                    "Spending the money before it's in the bank."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "The best time to raise money is when you don't desperately need it.",
+                  "author": "Common investor advice"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Good term or red flag?",
+                  "steps": [
+                    "Classify each: 1x non-participating preference; full ratchet anti-dilution; one investor board seat out of three; investor veto on all hiring; standard information rights.",
+                    "Explain your reasoning."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Term sheet review and closing checklist",
+                  "steps": [
+                    "Draft a simple term sheet for your seed round (valuation, amount, preference, board, pool, pro-rata, information rights).",
+                    "Mark which terms you'd negotiate and your fallback position.",
+                    "Write a closing checklist from term sheet to CAC filings.",
+                    "List three due diligence issues you would fix before starting."
+                  ],
+                  "deliverable": "A draft term sheet, negotiation notes and a closing checklist."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Startup Term Sheets Explained by a Lawyer",
+            "youtube": "W01Qm64kvSs",
+            "intro": "Carta's startup funding series has a lawyer explain the offering terms in a startup term sheet.",
+            "caption": "Startup term sheet explained by a lawyer (Part 1, Offering Terms) — Carta",
+            "watch_for": [
+              "Valuation and amount",
+              "Liquidation preferences",
+              "Which terms matter most"
+            ],
+            "task": [
+              "Update your draft term sheet using one insight from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What a term sheet is",
+              "Key economic terms",
+              "Key control terms",
+              "Due diligence and closing steps",
+              "Common fundraising mistakes"
+            ],
+            "tips": [
+              "Prefer 1x non-participating",
+              "Keep early board control",
+              "Clean records before you raise"
+            ],
+            "next": "Module 5 — Growth Scaling & Exit Strategy Frameworks."
+          },
+          "quiz": [
+            {
+              "q": "Most of a term sheet is:",
+              "options": [
+                "Non-binding, except clauses like confidentiality and exclusivity",
+                "Fully binding",
+                "Filed with CAC",
+                "A tax document"
+              ],
+              "answer": 0,
+              "why": "Final documents create binding obligations."
+            },
+            {
+              "q": "A founder-friendly liquidation preference is:",
+              "options": [
+                "1x non-participating",
+                "3x participating",
+                "Full ratchet",
+                "Unlimited"
+              ],
+              "answer": 0,
+              "why": "It returns the investor's money first without double-dipping."
+            },
+            {
+              "q": "Pro-rata rights let investors:",
+              "options": [
+                "Invest in future rounds to keep their percentage",
+                "Take all profits",
+                "Fire founders",
+                "Avoid tax"
+              ],
+              "answer": 0,
+              "why": "They protect ownership in later rounds."
+            },
+            {
+              "q": "Which anti-dilution protection is more founder-friendly?",
+              "options": [
+                "Broad-based weighted average",
+                "Full ratchet",
+                "None of the above",
+                "Double ratchet"
+              ],
+              "answer": 0,
+              "why": "Weighted average adjusts less harshly."
+            },
+            {
+              "q": "After receiving funds, the company must:",
+              "options": [
+                "Allot shares and file returns with CAC",
+                "Do nothing",
+                "Close its account",
+                "Change its name"
+              ],
+              "answer": 0,
+              "why": "Share issues must be recorded and filed."
+            },
+            {
+              "q": "Reserved matters are:",
+              "options": [
+                "Decisions needing investor consent",
+                "Restaurant bookings",
+                "Tax exemptions",
+                "Staff holidays"
+              ],
+              "answer": 0,
+              "why": "They give investors protective control."
+            },
+            {
+              "q": "Why do deals fail in due diligence?",
+              "options": [
+                "Messy records and undisclosed issues",
+                "Too much organisation",
+                "Good traction",
+                "Clean filings"
+              ],
+              "answer": 0,
+              "why": "Gaps undermine trust and slow deals."
+            },
+            {
+              "q": "A common fundraising mistake is:",
+              "options": [
+                "Spending money before it's in the bank",
+                "Keeping records clean",
+                "Using a lawyer",
+                "Having clear milestones"
+              ],
+              "answer": 0,
+              "why": "Deals can fall through before closing."
+            },
+            {
+              "type": "theory",
+              "q": "Explain the key economic and control terms of a seed-round term sheet, identify which terms you'd negotiate hardest, and describe the steps from signed term sheet to money in the bank and CAC filings.",
+              "why": "A strong answer explains valuation, amount, liquidation preference (prefer 1x non-participating), option pool, anti-dilution (prefer weighted average), board seats, reserved matters, pro-rata and information rights, vesting, drag/tag; justifies negotiation priorities; and lists closing steps (exclusivity, data room, DD, fixes, subscription agreement/SHA/articles/resolutions, funds via bank with CCI, allotment, stamp duty, CAC returns, PSC and cap table updates)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 5,
+      "title": "Growth Scaling & Exit Strategy Frameworks",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Scaling Operations Across States",
+          "subtitle": "Expand to new cities and states without breaking quality, cash or compliance.",
+          "minutes": 30,
+          "objectives": [
+            "Decide when a business is ready to expand",
+            "Choose an expansion model (branch, franchise, partner, online)",
+            "Plan multi-state compliance and operations",
+            "Build a phased expansion plan"
+          ],
+          "pages": [
+            {
+              "title": "Growth vs Scale",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Growth adds revenue by adding costs at the same rate. Scale adds revenue much faster than costs."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Opening a second branch that needs a second manager, second rent and second set of everything is growth. Building systems, brand and technology so each new location is cheaper and faster to launch is **scale**."
+                },
+                {
+                  "type": "quote",
+                  "text": "Scaling is a system, not a feeling.",
+                  "author": "Vusi Thembekwayo, South African entrepreneur and investor"
+                }
+              ]
+            },
+            {
+              "title": "Are You Ready to Expand?",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Your first location is consistently profitable (not just busy).",
+                    "Core workflows are documented in SOPs (Module 1).",
+                    "Unit economics are positive and understood (Module 2).",
+                    "You have managers who can run things without you.",
+                    "Cash or funding covers the expansion plus a buffer.",
+                    "Demand evidence exists in the new location."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Expanding to fix a struggling first location usually creates two struggling locations."
+                }
+              ]
+            },
+            {
+              "title": "Expansion Models",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Model",
+                    "Pros",
+                    "Cons"
+                  ],
+                  "rows": [
+                    [
+                      "Company-owned branches",
+                      "Full control of quality and brand",
+                      "Capital-intensive; slower"
+                    ],
+                    [
+                      "Franchising",
+                      "Faster growth with partners' capital",
+                      "Needs strong systems, brand and legal agreements"
+                    ],
+                    [
+                      "Distribution / agency partners",
+                      "Low cost, local knowledge",
+                      "Less control over customer experience"
+                    ],
+                    [
+                      "Online-first + delivery partners",
+                      "Reach many states without shops",
+                      "Logistics costs and delivery reliability"
+                    ],
+                    [
+                      "Hub-and-spoke",
+                      "Central production, small outlets",
+                      "Requires efficient logistics"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Multi-State Compliance",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Your CAC registration covers all of Nigeria — but update CAC if the registered office or principal place of business changes.",
+                    "Register staff in each state for **PAYE** with that state's Internal Revenue Service (PAYE is paid where employees live).",
+                    "Get **state and local permits** — business premises, signage, environmental and health permits vary by state.",
+                    "Check sector licences for location-specific conditions (e.g. pharmacies, schools, food premises).",
+                    "Update your licence register and compliance calendar for each location."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Lagos to Abuja",
+                  "text": "A Lagos laundry chain opened in Abuja. It registered Abuja staff for PAYE with the FCT Internal Revenue Service, obtained FCT business premises and signage permits, and copied its Lagos SOPs with a two-week training programme for new staff. The Abuja branch broke even in month five."
+                }
+              ]
+            },
+            {
+              "title": "A Phased Expansion Plan",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Validate** — test demand in the new city (pop-ups, online orders, partners).",
+                    "**Prepare** — SOPs, training, manager hire, supplier and logistics setup.",
+                    "**Comply** — state registrations, permits and licences.",
+                    "**Launch** — soft launch, then full launch with local marketing.",
+                    "**Measure** — weekly dashboard: sales, margin, customer feedback, cash.",
+                    "**Decide** — scale further, fix or close by a set date."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Set clear success targets before launch (e.g. 'break even within 6 months'). It makes the hard decision to fix or close easier."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Pick a model",
+                  "steps": [
+                    "Recommend an expansion model for: a popular suya spot; an online skincare brand; a tutoring centre; a phone repair business.",
+                    "Explain the main risk of each choice."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Expansion plan",
+                  "steps": [
+                    "Score your readiness using the checklist.",
+                    "Choose a target city/state and an expansion model.",
+                    "List compliance steps for that state (PAYE, permits, licences).",
+                    "Write a six-phase plan with dates, budget and success targets."
+                  ],
+                  "deliverable": "A phased expansion plan for one new location."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Scaling Is a System",
+            "youtube": "6oL7UK6p3bU",
+            "intro": "Vusi Thembekwayo explains why scaling a business requires systems rather than effort alone.",
+            "caption": "Scaling is a System, Not a Feeling. — Vusi Thembekwayo",
+            "watch_for": [
+              "Difference between growth and scale",
+              "Systems that enable scale",
+              "Founder mindset shifts"
+            ],
+            "task": [
+              "Add one system from the video to your expansion plan's 'Prepare' phase."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Growth vs scale",
+              "Expansion readiness",
+              "Expansion models",
+              "Multi-state compliance",
+              "A phased expansion plan"
+            ],
+            "tips": [
+              "Fix the first location first",
+              "PAYE follows where staff live",
+              "Set success targets before launch"
+            ],
+            "next": "Lesson 2 — Building Culture and Teams That Scale."
+          },
+          "quiz": [
+            {
+              "q": "Scale means:",
+              "options": [
+                "Revenue grows faster than costs",
+                "Costs grow faster than revenue",
+                "Opening shops randomly",
+                "Hiring without plans"
+              ],
+              "answer": 0,
+              "why": "Scale improves efficiency as you grow."
+            },
+            {
+              "q": "Which is a sign you're ready to expand?",
+              "options": [
+                "First location is consistently profitable",
+                "First location is losing money",
+                "No SOPs",
+                "No managers"
+              ],
+              "answer": 0,
+              "why": "A proven model is the base for expansion."
+            },
+            {
+              "q": "Franchising requires:",
+              "options": [
+                "Strong systems, brand and legal agreements",
+                "No documentation",
+                "No brand",
+                "Only cash"
+              ],
+              "answer": 0,
+              "why": "Franchisees must replicate your model reliably."
+            },
+            {
+              "q": "PAYE for staff in a new state is paid to:",
+              "options": [
+                "That state's Internal Revenue Service",
+                "CAC",
+                "NAFDAC",
+                "The head office state only"
+              ],
+              "answer": 0,
+              "why": "PAYE goes to the state where employees reside."
+            },
+            {
+              "q": "Does CAC registration cover operating in all Nigerian states?",
+              "options": [
+                "Yes",
+                "No, you register in each state",
+                "Only in Lagos",
+                "Only online"
+              ],
+              "answer": 0,
+              "why": "CAC registration is national; state permits are separate."
+            },
+            {
+              "q": "Expanding to fix a struggling first location usually:",
+              "options": [
+                "Creates two struggling locations",
+                "Fixes everything",
+                "Reduces costs",
+                "Is best practice"
+              ],
+              "answer": 0,
+              "why": "Problems multiply with expansion."
+            },
+            {
+              "q": "Hub-and-spoke means:",
+              "options": [
+                "Central production with small outlets",
+                "Only one shop",
+                "Selling bicycles",
+                "No logistics"
+              ],
+              "answer": 0,
+              "why": "A central hub supplies outlets."
+            },
+            {
+              "q": "Why set success targets before launch?",
+              "options": [
+                "To make fix-or-close decisions easier",
+                "For decoration",
+                "CAC requires it",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Pre-set targets reduce bias."
+            },
+            {
+              "type": "theory",
+              "q": "Create an expansion plan for taking a successful Nigerian business into a new state. Assess readiness, choose an expansion model, list compliance steps and define success targets.",
+              "why": "A strong answer applies the readiness checklist (profitability, SOPs, unit economics, managers, cash, demand evidence), justifies a model (branch, franchise, partner, online, hub-and-spoke), lists compliance (CAC updates, state PAYE, premises/signage/health permits, sector licences, licence register) and sets phased steps with measurable targets and a decision date."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Building Culture and Teams That Scale",
+          "subtitle": "Hire, organise and lead a growing team without losing what made you great.",
+          "minutes": 25,
+          "objectives": [
+            "Define company values that guide decisions",
+            "Design an organisation structure for the next stage",
+            "Build a repeatable hiring and onboarding process",
+            "Use simple performance systems"
+          ],
+          "pages": [
+            {
+              "title": "Culture Is What Happens When You're Not There",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "With five people, the founder sets the culture by example. With fifty, culture must be written, taught and rewarded."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Culture** is the shared behaviours and decisions in your company. **Values** are the few principles that guide those decisions. Good values are specific enough to settle real disagreements."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Vague value",
+                    "Useful value"
+                  ],
+                  "rows": [
+                    [
+                      "'Excellence'",
+                      "'We fix customer problems within 24 hours, even when it's not our fault.'"
+                    ],
+                    [
+                      "'Integrity'",
+                      "'We never promise a delivery date we can't meet.'"
+                    ],
+                    [
+                      "'Teamwork'",
+                      "'We share mistakes early so others can learn.'"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Structure for the Next Stage",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**1–10 people:** founders do many roles; clear ownership of key areas.",
+                    "**10–30 people:** team leads for operations, sales, finance and product.",
+                    "**30–100 people:** department heads, middle managers and formal HR processes.",
+                    "Each person should know **who they report to** and **what success looks like** in their role."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Hire or promote managers before you desperately need them. A founder managing 15 direct reports becomes the bottleneck."
+                }
+              ]
+            },
+            {
+              "title": "Hiring and Onboarding",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Write a scorecard: the role's purpose, outcomes in 6–12 months and key skills.",
+                    "Advertise clearly with pay range and location (remote/hybrid/on-site).",
+                    "Screen with a short task related to the real work.",
+                    "Interview with structured questions and at least two interviewers.",
+                    "Check references.",
+                    "Make a written offer and contract (Module 5 of course 4).",
+                    "Onboard with a 30-60-90 day plan, SOP training and a buddy."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The task that beat the CV",
+                  "text": "A logistics startup asked dispatcher candidates to plan routes for 15 sample deliveries in 30 minutes. The best performer had a less impressive CV but became the company's top operations lead within a year."
+                }
+              ]
+            },
+            {
+              "title": "Simple Performance Systems",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "How it works"
+                  ],
+                  "rows": [
+                    [
+                      "Clear goals (OKRs or targets)",
+                      "Each team has 3–5 measurable goals per quarter"
+                    ],
+                    [
+                      "Weekly one-on-ones",
+                      "15–30 minutes between manager and team member"
+                    ],
+                    [
+                      "Dashboards",
+                      "Key numbers visible to the team (sales, delivery time, complaints)"
+                    ],
+                    [
+                      "Quarterly reviews",
+                      "Feedback, recognition and development plans"
+                    ],
+                    [
+                      "Recognition",
+                      "Celebrate behaviours that match your values"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Tolerating a high performer who breaks your values teaches everyone that values don't matter."
+                }
+              ]
+            },
+            {
+              "title": "Retaining Good People",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Pay fairly and on time — always.",
+                    "Comply with pension, NSITF and other statutory obligations.",
+                    "Offer growth: training, promotions and new responsibilities.",
+                    "Consider an employee share option plan (ESOP) for key staff.",
+                    "Ask for feedback and act on it.",
+                    "Make expectations clear and the workplace respectful."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Exit interviews are free consulting. Ask leavers what would have made them stay."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Make values useful",
+                  "steps": [
+                    "Rewrite these vague values into specific behaviours: 'Customer first', 'Hard work', 'Respect'.",
+                    "Share with a classmate and pick the clearest version."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "People plan",
+                  "steps": [
+                    "Write three to five specific company values.",
+                    "Draw your organisation chart today and in 18 months.",
+                    "Write a scorecard for your next key hire.",
+                    "Draft a 30-60-90 day onboarding plan for that role."
+                  ],
+                  "deliverable": "Values, current and future org charts, a role scorecard and an onboarding plan."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Scale a Startup Team",
+            "youtube": "AjGE_KY6ERo",
+            "intro": "Slidebean explains how startups scale their teams, including hiring, structure and keeping culture as the company grows.",
+            "caption": "How to Scale a Startup Team — Slidebean",
+            "watch_for": [
+              "When to add managers",
+              "Hiring order",
+              "Keeping culture while growing"
+            ],
+            "task": [
+              "Adjust your future org chart using one idea from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Culture and useful values",
+              "Organisation structure by stage",
+              "Hiring and onboarding",
+              "Simple performance systems",
+              "Retaining good people"
+            ],
+            "tips": [
+              "Make values specific",
+              "Hire managers early",
+              "Never tolerate value-breakers"
+            ],
+            "next": "Lesson 3 — Strategic Partnerships and Exit Strategies."
+          },
+          "quiz": [
+            {
+              "q": "A useful company value is:",
+              "options": [
+                "Specific enough to guide real decisions",
+                "One vague word",
+                "A secret",
+                "A slogan only"
+              ],
+              "answer": 0,
+              "why": "Specific values settle real disagreements."
+            },
+            {
+              "q": "A role scorecard describes:",
+              "options": [
+                "Purpose, outcomes and key skills",
+                "Football results",
+                "Tax returns",
+                "Office layout"
+              ],
+              "answer": 0,
+              "why": "It defines what success looks like."
+            },
+            {
+              "q": "A 30-60-90 day plan is used for:",
+              "options": [
+                "Onboarding new hires",
+                "Paying taxes",
+                "Registering trademarks",
+                "Filing returns"
+              ],
+              "answer": 0,
+              "why": "It structures early goals for new staff."
+            },
+            {
+              "q": "Why hire managers before you desperately need them?",
+              "options": [
+                "To avoid the founder becoming a bottleneck",
+                "To spend more",
+                "It's required by law",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Managers take load as the team grows."
+            },
+            {
+              "q": "Weekly one-on-ones are:",
+              "options": [
+                "Short meetings between manager and team member",
+                "Annual parties",
+                "Board meetings",
+                "Tax audits"
+              ],
+              "answer": 0,
+              "why": "They support feedback and alignment."
+            },
+            {
+              "q": "Tolerating a high performer who breaks values:",
+              "options": [
+                "Teaches that values don't matter",
+                "Strengthens culture",
+                "Is always fine",
+                "Improves retention"
+              ],
+              "answer": 0,
+              "why": "Actions define real culture."
+            },
+            {
+              "q": "An ESOP gives staff:",
+              "options": [
+                "Options to own company shares",
+                "Free lunch only",
+                "Tax exemptions",
+                "Extra leave"
+              ],
+              "answer": 0,
+              "why": "It aligns staff with company success."
+            },
+            {
+              "q": "Exit interviews help you:",
+              "options": [
+                "Learn why people leave",
+                "Punish leavers",
+                "Avoid feedback",
+                "Hire faster"
+              ],
+              "answer": 0,
+              "why": "They reveal fixable problems."
+            },
+            {
+              "type": "theory",
+              "q": "Design a people plan for a business growing from 8 to 40 employees in 18 months. Include values, structure, hiring process, performance system and retention measures.",
+              "why": "A strong answer writes specific values, shows evolving structure (team leads/department heads, clear reporting), a repeatable hiring process (scorecard, task, structured interviews, references, contracts, 30-60-90 onboarding), a performance system (goals/OKRs, one-on-ones, dashboards, reviews, recognition) and retention measures (fair, on-time pay, statutory compliance, growth, ESOP, feedback)."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Strategic Partnerships and Exit Strategies",
+          "subtitle": "Grow through partners — and plan how owners and investors will eventually realise value.",
+          "minutes": 25,
+          "objectives": [
+            "Identify partnership types that accelerate growth",
+            "Structure partnerships with clear agreements",
+            "Describe the main exit routes for Nigerian businesses",
+            "Prepare a business to be exit-ready"
+          ],
+          "pages": [
+            {
+              "title": "Partnerships: Borrowed Strength",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The right partner can give you customers, distribution or credibility that would take years to build alone."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Partnership type",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Distribution",
+                      "A snack brand sells through a supermarket chain or a delivery app"
+                    ],
+                    [
+                      "Co-marketing",
+                      "A fintech and a telco run a joint promotion"
+                    ],
+                    [
+                      "Technology / integration",
+                      "An invoicing app integrates with a bank's business account"
+                    ],
+                    [
+                      "Supply",
+                      "A long-term supply deal with a farmers' cooperative"
+                    ],
+                    [
+                      "Joint venture",
+                      "Two companies form a new entity for a specific project"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Making Partnerships Work",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clear goal for both sides — what does each partner gain?",
+                    "Named owners on each side.",
+                    "Written agreement: scope, revenue share, data sharing, IP, exclusivity, duration and exit.",
+                    "Shared metrics reviewed monthly.",
+                    "Start with a pilot before a long exclusive commitment."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Avoid long exclusive deals with partners who haven't proven they can deliver. Exclusivity should be earned with performance."
+                }
+              ]
+            },
+            {
+              "title": "Exit Routes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Exit route",
+                    "What happens",
+                    "Typical for"
+                  ],
+                  "rows": [
+                    [
+                      "Trade sale / acquisition",
+                      "Another company buys your business",
+                      "Most startup and SME exits"
+                    ],
+                    [
+                      "Merger",
+                      "Two companies combine",
+                      "Consolidating competitors"
+                    ],
+                    [
+                      "Secondary sale",
+                      "Existing shareholders sell shares to new investors",
+                      "Early investors and founders taking partial liquidity"
+                    ],
+                    [
+                      "Management buyout",
+                      "Managers buy the business from owners",
+                      "Mature SMEs and family businesses"
+                    ],
+                    [
+                      "IPO / listing",
+                      "Shares listed on a stock exchange (e.g. NGX)",
+                      "Large, well-governed companies"
+                    ],
+                    [
+                      "Succession",
+                      "Business passes to family or chosen successors",
+                      "Family businesses"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Mergers and acquisitions above certain thresholds in Nigeria must be notified to and approved by the Federal Competition and Consumer Protection Commission (FCCPC)."
+                }
+              ]
+            },
+            {
+              "title": "Becoming Exit-Ready",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Clean records** — audited accounts, CAC filings, tax compliance (TCC), licences.",
+                    "**Recurring revenue** — subscriptions and long-term contracts increase value.",
+                    "**Reduced founder dependence** — managers and SOPs run the business.",
+                    "**Protected IP** — trademarks registered, code and designs assigned.",
+                    "**Clean cap table** — signed SHA, vesting, no disputes.",
+                    "**Strategic relationships** — partners who might become buyers."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The acquisition that almost failed",
+                  "text": "A Nigerian payments startup received an acquisition offer from a larger fintech. Due diligence found unassigned code from early freelancers and three years of late CAC filings. Fixing them delayed the deal by four months and reduced the price. Exit readiness is built years before the exit."
+                }
+              ]
+            },
+            {
+              "title": "Valuation Drivers at Exit",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Increases value",
+                    "Decreases value"
+                  ],
+                  "rows": [
+                    [
+                      "Strong growth and profitability",
+                      "Declining or volatile revenue"
+                    ],
+                    [
+                      "Recurring, diversified revenue",
+                      "Dependence on one big customer"
+                    ],
+                    [
+                      "Strong management team",
+                      "Everything depends on the founder"
+                    ],
+                    [
+                      "Clean compliance and IP",
+                      "Tax, regulatory or legal issues"
+                    ],
+                    [
+                      "Strategic fit for buyer",
+                      "No clear buyer rationale"
+                    ]
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Build a business you'd want to buy.",
+                  "author": "DGG Academy Business Desk"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Who would buy it?",
+                  "steps": [
+                    "Pick a Nigerian startup or SME you know.",
+                    "List three possible acquirers and why each might buy it.",
+                    "Name two things that would reduce its value in due diligence."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Partnership and exit plan",
+                  "steps": [
+                    "List three potential strategic partners for your business with the value each could bring.",
+                    "Draft key terms for a pilot partnership with one of them.",
+                    "Choose your most likely exit route in 5–10 years and explain why.",
+                    "Score your exit readiness on the six areas and list the top three fixes."
+                  ],
+                  "deliverable": "A partnership pipeline, pilot terms and an exit readiness plan."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How Startup Exits Work",
+            "youtube": "LBTKgvnTyYw",
+            "intro": "Slidebean explains how startup exits work, from acquisitions to IPOs, and what founders and investors receive.",
+            "caption": "How do startup exits work? — Slidebean",
+            "watch_for": [
+              "Types of exits",
+              "How proceeds are shared",
+              "What makes a company attractive to buyers"
+            ],
+            "task": [
+              "Update your exit readiness plan using one point from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Types of strategic partnerships",
+              "Making partnerships work",
+              "Exit routes",
+              "Becoming exit-ready",
+              "Valuation drivers at exit"
+            ],
+            "tips": [
+              "Pilot before exclusivity",
+              "Exit readiness is built years early",
+              "Build a business you'd want to buy"
+            ],
+            "next": "Course complete! You now have the operations, finance, pitch, fundraising and scale frameworks to grow a Nigerian business with confidence."
+          },
+          "quiz": [
+            {
+              "q": "A distribution partnership example is:",
+              "options": [
+                "Selling through a supermarket chain",
+                "Hiring a cleaner",
+                "Filing taxes",
+                "Registering a trademark"
+              ],
+              "answer": 0,
+              "why": "Partners extend your reach to customers."
+            },
+            {
+              "q": "Before a long exclusive partnership, you should:",
+              "options": [
+                "Run a pilot",
+                "Sign immediately",
+                "Give away IP",
+                "Skip agreements"
+              ],
+              "answer": 0,
+              "why": "Pilots prove the partner can deliver."
+            },
+            {
+              "q": "The most common exit for startups and SMEs is:",
+              "options": [
+                "Trade sale / acquisition",
+                "IPO",
+                "Closing down",
+                "Lottery"
+              ],
+              "answer": 0,
+              "why": "Most exits are acquisitions."
+            },
+            {
+              "q": "Which body approves large mergers in Nigeria?",
+              "options": [
+                "FCCPC",
+                "NAFDAC",
+                "SON",
+                "NCC"
+              ],
+              "answer": 0,
+              "why": "The FCCPC reviews mergers above thresholds."
+            },
+            {
+              "q": "Which increases exit value?",
+              "options": [
+                "Recurring, diversified revenue",
+                "Dependence on one customer",
+                "Founder doing everything",
+                "Late filings"
+              ],
+              "answer": 0,
+              "why": "Predictable, diversified revenue lowers buyer risk."
+            },
+            {
+              "q": "A management buyout means:",
+              "options": [
+                "Managers buy the business from owners",
+                "Customers buy shares",
+                "The government takes over",
+                "Staff resign"
+              ],
+              "answer": 0,
+              "why": "Management acquires ownership."
+            },
+            {
+              "q": "Unassigned code from freelancers can:",
+              "options": [
+                "Delay a deal and reduce price",
+                "Increase value",
+                "Be ignored",
+                "Speed up closing"
+              ],
+              "answer": 0,
+              "why": "Buyers need clean IP ownership."
+            },
+            {
+              "q": "A secondary sale involves:",
+              "options": [
+                "Existing shareholders selling shares to new investors",
+                "Selling second-hand goods",
+                "A second branch",
+                "A tax refund"
+              ],
+              "answer": 0,
+              "why": "It provides liquidity without the company issuing shares."
+            },
+            {
+              "type": "theory",
+              "q": "Describe a partnership strategy and an exit strategy for your business. Include partnership types, key agreement terms, your most likely exit route and the steps to become exit-ready.",
+              "why": "A strong answer proposes relevant partnership types with clear mutual value, key terms (scope, revenue share, data, IP, exclusivity, duration, exit, pilot), selects a realistic exit route (trade sale, merger, secondary, MBO, IPO, succession) with reasoning including FCCPC where relevant, and lists exit-readiness steps (clean records, recurring revenue, reduced founder dependence, protected IP, clean cap table, strategic relationships)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

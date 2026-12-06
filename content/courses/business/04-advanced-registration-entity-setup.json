@@ -1,0 +1,4501 @@
+{
+  "course_id": 4,
+  "course_title": "Advanced Business Registration & Corporate Entity Setup Sprints",
+  "what_you_learn": [
+    "Validate demand and run a feasibility study before spending",
+    "Map business risks and build a Business Model Canvas",
+    "Choose between business name and company on liability, tax and investor grounds",
+    "Draft MEMART clauses, board resolutions and minutes",
+    "Search and register trademarks and protect your brand and IP",
+    "Structure shareholders agreements, NDAs and a legal document vault"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Feasibility & Business Model Canvas (BMC)",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Feasibility & Market Validation: Prove Demand Before You Spend",
+          "subtitle": "Test whether customers will truly pay — before registering, renting or buying stock.",
+          "minutes": 30,
+          "objectives": [
+            "Explain the four parts of a feasibility study",
+            "Estimate market size using a simple top-down and bottom-up method",
+            "Run low-cost validation tests with real customers",
+            "Decide go, pivot or stop based on evidence"
+          ],
+          "pages": [
+            {
+              "title": "Why Most New Businesses Fail Quietly",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Most failed businesses didn't fail because the founder was lazy. They failed because they built something not enough people would pay for, at a price that covered costs."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **feasibility study** answers one question with evidence: **can this business work, here, now, with the resources I have?** It comes before the business plan and before heavy spending on registration, rent, equipment or stock."
+                },
+                {
+                  "type": "quote",
+                  "text": "Fall in love with the problem, not the solution.",
+                  "author": "Uri Levine, co-founder of Waze"
+                }
+              ]
+            },
+            {
+              "title": "The Four Feasibility Tests",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Test",
+                    "Key question",
+                    "Evidence you need"
+                  ],
+                  "rows": [
+                    [
+                      "Market",
+                      "Do enough people have this problem and will they pay?",
+                      "Customer interviews, pre-orders, competitor sales"
+                    ],
+                    [
+                      "Technical / operational",
+                      "Can we actually deliver it reliably?",
+                      "Supplier quotes, a prototype, a test delivery"
+                    ],
+                    [
+                      "Financial",
+                      "Will revenue cover costs and leave profit?",
+                      "Unit economics, start-up budget, break-even estimate"
+                    ],
+                    [
+                      "Legal / regulatory",
+                      "Are we allowed to do this? What approvals are needed?",
+                      "CAC vehicle, sector licences, tax position"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A business must pass all four tests. A great product that needs a licence you can't get is not feasible — yet."
+                }
+              ]
+            },
+            {
+              "title": "Sizing the Market (TAM, SAM, SOM)",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**TAM (Total Addressable Market)** — everyone who could possibly buy (e.g. all secondary schools in Nigeria).",
+                    "**SAM (Serviceable Available Market)** — the part you can actually reach (e.g. private secondary schools in Lagos and Ogun).",
+                    "**SOM (Serviceable Obtainable Market)** — what you can realistically win in 1–3 years (e.g. 60 schools)."
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "Bottom-up example: school exam-prep app\nPrivate secondary schools you can reach:   1,200\nRealistic win rate in year 1:               5%  -> 60 schools\nAverage students per school:                300\nPrice per student per term:                 ₦2,000\nYear-1 revenue (3 terms) = 60 x 300 x ₦2,000 x 3 = ₦108,000,000"
+                },
+                {
+                  "type": "warning",
+                  "text": "Investors trust bottom-up numbers (customers × price) more than 'Nigeria has 200 million people, so if we get 1%…'."
+                }
+              ]
+            },
+            {
+              "title": "Validation Tests That Cost Almost Nothing",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Problem interviews** — talk to 15–20 target customers about their problem, not your idea. Ask what they do today and what it costs them.",
+                    "**Smoke test** — post a simple WhatsApp flyer or landing page with a price and a 'Order / Join waitlist' button. Count real responses.",
+                    "**Pre-sales** — collect a deposit or full payment for the first batch. Money is the strongest proof.",
+                    "**Concierge MVP** — deliver the service manually for 5–10 customers before building tech.",
+                    "**Competitor check** — visit or buy from competitors; note price, quality and complaints."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Tolu's laundry pickup",
+                  "text": "Before renting a shop, Tolu posted a pickup laundry flyer in three estate WhatsApp groups at ₦6,000 per bag. 41 people asked for details and 17 paid for a first pickup in two weeks. That evidence convinced her partner to invest — and showed that the price worked."
+                }
+              ]
+            },
+            {
+              "title": "Go, Pivot or Stop",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Signal",
+                    "What it suggests"
+                  ],
+                  "rows": [
+                    [
+                      "People pay or pre-order quickly",
+                      "Go — scale the test carefully"
+                    ],
+                    [
+                      "People like it but won't pay your price",
+                      "Pivot price, package or customer segment"
+                    ],
+                    [
+                      "People don't see the problem as urgent",
+                      "Pivot the problem or stop"
+                    ],
+                    [
+                      "You can't deliver at a profit",
+                      "Fix operations or costs before scaling"
+                    ],
+                    [
+                      "A required licence is out of reach",
+                      "Partner with a licensed player or change the model"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write your success target before testing (e.g. '10 paying customers in 14 days'). It stops you from explaining away weak results."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Interview practice",
+                  "steps": [
+                    "Pair up. One person plays the customer, the other asks five questions about the customer's problem — without pitching any solution.",
+                    "Swap roles.",
+                    "Write the most surprising thing you learned."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Feasibility snapshot",
+                  "steps": [
+                    "Write your business idea in one sentence: 'We help [customer] solve [problem] by [solution].'",
+                    "Estimate TAM, SAM and SOM using a bottom-up calculation.",
+                    "Design one validation test with a clear success target and a deadline.",
+                    "Fill in the four feasibility tests with the evidence you have and the evidence you still need."
+                  ],
+                  "deliverable": "A one- to two-page feasibility snapshot with a validation test plan."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Test Any Business Idea With Real Customers",
+            "youtube": "sxD67gRYguY",
+            "intro": "Rick Kettner shows three simple steps to test a business or product idea with real customers before investing heavily.",
+            "caption": "How To TEST ANY BUSINESS OR PRODUCT IDEA With REAL Customers → 3 Simple Steps — Rick Kettner",
+            "watch_for": [
+              "How to find test customers",
+              "Measuring real interest",
+              "Deciding what to do next"
+            ],
+            "task": [
+              "Improve your validation test plan using one idea from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What a feasibility study is",
+              "The four feasibility tests",
+              "TAM, SAM and SOM with a bottom-up method",
+              "Low-cost validation tests",
+              "Go, pivot or stop decisions"
+            ],
+            "tips": [
+              "Money is the strongest validation",
+              "Use bottom-up market sizing",
+              "Set success targets before testing"
+            ],
+            "next": "Lesson 2 — Risk Mapping: See Trouble Before It Arrives."
+          },
+          "quiz": [
+            {
+              "q": "What is the main question a feasibility study answers?",
+              "options": [
+                "Can this business work with the resources available?",
+                "What colour should the logo be?",
+                "Who is the richest founder?",
+                "How many likes will we get?"
+              ],
+              "answer": 0,
+              "why": "Feasibility tests whether the business can realistically work."
+            },
+            {
+              "q": "Which is the strongest form of validation?",
+              "options": [
+                "Customers paying or pre-ordering",
+                "Friends saying 'nice idea'",
+                "Likes on a post",
+                "A long business plan"
+              ],
+              "answer": 0,
+              "why": "Payment proves real demand."
+            },
+            {
+              "q": "SOM stands for:",
+              "options": [
+                "Serviceable Obtainable Market",
+                "Sales of the Month",
+                "Share Option Model",
+                "Small Office Market"
+              ],
+              "answer": 0,
+              "why": "SOM is the realistic share you can win in the near term."
+            },
+            {
+              "q": "Why do investors prefer bottom-up market sizing?",
+              "options": [
+                "It is based on reachable customers and real prices",
+                "It gives bigger numbers",
+                "It avoids research",
+                "It is required by CAC"
+              ],
+              "answer": 0,
+              "why": "Bottom-up numbers are grounded in reality."
+            },
+            {
+              "q": "In a problem interview you should:",
+              "options": [
+                "Ask about the customer's problem, not pitch your idea",
+                "Sell as hard as possible",
+                "Only talk about yourself",
+                "Ask for their bank PIN"
+              ],
+              "answer": 0,
+              "why": "Learning the real problem avoids biased answers."
+            },
+            {
+              "q": "A concierge MVP means:",
+              "options": [
+                "Delivering the service manually before building tech",
+                "Hiring a hotel concierge",
+                "Building the full app first",
+                "Skipping customers"
+              ],
+              "answer": 0,
+              "why": "Manual delivery tests demand cheaply."
+            },
+            {
+              "q": "People like your product but won't pay your price. You should:",
+              "options": [
+                "Pivot price, package or segment",
+                "Ignore it and scale",
+                "Quit immediately",
+                "Double the price"
+              ],
+              "answer": 0,
+              "why": "The signal points to a pricing or segment problem."
+            },
+            {
+              "q": "Which feasibility test asks 'Are we allowed to do this?'",
+              "options": [
+                "Legal / regulatory",
+                "Market",
+                "Financial",
+                "Technical"
+              ],
+              "answer": 0,
+              "why": "Legal feasibility covers licences and regulations."
+            },
+            {
+              "type": "theory",
+              "q": "Design a feasibility study for a business idea of your choice. Cover the four feasibility tests, estimate the market using TAM/SAM/SOM, and describe one validation test with a success target.",
+              "why": "A strong answer addresses market, technical/operational, financial and legal feasibility with specific evidence; gives a bottom-up TAM/SAM/SOM calculation with realistic numbers; and proposes a concrete validation test (e.g. smoke test, pre-sales, concierge MVP) with a measurable target and deadline plus how results lead to go/pivot/stop."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Risk Mapping: See Trouble Before It Arrives",
+          "subtitle": "Identify, score and plan for the risks that can sink a Nigerian business.",
+          "minutes": 25,
+          "objectives": [
+            "Identify the main categories of business risk",
+            "Score risks by likelihood and impact",
+            "Choose a response: avoid, reduce, transfer or accept",
+            "Build a simple risk register"
+          ],
+          "pages": [
+            {
+              "title": "Risk Is Not the Enemy — Surprise Is",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Every business carries risk. Smart founders don't avoid all risk; they know their risks in advance and prepare."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Risk mapping** means listing what could go wrong, judging how likely and how serious each risk is, and deciding what to do about it. Investors, banks and partners trust founders who can show this thinking."
+                }
+              ]
+            },
+            {
+              "title": "Risk Categories for Nigerian Businesses",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Category",
+                    "Examples"
+                  ],
+                  "rows": [
+                    [
+                      "Market",
+                      "Low demand, new competitor, price wars"
+                    ],
+                    [
+                      "Operational",
+                      "Power outages, supplier failure, staff turnover, logistics delays"
+                    ],
+                    [
+                      "Financial",
+                      "Naira depreciation, inflation, late customer payments, loan interest rises"
+                    ],
+                    [
+                      "Legal & regulatory",
+                      "Missing licences, tax penalties, policy changes, contract disputes"
+                    ],
+                    [
+                      "Technology & data",
+                      "Hacked accounts, data loss, platform bans"
+                    ],
+                    [
+                      "People & founder",
+                      "Co-founder conflict, key person leaving or falling ill"
+                    ],
+                    [
+                      "Security & environment",
+                      "Theft, flooding, road closures, unrest"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Exchange-rate risk hits any business that imports inputs (e.g. phone parts, packaging, chemicals) but sells in naira. A sharp naira fall can wipe out profit overnight."
+                }
+              ]
+            },
+            {
+              "title": "Scoring Risks: Likelihood × Impact",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Score each risk from **1 (low) to 5 (high)** for likelihood and impact. Multiply them to get a **risk score** out of 25. Focus first on risks scoring 15 and above."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Risk (a bakery)",
+                    "Likelihood",
+                    "Impact",
+                    "Score"
+                  ],
+                  "rows": [
+                    [
+                      "Flour price rises sharply",
+                      "4",
+                      "4",
+                      "16"
+                    ],
+                    [
+                      "Oven breaks down",
+                      "3",
+                      "5",
+                      "15"
+                    ],
+                    [
+                      "NAFDAC approval delayed",
+                      "2",
+                      "4",
+                      "8"
+                    ],
+                    [
+                      "Key baker resigns",
+                      "3",
+                      "3",
+                      "9"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Turn your scores into a heat map: a 5×5 grid where red boxes (high likelihood, high impact) need action now."
+                }
+              ]
+            },
+            {
+              "title": "Four Ways to Respond",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Response",
+                    "Meaning",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Avoid",
+                      "Stop the risky activity",
+                      "Don't import from an unreliable supplier"
+                    ],
+                    [
+                      "Reduce",
+                      "Lower likelihood or impact",
+                      "Service the oven monthly; keep a backup generator"
+                    ],
+                    [
+                      "Transfer",
+                      "Shift the risk to someone else",
+                      "Buy insurance; use a contract with penalties"
+                    ],
+                    [
+                      "Accept",
+                      "Live with a small risk",
+                      "Accept minor price changes in cheap inputs"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Musa's phone accessories store",
+                  "text": "Musa imports chargers. To reduce FX risk he reviews prices weekly, buys in smaller batches and adds a local supplier. He transfers theft risk with shop insurance and accepts the small risk of slow-moving colours."
+                }
+              ]
+            },
+            {
+              "title": "Your Risk Register",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **risk register** is a living table you review monthly. It shows each risk, its score, the response, the owner and the status."
+                },
+                {
+                  "type": "code",
+                  "text": "RISK REGISTER — Zee Fresh Drinks Ltd (Dec 2026)\n# | Risk                       | L | I | Score | Response | Action                         | Owner  | Review\n1 | Sugar price spike          | 4 | 4 | 16    | Reduce   | 2 suppliers; 1-month buffer    | Zainab | Monthly\n2 | NAFDAC renewal missed      | 2 | 5 | 10    | Avoid    | Calendar reminder 90 days ahead | Ope    | Quarterly\n3 | Delivery van breakdown     | 3 | 3 | 9     | Transfer | Insurance + logistics partner   | Ope    | Monthly"
+                },
+                {
+                  "type": "tip",
+                  "text": "Every risk needs an owner — one named person responsible for watching it and acting."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Risk storm",
+                  "steps": [
+                    "In groups, list ten risks for a POS agent business.",
+                    "Score each for likelihood and impact.",
+                    "Choose a response for the top three."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Build your risk register",
+                  "steps": [
+                    "List at least eight risks for your business across at least five categories.",
+                    "Score each (likelihood × impact).",
+                    "Choose a response and a concrete action for every risk scoring 12 or more.",
+                    "Assign an owner and review date to each."
+                  ],
+                  "deliverable": "A risk register with at least eight scored risks and actions."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: What Is Risk Management?",
+            "youtube": "cXAqQ7ofdHw",
+            "intro": "Business School 101 explains risk management with real-world examples.",
+            "caption": "What is Risk Management? (With Real-World Examples) — Business School 101",
+            "watch_for": [
+              "Identifying risks",
+              "Assessing risks",
+              "Choosing responses"
+            ],
+            "task": [
+              "Add one risk from the video's examples that also applies to your business."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why risk mapping matters",
+              "Risk categories for Nigerian businesses",
+              "Scoring with likelihood × impact",
+              "Avoid, reduce, transfer, accept",
+              "Building a risk register"
+            ],
+            "tips": [
+              "Focus on scores of 15+",
+              "Every risk needs an owner",
+              "Review monthly"
+            ],
+            "next": "Lesson 3 — Building Your Business Model Canvas."
+          },
+          "quiz": [
+            {
+              "q": "How is a risk score calculated in this lesson?",
+              "options": [
+                "Likelihood × impact",
+                "Likelihood + price",
+                "Impact ÷ staff",
+                "Random guess"
+              ],
+              "answer": 0,
+              "why": "Multiplying gives a score out of 25."
+            },
+            {
+              "q": "Buying insurance is an example of which response?",
+              "options": [
+                "Transfer",
+                "Avoid",
+                "Accept",
+                "Ignore"
+              ],
+              "answer": 0,
+              "why": "Insurance shifts the financial impact to the insurer."
+            },
+            {
+              "q": "Naira depreciation is mainly which kind of risk?",
+              "options": [
+                "Financial",
+                "People",
+                "Environmental",
+                "Technology"
+              ],
+              "answer": 0,
+              "why": "Exchange-rate movements are financial risks."
+            },
+            {
+              "q": "A risk with likelihood 4 and impact 4 scores:",
+              "options": [
+                "16",
+                "8",
+                "44",
+                "4"
+              ],
+              "answer": 0,
+              "why": "4 × 4 = 16."
+            },
+            {
+              "q": "What does every risk in the register need?",
+              "options": [
+                "An owner",
+                "A song",
+                "A logo",
+                "A lawyer"
+              ],
+              "answer": 0,
+              "why": "An owner is accountable for monitoring and action."
+            },
+            {
+              "q": "Servicing an oven monthly is which response?",
+              "options": [
+                "Reduce",
+                "Transfer",
+                "Accept",
+                "Avoid"
+              ],
+              "answer": 0,
+              "why": "Maintenance lowers the likelihood of breakdown."
+            },
+            {
+              "q": "Co-founder conflict belongs to which category?",
+              "options": [
+                "People & founder",
+                "Market",
+                "Technology",
+                "Security"
+              ],
+              "answer": 0,
+              "why": "It involves the people running the business."
+            },
+            {
+              "q": "How often should a risk register be reviewed?",
+              "options": [
+                "Regularly, e.g. monthly",
+                "Never",
+                "Once in ten years",
+                "Only after failure"
+              ],
+              "answer": 0,
+              "why": "Risks change; regular review keeps it useful."
+            },
+            {
+              "type": "theory",
+              "q": "Create a mini risk register for a business of your choice with five risks from different categories. Score each risk, choose a response and explain your top-priority action.",
+              "why": "A strong answer lists five risks across categories (market, operational, financial, legal, people, technology, security), scores likelihood and impact correctly, assigns appropriate responses (avoid/reduce/transfer/accept) with specific actions and owners, and justifies the top priority based on the highest score."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Building Your Business Model Canvas",
+          "subtitle": "Map how your business creates, delivers and captures value on one page.",
+          "minutes": 30,
+          "objectives": [
+            "Name and explain the nine blocks of the Business Model Canvas",
+            "Complete a canvas for a Nigerian business",
+            "Test the canvas for weak links",
+            "Use the canvas to guide registration and structure decisions"
+          ],
+          "pages": [
+            {
+              "title": "One Page, Nine Blocks",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The Business Model Canvas (BMC), created by Alexander Osterwalder, shows your whole business on a single page. It is faster to build and easier to change than a 40-page business plan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The right side of the canvas is about **value and customers** (why people pay). The left side is about **efficiency** (how you deliver). The bottom shows the **money**: costs and revenue."
+                }
+              ]
+            },
+            {
+              "title": "The Nine Blocks",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Block",
+                    "Question it answers"
+                  ],
+                  "rows": [
+                    [
+                      "Customer Segments",
+                      "Who are we creating value for?"
+                    ],
+                    [
+                      "Value Propositions",
+                      "What problem do we solve, and why choose us?"
+                    ],
+                    [
+                      "Channels",
+                      "How do we reach and deliver to customers?"
+                    ],
+                    [
+                      "Customer Relationships",
+                      "How do we win, keep and grow customers?"
+                    ],
+                    [
+                      "Revenue Streams",
+                      "How and how much do customers pay?"
+                    ],
+                    [
+                      "Key Resources",
+                      "What assets do we need (people, equipment, licences, brand)?"
+                    ],
+                    [
+                      "Key Activities",
+                      "What must we do very well?"
+                    ],
+                    [
+                      "Key Partnerships",
+                      "Who helps us (suppliers, platforms, regulators, distributors)?"
+                    ],
+                    [
+                      "Cost Structure",
+                      "What are our biggest costs?"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "A Worked Example",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "FarmFresh Box Ltd — vegetable delivery in Abuja",
+                  "text": "Customer segments: busy working families and small restaurants. Value proposition: fresh, cleaned vegetables delivered twice a week at market price + ₦1,500. Channels: Instagram, WhatsApp catalogue, office pop-ups. Relationships: WhatsApp support and a subscription. Revenue: weekly subscriptions and one-off orders. Key resources: cold storage, two delivery bikes, supplier network. Key activities: sourcing at dawn, sorting, delivery. Key partners: farmers' cooperatives, a logistics company, a payment platform. Costs: produce, fuel, riders, packaging, cold room power."
+                },
+                {
+                  "type": "tip",
+                  "text": "Start with Customer Segments and Value Propositions. If those two are weak, the rest of the canvas doesn't matter."
+                }
+              ]
+            },
+            {
+              "title": "Testing the Canvas for Weak Links",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Does each value proposition match a specific customer segment?",
+                    "Can your channels actually reach that segment affordably?",
+                    "Do revenue streams cover the cost structure with profit left over?",
+                    "Are key resources available — including licences and approvals?",
+                    "Which partner, if lost, would break the business?",
+                    "Which block is based on a guess rather than evidence?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Mark every guess on your canvas with a '?' and turn it into a validation test (Lesson 1). A canvas full of guesses is a hypothesis, not a plan."
+                }
+              ]
+            },
+            {
+              "title": "From Canvas to Corporate Structure",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Canvas insight",
+                    "Structure decision"
+                  ],
+                  "rows": [
+                    [
+                      "Key partner is a big corporate client",
+                      "They may require a limited company and tax documents"
+                    ],
+                    [
+                      "Revenue depends on investor-funded growth",
+                      "Choose a private limited company with clean share structure"
+                    ],
+                    [
+                      "Key resource is a brand or software",
+                      "Plan trademark and IP ownership early (Module 4)"
+                    ],
+                    [
+                      "Key activity is regulated (food, finance, health)",
+                      "Budget time and money for sector licences"
+                    ],
+                    [
+                      "Several founders share key activities",
+                      "Sign a shareholders' agreement (Module 5)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Bring your canvas to your lawyer or accountant. It helps them advise on structure, tax and contracts in one meeting."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Canvas a familiar business",
+                  "steps": [
+                    "In groups, fill a canvas for a business everyone knows (e.g. a ride-hailing app or a popular local restaurant).",
+                    "Identify its strongest block and its weakest block.",
+                    "Present in two minutes."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Your Business Model Canvas",
+                  "steps": [
+                    "Draw the nine blocks on a page, in Google Docs/Slides or in a free canvas template.",
+                    "Fill every block for your business, using evidence from your feasibility snapshot.",
+                    "Mark each guess with '?' and write one test for the three most important guesses.",
+                    "Write three structure or legal decisions your canvas suggests."
+                  ],
+                  "deliverable": "A completed Business Model Canvas with marked assumptions and three structure decisions."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: The Business Model Canvas in 9 Steps",
+            "youtube": "IP0cUBWTgpY",
+            "intro": "The Business Channel walks through the nine steps of building a Business Model Canvas.",
+            "caption": "The Business Model Canvas - 9 Steps to Creating a Successful Business Model — The Business Channel",
+            "watch_for": [
+              "The order of filling blocks",
+              "Linking value to customers",
+              "Revenue vs cost structure"
+            ],
+            "task": [
+              "Improve one block on your canvas using the video's guidance."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The purpose of the Business Model Canvas",
+              "The nine blocks",
+              "A worked Nigerian example",
+              "Testing the canvas for weak links",
+              "Using the canvas to guide structure decisions"
+            ],
+            "tips": [
+              "Start with customers and value",
+              "Mark guesses and test them",
+              "Let the canvas inform your legal structure"
+            ],
+            "next": "Module 2 — Sole Proprietorship vs Limited Liability Strategy."
+          },
+          "quiz": [
+            {
+              "q": "How many blocks does the Business Model Canvas have?",
+              "options": [
+                "Nine",
+                "Five",
+                "Twelve",
+                "Three"
+              ],
+              "answer": 0,
+              "why": "The BMC has nine building blocks."
+            },
+            {
+              "q": "Which block answers 'Who are we creating value for?'",
+              "options": [
+                "Customer Segments",
+                "Cost Structure",
+                "Key Activities",
+                "Channels"
+              ],
+              "answer": 0,
+              "why": "Customer segments define who you serve."
+            },
+            {
+              "q": "Which two blocks should you start with?",
+              "options": [
+                "Customer Segments and Value Propositions",
+                "Costs and Partners",
+                "Channels and Resources",
+                "Revenue and Activities"
+              ],
+              "answer": 0,
+              "why": "Customers and value are the foundation of the model."
+            },
+            {
+              "q": "Cold storage for a vegetable business is a:",
+              "options": [
+                "Key Resource",
+                "Customer Segment",
+                "Revenue Stream",
+                "Channel"
+              ],
+              "answer": 0,
+              "why": "It is an asset the business needs to deliver value."
+            },
+            {
+              "q": "What should you do with guesses on the canvas?",
+              "options": [
+                "Mark them and test them",
+                "Hide them",
+                "Treat them as facts",
+                "Delete the canvas"
+              ],
+              "answer": 0,
+              "why": "Assumptions must be validated."
+            },
+            {
+              "q": "Who created the Business Model Canvas?",
+              "options": [
+                "Alexander Osterwalder",
+                "Elon Musk",
+                "Aliko Dangote",
+                "Adam Smith"
+              ],
+              "answer": 0,
+              "why": "Osterwalder developed the BMC."
+            },
+            {
+              "q": "If a key resource is software or a brand, you should plan:",
+              "options": [
+                "IP ownership and trademarks early",
+                "Nothing",
+                "To give it away",
+                "To avoid registration"
+              ],
+              "answer": 0,
+              "why": "Protecting key intangible assets is vital."
+            },
+            {
+              "q": "WhatsApp catalogue and Instagram belong to which block?",
+              "options": [
+                "Channels",
+                "Key Partners",
+                "Cost Structure",
+                "Key Resources"
+              ],
+              "answer": 0,
+              "why": "They are how you reach and deliver to customers."
+            },
+            {
+              "type": "theory",
+              "q": "Complete a Business Model Canvas (all nine blocks) for your own business idea. Identify the two weakest blocks and explain what legal or structural decisions the canvas suggests.",
+              "why": "A strong answer fills all nine blocks specifically and consistently, identifies weak or assumption-heavy blocks with tests to validate them, and links canvas insights to structure decisions (company type, licences, IP protection, shareholders' agreement, tax documents for corporate clients)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Sole Proprietorship vs. Limited Liability Strategy",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Auditing Your Personal Liability Exposure",
+          "subtitle": "Find out how much of your personal wealth your business could put at risk.",
+          "minutes": 25,
+          "objectives": [
+            "Identify sources of liability in a business",
+            "Assess personal exposure under a business name vs a company",
+            "Recognise actions that destroy limited liability protection",
+            "Complete a liability exposure audit"
+          ],
+          "pages": [
+            {
+              "title": "What Could Your Business Cost You?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your business can create debts and claims bigger than its bank balance. The structure you choose decides whether those claims stop at the business — or reach your house, car and savings."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **liability exposure audit** lists every way your business could owe money or be sued, estimates how big each exposure could be, and checks whether your personal assets are protected."
+                }
+              ]
+            },
+            {
+              "title": "Where Liability Comes From",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Source",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Contracts",
+                      "Failing to deliver a ₦10 million supply contract on time"
+                    ],
+                    [
+                      "Loans and credit",
+                      "Bank loans, supplier credit, equipment leases"
+                    ],
+                    [
+                      "Negligence",
+                      "A customer is injured in your shop; a client loses money from your advice"
+                    ],
+                    [
+                      "Employees",
+                      "Unpaid salaries, unfair dismissal claims, workplace accidents"
+                    ],
+                    [
+                      "Products",
+                      "A food product makes customers ill"
+                    ],
+                    [
+                      "Tax and regulators",
+                      "Penalties for missed tax filings or operating without a licence"
+                    ],
+                    [
+                      "Data",
+                      "Leaking customers' personal data"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Business Name vs Company: Who Pays?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Claim of ₦8 million",
+                    "Business name owner",
+                    "Company shareholder (shares fully paid)"
+                  ],
+                  "rows": [
+                    [
+                      "Supplier debt",
+                      "Personally liable",
+                      "Company liable; shareholder protected"
+                    ],
+                    [
+                      "Customer injury claim",
+                      "Personally liable",
+                      "Company liable (and insurance)"
+                    ],
+                    [
+                      "Bank loan with personal guarantee",
+                      "Personally liable",
+                      "Personally liable — the guarantee overrides protection"
+                    ],
+                    [
+                      "Director's fraud",
+                      "Personally liable",
+                      "Director personally liable"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A company protects you from business risk — not from your own promises (guarantees) or wrongdoing (fraud)."
+                }
+              ]
+            },
+            {
+              "title": "Habits That Destroy Protection",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Mixing company and personal money in one account.",
+                    "Signing contracts in your own name instead of the company's.",
+                    "Not keeping minutes or records of major decisions.",
+                    "Trading while you know the company can't pay its debts.",
+                    "Signing personal guarantees without understanding them.",
+                    "Using the company to hide assets or cheat creditors."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Courts in Nigeria can lift the corporate veil where a company is used as a façade for fraud or improper conduct. Protection is earned by running the company properly."
+                }
+              ]
+            },
+            {
+              "title": "Reducing Exposure Beyond Structure",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Insurance** — public liability, goods-in-transit, professional indemnity, fire and burglary.",
+                    "**Contracts** — limit liability clauses, clear scope, payment terms and dispute resolution.",
+                    "**Compliance** — licences, tax filings and data protection notices.",
+                    "**Separate entities** — some groups hold valuable assets (e.g. property, IP) in one company and run risky operations in another.",
+                    "**Personal guarantees** — negotiate caps or time limits where possible."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Two event planners",
+                  "text": "Joke runs events as a business name with no insurance. A stage collapse injures guests; claims exceed ₦20 million and she risks losing her house. Kemi runs Kemi Events Ltd with public liability insurance and signed contracts with limits. The same incident is handled by the company and insurer."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Protected or not?",
+                  "steps": [
+                    "Case: Dayo Prints Ltd owes a bank ₦5 million. Dayo signed a personal guarantee. The company also owes a paper supplier ₦2 million with no guarantee.",
+                    "Which debts can reach Dayo personally?",
+                    "What should Dayo have done differently?"
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Liability exposure audit",
+                  "steps": [
+                    "List at least eight possible sources of liability for your business.",
+                    "Estimate the worst-case amount for each.",
+                    "For each, write whether it would reach you personally under a business name and under a company.",
+                    "Write three protective actions (structure, insurance, contracts, compliance) and decide whether a company is now justified."
+                  ],
+                  "deliverable": "A completed liability exposure audit with a structure recommendation."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Business Name or Limited Company in 2026?",
+            "youtube": "ScnnvUJabaI",
+            "intro": "Learn with Peps discusses whether Nigerian founders should register a business name or a limited liability company in 2026.",
+            "caption": "Should I Register My Business as a Business Name or Limited Liability Company in 2026? — Learn with Peps",
+            "watch_for": [
+              "Liability arguments",
+              "Credibility with clients",
+              "Cost vs protection"
+            ],
+            "task": [
+              "Update your structure recommendation using one point from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What a liability exposure audit is",
+              "Sources of business liability",
+              "Who pays under a business name vs a company",
+              "Habits that destroy limited liability",
+              "Insurance, contracts and other protections"
+            ],
+            "tips": [
+              "Guarantees override limited liability",
+              "Keep company money separate",
+              "Insure what you can't afford to lose"
+            ],
+            "next": "Lesson 2 — Tax Differences: Business Name vs Company (2026 Rules)."
+          },
+          "quiz": [
+            {
+              "q": "A liability exposure audit lists:",
+              "options": [
+                "Ways the business could owe money or be sued",
+                "Your favourite customers",
+                "Social media followers",
+                "Office furniture only"
+              ],
+              "answer": 0,
+              "why": "It maps possible claims and their size."
+            },
+            {
+              "q": "If a company shareholder signed a personal guarantee on a loan, who is liable?",
+              "options": [
+                "The shareholder personally, for that loan",
+                "Nobody",
+                "Only CAC",
+                "Only the customers"
+              ],
+              "answer": 0,
+              "why": "A personal guarantee creates personal liability."
+            },
+            {
+              "q": "Which habit weakens limited liability protection?",
+              "options": [
+                "Mixing company and personal money",
+                "Keeping minutes",
+                "Signing contracts in the company name",
+                "Filing returns"
+              ],
+              "answer": 0,
+              "why": "Commingling funds undermines the company's separateness."
+            },
+            {
+              "q": "Professional indemnity insurance protects against:",
+              "options": [
+                "Claims from professional mistakes or advice",
+                "Football injuries only",
+                "Rain",
+                "Price increases"
+              ],
+              "answer": 0,
+              "why": "It covers negligence claims from professional services."
+            },
+            {
+              "q": "Under a business name, a supplier debt is:",
+              "options": [
+                "The owner's personal debt",
+                "CAC's debt",
+                "Nobody's debt",
+                "The bank's debt"
+              ],
+              "answer": 0,
+              "why": "A business name is not separate from its owner."
+            },
+            {
+              "q": "Why do some groups hold property in a separate company?",
+              "options": [
+                "To keep valuable assets away from risky operations",
+                "To avoid all laws",
+                "To pay more tax",
+                "For decoration"
+              ],
+              "answer": 0,
+              "why": "Separating assets limits exposure to operational claims."
+            },
+            {
+              "q": "Can courts hold directors liable for fraud despite the company?",
+              "options": [
+                "Yes",
+                "No",
+                "Only abroad",
+                "Only on Sundays"
+              ],
+              "answer": 0,
+              "why": "Courts can lift the veil for fraud."
+            },
+            {
+              "q": "Contracts can reduce exposure by including:",
+              "options": [
+                "Limitation of liability clauses",
+                "Emojis",
+                "No terms at all",
+                "Unlimited promises"
+              ],
+              "answer": 0,
+              "why": "Clear limits and scope cap potential claims."
+            },
+            {
+              "type": "theory",
+              "q": "Conduct a short liability exposure audit for a business of your choice. Identify four sources of liability, explain who would be liable under a business name and under a company, and recommend protective measures.",
+              "why": "A strong answer identifies four realistic liability sources with rough amounts, correctly explains that BN owners are personally liable while company shareholders are generally protected (except guarantees/fraud), and recommends structure, insurance, contract clauses and compliance measures with reasons."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Tax Differences: Business Name vs Company (2026 Rules)",
+          "subtitle": "Compare how profits are taxed — and how founders get paid — under the new tax law.",
+          "minutes": 30,
+          "objectives": [
+            "Explain how business name profits are taxed under personal income tax",
+            "Explain company income tax, the small company rule and the development levy",
+            "Compare founder pay options: salary vs dividends",
+            "Run a simple side-by-side tax comparison"
+          ],
+          "pages": [
+            {
+              "title": "Two Different Tax Roads",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The structure you choose decides which tax you pay, who you pay it to and how you take money out of the business."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "Business name",
+                    "Limited company"
+                  ],
+                  "rows": [
+                    [
+                      "Tax on profit",
+                      "Owner's personal income tax",
+                      "Company income tax (CIT)"
+                    ],
+                    [
+                      "Collected by",
+                      "State Internal Revenue Service",
+                      "Nigeria Revenue Service (NRS)"
+                    ],
+                    [
+                      "Small business relief",
+                      "Low income band taxed at 0%",
+                      "0% CIT for qualifying small companies"
+                    ],
+                    [
+                      "Taking money out",
+                      "All profit is already the owner's",
+                      "Salary (PAYE) or dividends"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Personal Income Tax for Business Name Owners",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Under the Nigeria Tax Act 2025, personal income tax uses **progressive bands**: the first portion of annual taxable income is taxed at 0%, and higher portions are taxed at rising rates, with a top rate of 25% on very high incomes."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Annual taxable income band",
+                    "Rate"
+                  ],
+                  "rows": [
+                    [
+                      "First ₦800,000",
+                      "0%"
+                    ],
+                    [
+                      "Next ₦2,200,000",
+                      "15%"
+                    ],
+                    [
+                      "Next ₦9,000,000",
+                      "18%"
+                    ],
+                    [
+                      "Next ₦13,000,000",
+                      "21%"
+                    ],
+                    [
+                      "Next ₦25,000,000",
+                      "23%"
+                    ],
+                    [
+                      "Above ₦50,000,000",
+                      "25%"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Bands and reliefs (e.g. rent relief, pension contributions) can change by regulation. Confirm the current bands with your State IRS or a tax professional before filing."
+                }
+              ]
+            },
+            {
+              "title": "Company Income Tax and the Development Levy",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Small company** (generally turnover ≤ ₦100 million and fixed assets ≤ ₦250 million, not professional services): **0% CIT**, no development levy.",
+                    "**Other companies**: **30% CIT** on taxable profit plus a **4% development levy** on assessable profit.",
+                    "Very large companies and multinational groups face a minimum effective tax rate rule.",
+                    "Every company files its return, even at 0%."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keeping turnover and asset records accurate matters: crossing the small company limits changes your tax position for that year."
+                }
+              ]
+            },
+            {
+              "title": "How Founders Get Paid From a Company",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Method",
+                    "Tax treatment",
+                    "Notes"
+                  ],
+                  "rows": [
+                    [
+                      "Salary",
+                      "PAYE deducted by the company and paid to the State IRS",
+                      "Salary is a deductible expense for the company"
+                    ],
+                    [
+                      "Dividends",
+                      "Paid from after-tax profit; withholding tax may be deducted",
+                      "Must follow company rules and be approved properly"
+                    ],
+                    [
+                      "Director's fees",
+                      "Taxed as personal income",
+                      "Approved by the company"
+                    ],
+                    [
+                      "Loans from company",
+                      "Not income, but must be documented and repaid",
+                      "Avoid using as disguised salary"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Simply transferring company money to yourself without a clear basis (salary, dividend, fee, documented loan) creates tax and legal problems."
+                }
+              ]
+            },
+            {
+              "title": "A Side-by-Side Example",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Ifeoma's design studio — ₦9 million profit",
+                  "text": "As a business name: the full ₦9 million profit is Ifeoma's personal income and taxed through the progressive bands by her State IRS. As a limited company with ₦40 million turnover: if it qualifies as a small company, it pays 0% CIT. Ifeoma takes a salary (PAYE applies) and may later take dividends. But if her studio is classified as professional services, it cannot use the small company relief and pays 30% CIT plus the 4% levy on profit. The 'best' structure depends on her facts."
+                },
+                {
+                  "type": "tip",
+                  "text": "Tax is only one factor. Liability, credibility and investor plans often matter more. Use a qualified tax adviser to model your actual numbers."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Which tax applies?",
+                  "steps": [
+                    "For each, name the tax and the authority: a BN owner's profit; a small company's profit; a large company's profit; a founder's salary; staff salaries.",
+                    "Discuss your answers in pairs."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Tax comparison sheet",
+                  "steps": [
+                    "Estimate your business's yearly turnover, expenses and profit.",
+                    "Estimate tax as a business name using the personal income tax bands.",
+                    "Estimate tax as a company — check whether you would be a small company.",
+                    "Write how you would pay yourself in the company option and one question for a tax adviser."
+                  ],
+                  "deliverable": "A one-page tax comparison: business name vs company."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Business Name vs Limited Company — Tax Implications (2026)",
+            "youtube": "y31BWB01b94",
+            "intro": "TaxTalk with Terhemba explains the tax implications of a business name versus a limited company under the 2026 tax update.",
+            "caption": "Business Name vs Limited Company: Tax Implications (2026 Tax Update) — TaxTalk with Terhemba",
+            "watch_for": [
+              "How each structure is taxed",
+              "Small company relief",
+              "Paying yourself"
+            ],
+            "task": [
+              "Check your tax comparison sheet against the video and correct any assumptions."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Two tax roads: personal income tax vs CIT",
+              "Personal income tax bands",
+              "CIT, small company relief and the development levy",
+              "Founder pay options",
+              "A side-by-side comparison"
+            ],
+            "tips": [
+              "Professional services can't use small company relief",
+              "Pay yourself on a clear basis",
+              "Model real numbers with an adviser"
+            ],
+            "next": "Lesson 3 — Investor Readiness Benchmarks."
+          },
+          "quiz": [
+            {
+              "q": "Business name profits are taxed as:",
+              "options": [
+                "The owner's personal income",
+                "Company income tax",
+                "VAT only",
+                "Customs duty"
+              ],
+              "answer": 0,
+              "why": "A BN's profit belongs to the owner."
+            },
+            {
+              "q": "What CIT rate does a qualifying small company pay?",
+              "options": [
+                "0%",
+                "30%",
+                "25%",
+                "7.5%"
+              ],
+              "answer": 0,
+              "why": "Small companies are exempt from CIT."
+            },
+            {
+              "q": "What is the development levy rate for companies that are not small?",
+              "options": [
+                "4% of assessable profit",
+                "30% of sales",
+                "0%",
+                "10% of salaries"
+              ],
+              "answer": 0,
+              "why": "The levy is 4% of assessable profit."
+            },
+            {
+              "q": "The first ₦800,000 of annual taxable income is taxed at:",
+              "options": [
+                "0%",
+                "15%",
+                "25%",
+                "7.5%"
+              ],
+              "answer": 0,
+              "why": "The lowest band is taxed at 0%."
+            },
+            {
+              "q": "How is a founder's salary from their company taxed?",
+              "options": [
+                "Through PAYE to the State IRS",
+                "Not at all",
+                "As VAT",
+                "By CAC"
+              ],
+              "answer": 0,
+              "why": "Salaries are subject to PAYE."
+            },
+            {
+              "q": "Which companies cannot use the small company relief?",
+              "options": [
+                "Professional services companies",
+                "Retailers",
+                "Farms",
+                "Manufacturers"
+              ],
+              "answer": 0,
+              "why": "The law excludes professional services providers."
+            },
+            {
+              "q": "Dividends are paid from:",
+              "options": [
+                "After-tax profits",
+                "Customer deposits",
+                "Loans only",
+                "VAT collected"
+              ],
+              "answer": 0,
+              "why": "Dividends come from distributable profits after tax."
+            },
+            {
+              "q": "Transferring company money to yourself with no clear basis:",
+              "options": [
+                "Creates tax and legal problems",
+                "Is always fine",
+                "Reduces tax legally",
+                "Is required by law"
+              ],
+              "answer": 0,
+              "why": "Payments must be salary, dividends, fees or documented loans."
+            },
+            {
+              "type": "theory",
+              "q": "Compare how a business owner with ₦12 million annual profit would be taxed as a business name and as a limited company in 2026. Explain the role of the small company test and how the founder could take money out of the company.",
+              "why": "A strong answer explains BN profit taxed via progressive personal income tax bands by the State IRS; the company option taxed at 0% if it meets the small company test (turnover ≤ ₦100m, fixed assets ≤ ₦250m, not professional services) or 30% CIT + 4% levy otherwise; founder pay via salary (PAYE), dividends (from after-tax profit, possible WHT), fees or documented loans; and notes the importance of filing and advice."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Investor Readiness Benchmarks",
+          "subtitle": "Structure your company so investors can say yes quickly.",
+          "minutes": 30,
+          "objectives": [
+            "Explain why investors only invest in properly structured companies",
+            "Build a clean cap table with founder vesting",
+            "List the documents investors check in due diligence",
+            "Score your own investor readiness"
+          ],
+          "pages": [
+            {
+              "title": "Investors Buy Shares — So You Need a Company",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An investor's money is exchanged for shares. A business name has no shares to sell, so serious investors will ask you to form — or move into — a limited company."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Investors also check whether your company is **clean**: clear ownership, proper filings, signed agreements and no hidden problems. A messy structure can kill a deal even when the business is good."
+                }
+              ]
+            },
+            {
+              "title": "The Clean Cap Table",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **cap table** shows who owns what. Investors want to see that founders still own enough to stay motivated, and that there are no surprise owners."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shareholder",
+                    "Shares",
+                    "%"
+                  ],
+                  "rows": [
+                    [
+                      "Founder A (CEO)",
+                      "450,000",
+                      "45%"
+                    ],
+                    [
+                      "Founder B (CTO)",
+                      "350,000",
+                      "35%"
+                    ],
+                    [
+                      "Employee option pool (reserved)",
+                      "100,000",
+                      "10%"
+                    ],
+                    [
+                      "Angel investor",
+                      "100,000",
+                      "10%"
+                    ],
+                    [
+                      "Total",
+                      "1,000,000",
+                      "100%"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Red flags: 'dead equity' held by people no longer involved, promises of shares made only verbally, and too many tiny shareholders early on."
+                }
+              ]
+            },
+            {
+              "title": "Founder Vesting",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Vesting** means founders earn their shares over time. A common pattern is **four years with a one-year cliff**: nothing vests if a founder leaves before 12 months; after that, shares vest monthly or quarterly."
+                },
+                {
+                  "type": "example",
+                  "title": "Why vesting saves startups",
+                  "text": "Two founders split 50/50. After eight months, one leaves to take a job abroad. Without vesting, the departed founder keeps 50% while the other does all the work — and investors walk away. With a vesting agreement, the leaver's unvested shares return to the company."
+                },
+                {
+                  "type": "tip",
+                  "text": "In Nigeria, vesting is usually written into a shareholders' agreement and supported by the articles of association (Module 5)."
+                }
+              ]
+            },
+            {
+              "title": "What Investors Check (Due Diligence)",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Certificate of incorporation, status report and MEMART",
+                    "Up-to-date CAC annual returns and PSC filings",
+                    "Signed shareholders' agreement and board resolutions",
+                    "Tax ID and tax filings",
+                    "IP ownership: trademarks registered; code and designs assigned to the company",
+                    "Key contracts with customers, suppliers and staff",
+                    "Financial statements and management accounts",
+                    "Licences and regulatory approvals"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The Nigeria Startup Act 2022 created a 'labelled startup' status with incentives for qualifying tech startups. Check the official Startup portal for eligibility."
+                }
+              ]
+            },
+            {
+              "title": "Readiness Scorecard",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Area",
+                    "Ready (2)",
+                    "Partly (1)",
+                    "Not yet (0)"
+                  ],
+                  "rows": [
+                    [
+                      "Company structure",
+                      "Private Ltd, clean cap table",
+                      "Ltd but messy cap table",
+                      "Business name only"
+                    ],
+                    [
+                      "Founder agreements",
+                      "Signed with vesting",
+                      "Verbal agreements",
+                      "Nothing"
+                    ],
+                    [
+                      "Compliance",
+                      "Returns and taxes filed",
+                      "Some late filings",
+                      "Never filed"
+                    ],
+                    [
+                      "IP",
+                      "Registered and assigned",
+                      "Applied for",
+                      "Not considered"
+                    ],
+                    [
+                      "Financials",
+                      "Monthly accounts",
+                      "Bank statements only",
+                      "No records"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Score 8–10: ready to approach investors. 5–7: fix gaps first. Below 5: focus on structure and traction before fundraising."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Spot the red flags",
+                  "steps": [
+                    "A startup's cap table: Founder 40%, ex-cofounder (left 2 years ago) 30%, five friends 6% each.",
+                    "List the red flags investors would see.",
+                    "Suggest how to fix them."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Investor readiness pack",
+                  "steps": [
+                    "Build a cap table for your company (real or planned), including an option pool.",
+                    "Write a founder vesting plan (period, cliff, schedule).",
+                    "Score yourself using the readiness scorecard.",
+                    "List the top three gaps and the actions and dates to close them."
+                  ],
+                  "deliverable": "A cap table, vesting plan and readiness score with an action list."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Splitting Startup Equity, Vesting and Cap Tables",
+            "youtube": "drnuSJb9AzE",
+            "intro": "Kingsley Obamogie explains how to split startup equity properly, use vesting and keep a clean cap table.",
+            "caption": "How To Split Startup Equity Properly, Vesting, Cap Table, Subscription vs Purchase Agreements — Kingsley Obamogie",
+            "watch_for": [
+              "Equity split principles",
+              "How vesting works",
+              "Subscription vs purchase of shares"
+            ],
+            "task": [
+              "Adjust your vesting plan based on one idea from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why investors need a company",
+              "Building a clean cap table",
+              "Founder vesting and the cliff",
+              "Due diligence documents",
+              "Scoring investor readiness"
+            ],
+            "tips": [
+              "Avoid dead equity",
+              "Put vesting in writing",
+              "Fix compliance before you pitch"
+            ],
+            "next": "Module 3 — MEMART & Corporate Governance Drafting."
+          },
+          "quiz": [
+            {
+              "q": "Why can't investors buy into a business name?",
+              "options": [
+                "It has no shares",
+                "It is too expensive",
+                "CAC forbids investors",
+                "It has too many shares"
+              ],
+              "answer": 0,
+              "why": "Investment is usually made by buying shares in a company."
+            },
+            {
+              "q": "A cap table shows:",
+              "options": [
+                "Who owns what shares",
+                "Office seating",
+                "Tax bands",
+                "Customer lists"
+              ],
+              "answer": 0,
+              "why": "It records the company's ownership."
+            },
+            {
+              "q": "What is 'dead equity'?",
+              "options": [
+                "Shares held by people no longer contributing",
+                "Shares that pay no tax",
+                "Shares in a closed bank",
+                "Unissued shares"
+              ],
+              "answer": 0,
+              "why": "Inactive holders with large stakes worry investors."
+            },
+            {
+              "q": "In a four-year vesting schedule with a one-year cliff, a founder who leaves after 8 months gets:",
+              "options": [
+                "No vested shares",
+                "All shares",
+                "Half the shares",
+                "Double shares"
+              ],
+              "answer": 0,
+              "why": "Nothing vests before the cliff."
+            },
+            {
+              "q": "Which document is checked in due diligence?",
+              "options": [
+                "Up-to-date CAC annual returns",
+                "Your school report",
+                "A gym card",
+                "A movie ticket"
+              ],
+              "answer": 0,
+              "why": "Compliance filings show the company is in good standing."
+            },
+            {
+              "q": "An option pool is reserved for:",
+              "options": [
+                "Future employees",
+                "Competitors",
+                "Customers",
+                "Tax authorities"
+              ],
+              "answer": 0,
+              "why": "It lets the company reward staff with equity."
+            },
+            {
+              "q": "Which law created 'labelled startup' status in Nigeria?",
+              "options": [
+                "Nigeria Startup Act 2022",
+                "Labour Act",
+                "Evidence Act",
+                "Land Use Act"
+              ],
+              "answer": 0,
+              "why": "The Startup Act provides incentives for labelled startups."
+            },
+            {
+              "q": "A readiness score below 5 suggests you should:",
+              "options": [
+                "Fix structure and traction before fundraising",
+                "Pitch to every investor now",
+                "Close the company",
+                "Ignore the gaps"
+              ],
+              "answer": 0,
+              "why": "Major gaps should be fixed first."
+            },
+            {
+              "type": "theory",
+              "q": "Prepare your company for its first investor. Describe the ideal cap table, explain founder vesting, and list at least six documents you would have ready for due diligence.",
+              "why": "A strong answer proposes a private Ltd with a clean cap table (founders hold meaningful stakes, an option pool, no dead equity or verbal promises), explains vesting (e.g. four years with a one-year cliff, documented in a shareholders' agreement), and lists due diligence documents such as incorporation certificate, status report, MEMART, annual returns/PSC filings, shareholders' agreement, board resolutions, tax filings, IP registrations/assignments, key contracts, financial statements and licences."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "MEMART & Corporate Governance Drafting",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "The Memorandum of Association and the Objects Clause",
+          "subtitle": "Write the company's 'birth certificate' clearly — especially what the company may do.",
+          "minutes": 25,
+          "objectives": [
+            "List the contents of a memorandum of association under CAMA 2020",
+            "Explain the objects clause and company capacity",
+            "Draft clear, flexible business objects",
+            "Explain how to alter the memorandum"
+          ],
+          "pages": [
+            {
+              "title": "MEMART: Two Documents, One Rulebook",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "MEMART stands for Memorandum and Articles of Association. The memorandum tells the world what the company is; the articles tell insiders how it is run."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Document",
+                    "Main purpose"
+                  ],
+                  "rows": [
+                    [
+                      "Memorandum of Association",
+                      "The company's external charter: name, registered office, nature of business, liability and capital"
+                    ],
+                    [
+                      "Articles of Association",
+                      "Internal rules: shares, meetings, directors, voting, dividends, transfers"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "CAC offers model articles that many small companies adopt. Startups with investors or several founders usually tailor them."
+                }
+              ]
+            },
+            {
+              "title": "What the Memorandum Contains",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Name** of the company with the correct ending (Ltd, Plc, Ltd/Gte).",
+                    "**Registered office** — that it is situated in Nigeria (the exact address is filed with CAC).",
+                    "**Nature of business / objects** — what the company will do.",
+                    "**Liability** — that members' liability is limited by shares or by guarantee (or unlimited).",
+                    "**Share capital** — for companies with shares, the amount and division into shares.",
+                    "**Subscribers** — the first members and the shares they take."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Under CAMA 2020, a company has the capacity of a natural person of full age, unless its memorandum restricts it. That makes the objects clause more about focus and clarity than about legal power."
+                }
+              ]
+            },
+            {
+              "title": "Writing a Strong Objects Clause",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The objects clause describes the company's main and related activities. It is read by CAC, banks, regulators and investors. Write it **clear, accurate and reasonably broad** — but never vague or unlawful."
+                },
+                {
+                  "type": "code",
+                  "text": "OBJECTS (sample — FarmLink Technologies Ltd)\n1. To carry on the business of developing, operating and licensing\n   digital platforms that connect farmers, aggregators and buyers.\n2. To provide logistics coordination, storage and delivery services\n   for agricultural produce.\n3. To provide data, advisory and training services to agricultural\n   businesses.\n4. To carry on any other lawful business incidental or conducive to\n   the above objects."
+                },
+                {
+                  "type": "warning",
+                  "text": "Avoid listing regulated activities (e.g. 'banking', 'insurance', 'collecting deposits') unless you hold or are applying for the licence. Such words trigger queries and regulatory attention."
+                }
+              ]
+            },
+            {
+              "title": "Objects and Ultra Vires",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Ultra vires** means 'beyond the powers'. If the memorandum restricts the company's objects and directors act outside them, members can challenge the action, and directors may be personally responsible. However, CAMA protects outsiders who deal with the company in good faith."
+                },
+                {
+                  "type": "example",
+                  "title": "A restricted charity company",
+                  "text": "An education foundation (Ltd/Gte) has objects limited to 'promoting youth education'. Its directors use the funds to buy a hotel for profit. Members can challenge the action as outside the objects, and the directors may be held accountable."
+                }
+              ]
+            },
+            {
+              "title": "Altering the Memorandum",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Objects and other provisions can be altered by a **special resolution** of members (generally at least 75% of votes cast).",
+                    "File the resolution and updated memorandum with CAC on the portal within the required time.",
+                    "Some changes (e.g. name) require extra steps such as name availability approval.",
+                    "Keep the signed resolution in the company's records."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "When your business pivots (e.g. from logistics to fintech), update the objects early — banks and regulators compare your activities with your CAC record."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Fix the objects",
+                  "steps": [
+                    "Review this objects clause: 'To do business and make money and also banking.'",
+                    "List the problems.",
+                    "Rewrite it for a company that sells and repairs solar systems."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Draft your memorandum",
+                  "steps": [
+                    "Write your company name, liability statement and share capital.",
+                    "Draft three to five objects plus a general incidental object.",
+                    "Check that no object needs a licence you don't have.",
+                    "List what you would need to do to change the objects later."
+                  ],
+                  "deliverable": "A draft memorandum of association (one page)."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Memorandum and Articles of Association Under Nigerian Law",
+            "youtube": "3-biWuXMHpU",
+            "intro": "Bar Talk With Ọlá explains the Memorandum and Articles of Association (MEMART) under Nigerian law.",
+            "caption": "Memorandum And Articles of Association (MEMART) | Nigerian Law — Bar Talk With Ọlá",
+            "watch_for": [
+              "The role of each document",
+              "Contents of the memorandum",
+              "Effect on members and the company"
+            ],
+            "task": [
+              "Check your draft memorandum against the contents mentioned in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What MEMART is",
+              "Contents of the memorandum",
+              "Writing a strong objects clause",
+              "Ultra vires and its limits",
+              "Altering the memorandum"
+            ],
+            "tips": [
+              "Be clear and accurate, not vague",
+              "Don't list unlicensed regulated activities",
+              "Update objects when you pivot"
+            ],
+            "next": "Lesson 2 — Articles of Association: The Clauses That Matter."
+          },
+          "quiz": [
+            {
+              "q": "What does MEMART stand for?",
+              "options": [
+                "Memorandum and Articles of Association",
+                "Members' Market",
+                "Memory Art",
+                "Management Rules Template"
+              ],
+              "answer": 0,
+              "why": "It is the company's constitutional documents."
+            },
+            {
+              "q": "Which document contains internal rules on meetings and shares?",
+              "options": [
+                "Articles of Association",
+                "Memorandum only",
+                "Certificate",
+                "Tax ID"
+              ],
+              "answer": 0,
+              "why": "Articles govern internal management."
+            },
+            {
+              "q": "Under CAMA 2020, a company has the capacity of:",
+              "options": [
+                "A natural person of full age, unless restricted",
+                "A child",
+                "Nothing",
+                "Only a bank"
+              ],
+              "answer": 0,
+              "why": "CAMA gives companies full capacity subject to restrictions in the memorandum."
+            },
+            {
+              "q": "'Ultra vires' means:",
+              "options": [
+                "Beyond the powers",
+                "Very strong",
+                "Ultra fast",
+                "Very profitable"
+              ],
+              "answer": 0,
+              "why": "It refers to acts outside the company's permitted objects."
+            },
+            {
+              "q": "Which resolution is generally needed to alter the memorandum?",
+              "options": [
+                "Special resolution",
+                "Text message",
+                "Ordinary chat",
+                "No resolution"
+              ],
+              "answer": 0,
+              "why": "A special resolution (generally 75% of votes cast) is required."
+            },
+            {
+              "q": "Why avoid 'banking' in your objects without a licence?",
+              "options": [
+                "It triggers queries and regulatory issues",
+                "It is too short",
+                "It sounds old",
+                "CAC loves it"
+              ],
+              "answer": 0,
+              "why": "Regulated activities require CBN licensing."
+            },
+            {
+              "q": "The memorandum states that the registered office is situated in:",
+              "options": [
+                "Nigeria",
+                "Any country",
+                "Space",
+                "The founder's village only"
+              ],
+              "answer": 0,
+              "why": "Nigerian companies must have a registered office in Nigeria."
+            },
+            {
+              "q": "When should you update your objects?",
+              "options": [
+                "When the business pivots",
+                "Never",
+                "Every week",
+                "Only after closing"
+              ],
+              "answer": 0,
+              "why": "Your CAC record should match what you actually do."
+            },
+            {
+              "type": "theory",
+              "q": "Draft a memorandum of association outline for a company of your choice, including at least four objects. Explain why the objects clause matters and how you would change it if the business pivoted.",
+              "why": "A strong answer includes name with correct ending, Nigerian registered office, clear lawful objects (with an incidental object and no unlicensed regulated activities), liability and share capital, subscribers; explains clarity for CAC/banks/regulators and ultra vires implications; and describes passing a special resolution and filing it with CAC."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Articles of Association: The Clauses That Matter",
+          "subtitle": "Tailor the internal rulebook so founders, investors and directors know where they stand.",
+          "minutes": 30,
+          "objectives": [
+            "Explain the key sections of the articles of association",
+            "Draft share transfer and pre-emption clauses",
+            "Set rules for directors, meetings and voting",
+            "Decide when to use model articles or tailored articles"
+          ],
+          "pages": [
+            {
+              "title": "Why Articles Matter",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When founders disagree, the first question is: 'What do the articles say?' Good articles answer it before the fight starts."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The articles bind the company and its members like a contract. They decide how shares move, who controls the board, how meetings run and how decisions are made."
+                }
+              ]
+            },
+            {
+              "title": "Key Sections of the Articles",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Section",
+                    "What it controls"
+                  ],
+                  "rows": [
+                    [
+                      "Share capital and issue",
+                      "How new shares are created and issued"
+                    ],
+                    [
+                      "Pre-emption",
+                      "Existing members' right to buy new shares first"
+                    ],
+                    [
+                      "Share transfers",
+                      "Restrictions and approvals before shares are sold"
+                    ],
+                    [
+                      "General meetings",
+                      "Notice periods, quorum, voting and written resolutions"
+                    ],
+                    [
+                      "Directors",
+                      "Number, appointment, removal, powers and conflicts"
+                    ],
+                    [
+                      "Board proceedings",
+                      "Quorum, chair, casting vote, resolutions in writing"
+                    ],
+                    [
+                      "Dividends",
+                      "How and when profits are distributed"
+                    ],
+                    [
+                      "Accounts and records",
+                      "Books, audit and inspection"
+                    ],
+                    [
+                      "Winding up",
+                      "What happens to assets on closure"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Protecting Ownership: Transfers and Pre-emption",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Restriction on transfer** — a private company must restrict share transfers. Articles often require board approval.",
+                    "**Right of first refusal (ROFR)** — a member who wants to sell must first offer shares to existing members.",
+                    "**Pre-emption on new shares** — new shares are offered to existing members in proportion to their holdings before outsiders (CAMA gives members of private companies this right).",
+                    "**Permitted transfers** — e.g. to a family trust, with conditions."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Keeping control",
+                  "text": "Bayo owns 30% of a fintech startup and wants to sell to a competitor's founder. The ROFR clause requires him to offer the shares to the other founders first at the same price. They buy, and the competitor never gets inside the company."
+                }
+              ]
+            },
+            {
+              "title": "Directors, Meetings and Voting",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Minimum and maximum number of directors.",
+                    "Who can appoint directors (e.g. each founder or a lead investor appoints one).",
+                    "Board quorum (e.g. two directors, including one founder director).",
+                    "Whether the chair has a casting vote in a tie.",
+                    "Reserved matters needing special approval (e.g. selling the business, borrowing above ₦20 million).",
+                    "Rules for virtual meetings and written resolutions."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "CAMA 2020 allows private companies to hold general meetings electronically and to pass written resolutions, which makes governance easier for founders in different cities."
+                }
+              ]
+            },
+            {
+              "title": "Model Articles vs Tailored Articles",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "Model articles",
+                    "Tailored articles"
+                  ],
+                  "rows": [
+                    [
+                      "Speed and cost",
+                      "Fast and free",
+                      "Takes time; legal fees"
+                    ],
+                    [
+                      "Fits",
+                      "Single founder, simple business",
+                      "Several founders, investors, special rights"
+                    ],
+                    [
+                      "Investor protections",
+                      "Basic",
+                      "Can include investor rights and reserved matters"
+                    ],
+                    [
+                      "Risk",
+                      "May not address your real issues",
+                      "Must be drafted carefully to avoid conflicts"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Many founders start with model articles and adopt tailored articles at their first investment round, by special resolution filed with CAC."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Deadlock drill",
+                  "steps": [
+                    "Two founders each own 50% and each appoints one director. They disagree on a major hire.",
+                    "What article clauses could break the deadlock?",
+                    "Discuss: casting vote, independent director, mediation or buy-sell clause."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Articles term sheet",
+                  "steps": [
+                    "Decide: model articles or tailored? Write why.",
+                    "Draft short clauses for share transfers (with ROFR), pre-emption, board composition and quorum.",
+                    "List three reserved matters that need special approval.",
+                    "Add a deadlock-resolution mechanism."
+                  ],
+                  "deliverable": "A one- to two-page articles term sheet."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Altering MEMART on the CAC Portal",
+            "youtube": "48mjkUFdspg",
+            "intro": "emydigital Network shows how to alter a company's memorandum and articles on the CAC portal and shares a template.",
+            "caption": "How To Edit MEMART on CAC Portal (Alteration of Memorandum Guide) + TEMPLATE — emydigital Network",
+            "watch_for": [
+              "When alteration is needed",
+              "Resolution requirements",
+              "Filing steps on the portal"
+            ],
+            "task": [
+              "Note the filing steps you would follow to adopt tailored articles later."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why articles matter",
+              "Key sections of the articles",
+              "Transfers, ROFR and pre-emption",
+              "Directors, meetings and voting",
+              "Model vs tailored articles"
+            ],
+            "tips": [
+              "Plan deadlocks before they happen",
+              "Use ROFR to keep control",
+              "Adopt tailored articles at your first round"
+            ],
+            "next": "Lesson 3 — Board Resolutions, Minutes and Governance Habits."
+          },
+          "quiz": [
+            {
+              "q": "A right of first refusal requires a selling member to:",
+              "options": [
+                "Offer shares to existing members first",
+                "Sell to anyone secretly",
+                "Give shares away",
+                "Destroy share certificates"
+              ],
+              "answer": 0,
+              "why": "ROFR protects existing members' control."
+            },
+            {
+              "q": "Pre-emption rights apply to:",
+              "options": [
+                "New shares being issued",
+                "Office furniture",
+                "Customer contracts",
+                "Tax refunds"
+              ],
+              "answer": 0,
+              "why": "Existing members can take up new shares first."
+            },
+            {
+              "q": "A private company must:",
+              "options": [
+                "Restrict the transfer of its shares",
+                "Sell shares to the public",
+                "Have 100 directors",
+                "Avoid meetings"
+              ],
+              "answer": 0,
+              "why": "Restriction on transfer is a defining feature of private companies."
+            },
+            {
+              "q": "A 'reserved matter' is:",
+              "options": [
+                "A decision needing special approval",
+                "A secret recipe",
+                "A holiday",
+                "A filing fee"
+              ],
+              "answer": 0,
+              "why": "Reserved matters protect key stakeholders on major decisions."
+            },
+            {
+              "q": "Can private companies hold electronic general meetings under CAMA 2020?",
+              "options": [
+                "Yes",
+                "No",
+                "Only in Abuja",
+                "Only on paper"
+              ],
+              "answer": 0,
+              "why": "CAMA 2020 permits virtual meetings for private companies."
+            },
+            {
+              "q": "When do many founders switch to tailored articles?",
+              "options": [
+                "At their first investment round",
+                "Never",
+                "Before choosing a name",
+                "After closing"
+              ],
+              "answer": 0,
+              "why": "Investors usually require tailored protections."
+            },
+            {
+              "q": "A casting vote is used to:",
+              "options": [
+                "Break a tie",
+                "Cast a movie",
+                "Vote twice in every case",
+                "Remove CAC"
+              ],
+              "answer": 0,
+              "why": "The chair's casting vote resolves deadlocks."
+            },
+            {
+              "q": "Board quorum means:",
+              "options": [
+                "The minimum number of directors needed for valid decisions",
+                "The board's colour",
+                "The number of customers",
+                "The office size"
+              ],
+              "answer": 0,
+              "why": "Without quorum, board decisions may be invalid."
+            },
+            {
+              "type": "theory",
+              "q": "You and a co-founder each hold 50% of a startup. Draft the key article provisions you would include to protect both of you and to resolve deadlocks, explaining each provision.",
+              "why": "A strong answer covers restrictions on transfer and ROFR, pre-emption on new shares, board composition (each appoints a director, possibly an independent director), quorum rules, reserved matters, a deadlock mechanism (casting vote, mediation/arbitration, buy-sell/shotgun clause), and notes adopting tailored articles by special resolution filed with CAC."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Board Resolutions, Minutes and Governance Habits",
+          "subtitle": "Document decisions properly so banks, investors and regulators trust your company.",
+          "minutes": 25,
+          "objectives": [
+            "Distinguish board resolutions from members' resolutions",
+            "Write a valid board resolution",
+            "Take proper minutes of a meeting",
+            "Build a simple governance calendar"
+          ],
+          "pages": [
+            {
+              "title": "If It Isn't Written, It Didn't Happen",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Banks ask for board resolutions to open accounts. Investors ask for them before signing. Courts rely on them in disputes. Good governance is mostly good paperwork."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Who decides",
+                    "Examples"
+                  ],
+                  "rows": [
+                    [
+                      "Board resolution",
+                      "Directors",
+                      "Open a bank account, appoint a manager, approve a contract, issue share certificates"
+                    ],
+                    [
+                      "Ordinary resolution (members)",
+                      "Shareholders — simple majority",
+                      "Appoint or remove directors, approve dividends"
+                    ],
+                    [
+                      "Special resolution (members)",
+                      "Shareholders — generally 75% of votes cast",
+                      "Change name, alter MEMART, reduce capital"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anatomy of a Board Resolution",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "FARMLINK TECHNOLOGIES LIMITED (RC 1234567)\nRESOLUTION OF THE BOARD OF DIRECTORS\npassed at a meeting held on 5 December 2026 at 14 Allen Avenue, Ikeja\n\nIT WAS RESOLVED THAT:\n1. The Company opens a corporate current account with XYZ Bank Plc.\n2. Any two of the following shall be signatories: Ife Ade (Director),\n   Uche Obi (Director), Halima Musa (Finance Lead).\n3. The Managing Director is authorised to sign all account documents.\n\nSigned: ____________ Chair          ____________ Secretary/Director\nDate: 5 December 2026"
+                },
+                {
+                  "type": "tip",
+                  "text": "Private companies can usually pass written board resolutions signed by all directors without a physical meeting, if the articles allow."
+                }
+              ]
+            },
+            {
+              "title": "Taking Good Minutes",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Company name, type of meeting, date, time and place (or virtual link).",
+                    "Attendees, apologies and confirmation of quorum.",
+                    "Declarations of interest by directors.",
+                    "Each agenda item: short summary of discussion and the decision.",
+                    "Action points: who will do what, by when.",
+                    "Signature of the chair once approved at the next meeting."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Minutes are not a transcript. Record decisions and reasons, not every word — but never leave out a decision or a director's declared conflict."
+                }
+              ]
+            },
+            {
+              "title": "Statutory Registers and Records",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Register of members** — shareholders and their shares.",
+                    "**Register of directors and secretaries**.",
+                    "**Register of Persons with Significant Control**.",
+                    "**Register of charges** — loans secured on company assets.",
+                    "**Minute books** — board and general meetings.",
+                    "**Accounting records** — kept at the registered office or another permitted place."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep registers digital and backed up, with a printed copy signed periodically. Update them the same day a change happens."
+                }
+              ]
+            },
+            {
+              "title": "A Simple Governance Calendar",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "When",
+                    "Governance action"
+                  ],
+                  "rows": [
+                    [
+                      "Monthly",
+                      "Management accounts reviewed by directors"
+                    ],
+                    [
+                      "Quarterly",
+                      "Board meeting with minutes; review risks and targets"
+                    ],
+                    [
+                      "Yearly",
+                      "Approve financial statements; file CAC annual return; AGM if required"
+                    ],
+                    [
+                      "As needed",
+                      "Resolutions for bank changes, new directors, share issues, major contracts"
+                    ],
+                    [
+                      "Within the filing deadline",
+                      "File changes (directors, shares, address, PSC) with CAC"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The resolution that saved a loan",
+                  "text": "A bank approved a ₦50 million facility for a manufacturing company, but would only disburse after receiving a board resolution authorising the borrowing and the security. Because the company kept minutes and a template ready, it delivered the resolution the same day."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Which resolution?",
+                  "steps": [
+                    "Classify: changing the company name; appointing a new bank; removing a director; approving a ₦5 million supplier contract; altering the articles.",
+                    "Write whether each is a board, ordinary or special resolution."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Governance starter kit",
+                  "steps": [
+                    "Draft a board resolution to open a corporate bank account for your company.",
+                    "Write minutes for a short imaginary first board meeting (bank account, share certificates, accountant appointment).",
+                    "Create the four statutory registers as simple tables.",
+                    "Build a 12-month governance calendar."
+                  ],
+                  "deliverable": "A governance starter kit: resolution, minutes, registers and calendar."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: A Board Meeting Example",
+            "youtube": "WBXJEJCsULw",
+            "intro": "Last Minute Meetings shows an example board meeting, demonstrating agenda, motions, discussion and decisions.",
+            "caption": "Board Meeting Example — Last Minute Meetings (Donald Garrett, MPA, PRP)",
+            "watch_for": [
+              "How the chair runs the agenda",
+              "How decisions are proposed and recorded",
+              "Quorum and voting"
+            ],
+            "task": [
+              "Improve your sample minutes using the meeting structure in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Board vs ordinary vs special resolutions",
+              "Writing a board resolution",
+              "Taking good minutes",
+              "Statutory registers",
+              "A governance calendar"
+            ],
+            "tips": [
+              "Keep templates ready",
+              "Record decisions and conflicts",
+              "Update registers the same day"
+            ],
+            "next": "Module 4 — Trademark & Intellectual Property (IP) Protection."
+          },
+          "quiz": [
+            {
+              "q": "Who passes a board resolution?",
+              "options": [
+                "Directors",
+                "Customers",
+                "Suppliers",
+                "CAC"
+              ],
+              "answer": 0,
+              "why": "Board resolutions are decisions of the directors."
+            },
+            {
+              "q": "Changing a company's name needs:",
+              "options": [
+                "A special resolution",
+                "A board chat",
+                "No approval",
+                "A customer vote"
+              ],
+              "answer": 0,
+              "why": "Name changes require a special resolution of members."
+            },
+            {
+              "q": "What should minutes record?",
+              "options": [
+                "Decisions, actions and declared conflicts",
+                "Every single word",
+                "Only jokes",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Minutes are a record of decisions, not a transcript."
+            },
+            {
+              "q": "Banks commonly ask for a board resolution to:",
+              "options": [
+                "Open or change a corporate account",
+                "Order lunch",
+                "Hire a cleaner",
+                "Change the logo colour"
+              ],
+              "answer": 0,
+              "why": "Banks need evidence of the board's authority."
+            },
+            {
+              "q": "A register of charges records:",
+              "options": [
+                "Loans secured on company assets",
+                "Phone charging times",
+                "Customer complaints",
+                "Staff birthdays"
+              ],
+              "answer": 0,
+              "why": "It lists security interests over company assets."
+            },
+            {
+              "q": "Can private companies pass written board resolutions?",
+              "options": [
+                "Yes, if the articles allow",
+                "Never",
+                "Only in court",
+                "Only with CAC present"
+              ],
+              "answer": 0,
+              "why": "Written resolutions signed by all directors are common."
+            },
+            {
+              "q": "How often should a growing company hold board meetings in this lesson's calendar?",
+              "options": [
+                "Quarterly",
+                "Once in 10 years",
+                "Never",
+                "Hourly"
+              ],
+              "answer": 0,
+              "why": "Quarterly meetings keep oversight regular."
+            },
+            {
+              "q": "An ordinary resolution requires:",
+              "options": [
+                "A simple majority of members' votes",
+                "100% of votes",
+                "Only one director",
+                "CAC approval"
+              ],
+              "answer": 0,
+              "why": "Ordinary resolutions pass by simple majority."
+            },
+            {
+              "type": "theory",
+              "q": "Explain the difference between board, ordinary and special resolutions with examples, then draft a short board resolution authorising your company to borrow from a bank.",
+              "why": "A strong answer correctly distinguishes directors' decisions, simple-majority members' decisions and 75% members' decisions with apt examples, then drafts a resolution with company name/RC number, meeting date/place, numbered resolutions (borrowing amount, lender, security, authorised signatories) and signature lines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 4,
+      "title": "Trademark & Intellectual Property (IP) Protection",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Intellectual Property in Nigeria: What You Can Own",
+          "subtitle": "Trademarks, copyright, patents, designs and trade secrets — and the laws that protect them.",
+          "minutes": 25,
+          "objectives": [
+            "Name the five main types of intellectual property",
+            "Identify the Nigerian law and agency for each",
+            "Explain how long each type of protection lasts",
+            "Audit the IP assets in a business"
+          ],
+          "pages": [
+            {
+              "title": "Your Most Valuable Assets May Be Invisible",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A brand name customers trust, a logo, an app's code, a recipe, a training manual — these are often worth more than a company's furniture and equipment."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Intellectual property (IP)** is the legal ownership of creations of the mind. Protecting it stops others from copying your brand, content or inventions — and makes your business more valuable to investors and buyers."
+                }
+              ]
+            },
+            {
+              "title": "The Five Main Types of IP",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Protects",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Trademark",
+                      "Brand identifiers: names, logos, slogans",
+                      "The name and logo of your juice brand"
+                    ],
+                    [
+                      "Copyright",
+                      "Original works: writing, art, music, software code, videos",
+                      "Your course videos, website copy, app code"
+                    ],
+                    [
+                      "Patent",
+                      "New inventions that are useful and non-obvious",
+                      "A new solar-powered grain dryer"
+                    ],
+                    [
+                      "Industrial design",
+                      "The look or shape of a product",
+                      "The unique shape of your bottle"
+                    ],
+                    [
+                      "Trade secret",
+                      "Confidential business information",
+                      "Your spice blend recipe, customer pricing list"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Nigerian Laws and Agencies",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "IP type",
+                    "Main law",
+                    "Who handles it"
+                  ],
+                  "rows": [
+                    [
+                      "Trademarks",
+                      "Trade Marks Act",
+                      "Trademarks, Patents and Designs Registry (Federal Ministry of Industry, Trade and Investment)"
+                    ],
+                    [
+                      "Patents and designs",
+                      "Patents and Designs Act",
+                      "Trademarks, Patents and Designs Registry"
+                    ],
+                    [
+                      "Copyright",
+                      "Copyright Act 2022",
+                      "Nigerian Copyright Commission (NCC)"
+                    ],
+                    [
+                      "Trade secrets",
+                      "Contract law and confidentiality obligations",
+                      "Enforced through contracts and the courts"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The Copyright Act 2022 replaced the old copyright law and updated protection for the digital age, including online content and software."
+                }
+              ]
+            },
+            {
+              "title": "How Long Protection Lasts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Right",
+                    "Duration (general rule)"
+                  ],
+                  "rows": [
+                    [
+                      "Registered trademark",
+                      "7 years from filing, renewable for 14-year periods — potentially forever"
+                    ],
+                    [
+                      "Patent",
+                      "20 years from filing (with annual fees)"
+                    ],
+                    [
+                      "Industrial design",
+                      "5 years, renewable twice (up to 15 years)"
+                    ],
+                    [
+                      "Copyright (literary, artistic works)",
+                      "Author's lifetime plus 70 years"
+                    ],
+                    [
+                      "Trade secret",
+                      "As long as it stays secret"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Registering a business name or company with CAC does NOT give you a trademark. Another business can still register your brand as a trademark if you don't."
+                }
+              ]
+            },
+            {
+              "title": "Running an IP Audit",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "List every brand element: names, logos, slogans, product names.",
+                    "List content: website, videos, manuals, photos, designs, software.",
+                    "List secrets: recipes, formulas, supplier terms, customer lists.",
+                    "For each, record who created it (founder, staff, freelancer, agency).",
+                    "Check whether the company actually owns it in writing.",
+                    "Decide what to register, what to keep secret and what to license."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The logo the company didn't own",
+                  "text": "A startup paid a freelancer ₦80,000 for its logo but signed no assignment. During due diligence, investors found the freelancer still owned the copyright. The founders had to negotiate and pay again to get a written assignment before the deal closed."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Name the IP",
+                  "steps": [
+                    "For a popular Nigerian brand of your choice, list its likely trademarks, copyrights, designs and trade secrets.",
+                    "Share with a classmate and add anything they found."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "IP audit",
+                  "steps": [
+                    "Using the checklist, list all IP assets in your business (aim for at least eight).",
+                    "For each, write the IP type, creator and whether the company owns it in writing.",
+                    "Mark the three most valuable assets.",
+                    "Write a protection action for each (register, assign, keep secret)."
+                  ],
+                  "deliverable": "An IP audit table with protection actions."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Copyright, Trademarks and Patents",
+            "youtube": "aYXTuDB1J_M",
+            "intro": "MrBrownCS explains the differences between copyright, trademarks and patents with clear examples.",
+            "caption": "Intellectual Property: Copyright, Trademarks, and Patents — MrBrownCS",
+            "watch_for": [
+              "What each right protects",
+              "How each right is obtained",
+              "Common confusions"
+            ],
+            "task": [
+              "Correct any item in your IP audit that you classified under the wrong type."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What intellectual property is",
+              "The five main types of IP",
+              "Nigerian laws and agencies",
+              "How long protection lasts",
+              "Running an IP audit"
+            ],
+            "tips": [
+              "CAC registration is not a trademark",
+              "Get written assignments from creators",
+              "Keep secrets truly secret"
+            ],
+            "next": "Lesson 2 — Trademark Search and Registration in Nigeria."
+          },
+          "quiz": [
+            {
+              "q": "Which IP type protects a brand name and logo?",
+              "options": [
+                "Trademark",
+                "Patent",
+                "Trade secret",
+                "Industrial design only"
+              ],
+              "answer": 0,
+              "why": "Trademarks protect brand identifiers."
+            },
+            {
+              "q": "Which body administers copyright in Nigeria?",
+              "options": [
+                "Nigerian Copyright Commission",
+                "CAC",
+                "NAFDAC",
+                "NRS"
+              ],
+              "answer": 0,
+              "why": "The NCC administers copyright under the Copyright Act 2022."
+            },
+            {
+              "q": "Does CAC registration give you a trademark?",
+              "options": [
+                "No",
+                "Yes",
+                "Only for PLCs",
+                "Only after 7 years"
+              ],
+              "answer": 0,
+              "why": "Trademarks are registered separately at the Trademarks Registry."
+            },
+            {
+              "q": "How long does a patent generally last?",
+              "options": [
+                "20 years",
+                "7 years",
+                "Forever",
+                "1 year"
+              ],
+              "answer": 0,
+              "why": "Patents last 20 years from filing, subject to fees."
+            },
+            {
+              "q": "A secret spice recipe is best protected as a:",
+              "options": [
+                "Trade secret",
+                "Patent",
+                "Trademark",
+                "Business name"
+              ],
+              "answer": 0,
+              "why": "It stays protected as long as it remains confidential."
+            },
+            {
+              "q": "A registered trademark lasts initially for:",
+              "options": [
+                "7 years, renewable",
+                "2 years only",
+                "100 years",
+                "1 month"
+              ],
+              "answer": 0,
+              "why": "Initial term is 7 years, renewable for 14-year periods."
+            },
+            {
+              "q": "Software code is mainly protected by:",
+              "options": [
+                "Copyright",
+                "Trademark",
+                "Industrial design",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Code is a literary work protected by copyright."
+            },
+            {
+              "q": "Why might a company not own its logo?",
+              "options": [
+                "No written assignment from the freelancer",
+                "It used too many colours",
+                "CAC took it",
+                "It was free"
+              ],
+              "answer": 0,
+              "why": "Without assignment, the creator may keep copyright."
+            },
+            {
+              "type": "theory",
+              "q": "Carry out a short IP audit for a business of your choice. Identify at least five IP assets, classify each by type, name the Nigerian law or agency that applies, and explain how you would protect each.",
+              "why": "A strong answer lists specific assets (brand name, logo, content, code, product design, recipes, customer data), classifies them correctly, cites the Trade Marks Act/Registry, Copyright Act 2022/NCC, Patents and Designs Act, or contracts for trade secrets, and proposes protection actions (register trademarks, get written assignments, NDAs, access controls, design registration)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Trademark Search and Registration in Nigeria",
+          "subtitle": "From availability search to certificate — protect your brand at the Trademarks Registry.",
+          "minutes": 30,
+          "objectives": [
+            "Explain what makes a mark registrable",
+            "Choose the right Nice classes for goods and services",
+            "Follow the Nigerian trademark registration stages",
+            "Respond to refusals and oppositions"
+          ],
+          "pages": [
+            {
+              "title": "What Makes a Strong Trademark",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The best trademarks are distinctive. The weakest just describe the product."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Strength",
+                    "Example",
+                    "Registrable?"
+                  ],
+                  "rows": [
+                    [
+                      "Invented word",
+                      "'Zuvari' for drinks",
+                      "Strongest"
+                    ],
+                    [
+                      "Arbitrary word",
+                      "'Apple' for computers",
+                      "Strong"
+                    ],
+                    [
+                      "Suggestive",
+                      "'SwiftWash' for laundry",
+                      "Usually OK"
+                    ],
+                    [
+                      "Descriptive",
+                      "'Fresh Juice' for juice",
+                      "Weak — often refused"
+                    ],
+                    [
+                      "Generic",
+                      "'Bread' for bread",
+                      "Not registrable"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Marks that are deceptive, offensive, contain national symbols, or are confusingly similar to existing marks will be refused."
+                }
+              ]
+            },
+            {
+              "title": "Classes: What Exactly Are You Protecting?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Trademarks are registered for specific goods or services grouped in the **Nice Classification**: classes **1–34 are goods** and **35–45 are services**. You need a separate application for each class you want."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Business",
+                    "Likely classes"
+                  ],
+                  "rows": [
+                    [
+                      "Clothing brand",
+                      "Class 25 (clothing), Class 35 (retail services)"
+                    ],
+                    [
+                      "Juice brand",
+                      "Class 32 (non-alcoholic drinks)"
+                    ],
+                    [
+                      "Mobile app / software",
+                      "Class 9 (software), Class 42 (software services)"
+                    ],
+                    [
+                      "Training academy",
+                      "Class 41 (education and training)"
+                    ],
+                    [
+                      "Restaurant",
+                      "Class 43 (food and drink services)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Register the classes for what you sell today and what you'll realistically sell soon. Too many classes waste money."
+                }
+              ]
+            },
+            {
+              "title": "The Registration Stages",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Search** — check the Registry's database for identical or similar marks in your class.",
+                    "**Filing** — submit the application online with the mark, owner details, class and specification; pay fees. You receive an acknowledgement.",
+                    "**Examination** — the Registry checks registrability.",
+                    "**Acceptance** — if approved, you get an acceptance letter.",
+                    "**Publication** — the mark is published in the Trade Marks Journal.",
+                    "**Opposition period** — others have a set period (generally two months) to oppose.",
+                    "**Registration** — if unopposed, the certificate of registration is issued."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Once your application is filed, you can use the ™ sign. Use ® only after the mark is registered."
+                }
+              ]
+            },
+            {
+              "title": "Refusals and Oppositions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Possible response"
+                  ],
+                  "rows": [
+                    [
+                      "Refused as descriptive",
+                      "Argue distinctiveness, add a distinctive element or logo, or show evidence of use"
+                    ],
+                    [
+                      "Similar mark exists",
+                      "Narrow your goods/services, change the mark, or negotiate consent"
+                    ],
+                    [
+                      "Opposition filed",
+                      "File a counter-statement with evidence; consider settlement"
+                    ],
+                    [
+                      "Missed deadline",
+                      "Act quickly — some steps have strict time limits"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Many founders use a trademark agent or IP lawyer, especially for oppositions. The Registry works with accredited agents."
+                }
+              ]
+            },
+            {
+              "title": "Owner, Timing and Renewal",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "File in the **company's name** (not a founder's), so the company owns the brand.",
+                    "File **before** launching big marketing campaigns.",
+                    "Keep certificates in your legal vault (Module 5).",
+                    "Set a renewal reminder before the 7-year expiry.",
+                    "Use the mark consistently as registered."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Late to the Registry",
+                  "text": "A Lagos snack brand built a strong following over three years without registering. A competitor registered a nearly identical name in the same class and sent a demand letter. The original brand eventually won after an expensive legal fight — a search and filing at the start would have cost a fraction."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Rate the marks",
+                  "steps": [
+                    "Rate these as strong, OK or weak: 'Lagos Best Rice', 'Kuvana', 'QuickFix Phones', 'Shoes'.",
+                    "Suggest a stronger alternative for each weak one."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Trademark filing plan",
+                  "steps": [
+                    "Choose the brand name and/or logo you want to protect.",
+                    "Select the Nice classes and write a short specification for each.",
+                    "Search the official trademark database for similar marks and record the results.",
+                    "Write your filing timeline: search, filing, publication, opposition and expected certificate."
+                  ],
+                  "deliverable": "A trademark filing plan with classes, search results and timeline."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Trademark Registration in Nigeria",
+            "youtube": "RbUybw_8uEI",
+            "intro": "Ezekiel Akingbola gives a complete beginner's guide to registering a trademark in Nigeria yourself.",
+            "caption": "Trademark Registration in Nigeria: Complete Beginner's Guide (Do It Yourself!) — Ezekiel Akingbola",
+            "watch_for": [
+              "The search step",
+              "Filing on the portal",
+              "Acceptance, publication and certificate"
+            ],
+            "task": [
+              "Add any step or fee from the video to your filing plan."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What makes a strong trademark",
+              "Nice classes for goods and services",
+              "The registration stages",
+              "Handling refusals and oppositions",
+              "Ownership, timing and renewal"
+            ],
+            "tips": [
+              "Search before you brand",
+              "File in the company's name",
+              "Use ™ after filing, ® after registration"
+            ],
+            "next": "Lesson 3 — Protecting Brand Assets Beyond Registration."
+          },
+          "quiz": [
+            {
+              "q": "Which type of mark is strongest?",
+              "options": [
+                "An invented word",
+                "A generic word",
+                "A descriptive phrase",
+                "A national symbol"
+              ],
+              "answer": 0,
+              "why": "Invented words are inherently distinctive."
+            },
+            {
+              "q": "In the Nice Classification, classes 35–45 cover:",
+              "options": [
+                "Services",
+                "Goods",
+                "Animals",
+                "Taxes"
+              ],
+              "answer": 0,
+              "why": "Classes 1–34 are goods; 35–45 are services."
+            },
+            {
+              "q": "Where is an accepted mark published?",
+              "options": [
+                "The Trade Marks Journal",
+                "A WhatsApp status",
+                "The CAC portal",
+                "The tax gazette"
+              ],
+              "answer": 0,
+              "why": "Publication allows opposition."
+            },
+            {
+              "q": "When may you use the ® symbol?",
+              "options": [
+                "After registration",
+                "Before searching",
+                "Immediately after choosing a name",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "® indicates a registered mark."
+            },
+            {
+              "q": "In whose name should a startup file its trademark?",
+              "options": [
+                "The company's",
+                "A friend's",
+                "The designer's",
+                "Nobody's"
+              ],
+              "answer": 0,
+              "why": "The company should own its brand assets."
+            },
+            {
+              "q": "A software app would usually be registered in:",
+              "options": [
+                "Class 9 and/or Class 42",
+                "Class 25",
+                "Class 32",
+                "Class 43"
+              ],
+              "answer": 0,
+              "why": "Class 9 covers software; Class 42 covers software services."
+            },
+            {
+              "q": "What should you do if a similar mark exists?",
+              "options": [
+                "Narrow, change or negotiate",
+                "File anyway and hope",
+                "Copy their logo",
+                "Give up the business"
+              ],
+              "answer": 0,
+              "why": "These options reduce conflict and refusal risk."
+            },
+            {
+              "q": "Why file before big marketing campaigns?",
+              "options": [
+                "To secure rights before others copy",
+                "It is cheaper after",
+                "Campaigns are illegal",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Early filing prevents others registering your brand."
+            },
+            {
+              "type": "theory",
+              "q": "Plan the trademark protection of a brand of your choice: assess its strength, choose the classes, and describe each registration stage in Nigeria, including how you would handle an opposition.",
+              "why": "A strong answer assesses distinctiveness (invented/arbitrary vs descriptive/generic), picks appropriate Nice classes with specifications, describes search, filing, examination, acceptance, publication in the Trade Marks Journal, the opposition period and registration, and explains responding to opposition (counter-statement, evidence, negotiation, professional help), plus filing in the company's name and renewal."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Protecting Brand Assets Beyond Registration",
+          "subtitle": "Domains, social handles, contracts and enforcement — keep your brand truly yours.",
+          "minutes": 25,
+          "objectives": [
+            "Secure domain names and social media handles",
+            "Use contracts to make the company own created work",
+            "Protect trade secrets in daily operations",
+            "Respond to infringement step by step"
+          ],
+          "pages": [
+            {
+              "title": "Registration Is Only One Layer",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A trademark certificate won't help if a former staff member controls your Instagram page or a freelancer owns your website code."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Brand protection has layers: **register** what can be registered, **own** what is created for you, **control** access to digital assets and **enforce** your rights when someone copies you."
+                }
+              ]
+            },
+            {
+              "title": "Domains and Social Handles",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Register your main domain (e.g. brand.com and brand.ng / brand.com.ng).",
+                    "Register domains in the company's name, using a company email.",
+                    "Claim the same handle on Instagram, X, TikTok, Facebook, LinkedIn and YouTube.",
+                    "Turn on two-factor authentication everywhere.",
+                    "Give staff role-based access — never share the owner password.",
+                    "Keep a register of all accounts, owners and renewal dates."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'.ng' domains are managed by the Nigeria Internet Registration Association (NiRA) through accredited registrars."
+                }
+              ]
+            },
+            {
+              "title": "Contracts That Make the Company the Owner",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Creator",
+                    "Contract clause you need"
+                  ],
+                  "rows": [
+                    [
+                      "Employees",
+                      "Employment contract stating that work created in the course of employment belongs to the company"
+                    ],
+                    [
+                      "Freelancers and agencies",
+                      "Written IP assignment of all rights to the company on payment"
+                    ],
+                    [
+                      "Co-founders",
+                      "Founder IP assignment of anything created for the business before and after incorporation"
+                    ],
+                    [
+                      "Partners and licensees",
+                      "Licence terms: scope, territory, duration, quality control, fees"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Under Nigerian copyright law, assignments must be in writing. A WhatsApp 'it's yours' message is not enough."
+                }
+              ]
+            },
+            {
+              "title": "Guarding Trade Secrets Daily",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use NDAs with staff, contractors and potential partners (Module 5).",
+                    "Share secrets on a need-to-know basis only.",
+                    "Label confidential documents and restrict folder access.",
+                    "Remove access immediately when staff leave.",
+                    "Split key recipes or processes so no single outsider sees everything."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The spice blend",
+                  "text": "A suya spice brand gives each of three suppliers only one component and mixes the final blend in-house. Staff sign confidentiality clauses. Even if one supplier leaves, the full recipe stays protected."
+                }
+              ]
+            },
+            {
+              "title": "When Someone Copies You",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Gather evidence** — screenshots, receipts, dates, URLs, test purchases.",
+                    "**Check your rights** — registered trademark? copyright ownership in writing?",
+                    "**Platform takedown** — use Instagram, Facebook, TikTok, Jumia or other platforms' IP report tools.",
+                    "**Cease-and-desist letter** — through a lawyer, demand that the infringer stop.",
+                    "**Negotiate** — sometimes a licence or rebrand agreement is faster.",
+                    "**Legal action** — in the Federal High Court for IP matters, where necessary."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Registered rights make enforcement much easier. Platforms and courts act faster when you can show a certificate."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Who owns it?",
+                  "steps": [
+                    "A freelancer designed a logo; an employee wrote the website; a co-founder built the app before incorporation.",
+                    "For each, say whether the company owns it automatically and what document fixes any gap."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Brand protection plan",
+                  "steps": [
+                    "List the domains and social handles you have or need.",
+                    "Check who controls each account and whether 2FA is on.",
+                    "Draft a one-paragraph IP assignment clause for freelancers.",
+                    "Write a five-step response plan you would follow if someone copied your brand."
+                  ],
+                  "deliverable": "A brand protection plan covering digital assets, contracts and enforcement."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Trademark vs CAC Registration",
+            "youtube": "v9JY6rbnflY",
+            "intro": "Digital Quill explains how to trademark your business name, logo and identity, and why CAC registration alone is not trademark protection.",
+            "caption": "How To TradeMark Your Business Name, Brand, Logo & Identity | Trademark vs CAC Registration — Digital Quill",
+            "watch_for": [
+              "Difference between CAC and trademark registration",
+              "What brand elements to protect",
+              "Practical next steps"
+            ],
+            "task": [
+              "Add one action from the video to your brand protection plan."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Layers of brand protection",
+              "Securing domains and social handles",
+              "Contracts that make the company the owner",
+              "Guarding trade secrets",
+              "Responding to infringement"
+            ],
+            "tips": [
+              "Register domains in the company's name",
+              "Get IP assignments in writing",
+              "Gather evidence before you act"
+            ],
+            "next": "Module 5 — Shareholder Agreements & Legal Document Vault."
+          },
+          "quiz": [
+            {
+              "q": "Which agency manages '.ng' domain names?",
+              "options": [
+                "NiRA",
+                "CAC",
+                "NCC (Copyright)",
+                "SON"
+              ],
+              "answer": 0,
+              "why": "The Nigeria Internet Registration Association manages .ng domains."
+            },
+            {
+              "q": "In whose name should domains be registered?",
+              "options": [
+                "The company's",
+                "A former staff member's",
+                "The web designer's",
+                "A random friend's"
+              ],
+              "answer": 0,
+              "why": "Company ownership prevents loss of control."
+            },
+            {
+              "q": "Copyright assignments under Nigerian law must be:",
+              "options": [
+                "In writing",
+                "Verbal",
+                "On WhatsApp voice notes",
+                "Unnecessary"
+              ],
+              "answer": 0,
+              "why": "Written assignments are required."
+            },
+            {
+              "q": "What should you do first when someone copies your brand?",
+              "options": [
+                "Gather evidence",
+                "Insult them online",
+                "Ignore it forever",
+                "Close your business"
+              ],
+              "answer": 0,
+              "why": "Evidence supports every later step."
+            },
+            {
+              "q": "Which court generally handles IP disputes?",
+              "options": [
+                "Federal High Court",
+                "Customary Court",
+                "Sharia Court of Appeal",
+                "Magistrate Court only"
+              ],
+              "answer": 0,
+              "why": "The Federal High Court has jurisdiction over IP matters."
+            },
+            {
+              "q": "Why use role-based access for social media?",
+              "options": [
+                "So staff don't need the owner password",
+                "To get more likes",
+                "It's illegal not to",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "It keeps control with the business and limits damage."
+            },
+            {
+              "q": "Splitting a recipe among suppliers protects:",
+              "options": [
+                "A trade secret",
+                "A patent",
+                "A domain",
+                "A business name"
+              ],
+              "answer": 0,
+              "why": "No single outsider sees the whole secret."
+            },
+            {
+              "q": "A cease-and-desist letter demands that the infringer:",
+              "options": [
+                "Stop the infringing activity",
+                "Buy more products",
+                "Join the company",
+                "Pay tax"
+              ],
+              "answer": 0,
+              "why": "It formally demands an end to infringement."
+            },
+            {
+              "type": "theory",
+              "q": "Design a complete brand protection plan for a growing Nigerian brand, covering registration, digital assets, ownership contracts, trade secrets and an infringement response.",
+              "why": "A strong answer includes trademark registration in the company's name, domains (.com/.ng via NiRA registrars) and social handles with 2FA and role-based access, written IP assignments from employees/freelancers/co-founders, NDAs and access controls for trade secrets, and a stepwise infringement response (evidence, rights check, platform takedowns, cease-and-desist, negotiation, Federal High Court)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 5,
+      "title": "Shareholder Agreements & Legal Document Vault",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Shareholders' Agreements for Multi-Founder Companies",
+          "subtitle": "Agree the hard things in writing while everyone is still friends.",
+          "minutes": 30,
+          "objectives": [
+            "Explain how a shareholders' agreement differs from the articles",
+            "Describe the key clauses in a founders' shareholders' agreement",
+            "Explain good leaver, bad leaver, tag-along and drag-along rights",
+            "Draft a term sheet for a shareholders' agreement"
+          ],
+          "pages": [
+            {
+              "title": "Friends Today, Shareholders Forever",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Most startup break-ups aren't caused by bad products — they're caused by founders who never agreed what happens when things change."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **shareholders' agreement (SHA)** is a private contract between the shareholders (and usually the company). It adds detail the articles don't cover, and unlike the articles it is **not filed publicly** with CAC."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "Articles of association",
+                    "Shareholders' agreement"
+                  ],
+                  "rows": [
+                    [
+                      "Public?",
+                      "Yes — filed with CAC",
+                      "No — private"
+                    ],
+                    [
+                      "Binds",
+                      "Company and all members",
+                      "Only those who sign"
+                    ],
+                    [
+                      "Changed by",
+                      "Special resolution",
+                      "Agreement of the parties (as the SHA says)"
+                    ],
+                    [
+                      "Best for",
+                      "Core governance rules",
+                      "Founder deals, vesting, exits, confidentiality"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The Core Clauses",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Shareholding and contributions** — who holds what, and what each brings.",
+                    "**Roles and time commitment** — e.g. full-time founders, part-time advisers.",
+                    "**Vesting** — founders earn shares over time (e.g. 4 years, 1-year cliff).",
+                    "**Board and reserved matters** — who appoints directors; decisions needing unanimous or special approval.",
+                    "**Transfers** — right of first refusal, lock-in periods.",
+                    "**Leaver provisions** — what happens to shares when a founder leaves.",
+                    "**Tag-along and drag-along** — rules for selling the company.",
+                    "**Non-compete and non-solicitation** — reasonable limits after leaving.",
+                    "**Confidentiality and IP assignment** — the company owns what founders create.",
+                    "**Deadlock and dispute resolution** — mediation, then arbitration."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Leavers: Good and Bad",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Typical situation",
+                    "Typical outcome"
+                  ],
+                  "rows": [
+                    [
+                      "Good leaver",
+                      "Death, serious illness, or leaving by agreement",
+                      "Keeps vested shares or is bought out at fair value"
+                    ],
+                    [
+                      "Bad leaver",
+                      "Gross misconduct, fraud, breaching non-compete, quitting early",
+                      "Must sell shares back at a low price (e.g. nominal value)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The founder who joined a competitor",
+                  "text": "Twelve months after launch, one of three co-founders left to build a competing product with the company's client list. Because the SHA defined this as 'bad leaver', the company bought back her unvested and vested shares at nominal value — protecting the remaining founders and investors."
+                }
+              ]
+            },
+            {
+              "title": "Tag-Along and Drag-Along",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Tag-along** protects minority shareholders: if the majority sells, minorities can join the sale on the same terms.",
+                    "**Drag-along** protects the majority: if a required majority (e.g. 75%) agrees to sell the whole company, minorities must also sell on the same terms.",
+                    "Together they make exits fair and possible."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Investors will expect tag-along and drag-along clauses. Including them early makes future rounds smoother."
+                }
+              ]
+            },
+            {
+              "title": "Making It Enforceable",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Make sure the SHA and the articles don't conflict — amend the articles if necessary.",
+                    "Have all shareholders and the company sign.",
+                    "Pay applicable stamp duty on the signed agreement.",
+                    "Choose Nigerian law and an arbitration seat (e.g. Lagos).",
+                    "Get a lawyer to review before signing."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Where an SHA conflicts with the articles, the articles usually govern the company's actions. Align both documents."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Clause match",
+                  "steps": [
+                    "Match each problem to a clause: a founder stops working after 6 months; the majority wants to sell; a minority fears being left behind; founders are deadlocked.",
+                    "Compare answers with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "SHA term sheet",
+                  "steps": [
+                    "Write a one-page term sheet for your company covering the ten core clauses.",
+                    "Define good leaver and bad leaver events.",
+                    "Set the drag-along threshold and the tag-along terms.",
+                    "Choose a dispute resolution route."
+                  ],
+                  "deliverable": "A one- to two-page shareholders' agreement term sheet."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Startup and Founders' Agreements",
+            "youtube": "rnltU3KOvOg",
+            "intro": "Olisa Agbakoba Legal explains startup and founders' agreements and the issues Nigerian founders should settle early.",
+            "caption": "Startup and Founders' Agreement — Olisa Agbakoba Legal",
+            "watch_for": [
+              "Why founders need agreements",
+              "Key clauses discussed",
+              "Avoiding founder disputes"
+            ],
+            "task": [
+              "Add one clause or issue from the video to your SHA term sheet."
+            ]
+          },
+          "back": {
+            "covered": [
+              "SHA vs articles",
+              "The ten core clauses",
+              "Good and bad leaver provisions",
+              "Tag-along and drag-along",
+              "Making the SHA enforceable"
+            ],
+            "tips": [
+              "Sign before you need it",
+              "Align the SHA with the articles",
+              "Pay stamp duty on signed agreements"
+            ],
+            "next": "Lesson 2 — NDAs and the Contracts Every Company Needs."
+          },
+          "quiz": [
+            {
+              "q": "Is a shareholders' agreement filed publicly with CAC?",
+              "options": [
+                "No, it is private",
+                "Yes, always",
+                "Only for PLCs",
+                "Only in Abuja"
+              ],
+              "answer": 0,
+              "why": "SHAs are private contracts."
+            },
+            {
+              "q": "A tag-along right protects:",
+              "options": [
+                "Minority shareholders",
+                "Only the majority",
+                "Customers",
+                "Suppliers"
+              ],
+              "answer": 0,
+              "why": "Minorities can join a sale on the same terms."
+            },
+            {
+              "q": "A drag-along right lets the majority:",
+              "options": [
+                "Require minorities to sell on the same terms",
+                "Avoid paying tax",
+                "Remove all directors",
+                "Change the company name alone"
+              ],
+              "answer": 0,
+              "why": "It prevents minorities blocking an approved sale."
+            },
+            {
+              "q": "A founder who commits fraud is usually treated as a:",
+              "options": [
+                "Bad leaver",
+                "Good leaver",
+                "Neutral leaver",
+                "Hero"
+              ],
+              "answer": 0,
+              "why": "Misconduct triggers bad leaver terms."
+            },
+            {
+              "q": "If the SHA conflicts with the articles:",
+              "options": [
+                "Align them; the articles usually govern company actions",
+                "The SHA always wins",
+                "Nothing happens",
+                "CAC cancels the company"
+              ],
+              "answer": 0,
+              "why": "Conflicts create uncertainty; align both."
+            },
+            {
+              "q": "Which clause makes the company own what founders create?",
+              "options": [
+                "IP assignment",
+                "Tag-along",
+                "Dividend",
+                "Quorum"
+              ],
+              "answer": 0,
+              "why": "IP assignment transfers rights to the company."
+            },
+            {
+              "q": "Which dispute route is common in SHAs?",
+              "options": [
+                "Mediation then arbitration",
+                "Social media debate",
+                "Street protest",
+                "Ignoring it"
+              ],
+              "answer": 0,
+              "why": "These are faster and private."
+            },
+            {
+              "q": "Who should sign the SHA?",
+              "options": [
+                "All shareholders and the company",
+                "Only one founder",
+                "Customers",
+                "The landlord"
+              ],
+              "answer": 0,
+              "why": "It binds only those who sign."
+            },
+            {
+              "type": "theory",
+              "q": "Draft the main terms of a shareholders' agreement for three co-founders, including vesting, leaver provisions, tag-along, drag-along and dispute resolution. Explain why each term protects the company.",
+              "why": "A strong answer sets out shareholdings and roles, a vesting schedule with cliff, clear good/bad leaver definitions and buy-back pricing, tag-along for minorities and drag-along with a threshold, ROFR/transfer limits, reserved matters, IP assignment, confidentiality, non-compete, and a dispute route (mediation then arbitration), noting alignment with articles and stamp duty."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "NDAs and the Contracts Every Company Needs",
+          "subtitle": "Protect information, people and revenue with a core contract set.",
+          "minutes": 25,
+          "objectives": [
+            "Explain when and how to use an NDA",
+            "Identify the core contracts a startup needs",
+            "List essential clauses in service and employment contracts",
+            "Avoid common contract mistakes"
+          ],
+          "pages": [
+            {
+              "title": "Non-Disclosure Agreements (NDAs)",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An NDA is a promise to keep confidential information secret and use it only for an agreed purpose."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Use"
+                  ],
+                  "rows": [
+                    [
+                      "One-way (unilateral)",
+                      "Only you share secrets — e.g. with a contractor or manufacturer"
+                    ],
+                    [
+                      "Mutual",
+                      "Both sides share — e.g. exploring a partnership"
+                    ]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clear definition of confidential information",
+                    "The permitted purpose",
+                    "Exceptions (public information, already known, required by law)",
+                    "Duration of the obligation",
+                    "Return or destruction of information",
+                    "Remedies and governing law"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Many investors won't sign NDAs just to hear a pitch. Share your story freely, but protect detailed technical secrets and customer data."
+                }
+              ]
+            },
+            {
+              "title": "The Core Contract Set",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Contract",
+                    "Why you need it"
+                  ],
+                  "rows": [
+                    [
+                      "Customer / service agreement or terms",
+                      "Defines what you deliver, price, payment and liability"
+                    ],
+                    [
+                      "Supplier agreement",
+                      "Secures quality, delivery times and pricing"
+                    ],
+                    [
+                      "Employment contract",
+                      "Sets role, pay, confidentiality and IP ownership"
+                    ],
+                    [
+                      "Contractor / freelancer agreement",
+                      "Defines scope and assigns IP to the company"
+                    ],
+                    [
+                      "NDA",
+                      "Protects confidential information"
+                    ],
+                    [
+                      "Website terms and privacy policy",
+                      "Covers online sales and personal data"
+                    ],
+                    [
+                      "Lease / tenancy agreement",
+                      "Secures premises on clear terms"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Essential Service Contract Clauses",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Parties** — correct company names and RC numbers.",
+                    "**Scope of work** — exactly what is and isn't included.",
+                    "**Price and payment terms** — amounts, VAT, WHT, due dates, late payment interest.",
+                    "**Timelines and acceptance** — delivery dates and how work is approved.",
+                    "**Change requests** — how extra work is priced.",
+                    "**Liability cap** — maximum exposure (often fees paid).",
+                    "**Termination** — notice and what happens to work in progress.",
+                    "**Dispute resolution and governing law**."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Scope creep",
+                  "text": "An agency agreed to 'build a website' for ₦1.5 million with no defined scope. The client kept adding features for six months. With a scope clause and a change-request process, each extra feature would have been quoted and paid for."
+                }
+              ]
+            },
+            {
+              "title": "Employment Contracts in Nigeria",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "The Labour Act requires a written statement of terms for workers within a set period after starting.",
+                    "Include: job title, pay, hours, leave, probation, notice periods and termination.",
+                    "Add confidentiality and IP ownership clauses.",
+                    "Respect statutory rights: pensions (PenCom), employee compensation (NSITF), and lawful PAYE deductions.",
+                    "Keep non-compete clauses reasonable in time and scope — courts reject unreasonable restraints."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Calling an employee a 'contractor' doesn't change the law. If they work like an employee, they may have employee rights and the company has employer obligations."
+                }
+              ]
+            },
+            {
+              "title": "Common Contract Mistakes",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Signing in a founder's personal name instead of the company's.",
+                    "Using copied foreign templates that don't fit Nigerian law.",
+                    "No payment terms or late payment consequences.",
+                    "No written IP assignment from freelancers.",
+                    "Losing the signed copy.",
+                    "Not paying stamp duty where required."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Create a template library: NDA, service agreement, freelancer agreement and offer letter. Have a lawyer review them once, then reuse them."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Which contract?",
+                  "steps": [
+                    "Pick the right contract: hiring a designer for one logo; hiring a full-time accountant; exploring a joint venture; selling a monthly service to a hotel.",
+                    "Name two key clauses for each."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Contract starter pack",
+                  "steps": [
+                    "Draft a one-page mutual NDA using the checklist in this lesson.",
+                    "Draft the scope, payment and liability clauses of a service agreement for your business.",
+                    "Write an IP assignment clause for freelancers.",
+                    "List the contracts your business needs now and who will review them."
+                  ],
+                  "deliverable": "An NDA draft, key service clauses and a contract checklist."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: A Complete Guide to NDAs",
+            "youtube": "86xWCRbFknw",
+            "intro": "Pulastya Legal explains non-disclosure agreements — what they cover, key clauses and when to use them.",
+            "caption": "Your Complete Guide to Non-Disclosure Agreements (NDAs): Everything You Need to Know — Pulastya Legal",
+            "watch_for": [
+              "Defining confidential information",
+              "Exceptions and duration",
+              "Remedies for breach"
+            ],
+            "task": [
+              "Improve your NDA draft with one point from the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "One-way and mutual NDAs",
+              "The core contract set",
+              "Essential service contract clauses",
+              "Employment contracts in Nigeria",
+              "Common contract mistakes"
+            ],
+            "tips": [
+              "Define scope to stop scope creep",
+              "Sign in the company's name",
+              "Build a reusable template library"
+            ],
+            "next": "Lesson 3 — Building Your Legal Document Vault and Data Room."
+          },
+          "quiz": [
+            {
+              "q": "A mutual NDA is used when:",
+              "options": [
+                "Both sides share confidential information",
+                "Only one side talks",
+                "Nobody shares anything",
+                "Selling bread"
+              ],
+              "answer": 0,
+              "why": "Mutual NDAs protect both parties."
+            },
+            {
+              "q": "Which is a standard NDA exception?",
+              "options": [
+                "Information already public",
+                "All information forever",
+                "Information about the weather",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Public information can't be confidential."
+            },
+            {
+              "q": "A scope clause prevents:",
+              "options": [
+                "Scope creep",
+                "Paying staff",
+                "Tax filing",
+                "Company registration"
+              ],
+              "answer": 0,
+              "why": "Clear scope stops uncontrolled extra work."
+            },
+            {
+              "q": "In whose name should business contracts be signed?",
+              "options": [
+                "The company's",
+                "A founder's personal name",
+                "A friend's",
+                "No name"
+              ],
+              "answer": 0,
+              "why": "The company is the contracting party."
+            },
+            {
+              "q": "Calling an employee a 'contractor':",
+              "options": [
+                "Doesn't remove employee rights if they work like an employee",
+                "Removes all obligations",
+                "Is required by law",
+                "Avoids tax legally"
+              ],
+              "answer": 0,
+              "why": "The real relationship determines rights."
+            },
+            {
+              "q": "A liability cap:",
+              "options": [
+                "Limits maximum exposure under a contract",
+                "Is a hat",
+                "Removes payment",
+                "Is a tax"
+              ],
+              "answer": 0,
+              "why": "It caps damages a party can claim."
+            },
+            {
+              "q": "Which law requires written terms for workers?",
+              "options": [
+                "Labour Act",
+                "Trade Marks Act",
+                "Startup Act",
+                "Evidence Act"
+              ],
+              "answer": 0,
+              "why": "The Labour Act requires written particulars of employment."
+            },
+            {
+              "q": "Why do many investors refuse NDAs for pitches?",
+              "options": [
+                "They see many similar ideas and can't sign for each",
+                "They want to steal",
+                "NDAs are illegal",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "It is standard practice; protect detailed secrets instead."
+            },
+            {
+              "type": "theory",
+              "q": "List the core contracts your business needs and explain the essential clauses of a service agreement and an NDA, using examples relevant to your business.",
+              "why": "A strong answer lists customer/service, supplier, employment, freelancer, NDA, website terms/privacy policy and lease contracts; explains service clauses (parties, scope, price/payment with VAT/WHT, timelines/acceptance, change requests, liability cap, termination, disputes/governing law) and NDA clauses (definition, purpose, exceptions, duration, return of information, remedies) with relevant examples."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Building Your Legal Document Vault and Data Room",
+          "subtitle": "Organise every critical document so you can answer any bank, investor or regulator in minutes.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the purpose of a legal document vault",
+            "Organise documents into a clear folder structure",
+            "Set access controls, naming rules and backups",
+            "Turn the vault into an investor data room"
+          ],
+          "pages": [
+            {
+              "title": "Where Is That Document?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A bank asks for your board resolution, an investor asks for your trademark certificate and NRS asks for last year's filing — all in the same week. A legal vault turns panic into a two-minute search."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **legal document vault** is a secure, organised store of every important company document. A **data room** is a curated, read-only copy you share with investors or buyers during due diligence."
+                }
+              ]
+            },
+            {
+              "title": "A Simple Folder Structure",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "COMPANY VAULT — FarmLink Technologies Ltd\n01_Incorporation      certificate, status report, MEMART\n02_Governance         board & members' resolutions, minutes, registers\n03_Ownership          cap table, SHA, share certificates, PSC filings\n04_CAC_Filings        annual returns, change filings (with receipts)\n05_Tax                Tax ID, CIT/VAT/WHT/PAYE filings, receipts, TCC\n06_IP                 trademark applications & certificates, assignments\n07_Contracts          customers, suppliers, NDAs, leases\n08_People             employment contracts, policies, pension & NSITF\n09_Licences           sector permits and renewals\n10_Finance            financial statements, management accounts, bank letters"
+                }
+              ]
+            },
+            {
+              "title": "Naming, Versions and Access",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Naming rule:** YYYY-MM-DD_DocumentType_Party_Status — e.g. 2026-12-05_BoardResolution_BankAccount_SIGNED.pdf.",
+                    "**Signed copies:** store the signed PDF, not just the Word draft.",
+                    "**Versions:** keep drafts in a separate 'Drafts' folder; final documents in the main folder.",
+                    "**Access:** founders and the company secretary/lawyer get full access; others get only what they need.",
+                    "**Security:** two-factor authentication on the storage account (Google Drive, OneDrive or Dropbox)."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never store the only copy of critical documents on one laptop or phone. Keep a cloud copy and an offline backup."
+                }
+              ]
+            },
+            {
+              "title": "Keep It Alive",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Save new documents the same day they are signed or filed.",
+                    "Review the vault quarterly for missing items.",
+                    "Track expiry dates: licences, trademarks, leases, insurance.",
+                    "Record who has access and remove leavers immediately.",
+                    "Keep originals of key paper documents in a fire-safe place."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The 48-hour term sheet",
+                  "text": "An angel investor gave a startup 48 hours to deliver due diligence documents. Because the founders maintained a vault, they created a data room in an hour. The deal closed in two weeks, while a competitor seeking the same investor took two months to gather its papers."
+                }
+              ]
+            },
+            {
+              "title": "From Vault to Data Room",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Create a new folder or use a data room tool with view-only links.",
+                    "Copy (don't move) the relevant final documents.",
+                    "Add an index document listing every file.",
+                    "Redact sensitive personal data not needed for the review.",
+                    "Sign an NDA with the investor where appropriate.",
+                    "Track who viewed what and close access when the process ends."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A good data room tells a story: company basics, ownership, compliance, IP, contracts, team and financials — in that order."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Fix the file names",
+                  "steps": [
+                    "Rename these using the naming rule: 'final final resolution.docx', 'scan002.pdf', 'trademark new.jpg'.",
+                    "Explain why each new name is better."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Build your legal vault",
+                  "steps": [
+                    "Create the ten-folder structure in your cloud storage.",
+                    "Add any documents you already have (or placeholder notes for missing ones).",
+                    "Write an index listing each required document and whether you have it.",
+                    "Turn on two-factor authentication and set access for each person."
+                  ],
+                  "deliverable": "A live legal vault folder with an index of documents and gaps."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Build an Investor Data Room",
+            "youtube": "3bPoZfLfTyc",
+            "intro": "Slidebean explains how to build an investor data room and what investors expect to find in it.",
+            "caption": "How to build an Investor Data Room — Slidebean",
+            "watch_for": [
+              "Which documents to include",
+              "How to structure the folders",
+              "Common data room mistakes"
+            ],
+            "task": [
+              "Add any missing folder or document from the video to your vault index."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The purpose of a legal vault",
+              "A ten-folder structure",
+              "Naming, versions and access control",
+              "Keeping the vault up to date",
+              "Turning the vault into a data room"
+            ],
+            "tips": [
+              "Save documents the same day",
+              "Keep signed PDFs",
+              "Copy, don't move, into the data room"
+            ],
+            "next": "Course complete! Review your feasibility, structure, MEMART, IP and agreement work as one launch-ready legal pack."
+          },
+          "quiz": [
+            {
+              "q": "A data room is:",
+              "options": [
+                "A curated read-only copy of documents for due diligence",
+                "A server room",
+                "A meeting room",
+                "A tax office"
+              ],
+              "answer": 0,
+              "why": "It is a controlled set of documents shared with investors or buyers."
+            },
+            {
+              "q": "Which file name follows the lesson's rule?",
+              "options": [
+                "2026-12-05_BoardResolution_BankAccount_SIGNED.pdf",
+                "final final.docx",
+                "scan002.pdf",
+                "new doc (3).pdf"
+              ],
+              "answer": 0,
+              "why": "It shows date, type, party and status."
+            },
+            {
+              "q": "What should you store for signed documents?",
+              "options": [
+                "The signed PDF",
+                "Only the Word draft",
+                "A screenshot of the first page",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "The signed version is the legally relevant one."
+            },
+            {
+              "q": "When creating a data room, you should:",
+              "options": [
+                "Copy relevant documents, not move them",
+                "Delete the vault",
+                "Share full edit access",
+                "Include every personal detail"
+              ],
+              "answer": 0,
+              "why": "The vault stays intact and access is controlled."
+            },
+            {
+              "q": "How often should the vault be reviewed?",
+              "options": [
+                "Quarterly",
+                "Never",
+                "Every 20 years",
+                "Only after a lawsuit"
+              ],
+              "answer": 0,
+              "why": "Regular review catches gaps and expiries."
+            },
+            {
+              "q": "Which security step is recommended?",
+              "options": [
+                "Two-factor authentication",
+                "Sharing passwords on WhatsApp",
+                "One shared login for all",
+                "No password"
+              ],
+              "answer": 0,
+              "why": "2FA protects the storage account."
+            },
+            {
+              "q": "Which folder holds the cap table and SHA?",
+              "options": [
+                "Ownership",
+                "Tax",
+                "Licences",
+                "People"
+              ],
+              "answer": 0,
+              "why": "Ownership documents belong together."
+            },
+            {
+              "q": "Why add an index document to the data room?",
+              "options": [
+                "So reviewers can see every file at a glance",
+                "To make it longer",
+                "Investors dislike indexes",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "An index speeds up review and shows organisation."
+            },
+            {
+              "type": "theory",
+              "q": "Design a legal document vault for your company: give the folder structure, naming rules and access controls, and explain how you would turn it into a data room for an investor.",
+              "why": "A strong answer proposes a logical folder structure (incorporation, governance, ownership, CAC filings, tax, IP, contracts, people, licences, finance), a consistent naming/version rule, storage of signed PDFs, access levels with 2FA and backups, regular reviews and expiry tracking, then describes creating a view-only data room with copied documents, an index, redactions, NDA and access tracking."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

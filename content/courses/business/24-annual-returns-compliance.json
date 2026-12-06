@@ -1,0 +1,4331 @@
+{
+  "course_id": 24,
+  "course_title": "Annual Returns, Compliance & Regulatory Filings",
+  "what_you_learn": [
+    "File post-incorporation changes: directors, PSCs, address and share allotments",
+    "Prepare and file CAC annual returns and recover from backlogs or strike-off",
+    "Obtain a Tax Clearance Certificate and run monthly VAT, WHT, PAYE and employer remittances",
+    "File annual company income tax returns and handle tax audits",
+    "Navigate NAFDAC, SON, NCC and data protection requirements",
+    "Keep statutory registers, books and an audit-ready compliance system"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Post-Incorporation Mandates with the CAC",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Life After the Certificate: Your Post-Incorporation Map",
+          "subtitle": "Know which company changes must be reported to CAC — and how fast.",
+          "minutes": 25,
+          "objectives": [
+            "Explain what post-incorporation filings are",
+            "List the most common changes that must be filed with CAC",
+            "State typical filing deadlines under CAMA 2020",
+            "Build a post-incorporation filing tracker"
+          ],
+          "pages": [
+            {
+              "title": "The Register Must Match Reality",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your company changes over time — new directors, new address, new shareholders. CAC's public register must change with it."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Post-incorporation filings** are the notices and returns a company files with CAC after it is registered, whenever its key details change. Banks, investors, regulators and courts rely on the CAC record — so an outdated record can freeze accounts, delay loans or embarrass you in a deal."
+                }
+              ]
+            },
+            {
+              "title": "The Most Common Post-Incorporation Filings",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Change",
+                    "What to file",
+                    "Typical deadline"
+                  ],
+                  "rows": [
+                    [
+                      "New or departing director / secretary",
+                      "Notice of change of directors or secretary",
+                      "Within 14 days"
+                    ],
+                    [
+                      "New registered office address",
+                      "Notice of change of registered address",
+                      "Within 14 days"
+                    ],
+                    [
+                      "New shares issued",
+                      "Return of allotment",
+                      "Within 15 days"
+                    ],
+                    [
+                      "Increase in share capital",
+                      "Notice of increase with the resolution",
+                      "Within 15 days"
+                    ],
+                    [
+                      "Changes in Persons with Significant Control",
+                      "PSC update",
+                      "Promptly, within the period set by the PSC rules"
+                    ],
+                    [
+                      "Loan secured on company assets",
+                      "Registration of charge",
+                      "Within 90 days"
+                    ],
+                    [
+                      "Change of name or alteration of MEMART",
+                      "Special resolution and amended documents",
+                      "Within the statutory period after the resolution"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Deadlines and penalties can be updated by CAC regulations. Always confirm the current deadline and fee on the CAC portal before filing."
+                }
+              ]
+            },
+            {
+              "title": "What Happens If You Don't File",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Late filing penalties for the company and, in some cases, its officers.",
+                    "Status reports that show old directors or addresses — banks may refuse to act.",
+                    "Departed directors still appear liable on the public record.",
+                    "Unregistered charges can lose priority against other creditors.",
+                    "Investors and acquirers find gaps in due diligence."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The director who never left",
+                  "text": "A co-founder resigned in 2023, but the company never filed the change. In 2026, a supplier sued and named him as a director based on the CAC record. He spent months and legal fees proving he had resigned. A 14-day filing would have prevented it."
+                }
+              ]
+            },
+            {
+              "title": "Who Is Responsible?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Responsibility"
+                  ],
+                  "rows": [
+                    [
+                      "Directors",
+                      "Ensure filings are made; they can be penalised for defaults"
+                    ],
+                    [
+                      "Company secretary (if any)",
+                      "Prepares and files documents; keeps registers"
+                    ],
+                    [
+                      "Accredited agents / lawyers",
+                      "File on the company's behalf when engaged"
+                    ],
+                    [
+                      "Departing directors",
+                      "Can notify CAC themselves if the company fails to file their resignation"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Even if you use an agent, check the filing on the CAC portal and download the updated status report yourself."
+                }
+              ]
+            },
+            {
+              "title": "The Post-Incorporation Tracker",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "POST-INCORPORATION TRACKER — Bright Minds Tutoring Ltd\nDate of change | Change                    | Filing           | Deadline   | Filed on   | Status\n2026-10-02     | Appointed Efe as director | Change of dirs   | 2026-10-16 | 2026-10-09 | Approved\n2026-11-15     | Moved to new office       | Change of address| 2026-11-29 | —          | PENDING\n2026-12-01     | Allotted 200,000 shares   | Return allotment | 2026-12-16 | —          | PENDING"
+                },
+                {
+                  "type": "tip",
+                  "text": "Add a row the same day a change is decided, not when you remember. The tracker turns compliance into a routine."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Spot the filings",
+                  "steps": [
+                    "Case: In one month a company appointed a new director, moved office, took a bank loan secured on its van and issued shares to an investor.",
+                    "List every CAC filing required and its deadline.",
+                    "Compare with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Build your tracker",
+                  "steps": [
+                    "Create a post-incorporation tracker with the columns shown in this lesson.",
+                    "Add any changes your company (real or sample) has had since incorporation.",
+                    "Calculate each deadline and mark late items.",
+                    "Download (or note how to download) your current status report and compare it with reality."
+                  ],
+                  "deliverable": "A post-incorporation tracker with a status report comparison."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: A Post-Incorporation Filing Step by Step",
+            "youtube": "y9PrTmWLDWU",
+            "intro": "CAC Hub demonstrates a step-by-step post-incorporation filing — changing a company's address on the CAC portal.",
+            "caption": "How To Change Company Address — Step-by-Step Post-Incorporation Filing — CAC Hub",
+            "watch_for": [
+              "Where post-incorporation services are on the portal",
+              "Documents uploaded",
+              "Tracking approval"
+            ],
+            "task": [
+              "Add the portal steps from the video to your tracker notes."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What post-incorporation filings are",
+              "The most common filings and deadlines",
+              "Consequences of not filing",
+              "Who is responsible",
+              "Building a tracker"
+            ],
+            "tips": [
+              "Most changes: file within 14–15 days",
+              "Charges: within 90 days",
+              "Check the status report yourself"
+            ],
+            "next": "Lesson 2 — Changing Directors, Secretaries and PSCs."
+          },
+          "quiz": [
+            {
+              "q": "What are post-incorporation filings?",
+              "options": [
+                "Notices filed with CAC when company details change",
+                "Tax payments",
+                "Marketing posts",
+                "Bank deposits"
+              ],
+              "answer": 0,
+              "why": "They keep CAC's register accurate after incorporation."
+            },
+            {
+              "q": "A change of directors should typically be filed within:",
+              "options": [
+                "14 days",
+                "5 years",
+                "1 day",
+                "No time limit"
+              ],
+              "answer": 0,
+              "why": "CAMA requires prompt notice, typically within 14 days."
+            },
+            {
+              "q": "A return of allotment is filed when:",
+              "options": [
+                "New shares are issued",
+                "A customer complains",
+                "The logo changes",
+                "Staff go on leave"
+              ],
+              "answer": 0,
+              "why": "Allotment of shares must be reported."
+            },
+            {
+              "q": "A charge secured on company assets is typically registered within:",
+              "options": [
+                "90 days",
+                "7 years",
+                "1 hour",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Charges must be registered within the statutory period, generally 90 days."
+            },
+            {
+              "q": "What can happen if a director's resignation isn't filed?",
+              "options": [
+                "They still appear as a director publicly",
+                "Nothing ever",
+                "They get paid more",
+                "The company becomes a PLC"
+              ],
+              "answer": 0,
+              "why": "The public record continues to show them."
+            },
+            {
+              "q": "Who must ensure filings are made?",
+              "options": [
+                "Directors (with the secretary)",
+                "Customers",
+                "Competitors",
+                "The landlord"
+              ],
+              "answer": 0,
+              "why": "Directors bear responsibility for compliance."
+            },
+            {
+              "q": "Why download the status report yourself?",
+              "options": [
+                "To confirm filings were actually made",
+                "For decoration",
+                "It is required daily",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "It verifies the register reflects your changes."
+            },
+            {
+              "q": "When should you add a change to the tracker?",
+              "options": [
+                "The same day the change is decided",
+                "A year later",
+                "Only if audited",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Immediate tracking prevents missed deadlines."
+            },
+            {
+              "type": "theory",
+              "q": "A company appointed a new director, changed its registered address and took a secured bank loan in the same month. Describe each CAC filing required, its typical deadline and the risks of not filing.",
+              "why": "A strong answer identifies notice of change of directors (≈14 days), notice of change of registered address (≈14 days) and registration of charge (≈90 days); notes PSC updates if control changed; and explains risks: penalties, inaccurate status reports, bank/investor problems, liability confusion and loss of charge priority, with advice to confirm deadlines on the CAC portal."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Changing Directors, Secretaries and PSCs",
+          "subtitle": "Appoint, remove and update company officers and owners the right way.",
+          "minutes": 25,
+          "objectives": [
+            "Describe how directors are appointed and removed",
+            "Prepare the documents needed for a change of directors",
+            "Update Persons with Significant Control correctly",
+            "Avoid common queries on officer changes"
+          ],
+          "pages": [
+            {
+              "title": "How Directors Come and Go",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Directors can be appointed, resign, be removed or retire. Each change needs a proper decision and a CAC filing."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Change",
+                    "Usual decision-maker",
+                    "Document"
+                  ],
+                  "rows": [
+                    [
+                      "Appointment",
+                      "Board (casual vacancy) or members, per the articles",
+                      "Board/members' resolution, consent to act"
+                    ],
+                    [
+                      "Resignation",
+                      "The director",
+                      "Signed resignation letter"
+                    ],
+                    [
+                      "Removal",
+                      "Members by ordinary resolution, with notice and a chance to be heard",
+                      "Members' resolution and meeting records"
+                    ],
+                    [
+                      "Change of details",
+                      "Company",
+                      "Evidence (e.g. new ID, change of name documents)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Removing a director has strict procedures under CAMA 2020, including special notice and the director's right to be heard. A rushed removal can be challenged in court."
+                }
+              ]
+            },
+            {
+              "title": "Who Can Be a Director",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "An individual of full age (18 or above) — an adult with capacity.",
+                    "Not an undischarged bankrupt.",
+                    "Not disqualified by a court for fraud or misconduct.",
+                    "For public companies, extra rules apply (e.g. independent directors and age disclosure)."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "CAMA 2020 also requires directors to disclose multiple directorships in public companies. Keep a record of each director's other board positions."
+                }
+              ]
+            },
+            {
+              "title": "Filing a Change of Directors",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Pass and sign the relevant resolution (or receive the resignation letter).",
+                    "Collect the new director's details: full name, address, NIN/ID, photo, signature, consent.",
+                    "Log in to the CAC portal and choose the change of directors service.",
+                    "Add or remove the director and enter the effective date.",
+                    "Upload the resolution, resignation or consent documents.",
+                    "Pay the filing fee and submit.",
+                    "Respond to queries; download the updated status report."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If a director is also a shareholder or PSC, update shareholding and PSC records in the same session where needed."
+                }
+              ]
+            },
+            {
+              "title": "Keeping PSC Records Accurate",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When shares change hands or control changes, the **Persons with Significant Control** register must be updated. A PSC is generally anyone with **5% or more** of shares or voting rights, or significant influence or control."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Identify new PSCs after every share transfer or allotment.",
+                    "Collect their identity details and nature of control.",
+                    "Remove people who no longer qualify.",
+                    "File the PSC update on the CAC portal.",
+                    "Update the company's own PSC register."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Wrong or missing PSC information is one of the most common CAC queries and can hold up other filings, including annual returns."
+                }
+              ]
+            },
+            {
+              "title": "Common Queries and Fixes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Query",
+                    "Fix"
+                  ],
+                  "rows": [
+                    [
+                      "Resolution unsigned or undated",
+                      "Re-upload a properly signed and dated resolution"
+                    ],
+                    [
+                      "New director's ID doesn't match details",
+                      "Correct name/date of birth to match ID"
+                    ],
+                    [
+                      "Company left with no director",
+                      "Appoint a replacement before or with the removal"
+                    ],
+                    [
+                      "PSC percentages don't add up",
+                      "Reconcile shareholding and PSC data"
+                    ],
+                    [
+                      "Outstanding annual returns",
+                      "File overdue annual returns first"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The blocked filing",
+                  "text": "A startup tried to add an investor's nominee director, but CAC queried the filing because two years of annual returns were outstanding. The founders filed the backlog first; the director change was approved a week later."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Officer change scenarios",
+                  "steps": [
+                    "For each, list the decision document and CAC filing: a director resigns; shareholders remove a director; a director changes her surname after marriage.",
+                    "Discuss what could trigger a query."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Change of director pack",
+                  "steps": [
+                    "Draft a board resolution appointing a new director.",
+                    "Draft a short consent-to-act letter for the new director.",
+                    "List all details and documents you would upload.",
+                    "Update a sample PSC register to reflect a share transfer of 10% to a new investor."
+                  ],
+                  "deliverable": "A change-of-director pack and an updated sample PSC register."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Changing Company Directors on the CAC Portal",
+            "youtube": "2_JXR4j4_0c",
+            "intro": "Ezekiel Akingbola walks through changing company directors on the CAC portal in 2026.",
+            "caption": "How to Change Company Directors on CAC Portal (Nigeria 2026 Guide) — Ezekiel Akingbola",
+            "watch_for": [
+              "Adding and removing directors",
+              "Documents uploaded",
+              "Effective dates"
+            ],
+            "task": [
+              "Check your change-of-director pack against the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "How directors are appointed, resign and are removed",
+              "Who can be a director",
+              "Filing a change of directors",
+              "Keeping PSC records accurate",
+              "Common queries and fixes"
+            ],
+            "tips": [
+              "Follow removal procedures strictly",
+              "Update PSCs after every share change",
+              "Clear annual return backlogs first"
+            ],
+            "next": "Lesson 3 — Share Allotments and Increasing Share Capital."
+          },
+          "quiz": [
+            {
+              "q": "Who can remove a director by ordinary resolution?",
+              "options": [
+                "The members (shareholders)",
+                "A customer",
+                "CAC alone",
+                "Any staff member"
+              ],
+              "answer": 0,
+              "why": "Members remove directors following CAMA procedures."
+            },
+            {
+              "q": "What document evidences a resignation?",
+              "options": [
+                "A signed resignation letter",
+                "A tweet",
+                "A phone call",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "A signed letter is the proper evidence."
+            },
+            {
+              "q": "A PSC is generally someone with at least:",
+              "options": [
+                "5% of shares or votes",
+                "50% of staff",
+                "1 share",
+                "A company car"
+              ],
+              "answer": 0,
+              "why": "5% is the general threshold, plus control by other means."
+            },
+            {
+              "q": "What must happen before a director is removed by members?",
+              "options": [
+                "Proper notice and a chance to be heard",
+                "Nothing",
+                "A police report",
+                "A newspaper ad only"
+              ],
+              "answer": 0,
+              "why": "CAMA gives directors procedural protections."
+            },
+            {
+              "q": "Which can block a change of directors filing?",
+              "options": [
+                "Outstanding annual returns",
+                "A nice logo",
+                "Paying fees",
+                "Having a website"
+              ],
+              "answer": 0,
+              "why": "CAC may require overdue returns to be filed first."
+            },
+            {
+              "q": "What should a new director provide?",
+              "options": [
+                "Consent to act and ID details",
+                "Their bank PIN",
+                "Nothing",
+                "A medical X-ray"
+              ],
+              "answer": 0,
+              "why": "Consent and identity details are required."
+            },
+            {
+              "q": "A company should never be left with:",
+              "options": [
+                "No director",
+                "Too many customers",
+                "A website",
+                "Profit"
+              ],
+              "answer": 0,
+              "why": "A company must always have the minimum number of directors."
+            },
+            {
+              "q": "After a share transfer you should:",
+              "options": [
+                "Update PSC and shareholding records",
+                "Do nothing",
+                "Close the company",
+                "Change the name"
+              ],
+              "answer": 0,
+              "why": "Ownership changes must be reflected."
+            },
+            {
+              "type": "theory",
+              "q": "Explain how a company should remove one director and appoint another, including decision documents, CAC filings, PSC updates and ways to avoid queries.",
+              "why": "A strong answer covers members' ordinary resolution with special notice and right to be heard for removal (or resignation letter), board/members' resolution and consent for appointment, filing the change on the CAC portal within the deadline with uploads and fees, ensuring a minimum number of directors, updating PSC and shareholding records, clearing overdue annual returns and matching ID details."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Share Allotments and Increasing Share Capital",
+          "subtitle": "Bring in new shareholders and capital correctly — and keep the cap table clean.",
+          "minutes": 30,
+          "objectives": [
+            "Explain the difference between issued and unissued shares",
+            "Describe how to increase share capital",
+            "File a return of allotment",
+            "Account for stamp duty and pre-emption rights"
+          ],
+          "pages": [
+            {
+              "title": "Why Companies Issue New Shares",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Raising investment, rewarding staff or bringing in a partner usually means issuing new shares. Done wrong, it creates disputes and CAC queries."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Term",
+                    "Meaning"
+                  ],
+                  "rows": [
+                    [
+                      "Issued share capital",
+                      "Shares already allotted to shareholders"
+                    ],
+                    [
+                      "Unissued shares",
+                      "Shares the company may still allot (if any)"
+                    ],
+                    [
+                      "Allotment",
+                      "The act of issuing new shares to a person"
+                    ],
+                    [
+                      "Increase in share capital",
+                      "Raising the total share capital so more shares can be issued"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Step 1: Check Pre-emption and Approvals",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "In a private company, new shares must generally be offered first to existing members in proportion to their holdings (**pre-emption**), unless they waive it.",
+                    "Check the articles and shareholders' agreement for investor consent or reserved matters.",
+                    "Agree the price per share and the number of shares.",
+                    "Prepare members' and/or board resolutions as required."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Skipping pre-emption without written waivers can let existing shareholders challenge the allotment."
+                }
+              ]
+            },
+            {
+              "title": "Step 2: Increase Share Capital (If Needed)",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Pass the resolution to increase share capital (as required by CAMA and your articles).",
+                    "Pay the required **stamp duty** on the increased capital.",
+                    "File the notice of increase with the resolution on the CAC portal within the deadline (typically 15 days).",
+                    "Wait for approval before relying on the new capital in documents."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Stamp duty on share capital and CAC fees can be significant at higher amounts. Plan the increase in line with your funding round, not far ahead of it."
+                }
+              ]
+            },
+            {
+              "title": "Step 3: Allot Shares and File the Return",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Pass the board resolution allotting the shares to the named persons.",
+                    "Receive payment (or agreed consideration) from the new shareholder.",
+                    "File the **return of allotment** on the CAC portal within the deadline (typically 15 days), with the allottees' details.",
+                    "Update the register of members and PSC register.",
+                    "Issue share certificates.",
+                    "Update the cap table."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "An angel investment",
+                  "text": "Kudi Pay Ltd had 1,000,000 issued shares. An angel invests ₦20 million for 10% after the investment. The company issues 111,112 new shares, files a return of allotment, updates the PSC register (the angel now has over 5%) and issues a share certificate within the month."
+                }
+              ]
+            },
+            {
+              "title": "Common Allotment Mistakes",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Promising shares verbally without board resolutions.",
+                    "Allotting shares beyond the authorised or available capital.",
+                    "Forgetting to file the return of allotment.",
+                    "Not updating PSC records after the allotment.",
+                    "Not receiving or documenting payment for the shares.",
+                    "Inconsistent numbers across the cap table, register and CAC record."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Before every round, reconcile three records: your cap table, the register of members and the CAC status report. They must match."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Do the maths",
+                  "steps": [
+                    "A company has 900,000 issued shares. A new investor should hold 10% after the issue.",
+                    "How many new shares must be issued? (Hint: new shares ÷ (900,000 + new shares) = 10%.)",
+                    "Check your answer with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Allotment pack",
+                  "steps": [
+                    "Draft a board resolution allotting new shares to an investor.",
+                    "Draft a waiver of pre-emption for existing shareholders.",
+                    "List the CAC filings, deadlines and stamp duty step.",
+                    "Update a sample cap table and PSC register after the allotment."
+                  ],
+                  "deliverable": "An allotment pack with resolution, waiver, filings checklist and updated cap table."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Increasing Share Capital and Allotting New Shares",
+            "youtube": "Aug6Tc49NKs",
+            "intro": "Digital Quill shows how to increase the share capital of a limited company and allot new shares on the CAC portal.",
+            "caption": "How To Increase Share Capital of a LTD & Allot New Shares — Digital Quill",
+            "watch_for": [
+              "Increase of share capital screens",
+              "Allotment details",
+              "Payments and documents"
+            ],
+            "task": [
+              "Add any missing step from the video to your allotment pack."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Issued vs unissued shares",
+              "Pre-emption and approvals",
+              "Increasing share capital and stamp duty",
+              "Allotting shares and filing the return",
+              "Common allotment mistakes"
+            ],
+            "tips": [
+              "Get pre-emption waivers in writing",
+              "File the return of allotment promptly",
+              "Reconcile cap table, register and CAC"
+            ],
+            "next": "Module 2 — Annual Returns Filing Mechanics."
+          },
+          "quiz": [
+            {
+              "q": "Allotment means:",
+              "options": [
+                "Issuing new shares to a person",
+                "Selling the office",
+                "Paying tax",
+                "Registering a trademark"
+              ],
+              "answer": 0,
+              "why": "Allotment is the issue of new shares."
+            },
+            {
+              "q": "Pre-emption rights give existing members:",
+              "options": [
+                "First right to take new shares",
+                "Free money",
+                "Control of CAC",
+                "No rights"
+              ],
+              "answer": 0,
+              "why": "They protect members from dilution."
+            },
+            {
+              "q": "Which tax is paid when increasing share capital?",
+              "options": [
+                "Stamp duty",
+                "VAT",
+                "PAYE",
+                "Customs duty"
+              ],
+              "answer": 0,
+              "why": "Stamp duty applies to share capital increases."
+            },
+            {
+              "q": "A return of allotment is typically filed within:",
+              "options": [
+                "15 days",
+                "5 years",
+                "1 day",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "CAMA requires prompt filing, typically within 15 days."
+            },
+            {
+              "q": "After an allotment, which registers must be updated?",
+              "options": [
+                "Register of members and PSC register",
+                "Visitors' book",
+                "Staff attendance",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Ownership records must reflect the new shareholder."
+            },
+            {
+              "q": "Which records must match before a funding round?",
+              "options": [
+                "Cap table, register of members and CAC status report",
+                "Logo and website colours",
+                "Staff birthdays",
+                "Bank PINs"
+              ],
+              "answer": 0,
+              "why": "Consistency avoids due diligence problems."
+            },
+            {
+              "q": "Promising shares verbally without resolutions is:",
+              "options": [
+                "A common and risky mistake",
+                "Best practice",
+                "Required by law",
+                "Harmless"
+              ],
+              "answer": 0,
+              "why": "Undocumented promises create disputes."
+            },
+            {
+              "q": "If existing members won't take new shares, the company should get:",
+              "options": [
+                "Written waivers of pre-emption",
+                "Nothing",
+                "A police report",
+                "A new name"
+              ],
+              "answer": 0,
+              "why": "Waivers protect the allotment from challenge."
+            },
+            {
+              "type": "theory",
+              "q": "Describe the full process for bringing a new investor into a private company through new shares, from approvals to updated records, including CAC filings and stamp duty.",
+              "why": "A strong answer covers checking articles/SHA, pre-emption offers or written waivers, agreeing price/number, resolutions, increasing share capital if needed (resolution, stamp duty, CAC notice ≈15 days), allotment resolution, receiving payment, return of allotment (≈15 days), updating register of members and PSC, issuing share certificates and reconciling the cap table with the CAC record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 2,
+      "title": "Annual Returns Filing Mechanics",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Annual Returns: What, Who and When",
+          "subtitle": "Understand the yearly CAC filing that keeps every registered entity active.",
+          "minutes": 25,
+          "objectives": [
+            "Explain what an annual return is and why it matters",
+            "Identify who must file and when",
+            "Describe what information an annual return contains",
+            "Link annual returns to financial reporting"
+          ],
+          "pages": [
+            {
+              "title": "The Yearly Health Check",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An annual return is a yearly statement to CAC confirming that your business still exists and showing its current details."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "It is **not** a tax return. Tax returns go to the NRS or your State IRS; the annual return goes to **CAC**. Both are required, and missing either causes problems."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "In 2025 and again in 2026, CAC published lists of companies with long-outstanding annual returns and gave them a window to file or risk being struck off the register."
+                }
+              ]
+            },
+            {
+              "title": "Who Files and When",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Entity",
+                    "Must file?",
+                    "Timing (general rule)"
+                  ],
+                  "rows": [
+                    [
+                      "Private or public company",
+                      "Yes",
+                      "First return within 18 months of incorporation, then every year"
+                    ],
+                    [
+                      "Business name (sole or partnership)",
+                      "Yes",
+                      "Every year"
+                    ],
+                    [
+                      "Incorporated trustees",
+                      "Yes",
+                      "Every year"
+                    ],
+                    [
+                      "LLP / LP",
+                      "Yes",
+                      "Every year, as set by CAMA and CAC rules"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "A company that holds an AGM files its return within the period after the AGM set by CAMA. Small and single-member companies that don't hold AGMs still file yearly. Check your exact due date on the CAC portal."
+                }
+              ]
+            },
+            {
+              "title": "What an Annual Return Contains",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Registered office and principal business activity.",
+                    "Directors and company secretary (if any).",
+                    "Share capital and the list of shareholders.",
+                    "Persons with Significant Control.",
+                    "Charges (secured debts) registered.",
+                    "Financial information — for companies, financial statements as required; for business names, a turnover/financial summary."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If anything changed during the year (directors, address, shares), file those changes first. The annual return should confirm the current position, not fix old gaps."
+                }
+              ]
+            },
+            {
+              "title": "Annual Returns and Financial Statements",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Company type",
+                    "Financial statements"
+                  ],
+                  "rows": [
+                    [
+                      "Most companies",
+                      "Audited financial statements prepared by a chartered accountant"
+                    ],
+                    [
+                      "Small companies and single-shareholder companies (audit exempt under CAMA 2020)",
+                      "Unaudited financial statements / statement of affairs as required by CAC"
+                    ],
+                    [
+                      "Public companies",
+                      "Audited statements, published, and filed with regulators as required"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "One set of numbers",
+                  "text": "Musa's small company prepared its year-end accounts in March. The same figures were used for its CAC annual return and its NRS company income tax return. Consistent numbers across CAC and NRS avoid awkward questions later."
+                }
+              ]
+            },
+            {
+              "title": "Why It Matters Beyond Penalties",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Banks check your CAC status before loans and account changes.",
+                    "Tender boards often require proof of up-to-date annual returns.",
+                    "CAC may refuse other filings until returns are current.",
+                    "Investors treat missing returns as a red flag.",
+                    "Long-term default can lead to strike-off."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Put your annual return due date in your compliance calendar with reminders 60, 30 and 7 days before."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "True or false?",
+                  "steps": [
+                    "Discuss: 'My company made no money, so I don't need to file an annual return.'",
+                    "Discuss: 'I filed my tax return, so my CAC annual return is done.'",
+                    "Explain why both statements are wrong."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Annual return readiness sheet",
+                  "steps": [
+                    "Write the entity type, registration date and first/next annual return due date for your business (or a sample).",
+                    "List all the information the return will need.",
+                    "Check whether any changes must be filed first.",
+                    "Decide who will prepare the financial information and by when."
+                  ],
+                  "deliverable": "An annual return readiness sheet with due dates and responsibilities."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: What Annual Returns Are and How to File",
+            "youtube": "GUaweDwISHE",
+            "intro": "Digital Quill explains what annual returns are and how businesses file them on the CAC portal.",
+            "caption": "How To File Annual Returns of Business On CAC Registration | What Is Annual Returns? — Digital Quill",
+            "watch_for": [
+              "Why annual returns matter",
+              "Information required",
+              "Where to file on the portal"
+            ],
+            "task": [
+              "Add any information item from the video to your readiness sheet."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What an annual return is",
+              "Who files and when",
+              "What the return contains",
+              "Links to financial statements",
+              "Why it matters beyond penalties"
+            ],
+            "tips": [
+              "Annual return ≠ tax return",
+              "File changes before the return",
+              "Use one consistent set of numbers"
+            ],
+            "next": "Lesson 2 — Filing Annual Returns Step by Step."
+          },
+          "quiz": [
+            {
+              "q": "An annual return is filed with:",
+              "options": [
+                "CAC",
+                "NRS only",
+                "NAFDAC",
+                "SON"
+              ],
+              "answer": 0,
+              "why": "Annual returns go to the Corporate Affairs Commission."
+            },
+            {
+              "q": "When is a company's first annual return generally due?",
+              "options": [
+                "Within 18 months of incorporation",
+                "Within 1 week",
+                "After 10 years",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "CAMA sets 18 months for the first return."
+            },
+            {
+              "q": "Do business names file annual returns?",
+              "options": [
+                "Yes, every year",
+                "No",
+                "Only partnerships",
+                "Only in Lagos"
+              ],
+              "answer": 0,
+              "why": "All registered business names file yearly."
+            },
+            {
+              "q": "Is a tax return the same as an annual return?",
+              "options": [
+                "No",
+                "Yes",
+                "Only for small companies",
+                "Only for NGOs"
+              ],
+              "answer": 0,
+              "why": "They are separate filings to different authorities."
+            },
+            {
+              "q": "Which companies may file unaudited statements under CAMA 2020?",
+              "options": [
+                "Small and single-shareholder companies exempt from audit",
+                "All public companies",
+                "Banks",
+                "None"
+              ],
+              "answer": 0,
+              "why": "CAMA 2020 exempts qualifying small companies from audit."
+            },
+            {
+              "q": "What should you do before filing the annual return if directors changed?",
+              "options": [
+                "File the change of directors first",
+                "Ignore it",
+                "Close the company",
+                "Change the logo"
+              ],
+              "answer": 0,
+              "why": "The return should reflect up-to-date, already-filed details."
+            },
+            {
+              "q": "A company that made no profit must:",
+              "options": [
+                "Still file its annual return",
+                "Skip filing",
+                "Pay double",
+                "Become an NGO"
+              ],
+              "answer": 0,
+              "why": "Filing is required regardless of profit."
+            },
+            {
+              "q": "What can long-term failure to file lead to?",
+              "options": [
+                "Strike-off from the register",
+                "A bonus",
+                "Automatic PLC status",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "CAC can strike off defaulting companies."
+            },
+            {
+              "type": "theory",
+              "q": "Explain what an annual return is, who must file it and when, what it contains, and how it relates to a company's financial statements and tax return.",
+              "why": "A strong answer defines the annual return as a yearly CAC filing confirming current details; states companies (first within 18 months, then yearly), business names, incorporated trustees and LLPs/LPs must file; lists contents (office, activity, officers, shares, members, PSCs, charges, financial information); distinguishes it from NRS/State IRS tax returns; and explains audited vs unaudited statements for small/single-member companies and using consistent figures."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Filing Annual Returns Step by Step",
+          "subtitle": "Prepare, file and confirm your annual return on the CAC portal.",
+          "minutes": 25,
+          "objectives": [
+            "Prepare the information needed before logging in",
+            "Follow the portal steps for companies and business names",
+            "Check the filing for accuracy before submitting",
+            "Confirm approval and update records"
+          ],
+          "pages": [
+            {
+              "title": "Before You Log In",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Filing takes minutes when your information is ready — and days when it isn't."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Your CAC portal login (company-owned email and phone).",
+                    "RC or BN number and registration date.",
+                    "Current directors, shareholders and PSCs (already filed).",
+                    "Financial statements or turnover figures for the year.",
+                    "Date of AGM (if held) or the financial year end.",
+                    "Payment method for fees and any penalties."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Portal Steps for a Company",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Log in to the CAC portal and open post-incorporation / annual returns.",
+                    "Select the company and the year(s) to file.",
+                    "Confirm or correct the pre-filled company information.",
+                    "Enter or upload the financial information required.",
+                    "Review the fees, including any late penalties.",
+                    "Pay online and submit.",
+                    "Track the status; respond to queries.",
+                    "Download the acknowledgement and updated status report."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If you have several missing years, the portal usually requires you to file them in order, oldest first."
+                }
+              ]
+            },
+            {
+              "title": "Business Names: A Simpler Return",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Select the business name and the year.",
+                    "Confirm proprietor or partner details and address.",
+                    "Enter the turnover or financial figures requested.",
+                    "Pay the fee and any penalties, then submit.",
+                    "Download the acknowledgement."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Enter realistic financial figures. Unrealistic numbers (e.g. ₦0 for a clearly active shop) can raise questions, and your CAC and tax figures should be consistent."
+                }
+              ]
+            },
+            {
+              "title": "The Accuracy Check",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Check",
+                    "Why"
+                  ],
+                  "rows": [
+                    [
+                      "Directors and shareholders match the status report",
+                      "The return must reflect the filed position"
+                    ],
+                    [
+                      "PSC data is complete",
+                      "Missing PSCs are a frequent query reason"
+                    ],
+                    [
+                      "Financial figures match your accounts and tax return",
+                      "Consistency across agencies"
+                    ],
+                    [
+                      "Correct year selected",
+                      "Filing the wrong year wastes fees"
+                    ],
+                    [
+                      "Contact details are company-owned",
+                      "You'll receive queries and notices there"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "A five-minute check that saved a week",
+                  "text": "Before submitting, Ngozi noticed the return still listed a shareholder who had sold his shares. She filed the share transfer and PSC update first, then the annual return — which was approved without a query."
+                }
+              ]
+            },
+            {
+              "title": "After Filing",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Save the acknowledgement and payment receipt in your legal vault (04_CAC_Filings).",
+                    "Download a fresh status report.",
+                    "Update your compliance calendar with next year's due date.",
+                    "Tell your bank or key clients if they asked for proof of filing."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Some businesses file early in the year to avoid last-minute portal congestion and penalties."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Find the errors",
+                  "steps": [
+                    "A draft return shows a director who resigned last year, no PSCs and ₦0 turnover for an active shop.",
+                    "List each error and how to fix it before filing."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Mock filing",
+                  "steps": [
+                    "Using your readiness sheet, write out every field you'd fill on the portal.",
+                    "Run the accuracy check table against your data.",
+                    "Prepare the filing folder: financials, status report, receipts.",
+                    "If you have a live business and are ready, file the return (optional)."
+                  ],
+                  "deliverable": "A completed mock filing sheet with accuracy checks."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Filing Annual Returns for a Company",
+            "youtube": "eVRxHdbSUJE",
+            "intro": "Ezekiel Akingbola demonstrates how to file annual returns for a company on the CAC portal.",
+            "caption": "How To File Annual Return For a Company — Ezekiel Akingbola",
+            "watch_for": [
+              "Selecting the year",
+              "Financial information fields",
+              "Payment and acknowledgement"
+            ],
+            "task": [
+              "Compare your mock filing sheet with the screens in the video and fix any gaps."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Preparing before you log in",
+              "Portal steps for companies",
+              "Business name returns",
+              "The accuracy check",
+              "What to do after filing"
+            ],
+            "tips": [
+              "File oldest years first",
+              "Keep figures consistent with tax",
+              "Save receipts in the vault"
+            ],
+            "next": "Lesson 3 — Penalties, Backlogs, Strike-Off and Restoration."
+          },
+          "quiz": [
+            {
+              "q": "If several years are missing, you usually file:",
+              "options": [
+                "Oldest first",
+                "Newest only",
+                "Any random year",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Returns are generally filed in order."
+            },
+            {
+              "q": "Before filing, directors listed should match:",
+              "options": [
+                "The CAC status report",
+                "Your phone contacts",
+                "Social media followers",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "The return reflects the filed position."
+            },
+            {
+              "q": "Where should the acknowledgement be saved?",
+              "options": [
+                "In the legal vault's CAC filings folder",
+                "Nowhere",
+                "In the bin",
+                "On a random flash drive only"
+              ],
+              "answer": 0,
+              "why": "Organised storage makes proof easy to find."
+            },
+            {
+              "q": "Why should financial figures match your tax return?",
+              "options": [
+                "Consistency across agencies avoids questions",
+                "It doesn't matter",
+                "To pay more",
+                "CAC sets tax"
+              ],
+              "answer": 0,
+              "why": "Different figures raise red flags."
+            },
+            {
+              "q": "A frequent query reason is:",
+              "options": [
+                "Missing PSC data",
+                "Using a nice font",
+                "Paying on time",
+                "Filing early"
+              ],
+              "answer": 0,
+              "why": "PSC gaps commonly trigger queries."
+            },
+            {
+              "q": "Which email should the CAC account use?",
+              "options": [
+                "A company-owned email",
+                "A former staff member's",
+                "A fake one",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Company-owned contacts ensure you get notices."
+            },
+            {
+              "q": "After filing, you should:",
+              "options": [
+                "Download a fresh status report",
+                "Delete the receipt",
+                "Close the account",
+                "Do nothing"
+              ],
+              "answer": 0,
+              "why": "It confirms the updated record."
+            },
+            {
+              "q": "Reporting ₦0 turnover for an active shop:",
+              "options": [
+                "Can raise questions",
+                "Is always fine",
+                "Reduces fees legally",
+                "Is required"
+              ],
+              "answer": 0,
+              "why": "Unrealistic figures attract scrutiny."
+            },
+            {
+              "type": "theory",
+              "q": "Describe how you would prepare for, file and confirm an annual return for a private company, including the accuracy checks you would run.",
+              "why": "A strong answer covers gathering login, RC number, current officers/shareholders/PSCs, financial statements and dates; filing earlier changes first; portal steps (select year(s), confirm data, financial info, fees/penalties, pay, submit, queries); accuracy checks (match status report, PSC completeness, consistent figures, correct year, company-owned contacts); and post-filing actions (save acknowledgement, new status report, calendar update)."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Penalties, Backlogs, Strike-Off and Restoration",
+          "subtitle": "What happens when returns are missed — and how to get back into good standing.",
+          "minutes": 25,
+          "objectives": [
+            "Explain how late filing penalties accumulate",
+            "Plan a catch-up for several years of missed returns",
+            "Describe the strike-off process and its effects",
+            "Outline how a struck-off company can be restored"
+          ],
+          "pages": [
+            {
+              "title": "How Penalties Build Up",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Late filing penalties are charged for each year a return is late — and can apply to both the company and its officers."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A business that ignores returns for five years faces five years of fees **plus** five years of penalties. CAC's penalty schedule is updated from time to time, so always check the current amounts on the portal."
+                },
+                {
+                  "type": "example",
+                  "title": "The cost of waiting",
+                  "text": "A small company registered in 2020 never filed. In 2026, its directors needed a status report for a bank loan. They had to file six years of returns and pay all the accumulated penalties before the bank would continue — and the loan was delayed by a month."
+                }
+              ]
+            },
+            {
+              "title": "Catching Up on a Backlog",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Download the current status report and list every outstanding year.",
+                    "Reconstruct missing information: directors, shareholders, PSCs and financial figures for each year.",
+                    "File any outstanding changes (directors, address, shares) first.",
+                    "Prepare financial statements for each year (accountant help is wise).",
+                    "File the returns oldest first and pay fees and penalties.",
+                    "Confirm the updated status and set up reminders so it never happens again."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Budget for the backlog. Ask an accredited agent or accountant for a full quote before starting so you're not surprised midway."
+                }
+              ]
+            },
+            {
+              "title": "Strike-Off: Losing Your Company",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "CAC can strike companies off the register for long-term failure to file returns or if it believes they are not carrying on business.",
+                    "CAC typically publishes notice and gives a period to respond or file before striking off.",
+                    "Once struck off, the company is dissolved — it can no longer trade, and its bank accounts and contracts are affected.",
+                    "Its property may vest in the government as ownerless property."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Check CAC's published strike-off lists regularly if you have any outstanding returns. Filing within the notice window is far cheaper than restoration."
+                }
+              ]
+            },
+            {
+              "title": "Voluntary Strike-Off and Restoration",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Route"
+                  ],
+                  "rows": [
+                    [
+                      "You want to close a dormant company properly",
+                      "Apply to CAC for voluntary strike-off (after clearing liabilities and filings)"
+                    ],
+                    [
+                      "Your company was struck off for non-filing and you want it back",
+                      "Apply to court for restoration within the period allowed by law, then file outstanding returns"
+                    ],
+                    [
+                      "Your company is inactive but you'll use it later",
+                      "Keep filing returns yearly (even with nil activity)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Closing a business you no longer use is better than abandoning it. Voluntary strike-off ends future filing duties cleanly."
+                }
+              ]
+            },
+            {
+              "title": "Staying in Good Standing",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Calendar reminders for every annual return.",
+                    "Company-owned portal login shared with at least two trusted people.",
+                    "Yearly year-end accounts, even for small businesses.",
+                    "Quarterly check of the CAC status report.",
+                    "Close entities you no longer need."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Compliance is cheapest when it's boring and on time.",
+                  "author": "DGG Academy Business Desk"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Choose the route",
+                  "steps": [
+                    "Case A: a company with 4 years of missed returns that still trades.",
+                    "Case B: a dormant business name the owner no longer needs.",
+                    "Case C: a company already struck off with a valuable contract pending.",
+                    "Recommend a route for each."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Backlog recovery plan",
+                  "steps": [
+                    "For a sample company with three missed years, list the outstanding filings in order.",
+                    "List the information and documents needed for each year.",
+                    "Estimate the timeline and who will do each step.",
+                    "Write the habits you'll put in place to stay in good standing."
+                  ],
+                  "deliverable": "A backlog recovery plan with a timeline and prevention habits."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Reinstating a Struck-Off Company",
+            "youtube": "GYuQIMy94Os",
+            "intro": "Ezekiel Akingbola explains how a struck-off company can be reinstated with CAC, step by step.",
+            "caption": "Struck Off Company? Here's How to Reinstate with CAC (Step-by-Step Guide) — Ezekiel Akingbola",
+            "watch_for": [
+              "Why companies get struck off",
+              "The reinstatement process",
+              "Costs and time involved"
+            ],
+            "task": [
+              "Add one prevention habit from the video to your recovery plan."
+            ]
+          },
+          "back": {
+            "covered": [
+              "How penalties accumulate",
+              "Catching up on a backlog",
+              "Strike-off and its effects",
+              "Voluntary strike-off and restoration",
+              "Habits for staying in good standing"
+            ],
+            "tips": [
+              "Penalties grow every year",
+              "Respond within strike-off notice windows",
+              "Close what you don't use"
+            ],
+            "next": "Module 3 — Tax Clearance & Statutory Filings."
+          },
+          "quiz": [
+            {
+              "q": "Late filing penalties are generally charged:",
+              "options": [
+                "For each year a return is late",
+                "Only once ever",
+                "Never",
+                "Only to customers"
+              ],
+              "answer": 0,
+              "why": "Penalties accumulate per year of default."
+            },
+            {
+              "q": "When catching up, which should you file first?",
+              "options": [
+                "Outstanding changes, then oldest returns",
+                "Newest return only",
+                "Nothing",
+                "Tax only"
+              ],
+              "answer": 0,
+              "why": "The record must be correct before returns are filed in order."
+            },
+            {
+              "q": "What happens when a company is struck off?",
+              "options": [
+                "It is dissolved and can't trade",
+                "It becomes a PLC",
+                "It gets a grant",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Strike-off ends its legal existence."
+            },
+            {
+              "q": "How is a struck-off company usually restored?",
+              "options": [
+                "By court application, then filing outstanding returns",
+                "By posting on social media",
+                "Automatically",
+                "By changing the logo"
+              ],
+              "answer": 0,
+              "why": "Restoration generally requires a court order."
+            },
+            {
+              "q": "A dormant company you no longer need should be:",
+              "options": [
+                "Voluntarily struck off after clearing obligations",
+                "Abandoned",
+                "Sold to strangers",
+                "Ignored forever"
+              ],
+              "answer": 0,
+              "why": "Voluntary strike-off ends filing duties cleanly."
+            },
+            {
+              "q": "Where should you check current penalty amounts?",
+              "options": [
+                "The CAC portal",
+                "A random blog",
+                "A friend",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "CAC updates its schedule."
+            },
+            {
+              "q": "An inactive company you'll use later should:",
+              "options": [
+                "Keep filing returns yearly",
+                "Stop filing",
+                "Change its name monthly",
+                "Close its bank"
+              ],
+              "answer": 0,
+              "why": "Returns are still due even with nil activity."
+            },
+            {
+              "q": "Why check CAC strike-off lists?",
+              "options": [
+                "To act within the notice window",
+                "For entertainment",
+                "To find customers",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Filing within the window avoids strike-off."
+            },
+            {
+              "type": "theory",
+              "q": "A company has not filed annual returns for four years and has just appeared on a CAC strike-off notice list. Explain the risks, the steps to bring it back into good standing and the habits that will prevent a repeat.",
+              "why": "A strong answer explains risks (accumulated penalties, blocked filings, bank/tender issues, dissolution and loss of property/contracts), then steps: act within the notice window, get the status report, file outstanding changes, prepare yearly financials, file returns oldest first and pay penalties, confirm status; if struck off, court restoration. Prevention: calendar reminders, shared company login, yearly accounts, quarterly status checks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 3,
+      "title": "NRS Tax Clearance & Statutory Filings",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "The Tax Clearance Certificate (TCC)",
+          "subtitle": "Why contracts, loans and permits ask for a TCC — and how to get one from the NRS.",
+          "minutes": 25,
+          "objectives": [
+            "Explain what a Tax Clearance Certificate is",
+            "Identify when a business needs a TCC",
+            "List the conditions for obtaining a TCC",
+            "Describe how to request and verify a TCC online"
+          ],
+          "pages": [
+            {
+              "title": "Proof That You're Tax Compliant",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A Tax Clearance Certificate (TCC) is official proof that a taxpayer has filed its returns and paid the taxes due for the recent past."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For companies, the TCC is issued by the **Nigeria Revenue Service (NRS)** — formerly FIRS. For individuals and business name owners, it is issued by the **State Internal Revenue Service**. A TCC generally covers the **three preceding years** and is renewed yearly."
+                }
+              ]
+            },
+            {
+              "title": "When You'll Be Asked for a TCC",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Who asks"
+                  ],
+                  "rows": [
+                    [
+                      "Bidding for government contracts",
+                      "Ministries, departments and agencies"
+                    ],
+                    [
+                      "Applying for loans and grants",
+                      "Banks, development finance institutions"
+                    ],
+                    [
+                      "Import/export licences and permits",
+                      "Regulators and customs-related agencies"
+                    ],
+                    [
+                      "Registering land or property",
+                      "State lands registries"
+                    ],
+                    [
+                      "Large private contracts",
+                      "Corporate procurement teams"
+                    ],
+                    [
+                      "Renewing some licences",
+                      "Sector regulators"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The tender deadline",
+                  "text": "A construction company qualified technically for a state road contract but couldn't upload a current TCC — its CIT return for the previous year was still unfiled. It missed the tender. Its competitor, with a TCC already downloaded in January, won."
+                }
+              ]
+            },
+            {
+              "title": "Conditions for a TCC",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "A valid Tax ID linked to your CAC record.",
+                    "Company income tax returns filed for the relevant years (even at 0%).",
+                    "Taxes assessed have been paid, or there is an agreed payment arrangement.",
+                    "Withholding tax and VAT obligations are up to date where applicable.",
+                    "Audited or properly prepared accounts submitted as required.",
+                    "No unresolved tax disputes that block clearance."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A newly incorporated company that has not completed a full year can usually obtain a TCC that reflects its new-company status, once it has registered and met its initial obligations."
+                }
+              ]
+            },
+            {
+              "title": "Getting a TCC Online",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Log in to the NRS taxpayer platform (Rev360).",
+                    "Confirm all returns and payments are reflected on your ledger.",
+                    "Apply for a TCC and select the year.",
+                    "Respond to any query (e.g. missing return or payment evidence).",
+                    "Download the electronic TCC once issued.",
+                    "Share the TCC number — third parties can verify authenticity online."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Fake TCCs circulate. Procurement teams verify certificates online; presenting a fake TCC is a serious offence."
+                }
+              ]
+            },
+            {
+              "title": "Make It a January Habit",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "File the prior year's returns early so your TCC is ready when tenders open.",
+                    "Keep payment receipts and WHT credit notes organised.",
+                    "Reconcile your NRS ledger quarterly for missing credits.",
+                    "Save each year's TCC in your legal vault (05_Tax)."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Business name owners should also get their personal TCC from their State IRS — many contracts ask for both the business documents and the owner's TCC."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "TCC blockers",
+                  "steps": [
+                    "List five reasons a company might be refused a TCC.",
+                    "For each, write the fix.",
+                    "Compare with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "TCC readiness checklist",
+                  "steps": [
+                    "Write your company's Tax ID status and the last three years' CIT filing status (or a sample company's).",
+                    "List any VAT, WHT or PAYE gaps.",
+                    "Write the steps and dates to close each gap.",
+                    "Set a reminder to apply for next year's TCC in January."
+                  ],
+                  "deliverable": "A TCC readiness checklist with gaps and actions."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Generating a Tax Clearance Certificate on Rev360",
+            "youtube": "AkQdkzA_KNM",
+            "intro": "Tax Problem Solvers show how to generate a Tax Clearance Certificate (TCC) on the NRS Rev360 platform.",
+            "caption": "How to Generate Tax Clearance Certificate (TCC) on Rev360 — Tax Problem Solvers",
+            "watch_for": [
+              "Where the TCC option is on Rev360",
+              "What must be complete first",
+              "Downloading the certificate"
+            ],
+            "task": [
+              "Add the Rev360 steps from the video to your readiness checklist."
+            ]
+          },
+          "back": {
+            "covered": [
+              "What a TCC is and who issues it",
+              "When a TCC is required",
+              "Conditions for a TCC",
+              "Getting a TCC online",
+              "Building a January TCC habit"
+            ],
+            "tips": [
+              "File even at 0% to qualify",
+              "Verify, never fake",
+              "Download your TCC early each year"
+            ],
+            "next": "Lesson 2 — Monthly Remittances: VAT, WHT, PAYE and Employer Levies."
+          },
+          "quiz": [
+            {
+              "q": "Who issues a company's TCC?",
+              "options": [
+                "Nigeria Revenue Service (NRS)",
+                "CAC",
+                "NAFDAC",
+                "SON"
+              ],
+              "answer": 0,
+              "why": "Company TCCs come from the NRS."
+            },
+            {
+              "q": "A TCC generally covers:",
+              "options": [
+                "The three preceding years",
+                "Only today",
+                "Ten years ahead",
+                "One week"
+              ],
+              "answer": 0,
+              "why": "TCCs reflect the recent three years."
+            },
+            {
+              "q": "Who issues a TCC for a business name owner?",
+              "options": [
+                "The State Internal Revenue Service",
+                "NRS",
+                "CAC",
+                "NCC"
+              ],
+              "answer": 0,
+              "why": "Individuals are taxed by states."
+            },
+            {
+              "q": "Which is a common TCC requirement?",
+              "options": [
+                "CIT returns filed, even at 0%",
+                "A nice office",
+                "Social media following",
+                "A trademark"
+              ],
+              "answer": 0,
+              "why": "Filing is required to show compliance."
+            },
+            {
+              "q": "Why might a tender team verify a TCC online?",
+              "options": [
+                "To detect fake certificates",
+                "For fun",
+                "To change it",
+                "It's not possible"
+              ],
+              "answer": 0,
+              "why": "Verification protects against forgery."
+            },
+            {
+              "q": "When is the best time to secure the new year's TCC?",
+              "options": [
+                "Early in the year (e.g. January)",
+                "Only after a tender closes",
+                "Never",
+                "Every ten years"
+              ],
+              "answer": 0,
+              "why": "Early TCCs are ready when opportunities appear."
+            },
+            {
+              "q": "Which platform replaced TaxPro Max for federal taxes?",
+              "options": [
+                "Rev360",
+                "ICRP",
+                "NAPAMS",
+                "Remita only"
+              ],
+              "answer": 0,
+              "why": "The NRS introduced Rev360."
+            },
+            {
+              "q": "Which situation commonly needs a TCC?",
+              "options": [
+                "Bidding for government contracts",
+                "Buying lunch",
+                "Opening a WhatsApp account",
+                "Posting on Instagram"
+              ],
+              "answer": 0,
+              "why": "Public procurement requires tax compliance proof."
+            },
+            {
+              "type": "theory",
+              "q": "Explain what a Tax Clearance Certificate is, list situations where a business needs one and describe how a company can make sure it can obtain its TCC quickly every year.",
+              "why": "A strong answer defines the TCC (NRS for companies, State IRS for individuals, covering three preceding years), lists uses (government contracts, loans, permits, land, large contracts), and explains readiness: Tax ID, filed CIT returns (even 0%), paid taxes, current VAT/WHT/PAYE, accounts, reconciled ledger, organised receipts, early-year application on Rev360 and online verification."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Monthly Remittances: VAT, WHT, PAYE and Employer Levies",
+          "subtitle": "Turn monthly tax and employer obligations into a routine you never miss.",
+          "minutes": 30,
+          "objectives": [
+            "List the monthly tax remittances and their deadlines",
+            "Explain employer obligations: pension, NSITF and ITF",
+            "Reconcile monthly filings with your records",
+            "Build a monthly compliance routine"
+          ],
+          "pages": [
+            {
+              "title": "The Monthly Rhythm",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Most tax penalties hit businesses not for big annual returns but for missed monthly remittances."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Obligation",
+                    "Paid to",
+                    "Typical deadline"
+                  ],
+                  "rows": [
+                    [
+                      "PAYE deducted from salaries",
+                      "State Internal Revenue Service",
+                      "By the 10th of the following month"
+                    ],
+                    [
+                      "VAT returns and payment (if VAT-registered)",
+                      "NRS (Rev360)",
+                      "By the 21st of the following month"
+                    ],
+                    [
+                      "Withholding tax deducted (company recipients)",
+                      "NRS",
+                      "By the 21st of the following month"
+                    ],
+                    [
+                      "Withholding tax deducted (individual recipients)",
+                      "State IRS",
+                      "By the state's deadline"
+                    ],
+                    [
+                      "Pension contributions",
+                      "Employees' Pension Fund Administrators",
+                      "Within 7 working days after salary payment"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Deadlines can be adjusted by regulation or by each state. Confirm on official NRS and State IRS channels."
+                }
+              ]
+            },
+            {
+              "title": "Employer Obligations Beyond PAYE",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Scheme",
+                    "Who",
+                    "Basic rule"
+                  ],
+                  "rows": [
+                    [
+                      "Contributory Pension Scheme (PenCom)",
+                      "Employers with 3 or more employees",
+                      "Employer 10% and employee 8% of monthly emoluments (minimums)"
+                    ],
+                    [
+                      "Employees' Compensation Scheme (NSITF)",
+                      "All employers",
+                      "1% of total monthly payroll"
+                    ],
+                    [
+                      "Industrial Training Fund (ITF)",
+                      "Employers with 5+ staff or turnover above the set threshold",
+                      "1% of annual payroll"
+                    ],
+                    [
+                      "Group life insurance",
+                      "Employers covered by the Pension Reform Act",
+                      "Life cover for employees"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many government agencies and big clients ask for pension, NSITF and ITF compliance certificates alongside the TCC when awarding contracts."
+                }
+              ]
+            },
+            {
+              "title": "A Worked Monthly Example",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "SUNRISE PRINTS LTD — NOVEMBER 2026 REMITTANCES\nPAYE deducted from 6 staff:            ₦184,500  -> State IRS by 10 Dec\nPension (employer 10% + employee 8%):  ₦216,000  -> PFAs within 7 working days\nNSITF (1% of payroll ₦1,200,000):      ₦12,000   -> NSITF\nOutput VAT ₦270,000 – input VAT ₦64,000: ₦206,000 -> NRS by 21 Dec\nWHT deducted on rent and contractor:    ₦95,000   -> NRS by 21 Dec"
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep a separate 'tax and statutory' bank account. Move deductions into it on payday so the money is there when remittances are due."
+                }
+              ]
+            },
+            {
+              "title": "Monthly Reconciliation",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Payroll totals match PAYE and pension schedules.",
+                    "Sales invoices match output VAT declared.",
+                    "Purchase invoices with valid VAT match input VAT claimed.",
+                    "Every WHT deduction has a payment and a credit note issued.",
+                    "Payment receipts are saved in the vault (05_Tax).",
+                    "Your NRS and State IRS ledgers show the payments."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The missing credit",
+                  "text": "A consultancy found its clients had deducted ₦1.4 million WHT during the year, but only ₦900,000 appeared on its NRS ledger. Monthly reconciliation helped it chase the clients for proof of remittance and recover the missing credits before filing its CIT return."
+                }
+              ]
+            },
+            {
+              "title": "Your Monthly Compliance Routine",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**1st–5th:** close last month's books; run payroll schedules.",
+                    "**By the 10th:** remit PAYE.",
+                    "**Within 7 working days of payday:** remit pension contributions.",
+                    "**By the 15th:** prepare VAT and WHT schedules.",
+                    "**By the 21st:** file VAT and remit WHT.",
+                    "**Month end:** reconcile ledgers and save receipts."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Assign each item to a named person and a backup. If one person travels or falls ill, compliance continues."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Calculate the month",
+                  "steps": [
+                    "A company's monthly payroll is ₦2,000,000 for 8 staff. Calculate NSITF (1%) and minimum pension contributions (10% + 8%).",
+                    "It has output VAT of ₦300,000 and input VAT of ₦75,000. How much VAT is due, and by when?",
+                    "Check answers with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Monthly compliance checklist",
+                  "steps": [
+                    "List every monthly obligation that applies to your business (or a sample company with staff).",
+                    "Write each deadline, the authority and the person responsible.",
+                    "Create a monthly reconciliation checklist.",
+                    "Set calendar reminders for the next three months."
+                  ],
+                  "deliverable": "A monthly compliance checklist with owners and reminders."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Filing VAT on Rev360 (Official NRS Guide)",
+            "youtube": "IuuN1RUo2y4",
+            "intro": "The Nigeria Revenue Service's Rev360 how-to series shows the official filing process for Value Added Tax.",
+            "caption": "Rev360 How-To Series - Filing process for Value Added Tax (VAT) — Nigeria Revenue Service (NRS)",
+            "watch_for": [
+              "Starting a VAT return",
+              "Entering output and input VAT",
+              "Payment and confirmation"
+            ],
+            "task": [
+              "Add the VAT filing steps to your monthly checklist."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Monthly tax remittances and deadlines",
+              "Pension, NSITF and ITF obligations",
+              "A worked monthly example",
+              "Monthly reconciliation",
+              "A monthly compliance routine"
+            ],
+            "tips": [
+              "PAYE by the 10th, VAT/WHT by the 21st",
+              "Use a separate tax account",
+              "Reconcile every month"
+            ],
+            "next": "Lesson 3 — Annual Tax Filing, Audits and Disputes."
+          },
+          "quiz": [
+            {
+              "q": "PAYE is typically remitted by:",
+              "options": [
+                "The 10th of the following month",
+                "The 30th of December only",
+                "Every five years",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "PAYE is due monthly by the 10th."
+            },
+            {
+              "q": "VAT returns are typically due by:",
+              "options": [
+                "The 21st of the following month",
+                "The 1st",
+                "Year end only",
+                "Whenever"
+              ],
+              "answer": 0,
+              "why": "VAT is filed monthly by the 21st."
+            },
+            {
+              "q": "Minimum pension contributions are:",
+              "options": [
+                "Employer 10%, employee 8%",
+                "Employer 1%, employee 1%",
+                "0%",
+                "50% each"
+              ],
+              "answer": 0,
+              "why": "The Pension Reform Act sets these minimums."
+            },
+            {
+              "q": "NSITF employees' compensation contribution is:",
+              "options": [
+                "1% of total monthly payroll",
+                "10% of profit",
+                "7.5% of sales",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Employers contribute 1% of payroll."
+            },
+            {
+              "q": "WHT deducted from a company supplier is remitted to:",
+              "options": [
+                "NRS",
+                "CAC",
+                "NAFDAC",
+                "The supplier's bank"
+              ],
+              "answer": 0,
+              "why": "WHT on companies goes to the NRS."
+            },
+            {
+              "q": "Why keep a separate tax and statutory account?",
+              "options": [
+                "So deductions are available when due",
+                "To hide money",
+                "To avoid tax",
+                "For decoration"
+              ],
+              "answer": 0,
+              "why": "It prevents spending money owed to authorities."
+            },
+            {
+              "q": "Monthly reconciliation helps you:",
+              "options": [
+                "Spot missing WHT credits and errors early",
+                "Avoid all taxes",
+                "Close the company",
+                "Change directors"
+              ],
+              "answer": 0,
+              "why": "Early checks prevent year-end problems."
+            },
+            {
+              "q": "ITF contributions are generally:",
+              "options": [
+                "1% of annual payroll for qualifying employers",
+                "10% of sales",
+                "Paid by customers",
+                "Optional for everyone"
+              ],
+              "answer": 0,
+              "why": "The ITF Act sets 1% of payroll."
+            },
+            {
+              "type": "theory",
+              "q": "Create a monthly compliance routine for a VAT-registered company with ten employees. Include each obligation, the authority, the deadline and how you would reconcile and store records.",
+              "why": "A strong answer includes PAYE (State IRS, by the 10th), pension (PFAs, within 7 working days of salary; 10%/8% minimum), NSITF (1% payroll), ITF (1% annual payroll), VAT (NRS, by the 21st; output minus input), WHT (NRS/State IRS, by the 21st), with named owners, a separate tax account, monthly reconciliation of payroll/VAT/WHT and ledgers, and receipt storage."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Annual Tax Filing, Audits and Disputes",
+          "subtitle": "File your company income tax return properly and handle tax audits with confidence.",
+          "minutes": 25,
+          "objectives": [
+            "Prepare the components of an annual company income tax return",
+            "Explain filing deadlines and penalties",
+            "Prepare for a tax audit or desk review",
+            "Describe how tax disputes are resolved"
+          ],
+          "pages": [
+            {
+              "title": "The Annual CIT Return",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Every company files a company income tax (CIT) return each year — whether it pays 30%, 0% or makes a loss."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Financial statements (audited, or as permitted for small companies)",
+                    "Tax computation showing adjustments from accounting profit to taxable profit",
+                    "Capital allowances schedule for qualifying assets",
+                    "Development levy computation (if not a small company)",
+                    "Evidence of WHT credits to offset",
+                    "Self-assessment and payment (or nil/exempt declaration)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "The CIT return is generally due within six months after the financial year end. New companies have a special first deadline — check NRS guidance."
+                }
+              ]
+            },
+            {
+              "title": "From Accounting Profit to Taxable Profit",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Accounting profit (from financial statements):   ₦18,000,000\nAdd back: depreciation                         +  ₦3,000,000\nAdd back: non-deductible fines and penalties   +    ₦200,000\nLess: capital allowances                       -  ₦4,000,000\nAssessable/taxable profit:                       ₦17,200,000\nCIT at 30% (if not a small company):             ₦5,160,000\nLess: WHT credits                              -    ₦900,000\nCIT payable:                                     ₦4,260,000"
+                },
+                {
+                  "type": "tip",
+                  "text": "Depreciation is replaced by capital allowances for tax. Fines and penalties are not deductible. A good accountant handles these adjustments."
+                }
+              ]
+            },
+            {
+              "title": "Penalties and Interest",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Late filing attracts penalties under the Nigeria Tax Administration Act.",
+                    "Late payment attracts interest and penalties on the unpaid amount.",
+                    "Repeated defaults can lead to enforcement — including distraint on assets or bank account actions.",
+                    "Without a filed return, the NRS can raise a 'best of judgement' assessment that may overstate your tax."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Not filing because you 'had no profit' is a costly mistake. Filing a loss return preserves your right to carry losses forward."
+                }
+              ]
+            },
+            {
+              "title": "Tax Audits and Desk Reviews",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Notice** — the NRS or State IRS writes requesting documents or announcing an audit.",
+                    "**Respond on time** — acknowledge and agree a schedule.",
+                    "**Provide documents** — ledgers, invoices, bank statements, contracts, payroll and returns.",
+                    "**Explain differences** — e.g. why bank inflows exceed declared sales (loans, capital, transfers between own accounts).",
+                    "**Review findings** — check the audit report for errors.",
+                    "**Agree or object** — accept and pay, or object formally within the allowed time."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Bank inflows vs sales",
+                  "text": "An auditor noticed ₦60 million of bank inflows but only ₦42 million declared sales. The company showed that ₦15 million was a director's loan and ₦3 million was a transfer from its own savings account. With documents ready, the difference was cleared in one meeting."
+                }
+              ]
+            },
+            {
+              "title": "Resolving Tax Disputes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Step",
+                    "What happens"
+                  ],
+                  "rows": [
+                    [
+                      "Objection",
+                      "You object in writing to the tax authority within the deadline, with reasons and evidence"
+                    ],
+                    [
+                      "Revised assessment / refusal",
+                      "The authority reviews and responds"
+                    ],
+                    [
+                      "Tax Appeal Tribunal",
+                      "If unresolved, appeal to the Tax Appeal Tribunal"
+                    ],
+                    [
+                      "Courts",
+                      "Further appeal on points of law to the Federal High Court and beyond"
+                    ],
+                    [
+                      "Tax Ombud",
+                      "The 2025 reforms created an Office of the Tax Ombud to handle taxpayer complaints about unfair treatment"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Deadlines for objections and appeals are strict. Get a chartered tax practitioner involved as soon as you receive an assessment you disagree with."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Compute it",
+                  "steps": [
+                    "Accounting profit ₦10,000,000; depreciation ₦1,500,000; capital allowances ₦2,000,000; fines ₦100,000; WHT credits ₦400,000.",
+                    "Calculate taxable profit and CIT payable at 30%.",
+                    "Compare with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Audit-ready tax file",
+                  "steps": [
+                    "List the documents you would prepare for your annual CIT return.",
+                    "Write a one-page explanation template for differences between bank inflows and sales.",
+                    "Note the objection deadline and the person who would handle an objection.",
+                    "Set the CIT filing date in your compliance calendar."
+                  ],
+                  "deliverable": "An audit-ready tax file checklist and explanation template."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Filing Company Income Tax on Rev360 (Official NRS Guide)",
+            "youtube": "UtpwENdYpH0",
+            "intro": "The Nigeria Revenue Service's Rev360 how-to series shows the filing process for Companies Income Tax.",
+            "caption": "Rev360 How-To Series - Filing process for Companies Income Tax — Nigeria Revenue Service (NRS)",
+            "watch_for": [
+              "Starting a CIT return",
+              "Uploading financial statements",
+              "Submitting and paying"
+            ],
+            "task": [
+              "Add the Rev360 CIT steps to your audit-ready tax file."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Components of the annual CIT return",
+              "Accounting profit vs taxable profit",
+              "Penalties and interest",
+              "Handling tax audits",
+              "Resolving tax disputes"
+            ],
+            "tips": [
+              "File even with a loss",
+              "Explain bank inflows with documents",
+              "Respect objection deadlines"
+            ],
+            "next": "Module 4 — Industry-Specific Regulators (NAFDAC, SON, NCC)."
+          },
+          "quiz": [
+            {
+              "q": "Must a company that made a loss file a CIT return?",
+              "options": [
+                "Yes",
+                "No",
+                "Only if asked",
+                "Only PLCs"
+              ],
+              "answer": 0,
+              "why": "Filing is required and preserves loss relief."
+            },
+            {
+              "q": "For tax, depreciation is replaced by:",
+              "options": [
+                "Capital allowances",
+                "VAT",
+                "Dividends",
+                "Stamp duty"
+              ],
+              "answer": 0,
+              "why": "Capital allowances are the tax equivalent."
+            },
+            {
+              "q": "Are fines and penalties tax-deductible?",
+              "options": [
+                "No",
+                "Yes",
+                "Only on Fridays",
+                "Only for NGOs"
+              ],
+              "answer": 0,
+              "why": "Penalties are added back."
+            },
+            {
+              "q": "The CIT return is generally due:",
+              "options": [
+                "Within six months after year end",
+                "Every week",
+                "After ten years",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Six months after the financial year end is the general rule."
+            },
+            {
+              "q": "If you disagree with an assessment, first:",
+              "options": [
+                "Object in writing within the deadline",
+                "Ignore it",
+                "Post on social media",
+                "Close the company"
+              ],
+              "answer": 0,
+              "why": "A formal objection starts the dispute process."
+            },
+            {
+              "q": "Which body hears tax appeals after objection?",
+              "options": [
+                "Tax Appeal Tribunal",
+                "CAC",
+                "NAFDAC",
+                "INEC"
+              ],
+              "answer": 0,
+              "why": "The TAT handles tax disputes."
+            },
+            {
+              "q": "A 'best of judgement' assessment happens when:",
+              "options": [
+                "A return isn't filed",
+                "You file early",
+                "You overpay",
+                "You win a contract"
+              ],
+              "answer": 0,
+              "why": "The authority estimates tax without your return."
+            },
+            {
+              "q": "WHT credits are used to:",
+              "options": [
+                "Reduce CIT payable",
+                "Increase VAT",
+                "Pay staff",
+                "Register trademarks"
+              ],
+              "answer": 0,
+              "why": "WHT already deducted offsets final tax."
+            },
+            {
+              "type": "theory",
+              "q": "Explain how a company prepares and files its annual CIT return, including the adjustment from accounting profit to taxable profit, and describe how it should respond to a tax audit and a disputed assessment.",
+              "why": "A strong answer covers financial statements, tax computation (add back depreciation and non-deductibles, deduct capital allowances), development levy if applicable, WHT credits, self-assessment and filing within six months; then audit response (timely acknowledgement, documents, explanations, reviewing findings) and dispute steps (written objection within deadline, revised assessment, Tax Appeal Tribunal, courts, Tax Ombud)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 4,
+      "title": "Industry-Specific Regulators (NAFDAC, SON, NCC)",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "NAFDAC: Registering Food, Drinks, Cosmetics and More",
+          "subtitle": "Get a NAFDAC number for regulated products and keep it valid.",
+          "minutes": 30,
+          "objectives": [
+            "Identify products that require NAFDAC registration",
+            "Describe the NAFDAC registration stages",
+            "Prepare a compliant product label",
+            "Maintain registration through renewals and good practice"
+          ],
+          "pages": [
+            {
+              "title": "Who Needs NAFDAC?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "If you make, import, package or sell regulated products to the public, a CAC certificate is not enough — you need NAFDAC approval."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The **National Agency for Food and Drug Administration and Control (NAFDAC)** regulates **food, drinks, drugs, cosmetics, medical devices, chemicals, packaged water and detergents**. Each product (and often each variant) needs its own registration number."
+                },
+                {
+                  "type": "example",
+                  "title": "Two zobo sellers",
+                  "text": "Amina sells freshly made zobo by the cup at her stall. Bayo bottles zobo, labels it and supplies supermarkets. Supermarkets ask Bayo for a NAFDAC number before stocking — packaged products for wider distribution are where NAFDAC registration becomes essential."
+                }
+              ]
+            },
+            {
+              "title": "The Registration Journey",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Register the business** with CAC and get a Tax ID.",
+                    "**Create an account** on NAFDAC's online product registration portal and submit an application per product.",
+                    "**Upload documents** — CAC certificate, product details, label artwork, trademark (if any), and other documents required for the product category.",
+                    "**Pay fees** for the product category.",
+                    "**Facility inspection** — NAFDAC inspects your production facility (or your contract manufacturer's) for good manufacturing practice.",
+                    "**Sample submission and laboratory analysis** of your product.",
+                    "**Approval** — once approved, you receive a NAFDAC registration number and certificate."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If you don't own a factory, you can use a NAFDAC-compliant contract manufacturer. Your agreement and their facility status must be documented."
+                }
+              ]
+            },
+            {
+              "title": "Facility Requirements",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clean, dedicated production area separated from living spaces.",
+                    "Washable walls and floors, screened windows, good lighting and ventilation.",
+                    "Safe water source and proper waste disposal.",
+                    "Clean equipment and storage for raw materials and finished goods.",
+                    "Staff in protective clothing; medical fitness for food handlers.",
+                    "Records of batches, raw materials and cleaning."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Producing from a home kitchen without separation is a common reason for failing inspection. Prepare the facility before you apply."
+                }
+              ]
+            },
+            {
+              "title": "Getting the Label Right",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Label element",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Product name and brand",
+                      "Zee Fresh Zobo Drink"
+                    ],
+                    [
+                      "Net content",
+                      "50cl"
+                    ],
+                    [
+                      "Ingredients (in order)",
+                      "Water, hibiscus, pineapple, ginger, sugar"
+                    ],
+                    [
+                      "Manufacturer name and address",
+                      "Zee Fresh Drinks Ltd, 12 Market Rd, Kaduna"
+                    ],
+                    [
+                      "Batch number, manufacturing and expiry dates",
+                      "Batch ZF-1206; MFD 06/12/26; EXP 06/03/27"
+                    ],
+                    [
+                      "Storage instructions",
+                      "Keep refrigerated"
+                    ],
+                    [
+                      "NAFDAC registration number",
+                      "Shown once approved"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Submit your exact label artwork during registration. Changing labels later may need NAFDAC approval."
+                }
+              ]
+            },
+            {
+              "title": "Staying Compliant After Registration",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Product registration is valid for a fixed period (commonly five years) — renew before expiry.",
+                    "Don't change formula, packaging or label without checking NAFDAC rules.",
+                    "Keep production records for inspections and recalls.",
+                    "Advertising of regulated products may need NAFDAC approval.",
+                    "Report adverse reactions and cooperate with recalls."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "NAFDAC has run support initiatives and reduced fees for micro and small enterprises at different times. Check the official website for current MSME support."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "NAFDAC or not?",
+                  "steps": [
+                    "Decide which need NAFDAC registration: a bottled hair cream; freshly cooked jollof at a buka; table water sachets; imported baby formula; a handmade leather bag.",
+                    "Explain each decision."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "NAFDAC readiness plan",
+                  "steps": [
+                    "Choose a regulated product (real or imagined).",
+                    "Draft its label with all required elements.",
+                    "Assess your facility (or a contract manufacturer) against the checklist.",
+                    "List the documents, fees and stages, with a target timeline."
+                  ],
+                  "deliverable": "A NAFDAC readiness plan with a draft label and facility assessment."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: How to Register With NAFDAC",
+            "youtube": "IhER5e9HDg4",
+            "intro": "Virtue Ottoh gives a practical overview of NAFDAC registration for small producers.",
+            "caption": "NAFDAC Registration Training / How to register with NAFDAC — Virtue Ottoh",
+            "watch_for": [
+              "Preparing for inspection",
+              "Documents and labels",
+              "Common mistakes"
+            ],
+            "task": [
+              "Add one requirement from the video to your NAFDAC readiness plan."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Products regulated by NAFDAC",
+              "The registration journey",
+              "Facility requirements",
+              "Compliant labels",
+              "Staying compliant after registration"
+            ],
+            "tips": [
+              "Prepare the facility before applying",
+              "Each product needs its own number",
+              "Renew before expiry"
+            ],
+            "next": "Lesson 2 — SON: Standards, MANCAP and SONCAP."
+          },
+          "quiz": [
+            {
+              "q": "Which products does NAFDAC regulate?",
+              "options": [
+                "Food, drinks, drugs, cosmetics, chemicals",
+                "Phones only",
+                "Clothing only",
+                "Cars"
+              ],
+              "answer": 0,
+              "why": "NAFDAC covers these regulated products."
+            },
+            {
+              "q": "Does a CAC certificate allow you to sell packaged food without NAFDAC?",
+              "options": [
+                "No",
+                "Yes",
+                "Only online",
+                "Only at night"
+              ],
+              "answer": 0,
+              "why": "Product approval is separate from business registration."
+            },
+            {
+              "q": "Which stage checks your production facility?",
+              "options": [
+                "Facility inspection",
+                "Name search",
+                "Annual return",
+                "Allotment"
+              ],
+              "answer": 0,
+              "why": "NAFDAC inspects for good manufacturing practice."
+            },
+            {
+              "q": "Which is a required label element?",
+              "options": [
+                "Batch number and expiry date",
+                "Owner's favourite song",
+                "Instagram followers",
+                "Bank PIN"
+              ],
+              "answer": 0,
+              "why": "Batch and dates support traceability and safety."
+            },
+            {
+              "q": "A common reason for failing inspection is:",
+              "options": [
+                "Producing in a home kitchen without separation",
+                "Clean equipment",
+                "Good records",
+                "Screened windows"
+              ],
+              "answer": 0,
+              "why": "Production areas must be separate and hygienic."
+            },
+            {
+              "q": "If you don't own a factory, you can:",
+              "options": [
+                "Use a NAFDAC-compliant contract manufacturer",
+                "Skip NAFDAC",
+                "Use any kitchen",
+                "Import without approval"
+              ],
+              "answer": 0,
+              "why": "Contract manufacturing is an accepted route."
+            },
+            {
+              "q": "Product registration is commonly valid for:",
+              "options": [
+                "About five years, then renewed",
+                "One day",
+                "Forever without renewal",
+                "One month"
+              ],
+              "answer": 0,
+              "why": "Registrations must be renewed periodically."
+            },
+            {
+              "q": "Changing your formula after registration:",
+              "options": [
+                "May need NAFDAC review",
+                "Never matters",
+                "Is banned forever",
+                "Cancels your CAC"
+              ],
+              "answer": 0,
+              "why": "Material changes can affect the registration."
+            },
+            {
+              "type": "theory",
+              "q": "Plan the NAFDAC registration of a packaged food or cosmetic product. Describe each stage, the facility requirements and the label you would use, and explain how you'd keep the product compliant after approval.",
+              "why": "A strong answer covers CAC and Tax ID, portal application per product, documents, fees, facility inspection (hygiene, separation, water, waste, records, staff), sample/lab analysis, approval and number; a complete label (name, content, ingredients, manufacturer, batch, dates, storage, NAFDAC number); and post-approval duties (renewal, change control, records, advertising approval, recalls)."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "SON: Standards, MANCAP and SONCAP",
+          "subtitle": "Prove your products meet Nigerian Industrial Standards — whether made locally or imported.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the role of the Standards Organisation of Nigeria",
+            "Describe MANCAP for locally manufactured products",
+            "Describe SONCAP for imported products",
+            "Identify products and businesses that need SON certification"
+          ],
+          "pages": [
+            {
+              "title": "Standards Protect Buyers — and Good Businesses",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Substandard cables, tyres, cement and electrical goods cause fires, accidents and deaths. Standards certification helps keep them off the market."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The **Standards Organisation of Nigeria (SON)** sets and enforces **Nigerian Industrial Standards (NIS)** for many manufactured and imported products — especially building materials, electrical and electronic goods, automotive parts, and other products that affect safety. (NAFDAC handles food, drugs and cosmetics instead.)"
+                }
+              ]
+            },
+            {
+              "title": "MANCAP: For Products Made in Nigeria",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The **Mandatory Conformity Assessment Programme (MANCAP)** certifies that locally manufactured products meet the relevant NIS."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Register the company and products with SON.",
+                    "SON audits the factory and quality management system.",
+                    "Product samples are tested against the relevant standard.",
+                    "If compliant, the product receives MANCAP certification and can carry the MANCAP mark.",
+                    "Ongoing surveillance and renewal keep the certification valid."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The cable maker",
+                  "text": "A Lagos cable manufacturer got MANCAP certification for its electrical wires. Big contractors and real estate developers now specify its cables because the MANCAP mark shows they meet the Nigerian standard."
+                }
+              ]
+            },
+            {
+              "title": "SONCAP: For Imported Products",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The **SON Conformity Assessment Programme (SONCAP)** applies to regulated products imported into Nigeria."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Document",
+                    "Purpose"
+                  ],
+                  "rows": [
+                    [
+                      "Product Certificate (PC)",
+                      "Shows the product type meets the standard; obtained before shipping via SON-accredited agents"
+                    ],
+                    [
+                      "SONCAP Certificate (SC)",
+                      "Issued per shipment; required for customs clearance"
+                    ],
+                    [
+                      "Form M",
+                      "Import documentation through an authorised bank, linked to the SONCAP process"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Importing regulated products without SONCAP documents can lead to delays, seizure or destruction of goods at the port."
+                }
+              ]
+            },
+            {
+              "title": "Do You Need SON?",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Do you manufacture products covered by a Nigerian Industrial Standard?",
+                    "Do you import electrical, electronic, building, automotive or similar regulated goods?",
+                    "Do your customers (contractors, government, retailers) ask for MANCAP or SONCAP evidence?",
+                    "Does your product affect safety (e.g. gas cylinders, helmets, cables, tyres)?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Check the SON website for the list of regulated products and the relevant standard before you start production or importation."
+                }
+              ]
+            },
+            {
+              "title": "Keeping Certification Valid",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Maintain your quality management system and test records.",
+                    "Allow and prepare for surveillance visits and market sampling.",
+                    "Renew certificates before expiry.",
+                    "Notify SON of significant product or process changes.",
+                    "Train staff on quality procedures."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "SON has moved many processes online, including product registration and certification applications, making it easier to track status."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "MANCAP or SONCAP?",
+                  "steps": [
+                    "Classify: locally made paint; imported solar inverters; locally made roofing sheets; imported car tyres.",
+                    "Write whether MANCAP or SONCAP applies and why."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Standards compliance map",
+                  "steps": [
+                    "Choose a product you could make or import.",
+                    "Find (or describe) the relevant standard on the SON website.",
+                    "Write the MANCAP or SONCAP steps you would follow.",
+                    "List the quality records you would keep for surveillance."
+                  ],
+                  "deliverable": "A standards compliance map for one product."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: SONCAP Certification Explained",
+            "youtube": "-KG0gy7y6w4",
+            "intro": "HQTS Group explains what SONCAP certification is, who needs it and how to get certified for products entering Nigeria.",
+            "caption": "SONCAP Certification Explained: What It Is, Who Needs It, and How to Get Certified — HQTS Group",
+            "watch_for": [
+              "Product Certificate vs SONCAP Certificate",
+              "Who needs SONCAP",
+              "Steps to certification"
+            ],
+            "task": [
+              "Add the SONCAP steps from the video to your compliance map (if importing)."
+            ]
+          },
+          "back": {
+            "covered": [
+              "The role of SON",
+              "MANCAP for local products",
+              "SONCAP for imports",
+              "Who needs SON certification",
+              "Keeping certification valid"
+            ],
+            "tips": [
+              "MANCAP = made here; SONCAP = imported",
+              "Get the PC before shipping",
+              "Keep quality records for surveillance"
+            ],
+            "next": "Lesson 3 — NCC, Data Protection and Other Sector Regulators."
+          },
+          "quiz": [
+            {
+              "q": "SON sets and enforces:",
+              "options": [
+                "Nigerian Industrial Standards",
+                "Tax rates",
+                "Company names",
+                "Exam results"
+              ],
+              "answer": 0,
+              "why": "SON is responsible for standards."
+            },
+            {
+              "q": "MANCAP applies to:",
+              "options": [
+                "Locally manufactured products",
+                "Imported products only",
+                "Food only",
+                "Services only"
+              ],
+              "answer": 0,
+              "why": "MANCAP certifies products made in Nigeria."
+            },
+            {
+              "q": "SONCAP applies to:",
+              "options": [
+                "Regulated imported products",
+                "Local bakeries",
+                "Bank accounts",
+                "Trademarks"
+              ],
+              "answer": 0,
+              "why": "SONCAP covers regulated imports."
+            },
+            {
+              "q": "Which SONCAP document is issued per shipment?",
+              "options": [
+                "SONCAP Certificate",
+                "Product Certificate",
+                "CAC certificate",
+                "Tax ID"
+              ],
+              "answer": 0,
+              "why": "The SC is required for each consignment."
+            },
+            {
+              "q": "What can happen if you import regulated goods without SONCAP?",
+              "options": [
+                "Delays, seizure or destruction",
+                "Faster clearance",
+                "A discount",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Customs and SON enforce SONCAP."
+            },
+            {
+              "q": "Which agency handles cosmetics instead of SON?",
+              "options": [
+                "NAFDAC",
+                "NCC",
+                "CAC",
+                "NIPC"
+              ],
+              "answer": 0,
+              "why": "NAFDAC regulates cosmetics."
+            },
+            {
+              "q": "To keep MANCAP certification valid you should:",
+              "options": [
+                "Maintain quality records and allow surveillance",
+                "Stop testing",
+                "Hide the factory",
+                "Change products freely"
+              ],
+              "answer": 0,
+              "why": "Ongoing compliance is checked."
+            },
+            {
+              "q": "Electrical cables are a typical example of:",
+              "options": [
+                "Safety products covered by standards",
+                "Unregulated goods",
+                "Food products",
+                "Services"
+              ],
+              "answer": 0,
+              "why": "Cables affect safety and are standardised."
+            },
+            {
+              "type": "theory",
+              "q": "Compare MANCAP and SONCAP. For a business that both manufactures and imports electrical products, explain the certifications it needs and how it would keep them valid.",
+              "why": "A strong answer explains MANCAP for local manufacture (registration, factory audit, testing, certification, MANCAP mark, surveillance) and SONCAP for imports (Product Certificate before shipping, SONCAP Certificate per shipment, Form M), applies both to the business, and describes maintaining quality systems, records, surveillance readiness, renewals and change notifications."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "NCC, Data Protection and Other Sector Regulators",
+          "subtitle": "Telecoms approvals, data protection duties and how to map regulators for any business.",
+          "minutes": 25,
+          "objectives": [
+            "Explain when NCC type approval and licences are needed",
+            "Describe key duties under the Nigeria Data Protection Act 2023",
+            "Identify other sector regulators that commonly apply",
+            "Build a regulatory licence register"
+          ],
+          "pages": [
+            {
+              "title": "NCC: Communications Equipment and Services",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "If you sell phones, routers or radio devices — or provide internet or telecom services — the Nigerian Communications Commission (NCC) is your regulator."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Activity",
+                    "NCC requirement"
+                  ],
+                  "rows": [
+                    [
+                      "Importing or selling communications devices (phones, routers, trackers)",
+                      "Type approval for the device model"
+                    ],
+                    [
+                      "Providing internet services",
+                      "Internet service provider (ISP) licence"
+                    ],
+                    [
+                      "SMS, short codes, ringback and other value-added services",
+                      "Value-added service (VAS) licence and numbering approvals"
+                    ],
+                    [
+                      "Installing telecom infrastructure",
+                      "Relevant licences and permits"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Selling communications devices that are not type-approved can lead to seizure and penalties. Check a model's approval status before importing stock."
+                }
+              ]
+            },
+            {
+              "title": "Data Protection: The NDPA 2023",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The **Nigeria Data Protection Act 2023 (NDPA)** applies to any business that collects or uses personal data — names, phone numbers, addresses, BVNs, health data. It is enforced by the **Nigeria Data Protection Commission (NDPC)**."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Have a lawful basis (e.g. consent or contract) for using personal data.",
+                    "Publish a clear privacy notice on your website or app.",
+                    "Collect only what you need and keep it secure.",
+                    "Respect data subjects' rights (access, correction, deletion, objection).",
+                    "Report serious data breaches to the NDPC promptly (generally within 72 hours).",
+                    "Data controllers and processors of major importance must register with the NDPC and file compliance audit returns as required."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Fines under the NDPA for organisations of major importance can be up to ₦10 million or 2% of annual gross revenue, whichever is greater."
+                }
+              ]
+            },
+            {
+              "title": "Other Regulators You May Meet",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Sector",
+                    "Regulator"
+                  ],
+                  "rows": [
+                    [
+                      "Banking, microfinance, payments",
+                      "Central Bank of Nigeria (CBN)"
+                    ],
+                    [
+                      "Insurance",
+                      "National Insurance Commission (NAICOM)"
+                    ],
+                    [
+                      "Investments, crowdfunding, digital assets",
+                      "Securities and Exchange Commission (SEC)"
+                    ],
+                    [
+                      "Pharmacies and drug distribution",
+                      "Pharmacists Council of Nigeria (PCN) and NAFDAC"
+                    ],
+                    [
+                      "Broadcasting",
+                      "National Broadcasting Commission (NBC)"
+                    ],
+                    [
+                      "Oil and gas",
+                      "NUPRC and NMDPRA"
+                    ],
+                    [
+                      "Aviation",
+                      "Nigerian Civil Aviation Authority (NCAA)"
+                    ],
+                    [
+                      "Environment",
+                      "NESREA and state environmental agencies"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Check your state too. States license some activities (e.g. schools, hospitals, signage, waste) separately from federal regulators."
+                }
+              ]
+            },
+            {
+              "title": "Your Regulatory Licence Register",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "REGULATORY LICENCE REGISTER — Swift Gadgets Ltd\nRegulator | Licence / approval            | Number      | Issued     | Expires    | Owner\nNCC       | Type approval – Router X200   | TA/2026/XXX | 2026-03-10 | 2031-03-09 | Tunde\nNDPC      | Registration (major importance)| NDPC/XXX    | 2026-05-01 | Annual return | Ada\nState     | Signage permit                | LG/SP/XXX   | 2026-01-15 | 2026-12-31 | Tunde"
+                },
+                {
+                  "type": "tip",
+                  "text": "Set reminders 90 days before every expiry. Some renewals require inspections that take time to schedule."
+                }
+              ]
+            },
+            {
+              "title": "Putting It Together",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "An e-commerce gadget store",
+                  "text": "Swift Gadgets Ltd imports phones and routers and sells online. It needs CAC registration, NRS tax registration, NCC type approval for each device model, SONCAP documents for regulated imports, a privacy notice and NDPA compliance for customer data, and a state signage permit for its showroom. One licence register tracks them all."
+                },
+                {
+                  "type": "quote",
+                  "text": "Know your regulators before they need to know you.",
+                  "author": "DGG Academy Business Desk"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Regulator map",
+                  "steps": [
+                    "For each business, list every regulator: a fintech app; a private clinic; an online phone store; a radio station.",
+                    "Compare with a classmate and add anything missed."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Build your licence register",
+                  "steps": [
+                    "List every regulator that applies to your business (or a sample business).",
+                    "Record each licence or approval with number, issue date, expiry and owner (use placeholders if needed).",
+                    "Write a simple privacy notice outline (what data, why, how long, rights, contact).",
+                    "Set reminders for each renewal."
+                  ],
+                  "deliverable": "A regulatory licence register and a privacy notice outline."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Registering With the NDPC",
+            "youtube": "prZJ39EFa40",
+            "intro": "Lex-Praxis explains how data controllers and processors register with the Nigeria Data Protection Commission and the requirements involved.",
+            "caption": "How to Register with the NDPC in Nigeria: Data Controller & Processor Registration Requirements — Lex-Praxis",
+            "watch_for": [
+              "Who must register",
+              "Registration requirements",
+              "Ongoing compliance duties"
+            ],
+            "task": [
+              "Decide whether your business must register with the NDPC and note why."
+            ]
+          },
+          "back": {
+            "covered": [
+              "NCC type approval and licences",
+              "Data protection duties under the NDPA 2023",
+              "Other common sector regulators",
+              "Building a licence register",
+              "Mapping regulators for a real business"
+            ],
+            "tips": [
+              "Check device type approval before importing",
+              "Publish a privacy notice",
+              "Track every licence expiry"
+            ],
+            "next": "Module 5 — Audit Readiness & Statutory Record Keeping."
+          },
+          "quiz": [
+            {
+              "q": "Selling a router model in Nigeria requires:",
+              "options": [
+                "NCC type approval",
+                "NAFDAC number",
+                "Trademark only",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Communications devices must be type-approved."
+            },
+            {
+              "q": "Which law governs personal data protection in Nigeria?",
+              "options": [
+                "Nigeria Data Protection Act 2023",
+                "Trade Marks Act",
+                "Labour Act",
+                "Land Use Act"
+              ],
+              "answer": 0,
+              "why": "The NDPA 2023 is the main data protection law."
+            },
+            {
+              "q": "Serious data breaches should generally be reported to the NDPC within:",
+              "options": [
+                "72 hours",
+                "10 years",
+                "1 minute",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "The NDPA requires prompt breach notification."
+            },
+            {
+              "q": "Which regulator licenses insurance businesses?",
+              "options": [
+                "NAICOM",
+                "NCC",
+                "SON",
+                "NBC"
+              ],
+              "answer": 0,
+              "why": "NAICOM regulates insurance."
+            },
+            {
+              "q": "An SMS short-code service usually needs:",
+              "options": [
+                "An NCC value-added service licence",
+                "A NAFDAC number",
+                "A MANCAP certificate",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "VAS are licensed by the NCC."
+            },
+            {
+              "q": "What should a privacy notice explain?",
+              "options": [
+                "What data is collected, why and people's rights",
+                "The owner's hobbies",
+                "Staff salaries",
+                "Product prices only"
+              ],
+              "answer": 0,
+              "why": "Transparency is a core NDPA requirement."
+            },
+            {
+              "q": "How far ahead should you set licence renewal reminders?",
+              "options": [
+                "About 90 days",
+                "1 day",
+                "After expiry",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Renewals may require inspections."
+            },
+            {
+              "q": "Which regulator oversees crowdfunding platforms?",
+              "options": [
+                "SEC",
+                "SON",
+                "NAFDAC",
+                "NCC"
+              ],
+              "answer": 0,
+              "why": "The SEC regulates investment and crowdfunding activities."
+            },
+            {
+              "type": "theory",
+              "q": "Identify all the regulators and approvals an online store that imports and sells phones and collects customer data must deal with. Explain each requirement and how you would track them.",
+              "why": "A strong answer covers CAC registration, NRS/State tax registration, NCC type approval for device models, SONCAP for regulated imports, NDPA compliance (lawful basis, privacy notice, security, rights, breach reporting, NDPC registration if of major importance), state/local permits, and a licence register with numbers, expiry dates, owners and reminders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": 5,
+      "title": "Audit Readiness & Statutory Record Keeping",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "Statutory Registers and Minute Books",
+          "subtitle": "Keep the records CAMA 2020 requires — accurate, current and easy to produce.",
+          "minutes": 25,
+          "objectives": [
+            "List the statutory registers a company must keep",
+            "Explain what goes into minute books",
+            "Set up digital and physical record keeping",
+            "Reconcile company records with the CAC register"
+          ],
+          "pages": [
+            {
+              "title": "Records Are Evidence",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When there's a dispute, an audit, a bank review or an investor deal, the company with the best records wins."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "CAMA 2020 requires companies to keep certain **statutory registers** and **minute books** at the registered office (or another permitted place), and to make some of them available for inspection."
+                }
+              ]
+            },
+            {
+              "title": "The Statutory Registers",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Register",
+                    "What it records"
+                  ],
+                  "rows": [
+                    [
+                      "Register of members",
+                      "Shareholders, addresses, shares held, dates of entry and exit"
+                    ],
+                    [
+                      "Register of directors and secretaries",
+                      "Names, addresses, dates of appointment and resignation"
+                    ],
+                    [
+                      "Register of Persons with Significant Control",
+                      "Beneficial owners and nature of control"
+                    ],
+                    [
+                      "Register of directors' shareholdings / interests",
+                      "Directors' interests in company shares and contracts"
+                    ],
+                    [
+                      "Register of charges",
+                      "Loans secured on company assets"
+                    ],
+                    [
+                      "Register of debenture holders (if any)",
+                      "Holders of company debt instruments"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Each register should show history, not just the current state — when someone joined, when they left, and the document that recorded it."
+                }
+              ]
+            },
+            {
+              "title": "Minute Books",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Board minutes** — decisions of directors.",
+                    "**General meeting minutes** — decisions of members (AGMs and other meetings).",
+                    "**Written resolutions** — kept with the minutes.",
+                    "Minutes are signed by the chair and are evidence of what was decided."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Minutes that settled a dispute",
+                  "text": "Two shareholders disagreed about whether a ₦30 million loan had been approved. The signed board minutes and resolution showed both had voted for it. The dispute ended in one meeting instead of a lawsuit."
+                }
+              ]
+            },
+            {
+              "title": "Digital + Physical Record Keeping",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Keep master registers in a structured spreadsheet or company secretarial software.",
+                    "Store signed PDFs of resolutions and minutes in the legal vault (02_Governance).",
+                    "Keep a printed, signed register binder at the registered office.",
+                    "Back up digital records in two locations.",
+                    "Restrict editing rights to the company secretary or a designated officer.",
+                    "Log every change with the date and supporting document."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Records kept only in one person's phone or laptop are a major risk. If that person leaves or the device is lost, the company loses its history."
+                }
+              ]
+            },
+            {
+              "title": "Reconcile With CAC",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Your internal registers and CAC's public record should tell the same story. Check them against each other at least **twice a year** and before any major event (fundraise, loan, sale)."
+                },
+                {
+                  "type": "code",
+                  "text": "RECONCILIATION CHECK — Dec 2026\nItem                | Internal register  | CAC status report | Match?\nDirectors           | Ife, Uche, Halima  | Ife, Uche         | NO – file Halima's appointment\nShareholders (%)    | 40/35/25           | 40/35/25          | YES\nPSCs                | Ife, Uche, Halima  | Ife, Uche, Halima | YES\nRegistered address  | 14 Allen Ave       | 3 Opebi Rd        | NO – file change of address"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Which register?",
+                  "steps": [
+                    "Decide which register records each event: a director resigns; an investor buys 15%; a bank loan is secured on equipment; a director buys shares.",
+                    "Compare with a classmate."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Set up your registers",
+                  "steps": [
+                    "Create the statutory registers as tabs in one spreadsheet.",
+                    "Fill them in for your company (or a sample company) with history.",
+                    "Create a minute book index listing every meeting and resolution.",
+                    "Run a reconciliation check against a CAC status report (real or sample)."
+                  ],
+                  "deliverable": "A statutory registers workbook, minute book index and reconciliation check."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Statutory Books and Returns Under CAMA 2020",
+            "youtube": "PZijl2uGL6o",
+            "intro": "Justice Court Room10 reviews statutory books and returns under CAMA 2020, explaining what companies must keep and file.",
+            "caption": "You Know the Books & Returns… So Why Are You Losing Marks? | CAMA 2020 — Justice Court Room10",
+            "watch_for": [
+              "Which books companies must keep",
+              "Which returns must be filed",
+              "Common mistakes"
+            ],
+            "task": [
+              "Check your registers workbook against the books mentioned in the video."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Why records matter",
+              "The statutory registers",
+              "Minute books",
+              "Digital and physical record keeping",
+              "Reconciling with CAC"
+            ],
+            "tips": [
+              "Registers should show history",
+              "Never rely on one device",
+              "Reconcile with CAC twice a year"
+            ],
+            "next": "Lesson 2 — Bookkeeping and Financial Statements That Pass Review."
+          },
+          "quiz": [
+            {
+              "q": "Which register records shareholders?",
+              "options": [
+                "Register of members",
+                "Register of charges",
+                "Visitors' book",
+                "Staff register"
+              ],
+              "answer": 0,
+              "why": "The register of members lists shareholders."
+            },
+            {
+              "q": "A loan secured on company equipment is recorded in the:",
+              "options": [
+                "Register of charges",
+                "Register of members",
+                "Minute book only",
+                "PSC register"
+              ],
+              "answer": 0,
+              "why": "Security interests go in the register of charges."
+            },
+            {
+              "q": "Who signs minutes?",
+              "options": [
+                "The chair",
+                "A customer",
+                "CAC",
+                "The landlord"
+              ],
+              "answer": 0,
+              "why": "The chair signs approved minutes."
+            },
+            {
+              "q": "How often should registers be reconciled with CAC (at least)?",
+              "options": [
+                "Twice a year",
+                "Never",
+                "Every 20 years",
+                "Only after strike-off"
+              ],
+              "answer": 0,
+              "why": "Regular checks catch gaps early."
+            },
+            {
+              "q": "Why keep records in more than one place?",
+              "options": [
+                "So they're not lost with one device or person",
+                "To confuse auditors",
+                "It's illegal",
+                "For decoration"
+              ],
+              "answer": 0,
+              "why": "Redundancy protects the company's history."
+            },
+            {
+              "q": "Registers should show:",
+              "options": [
+                "History with dates and supporting documents",
+                "Only today's names",
+                "Nothing",
+                "Only phone numbers"
+              ],
+              "answer": 0,
+              "why": "History is needed for audits and disputes."
+            },
+            {
+              "q": "Written resolutions should be kept:",
+              "options": [
+                "With the minute books",
+                "In the bin",
+                "Only in email drafts",
+                "With customers"
+              ],
+              "answer": 0,
+              "why": "They are part of the company's decision record."
+            },
+            {
+              "q": "The PSC register records:",
+              "options": [
+                "Beneficial owners and nature of control",
+                "Product prices",
+                "Staff leave",
+                "Tax rates"
+              ],
+              "answer": 0,
+              "why": "It identifies people with significant control."
+            },
+            {
+              "type": "theory",
+              "q": "List the statutory registers and minute books a private company must keep, explain how you would maintain them, and describe how to reconcile them with the CAC register.",
+              "why": "A strong answer lists registers of members, directors/secretaries, PSCs, directors' interests, charges and debenture holders (if any), plus board and general meeting minutes and written resolutions; explains digital master registers, signed PDFs, printed binder, backups, restricted editing and change logs; and describes comparing directors, shareholders, PSCs and address with the CAC status report at least twice yearly, then filing corrections."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Bookkeeping and Financial Statements That Pass Review",
+          "subtitle": "Turn daily transactions into reliable accounts for CAC, the NRS, banks and investors.",
+          "minutes": 30,
+          "objectives": [
+            "Describe a simple bookkeeping system for a small company",
+            "Explain the main financial statements",
+            "Identify the reporting standards and audit rules that apply",
+            "Build a monthly close routine"
+          ],
+          "pages": [
+            {
+              "title": "Bookkeeping: The Foundation",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Every compliance task — tax returns, annual returns, TCCs, audits — depends on good books."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Use one business bank account (or a few dedicated ones).",
+                    "Issue numbered invoices and receipts for every sale.",
+                    "Keep every supplier invoice and receipt.",
+                    "Record every transaction in an accounting app or spreadsheet with a clear category.",
+                    "Reconcile the books to the bank statement every month.",
+                    "Keep payroll records and tax remittance receipts."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Cloud accounting tools (e.g. QuickBooks, Zoho Books, Sage, Xero or local alternatives) can link to bank feeds and save hours each month."
+                }
+              ]
+            },
+            {
+              "title": "The Main Financial Statements",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Statement",
+                    "Shows",
+                    "Key question"
+                  ],
+                  "rows": [
+                    [
+                      "Statement of profit or loss",
+                      "Revenue, costs and profit over a period",
+                      "Did we make money?"
+                    ],
+                    [
+                      "Statement of financial position (balance sheet)",
+                      "Assets, liabilities and equity at a date",
+                      "What do we own and owe?"
+                    ],
+                    [
+                      "Statement of cash flows",
+                      "Cash in and out from operations, investing and financing",
+                      "Where did cash come from and go?"
+                    ],
+                    [
+                      "Notes to the accounts",
+                      "Policies and details",
+                      "How were the numbers prepared?"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Standards and Audit Rules",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "The **Financial Reporting Council of Nigeria (FRC)** oversees financial reporting standards.",
+                    "Larger entities and public interest entities use full IFRS; many SMEs use IFRS for SMEs as permitted.",
+                    "Under CAMA 2020, **small companies and companies with a single shareholder are exempt from audit**; most other companies must have their accounts audited by a qualified auditor (a chartered accountant).",
+                    "Directors are responsible for preparing and approving the financial statements — not the accountant."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Audit exemption is not an exemption from keeping proper books or filing returns. Banks and investors may still ask for audited accounts."
+                }
+              ]
+            },
+            {
+              "title": "The Monthly Close",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Record all sales and expenses for the month.",
+                    "Reconcile every bank account and mobile money/POS settlement.",
+                    "Review debtors (who owes you) and creditors (who you owe).",
+                    "Record payroll, PAYE, pension and other deductions.",
+                    "Record VAT and WHT entries.",
+                    "Produce a simple profit or loss and cash summary for the directors."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The ₦4 million surprise",
+                  "text": "A retail company only reconciled its POS settlements at year end and found ₦4 million in failed or reversed transactions it had counted as sales. A monthly close would have caught each error within weeks."
+                }
+              ]
+            },
+            {
+              "title": "Year End: From Books to Accounts",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Complete the December (or year-end month) close.",
+                    "Count stock and confirm fixed assets.",
+                    "Record accruals, prepayments and depreciation.",
+                    "Prepare draft financial statements.",
+                    "Audit (if required) or independent review.",
+                    "Directors approve and sign the financial statements.",
+                    "Use the same figures for the CIT return and CAC annual return."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Start year-end work in January. The CIT deadline (six months after year end) arrives faster than you think."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Which statement?",
+                  "steps": [
+                    "Which statement shows: the company's bank loan; last month's sales; cash spent buying a delivery van; the company's equity?",
+                    "Discuss in pairs."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Monthly close kit",
+                  "steps": [
+                    "Create a chart of accounts with at least ten income and expense categories for your business.",
+                    "Build a bank reconciliation template.",
+                    "Write your monthly close checklist with owners and dates.",
+                    "Draft a one-page monthly report template for directors (profit, cash, debtors, creditors)."
+                  ],
+                  "deliverable": "A monthly close kit: chart of accounts, reconciliation template, checklist and report."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Bookkeeping Basics in 7 Steps",
+            "youtube": "a3GqDaIw8pA",
+            "intro": "Accounting Stuff explains bookkeeping basics in seven practical steps for getting started.",
+            "caption": "BOOKKEEPING BASICS: 7 Steps to Get You Started — Accounting Stuff",
+            "watch_for": [
+              "Choosing a system",
+              "Categorising transactions",
+              "Reconciling accounts"
+            ],
+            "task": [
+              "Improve your chart of accounts using the video's guidance."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Bookkeeping foundations",
+              "The main financial statements",
+              "Standards and audit rules in Nigeria",
+              "The monthly close",
+              "Year-end accounts"
+            ],
+            "tips": [
+              "Reconcile every month",
+              "Audit exemption ≠ no books",
+              "Start year end in January"
+            ],
+            "next": "Lesson 3 — Preparing for External Audits and Regulatory Inspections."
+          },
+          "quiz": [
+            {
+              "q": "Which statement shows assets, liabilities and equity?",
+              "options": [
+                "Statement of financial position",
+                "Profit or loss",
+                "Cash flow",
+                "Invoice"
+              ],
+              "answer": 0,
+              "why": "The balance sheet shows financial position at a date."
+            },
+            {
+              "q": "Who oversees financial reporting standards in Nigeria?",
+              "options": [
+                "Financial Reporting Council of Nigeria",
+                "NAFDAC",
+                "NCC",
+                "SON"
+              ],
+              "answer": 0,
+              "why": "The FRC sets and monitors reporting standards."
+            },
+            {
+              "q": "Under CAMA 2020, which companies are exempt from audit?",
+              "options": [
+                "Small companies and single-shareholder companies",
+                "All PLCs",
+                "Banks",
+                "Insurance companies"
+              ],
+              "answer": 0,
+              "why": "CAMA 2020 grants audit exemption to these companies."
+            },
+            {
+              "q": "Who is responsible for approving financial statements?",
+              "options": [
+                "The directors",
+                "The customers",
+                "CAC",
+                "The tax office"
+              ],
+              "answer": 0,
+              "why": "Directors prepare and approve the accounts."
+            },
+            {
+              "q": "How often should bank accounts be reconciled?",
+              "options": [
+                "Monthly",
+                "Every 5 years",
+                "Never",
+                "Only at audit"
+              ],
+              "answer": 0,
+              "why": "Monthly reconciliation catches errors early."
+            },
+            {
+              "q": "Which statement answers 'Did we make money?'",
+              "options": [
+                "Profit or loss",
+                "Balance sheet",
+                "Register of members",
+                "Tax ID"
+              ],
+              "answer": 0,
+              "why": "It shows revenue, costs and profit."
+            },
+            {
+              "q": "Does audit exemption remove the duty to keep books?",
+              "options": [
+                "No",
+                "Yes",
+                "Only for NGOs",
+                "Only in Abuja"
+              ],
+              "answer": 0,
+              "why": "Proper books are still required."
+            },
+            {
+              "q": "Why use the same figures for CIT and CAC returns?",
+              "options": [
+                "Consistency avoids red flags",
+                "It's optional decoration",
+                "To pay twice",
+                "CAC sets tax"
+              ],
+              "answer": 0,
+              "why": "Different figures invite questions."
+            },
+            {
+              "type": "theory",
+              "q": "Design a bookkeeping and monthly close system for a small company, and explain how it leads to year-end financial statements that satisfy CAC, the NRS and a bank.",
+              "why": "A strong answer describes a dedicated bank account, numbered invoices, receipt storage, categorised records in software, monthly bank/POS reconciliation, debtor/creditor review, payroll and tax entries, and monthly director reports; then year-end steps (stock count, accruals, depreciation, draft statements, audit or review as required under CAMA/FRC rules, director approval) and using consistent figures for CIT and CAC returns."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Preparing for External Audits and Regulatory Inspections",
+          "subtitle": "Make audits and inspections fast, calm and clean.",
+          "minutes": 25,
+          "objectives": [
+            "Explain what external auditors and inspectors look for",
+            "Prepare an audit file (PBC list) in advance",
+            "Manage the audit or inspection process professionally",
+            "Act on findings and build continuous readiness"
+          ],
+          "pages": [
+            {
+              "title": "Audits Are Easier When Expected",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An audit is not an attack. It's a test of whether your records support your numbers and whether you follow the rules."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Review",
+                    "Who",
+                    "Focus"
+                  ],
+                  "rows": [
+                    [
+                      "Statutory financial audit",
+                      "External auditor (chartered accountant)",
+                      "Whether the financial statements are fairly presented"
+                    ],
+                    [
+                      "Tax audit",
+                      "NRS or State IRS",
+                      "Whether taxes were correctly computed and paid"
+                    ],
+                    [
+                      "Regulatory inspection",
+                      "NAFDAC, SON, NCC, NDPC, CBN, etc.",
+                      "Whether licence conditions are met"
+                    ],
+                    [
+                      "Investor / lender due diligence",
+                      "Investors, banks and their advisers",
+                      "Overall legal, financial and compliance health"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The PBC List (Prepared by Client)",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Trial balance and general ledger",
+                    "Bank statements and reconciliations for all accounts",
+                    "Fixed asset register with purchase documents",
+                    "Stock count sheets",
+                    "Debtor and creditor listings with supporting invoices",
+                    "Payroll records, PAYE, pension and NSITF evidence",
+                    "VAT, WHT and CIT returns and receipts",
+                    "Loan agreements and register of charges",
+                    "Board minutes, resolutions and statutory registers",
+                    "Major contracts and licences"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask your auditor for their PBC list early and organise the files in the same order. It can cut audit time in half."
+                }
+              ]
+            },
+            {
+              "title": "Managing the Audit or Inspection",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Appoint one coordinator to handle all requests.",
+                    "Agree timelines and a meeting space (or shared folder).",
+                    "Log every request and the date it was answered.",
+                    "Provide complete, honest answers — don't guess.",
+                    "Escalate complex questions to the right expert (accountant, lawyer).",
+                    "Review draft findings carefully before agreeing."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never alter or backdate documents for an audit or inspection. It turns a fixable issue into a serious offence."
+                }
+              ]
+            },
+            {
+              "title": "Acting on Findings",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Finding",
+                    "Example action"
+                  ],
+                  "rows": [
+                    [
+                      "Weak controls over cash",
+                      "Require two signatories and daily cash counts"
+                    ],
+                    [
+                      "Missing supplier invoices",
+                      "No payment without an invoice; monthly matching"
+                    ],
+                    [
+                      "Unfiled CAC change",
+                      "File the change and update the register"
+                    ],
+                    [
+                      "Expired licence",
+                      "Renew and add to the licence register with reminders"
+                    ],
+                    [
+                      "Data protection gap",
+                      "Publish a privacy notice and restrict data access"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "From findings to strength",
+                  "text": "After its first audit, a distribution company received a management letter with seven findings. It assigned each to an owner with a deadline. A year later, the auditor reported zero repeat findings — and the company used that clean report to negotiate a better bank facility."
+                }
+              ]
+            },
+            {
+              "title": "Continuous Readiness",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Monthly close and reconciliations (Lesson 2).",
+                    "Quarterly check of registers vs CAC (Lesson 1).",
+                    "Up-to-date licence register (Module 4).",
+                    "A compliance calendar covering CAC, tax, employer and regulator deadlines.",
+                    "A legal vault with signed documents stored the same day."
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "The best audit preparation is running the business properly every day.",
+                  "author": "DGG Academy Business Desk"
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Audit role-play",
+                  "steps": [
+                    "In pairs, one plays the auditor and requests three documents; the other responds as the coordinator.",
+                    "Swap roles.",
+                    "Discuss what made responses fast or slow."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Compliance readiness pack",
+                  "steps": [
+                    "Build a PBC folder structure based on the checklist in this lesson.",
+                    "Create a request log template (request, date, owner, response date, status).",
+                    "Combine your CAC, tax, employer and regulator deadlines into one 12-month compliance calendar.",
+                    "Write a one-page compliance policy naming who is responsible for each area."
+                  ],
+                  "deliverable": "A compliance readiness pack: PBC folders, request log, calendar and policy."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Preparing for Your First Audit",
+            "youtube": "qN82WCnCGoI",
+            "intro": "Full Send - Accounting & Data explains how to prepare for a first-year audit, including documents and processes auditors expect.",
+            "caption": "How To Prepare For Your First Year Audit — Full Send - Accounting & Data",
+            "watch_for": [
+              "What auditors request",
+              "Organising documents",
+              "Common first-audit problems"
+            ],
+            "task": [
+              "Add any document from the video to your PBC folder structure."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Types of audits and inspections",
+              "The PBC list",
+              "Managing the process",
+              "Acting on findings",
+              "Continuous readiness"
+            ],
+            "tips": [
+              "Appoint one coordinator",
+              "Never alter documents",
+              "Fix findings with owners and deadlines"
+            ],
+            "next": "Course complete! You now have the tools to keep a Nigerian business compliant all year — review your calendar and vault regularly."
+          },
+          "quiz": [
+            {
+              "q": "What does PBC stand for?",
+              "options": [
+                "Prepared by Client",
+                "Paid by Customer",
+                "Public Business Certificate",
+                "Private Board Committee"
+              ],
+              "answer": 0,
+              "why": "PBC lists are documents the client prepares for auditors."
+            },
+            {
+              "q": "A statutory financial audit is performed by:",
+              "options": [
+                "An external auditor (chartered accountant)",
+                "A customer",
+                "CAC staff",
+                "The landlord"
+              ],
+              "answer": 0,
+              "why": "Qualified auditors audit financial statements."
+            },
+            {
+              "q": "During an audit you should:",
+              "options": [
+                "Appoint one coordinator and log requests",
+                "Hide documents",
+                "Backdate records",
+                "Ignore requests"
+              ],
+              "answer": 0,
+              "why": "Coordination keeps the process smooth."
+            },
+            {
+              "q": "Altering or backdating documents for an audit is:",
+              "options": [
+                "A serious offence",
+                "Smart",
+                "Required",
+                "Harmless"
+              ],
+              "answer": 0,
+              "why": "It is dishonest and illegal."
+            },
+            {
+              "q": "A management letter contains:",
+              "options": [
+                "Auditor findings and recommendations",
+                "Staff salaries",
+                "Marketing ideas",
+                "Customer reviews"
+              ],
+              "answer": 0,
+              "why": "It reports control weaknesses and advice."
+            },
+            {
+              "q": "Which is a good response to 'weak cash controls'?",
+              "options": [
+                "Two signatories and daily cash counts",
+                "More cash in drawers",
+                "No records",
+                "Fewer checks"
+              ],
+              "answer": 0,
+              "why": "Stronger controls reduce risk."
+            },
+            {
+              "q": "Regulatory inspections check:",
+              "options": [
+                "Whether licence conditions are met",
+                "Your social media",
+                "Your favourite colour",
+                "Only your logo"
+              ],
+              "answer": 0,
+              "why": "Inspectors verify compliance with licence rules."
+            },
+            {
+              "q": "The best audit preparation is:",
+              "options": [
+                "Running the business properly every day",
+                "Panicking the week before",
+                "Avoiding auditors",
+                "Changing accountants yearly"
+              ],
+              "answer": 0,
+              "why": "Continuous good practice makes audits easy."
+            },
+            {
+              "type": "theory",
+              "q": "Prepare your company for its first external audit and a regulatory inspection. Describe the documents you would prepare, how you would manage the process and how you would act on findings to stay ready all year.",
+              "why": "A strong answer lists PBC items (trial balance, ledgers, bank reconciliations, asset register, stock counts, debtor/creditor lists, payroll and statutory evidence, tax returns, loans/charges, minutes/registers, contracts, licences), describes one coordinator, request log, honest timely responses, expert escalation, careful review of findings, no altering documents; and explains assigning owners/deadlines to findings plus continuous readiness (monthly close, register reconciliation, licence register, compliance calendar, legal vault)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
