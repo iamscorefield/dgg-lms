@@ -57,14 +57,14 @@ isOneToOne: false
                   ]
                 },"assessment_banks": {
                   Row: {
-                    "correct_option_index": number | null,"course_id": string,"id": number,"lesson_number": number,"module_id": string,"options_array": Json | null,"question_index": number,"question_text": string,"question_type": string
+                    "correct_option_index": number | null,"course_id": string,"explanation": string | null,"id": number,"lesson_number": number,"module_id": string,"options_array": Json | null,"question_index": number,"question_text": string,"question_type": string
                   }
                   ComputedFields: never
                   Insert: {
-                    "correct_option_index"?: number | null,"course_id": string,"id"?: number,"lesson_number": number,"module_id": string,"options_array"?: Json | null,"question_index": number,"question_text": string,"question_type": string
+                    "correct_option_index"?: number | null,"course_id": string,"explanation"?: string | null,"id"?: number,"lesson_number": number,"module_id": string,"options_array"?: Json | null,"question_index": number,"question_text": string,"question_type": string
                   }
                   Update: {
-                    "correct_option_index"?: number | null,"course_id"?: string,"id"?: number,"lesson_number"?: number,"module_id"?: string,"options_array"?: Json | null,"question_index"?: number,"question_text"?: string,"question_type"?: string
+                    "correct_option_index"?: number | null,"course_id"?: string,"explanation"?: string | null,"id"?: number,"lesson_number"?: number,"module_id"?: string,"options_array"?: Json | null,"question_index"?: number,"question_text"?: string,"question_type"?: string
                   }
                   Relationships: [
                     
@@ -619,6 +619,20 @@ isOneToOne: false
                   }
                   Update: {
                     "avatar_url"?: string | null,"bio"?: string | null,"business_paid"?: boolean | null,"created_at"?: string | null,"department"?: string | null,"discipline"?: string | null,"education_level"?: string | null,"email"?: string | null,"expertise"?: string | null,"faculty_badge_id"?: string | null,"full_name"?: string | null,"highlights"?: (string)[] | null,"id"?: string,"institution_name"?: string | null,"is_2fa_enabled"?: boolean,"is_approved_faculty"?: boolean | null,"last_login_at"?: string | null,"linkedin_url"?: string | null,"location"?: string | null,"membership_status"?: Database["public"]['Enums']["membership_status_enum"] | null,"modules_taught"?: (string)[] | null,"paid_enrollment_count"?: number | null,"phone"?: string | null,"prep_paid"?: boolean | null,"qualifications"?: string | null,"role"?: string | null,"role_title"?: string | null,"school_institution"?: string | null,"status"?: Database["public"]['Enums']["user_status_enum"] | null,"status_reason"?: string | null,"terms_accepted_at"?: string | null,"totp_secret"?: string | null,"track_slug"?: string | null,"tracking_id"?: string | null,"twitter_url"?: string | null,"two_fa_enabled_at"?: string | null,"website"?: string | null,"whatsapp_number"?: string | null,"years_experience"?: string | null
+                  }
+                  Relationships: [
+                    
+                  ]
+                },"quiz_attempts": {
+                  Row: {
+                    "answers": NonNullable<Json>,"correct": number,"course_id": string,"created_at": string,"id": number,"lesson_number": number,"module_id": string,"passed": boolean,"score": number,"total_objective": number,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "answers"?: NonNullable<Json>,"correct": number,"course_id": string,"created_at"?: string,"id"?: never,"lesson_number": number,"module_id": string,"passed": boolean,"score": number,"total_objective": number,"user_id"?: string
+                  }
+                  Update: {
+                    "answers"?: NonNullable<Json>,"correct"?: number,"course_id"?: string,"created_at"?: string,"id"?: never,"lesson_number"?: number,"module_id"?: string,"passed"?: boolean,"score"?: number,"total_objective"?: number,"user_id"?: string
                   }
                   Relationships: [
                     

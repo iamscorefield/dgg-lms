@@ -1,0 +1,1327 @@
+{
+  "course_id": 26,
+  "course_title": "Computer Basics for Beginners: Understanding Hardware, Software & Everyday Operations",
+  "what_you_learn": [
+    "Name the main parts of a computer and what each one does",
+    "Use ports, screens, keyboards, mice and touchpads with confidence",
+    "Understand RAM, storage and cloud space — and choose the right specs",
+    "Navigate Windows, organise folders and find any file fast",
+    "Protect your files with simple backup habits",
+    "Fix common everyday computer problems calmly"
+  ],
+  "modules": [
+    {
+      "module": 1,
+      "title": "Hardware & How a Computer Works",
+      "lessons": [
+        {
+          "lesson": 1,
+          "title": "What a Computer Really Is — and the Parts That Make It Work",
+          "subtitle": "Open the box (in your mind) and meet the parts that turn your clicks into results.",
+          "minutes": 25,
+          "objectives": [
+            "Explain the four jobs every computer does: input, processing, storage and output",
+            "Name the main parts inside a computer and what each one does",
+            "Tell the difference between hardware and software",
+            "Recognise the different types of computers you meet every day"
+          ],
+          "pages": [
+            {
+              "title": "Welcome: Why Computer Skills Still Matter",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A computer is simply a machine that takes in information, works on it, keeps it, and gives you a result. That is all — and once you understand those four steps, the whole digital world becomes far less scary."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Your phone, the POS machine at the shop, the laptop at the cyber café, the ATM at the bank and the smart TV in your sitting room are all computers. They look different, but inside they follow the **same basic pattern**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "In 2026 almost every good job, business and online opportunity expects you to be comfortable with a computer. Employers assume you can type a document, save a file, send an attachment and join a video call. This course gives you that foundation, step by step, in plain language."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The word \"computer\" was first used for **people**, not machines. Before electronic computers, offices hired human \"computers\" to do long calculations by hand."
+                },
+                {
+                  "type": "tip",
+                  "text": "Don't try to memorise everything. Read each page, try the class work, and come back to the book whenever you need a reminder. Understanding beats cramming."
+                }
+              ]
+            },
+            {
+              "title": "The Four Jobs Every Computer Does",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Every computer — big or small — does four jobs. Experts call this the **IPOS cycle**: Input, Processing, Output and Storage."
+                },
+                {
+                  "type": "table",
+                  "title": "The IPOS cycle",
+                  "headers": [
+                    "Job",
+                    "What it means",
+                    "Everyday example"
+                  ],
+                  "rows": [
+                    [
+                      "Input",
+                      "Getting information into the computer",
+                      "Typing your name, tapping a screen, scanning a barcode, speaking to a voice assistant"
+                    ],
+                    [
+                      "Processing",
+                      "Working on that information",
+                      "Adding up a shop's sales, checking your PIN, applying a photo filter"
+                    ],
+                    [
+                      "Output",
+                      "Showing or giving you the result",
+                      "Text on the screen, a printed receipt, sound from the speaker"
+                    ],
+                    [
+                      "Storage",
+                      "Keeping information for later",
+                      "Saving a CV, keeping photos, storing contacts"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Buying airtime with a POS",
+                  "text": "Mama Tolu inserts your card and you type your PIN (**input**). The machine checks the PIN with the bank and calculates the amount (**processing**). It prints a receipt and beeps (**output**). The transaction is saved in its records (**storage**). One simple purchase used all four jobs."
+                },
+                {
+                  "type": "tip",
+                  "text": "When something goes wrong with a computer, ask: which of the four jobs is failing? A dead keyboard is an input problem; a blank screen is an output problem. This one habit makes troubleshooting much easier."
+                }
+              ]
+            },
+            {
+              "title": "Meet the Main Parts Inside",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "You don't need to open a computer to use it well, but knowing what is inside helps you buy wisely, explain problems to a technician and avoid being cheated."
+                },
+                {
+                  "type": "table",
+                  "title": "The main hardware parts",
+                  "headers": [
+                    "Part",
+                    "Simple description",
+                    "Why it matters to you"
+                  ],
+                  "rows": [
+                    [
+                      "CPU (processor)",
+                      "The \"brain\" that carries out instructions",
+                      "A faster CPU makes apps open and run quicker"
+                    ],
+                    [
+                      "RAM (memory)",
+                      "Short-term working space for what's open right now",
+                      "More RAM lets you open more tabs and apps without slowing down"
+                    ],
+                    [
+                      "Storage (SSD or HDD)",
+                      "Long-term home for your files and apps",
+                      "Decides how much you can save and how fast the computer starts"
+                    ],
+                    [
+                      "Motherboard",
+                      "The main circuit board that connects every part",
+                      "If it fails, the whole computer usually stops working"
+                    ],
+                    [
+                      "Power supply / battery",
+                      "Gives every part the electricity it needs",
+                      "A weak battery or charger causes sudden shutdowns"
+                    ],
+                    [
+                      "Graphics (GPU)",
+                      "Draws pictures, video and games on the screen",
+                      "Important for video editing, design and gaming"
+                    ]
+                  ]
+                },
+                {
+                  "type": "key-terms",
+                  "items": [
+                    {
+                      "term": "Hardware",
+                      "meaning": "Any physical part of a computer you can touch."
+                    },
+                    {
+                      "term": "Component",
+                      "meaning": "One individual part, such as the RAM or the battery."
+                    },
+                    {
+                      "term": "Specs",
+                      "meaning": "Short for specifications — the list of a computer's parts and their sizes."
+                    },
+                    {
+                      "term": "Peripheral",
+                      "meaning": "An extra device you connect, like a printer or a mouse."
+                    }
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A modern phone processor can perform **billions** of calculations every second — more computing power than the computers that guided the first astronauts to the moon."
+                }
+              ]
+            },
+            {
+              "title": "Hardware vs Software",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Hardware** is everything you can touch: the screen, keyboard, battery and chips. **Software** is the set of instructions that tells the hardware what to do: Windows, WhatsApp, Microsoft Word, Chrome and games."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Think of a radio. The radio set is the hardware. The music and news it plays is like the software — without it, the radio is just a silent box. Without hardware, software has nowhere to run."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Software type",
+                    "What it does",
+                    "Examples"
+                  ],
+                  "rows": [
+                    [
+                      "Operating system (OS)",
+                      "Manages the hardware and runs every other program",
+                      "Windows 11, macOS, Android, iOS, Linux"
+                    ],
+                    [
+                      "Applications (apps)",
+                      "Help you do specific tasks",
+                      "Word, Excel, Chrome, Zoom, WhatsApp Desktop, Canva"
+                    ],
+                    [
+                      "Utilities",
+                      "Keep the computer healthy and safe",
+                      "Antivirus, backup tools, disk cleanup"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Emeka's \"slow\" laptop",
+                  "text": "Emeka thought his laptop was spoilt and wanted to buy a new one. A technician found the hardware was fine — the problem was software: dozens of programs starting automatically. After removing unused apps, the laptop ran smoothly again. Knowing hardware from software saved him over ₦300,000."
+                },
+                {
+                  "type": "warning",
+                  "text": "Only install software from official sources such as the Microsoft Store, the company's own website or the Google Play Store. \"Cracked\" software from random sites is one of the most common ways computers get viruses."
+                }
+              ]
+            },
+            {
+              "title": "Types of Computers You'll Meet",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Computers come in many shapes. Each type suits different needs and budgets."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Best for",
+                    "Things to know"
+                  ],
+                  "rows": [
+                    [
+                      "Desktop",
+                      "Offices, cyber cafés, heavy work",
+                      "Powerful and easy to repair, but needs constant power — pair it with a UPS"
+                    ],
+                    [
+                      "Laptop",
+                      "Students, remote workers, freelancers",
+                      "Portable with a battery that helps during power cuts"
+                    ],
+                    [
+                      "All-in-one",
+                      "Reception desks, homes",
+                      "Screen and computer in one unit; neat but harder to upgrade"
+                    ],
+                    [
+                      "Tablet",
+                      "Reading, video, light work",
+                      "Great with a keyboard case, but limited for long typing"
+                    ],
+                    [
+                      "Smartphone",
+                      "Communication, quick tasks, mobile money",
+                      "A powerful computer in your pocket, but a small screen for serious work"
+                    ],
+                    [
+                      "Server",
+                      "Websites, banks, cloud services",
+                      "Runs non-stop in data centres and serves many users at once"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "title": "Choosing your first computer",
+                  "text": "If you can afford only one device for learning and work, a laptop is usually the smartest choice: it is portable, has a full keyboard, and its battery keeps you working when NEPA takes light."
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Spot the IPOS cycle",
+                  "steps": [
+                    "Choose any device you used today (phone, POS, ATM or laptop).",
+                    "Write one example of input, processing, output and storage for that device.",
+                    "Share your answer with a classmate or in the community and compare."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "My device fact sheet",
+                  "text": "Use the device you are learning with right now.",
+                  "steps": [
+                    "Write down what type of computer it is (laptop, desktop, phone or tablet).",
+                    "List three pieces of hardware you can see or touch on it.",
+                    "List three pieces of software installed on it, including its operating system.",
+                    "Note one thing you would like to improve about it (speed, storage or battery)."
+                  ],
+                  "deliverable": "A short fact sheet about your own device — keep it, we'll add its specs in Lesson 3."
+                },
+                {
+                  "type": "quote",
+                  "text": "Every expert was once a beginner who refused to give up.",
+                  "author": "DGG Academy"
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Computer Parts Explained",
+            "youtube": "HB4I2CgkcCo",
+            "intro": "This short video from GCF LearnFree shows the basic parts of a computer. Watch it once all the way through, then watch again and pause on each part.",
+            "caption": "Basic Computer Parts Explained for Beginners — GCF LearnFree",
+            "watch_for": [
+              "Which parts are input devices and which are output devices",
+              "Where the main parts sit inside the computer case",
+              "How the parts work together as one system"
+            ],
+            "task": [
+              "Pause the video at any part you didn't know before and write its name and job.",
+              "Match each part you saw to one of the four IPOS jobs."
+            ]
+          },
+          "back": {
+            "covered": [
+              "A computer takes input, processes it, stores it and gives output (IPOS)",
+              "The CPU is the brain, RAM is the working desk and storage is the long-term cabinet",
+              "Hardware is what you can touch; software tells it what to do",
+              "Desktops, laptops, tablets, phones and servers are all computers"
+            ],
+            "tips": [
+              "When something breaks, ask which IPOS job is failing",
+              "Install software only from official stores and websites",
+              "A laptop is the most flexible first computer for learning and work"
+            ],
+            "next": "Lesson 2 — Ports, Screens, Keyboards & Mice: connecting your computer to the world."
+          },
+          "quiz": [
+            {
+              "q": "What does the IPOS cycle stand for?",
+              "options": [
+                "Internet, Power, Output, Software",
+                "Input, Processing, Output, Storage",
+                "Install, Print, Open, Save",
+                "Input, Program, Operating system, Screen"
+              ],
+              "answer": 1,
+              "why": "IPOS is the cycle every computer follows: Input → Processing → Output → Storage."
+            },
+            {
+              "q": "Which part is often called the \"brain\" of the computer?",
+              "options": [
+                "RAM",
+                "Motherboard",
+                "CPU (processor)",
+                "Power supply"
+              ],
+              "answer": 2,
+              "why": "The CPU (processor) carries out every instruction, so it is called the computer's brain."
+            },
+            {
+              "q": "Printing a receipt from a POS machine is an example of…",
+              "options": [
+                "Input",
+                "Output",
+                "Storage",
+                "Processing"
+              ],
+              "answer": 1,
+              "why": "A printed receipt is a result coming out of the machine — that is output."
+            },
+            {
+              "q": "Which of these is software?",
+              "options": [
+                "Keyboard",
+                "Battery",
+                "Microsoft Word",
+                "Motherboard"
+              ],
+              "answer": 2,
+              "why": "Microsoft Word is a program (instructions). Keyboard, battery and motherboard are physical hardware."
+            },
+            {
+              "q": "What is the main job of RAM?",
+              "options": [
+                "To keep files permanently, even when the computer is off",
+                "To give short-term working space for programs that are open now",
+                "To connect to the internet",
+                "To cool the processor"
+              ],
+              "answer": 1,
+              "why": "RAM is the short-term working space for whatever is open right now; it is cleared when power goes off."
+            },
+            {
+              "q": "Windows 11, macOS and Android are all examples of…",
+              "options": [
+                "Operating systems",
+                "Antivirus programs",
+                "Hardware parts",
+                "Web browsers"
+              ],
+              "answer": 0,
+              "why": "Windows 11, macOS and Android all manage the hardware and run other apps — that's an operating system's job."
+            },
+            {
+              "q": "Why is a laptop often the best first computer for a learner in Nigeria?",
+              "options": [
+                "It never needs charging",
+                "It is portable and its battery keeps you working during power cuts",
+                "It cannot get viruses",
+                "It is always cheaper than a phone"
+              ],
+              "answer": 1,
+              "why": "A laptop's battery keeps you working when power goes off, and you can carry it anywhere."
+            },
+            {
+              "q": "Where is the safest place to download new software?",
+              "options": [
+                "Any site that offers it for free",
+                "A link sent by a stranger on WhatsApp",
+                "Official stores or the company's own website",
+                "A \"cracked\" software forum"
+              ],
+              "answer": 2,
+              "why": "Official stores and company websites check their software. Cracked or random downloads often carry viruses."
+            },
+            {
+              "type": "theory",
+              "q": "In your own words, explain the IPOS cycle using one device you used today. Give one example for each step.",
+              "why": "A strong answer names the device and gives a clear example for each step, e.g. ATM — Input: inserting the card and typing the PIN; Processing: the bank checks the PIN and balance; Output: cash and a receipt come out; Storage: the transaction is saved in the bank's records."
+            }
+          ]
+        },
+        {
+          "lesson": 2,
+          "title": "Ports, Screens, Keyboards & Mice: Connecting Your World",
+          "subtitle": "Learn the devices and connectors you touch every day — and how to use them like a pro.",
+          "minutes": 30,
+          "objectives": [
+            "Tell input devices from output devices",
+            "Identify common ports such as USB-A, USB-C, HDMI and Ethernet",
+            "Understand screen size and resolution, and protect your eyes",
+            "Use the keyboard, mouse and touchpad efficiently and safely"
+          ],
+          "pages": [
+            {
+              "title": "Input & Output Devices",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Devices are how you talk to a computer and how it talks back. Input devices send information in; output devices bring results out."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Input devices (in)",
+                    "Output devices (out)"
+                  ],
+                  "rows": [
+                    [
+                      "Keyboard",
+                      "Monitor / screen"
+                    ],
+                    [
+                      "Mouse and touchpad",
+                      "Printer"
+                    ],
+                    [
+                      "Microphone",
+                      "Speakers and headphones"
+                    ],
+                    [
+                      "Webcam",
+                      "Projector"
+                    ],
+                    [
+                      "Scanner and barcode reader",
+                      "Smart watch notifications"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some devices are **both** input and output. A touchscreen shows you images (output) and reads your finger taps (input). A headset with a microphone does both too."
+                },
+                {
+                  "type": "tip",
+                  "text": "Before a job interview on Zoom or Google Meet, test both your input devices (camera and microphone) and your output devices (speakers or earpiece). Most failed online interviews start with a device nobody tested."
+                }
+              ]
+            },
+            {
+              "title": "Ports & Connectors Explained",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **port** is a socket on your computer where you plug something in. Knowing the common ports helps you buy the right cables and adapters instead of guessing at the market."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Port",
+                    "How to recognise it",
+                    "What it's for"
+                  ],
+                  "rows": [
+                    [
+                      "USB-A",
+                      "Flat rectangle; only goes in one way up",
+                      "Flash drives, mice, keyboards, older chargers"
+                    ],
+                    [
+                      "USB-C",
+                      "Small oval; fits either way up",
+                      "Charging, fast data, connecting screens on newer laptops and phones"
+                    ],
+                    [
+                      "HDMI",
+                      "Wide port with slanted corners",
+                      "Connecting to a TV, monitor or projector"
+                    ],
+                    [
+                      "Ethernet (LAN)",
+                      "Square-ish port like a big phone jack",
+                      "Wired internet — often faster and more stable than Wi-Fi"
+                    ],
+                    [
+                      "3.5 mm audio jack",
+                      "Small round hole",
+                      "Wired headphones and microphones"
+                    ],
+                    [
+                      "SD card slot",
+                      "Thin slit on the side",
+                      "Memory cards from cameras and some phones"
+                    ],
+                    [
+                      "Power / charging port",
+                      "Round barrel or USB-C",
+                      "Charging the battery"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Not every USB-C cable is the same. A cheap cable may charge slowly or fail to connect a screen. For laptops, use the original charger or one that matches the wattage written on it."
+                },
+                {
+                  "type": "tip",
+                  "text": "Never force a plug. If it doesn't slide in easily, you're using the wrong port or holding it upside down. Forcing it can break the port — an expensive repair."
+                }
+              ]
+            },
+            {
+              "title": "Screens: Size, Resolution & Eye Care",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Screen **size** is measured diagonally, from one corner to the opposite corner, in inches. Most laptops are between 13 and 16 inches."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Resolution** is how many tiny dots (pixels) make up the picture. More pixels means sharper text and images."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Name",
+                    "Pixels",
+                    "Good for"
+                  ],
+                  "rows": [
+                    [
+                      "HD",
+                      "1366 × 768",
+                      "Basic use on a tight budget"
+                    ],
+                    [
+                      "Full HD (1080p)",
+                      "1920 × 1080",
+                      "The sweet spot for study and work"
+                    ],
+                    [
+                      "2K / QHD",
+                      "2560 × 1440",
+                      "Design, coding and multitasking"
+                    ],
+                    [
+                      "4K / UHD",
+                      "3840 × 2160",
+                      "Video editing and large monitors"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "title": "The 20-20-20 rule",
+                  "text": "Every **20 minutes**, look at something about **20 feet** (6 metres) away for **20 seconds**. It reduces eye strain during long study sessions."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Match screen brightness to your room — not brighter than the light around you.",
+                    "Turn on Night light (Windows) or Night Shift (Mac) in the evening.",
+                    "Keep the top of the screen at or slightly below eye level."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Keyboard Mastery Basics",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A keyboard is organised into groups. Learning them makes you faster and more confident."
+                },
+                {
+                  "type": "key-terms",
+                  "items": [
+                    {
+                      "term": "Letter & number keys",
+                      "meaning": "For typing words and figures."
+                    },
+                    {
+                      "term": "Function keys (F1–F12)",
+                      "meaning": "Special actions, e.g. F5 refreshes a web page."
+                    },
+                    {
+                      "term": "Modifier keys",
+                      "meaning": "Ctrl, Shift, Alt (and Cmd on Mac) — combined with other keys to make shortcuts."
+                    },
+                    {
+                      "term": "Navigation keys",
+                      "meaning": "Arrow keys, Home, End, Page Up and Page Down to move around."
+                    }
+                  ]
+                },
+                {
+                  "type": "table",
+                  "title": "Shortcuts every professional uses",
+                  "headers": [
+                    "Shortcut (Windows)",
+                    "Mac",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Ctrl + C",
+                      "Cmd + C",
+                      "Copy"
+                    ],
+                    [
+                      "Ctrl + V",
+                      "Cmd + V",
+                      "Paste"
+                    ],
+                    [
+                      "Ctrl + X",
+                      "Cmd + X",
+                      "Cut"
+                    ],
+                    [
+                      "Ctrl + Z",
+                      "Cmd + Z",
+                      "Undo your last action"
+                    ],
+                    [
+                      "Ctrl + S",
+                      "Cmd + S",
+                      "Save your work"
+                    ],
+                    [
+                      "Ctrl + F",
+                      "Cmd + F",
+                      "Find a word on the page"
+                    ],
+                    [
+                      "Alt + Tab",
+                      "Cmd + Tab",
+                      "Switch between open apps"
+                    ],
+                    [
+                      "Windows key + D",
+                      "—",
+                      "Show the desktop"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Using keyboard shortcuts instead of the mouse can save a regular computer user many hours every year. **Ctrl + Z** alone has rescued countless documents."
+                }
+              ]
+            },
+            {
+              "title": "Mouse & Touchpad Skills",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Action",
+                    "How to do it",
+                    "What it's used for"
+                  ],
+                  "rows": [
+                    [
+                      "Click",
+                      "Press the left button once",
+                      "Select an item or press a button"
+                    ],
+                    [
+                      "Double-click",
+                      "Press the left button twice quickly",
+                      "Open a file or folder"
+                    ],
+                    [
+                      "Right-click",
+                      "Press the right button once",
+                      "Show extra options (copy, rename, delete…)"
+                    ],
+                    [
+                      "Drag and drop",
+                      "Hold the left button, move, then release",
+                      "Move files or select text"
+                    ],
+                    [
+                      "Scroll",
+                      "Roll the wheel or slide two fingers on a touchpad",
+                      "Move up and down a page"
+                    ]
+                  ]
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Two-finger tap** on most touchpads works as a right-click.",
+                    "**Pinch** two fingers to zoom in and out of pages and photos.",
+                    "**Three-finger swipe up** on Windows 11 shows all your open windows."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If your touchpad stops working, check that it hasn't been switched off — many laptops have a function key (often with a touchpad icon) that turns it on and off."
+                }
+              ]
+            },
+            {
+              "title": "Safe Setup: Power, Posture & Care",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Power problems damage more computers than almost anything else. Sudden outages and surges when light returns can destroy chargers, storage and even motherboards."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Plug desktops into a **UPS** (uninterruptible power supply) so they don't shut off suddenly.",
+                    "Use a good **surge protector** or stabiliser for laptops and monitors.",
+                    "Unplug chargers during storms or when power is very unstable.",
+                    "Sit with your back supported, feet flat and wrists straight.",
+                    "Keep drinks away from the keyboard and clean the screen with a soft dry cloth."
+                  ]
+                },
+                {
+                  "type": "classwork",
+                  "title": "Port hunt",
+                  "steps": [
+                    "Look around the sides and back of your computer or phone.",
+                    "Make a list of every port you find and name it using the table on page 2.",
+                    "Write what you could connect to each port."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Shortcut challenge",
+                  "steps": [
+                    "Open any text app (Notepad, Word or Google Docs) and type two sentences about yourself.",
+                    "Use Ctrl + A to select everything, Ctrl + C to copy, then Ctrl + V to paste it twice.",
+                    "Delete one copy, then press Ctrl + Z to bring it back.",
+                    "Press Ctrl + S to save the file as \"My shortcuts practice\"."
+                  ],
+                  "deliverable": "A saved file created only with keyboard shortcuts."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Buttons and Ports",
+            "youtube": "yq9qzw8p7FI",
+            "intro": "GCF LearnFree walks you through the buttons and ports you will find on most computers. Compare what you see with your own device.",
+            "caption": "Computer Basics: Buttons and Ports on a Computer — GCF LearnFree",
+            "watch_for": [
+              "Which ports appear on both desktops and laptops",
+              "Where the power button and audio ports usually are",
+              "Which port you would use to connect a projector"
+            ],
+            "task": [
+              "Find at least three of the ports from the video on your own device.",
+              "Write down which cable or device you would plug into each one."
+            ]
+          },
+          "back": {
+            "covered": [
+              "Input devices send information in; output devices bring results out",
+              "USB-A, USB-C, HDMI, Ethernet and audio ports — and what each is for",
+              "Screen size, resolution and the 20-20-20 eye-care rule",
+              "Keyboard groups, everyday shortcuts and mouse/touchpad actions",
+              "Protecting your computer with a UPS or surge protector and good posture"
+            ],
+            "tips": [
+              "Ctrl + Z (undo) and Ctrl + S (save) are your best friends",
+              "Never force a plug into a port",
+              "Test your camera and microphone before any online interview"
+            ],
+            "next": "Lesson 3 — Memory & Storage: where your work really lives."
+          },
+          "quiz": [
+            {
+              "q": "Which of these is an OUTPUT device?",
+              "options": [
+                "Keyboard",
+                "Webcam",
+                "Printer",
+                "Microphone"
+              ],
+              "answer": 2,
+              "why": "A printer brings results out of the computer onto paper, so it is an output device."
+            },
+            {
+              "q": "Which port is small, oval and fits either way up?",
+              "options": [
+                "USB-A",
+                "USB-C",
+                "HDMI",
+                "Ethernet"
+              ],
+              "answer": 1,
+              "why": "USB-C is the small oval connector that fits either way up."
+            },
+            {
+              "q": "You want to show slides from your laptop on a projector. Which port will you most likely use?",
+              "options": [
+                "HDMI",
+                "3.5 mm audio jack",
+                "SD card slot",
+                "Ethernet"
+              ],
+              "answer": 0,
+              "why": "HDMI carries video and sound to TVs, monitors and projectors."
+            },
+            {
+              "q": "How is a screen's size measured?",
+              "options": [
+                "Width only",
+                "Height only",
+                "Diagonally, from corner to corner",
+                "By the number of pixels"
+              ],
+              "answer": 2,
+              "why": "Screen size is measured diagonally, from one corner to the opposite corner."
+            },
+            {
+              "q": "What does the keyboard shortcut Ctrl + Z do?",
+              "options": [
+                "Zooms in",
+                "Undoes your last action",
+                "Saves your work",
+                "Closes the window"
+              ],
+              "answer": 1,
+              "why": "Ctrl + Z means \"undo\" — it reverses your last action."
+            },
+            {
+              "q": "What does a double-click usually do?",
+              "options": [
+                "Shows extra options",
+                "Opens a file or folder",
+                "Deletes the item",
+                "Scrolls the page"
+              ],
+              "answer": 1,
+              "why": "A double-click opens files and folders; a single click only selects them."
+            },
+            {
+              "q": "What is the 20-20-20 rule for?",
+              "options": [
+                "Typing faster",
+                "Charging the battery",
+                "Reducing eye strain",
+                "Saving files"
+              ],
+              "answer": 2,
+              "why": "Every 20 minutes, look 20 feet away for 20 seconds to rest your eyes."
+            },
+            {
+              "q": "What is the best way to protect a desktop computer from sudden power cuts?",
+              "options": [
+                "Unplug the monitor",
+                "Use a UPS",
+                "Turn the brightness down",
+                "Use a longer cable"
+              ],
+              "answer": 1,
+              "why": "A UPS keeps the computer powered for a few minutes so it doesn't shut off suddenly when light goes."
+            },
+            {
+              "type": "theory",
+              "q": "You have an online job interview tomorrow. List the devices and ports you will check today, and explain why each one matters.",
+              "why": "A strong answer covers input devices (webcam and microphone), output devices (speakers or earpiece, screen), power (charger, UPS or a full battery) and connection (Wi-Fi or an Ethernet cable). For each one it explains what could go wrong if it isn't tested, e.g. the interviewer can't hear you."
+            }
+          ]
+        },
+        {
+          "lesson": 3,
+          "title": "Memory & Storage: Where Your Work Lives",
+          "subtitle": "Understand RAM, storage and the cloud — and never be confused by a spec sheet again.",
+          "minutes": 30,
+          "objectives": [
+            "Explain the difference between RAM and storage",
+            "Compare HDD, SSD, flash drives and memory cards",
+            "Read storage sizes in KB, MB, GB and TB",
+            "Use cloud storage wisely and choose sensible specs for a new device"
+          ],
+          "pages": [
+            {
+              "title": "RAM vs Storage: The Desk and the Cabinet",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Imagine an office. The filing cabinet holds every document the business owns. The desk is where you spread out the few documents you are working on right now."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Storage** is the filing cabinet: it keeps your files, photos and apps even when the computer is switched off. **RAM** is the desk: fast working space for whatever is open right now. When you shut down, the desk is cleared — anything you didn't save is lost."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "RAM (memory)",
+                    "Storage"
+                  ],
+                  "rows": [
+                    [
+                      "Job",
+                      "Holds what you're working on now",
+                      "Keeps files and apps long-term"
+                    ],
+                    [
+                      "When power goes off",
+                      "Everything in it is cleared",
+                      "Everything stays"
+                    ],
+                    [
+                      "Speed",
+                      "Extremely fast",
+                      "Slower than RAM (SSDs are much faster than HDDs)"
+                    ],
+                    [
+                      "Typical size (2026 laptop)",
+                      "8 GB – 16 GB",
+                      "256 GB – 1 TB"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "This is why you must **save often**. If light goes off and your laptop battery is dead, unsaved work in RAM disappears. Press Ctrl + S every few minutes."
+                }
+              ]
+            },
+            {
+              "title": "Types of Storage",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "How it works",
+                    "Pros",
+                    "Cons"
+                  ],
+                  "rows": [
+                    [
+                      "HDD (hard disk drive)",
+                      "Spinning magnetic disks",
+                      "Cheap for large sizes",
+                      "Slower and can be damaged if dropped"
+                    ],
+                    [
+                      "SSD (solid-state drive)",
+                      "Memory chips with no moving parts",
+                      "Very fast start-up, silent, tougher",
+                      "Costs more per GB"
+                    ],
+                    [
+                      "Flash drive",
+                      "Small USB stick",
+                      "Easy to carry and share files",
+                      "Easy to lose; can carry viruses between computers"
+                    ],
+                    [
+                      "Memory card (SD/microSD)",
+                      "Tiny card for cameras and phones",
+                      "Expands phone or camera storage",
+                      "Fake cards sold in markets often fail"
+                    ],
+                    [
+                      "Cloud storage",
+                      "Files kept on a company's servers online",
+                      "Access anywhere; safe if your device is lost",
+                      "Needs internet and data"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "title": "Buying advice",
+                  "text": "In 2026, choose a laptop with an **SSD**, not an HDD. It is the single biggest upgrade for speed — a computer with an SSD can start in seconds instead of minutes."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Fake flash drives and memory cards are common. Some are programmed to *show* 128 GB but really hold much less, so your files silently disappear. Buy from trusted shops and test new cards before trusting them with important work."
+                }
+              ]
+            },
+            {
+              "title": "Understanding Sizes: KB, MB, GB & TB",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Digital information is measured in **bytes**. A single letter you type is about one byte. Bigger units are used for bigger files."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Unit",
+                    "Roughly equals",
+                    "Real-life example"
+                  ],
+                  "rows": [
+                    [
+                      "Kilobyte (KB)",
+                      "1,000 bytes",
+                      "A short text document"
+                    ],
+                    [
+                      "Megabyte (MB)",
+                      "1,000 KB",
+                      "A phone photo is about 3–5 MB; a 3-minute song about 4 MB"
+                    ],
+                    [
+                      "Gigabyte (GB)",
+                      "1,000 MB",
+                      "About 1 hour of HD video"
+                    ],
+                    [
+                      "Terabyte (TB)",
+                      "1,000 GB",
+                      "Hundreds of thousands of photos"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A new \"256 GB\" laptop shows less free space when you first switch it on. Part of the space is used by the operating system and pre-installed apps, and computers count sizes in a slightly different way from manufacturers."
+                },
+                {
+                  "type": "example",
+                  "title": "Data bundles use the same units",
+                  "text": "When you buy a 10 GB data plan, it's the same gigabyte. Streaming one hour of HD video can use around 1–3 GB, while a WhatsApp voice note uses well under 1 MB. Knowing sizes helps you plan your data."
+                }
+              ]
+            },
+            {
+              "title": "Cloud Storage: Your Files, Anywhere",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Cloud storage keeps copies of your files on secure servers on the internet. If your laptop is stolen or your phone falls into water, your files are still safe online."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Service",
+                    "Free space",
+                    "Works best with"
+                  ],
+                  "rows": [
+                    [
+                      "Google Drive",
+                      "15 GB (shared with Gmail and Google Photos)",
+                      "Android phones and Google Docs/Sheets"
+                    ],
+                    [
+                      "Microsoft OneDrive",
+                      "5 GB",
+                      "Windows and Microsoft Word/Excel"
+                    ],
+                    [
+                      "Apple iCloud",
+                      "5 GB",
+                      "iPhones, iPads and Macs"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Set your phone to back up photos **only on Wi-Fi** so cloud backup doesn't finish your mobile data."
+                },
+                {
+                  "type": "warning",
+                  "text": "Protect your cloud account with a strong password and two-step verification. Anyone who gets into your account can see every file in it."
+                }
+              ]
+            },
+            {
+              "title": "Choosing Specs Wisely in 2026",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When you shop for a laptop, the seller will show you a spec sheet. Here is what to look for, based on what you plan to do."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Your use",
+                    "RAM",
+                    "Storage",
+                    "Notes"
+                  ],
+                  "rows": [
+                    [
+                      "Study, browsing, documents",
+                      "8 GB",
+                      "256 GB SSD",
+                      "Minimum for smooth Windows 11 use"
+                    ],
+                    [
+                      "Remote work, many tabs, Zoom",
+                      "16 GB",
+                      "512 GB SSD",
+                      "The comfortable choice for most professionals"
+                    ],
+                    [
+                      "Design, video, data or coding",
+                      "16–32 GB",
+                      "512 GB – 1 TB SSD",
+                      "Consider a dedicated graphics card for video and 3D"
+                    ]
+                  ]
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Confirm it has an SSD, not an HDD.",
+                    "Check the battery health and how long it lasts.",
+                    "Test every port, the keyboard, camera and speakers before paying.",
+                    "For used (\"UK-used\") laptops, ask for a warranty or return period."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Class Work & Practical: Check Your Own Device",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Desk or cabinet?",
+                  "steps": [
+                    "Write down five things you did on your device today.",
+                    "For each one, say whether it mainly used RAM (working right now) or storage (kept for later).",
+                    "Explain in one sentence why saving your work matters."
+                  ]
+                },
+                {
+                  "type": "practical",
+                  "title": "Find your specs",
+                  "steps": [
+                    "**Windows:** open Settings → System → About. Note your processor and installed RAM.",
+                    "**Windows storage:** open Settings → System → Storage. Note total and free space.",
+                    "**Mac:** click the Apple menu → About This Mac.",
+                    "**Android phone:** open Settings → About phone (and Settings → Storage).",
+                    "Add these specs to the device fact sheet you started in Lesson 1."
+                  ],
+                  "deliverable": "Your completed device fact sheet showing RAM, storage size and free space."
+                },
+                {
+                  "type": "tip",
+                  "text": "If your free storage is below about 15%, your device may slow down. In Module 3 you'll learn safe ways to free up space."
+                }
+              ]
+            }
+          ],
+          "video": {
+            "title": "Watch & Learn: Memory vs Storage",
+            "youtube": "1zKpk6E_E9g",
+            "intro": "This five-minute explainer makes the difference between memory (RAM) and storage crystal clear with simple examples.",
+            "caption": "Difference Between Memory vs Storage explained in 5 minutes — Signal Flow",
+            "watch_for": [
+              "Why RAM is cleared when the computer turns off",
+              "How storage keeps your files safe long-term",
+              "Why more RAM helps you multitask"
+            ],
+            "task": [
+              "Explain RAM and storage to a friend or family member using the desk-and-cabinet example.",
+              "Write down one thing from the video that you didn't know before."
+            ]
+          },
+          "back": {
+            "covered": [
+              "RAM is the working desk; storage is the filing cabinet",
+              "HDD, SSD, flash drives, memory cards and the cloud — pros and cons",
+              "How to read KB, MB, GB and TB — for files and data bundles",
+              "Free cloud storage from Google, Microsoft and Apple",
+              "Smart RAM and storage choices for a 2026 laptop"
+            ],
+            "tips": [
+              "Save often — unsaved work lives only in RAM",
+              "Always choose an SSD for speed",
+              "Back up important files to the cloud on Wi-Fi"
+            ],
+            "next": "Module 2 — Operating Systems & File Management: organise your computer like a pro.",
+            "closing": "You've finished Module 1. You now understand the machine — next, you'll learn to control it."
+          },
+          "quiz": [
+            {
+              "q": "In the desk-and-cabinet example, what does the desk represent?",
+              "options": [
+                "Storage",
+                "RAM",
+                "The CPU",
+                "The cloud"
+              ],
+              "answer": 1,
+              "why": "The desk is your working space for what's open now — that is RAM. The cabinet is storage."
+            },
+            {
+              "q": "What happens to the contents of RAM when the computer is switched off?",
+              "options": [
+                "They are saved automatically",
+                "They move to the cloud",
+                "They are cleared",
+                "They are printed"
+              ],
+              "answer": 2,
+              "why": "RAM only holds information while there is power. Unsaved work in RAM is lost when the computer switches off."
+            },
+            {
+              "q": "Which type of storage has no moving parts and makes a computer start quickly?",
+              "options": [
+                "HDD",
+                "SSD",
+                "DVD",
+                "Floppy disk"
+              ],
+              "answer": 1,
+              "why": "An SSD uses memory chips with no moving parts, which makes it much faster than a spinning HDD."
+            },
+            {
+              "q": "Which is the largest unit?",
+              "options": [
+                "Megabyte (MB)",
+                "Kilobyte (KB)",
+                "Terabyte (TB)",
+                "Gigabyte (GB)"
+              ],
+              "answer": 2,
+              "why": "1 TB = 1,000 GB = 1,000,000 MB — the terabyte is the biggest of these units."
+            },
+            {
+              "q": "About how big is a typical phone photo?",
+              "options": [
+                "3–5 KB",
+                "3–5 MB",
+                "3–5 GB",
+                "3–5 TB"
+              ],
+              "answer": 1,
+              "why": "A typical phone photo is a few megabytes (about 3–5 MB)."
+            },
+            {
+              "q": "How much free storage does a Google account include?",
+              "options": [
+                "5 GB",
+                "15 GB",
+                "50 GB",
+                "1 TB"
+              ],
+              "answer": 1,
+              "why": "Every Google account gets 15 GB free, shared between Gmail, Drive and Google Photos."
+            },
+            {
+              "q": "For remote work with many browser tabs and Zoom, how much RAM is comfortable in 2026?",
+              "options": [
+                "2 GB",
+                "4 GB",
+                "16 GB",
+                "128 GB"
+              ],
+              "answer": 2,
+              "why": "16 GB RAM gives comfortable room for many tabs, Zoom and office apps at the same time."
+            },
+            {
+              "q": "Where can you check your RAM on a Windows computer?",
+              "options": [
+                "Settings → System → About",
+                "Control + Z",
+                "The recycle bin",
+                "The keyboard settings"
+              ],
+              "answer": 0,
+              "why": "Settings → System → About shows your processor and installed RAM on Windows."
+            },
+            {
+              "type": "theory",
+              "q": "A friend wants to buy a laptop for remote work and online classes. Using what you learned, advise them on RAM, storage type and size, and one thing to check before paying.",
+              "why": "A strong answer recommends about 16 GB RAM (8 GB minimum), an SSD rather than an HDD, around 512 GB of storage (256 GB minimum), and at least one check before paying, such as battery health, testing every port, the camera and keyboard, or asking for a warranty on a UK-used laptop."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

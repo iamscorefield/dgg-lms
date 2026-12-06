@@ -3,10 +3,11 @@
 import { useEffect, useEffectEvent, useState, useMemo } from "react";
 import { useParams, useRouter } from "next/navigation";
 import { createBrowser } from "@/lib/supabase-client";
-import type { Json } from "@/lib/database.types";
 import Sidebar from "@/components/Sidebar";
 import toast from "react-hot-toast";
-import { Timer, ArrowRight, BookOpen, HelpCircle, ShieldCheck, Award, MoveHorizontal, X, Layers, GraduationCap, Copy, Check, Lock } from "lucide-react";
+import { Timer, BookOpen, HelpCircle, ShieldCheck, X, Layers, Lock } from "lucide-react";
+import LessonBook, { type BookSlide } from "@/components/lesson-book/LessonBook";
+import QuizResults, { type QuizResult } from "@/components/lesson-book/QuizResults";
 import { errorMessage } from "@/lib/errors";
 
 type Lesson = {
@@ -56,17 +57,21 @@ type BankQuestion = {
   question_text: string;
   options_array: string[] | null;
   correct_option_index: number | null;
+  explanation: string | null;
 };
 
-type LessonSlide = {
-  id: number;
-  slide_index: number;
-  slide_title: string;
-  slide_content: Json;
-  practical_exercise: string | null;
-  youtube_video_code?: string;
-  is_video_slide?: boolean;
-};
+const PASS_MARK = 80;
+const SECONDS_PER_OBJECTIVE = 60;
+const SECONDS_PER_THEORY = 300;
+
+function trackLabel(course: CourseInfo | null): string | undefined {
+  const t = String(course?.course_type || "").toLowerCase();
+  if (course?.is_free || t === "free") return "Free Course";
+  if (t.includes("prep") || t === "precourse") return "Prep Programme";
+  if (t.includes("business")) return "Business Track";
+  if (t === "main") return "Main Track";
+  return undefined;
+}
 
 type MainTier = "basic" | "standard" | "advance";
 
@@ -118,11 +123,8 @@ export default function LearningModulePage() {
 
   // --- INTERACTIVE LESSON TEXTBOOK ENGINE STATES ---
   const [lessonActive, setLessonActive] = useState(false);
-  const [lessonSlides, setLessonSlides] = useState<LessonSlide[]>([]);
-  const [activeLessonSlideIndex, setActiveLessonSlideIndex] = useState(0);
+  const [lessonSlides, setLessonSlides] = useState<BookSlide[]>([]);
 
-  // --- COPIED STATUS MAPPING STATE ---
-  const [copiedState, setCopiedState] = useState<Record<number, boolean>>({});
 
   // --- QUIZ SLIDER MATRIX CONTROL MOTORS ---
   const [quizActive, setQuizActive] = useState(false);
@@ -132,6 +134,7 @@ export default function LearningModulePage() {
   const [studentAnswers, setStudentAnswers] = useState<Record<number, number | string>>({});
   const [timeLeft, setTimeLeft] = useState(1200); 
   const [submittingQuiz, setSubmittingQuiz] = useState(false);
+  const [quizResult, setQuizResult] = useState<QuizResult | null>(null);
 
   const stringModuleId = useMemo(() => {
     return moduleId ? String(moduleId) : "";
@@ -262,16 +265,23 @@ export default function LearningModulePage() {
         // 🚀 LOAD LESSONS FROM lesson_slides (bypassing empty module_lessons table)
         const { data: slidesData } = await supabase
           .from("lesson_slides")
-          .select("lesson_number")
+          .select("lesson_number, slide_index, slide_title")
           .eq("course_id", String(courseId))
           .eq("module_id", modNumStr)
-          .order("lesson_number", { ascending: true });
+          .order("lesson_number", { ascending: true })
+          .order("slide_index", { ascending: true });
 
-        const uniqueLessonNums = Array.from(new Set((slidesData || []).map((s) => s.lesson_number)));
+        const firstTitle = new Map<number, string>();
+        const pageCount = new Map<number, number>();
+        for (const sl of slidesData || []) {
+          if (!firstTitle.has(sl.lesson_number)) firstTitle.set(sl.lesson_number, sl.slide_title);
+          pageCount.set(sl.lesson_number, (pageCount.get(sl.lesson_number) ?? 0) + 1);
+        }
+        const uniqueLessonNums = Array.from(firstTitle.keys());
         const builtLessons: Lesson[] = uniqueLessonNums.map((lNum, idx) => ({
           id: Number(lNum),
-          title: `Lesson ${lNum} Core Training`,
-          full_description: `Interactive slide deck unit ${lNum}`,
+          title: firstTitle.get(lNum) || `Lesson ${lNum}`,
+          full_description: `${pageCount.get(lNum) ?? 0} pages · read it like a book, then take the quiz`,
           video_url: null,
           pdf_url: null,
           sort_order: idx + 1,
@@ -418,17 +428,7 @@ export default function LearningModulePage() {
         setLessonSlides([]);
         setLessonActive(false);
       } else {
-        const formattedSlides = response.data.map((slide) => {
-          // TODO(content phase): lesson_slides has no youtube_video_code column,
-          // so slide 7 of every lesson falls back to one placeholder video.
-          return {
-            ...slide,
-            youtube_video_code: undefined,
-            is_video_slide: slide.slide_index === 7,
-          };
-        });
-        setLessonSlides(formattedSlides);
-        setActiveLessonSlideIndex(0);
+        setLessonSlides(response.data);
         setQuizActive(false);
         setLessonActive(true);
       }
@@ -468,16 +468,19 @@ export default function LearningModulePage() {
         setQuizActive(false);
       } else {
         // options_array is JSON in the DB; question_type is free text. Narrow both here.
-        setQuizQuestions(
-          response.data.map((q) => ({
-            ...q,
-            question_type: q.question_type === "theory" ? "theory" : "objective",
-            options_array: Array.isArray(q.options_array) ? (q.options_array as string[]) : null,
-          }))
-        );
+        const questions: BankQuestion[] = response.data.map((q) => ({
+          ...q,
+          question_type: q.question_type === "theory" ? "theory" : "objective",
+          options_array: Array.isArray(q.options_array) ? (q.options_array as string[]) : null,
+        }));
+        setQuizQuestions(questions);
         setStudentAnswers({});
         setActiveSlideIndex(0);
-        setTimeLeft(1200);
+        setQuizResult(null);
+        // 60 seconds per multiple-choice question, 5 minutes per written (theory) question.
+        setTimeLeft(
+          questions.reduce((t, q) => t + (q.question_type === "theory" ? SECONDS_PER_THEORY : SECONDS_PER_OBJECTIVE), 0)
+        );
         setLessonActive(false);
         setQuizActive(true);
       }
@@ -489,47 +492,64 @@ export default function LearningModulePage() {
   };
 
   const handleAutoSubmitQuiz = () => {
-    toast.error("Time expired. Closing slide deck matrix for server grading.");
+    toast.error("Time's up! Your quiz has been submitted.");
     processQuizCalculations();
   };
 
   const processQuizCalculations = async () => {
-    if (!userId || quizQuestions.length === 0) return;
+    if (!userId || quizQuestions.length === 0 || submittingQuiz) return;
     setSubmittingQuiz(true);
 
     try {
-      let totalObjectives = 0;
-      let correctObjectives = 0;
+      const objectives = quizQuestions.filter((q) => q.question_type === "objective");
+      const correct = objectives.filter((q) => studentAnswers[q.id] === q.correct_option_index).length;
+      const score = objectives.length > 0 ? Math.round((correct / objectives.length) * 100) : 100;
+      const passed = score >= PASS_MARK;
+      const lessonNumber = (progress?.current_assessment_index ?? 0) + 1;
+      const finishedModule = passed && !!progress && progress.current_assessment_index + 1 >= assessments.length;
 
-      quizQuestions.forEach(q => {
-        if (q.question_type === "objective") {
-          totalObjectives++;
-          if (studentAnswers[q.id] === q.correct_option_index) correctObjectives++;
-        }
+      // Keep a record of every attempt (students see their history; tutors read written answers).
+      const { error: attemptError } = await supabase.from("quiz_attempts").insert({
+        course_id: String(courseId),
+        module_id: derivedModuleNumberString,
+        lesson_number: lessonNumber,
+        score,
+        correct,
+        total_objective: objectives.length,
+        passed,
+        answers: quizQuestions.map((q) => ({
+          question_id: q.id,
+          type: q.question_type,
+          answer: studentAnswers[q.id] ?? null,
+          correct: q.question_type === "objective" ? studentAnswers[q.id] === q.correct_option_index : null,
+        })),
       });
+      if (attemptError) console.error("Could not save quiz attempt:", attemptError.message);
 
-      const objectiveScore = totalObjectives > 0 ? (correctObjectives / totalObjectives) * 100 : 100;
-      const passCleared = objectiveScore >= 80;
-
-      if (passCleared && progress && (progress.current_assessment_index + 1) >= assessments.length) {
-        // Certificates are issued by an admin (Certificate Generator), never by the
-        // browser. Finishing the last assessment just records completion; the
-        // student then sees "awaiting official certificate" on the Certificates page.
-        const currentId = currentLesson ? String(currentLesson.id) : "final_node";
-        await syncEnrollmentLedger(true, currentId);
-        toast.success("🎓 Module complete! Check your Certificates page for your progress.");
+      if (passed && progress) {
+        if (finishedModule) {
+          // Certificates are issued by an admin, never by the browser; this only records completion.
+          await updateProgress({ current_assessment_index: assessments.length - 1, assessments_completed: true });
+          await syncEnrollmentLedger(true, currentLesson ? String(currentLesson.id) : "final_node");
+        } else {
+          await updateProgress({ current_assessment_index: progress.current_assessment_index + 1 });
+        }
       }
 
-      if (passCleared) {
-        toast.success(`Assessment Passed! Score: ${objectiveScore.toFixed(0)}%`);
-        setQuizActive(false);
-        await handleNextAssessment();
-      } else {
-        toast.error(`Score: ${objectiveScore.toFixed(0)}%. You must score 80% or greater to unlock the next block. Please try again!`);
-        setQuizActive(false);
-      }
+      setQuizActive(false);
+      setQuizResult({
+        score,
+        correct,
+        total: objectives.length,
+        passed,
+        finishedModule,
+        passMark: PASS_MARK,
+        questions: quizQuestions,
+        answers: studentAnswers,
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
     } catch {
-      toast.error("Grade computation transaction fault encountered.");
+      toast.error("We couldn't submit your quiz. Please check your connection and try again.");
     } finally {
       setSubmittingQuiz(false);
     }
@@ -550,36 +570,15 @@ export default function LearningModulePage() {
     }
   };
 
-  const handleNextAssessment = async () => {
-    if (!progress) return;
-    const nextIndex = progress.current_assessment_index + 1;
-    if (nextIndex >= assessments.length) {
-      await updateProgress({ current_assessment_index: assessments.length - 1, assessments_completed: true });
-      router.push(`/dashboard/learning/${courseId}`);
-    } else {
-      await updateProgress({ current_assessment_index: nextIndex });
-    }
-  };
-
   const formatTimerString = (seconds: number) => {
     const mins = Math.floor(seconds / 60);
     const secs = seconds % 60;
     return `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
   };
 
-  const copyToClipboard = (text: string, index: number) => {
-    navigator.clipboard.writeText(text);
-    setCopiedState(prev => ({ ...prev, [index]: true }));
-    toast.success("Blueprint configurations securely copied to dashboard clipboard.");
-    setTimeout(() => {
-      setCopiedState(prev => ({ ...prev, [index]: false }));
-    }, 2000);
-  };
-
   const activeQuestionNode = quizQuestions[activeSlideIndex];
   const activeAnswerIsProvided = activeQuestionNode ? studentAnswers[activeQuestionNode.id] !== undefined && studentAnswers[activeQuestionNode.id] !== "" : false;
   
-  const activeLessonSlideNode = lessonSlides[activeLessonSlideIndex];
 
   return (
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased">
@@ -614,218 +613,38 @@ export default function LearningModulePage() {
               </button>
             </div>
           </div>
-        ) : lessonActive && activeLessonSlideNode ? (
-          /* --- TEXTBOOK SLIDER CONSOLE --- */
-          <div className="w-full max-w-3xl mx-auto bg-white rounded-[1.5rem] sm:rounded-[2rem] border border-slate-200 overflow-hidden shadow-xl text-left transition-all duration-300 animate-fadeIn">
-            <div className="bg-[#512d7c] p-4 sm:p-6 text-white flex items-start justify-between gap-4">
-              <div className="space-y-1 text-left min-w-0 flex-1">
-                <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                  <span className="text-[10px] bg-white/15 px-2.5 py-0.5 rounded font-black tracking-wider uppercase text-purple-100 font-mono flex items-center gap-1">
-                    <Layers size={10} /> Module {derivedModuleNumberString} • Lesson {(progress?.current_lesson_index !== undefined) ? (progress.current_lesson_index + 1) : 1}
-                  </span>
-                  <span className="text-[10px] bg-[#f2b42c] text-[#1b102b] px-2 py-0.5 rounded font-black tracking-wide uppercase font-mono">
-                    Slide {activeLessonSlideIndex + 1} of {lessonSlides.length}
-                  </span>
-                </div>
-                <h2 className="text-xs sm:text-sm font-black text-white truncate mt-1 tracking-tight uppercase flex items-center gap-1">
-                  <GraduationCap size={14} className="text-[#f2b42c] shrink-0" />
-                  {courseInfo?.title || "Basic Computer and Internet Skills for Absolute Beginners"}
-                </h2>
-              </div>
-              
-              <div className="flex items-center gap-3 shrink-0">
-                <div className="text-right">
-                  <p className="text-[9px] font-black tracking-widest text-purple-200 uppercase truncate max-w-[120px]">{moduleInfo?.title || `Module ${derivedModuleNumberString}`}</p>
-                  <p className="text-xs font-black text-[#f2b42c] font-mono">L-{progress ? progress.current_lesson_index + 1 : 1} S-{activeLessonSlideIndex + 1}</p>
-                </div>
-                <button 
-                  type="button"
-                  onClick={() => setLessonActive(false)}
-                  className="p-2 hover:bg-white/10 rounded-xl text-purple-200 hover:text-white transition bg-transparent border-0 cursor-pointer flex-shrink-0"
-                  title="Close Console"
-                >
-                  <X size={18} />
-                </button>
-              </div>
-            </div>
-
-            <div className="w-full bg-slate-100 h-1.5">
-              <div className="bg-[#f2b42c] h-full transition-all duration-300" style={{ width: `${((activeLessonSlideIndex + 1) / lessonSlides.length) * 100}%` }} />
-            </div>
-
-            <div className="p-4 sm:p-8 min-h-[360px] flex flex-col justify-between">
-              <div className="space-y-5">
-                <span className="text-xs font-black text-[#512d7c] uppercase tracking-wider block">§ {activeLessonSlideNode.slide_title}</span>
-                
-                <div className="space-y-4 text-left">
-                  {(() => {
-                    try {
-                      const blocks = typeof activeLessonSlideNode.slide_content === 'string' 
-                        ? JSON.parse(activeLessonSlideNode.slide_content) 
-                        : activeLessonSlideNode.slide_content;
-
-                      if (!Array.isArray(blocks)) throw new Error();
-
-                      return blocks.map((block, bIdx) => {
-                        switch (block.type) {
-                          case 'heading':
-                            return <h3 key={bIdx} className="text-base sm:text-lg font-black text-[#512d7c] mt-6 mb-2 uppercase tracking-wide">{block.text}</h3>;
-                          
-                          case 'paragraph':
-                            return <p key={bIdx} className="text-sm sm:text-base font-medium text-slate-700 leading-relaxed mb-3 text-justify">{block.text}</p>;
-                          
-                          case 'code':
-                            return (
-                              <div key={bIdx} className="relative my-5 rounded-xl overflow-hidden border border-purple-950/40 shadow-md">
-                                <div className="bg-[#1b102b] px-4 py-2 flex items-center justify-between border-b border-purple-950/30">
-                                  <span className="text-[10px] uppercase font-mono font-black tracking-widest text-purple-300/80">Offline Dev Engine Terminal</span>
-                                  <button
-                                    type="button"
-                                    onClick={() => copyToClipboard(block.text, bIdx)}
-                                    className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-purple-200 hover:text-white transition bg-transparent border-0 cursor-pointer"
-                                  >
-                                    {copiedState[bIdx] ? (
-                                      <>
-                                        <Check size={12} className="text-emerald-400" /> Copied
-                                      </>
-                                    ) : (
-                                      <>
-                                        <Copy size={12} /> Copy Workspace
-                                      </>
-                                    )}
-                                  </button>
-                                </div>
-                                <pre className="bg-[#2E1A47] p-4 overflow-x-auto text-purple-50 text-xs font-mono leading-relaxed whitespace-pre font-semibold selection:bg-purple-800">
-                                  {block.text}
-                                </pre>
-                              </div>
-                            );
-
-                          case 'bullet-list':
-                            return (
-                              <ul key={bIdx} className="list-disc pl-5 space-y-2 my-3">
-                                {block.items.map((item: string, iIdx: number) => (
-                                  <li key={iIdx} className="text-sm font-semibold text-slate-600 line-height-relaxed">{item}</li>
-                                ))}
-                              </ul>
-                            );
-
-                          case 'numbered-list':
-                            return (
-                              <ol key={bIdx} className="list-decimal pl-5 space-y-3 my-3">
-                                {block.items.map((item: string, iIdx: number) => (
-                                  <li key={iIdx} className="text-sm font-semibold text-slate-600 leading-relaxed">{item}</li>
-                                ))}
-                              </ol>
-                            );
-
-                          case 'callout':
-                            return (
-                              <div key={bIdx} className="border-l-4 border-amber-500 bg-amber-50/60 p-4 rounded-r-xl my-4">
-                                <h5 className="text-xs font-black text-amber-800 uppercase tracking-wider mb-1">{block.title}</h5>
-                                <p className="text-xs font-bold text-amber-950 leading-relaxed">{block.text}</p>
-                              </div>
-                            );
-
-                          case 'table':
-                            return (
-                              <div key={bIdx} className="space-y-2 my-6">
-                                <div className="flex md:hidden items-center gap-1.5 text-[10px] font-black text-[#512d7c] bg-purple-50/70 border border-purple-200/50 w-fit px-2.5 py-1 rounded-md tracking-wider uppercase animate-pulse">
-                                  <MoveHorizontal size={12} /> Swipe left / right to view table edges
-                                </div>
-                                
-                                <div className="overflow-x-auto rounded-xl border border-slate-200 shadow-3xs bg-white">
-                                  <table className="w-full text-left border-collapse text-xs">
-                                    <thead>
-                                      <tr className="bg-slate-50 border-b border-slate-200">
-                                        {block.headers.map((h: string, hIdx: number) => (
-                                          <th key={hIdx} className="p-3 font-black text-slate-500 uppercase tracking-wider whitespace-nowrap">{h}</th>
-                                        ))}
-                                      </tr>
-                                    </thead>
-                                    <tbody className="divide-y divide-slate-100">
-                                      {block.rows.map((row: string[], rIdx: number) => (
-                                        <tr key={rIdx} className="hover:bg-slate-50/80 transition-colors">
-                                          {row.map((cell: string, cIdx: number) => (
-                                            <td key={cIdx} className="p-3 font-semibold text-slate-700">{cell}</td>
-                                          ))}
-                                        </tr>
-                                      ))}
-                                    </tbody>
-                                  </table>
-                                </div>
-                              </div>
-                            );
-
-                          default:
-                            return null;
-                        }
-                      });
-                    } catch {
-                      return <p className="text-sm sm:text-base font-medium text-slate-700 leading-relaxed whitespace-pre-wrap">{String(activeLessonSlideNode.slide_content)}</p>;
-                    }
-                  })()}
-                </div>
-
-                {activeLessonSlideNode.is_video_slide && (
-                  <div className="mt-4 relative w-full aspect-video rounded-2xl overflow-hidden border border-slate-200 bg-slate-900 shadow-md animate-fadeIn">
-                    <iframe
-                      className="absolute top-0 left-0 w-full h-full border-0"
-                      src={`https://www.youtube.com/embed/${activeLessonSlideNode.youtube_video_code || "q5O_stfJsBU"}?autoplay=0&rel=0&modestbranding=1`}
-                      title="DGG Academy Masterclass Visual Workshop"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowFullScreen
-                    />
-                  </div>
-                )}
-
-                {activeLessonSlideNode.practical_exercise && (
-                  <div className={`border rounded-xl p-4 mt-4 transition-all ${activeLessonSlideNode.is_video_slide ? 'bg-purple-50/40 border-purple-200' : 'bg-amber-50 border-amber-200/70'}`}>
-                    <h4 className={`text-xs font-black uppercase tracking-wider flex items-center gap-1.5 ${activeLessonSlideNode.is_video_slide ? 'text-[#512d7c]' : 'text-amber-800'}`}>
-                      {activeLessonSlideNode.is_video_slide ? "🎬 CORE WORKSHOP TASK" : "🛠️ Practical Field Activity Work"}
-                    </h4>
-                    <p className={`text-xs font-bold mt-1.5 leading-relaxed ${activeLessonSlideNode.is_video_slide ? 'text-purple-950' : 'text-amber-900'}`}>
-                      {activeLessonSlideNode.practical_exercise}
-                    </p>
-                  </div>
-                )}
-              </div>
-
-              <div className="flex items-center justify-between pt-4 sm:pt-6 border-t border-slate-100 mt-8">
-                <button
-                  type="button"
-                  disabled={activeLessonSlideIndex === 0}
-                  onClick={() => setActiveLessonSlideIndex(prev => prev - 1)}
-                  className="px-4 py-2.5 border border-slate-200 rounded-xl text-xs font-black uppercase text-slate-500 hover:bg-slate-50 disabled:opacity-40 cursor-pointer transition-all"
-                >
-                  Previous
-                </button>
-
-                {activeLessonSlideIndex + 1 < lessonSlides.length ? (
-                  <button
-                    type="button"
-                    onClick={() => setActiveLessonSlideIndex(prev => prev + 1)}
-                    className="px-4 py-2.5 bg-[#512d7c] hover:bg-[#3d215d] text-white text-xs font-black uppercase tracking-wider rounded-xl cursor-pointer border-0 shadow-xs flex items-center gap-1.5"
-                  >
-                    Next Slide <ArrowRight size={12} />
-                  </button>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={async () => {
-                      setLessonActive(false);
-                      await handleNextLesson();
-                      setActiveTab("assessment");
-                      toast.success("Lesson Complete! Verification checkpoint unlocked.");
-                    }}
-                    className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black uppercase tracking-wider rounded-xl cursor-pointer border-0 shadow-sm flex items-center gap-1"
-                  >
-                    Proceed to Assessment <Award size={14} />
-                  </button>
-                )}
-              </div>
-            </div>
-          </div>
+        ) : lessonActive && lessonSlides.length > 0 ? (
+          <LessonBook
+            key={`${derivedModuleNumberString}-${(progress?.current_lesson_index ?? 0) + 1}`}
+            slides={lessonSlides}
+            courseTitle={courseInfo?.title || "D-Global Growthfield Academy"}
+            moduleTitle={moduleInfo?.title || `Module ${derivedModuleNumberString}`}
+            moduleNumber={derivedModuleNumberString}
+            lessonNumber={(progress?.current_lesson_index ?? 0) + 1}
+            trackLabel={trackLabel(courseInfo)}
+            onClose={() => setLessonActive(false)}
+            onFinish={async () => {
+              setLessonActive(false);
+              await handleNextLesson();
+              setActiveTab("assessment");
+              toast.success("Lesson complete! Your quiz is unlocked.");
+            }}
+          />
+        ) : quizResult ? (
+          <QuizResults
+            result={quizResult}
+            title={`Module ${derivedModuleNumberString} · Quiz ${(progress?.current_assessment_index ?? 0) + (quizResult.passed && !quizResult.finishedModule ? 0 : 1)}`}
+            onRetry={() => {
+              setQuizResult(null);
+              void launchInteractiveSliderQuiz();
+            }}
+            onContinue={() => {
+              const done = quizResult.finishedModule;
+              setQuizResult(null);
+              if (done) router.push(`/dashboard/learning/${courseId}`);
+              else setActiveTab(quizResult.passed ? "lesson" : "assessment");
+            }}
+          />
         ) : quizActive && activeQuestionNode ? (
           /* --- ASSESSMENT MATRIX SLIDER --- */
           <div className="w-full max-w-3xl mx-auto bg-white rounded-[1.5rem] sm:rounded-[2rem] border border-slate-200 overflow-hidden shadow-xl text-left animate-fadeIn">
@@ -932,7 +751,7 @@ export default function LearningModulePage() {
                     onClick={processQuizCalculations}
                     className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black uppercase tracking-wider rounded-xl disabled:opacity-50 cursor-pointer border-0 shadow-xs"
                   >
-                    {submittingQuiz ? "Submitting..." : "Finalize Assessment"}
+                    {submittingQuiz ? "Submitting…" : "Submit quiz"}
                   </button>
                 )}
               </div>
@@ -1001,7 +820,7 @@ export default function LearningModulePage() {
                         onClick={launchInteractiveLessonSlides}
                         className="shrink-0 px-5 py-3 text-xs font-black uppercase tracking-widest rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] w-full sm:w-auto text-center border-0 cursor-pointer shadow-3xs transition-all"
                       >
-                        Launch Slides
+                        Open the book
                       </button>
                     </div>
                   ) : (
@@ -1029,7 +848,7 @@ export default function LearningModulePage() {
                     <div className="bg-white border border-slate-200/60 p-4 rounded-xl">
                       <h4 className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5"><BookOpen size={13} /> Evaluation Parameters</h4>
                       <p className="text-xs font-medium text-slate-500 mt-1 leading-relaxed">
-                        This unit sequence builds **8 Objective Multiple Choice Cards** linked natively inside your validation tables. You must achieve an accuracy rate of **80% or greater** to push your tracking metrics forward.
+                        Answer the multiple-choice questions for this lesson. Score <strong>80% or more</strong> to pass and unlock the next lesson. You can retry as many times as you need.
                       </p>
                     </div>
                   </div>
@@ -1049,16 +868,6 @@ export default function LearningModulePage() {
                     </button>
                   )}
 
-                  {activeTab === "assessment" && assessments.length > 0 && (
-                    <button
-                      type="button"
-                      onClick={handleNextAssessment}
-                      disabled={saving}
-                      className="inline-flex items-center px-4 py-2.5 text-xs font-black uppercase rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] disabled:opacity-60 border-0 cursor-pointer transition shadow-3xs"
-                    >
-                      {progress && progress.current_assessment_index + 1 >= assessments.length ? "Finish module" : "Next assessment"}
-                    </button>
-                  )}
                 </div>
               </div>
 
@@ -1099,7 +908,7 @@ export default function LearningModulePage() {
                           type="button"
                           onClick={() => {
                             setActiveTab("assessment");
-                            if (progress && progress.current_assessment_index !== index) updateProgress({ current_assessment_index: index });
+                            if (progress && index < progress.current_assessment_index) updateProgress({ current_assessment_index: index });
                           }}
                           className={`w-full text-left px-3 py-2.5 rounded-xl border text-xs font-bold transition cursor-pointer ${
                             isCurrent ? "border-[#512d7c] bg-purple-50 text-[#512d7c] font-black" : "border-slate-100 bg-slate-50 text-slate-600 hover:border-slate-200"
