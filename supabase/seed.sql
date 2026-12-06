@@ -61,6 +61,26 @@ values (1001, 1, 'Module 1: Foundations', 'Intro'),
        (1001, 2, 'Module 2: Practice',    'Hands-on'),
        (1002, 1, 'Free Module 1',         'Free intro');
 
+-- One test course per track, so every tab on the admin courses page has data.
+insert into public.courses (id, title, short_description, course_type, category, level, status, price, basic_price, standard_price, advance_price, is_free, is_prep, duration_weeks, slug)
+overriding system value
+values
+  (1003, 'Test Prep Course',     'Prep track course for local testing',     'prep',     'PreCourse',             'beginner', 'published', 0, 0, 0, 0, false, true,  4, 'test-prep'),
+  (1004, 'Test Business Course', 'Business track course for local testing', 'business', 'Business & Operations', 'beginner', 'draft',     0, 0, 0, 0, false, false, 4, 'test-business');
+
+insert into public.course_modules (course_id, sort_order, title, summary)
+values (1003, 1, 'Prep Module 1',     'Getting ready'),
+       (1004, 1, 'Business Module 1', 'Business basics');
+
+-- Sample content: 1002 is fully "content ready", 1003 is partial.
+insert into public.lesson_slides (course_id, module_id, lesson_number, slide_index, slide_title, slide_content)
+values ('1002', '1', 1, 1, 'Welcome',    '{"text":"Welcome to the free course"}'),
+       ('1002', '1', 1, 2, 'Key ideas',  '{"text":"Three key ideas"}'),
+       ('1003', '1', 1, 1, 'Prep intro', '{"text":"Getting ready to learn"}');
+
+insert into public.assessment_banks (course_id, module_id, lesson_number, question_index, question_text, question_type, options_array, correct_option_index)
+values ('1002', '1', 1, 1, 'What is the first step?', 'mcq', '["Plan","Skip","Guess","Wait"]', 0);
+
 -- ---------------------------------------------------------------- learning
 insert into public.enrollments (id, student_id, course_id, payment_status, access_tier, unlocked_modules, payment_reference)
 overriding system value
