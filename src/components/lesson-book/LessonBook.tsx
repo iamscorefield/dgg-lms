@@ -283,8 +283,17 @@ function Leather({ children }: { children: React.ReactNode }) {
 
 function Crest() {
   return (
-    <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#ffd36b] to-[#d9981a] text-[#2a1545] shadow-lg ring-4 ring-[#f2b42c]/25">
-      <GraduationCap className="h-8 w-8" />
+    <div className="relative mx-auto h-20 w-20">
+      <div className="flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-[#ffd36b] to-[#d9981a] p-1 shadow-lg ring-4 ring-[#f2b42c]/25">
+        <div className="flex h-full w-full items-center justify-center rounded-full bg-white">
+          {/* eslint-disable-next-line @next/next/no-img-element -- small static brand logo */}
+          <img src="/images/logo.png" alt="DGG Academy" className="h-12 w-12 object-contain" />
+        </div>
+      </div>
+      {/* graduation cap resting on the crest */}
+      <span className="absolute -right-2 -top-3 flex h-9 w-9 rotate-12 items-center justify-center rounded-full bg-[#512d7c] text-[#f2b42c] shadow-md ring-2 ring-[#f2b42c]">
+        <GraduationCap className="h-5 w-5" />
+      </span>
     </div>
   );
 }
