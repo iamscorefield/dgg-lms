@@ -7,8 +7,9 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import {
   Document, Packer, Paragraph, TextRun, HeadingLevel, Table, TableRow, TableCell,
-  WidthType, ShadingType, AlignmentType, PageBreak, Footer, PageNumber, BorderStyle, HeightRule, VerticalAlign,
+  WidthType, ShadingType, AlignmentType, PageBreak, Footer, PageNumber, BorderStyle, HeightRule, VerticalAlign, ImageRun,
 } from 'docx';
+import { fileURLToPath } from 'node:url';
 
 const args = process.argv.slice(2);
 const outIdx = args.indexOf('--out');
@@ -18,6 +19,9 @@ if (!files.length) { console.error('usage: build-video-guide.mjs <course.json>..
 fs.mkdirSync(outDir, { recursive: true });
 
 const ACADEMY = 'DGG Academy';
+// Brand crest (real logo in the gold ring, as on the lesson book cover). Rebuild from public/images/logo.png if the logo changes.
+const CREST = fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'assets', 'guide-crest.png'));
+const CREST_URI = `data:image/png;base64,${CREST.toString('base64')}`;
 // DGG brand palette (matches globals.css and the lesson book)
 const PURPLE = '512D7C', DEEP = '2A1545', GOLD = 'F2B42C', GOLD_TXT = 'B7820F', TINT = 'F4EFFA', LIGHT = 'FAF9FC';
 const clean = (s) => String(s ?? '').replace(/\*\*(.+?)\*\*/g, '$1').trim();
@@ -160,7 +164,7 @@ body{font-family:'Segoe UI',Arial,sans-serif;color:#1f2937;font-size:10.5pt;line
 h1,h2,h3{color:#${PURPLE};margin:0 0 6px}h3{border-bottom:2px solid #${GOLD};padding-bottom:3px;margin-top:14px}
 .cover{height:255mm;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(160deg,#${PURPLE} 0%,#${DEEP} 100%);color:#fff;border-radius:14px;page-break-after:always;position:relative;overflow:hidden}
 .cover:before{content:'';position:absolute;inset:14px;border:2px solid #${GOLD};border-radius:10px;opacity:.85}
-.cover .badge{width:64px;height:64px;border-radius:50%;background:#${GOLD};color:#${DEEP};font-weight:900;font-size:18pt;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.cover .crest{width:120px;height:120px;margin-bottom:14px}
 .cover h1{color:#fff;font-size:28pt;margin:12px 30px}.cover .eyebrow{color:#${GOLD};letter-spacing:4px;text-transform:uppercase;font-size:10pt;font-weight:700}
 .cover .bar{width:80px;height:4px;background:#${GOLD};border-radius:2px;margin:6px auto 10px}
 .cover .sub{color:#e9e1f3;font-size:13pt;margin:8px 40px}.cover .foot{margin-top:40px;color:#${GOLD};font-size:10pt;letter-spacing:3px;text-transform:uppercase;font-weight:700}
@@ -177,7 +181,7 @@ td ul{margin:0;padding-left:16px}
 .toc td{border:none;border-bottom:1px dotted #ccc}
 ul.chk{list-style:none;padding-left:0}ul.chk li:before{content:'☐  '}
 </style></head><body>
-<div class="cover"><div class="badge">DGG</div><div class="eyebrow">Tutor &amp; Rep Video Recording Guide</div>
+<div class="cover"><img class="crest" src="${CREST_URI}" alt="DGG Academy"><div class="eyebrow">Tutor &amp; Rep Video Recording Guide</div>
 <div class="bar"></div><h1>${esc(clean(course.course_title))}</h1>
 <div class="sub">${lessons.length} lessons · about ${totalMin} minutes of video in total</div>
 <div class="foot">Published by ${ACADEMY}</div></div>
@@ -220,7 +224,7 @@ function toDocx(course) {
         verticalAlign: VerticalAlign.CENTER,
         margins: { left: 600, right: 600 },
         children: [
-          new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 0, after: 0 }, children: [new TextRun({ text: 'DGG', bold: true, size: 44, color: GOLD })] }),
+          new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 0, after: 0 }, children: [new ImageRun({ type: 'png', data: CREST, transformation: { width: 120, height: 120 }, altText: { name: 'DGG Academy', description: 'DGG Academy logo', title: 'DGG Academy' } })] }),
           new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 300, after: 0 }, children: [new TextRun({ text: 'TUTOR & REP VIDEO RECORDING GUIDE', color: GOLD, bold: true, size: 22 })] }),
           new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 60, after: 200 }, children: [new TextRun({ text: '━━━━━━', color: GOLD, size: 22 })] }),
           new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 0, after: 300 }, children: [new TextRun({ text: clean(course.course_title), bold: true, size: 56, color: 'FFFFFF' })] }),
