@@ -1,0 +1,20 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M1-L4 — Modern JavaScript: Core Language, DOM & Async
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 1, Lesson 4: Modern JavaScript: Core Language, DOM and Async — make pages interactive and talk to APIs. By the end of this lesson, you'll be able to use variables, functions, arrays and objects in modern JavaScript, use array methods, destructuring and modules, manipulate the DOM and handle events and fetch data asynchronously with promises and async or await. Let's get started.
+
+Next: Core Language Essentials. js, on servers too. It's the engine of the full stack. The table on screen covers string, number, boolean and null or undefined.
+
+Now let's talk about Arrays, Objects and Modern Syntax. Follow along with the example on screen. Pro tip: map, filter, reduce and find are used constantly in React. Practise them until they're automatic.
+
+Moving on to The DOM and Events. The DOM (Document Object Model) is the browser's live tree of your HTML. JavaScript can read and change it in response to events like clicks and typing. Be careful: Use textContent, not innerHTML, for user-provided text. innerHTML with untrusted data opens your site to XSS (cross-site scripting) attacks.
+
+Let's look at Asynchronous JavaScript. Network requests take time. JavaScript doesn't stop and wait — it uses promises and async or await so the page stays responsive. Key points to remember. One: Always check res.ok. Two: Wrap awaits in try or catch and show users a friendly error. Three: Show a loading state while waiting. Four: Use Promise.all for independent requests to save time.
+
+Next: Modules and npm Packages. Follow along with the example on screen. Pro tip: Check a package's weekly downloads, last update date and GitHub issues before installing it. Fewer, well-maintained dependencies mean fewer security problems.
+
+Now let's talk about Debugging Like a Developer. Here are the key steps. One: Read the full error message and line number in the Console. Two: Reproduce the bug consistently. Three: Use console.log or, better, breakpoints in DevTools Sources tab. Four: Check the Network tab for failed requests. Did you know: The 'rubber duck' technique — explaining your code line by line to an object (or a friend) — solves a surprising number of bugs because you notice your own wrong assumptions.
+
+In class, you'll do a quick activity: Array method drills. Then it's your turn with the practical: Interactive menu and cart. You'll add JavaScript to your restaurant page, render the menu from a JavaScript array of dishes and add to cart, remove from cart and show the total in naira. What you'll submit: live URL and GitHub repo of the interactive menu and cart with search, fetch and localStorage.
+
+Let's recap. Today we covered core types, variables and functions, array methods and modern syntax, DOM and events, async, fetch and error handling, modules and npm and debugging. Remember: const by default, triple equals always, check res.ok and textContent for user text. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: TypeScript Essentials for Reliable Code. See you there!

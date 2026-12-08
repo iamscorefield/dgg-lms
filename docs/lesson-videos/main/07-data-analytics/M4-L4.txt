@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M4-L4 — Transforming, Combining & Automating Reports
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 4, Lesson 4: Transforming, Combining and Automating Reports — merge, reshape and summarise data — then make the report build itself. By the end of this lesson, you'll be able to combine DataFrames with merge and concat, summarise with groupby or agg and pivot_table; reshape with melt, automate a recurring Excel report with charts and use AI assistants safely to speed up scripting. Let's get started.
+
+Let's look at Merging and Concatenating. merge is pandas' JOIN. concat stacks tables. Together they combine data from many sources — like SQL, but in Python.
+
+Next: groupby, agg and pivot_table. Follow along with the example on screen.
+
+Now let's talk about Reshaping: Wide versus Long. Many government and NGO datasets (for example NBS tables) come in wide format with one column per year or month. Melting to long format makes them easy to chart, filter and analyse.
+
+Moving on to Automating an Excel Report. Follow along with the example on screen. Key points to remember. One: Schedule it with Windows Task Scheduler, cron, or GitHub Actions. Two: Send results by email or to Teams or Slack via an API. Three: Log each run and alert on validation failures. Four: Keep the script in GitHub so changes are tracked.
+
+Let's look at Working with AI Assistants Safely. The table on screen covers Describe columns and goal clearly, Ask it to explain code line by line, Check results against a manual calculation and Use approved tools. For example: 'I have a pandas DataFrame orders with columns order_id (str), order_date (datetime), state (str), amount_ngn (float). Write code to compute monthly revenue per state and month-on-month growth %, handling months with zero revenue. ' Did you know: Analysts who combine solid pandas knowledge with AI assistance can build in an hour what used to take a day — but only if they can spot when the AI is wrong.
+
+In class, you'll do a quick activity: Reshape relay. Then it's your turn with the practical: Automated weekly report. You'll combine at least 3 monthly files with concat and merge customer, build KPI tables with groupby or agg and a pivot_table and create 2 charts saved as images. What you'll submit: gitHub repo with report.py, cleaning functions, sample inputs, generated Excel report and README.
+
+Let's recap. Today we covered merge and concat, groupby, agg and pivot_table, melt and reshaping, automated Excel reports and safe AI-assisted scripting. Remember: use merge validate equals to catch fan-out, melt wide government tables and never paste customer data into public AI tools. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Standard Tier Mini-Project: SQL plus Python Analysis Pipeline. See you there!

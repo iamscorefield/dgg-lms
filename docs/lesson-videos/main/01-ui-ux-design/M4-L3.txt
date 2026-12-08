@@ -1,0 +1,20 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M4-L3 — UX Writing & Microcopy: Words That Make Interfaces Work
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 4, Lesson 3: UX Writing and Microcopy: Words That Make Interfaces Work — write clear buttons, errors, empty states and onboarding that users understand. By the end of this lesson, you'll be able to explain the role of UX writing in product design, write clear, concise, useful microcopy, craft error messages, empty states and confirmations and define a voice and tone suited to Nigerian users. Let's get started.
+
+Let's look at Words Are Interface. Remove all the words from an app and it becomes useless. Remove all the colours and it still works. Words are the most important part of most interfaces. The table on screen covers Buttons, Labels and hints, Errors and Empty states.
+
+Next: Principles: Clear, Concise, Useful. Key points to remember. One: Clear. Two: Concise. Three: Useful. Four: Consistent.
+
+Now let's talk about Buttons and Calls to Action. Key points to remember. One: Start with a verb. Two: Say exactly what will happen. Three: Keep it short. Four: Match the heading. For example: ' Buttons: 'Keep subscription' (secondary) and 'Cancel subscription' (destructive). Users never have to guess what 'Yes' means.
+
+Moving on to Error Messages That Help. A good error message answers three questions: What happened? Why? What can I do? — without blaming the user. The table on screen covers Invalid input, Error 500, Wrong password!!! and Network error. Be careful: ' Nigerian users worry most about failed transfers that still debit their account.
+
+Let's look at Empty States, Onboarding and Notifications. Key points to remember. One: Empty states. Two: Onboarding. Three: Permissions. Four: Notifications. Pro tip: Read every screen out loud. If it sounds awkward spoken, it reads awkwardly too.
+
+Next: Voice, Tone and Local Context. Voice is your product's consistent personality (for example friendly, trustworthy, simple). Tone adapts to the moment — celebratory on success, calm and serious on errors or security. Key points to remember. One: Use Nigerian formats. Two: Avoid idioms that don't translate; keep language simple for second-language English speakers. Three: Consider Pidgin or local languages for mass-market products. Four: Keep legal text readable; summarise key points in plain English.
+
+In class, you'll do a quick activity: Rewrite challenge. Then it's your turn with the practical: Microcopy pass. You'll create a short voice and tone guide, audit all text in your MarketMate and rewrite buttons, labels, errors, empty states and confirmations. What you'll submit: one-page voice and tone guide plus before or after microcopy for 8 elements and 3 notifications in your Figma file.
+
+Let's recap. Today we covered what UX writing is, clear, concise, useful principles, buttons and CTAs, error messages, empty states, onboarding, notifications and voice, tone and local context. Remember: start buttons with a verb, what happened, why, what to do and reassure about money. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Web Dashboards and Standard Tier Mini-Project. See you there!

@@ -1,0 +1,20 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M3-L4 — Ideation & Prioritisation: From Ideas to MVP Scope
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 3, Lesson 4: Ideation and Prioritisation: From Ideas to MVP Scope — generate strong ideas and decide what to build first. By the end of this lesson, you'll be able to run ideation sessions that produce many quality ideas, evaluate ideas with impact or effort and assumptions, prioritise features with MoSCoW and RICE and define an MVP scope with user story mapping. Let's get started.
+
+Let's look at From Problems to Ideas. Research tells you the problem. Ideation finds solutions. Prioritisation decides which solution you can actually ship with the time and money you have. The table on screen covers Brainstorming, Brainwriting, Crazy 8s and SCAMPER.
+
+Next: Running a Good Ideation Session. Here are the key steps. One: Share the persona, key insight and one HMW question. Two: Silent ideation for 5 to 10 minutes. Three: Share and cluster similar ideas. Four: Build on others' ideas. Pro tip: Invite developers and customer support staff. Developers know what's technically easy; support staff know what users complain about every day.
+
+Now let's talk about Evaluating Ideas: Impact versus Effort. Plot ideas on a 2×2 matrix: The table on screen covers High impact and Low impact. For example: Quick win: show daily interest earned on the home screen. Big bet: automatic savings from every bank transfer. Fill-in: custom goal emojis. Money pit: building a full stock-trading feature for a savings MVP. Pro tip: Also list your riskiest assumptions (for example 'users will link their bank cards'). Test risky assumptions early with prototypes or quick surveys.
+
+Moving on to Prioritisation Frameworks: MoSCoW and RICE. RICE scores ideas numerically: Reach × Impact × Confidence ÷ Effort. The table on screen covers Must have, Should have, Could have and Won't have.
+
+Let's look at MVP and User Story Mapping. An MVP (Minimum Viable Product) is the smallest version that delivers real value and lets you learn from users. User stories describe features from the user's view: Be careful: An MVP is not a broken product. It should be small but polished in what it does — users judge quality on the first try.
+
+Next: Communicating Scope to the Team. Key points to remember. One: One-page summary. Two: Must-have features listed with user stories. Three: Won't-have list. Four: Key success metrics. Pro tip: Product managers usually own prioritisation, but designers who understand MoSCoW, RICE and MVP thinking become trusted partners in roadmap decisions.
+
+In class, you'll do a quick activity: Impact or effort sort. Then it's your turn with the practical: Define your MVP. You'll using your Module 3 problem and HMW questions, run a 20-minute ideation, plot the best 10 ideas on an impact or effort matrix and apply MoSCoW to the top features. What you'll submit: figJam board with ideas, impact or effort matrix, MoSCoW list, story map and a one-page MVP summary.
+
+Let's recap. Today we covered ideation techniques, running ideation sessions, impact or effort evaluation, moSCoW and RICE and MVP and story mapping. Remember: quantity first, judge later, test risky assumptions early and keep a Won't-have list. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Wireframing and High-Fidelity Interface Design. See you there!

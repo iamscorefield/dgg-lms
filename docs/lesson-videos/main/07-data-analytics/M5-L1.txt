@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M5-L1 — Exploratory Data Analysis & Descriptive Statistics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 5, Lesson 1: Exploratory Data Analysis and Descriptive Statistics — understand your data's shape, centre and spread before drawing conclusions. By the end of this lesson, you'll be able to follow a structured EDA process, calculate and interpret mean, median, mode, range, variance and standard deviation, read distributions with histograms and box plots and explore relationships between variables and segments. Let's get started.
+
+Now let's talk about What EDA Is. Exploratory Data Analysis (EDA) is getting to know your data before you report on it: its size, quality, typical values, unusual values and relationships. Skipping EDA is how analysts end up presenting averages distorted by one 50 million naira outlier. Here are the key steps. One: Understand structure. Two: Check quality. Three: Univariate analysis. Four: Bivariate or multivariate.
+
+Moving on to Measures of Centre. The table on screen covers Mean, Median and Mode. For example: Ten customers spent: 5 thousand naira, 6 thousand naira, 6 thousand naira, 7 thousand naira, 8 thousand naira, 8 thousand naira, 9 thousand naira, 10 thousand naira, 12 thousand naira and 900 thousand naira (a corporate order). Pro tip: When mean and median are very different, your data is skewed. Report the median (and maybe the mean too, with an explanation).
+
+Let's look at Measures of Spread. The table on screen covers Range, Variance, Standard deviation and Interquartile range. For example: Two branches both average 2 days delivery. 8 days (sometimes same day, sometimes 6 days). Customers experience Branch B as unreliable — the average hides it.
+
+Next: Distributions. Follow along with the example on screen. The table on screen covers Symmetric or normal, Right-skewed, Left-skewed and Bimodal.
+
+Now let's talk about Relationships and Segments. Follow along with the example on screen. Key points to remember. One: Scatter plots. Two: Correlation matrix or heatmap. Three: Grouped summaries. Four: Cross-tabs. Did you know: Tools like ydata-profiling generate a full EDA report from a DataFrame in one line. They're great starting points — but your judgement decides which patterns matter.
+
+In class, you'll do a quick activity: Mean versus median debate. Then it's your turn with the practical: Full EDA report. You'll choose a dataset, profile structure and quality and calculate centre and spread for key numeric variables; compare mean versus median. What you'll submit: an EDA notebook (or Excel workbook) with statistics, charts, insights and follow-up questions.
+
+Let's recap. Today we covered the EDA process, mean, median and mode, variance, SD and IQR, distribution shapes and relationships and segments. Remember: use the median for skewed money data, averages hide spread and EDA before reporting. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: KPIs and Business Metrics That Matter. See you there!

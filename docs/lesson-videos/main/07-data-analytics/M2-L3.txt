@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M2-L3 — Spreadsheet Fundamentals & Data Cleaning
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 2, Lesson 3: Spreadsheet Fundamentals and Data Cleaning — excel and Google Sheets skills every analyst uses daily. By the end of this lesson, you'll be able to organise data as clean tables and use essential formulas, use text, date and logical functions to fix messy data, clean data with Remove Duplicates, Text to Columns, Flash Fill and Power Query and prevent errors with data validation and conditional formatting. Let's get started.
+
+Next: Spreadsheet Foundations. Excel and Google Sheets are still the most used analytics tools in the world. Mastering them makes you useful in any office from day one. Key points to remember. One: One header row; one row per record; one value per cell. Two: No merged cells or blank rows inside data. Three: Convert ranges to Tables. Four: Freeze the header row; use filters.
+
+Now let's talk about Essential Formulas. The table on screen covers SUM or AVERAGE or MIN or MAX or COUNT, COUNTIFS or SUMIFS or AVERAGEIFS, IF or IFS and IFERROR. Pro tip: ' If you can't say it, you can't debug it.
+
+Moving on to Cleaning Text and Dates. The table on screen covers Extra spaces, Inconsistent case, Split 'Ada Obi' into first or last and Combine fields. Be careful: Nigerian data usually uses day or month or year, while some software defaults to month or day or year. Always check: is 05 or 03 or 2026 the 5th of March or May 3rd?
+
+Let's look at Duplicates, Blanks and Power Query. Power Query (Excel: Data to Get and Transform; also in Power BI) records every cleaning step so you can refresh next month's file with one click: remove columns, change types, trim, replace values, split columns, remove duplicates, merge tables. Key points to remember. One: Find duplicates. Two: Remove duplicates. Three: Blanks. Four: Outliers. Did you know: Excel now includes Copilot and Python in Excel in many Microsoft 365 plans. They can suggest formulas and cleaning steps — but you must still check the results, row by row on a sample.
+
+Next: Preventing Errors. The table on screen covers Data Validation, Conditional formatting, Named ranges and Protect sheets. For example: '14 Mar 2026 — Standardised state names: 47 variants to 37 official names (36 states plus FCT). Removed 312 exact duplicate orders by order_id. '
+
+In class, you'll do a quick activity: Speed clean. Then it's your turn with the practical: Clean a real dataset. You'll download a messy public dataset, keep a raw copy; clean on a separate sheet or with Power and apply TRIM, PROPER, date fixes, type fixes, standardisation and duplicate removal. What you'll submit: workbook with raw, clean and log sheets, plus a data dictionary.
+
+Let's recap. Today we covered tidy spreadsheet structure, essential formulas, cleaning text and dates, duplicates, blanks and Power Query and validation and cleaning logs. Remember: one value per cell, check DMY versus MDY dates and log every change. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Spreadsheet Analysis: Lookups, PivotTables and Charts. See you there!

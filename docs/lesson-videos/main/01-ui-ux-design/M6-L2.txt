@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M6-L2 — Component Variants & Properties
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 6, Lesson 2: Component Variants and Properties — build flexible, professional components that cover every case. By the end of this lesson, you'll be able to create component sets with variants for type, size and state, use boolean, text and instance-swap properties, build nested components and slots and name and organise a component library professionally. Let's get started.
+
+Let's look at Variants: One Component, Many Versions. A real button isn't one thing. It's primary, secondary and ghost; small, medium and large; default, hover, pressed, disabled and loading. Variants organise all of that.
+
+Next: Component Properties. Not everything should be a variant. Component properties handle many options without multiplying variants. The table on screen covers Variant, Boolean, Text and Instance swap. For example: Instead of 'Button with icon' and 'Button without icon' variants (doubling to 120), add a boolean property 'Icon left' and an instance-swap property 'Icon'. Still 60 variants, far more flexibility.
+
+Now let's talk about Nested Components and Slots. Complex components are built from smaller ones. An Input field might contain a Label, the Input box, an optional Icon and a Helper or Error message — each its own component. Key points to remember. One: Expose nested properties so users can change the inner icon or label. Two: Use a slot pattern. Three: Build list items with left slot.
+
+Moving on to Building an Input Component Set. Here are the key steps. One: Build the base with auto layout. Two: Bind colours, radius and spacing to variables. Three: Create State variants. Four: Add properties. Be careful: Avoid 'variant explosion' — hundreds of variants nobody can navigate. If a property only shows or hides something, use a boolean, not a variant.
+
+Let's look at Library Organisation and Naming. Key points to remember. One: One page per component family. Two: Component sets named simply. Three: Properties named consistently across components. Four: Private helper components start with '.' or '_' so they're hidden.
+
+In class, you'll do a quick activity: Variant matrix. Then it's your turn with the practical: Core component library. You'll build these component sets with variants and properties, bind all values to variables and add descriptions to each component. What you'll submit: A Figma Components page with 6 component sets using variants, booleans, text and instance-swap properties, and updated project screens.
+
+Let's recap. Today we covered component sets and variants, boolean, text and instance-swap properties, nested components and slots, building an input component set and library organisation. Remember: avoid variant explosion, consistent property names and add descriptions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Variables, Modes and Multi-Theme Libraries. See you there!

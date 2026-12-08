@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M3-L1 — SEO-Friendly Site Architecture
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 3, Lesson 1: SEO-Friendly Site Architecture — structuring websites so users and Google find everything easily. By the end of this lesson, you'll be able to explain flat versus deep site architecture, design logical navigation, categories and URL hierarchies, use breadcrumbs and hub pages and plan architecture for e-commerce and service sites. Let's get started.
+
+Moving on to Why Architecture Matters. Site architecture is how your pages are organised and linked together. Good architecture helps users find what they need in a few clicks, helps Google crawl efficiently and spreads authority to important pages. The table on screen covers Important pages 6+ clicks deep, Random menus and categories, Orphan pages and Duplicate categories.
+
+Let's look at Flat versus Deep Structures. Follow along with the example on screen. Pro tip: Organise around how customers search and shop, such as by product type, brand, use or location, rather than internal company structure.
+
+Next: Navigation, URLs and Breadcrumbs. The table on screen covers Main menu, Footer links, URL hierarchy and Breadcrumbs. Did you know: Breadcrumbs help users navigate back up, and Google often shows them in search results instead of the full URL, which makes listings cleaner.
+
+Now let's talk about Architecture by Site Type. The table on screen covers Service business, E-commerce, Blog or media and Multi-location. Be careful: E-commerce filters (colour, size, price) can create thousands of near-duplicate URLs. Control them with canonical tags, noindex or robots rules (Module 4).
+
+Moving on to Planning and Restructuring. Here are the key steps. One: Crawl the current site and list all pages. Two: Group pages by topic and intent. Three: Design the ideal hierarchy. Four: Map old URLs to new URLs. In the industry: Site migrations and restructures are high-risk. Poorly handled redirects can wipe out traffic overnight. SEOs who manage migrations well are highly valued.
+
+In class, you'll do a quick activity: Click-depth check. Then it's your turn with the practical: Architecture plan. You'll choose your practice site or a client site, create a visual sitemap of the current structure and design an improved structure based on your keyword map. What you'll submit: current and proposed visual sitemaps, URL patterns and redirect map.
+
+Let's recap. Today we covered why architecture matters, flat versus deep, navigation, URLs, breadcrumbs, architecture by site type and restructuring. Remember: key pages within ~3 clicks, organise around customers and redirect every changed URL. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Topical Authority and Pillar-Cluster Models. See you there!

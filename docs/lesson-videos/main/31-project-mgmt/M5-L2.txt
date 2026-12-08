@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M5-L2 — Issues, RAID Logs & Escalation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 5, Lesson 2: Issues, RAID Logs and Escalation — managing problems, assumptions and dependencies day to day. By the end of this lesson, you'll be able to maintain a RAID log, prioritise and resolve issues, manage dependencies across teams and escalate effectively through governance. Let's get started.
+
+Moving on to The RAID Log. A RAID log tracks Risks, Assumptions, Issues and Dependencies in one place. Some teams use 'D' for Decisions too. It's the PM's day-to-day control panel. The table on screen covers Risks, Assumptions, Issues and Dependencies.
+
+Let's look at Managing Issues. Follow along with the example on screen. Pro tip: Every issue needs an owner, an action and a due date. 'We're looking into it' isn't an action.
+
+Next: Dependencies. The table on screen covers Internal, Cross-project, External and Mandatory. Be careful: External dependencies like regulators, utilities and vendors are often the biggest schedule threats. Track them closely and build relationships early.
+
+Now let's talk about Escalation. Escalation means raising a problem to someone with more authority when it's beyond your control or tolerance. Done well, it's a normal governance tool, not a sign of weakness. The table on screen covers Schedule ±1 week, Budget ±5%, Scope and Risk.
+
+Moving on to Governance Structures. The table on screen covers Project team, Project manager, Sponsor and Steering committee or project board. In the industry: Many Nigerian banks, telcos and large NGOs have PMOs (Project Management Offices) with standard RAID templates and monthly steering committee packs.
+
+In class, you'll do a quick activity: Escalate or handle?. Then it's your turn with the practical: RAID log and governance. You'll build a full RAID log for your project, define tolerances for schedule, cost and scope and design a governance chart. What you'll submit: RAID log, tolerances, governance chart, escalation messages and RAID summary.
+
+Let's recap. Today we covered RAID log, managing issues, dependencies, escalation and governance. Remember: every issue: owner, action, due date, track external dependencies closely and escalate with options. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Quality Planning, Assurance and Control. See you there!

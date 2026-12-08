@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M1-L3 — Colour Systems & Accessible Palettes
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 1, Lesson 3: Colour Systems and Accessible Palettes — build a brand palette that looks good and passes accessibility checks. By the end of this lesson, you'll be able to explain colour basics: hue, saturation, lightness, build a UI palette with primary, neutral and semantic colours, apply the 60 to 30 to 10 rule on screens and check colour contrast against WCAG standards. Let's get started.
+
+Now let's talk about Colour Basics for UI. Colour is the fastest way to show brand, meaning and priority — and the fastest way to make a product unusable if done badly. The table on screen covers HEX, RGB and HSL. Did you know: Colours carry cultural meaning. Green is strongly associated with Nigeria and with money, so many Nigerian fintech brands use green or teal to feel trustworthy.
+
+Moving on to Anatomy of a UI Palette. A UI palette is more than a brand colour. You need a full system: The table on screen covers Primary, Neutrals, Success and Warning. Pro tip: Don't use pure black (#000000) for text. A very dark grey such as #111827 is softer on the eyes and looks more professional.
+
+Let's look at The 60 to 30 to 10 Rule. A simple way to balance colour on any screen: Key points to remember. One: 60%. Two: 30%. Three: 10%. For example: 60% light grey background, 30% white cards with dark grey text, 10% brand green on the 'Transfer' button and active tab. The eye goes straight to the green. Be careful: If your brand colour is everywhere, nothing stands out. Restraint makes the primary action obvious.
+
+Next: Accessibility: WCAG Contrast. The Web Content Accessibility Guidelines (WCAG) set minimum contrast ratios between text and its background so people with low vision — or anyone outside in bright sun — can read it. Key points to remember. One: Check contrast with Figma's built-in contrast checker, the Stark plugin or WebAIM's. Two: Never rely on colour alone. Three: About 1 in 12 men has some form of colour blindness. Did you know: Many countries legally require accessible digital services for government and banks. Building accessibility in from the start is far cheaper than fixing it later.
+
+Now let's talk about Light and Dark Mode Palettes. Most modern apps offer dark mode. It isn't just inverted colours: you use dark grey surfaces (not pure black), slightly lighter cards for elevation, and less saturated brand colours so they don't glow. Pro tip: Name colours by role (text or primary, bg or card) rather than by look (dark-grey-2). Role names make light or dark switching easy — you'll do this with Figma variables in Module 6.
+
+In class, you'll do a quick activity: Contrast audit. Then it's your turn with the practical: Build a UI colour palette. You'll choose a brand primary colour for an imaginary Nigerian startup, create a 50 to 900 shade scale for primary and neutrals and add success, warning, error and info colours. What you'll submit: A palette sheet with primary, neutral and semantic scales, contrast results and light or dark sample cards.
+
+Let's recap. Today we covered HEX, RGB and HSL, primary, neutral and semantic colours, shade scales 50 to 900, the 60 to 30 to 10 rule, WCAG contrast ratios and light and dark mode tokens. Remember: 4.5:1 for normal text, never rely on colour alone and name colours by role. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Gestalt Principles and Design Critique. See you there!

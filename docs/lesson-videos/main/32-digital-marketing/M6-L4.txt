@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M6-L4 — Conversion Rate Optimisation & A/B Testing
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 6, Lesson 4: Conversion Rate Optimisation and A or B Testing — get more customers from the traffic you already pay for. By the end of this lesson, you'll be able to run a structured CRO process: research, hypothesis, test, learn, use heatmaps, recordings and analytics to find conversion problems, design and analyse A or B tests correctly and prioritise experiments with frameworks like ICE or PIE. Let's get started.
+
+Let's look at Why CRO. Doubling your conversion rate halves your cost per customer — without spending a naira more on ads. CRO is one of the highest-leverage skills in marketing.
+
+Next: CRO Research. The table on screen covers Funnel analysis, Heatmaps, Session recordings and Surveys or polls. Pro tip: Microsoft Clarity is free and shows recordings and heatmaps. Watching 20 real sessions often reveals obvious problems in minutes.
+
+Now let's talk about Hypotheses and Prioritisation. Follow along with the example on screen. The table on screen covers Impact, Confidence and Ease.
+
+Moving on to Running A or B Tests. Key points to remember. One: Test one main change. Two: Split traffic randomly. Three: Calculate required sample size before starting. Four: Run for full weeks. Be careful: Low-traffic sites can't reach statistical significance quickly. For small Nigerian SMEs, focus on bigger changes, qualitative research and before or after comparisons with caution.
+
+Let's look at High-Impact CRO Ideas. The table on screen covers Value proposition, Trust, Friction and Payment. Did you know: In Nigeria, adding payment options and clearly explaining delivery often improves conversion more than any design tweak, because they address the biggest buyer fears.
+
+In class, you'll do a quick activity: Recording review. Then it's your turn with the practical: CRO programme. You'll install Microsoft Clarity on your landing page and gather data, build a GA4 funnel exploration for your conversion path and write 10 hypotheses and prioritise with ICE. What you'll submit: clarity or GA4 evidence, prioritised hypothesis backlog, test setup and results, and CRO report.
+
+Let's recap. Today we covered why CRO matters, CRO research, hypotheses and prioritisation, running A or B tests and high-impact ideas. Remember: research before testing, don't stop tests early and address payment and delivery fears. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Omnichannel Campaign Budgeting and Full-Funnel Growth Capstone. See you there!

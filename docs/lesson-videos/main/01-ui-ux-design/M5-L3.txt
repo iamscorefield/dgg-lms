@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M5-L3 — Advanced Prototyping: Variables, Conditionals & Realistic Logic
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 5, Lesson 3: Advanced Prototyping: Variables, Conditionals and Realistic Logic — build prototypes that remember, calculate and react like real software. By the end of this lesson, you'll be able to use variables in prototypes to store and change values, apply conditionals (if or else) to create branching logic, use expressions for counters, totals and text and decide when a high-logic prototype is worth the effort. Let's get started.
+
+Next: Why Logic in Prototypes. Old prototypes needed a separate screen for every possible state — 1 item in cart, 2 items, 3 items… With variables, one screen can do it all. The table on screen covers Number, String, Boolean and Color.
+
+Now let's talk about Set Variable: A Working Cart Counter. Follow along with the example on screen. Here are the key steps. One: Open Local variables and create a Number variable cartCount equals 0. Two: Bind the cart badge text to cartCount. Three: On the 'Add to cart' button. Four: On the minus button. Pro tip: Name variables in camelCase and keep prototype variables in a separate collection (for example 'Prototype state') so they don't mix with your design tokens.
+
+Moving on to Conditionals: If or Else. A conditional runs different actions depending on a value. For example: A boolean balanceHidden toggles when the eye icon is tapped. Be careful: Complex logic is hard for teammates to understand. Add a short note frame explaining each variable and conditional in the prototype.
+
+Let's look at Modes and Multi-Theme Prototypes. Variable modes switch a whole set of values at once — Light or Dark themes, languages, or brand themes. In prototypes you can change a frame's mode on interaction. Key points to remember. One: Light or Dark toggle in settings that changes every screen. Two: English or Yoruba or Hausa or Igbo or Pidgin text strings as. Three: Compact versus comfortable density. Did you know: Testing local-language versions early is valuable in Nigeria: some labels become much longer in other languages and can break layouts that looked fine in English.
+
+Next: When Is It Worth It. Key points to remember. One: Variables named clearly. Two: Prototype variables kept separate from tokens. Three: All branches tested. Four: Reset path. Pro tip: In 2026, tools like Figma Make, Framer, ProtoPie and AI code tools can turn designs into coded prototypes.
+
+In class, you'll do a quick activity: Logic on paper. Then it's your turn with the practical: Smart prototype. You'll add a working cart or record-sale counter with a live total, add a conditional and add a hide or show balance boolean. What you'll submit: A prototype link with working variables, at least one conditional and a theme switch, plus a 60-second demo video.
+
+Let's recap. Today we covered variable types in prototypes, set variable and expressions, conditionals, modes for themes and languages and when logic is worth it. Remember: separate prototype variables from tokens, document your logic and test every branch. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI-Powered Prototyping: Figma Make, Framer and Coded Prototypes. See you there!

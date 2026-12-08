@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M7-L2 — Digital Forensics Fundamentals & Evidence Handling
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 7, Lesson 2: Digital Forensics Fundamentals and Evidence Handling — collect and analyse evidence so findings stand up to scrutiny. By the end of this lesson, you'll be able to apply forensic principles: order of volatility and chain of custody, acquire disk and memory images and verify with hashes, analyse common Windows artefacts and memory with free tools and write clear forensic findings. Let's get started.
+
+Now let's talk about Forensic Principles. Digital forensics answers what happened, when, how and by whom — using evidence handled so carefully that it could be presented in court or a disciplinary hearing. Key points to remember. One: Preserve original evidence; work on verified copies. Two: Document everything. Three: Maintain chain of custody for every item. Four: Verify integrity with cryptographic hashes. Be careful: Under Nigeria's Evidence Act 2011 (section 84 as amended 2023), electronic evidence requires proper certification of the computer and process that produced it. Poor handling can make evidence inadmissible.
+
+Moving on to Order of Volatility. Memory often contains evidence that never touches disk: fileless malware, decrypted data, command history and active network connections. Capture it before shutting down. Here are the key steps. One: CPU registers and cache. Two: RAM. Three: Network state. Four: Temporary files and swap or pagefile.
+
+Let's look at Acquisition. Follow along with the example on screen. The table on screen covers Memory capture, Disk imaging, Triage collection and Write blocking. For example: Item: EV-001 Dell laptop, S or N ABC123. Collected 07 or 12 or 2026 09:42 WAT by A. Bello at Finance office, Ikeja. Memory image SHA-256: 3f2a…; Disk image SHA-256: 9c1e….
+
+Next: Windows Artefacts. The table on screen covers Event logs, Prefetch, Amcache or Shimcache and Registry. Pro tip: Eric Zimmerman's free tools (PECmd, MFTECmd, RECmd, Timeline Explorer) and Autopsy are the standard free toolkit for Windows forensics.
+
+Now let's talk about Memory Analysis and Reporting. Follow along with the example on screen. Here are the key steps. One: Summary for non-technical readers. Two: Scope and evidence examined with hashes. Three: Methodology and tools. Four: Findings with timeline and supporting artefacts. Did you know: xlsx was copied to a USB device (Kingston, S or N …) at 18:22 WAT' — not 'the employee stole data'. Interpretation belongs in clearly labelled conclusions.
+
+In class, you'll do a quick activity: Evidence handling drill. Then it's your turn with the practical: Forensic investigation lab. You'll in your Windows lab VM, simulate activity, capture memory and analyse memory with Volatility 3 and artefacts with Autopsy or Eric Zimmerman. What you'll submit: forensic report with evidence hashes, chain-of-custody records, timeline and artefact screenshots.
+
+Let's recap. Today we covered forensic principles, order of volatility, acquisition and hashing, windows artefacts and memory analysis and reporting. Remember: hash before and after, capture memory first and separate facts from opinions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Risk Management, Governance and Compliance (GRC). See you there!

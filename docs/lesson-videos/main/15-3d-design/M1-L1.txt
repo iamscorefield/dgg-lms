@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M1-L1 — The 3D Industry, Blender Setup & Navigation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 1, Lesson 1: The 3D Industry, Blender Setup and Navigation — getting comfortable in 3D space. By the end of this lesson, you'll be able to describe how 3D design is used commercially, install and configure Blender on your computer, navigate the 3D viewport confidently and understand the X, Y, Z axes and the 3D cursor. Let's get started.
+
+Let's look at Why 3D Design. 3D design powers product ads, packaging visuals, architecture, games, film and social media content. Brands increasingly use 3D product animations instead of expensive photoshoots — and one skilled artist with a laptop can create them. The table on screen covers Advertising and brands, Architecture and real estate, E-commerce and Film, TV and music videos. Did you know: Nigerian brands in beverages, FMCG, fintech and real estate now commission 3D product ads for Instagram, TikTok and billboards — and many international clients hire African 3D artists remotely.
+
+Next: Why Blender. We use Blender in this course: it's free, professional-grade and used by studios worldwide. The skills transfer to other 3D tools. The table on screen covers Blender, Cinema 4D, Maya or 3ds Max and KeyShot. Pro tip: Recommended minimum: a quad-core CPU, 8GB RAM (16GB better), and a dedicated GPU (NVIDIA GTX or RTX) if possible. Blender still runs on modest laptops — you'll just render more slowly.
+
+Now let's talk about Installing and Setting Up Blender. Here are the key steps. One: Download the latest stable version from blender.org. Two: Install and open Blender; choose your preferred language and shortcut set. Three: Go to Edit to Preferences to Input. Four: In Preferences to System. Be careful: Power cuts can wipe hours of work. Save often (Ctrl+S), keep Auto-Save on, and use a UPS or power bank for your laptop when possible.
+
+Moving on to The Blender Interface. The table on screen covers 3D Viewport, Outliner, Properties Editor and Timeline.
+
+Let's look at Navigating 3D Space. Blender uses X (red) for left–right, Y (green) for front–back and Z (blue) for up–down. The 3D cursor (red-and-white circle) marks where new objects appear — reset it with Shift+C. The table on screen covers Orbit, Pan, Zoom and Focus on selected. In the industry: Professional 3D artists rely heavily on shortcuts. Learning them early makes you dramatically faster — and speed matters when clients want revisions by tomorrow.
+
+In class, you'll do a quick activity: Navigation drill. Then it's your turn with the practical: Set up your 3D workstation. You'll install the latest Blender and configure Preferences, create a project folder structure and collect 10 reference images of 3D product ads you admire. What you'll submit: screenshots of Blender setup, folder structure and a reference board of 10 images.
+
+Let's recap. Today we covered commercial uses of 3D, why Blender, installation and setup, the interface and navigating 3D space. Remember: save often, learn shortcuts early and collect references. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Objects, Transforms and Edit Mode. See you there!

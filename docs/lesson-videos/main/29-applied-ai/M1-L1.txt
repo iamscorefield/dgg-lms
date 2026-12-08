@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M1-L1 — How Generative AI Really Works
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 1, Lesson 1: How Generative AI Really Works — understand the engine so you can drive it well. By the end of this lesson, you'll be able to explain AI, machine learning, deep learning and generative AI in plain language, describe how large language models (LLMs) predict text using tokens and context windows, identify the strengths and limits of generative AI, including hallucinations and bias and recognise where AI creates real value for Nigerian businesses and professionals. Let's get started.
+
+Now let's talk about AI, ML, Deep Learning and GenAI. Generative AI is the most important productivity shift of this decade. Professionals who know how to direct it well are doing in one hour what used to take a day — and employers in Lagos, Abuja and worldwide are paying for that skill. The table on screen covers Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
+
+Moving on to How LLMs Generate Text. Here are the key steps. One: Tokens. Two: Training. Three: Prediction. Four: Fine-tuning and alignment.
+
+Let's look at Strengths and Limits. The table on screen covers First drafts, Summarising long documents, Brainstorming ideas and angles and Rewriting for tone and audience. Be careful: A hallucination is when AI states something false with confidence — fake statistics, invented laws, non-existent references. Always verify facts, figures, names, laws and citations before using them in client or public work.
+
+Next: Bias, Privacy and Responsible Use. Key points to remember. One: Bias. Two: Privacy. Three: Settings. Four: Disclosure. Pro tip: A simple rule: if you wouldn't post it on a public notice board, don't paste it into a consumer AI tool without checking the data policy and your organisation's rules.
+
+Now let's talk about Where AI Creates Value in Nigeria. The table on screen covers SMEs and retail, Banking and fintech, Media and creators and Education. Did you know: Many Nigerian freelancers already earn in foreign currency offering AI-assisted services — content writing, design, video editing and automation — on platforms like Upwork, Fiverr and Contra.
+
+In class, you'll do a quick activity: Spot the hallucination. Then it's your turn with the practical: AI audit of your daily work. You'll create free accounts on at least two AI assistants, list 10 tasks you do weekly and try 3 of the tasks with AI and record time saved. What you'll submit: A one-page AI opportunity audit with your 10 tasks, 3 experiments, a hallucination check and privacy settings notes.
+
+Let's recap. Today we covered AI, ML, deep learning and GenAI, tokens, context windows and prediction, strengths, limits and hallucinations, bias, privacy and NDPA and AI value in Nigerian sectors. Remember: verify every fact AI gives you, never paste sensitive personal data into public tools and AI drafts — you decide. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: The 2026 AI Tool Landscape and Choosing the Right Tool. See you there!

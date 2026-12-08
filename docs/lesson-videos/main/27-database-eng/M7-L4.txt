@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M7-L4 — Capstone: Production Database Deployment
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 7, Lesson 4: Capstone: Production Database Deployment — design, secure, tune and operate a complete database. By the end of this lesson, you'll be able to deliver a production-ready PostgreSQL database end to end, combine modelling, SQL, security, performance and operations, document and present engineering decisions and demonstrate recovery and operational readiness. Let's get started.
+
+Next: Capstone Brief. Choose one product: (A) a school results and fees portal for a group of Abuja schools, (B) a multi-vendor marketplace for Lagos traders, or (C) a health clinic booking and records system. Build its database as if it's going live next month. The table on screen covers Design, Logic, Security and Performance.
+
+Now let's talk about Milestones. Here are the key steps. One: Week 1. Two: Week 2. Three: Week 3. Four: Week 4. Pro tip: Treat each milestone as a pull request. Reviewers (and future employers) can see how the project evolved.
+
+Moving on to Required Evidence. Key points to remember. One: ERD image and design decisions document. Two: migrations or folder applied by CI to a test database. Three: RLS test script proving cross-user access is blocked. Four: Before or after EXPLAIN plans for 5 key queries. Be careful: Never commit real credentials. Use environment variables and GitHub secrets, and use fictional seed data only.
+
+Let's look at Assessment Criteria. The table on screen covers Schema design and integrity, SQL quality, Security and Performance evidence. Did you know: A capstone covering design, security, performance and operations mirrors the full scope of a real DBA role — far more convincing than isolated exercises.
+
+Next: Presenting Your Capstone. For example: 1. Product and key requirements (1 min) 2. ERD and design decisions (2 min) 3. Security: roles, RLS demo (2 min) 4. 4s to 8ms with plan comparison (2 min) 5. In the industry: ' Build those stories into your capstone.
+
+In class, you'll do a quick activity: Peer security review. Then it's your turn with the practical: Capstone submission. You'll complete all milestones and required evidence, deploy to a managed PostgreSQL service via migrations and run and document a restore test. What you'll submit: gitHub repo with all evidence, deployed database (screenshots) and recorded presentation.
+
+Let's recap. Today we covered capstone brief, milestones, required evidence, assessment criteria and presenting. Remember: milestones as pull requests, never commit secrets and tell before or after stories. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Your Database Engineering Career. See you there!

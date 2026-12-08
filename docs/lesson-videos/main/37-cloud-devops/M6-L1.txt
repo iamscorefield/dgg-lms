@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M6-L1 — Kubernetes Fundamentals
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 6, Lesson 1: Kubernetes Fundamentals — architecture, Pods, Deployments and kubectl. By the end of this lesson, you'll be able to explain why orchestration is needed, describe Kubernetes control plane and node components, create Pods, Deployments and Namespaces with YAML and inspect and debug workloads with kubectl. Let's get started.
+
+Now let's talk about Why Orchestration. Compose runs containers on one machine. But what happens when that machine dies, traffic triples on Black Friday, or you need 40 services across 10 servers? Kubernetes (K8s) schedules, heals, scales and connects containers across a cluster. The table on screen covers Self-healing, Declarative desired state, Rolling updates and rollbacks and Service discovery and load balancing. Be careful: Kubernetes adds real complexity. For a small app, ECS, Cloud Run or a Compose VPS may be wiser. Choose K8s when scale, team size or multi-service needs justify it.
+
+Moving on to Cluster Architecture. The table on screen covers API server, etcd, Scheduler and Controller manager. Pro tip: On managed services (EKS, GKE, AKS) the cloud runs the control plane for you. You manage worker nodes (or use serverless nodes like Fargate or Autopilot).
+
+Let's look at Pods and Deployments. Follow along with the example on screen. The table on screen covers Pod, ReplicaSet, Deployment and Namespace.
+
+Next: kubectl Essentials. Follow along with the example on screen. The table on screen covers ImagePullBackOff, CrashLoopBackOff, Pending and OOMKilled.
+
+Now let's talk about Probes and Resources. The table on screen covers readinessProbe, livenessProbe, startupProbe and requests. In the industry: Kubernetes is used by large Nigerian fintechs, telcos and banks, and by most global SaaS companies. The CKA and CKAD certifications are highly valued by employers and remote recruiters.
+
+In class, you'll do a quick activity: Debug the Pods. Then it's your turn with the practical: First cluster. You'll create a local cluster with kind, minikube or k3d, deploy your API image as a Deployment with 3 replicas, probes and delete a Pod and watch it be replaced. What you'll submit: manifests in GitHub plus screenshots of self-healing, rollout and rollback.
+
+Let's recap. Today we covered why orchestration, cluster architecture, pods and Deployments, kubectl essentials and probes and resources. Remember: describe and events first, always set requests and probes and K8s only when it's justified. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Services, Ingress, ConfigMaps and Secrets. See you there!

@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M3-L2 — Tracking & Audiences: Pixel, Conversions API and Targeting
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 3, Lesson 2: Tracking and Audiences: Pixel, Conversions API and Targeting — feed the algorithm good data and reach the right people. By the end of this lesson, you'll be able to install Meta Pixel and Conversions API and set up standard events, verify event quality and deduplication, build custom, lookalike and Advantage+ audiences and plan audience strategy across the funnel. Let's get started.
+
+Next: Why Tracking Comes First. Meta's AI optimises toward the events you send it. If your tracking is broken, the algorithm is flying blind — and so are you. The table on screen covers Meta Pixel, Conversions API, Standard events and Custom conversions.
+
+Now let's talk about Setting Up Pixel and CAPI. Here are the key steps. One: In Events Manager, create a dataset. Two: Install via partner integration. Three: Enable Conversions API. Four: Set up standard events with values and currency. Be careful: Collect and share customer data (like hashed emails for matching) only with proper consent and a privacy policy that explains it — NDPA obligations apply.
+
+Moving on to Audience Types. The table on screen covers Broad or Advantage+ audience, Interest and demographic targeting, Custom audiences and Lookalike audiences. Pro tip: Restrict location to where you can actually deliver or serve. Many Nigerian businesses waste budget showing ads nationwide while only delivering in Lagos.
+
+Let's look at Audience Strategy by Funnel Stage. The table on screen covers Prospecting, Retargeting, Hot and Retention. Pro tip: Exclude recent purchasers from prospecting and offer ads — nobody likes seeing a discount for something they paid full price for yesterday.
+
+Next: Click-to-WhatsApp and Lead Ads. Key points to remember. One: Click-to-WhatsApp ads. Two: Prepare quick replies, catalogue and fast response times before launching. Three: Instant forms. Four: Connect leads to a CRM or Sheet instantly. Did you know: Lead response time is one of the biggest drivers of conversion. Leads contacted within 5 minutes convert far better than those called the next day.
+
+In class, you'll do a quick activity: Audience mapping. Then it's your turn with the practical: Tracking and audience setup. You'll install the Meta Pixel, set up Lead or Purchase events with values and test them and create at least 4 custom audiences. What you'll submit: event testing screenshots, audience list screenshots and audience strategy document.
+
+Let's recap. Today we covered why tracking matters, pixel and Conversions API, audience types, funnel audience strategy and click-to-WhatsApp and lead ads. Remember: test events before spending, restrict location to where you deliver and follow up leads within minutes. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Ad Creative and Copy That Converts. See you there!

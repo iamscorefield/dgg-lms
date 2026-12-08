@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M7-L2 — Backups, Restores & Point-in-Time Recovery
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 7, Lesson 2: Backups, Restores and Point-in-Time Recovery — making sure data can always be recovered. By the end of this lesson, you'll be able to compare logical and physical backups, use pg_dump and pg_restore, explain WAL archiving and point-in-time recovery and define RPO or RTO and test restores. Let's get started.
+
+Moving on to Backups Are a Promise. Hardware fails, people run DELETE without WHERE, ransomware happens. A backup is only real if you've successfully restored it. ' The table on screen covers RPO, RTO and 3 to 2-1 rule.
+
+Let's look at Logical Backups (pg_dump). Follow along with the example on screen. Pro tip: pg_dump is great for smaller databases, migrations between versions and copying single tables. For large production databases, physical backups with WAL are faster to restore.
+
+Next: Physical Backups and PITR. Follow along with the example on screen. Key points to remember. One: Physical backup equals copy of the data files. Two: WAL archiving continuously saves every change after the base backup. Three: Point-in-Time Recovery. Four: Example.
+
+Now let's talk about Backup Strategy. The table on screen covers Full physical backup, WAL archiving, Logical dumps and Retention. Did you know: Many companies have discovered during a disaster that backups had been silently failing for months. Monitoring backup jobs and testing restores is non-negotiable.
+
+Moving on to Disaster Recovery Runbook. Here are the key steps. One: Declare the incident and stop further damage. Two: Identify the recovery point. Three: Restore to a new instance. Four: Verify data. In the industry: Regulators and auditors (for example for banks and payment companies) ask for evidence of tested backups and documented recovery times. DBAs produce that evidence.
+
+In class, you'll do a quick activity: Set the targets. Then it's your turn with the practical: Backup and restore drill. You'll take a custom-format pg_dump of your project database, restore it into a new database and verify row counts and simulate an accidental DELETE and recover the rows from the dump. What you'll submit: backup script, restore evidence (screenshots or counts) and DR runbook.
+
+Let's recap. Today we covered RPO and RTO, pg_dump and pg_restore, physical backups and PITR, backup strategy and DR runbook. Remember: A backup isn't real until restored, restore to a new instance first and isolate and encrypt backups. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Replication, High Availability and Managed Databases. See you there!

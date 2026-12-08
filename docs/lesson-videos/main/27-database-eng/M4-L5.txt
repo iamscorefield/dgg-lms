@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M4-L5 — Mini-Project: Fintech Wallet Ledger
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 4, Lesson 5: Mini-Project: Fintech Wallet Ledger — A correct, auditable money-movement database. By the end of this lesson, you'll be able to design a double-entry wallet ledger, implement transfers with functions and transactions, add audit triggers and reporting views and test correctness under concurrency. Let's get started.
+
+Next: Project Brief. Client: 'NairaPocket', a Lagos startup building a wallet app for market traders. Users fund wallets via Paystack, send money to each other and withdraw to bank accounts. Your job: build the database layer so money can never be created, lost or double-spent. The table on screen covers Users and wallets, Ledger, Funding and Transfers.
+
+Now let's talk about Double-Entry Design. Follow along with the example on screen. Pro tip: Double-entry means money only ever moves between accounts — it's never created from nothing. Even funding moves money from a 'Paystack clearing' account into the user's wallet.
+
+Moving on to Building the Logic. Key points to remember. One: Schema with constraints. Two: fund_wallet. Three: transfer. Four: request_withdrawal and complete or fail_withdrawal with reversal. Be careful: This is a learning project. Real fintechs must also meet CBN regulations, KYC tiers and security standards — never handle real money with student code.
+
+Let's look at Testing Correctness. Here are the key steps. One: Fund 10 wallets; confirm the clearing account balance mirrors total funding. Two: Call the same funding reference twice. Three: Run 2 simultaneous transfers that would overdraw. Four: Fail a withdrawal. Did you know: The 'sum of all balances equals zero' check is how real ledgers detect bugs. Many companies run reconciliation queries like this every night.
+
+Next: Presenting the Project. For example: # NairaPocket Ledger • Double-entry ledger: money never created or lost • Idempotent funding and transfers (unique references) • Concurrency-safe transfers (FOR UPDATE, consistent lock order) • Audit trail via triggers • Tests: duplicate webhook, race condition, reversal, zero-sum invariant • Views for balances and daily volume In the industry: A working, tested ledger with idempotency and concurrency handling is an impressive portfolio piece for fintech backend and database roles in Lagos and remotely.
+
+In class, you'll do a quick activity: Break my ledger. Then it's your turn with the practical: Mini-project submission. You'll build the double-entry schema with constraints, implement funding, transfer and withdrawal functions and add audit triggers and reporting views. What you'll submit: gitHub repo with schema, functions, triggers, views, tests and README.
+
+Let's recap. Today we covered project brief, double-entry design, building the logic, testing correctness and presenting the project. Remember: money only moves between accounts, idempotent references and test the zero-sum invariant. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Database Security, Role Permissions and Row-Level Security (RLS). See you there!

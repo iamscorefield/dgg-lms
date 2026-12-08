@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M3-L3 — Customer Support Operations & Helpdesk Tools
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 3, Lesson 3: Customer Support Operations and Helpdesk Tools — tickets, SLAs and knowledge bases. By the end of this lesson, you'll be able to explain how helpdesk ticketing works, set up support channels, SLAs and priorities, build a knowledge base and canned responses and track support metrics. Let's get started.
+
+Next: Support Operations Overview. Customer support is a huge remote job market. Many EVAs also manage support operations: organising tickets, setting response standards, writing help articles and reporting on customer satisfaction. The table on screen covers Zendesk, Freshdesk, HubSpot Service Hub and Intercom.
+
+Now let's talk about How Ticketing Works. Follow along with the example on screen. Pro tip: Every customer issue should live in one ticket — not scattered across emails, DMs and WhatsApp chats.
+
+Moving on to SLAs and Priorities. The table on screen covers Urgent, High, Normal and Low. Did you know: An SLA (Service Level Agreement) is a promise about response and resolution times. Helpdesks can automatically alert you when tickets are close to breaching SLA.
+
+Let's look at Knowledge Base and Canned Responses. Key points to remember. One: Identify the top 10 repeated questions. Two: Write clear help articles with screenshots. Three: Create canned responses. Four: Personalise every canned reply with the customer's name and details.
+
+Next: Support Metrics. The table on screen covers First response time, Resolution time, CSAT and Ticket volume by tag. In the industry: Support roles are one of the easiest entry points for Nigerian remote workers — and experience in Zendesk or Freshdesk is a frequent requirement in job posts.
+
+In class, you'll do a quick activity: Ticket triage. Then it's your turn with the practical: Helpdesk setup. You'll create a free Freshdesk or HubSpot account, set up tags, priorities and SLA policies and create 10 sample tickets and resolve 5. What you'll submit: helpdesk screenshots, canned responses, KB articles and metrics report.
+
+Let's recap. Today we covered support operations, ticketing, SLAs and priorities, knowledge base and support metrics. Remember: one issue, one ticket, personalise canned replies and track FRT and CSAT. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Professional Customer Communication and Escalations. See you there!

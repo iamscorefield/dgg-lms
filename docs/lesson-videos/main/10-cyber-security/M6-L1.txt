@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M6-L1 — Inside the SOC: Roles, Workflow & Alert Triage
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 6, Lesson 1: Inside the SOC: Roles, Workflow and Alert Triage — how security operations centres detect and respond, 24 or 7. By the end of this lesson, you'll be able to describe SOC models, tiers and responsibilities, follow the alert triage workflow from detection to escalation, distinguish true positives, false positives and benign positives and write clear, useful case notes and escalations. Let's get started.
+
+Next: What a SOC Does. A Security Operations Centre (SOC) is the team, processes and tools that monitor an organisation for threats and respond when something goes wrong — often around the clock. The table on screen covers In-house SOC, Managed SOC or MSSP or MDR and Hybrid.
+
+Now let's talk about The SOC Toolset. The table on screen covers SIEM, EDR or XDR, SOAR and Threat intelligence platform.
+
+Moving on to The Triage Workflow. Here are the key steps. One: Receive the alert. Two: Understand the rule. Three: Gather context. Four: Analyse. Pro tip: ).
+
+Let's look at Classifying Alerts. The table on screen covers True positive, Benign true positive, False positive and False negative. Be careful: Alert fatigue is real: too many false positives cause analysts to miss real attacks. Feed every false positive back to detection engineers for tuning.
+
+Next: Case Notes and Escalation. Follow along with the example on screen. Did you know: SOC metrics include mean time to detect (MTTD), mean time to respond (MTTR), alert volume and false positive rate. Good notes directly improve these by speeding up handovers.
+
+In class, you'll do a quick activity: Triage drill. Then it's your turn with the practical: SOC simulation. You'll complete 2 to 3 free SOC simulator or blue team rooms, for each alert, record your 5 Ws analysis and classification and write case notes in the format shown. What you'll submit: completed simulation evidence, case notes for each alert and a triage playbook.
+
+Let's recap. Today we covered SOC models and roles, SOC tools, triage workflow, alert classification and case notes and escalation. Remember: ask the 5 Ws, feed false positives back for tuning and write notes others can act on. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Logs and Telemetry: What to Collect and How to Read It. See you there!

@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M6-L4 — Executive Dashboards & Data Storytelling
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 6, Lesson 4: Executive Dashboards and Data Storytelling — turning dashboards into decisions. By the end of this lesson, you'll be able to design dashboards for executive audiences, structure data stories with context, insight and action, set up automated refresh and alerts and govern dashboards for trust and adoption. Let's get started.
+
+Let's look at What Executives Need. Executives have limited time. An executive dashboard should answer in seconds: Are we on track? Where are the problems? What needs my decision? The table on screen covers Status at a glance, Trends, Exceptions and Drivers.
+
+Next: Data Storytelling Structure. Follow along with the example on screen. Pro tip: Every dashboard review should end with decisions or actions, owners and dates. Otherwise it's just reporting.
+
+Now let's talk about Executive Dashboard Layout. Follow along with the example on screen. Did you know: ', and builds trust in the numbers.
+
+Moving on to Automation and Alerts. The table on screen covers Scheduled refresh, Data alerts, Email subscriptions and Refresh failure notifications. Be careful: Automated dashboards still need monitoring. Silent refresh failures mean executives may make decisions on stale data.
+
+Let's look at Governance and Adoption. Key points to remember. One: Certified datasets. Two: KPI dictionary linked from the dashboard. Three: Access controls. Four: Version control and change log. In the industry: Many dashboards are built and then ignored. Adoption comes from solving real executive questions, building trust in the data and embedding dashboards into regular meetings.
+
+In class, you'll do a quick activity: Story practice. Then it's your turn with the practical: Executive dashboard and briefing. You'll refine your Power BI dashboard into a 1-page executive view, add a data freshness timestamp, RAG status and an exceptions table and set up. What you'll submit: executive dashboard, refresh or alert setup, governance plan and recorded walkthrough.
+
+Let's recap. Today we covered executive needs, data storytelling, dashboard layout, automation and alerts and governance and adoption. Remember: end with actions, show data freshness and monitor refreshes. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Digital Transformation Roadmapping and Executive Briefing Capstone. See you there!

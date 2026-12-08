@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M2-L2 — BPMN 2.0 Essentials
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 2, Lesson 2: BPMN 2.0 Essentials — the standard language of process models. By the end of this lesson, you'll be able to use core BPMN elements correctly, model decisions with gateways, show collaboration with pools and message flows and avoid common BPMN mistakes. Let's get started.
+
+Let's look at Why BPMN. 0 (Business Process Model and Notation) is an international standard (maintained by the OMG and published as ISO or IEC 19510) for drawing processes. Business and technical people can read the same diagram, and many workflow engines can even execute BPMN models. The table on screen covers Events, Activities, Gateways and Sequence flows.
+
+Next: Events and Activities. The table on screen covers Start event, Timer event, Message event and End event. Pro tip: Name tasks verb plus noun (for example 'Verify documents') and events as states (for example 'Documents verified'). It makes diagrams far easier to read.
+
+Now let's talk about Gateways. The table on screen covers Exclusive, Parallel, Inclusive and Event-based. Be careful: If you split with a parallel gateway, merge with a parallel gateway too. Mixing gateway types incorrectly is one of the most common BPMN errors.
+
+Moving on to Pools, Lanes and Message Flows. Follow along with the example on screen. The table on screen covers Pool, Lane, Sequence flow and Message flow.
+
+Let's look at Common Mistakes. The table on screen covers No start or end events, Sequence flows between pools, Gateways that 'decide' and Too many elements on one page. In the industry: Banks, insurers and telcos often require BPMN in process documentation. BPMN skills also lead to roles in workflow automation and BPM platforms such as Camunda and Appian.
+
+In class, you'll do a quick activity: Spot the errors. Then it's your turn with the practical: BPMN model. You'll convert your Lesson 1 swimlane into BPMN 2.0, use at least and use pools and message flows for external parties. What you'll submit: BPMN 2.0 diagram (draw.io, Camunda Modeler or Bizagi) with notes.
+
+Let's recap. Today we covered why BPMN, events and activities, gateways, pools, lanes and message flows and common mistakes. Remember: verb plus noun task names, match split and merge gateways and message flows only between pools. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: As-Is Analysis: Bottlenecks and Waste. See you there!

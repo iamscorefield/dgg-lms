@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M5-L1 — Designing Custom AI Assistants
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 5, Lesson 1: Designing Custom AI Assistants — build GPTs, Gems and Claude Projects that do one job brilliantly. By the end of this lesson, you'll be able to define an assistant's purpose, users and boundaries, write robust system instructions with tone, process and guardrails, build custom assistants in ChatGPT, Gemini and Claude and add conversation starters, actions and sharing settings. Let's get started.
+
+Let's look at From Chatbot to Specialist. A general chatbot knows a little about everything. A custom assistant knows your business, follows your process and speaks in your voice — every time, for every user. The table on screen covers HR Policy Helper, Proposal Writer, Course Tutor and Customer FAQ Bot. Pro tip: One assistant, one job. Narrow assistants are more accurate, easier to test and easier to trust than 'do-everything' bots.
+
+Next: Writing System Instructions. Strong instructions cover: role, goal, process, style, knowledge rules, escalation and hard limits. Write them like a job description for a new employee.
+
+Now let's talk about Building in Each Platform. The table on screen covers ChatGPT custom GPTs, Gemini Gems, Claude Projects and Copilot agents. Pro tip: '). It reduces confusion and off-topic use.
+
+Moving on to Guardrails and Safety. Key points to remember. One: Clear scope. Two: Refuse requests outside scope politely and redirect. Three: Never request or store sensitive data. Four: Escalation path to a human for complaints, legal, medical or financial decisions. Be careful: Anything uploaded as knowledge to a shared assistant may be extractable by users with clever prompts. Never upload confidential data to public or widely shared assistants.
+
+Let's look at Actions and Integrations. Advanced assistants can call external tools through actions (APIs) or connectors: check an order status, create a calendar event, look up stock in a Google Sheet, or log a support ticket. Key points to remember. One: Custom GPT Actions connect to APIs using an OpenAPI schema. Two: Connectors. Three: MCP. Four: No-code platforms. Did you know: Connecting assistants to real systems is where business value multiplies — and where security matters most. Always use least-privilege access and test with dummy data first.
+
+In class, you'll do a quick activity: Instruction teardown. Then it's your turn with the practical: Build your first business assistant. You'll choose a narrow job for a real or realistic Nigerian business, write full system instructions and build it as a custom GPT, Gem or Claude Project with 2. What you'll submit: working assistant (link or screenshots), instruction document (v1 and v2), test log of 15 questions with results.
+
+Let's recap. Today we covered specialist assistants, system instructions, building on each platform, guardrails and safety and actions and integrations. Remember: one assistant, one job, write instructions like a job description and never upload confidential data to shared assistants. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Knowledge Bases and Retrieval-Augmented Generation (RAG). See you there!

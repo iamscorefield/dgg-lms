@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M2-L1 — Process Thinking: SIPOC & Swimlane Maps
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 2, Lesson 1: Process Thinking: SIPOC and Swimlane Maps — seeing how work really flows. By the end of this lesson, you'll be able to explain what a business process is, build a SIPOC to frame a process, draw swimlane process maps and choose the right level of detail. Let's get started.
+
+Moving on to What Is a Business Process. A business process is a series of activities that turns inputs into an output of value for a customer, internal or external. Examples: opening a bank account, processing a payroll, fulfilling an order, resolving a complaint. The table on screen covers Trigger, Activities, Actors and Systems.
+
+Let's look at SIPOC. SIPOC (Suppliers, Inputs, Process, Outputs, Customers) is a one-page, high-level view of a process. Use it at the start to agree boundaries before detailed mapping. The table on screen covers Customer, NIBSS, Compliance and IT. Pro tip: Agree the start and end points of the process with stakeholders first. Many disagreements come from people picturing different boundaries.
+
+Next: Swimlane Diagrams. A swimlane diagram shows process steps in lanes, one per role or department, so hand-offs between people are visible. Hand-offs are where delays and errors often happen.
+
+Now let's talk about Levels of Detail. The table on screen covers Level 0, Level 1, Level 2 and Level 3. Be careful: Too much detail too early creates huge diagrams no one reads. Start high-level, then zoom into the parts that matter.
+
+Moving on to Mapping Tools and Tips. The table on screen covers Sticky notes plus wall, draw.io, Microsoft Visio and Lucidchart or Miro. In the industry: Process maps are often the first BA deliverable executives truly 'see'. A clear swimlane map of a painful process can unlock budget for improvement.
+
+In class, you'll do a quick activity: Sticky-note mapping. Then it's your turn with the practical: SIPOC and swimlane. You'll choose a real process, build a SIPOC with agreed start and end points and interview or observe someone who does the process. What you'll submit: SIPOC and swimlane diagram with notes.
+
+Let's recap. Today we covered business processes, SIPOC, swimlane diagrams, levels of detail and mapping tools. Remember: agree start and end points, watch hand-offs and start high-level. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: BPMN 2.0 Essentials. See you there!

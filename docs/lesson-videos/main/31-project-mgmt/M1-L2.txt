@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M1-L2 — The Project Lifecycle & Delivery Approaches
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 1, Lesson 2: The Project Lifecycle and Delivery Approaches — phases, frameworks and choosing predictive, agile or hybrid. By the end of this lesson, you'll be able to describe the five process groups of a project lifecycle, compare predictive (waterfall), agile and hybrid approaches, recognise PMBOK, PRINCE2 and Scrum frameworks and build a business case and initiate a project. Let's get started.
+
+Next: The Project Lifecycle. Most projects move through recognisable stages. A common model uses five groups: Initiating, Planning, Executing, Monitoring and Controlling, and Closing. Monitoring runs alongside the other stages throughout. The table on screen covers Initiating, Planning, Executing and Monitoring and Controlling.
+
+Now let's talk about Predictive versus Agile versus Hybrid. The table on screen covers Predictive, Agile and Hybrid. Pro tip: Don't be religious about methods. Choose the approach that fits the project's uncertainty, regulation and stakeholder needs. Many Nigerian banks and telcos now run hybrid delivery.
+
+Moving on to Frameworks You'll Hear About. The table on screen covers PMBOK Guide, PRINCE2, Scrum and Kanban. Did you know: The PMBOK Guide 7th edition moved from detailed processes to 12 principles and 8 performance domains, reflecting how much agile and hybrid ways of working have grown.
+
+Let's look at The Business Case. Before a project starts, leaders need a reason to invest. A business case explains why the project is worth doing. The table on screen covers Problem or opportunity, Options, Recommended option and Costs. For example: A solar system costs 18 million naira and saves 750,000 naira or month in diesel. This simple calculation often wins the decision.
+
+Next: Initiating a Project. Key points to remember. One: Approved business case or management decision. Two: Sponsor identified and committed. Three: PM appointed with clear authority. Four: Initial stakeholder list. In the industry: In NGO and donor-funded projects, the 'proposal' and donor agreement often serve as the business case, with strict reporting and compliance rules. Learn the donor's requirements early.
+
+In class, you'll do a quick activity: Pick the approach. Then it's your turn with the practical: Business case. You'll choose a project idea, write a 2-page business case with 3 options and estimate costs, benefits and payback. What you'll submit: business case, approach recommendation and lifecycle map.
+
+Let's recap. Today we covered lifecycle phases, predictive, agile, hybrid, frameworks, business case and initiation. Remember: fit the approach to the project, show payback in business cases and get a committed sponsor. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Writing the Project Charter. See you there!

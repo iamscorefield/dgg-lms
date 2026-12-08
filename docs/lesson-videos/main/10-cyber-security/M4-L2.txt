@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M4-L2 — Injection & Cross-Site Scripting (XSS)
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 4, Lesson 2: Injection and Cross-Site Scripting (XSS) — when user input becomes code — and how to stop it. By the end of this lesson, you'll be able to explain how SQL injection and command injection work, demonstrate injection safely in DVWA and Juice Shop, explain reflected, stored and DOM-based XSS and their impact and apply defences: parameterised queries, validation, output encoding and CSP. Let's get started.
+
+Next: SQL Injection: How It Works. Injection happens when an application mixes untrusted input directly into a command or query. The attacker's input stops being data and becomes part of the code. The table on screen covers Authentication bypass, Data theft, Data tampering and Server compromise.
+
+Now let's talk about Practising Safely in the Lab. Command injection is similar: an app passes input to a system shell (for example a 'ping' tool on a router admin page). Input like '; cat or etc or passwd' adds a second command. DVWA has a lab for this too. Here are the key steps. One: In DVWA. Two: Enter a normal ID. Three: Enter a single quote. Four: Try a classic always-true condition and observe extra rows returned. Be careful: Automated tools like sqlmap are powerful and noisy. Use them only in your lab or in authorised tests; against real sites without permission they are clear evidence of a crime.
+
+Moving on to Preventing Injection. Follow along with the example on screen. Key points to remember. One: Parameterised queries or prepared statements everywhere. Two: ORMs used correctly. Three: Allow-list input validation. Four: Least-privilege database accounts.
+
+Let's look at Cross-Site Scripting (XSS). XSS happens when an app includes untrusted input in a web page without proper encoding, so the browser runs the attacker's JavaScript in the victim's session. The table on screen covers Reflected, Stored and DOM-based.
+
+Next: Preventing XSS. Follow along with the example on screen. Key points to remember. One: Use frameworks that encode output by default. Two: Avoid dangerouslySetInnerHTML or innerHTML with untrusted data; sanitise with DOMPurify if HTML. Three: Context-aware output encoding. Four: Content Security Policy. Did you know: XSS has been in the OWASP Top 10 for over 20 years. Modern frameworks prevent most of it — until a developer bypasses the safe defaults.
+
+In class, you'll do a quick activity: Fix the code. Then it's your turn with the practical: Injection and XSS lab. You'll complete DVWA SQL Injection, Command Injection and XSS, solve 3 Juice Shop challenges in the Injection or XSS categories and complete 2 PortSwigger Academy apprentice labs. What you'll submit: lab write-ups with evidence for each vulnerability, fixes, and a developer secure-coding checklist.
+
+Let's recap. Today we covered SQL injection, safe lab practice, preventing injection, XSS types and impact and preventing XSS. Remember: parameterise every query, encode output by context and add CSP and HttpOnly cookies. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Authentication, Access Control and API Security. See you there!

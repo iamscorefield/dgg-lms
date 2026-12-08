@@ -1,0 +1,18 @@
+B2B/B2C Lead Generation & Consultative Sales Pitch: Prospecting, Outreach & Closing
+M5-L2 — Questioning Frameworks: SPIN, BANT & MEDDIC
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for B2B or B2C Lead Generation and Consultative Sales Pitch. Welcome to Module 5, Lesson 2: Questioning Frameworks: SPIN, BANT and MEDDIC — asking questions that uncover pain and qualify deals. By the end of this lesson, you'll be able to use SPIN questions to uncover needs, qualify with BANT and MEDDIC, use active listening and follow-up questions and quantify the impact of the prospect's problem. Let's get started.
+
+Let's look at SPIN Selling. Developed by Neil Rackham from research on thousands of sales calls, SPIN is a sequence of question types that helps buyers recognise and articulate their own need. The table on screen covers Situation, Problem, Implication and Need-payoff. Pro tip: Don't overdo Situation questions — research those answers beforehand. Implication and Need-payoff questions are where value is created.
+
+Next: Quantifying Impact. Pain becomes urgent when it has a number. Help the prospect calculate the cost of the problem. Did you know: When buyers calculate the cost of a problem themselves, they believe it far more than when a salesperson tells them.
+
+Now let's talk about BANT Qualification. The table on screen covers Budget, Authority, Need and Timeline. Pro tip: BANT works well for simpler and SME deals. Ask budget questions softly and later in the call once value is clear.
+
+Moving on to MEDDIC for Complex Deals. MEDDICC and MEDDPICC add Competition and Paper process (contracts, legal, vendor registration) — important for Nigerian corporates, banks and government agencies with formal procurement. The table on screen covers Metrics, Economic buyer, Decision criteria and Decision process.
+
+Let's look at Active Listening. Key points to remember. One: Pause 2 to 3 seconds before responding. Two: Ask 'Tell me more about that…' and 'What do you mean by…?'. Three: Summarise. Four: Label emotions. In the industry: Enterprise sales teams at Nigerian banks' vendors, SaaS firms and consultancies often require MEDDIC fields in the CRM before a deal can be forecast.
+
+In class, you'll do a quick activity: SPIN ladder. Then it's your turn with the practical: Discovery question bank and live call. You'll build a question bank for your ICP, add BANT and MEDDIC questions and create an impact calculator in Google Sheets. What you'll submit: question bank, impact calculator, call recordings or notes and qualification scorecards.
+
+Let's recap. Today we covered SPIN selling, quantifying impact, BANT, MEDDIC and active listening. Remember: research situation facts beforehand, let buyers quantify pain and use MEDDIC for complex deals. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Consultative Pitching and Product Demos. See you there!

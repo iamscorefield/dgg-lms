@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M2-L3 — Scheduling, Dependencies & the Critical Path
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 2, Lesson 3: Scheduling, Dependencies and the Critical Path — turning tasks into a realistic timeline. By the end of this lesson, you'll be able to sequence activities using dependency types, draw a network diagram, calculate the critical path and float and build a Gantt chart. Let's get started.
+
+Now let's talk about From WBS to Activities. A schedule turns work packages into activities with durations, sequence and dates. The key question is what must happen before what? The table on screen covers Finish-to-Start, Start-to-Start, Finish-to-Finish and Start-to-Finish. Pro tip: Most dependencies are Finish-to-Start. Also track lags (waiting time, for example concrete curing 7 days) and leads (overlap).
+
+Moving on to Network Diagram. Follow along with the example on screen.
+
+Let's look at Critical Path and Float. The table on screen covers Critical path, Critical activity, Float or slack and Forward pass. Did you know: To shorten a schedule, PMs use crashing (adding resources to critical tasks, which costs more) or fast-tracking (doing tasks in parallel, which adds risk).
+
+Next: Gantt Charts. A Gantt chart shows activities as bars on a timeline, with dependencies, milestones and progress. It's the most widely used schedule view and the one sponsors understand fastest. Key points to remember. One: Rows equals activities. Two: Bars equals start to finish dates. Three: Arrows equals dependencies. Four: Diamonds equals milestones. Pro tip: Build the schedule on working days, and enter Nigerian public holidays and planned leave in your tool's calendar.
+
+Now let's talk about Scheduling Tools. The table on screen covers Excel or Google Sheets, MS Project, Primavera P6 and ProjectLibre or GanttProject. In the industry: Job adverts in Nigerian construction and energy often require MS Project or Primavera P6. com timelines.
+
+In class, you'll do a quick activity: Find the critical path. Then it's your turn with the practical: Project schedule. You'll convert your WBS work packages into activities, add durations and draw a network diagram and find the critical path. What you'll submit: activity list, network diagram, critical path analysis and Gantt chart.
+
+Let's recap. Today we covered dependencies, network diagrams, critical path and float, gantt charts and scheduling tools. Remember: most dependencies are FS, re-check the critical path regularly and add holidays to your calendar. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Milestones, Baselines and Schedule Control. See you there!

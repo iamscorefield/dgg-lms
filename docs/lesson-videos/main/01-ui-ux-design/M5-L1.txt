@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M5-L1 — Prototyping Fundamentals: Connections, Flows & Overlays
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 5, Lesson 1: Prototyping Fundamentals: Connections, Flows and Overlays — make static screens feel like a real app. By the end of this lesson, you'll be able to explain why and when to prototype, create connections with triggers, actions and animations, use flows, overlays, scrolling and fixed elements and share prototypes for review on phone and desktop. Let's get started.
+
+Moving on to Why Prototype. A stakeholder can nod at static screens and still be confused when the app is built. A prototype lets everyone feel the product before a developer writes a line of code. The table on screen covers Test the flow with users, Sell an idea to a client or investor, Explain interactions to developers and Pitch competitions or demo days. Did you know: Many Nigerian startups raised pre-seed funding with only a Figma prototype — investors could tap through the product on their own phones during the pitch.
+
+Let's look at Triggers, Actions and Animations. Every prototype connection has three parts: Here are the key steps. One: Switch the right panel to Prototype. Two: Select a button; drag the blue plus handle onto the target frame. Three: Set trigger, action and animation. Four: Set easing. Pro tip: Match platform motion: on mobile, forward navigation usually slides in from the right (Push or Slide), and 'Back' reverses it.
+
+Next: Flows, Starting Points and Back. A flow is a named starting point in your prototype. One file can have several flows: 'Onboarding', 'Send money', 'Withdraw savings'. Key points to remember. One: Select the first frame and click plus Flow starting point; give it. Two: Use the Back action for back buttons. Three: Set the device frame. Four: Add a description to each flow so reviewers know what to try. Be careful: Dead ends frustrate testers. Before sharing, tap through every flow to make sure every visible button either works or is clearly out of scope.
+
+Now let's talk about Overlays, Scrolling and Fixed Elements. The table on screen covers Overlay, Vertical scroll, Horizontal scroll and Fixed or sticky. For example: Tapping 'Select bank' opens an overlay sheet anchored bottom-centre with a dimmed background.
+
+Moving on to Sharing and Reviewing Prototypes. Key points to remember. One: Share to Copy prototype link with 'can view' permission. Two: Open on a real phone with the Figma mobile app to feel. Three: Use comments. Four: Hide UI hotspots hints for user testing so you don't give away.
+
+In class, you'll do a quick activity: Prototype relay. Then it's your turn with the practical: Prototype your main flow. You'll prototype the full main flow of your MarketMate, include at least one overlay and use a fixed bottom navigation bar. What you'll submit: A shared prototype link with two named flows and a 60-second phone recording.
+
+Let's recap. Today we covered why prototype, triggers, actions, animations, flows and the Back action, overlays, scrolling and fixed elements and sharing and testing on a phone. Remember: 200 to 300ms for most transitions, no dead ends and always test on a real phone. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Smart Animate and Micro-Interactions. See you there!

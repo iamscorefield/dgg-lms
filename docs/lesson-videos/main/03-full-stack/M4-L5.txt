@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M4-L5 — Standard Tier Mini-Project: Full-Stack App with Database & Auth
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 4, Lesson 5: Standard Tier Mini-Project: Full-Stack App with Database and Auth — ship a secure, database-backed product end to end. By the end of this lesson, you'll be able to plan a full-stack product from brief to data model, build it with Next.js, a database, auth and validated mutations, test, secure and deploy it with a managed Postgres database and present it as a professional portfolio project. Let's get started.
+
+Let's look at The Brief: Choose Your Product. This project proves you can build what employers and clients actually pay for: a secure web application with users, data and real workflows. Key points to remember. One: Next.js App Router plus TypeScript plus Tailwind. Two: PostgreSQL with Prisma or Drizzle, migrations and seed data. Three: Authentication with at least 2 roles. Four: Ownership and role checks on every protected action.
+
+Next: Plan: User Stories and Data Model. Follow along with the example on screen. Pro tip: Model the hardest rule in the database: for example a UNIQUE constraint so a slot can't be double-booked even if two people click at the same moment.
+
+Now let's talk about Build in Vertical Slices. Don't build all pages, then all APIs, then all database code. Build one complete feature at a time from database to UI — a vertical slice — and deploy it. Here are the key steps. One: Slice 1. Two: Slice 2. Three: Slice 3. Four: Slice 4. Did you know: Deploying small slices early is how professional teams work (continuous delivery). Problems with environment variables or databases show up on day one instead of the night before your deadline.
+
+Moving on to Deploy with a Managed Database. Here are the key steps. One: Create a production Postgres database. Two: Set DATABASE_URL and auth secrets in Vercel environment variables. Three: Run migrations against production. Four: Seed only the minimum production data. Be careful: Use separate databases for development and production. Testing with real customer data locally is a common — and serious — data protection mistake.
+
+Let's look at Security and Quality Checklist. Key points to remember. One: All mutations validated with Zod on the server. Two: Every protected action checks session, role and ownership. Three: IDOR test. Four: Passwords hashed.
+
+In class, you'll do a quick activity: Security swap. Then it's your turn with the practical: Standard Tier Mini-Project. You'll choose a brief and write user stories and an ERD, build in vertical slices, deploying each and pass the security and quality checklist. What you'll submit: live URL, GitHub repo with README or ERD or tests, test logins for each role and a 5-minute demo video.
+
+Let's recap. Today we covered product briefs and features, user stories and data model, vertical slices, deploying with managed Postgres and security and quality checklist. Remember: enforce hard rules in the database, deploy every slice and separate dev and prod data. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Cross-Platform Mobile App Development and Shared APIs (Advance Tier). See you there!

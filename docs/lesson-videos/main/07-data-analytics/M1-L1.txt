@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M1-L1 — What Data Analytics Is & Why It Matters
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 1, Lesson 1: What Data Analytics Is and Why It Matters — from raw numbers to decisions that move a business. By the end of this lesson, you'll be able to define data, data analysis and data analytics, explain the four types of analytics: descriptive, diagnostic, predictive, prescriptive, describe what a data analyst does day to day and recognise how Nigerian and global organisations use data to decide. Let's get started.
+
+Moving on to Data Is Everywhere. Every POS transaction, mobile money transfer, WhatsApp order, hospital visit and bus ticket creates data. Organisations that turn that data into decisions grow faster, waste less and serve customers better. For example: m. An analyst finds the pattern in sales data, the manager increases Friday deliveries, and weekly revenue rises. That's analytics: data to insight to action to result.
+
+Let's look at The Four Types of Analytics. Most entry-level analyst work is descriptive and diagnostic. As you grow, you add predictive and prescriptive work — often with data scientists. The table on screen covers Descriptive, Diagnostic, Predictive and Prescriptive. Pro tip: In interviews, when asked about a project, say which type of analytics it was. It shows you understand the value you created.
+
+Next: What a Data Analyst Actually Does. Key points to remember. One: Meets stakeholders to understand the business question. Two: Finds and gathers data from databases, spreadsheets, APIs and surveys. Three: Cleans messy data. Four: Analyses with spreadsheets, SQL and Python.
+
+Now let's talk about Analytics in Nigeria and Beyond. The table on screen covers Banking and fintech, Telecoms, E-commerce and retail and Health. Did you know: The National Bureau of Statistics (NBS), the Central Bank of Nigeria (CBN) and many NGOs publish free datasets — inflation, population, trade, health. These make excellent portfolio projects with local relevance.
+
+Moving on to Data-Driven versus Gut-Driven Decisions. The table on screen covers 'I feel customers prefer red packaging', Decisions by the loudest voice and Problems discovered late. Be careful: Data-informed doesn't mean ignoring experience. The best decisions combine data with domain knowledge and context. Data can be incomplete, biased or outdated.
+
+In class, you'll do a quick activity: Spot the analytics. Then it's your turn with the practical: Analytics in the wild. You'll pick a Nigerian organisation, describe 3 business questions it could answer with data and for each, name the data needed, the type of analytics. What you'll submit: A one-page brief with 3 business questions, data needed, analytics type and one linked dataset.
+
+Let's recap. Today we covered data, analysis and analytics, four types of analytics, the analyst's job and tools, analytics across sectors and data-informed decisions. Remember: insight equals new plus relevant plus actionable, combine data with context and use local public datasets. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Analytical Thinking and Asking the Right Questions. See you there!

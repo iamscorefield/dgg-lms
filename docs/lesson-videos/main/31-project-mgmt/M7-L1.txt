@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M7-L1 — Executive Reporting & Project Dashboards
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 7, Lesson 1: Executive Reporting and Project Dashboards — giving leaders the clarity they need to decide. By the end of this lesson, you'll be able to write executive summaries and steering committee packs, design project dashboards with the right KPIs, visualise schedule, cost and risk clearly and present confidently to senior leaders. Let's get started.
+
+Now let's talk about What Executives Need. Executives are busy and see many projects. They don't need every detail. They need to know: Are we on track? What are the big risks? What do you need from me? Executive reporting turns project complexity into clear, decision-ready information. The table on screen covers Task details, Every risk, Technical language and What we did.
+
+Moving on to The Executive Summary. Follow along with the example on screen. Pro tip: Use BLUF: Bottom Line Up Front. Status, key message and decision needed come first, then supporting details.
+
+Let's look at Dashboard Design. Key points to remember. One: Tools. Two: Keep it to one screen; consistent colours. Three: Show trends, not just snapshots. Four: Automate data refresh where possible. Be careful: Pretty dashboards with wrong or stale data destroy trust. Check data accuracy before each report.
+
+Next: Steering Committee Packs. Here are the key steps. One: Executive summary. Two: Progress versus milestones. Three: Financials. Four: Top risks and issues. Did you know: Experienced PMs send the pack 2 to 3 days before the meeting and brief key members one-on-one. The meeting is then for decisions, not first-time reading.
+
+Now let's talk about Presenting to Senior Leaders. The table on screen covers Start with the headline and ask, Know your numbers cold, Be honest about problems and Offer options with recommendations. In the industry: Strong executive communication is one of the main things separating senior PMs and programme managers from junior coordinators. It's a career accelerator.
+
+In class, you'll do a quick activity: BLUF rewrite. Then it's your turn with the practical: Executive reporting pack. You'll build a one-page project dashboard, include RAG, milestones, budget or EVM, risks and benefits and write an executive summary with a decision request. What you'll submit: dashboard, executive summary, steering pack and presentation.
+
+Let's recap. Today we covered what executives need, executive summaries, dashboards, steering packs and presenting to leaders. Remember: bottom Line Up Front, check data before reporting and pre-brief key members. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Project Closure, Handover and Lessons Learned. See you there!

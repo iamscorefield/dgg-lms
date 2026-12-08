@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M3-L2 — Writing Production-Grade Dockerfiles
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 3, Lesson 2: Writing Production-Grade Dockerfiles — small, fast, secure images with multi-stage builds. By the end of this lesson, you'll be able to write a Dockerfile using core instructions, use layer caching and.dockerignore to speed up builds, shrink and harden images with multi-stage builds and non-root users and tag and push images to a registry. Let's get started.
+
+Now let's talk about Dockerfile Instructions. A Dockerfile is your app's build recipe. 5 GB images full of build tools and secrets. The table on screen covers FROM, WORKDIR, COPY and RUN.
+
+Moving on to Layer Caching. Docker caches each layer. If a layer's inputs haven't changed, it's reused. So copy dependency files first, install, then copy source code — changing code won't re-download every package. Be careful: dockerignore, COPY.. env file and secrets into the image — and anyone who pulls it can read them.
+
+Let's look at Multi-Stage Builds. The build stage has compilers and dev dependencies; the final image only contains what runs in production. Go and Rust apps can even use scratch or distroless images of a few megabytes.
+
+Next: Security Best Practices. Key points to remember. One: Use small, official base images. Two: Run as a non-root user. Three: Never put secrets in the Dockerfile or image. Four: Install only what you need; remove package caches.
+
+Now let's talk about Build, Tag and Push. Follow along with the example on screen. Pro tip: 2) and the Git commit SHA. When something breaks, you'll know exactly which code is running. In the industry: Shrinking images cuts build time, registry costs and attack surface. 1 GB to 140 MB) is a great portfolio talking point.
+
+In class, you'll do a quick activity: Dockerfile review. Then it's your turn with the practical: Containerise your app. You'll containerise the app from your Module 2 mini-project, write a multi-stage Dockerfile with a non-root user and healthcheck and add a.dockerignore and measure image size before and after optimisation. What you'll submit: dockerfile, size comparison, scan report summary and registry link.
+
+Let's recap. Today we covered dockerfile instructions, layer caching and.dockerignore, multi-stage builds, security best practices and build, tag and push. Remember: copy dependency files first, run as non-root and never bake secrets into images. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Volumes, Networks and Registries. See you there!

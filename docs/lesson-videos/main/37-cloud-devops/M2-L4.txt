@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M2-L4 — DNS, Domains & HTTPS/TLS
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 2, Lesson 4: DNS, Domains and HTTPS or TLS — pointing domains at servers and securing traffic with certificates. By the end of this lesson, you'll be able to explain how DNS resolution works, configure common DNS records (A, AAAA, CNAME, MX, TXT), explain how TLS secures HTTPS and obtain and renew free certificates with Let's Encrypt. Let's get started.
+
+Moving on to How DNS Works. ng into IP addresses. When DNS breaks, everything looks 'down' even if servers are fine. Here are the key steps. One: Your device asks a recursive resolver. Two: The resolver asks a root server where.ng lives. Three: It asks the.ng TLD servers where example.ng lives. Four: It asks the domain's authoritative nameservers for the record. Did you know: ng domains are managed by NiRA (Nigeria Internet Registration Association) and sold through accredited registrars. ng domains.
+
+Let's look at DNS Record Types. The table on screen covers A, AAAA, CNAME and MX. Pro tip: Lower the TTL (for example to 300 seconds) a day before migrating a site, so changes spread quickly. Raise it again afterwards.
+
+Next: Managing DNS. Key points to remember. One: Buy the domain at a registrar; manage DNS at the registrar. Two: Cloudflare also offers CDN, DDoS protection and free TLS at the edge. Three: Use dig to verify. Four: Check propagation from multiple locations. Be careful: Don't put a CNAME at the root (apex) of a domain alongside other records — use an A record or a provider ALIAS or flattening feature instead.
+
+Now let's talk about HTTPS and TLS. TLS encrypts traffic between browser and server, proves the server's identity with a certificate, and prevents tampering. HTTPS is simply HTTP over TLS. The table on screen covers Certificate, Private key, Certificate chain and TLS handshake.
+
+Moving on to Free Certificates with Let's Encrypt. Follow along with the example on screen. Pro tip: On AWS, use AWS Certificate Manager (ACM) for free certificates on load balancers and CloudFront — renewal is automatic. In the industry: Expired certificates cause real outages at big companies every year. Automate renewal and set up expiry monitoring.
+
+In class, you'll do a quick activity: DNS detective. Then it's your turn with the practical: Domain plus HTTPS. You'll get a domain or a free subdomain, create an A record pointing to your lab server and verify with dig and a propagation checker. What you'll submit: screenshots of DNS records, dig output, HTTPS padlock and renewal test.
+
+Let's recap. Today we covered how DNS resolution works, DNS record types, managing DNS, HTTPS and TLS and let's Encrypt certificates. Remember: lower TTL before migrations, secure your registrar with MFA and automate certificate renewal. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Deploy a Production Web App with Nginx and HTTPS. See you there!

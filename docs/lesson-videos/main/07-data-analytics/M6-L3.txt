@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M6-L3 — DAX Measures & Interactive Reports
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 6, Lesson 3: DAX Measures and Interactive Reports — calculate KPIs with DAX and make reports people can explore. By the end of this lesson, you'll be able to write core DAX measures with SUM, DIVIDE, CALCULATE and FILTER, use time intelligence for MTD, YTD, prior year and growth, understand filter context and measures versus calculated columns and add slicers, drill-through, tooltips and bookmarks. Let's get started.
+
+Next: Measures versus Calculated Columns. DAX (Data Analysis Expressions) is the formula language of Power BI. Measures are the heart of every good report. The table on screen covers Calculated, Use and Memory. Pro tip: Default to measures. Create calculated columns only when you need to filter, group or slice by the result — and consider doing it in Power Query or SQL instead.
+
+Now let's talk about Core Measures. CALCULATE is the most important DAX function: it evaluates an expression under modified filters. ALL removes filters — useful for 'share of total' calculations.
+
+Moving on to Filter Context. Every visual cell evaluates a measure in its own filter context: the slicers, rows, columns and filters that apply to it. Be careful: Most 'wrong numbers' in Power BI come from misunderstood filter context or bad relationships — not from DAX syntax. Test measures in a simple table visual before using them in fancy charts.
+
+Let's look at Time Intelligence. Follow along with the example on screen. Pro tip: Time intelligence functions need a proper, marked date table with continuous dates. Without it, results are wrong or blank.
+
+Next: Interactivity. The table on screen covers Slicers, Cross-filtering, Drill-down and Drill-through. Did you know: Copilot in Power BI can draft DAX measures and report pages from prompts. Always validate generated measures against known totals before publishing.
+
+In class, you'll do a quick activity: Measure lab. Then it's your turn with the practical: Interactive Power BI report. You'll create at least 12 measures, organise measures in a dedicated measures table with display folders and build two report pages. What you'll submit.pbix report with documented measures, interactive features and a validation note comparing totals.
+
+Let's recap. Today we covered measures versus calculated columns, core DAX measures, filter context, time intelligence and interactive report features. Remember: default to measures, use DIVIDE, not or and validate totals before publishing. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Executive Dashboard Design, Looker Studio and Publishing. See you there!

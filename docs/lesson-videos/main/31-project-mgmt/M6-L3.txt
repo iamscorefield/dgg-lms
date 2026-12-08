@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M6-L3 — Earned Value Management (EVM)
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 6, Lesson 3: Earned Value Management (EVM) — measuring schedule and cost performance objectively. By the end of this lesson, you'll be able to define PV, EV and AC, calculate SV, CV, SPI and CPI, forecast EAC, ETC and VAC and interpret EVM results for decision-making. Let's get started.
+
+Let's look at Why EVM. 'We've spent 50% of the budget' tells you little. Did you complete 50% of the work, or 30%? Earned Value Management combines scope, schedule and cost into one objective view of performance. The table on screen covers PV, EV, AC and BAC.
+
+Next: Variances and Indices. The table on screen covers SV equals EV − PV, CV equals EV − AC, SPI equals EV ÷ PV and CPI equals EV ÷ AC. Pro tip: Memory aid: EV comes first in every formula. Negative variance or an index below 1 means bad news.
+
+Now let's talk about Worked Example. Follow along with the example on screen. Did you know: Research on large defence and government projects found that once a project is about 20% complete, its CPI rarely improves much by the end. Early warning matters.
+
+Moving on to Forecasting. The table on screen covers EAC equals BAC ÷ CPI, ETC equals EAC − AC, VAC equals BAC − EAC and TCPI equals. Be careful: 14) means you'd need to be far more efficient than you've been so far to stay on budget. That's usually unrealistic without changes.
+
+Let's look at Using EVM in Practice. Key points to remember. One: Needs a solid baseline. Two: Measure % complete objectively. Three: Report monthly with trend charts. Four: Explain the 'why' behind the numbers. In the industry: EVM is common in oil and gas, construction, defence and government contracts, and is heavily tested in the PMP exam. Being comfortable with it sets you apart.
+
+In class, you'll do a quick activity: EVM drills. Then it's your turn with the practical: EVM report. You'll use your project budget and schedule, simulate 4 months of progress and actual costs and calculate PV, EV, AC, SV, CV, SPI, CPI, EAC, ETC, VAC each. What you'll submit: EVM spreadsheet, trend chart and interpretation report.
+
+Let's recap. Today we covered PV, EV, AC, BAC, variances and indices, worked example, forecasting and EVM in practice. Remember: EV comes first in formulas, watch CPI trends early and explain the numbers. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Procurement and Vendor Management. See you there!

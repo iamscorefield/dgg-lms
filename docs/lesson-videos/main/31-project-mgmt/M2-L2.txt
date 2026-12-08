@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M2-L2 — Estimating Time, Effort & Cost
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 2, Lesson 2: Estimating Time, Effort and Cost — making realistic estimates you can defend. By the end of this lesson, you'll be able to distinguish effort, duration and cost, apply analogous, parametric, bottom-up and three-point estimating, account for uncertainty, contingency and local factors and present estimates with confidence ranges. Let's get started.
+
+Next: Effort versus Duration versus Cost. Estimates are the foundation of schedules and budgets. Bad estimates cause missed deadlines and overruns. Start by separating three ideas: effort (person-hours of work), duration (calendar time) and cost (money). The table on screen covers Effort, Duration and Cost. Be careful: Effort ≠ duration. A 40-hour task done by someone available 50% of the time takes about 2 weeks, not 1.
+
+Now let's talk about Estimating Techniques. The table on screen covers Analogous, Parametric, Bottom-up and Three-point. For example: Installing a server room: Optimistic 6 days, Most likely 10 days, Pessimistic 20 days. The pessimistic case shows the risk: customs delays on imported equipment.
+
+Moving on to Local Factors That Affect Estimates. The table on screen covers Power supply, Traffic and logistics, FX or naira volatility and Customs and clearing. Pro tip: Add these factors explicitly to your assumptions and risk list. Don't hide them inside padded estimates, because leaders need to see what drives the numbers.
+
+Let's look at Contingency and Ranges. The table on screen covers Contingency reserve, Management reserve, Rough order of magnitude and Definitive estimate. Did you know: Experienced PMs often give estimates as ranges, such as '40 naira–55m, most likely 46 million naira'. Single numbers can create false certainty.
+
+Next: Avoiding Estimating Traps. Key points to remember. One: Optimism bias. Two: Pressure from bosses to give low numbers. Three: Forgetting testing, reviews, documentation and training. Four: Ignoring team availability. In the industry: PMs who keep an 'actuals versus estimates' log become far more accurate over time, and gain credibility with sponsors.
+
+In class, you'll do a quick activity: PERT practice. Then it's your turn with the practical: Estimate sheet. You'll use your WBS work packages, estimate effort with bottom-up and three-point methods and convert to duration based on resource availability. What you'll submit: estimate spreadsheet with effort, duration, cost, contingency and assumptions.
+
+Let's recap. Today we covered effort, duration and cost, estimating techniques, local factors, contingency and ranges and estimating traps. Remember: effort ≠ duration, give ranges, not single numbers and track actuals versus estimates. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Scheduling, Dependencies and the Critical Path. See you there!

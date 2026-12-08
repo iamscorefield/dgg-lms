@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M5-L1 — React Native & Expo Fundamentals
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 5, Lesson 1: React Native and Expo Fundamentals — use your React skills to build real Android and iOS apps. By the end of this lesson, you'll be able to explain how React Native renders native UI, set up an Expo project and run it on a real phone, use core components: View, Text, Image, Pressable, ScrollView, FlatList and style mobile screens with StyleSheet and Flexbox. Let's get started.
+
+Next: Why React Native and Expo. In Nigeria, most people use the internet through Android phones. With React Native, the React skills you already have can build apps for both Android and iOS from one codebase. The table on screen covers Native, React Native plus Expo and Flutter. Did you know: Apps such as Shopify, Discord and Microsoft products use React Native in production. Many African fintech and logistics apps do too, because one team can ship to Android and iOS together.
+
+Now let's talk about Set Up and Run on Your Phone. Follow along with the example on screen. Key points to remember. One: Install Expo Go from the Play Store or App Store to preview. Two: Your phone and computer must be on the same Wi-Fi. Three: For features not in Expo Go, use a development build. Four: An Android emulator. Pro tip: Test on a low- to mid-range Android phone. If your app is smooth there, it will be smooth for most Nigerian users.
+
+Moving on to Core Components. Follow along with the example on screen. The table on screen covers <div>, <p>, <span>, <h1>, <img> and <button>.
+
+Let's look at Layout and Styling on Mobile. Follow along with the example on screen. Key points to remember. One: Flexbox is the default and flexDirection defaults to column. Two: Sizes are unitless density-independent pixels. Three: No CSS cascade. Four: Use SafeAreaView or safe-area insets so content avoids notches and system bars. Be careful: Don't render long lists with ScrollView plus map — every item renders at once and low-end phones lag. FlatList only renders what's visible.
+
+Next: Platform Differences and Accessibility. Follow along with the example on screen. Key points to remember. One: accessibilityLabel on icon-only buttons. Two: accessibilityRole for buttons, links, headers. Three: Touch targets at least 44 to 48 points. Four: Support system font scaling. Pro tip: Your Module 4 auth, Zod schemas and TypeScript types can be shared between web and mobile in a monorepo — one source of truth for both apps.
+
+In class, you'll do a quick activity: Web to native. Then it's your turn with the practical: First mobile screens. You'll create an Expo app with TypeScript and run it on your phone, build a home screen with a header, search TextInput and a 2-column and build a reusable card component with Pressable and accessibility labels. What you'll submit: gitHub repo of the Expo app with screenshots from a real phone.
+
+Let's recap. Today we covered why React Native and Expo, running on a phone, core components, mobile layout and FlatList and platform differences and accessibility. Remember: all text inside <Text>, flatList for long lists and test on mid-range Android. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Navigation, Forms and Device Features with Expo Router. See you there!

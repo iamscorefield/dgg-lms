@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M5-L1 — AI Tools for Executive Assistants & Safe Use
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 5, Lesson 1: AI Tools for Executive Assistants and Safe Use — choosing AI assistants and using them responsibly. By the end of this lesson, you'll be able to identify the main AI tools used by EVAs in 2026, write effective prompts for admin tasks, protect client confidentiality when using AI and build a personal AI prompt library. Let's get started.
+
+Let's look at AI Changes the EVA Role. AI doesn't replace great EVAs — it makes them faster and more valuable. Clients in 2026 increasingly expect assistants who can draft, summarise, research and automate with AI, while applying human judgment and protecting confidentiality. The table on screen covers ChatGPT, Claude, Google Gemini and Microsoft Copilot.
+
+Next: Prompting for Admin Work. Follow along with the example on screen. Pro tip: Give examples of your executive's past emails and ask the AI to match the tone. Then always edit the output — never send AI drafts unread.
+
+Now let's talk about Confidentiality and Safe Use. Key points to remember. One: Follow your client's AI policy. Two: Use business or enterprise plans where data isn't used for training. Three: Don't paste passwords, bank details, ID numbers or health data. Four: Remove or anonymise names and sensitive figures where possible. Be careful: Pasting a confidential contract or investor data into a free AI tool without permission can breach your contract, NDA and data protection law (NDPA or GDPR). When in doubt, ask first.
+
+Moving on to AI Limitations. The table on screen covers Hallucinations, Generic tone, Outdated knowledge and Cultural mistakes. Did you know: Custom GPTs, Claude Projects and Gemini Gems let you save instructions and reference files (like a voice guide) so every draft starts in your executive's style.
+
+Let's look at Building a Prompt Library. Key points to remember. One: Email drafts. Two: Summaries. Three: Research. Four: Documents. In the industry: EVA job posts in 2026 often list 'proficient with ChatGPT or AI tools'. Showing a prompt library and before or after examples in your portfolio is a strong differentiator.
+
+In class, you'll do a quick activity: Prompt improvement. Then it's your turn with the practical: AI prompt library. You'll write 15 reusable prompts across 5 categories, test each prompt and save the best output and write a 1-page personal AI use policy. What you'll submit: prompt library doc, AI use policy and before or after examples.
+
+Let's recap. Today we covered AI tools for EVAs, prompt formula, confidentiality, AI limitations and prompt libraries. Remember: always edit AI drafts, follow client AI policy and verify facts. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI Meeting Notes, Summaries and Action Items. See you there!

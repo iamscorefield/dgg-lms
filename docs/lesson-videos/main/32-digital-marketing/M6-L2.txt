@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M6-L2 — Google Tag Manager & Dashboards
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 6, Lesson 2: Google Tag Manager and Dashboards — control your tracking and turn data into decisions. By the end of this lesson, you'll be able to use Google Tag Manager tags, triggers and variables, track custom events such as WhatsApp clicks and form submissions, build a Looker Studio marketing dashboard and handle consent and privacy in tracking. Let's get started.
+
+Now let's talk about What GTM Does. Google Tag Manager (GTM) lets you add and manage tracking codes — GA4, Meta Pixel, Google Ads, TikTok — from one place, without editing your website code every time. The table on screen covers Tag, Trigger, Variable and Data layer.
+
+Moving on to Tracking WhatsApp Clicks. Here are the key steps. One: In GTM, enable built-in Click variables. Two: Create a trigger. Three: Create a GA4 Event tag. Four: Add a Meta Pixel 'Contact' event tag with the same trigger. Pro tip: In Nigeria, WhatsApp clicks are often the most important conversion. Without tracking them, campaigns look like they 'don't work' even when they do.
+
+Let's look at Forms, Purchases and the Data Layer. Follow along with the example on screen. Key points to remember. One: Use Form Submission triggers or thank-you page views for lead tracking. Two: For e-commerce, use your platform's data layer. Three: Send the same purchase to GA4, Meta and Google Ads tags. Four: Avoid double-counting.
+
+Next: Consent and Privacy. Key points to remember. One: Explain tracking in your privacy or cookie notice. Two: Use a consent banner where required. Three: Implement Google Consent Mode if serving regions requiring consent. Four: Don't send personal data. Be careful: Sending personal data like email addresses or phone numbers into GA4 URLs or events violates Google's policies and creates NDPA risk. Hash data only where platforms explicitly support it (for example enhanced conversions).
+
+Now let's talk about Looker Studio Dashboards. The table on screen covers Overview, Channels, Campaigns and Funnel. Pro tip: Design dashboards for decisions: every chart should answer a question someone actually asks. Fewer, clearer charts beat crowded dashboards.
+
+In class, you'll do a quick activity: GTM preview drill. Then it's your turn with the practical: GTM tracking plus dashboard. You'll install GTM on your landing page and move GA4 into GTM, track WhatsApp clicks, form submissions and one other custom event; send and test in Preview and publish; document versions. What you'll submit: GTM container screenshots, test evidence, Looker Studio dashboard link and privacy notice.
+
+Let's recap. Today we covered what GTM does, tracking WhatsApp clicks, forms, purchases and data layer, consent and privacy and looker Studio dashboards. Remember: always test in Preview, track WhatsApp clicks and never send PII to GA4. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Attribution and Measuring What Really Works. See you there!

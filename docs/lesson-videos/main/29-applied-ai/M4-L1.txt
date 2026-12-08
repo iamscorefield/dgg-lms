@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M4-L1 — AI Video Generation: Text-to-Video & Image-to-Video
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 4, Lesson 1: AI Video Generation: Text-to-Video and Image-to-Video — create cinematic clips from words and images. By the end of this lesson, you'll be able to compare leading AI video generators and their strengths, write effective video prompts with shots, motion and audio, use image-to-video for consistency and control and plan multi-shot sequences and manage credits efficiently. Let's get started.
+
+Moving on to The AI Video Landscape (2026). AI video went from wobbly experiments to near-cinematic clips with synchronised sound in under three years. For creators and brands, it means ad concepts, B-roll and storytelling without cameras, crews or locations. The table on screen covers Google Veo, OpenAI Sora, Runway and Kling. Pro tip: Most tools generate 5 to 10 second clips at a time. Great AI videos are built from many short shots edited together — like real filmmaking.
+
+Let's look at Writing Video Prompts. Follow along with the example on screen. The table on screen covers Shot type, Subject and action, Setting and Camera motion.
+
+Next: Image-to-Video for Control. Image-to-video gives far more control than text-to-video — especially for brand products, recurring characters and exact compositions. Here are the key steps. One: Create a perfect still frame with an image tool. Two: Upload it as the first frame. Three: Prompt only the motion. Four: Generate several takes; choose the best.
+
+Now let's talk about Planning Multi-Shot Videos. The table on screen covers 1, 2, 3 and 4. Pro tip: Write a shot list before generating anything. It saves credits, keeps the story clear and makes editing faster.
+
+Moving on to Limits, Ethics and Disclosure. Key points to remember. One: Physics glitches, morphing objects and odd hands still occur. Two: Brand logos and on-screen text are unreliable. Three: Platforms like TikTok, YouTube and Meta require or encourage labelling realistic AI-generated. Four: Never create deepfakes of real people, fake news footage or misleading testimonials. Did you know: Nigerian creators are using AI video for skits, music video visuals, explainer content and ads — but audiences quickly notice and reject low-effort 'AI slop'. Story, humour and cultural authenticity still win.
+
+In class, you'll do a quick activity: Prompt to clip. Then it's your turn with the practical: 15-second AI brand spot. You'll pick a Nigerian brand or your own business, write a 5-shot shot list and prompts and create key frames with an image tool, then animate with image-to-video. What you'll submit: 15-second AI brand video, shot list, prompts, key frames and a short production log.
+
+Let's recap. Today we covered AI video tools, video prompt structure, image-to-video control, shot lists and credits and limits, ethics and disclosure. Remember: plan shots before generating, use image-to-video for consistency and label realistic AI content. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI Voice, Narration and Audio Production. See you there!

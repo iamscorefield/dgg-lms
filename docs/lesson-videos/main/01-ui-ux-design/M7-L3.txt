@@ -1,0 +1,20 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M7-L3 — Working in a Product Team: Agile, Metrics & Stakeholders
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 7, Lesson 3: Working in a Product Team: Agile, Metrics and Stakeholders — understand how designers work day to day with PMs, engineers and the business. By the end of this lesson, you'll be able to explain how designers fit into Agile or Scrum teams, work effectively with product managers, engineers and stakeholders, measure design success with product metrics and A or B tests and present design work and handle disagreement professionally. Let's get started.
+
+Next: The Product Trio. In most product companies, decisions are made by three roles working closely together: the product manager, the designer and the tech lead. The table on screen covers Product Manager, Product Designer and Tech Lead or Engineer.
+
+Now let's talk about Agile and Scrum for Designers. The table on screen covers Sprint planning, Daily stand-up, Backlog refinement and Sprint review or demo. Pro tip: Work about one sprint ahead of development (dual-track Agile): discover and design next sprint's features while developers build this sprint's.
+
+Moving on to Measuring Design Success. Google's HEART framework is a helpful guide: Happiness, Engagement, Adoption, Retention, Task success. The table on screen covers Conversion rate, Task success or time, Retention and Drop-off.
+
+Let's look at A or B Testing and Analytics. An A or B test shows two versions to different users at the same time and measures which performs better. It turns design debates into evidence. Key points to remember. One: Test one change at a time. Two: Run long enough to get enough users. Three: Decide the success metric before starting. Four: Analytics tools. For example: Version A: 'Create account' button. Version B: 'Start saving — it's free'. After 2 weeks with 10,000 visitors each, B had a 9% higher sign-up rate, so the team shipped B. Be careful: Session recording tools capture user behaviour. Mask sensitive fields (PINs, card numbers) and follow NDPA 2023 privacy rules.
+
+Next: Stakeholders and Disagreement. Here are the key steps. One: Understand their goal first. Two: Bring evidence. Three: Offer options with trade-offs instead of a single 'my way'. Four: Propose a test when opinions differ. For example: ' The CEO wants more brand trust. You propose trust signals — CBN licence badge, NDIC insurance note, customer count — which test better than a bigger logo.
+
+Now let's talk about Remote Collaboration. Key points to remember. One: Write clearly. Two: Record Loom walkthroughs instead of long meetings. Three: Use comments in Figma with @mentions and resolve them when done. Four: Respect time zones. Pro tip: In remote teams, reliability is your reputation. Meeting deadlines, communicating early about delays and having a stable internet backup (MiFi, second network) matter as much as design skill.
+
+In class, you'll do a quick activity: Stakeholder role-play. Then it's your turn with the practical: Design impact plan. You'll for your main project, define 3 success metrics using HEART, design an A or B test for one key screen and create a mini sprint plan. What you'll submit: metrics plan, A or B test plan, sprint board link, Loom video link and a one-page collaboration note.
+
+Let's recap. Today we covered the product trio, agile and Scrum for designers, design metrics and HEART, A or B testing and analytics, stakeholders and disagreement and remote collaboration. Remember: work one sprint ahead, bring evidence, offer options and keep a work log of impact. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Your Job-Ready UX Portfolio and Career Launch. See you there!

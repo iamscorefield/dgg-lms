@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M2-L3 — Networking Fundamentals for DevOps
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 2, Lesson 3: Networking Fundamentals for DevOps — IP addresses, subnets, ports, protocols and troubleshooting. By the end of this lesson, you'll be able to explain IP addressing, CIDR and subnets, understand ports, protocols and the request path, configure firewall rules correctly and troubleshoot connectivity with common tools. Let's get started.
+
+Now let's talk about IP Addresses and CIDR. Every cloud architecture is built on networking. When something 'can't connect', a DevOps engineer must know whether it's DNS, routing, a firewall or the app itself. The table on screen covers IPv4 address, Private ranges, Public IP and CIDR or 16.
+
+Moving on to Ports and Protocols. The table on screen covers 22, 53, 80 and 443.
+
+Let's look at The Path of a Web Request. Here are the key steps. One: Browser asks DNS for the IP of shop.example.ng. Two: Browser opens a TCP connection to that IP on port 443. Three: TLS handshake creates an encrypted connection. Four: Request passes cloud firewall. Did you know: Every step is a possible failure point. Thinking in this order — DNS, network, firewall, proxy, app, database — is how experienced engineers troubleshoot quickly.
+
+Next: Firewalls: Security Groups, NACLs and ufw. The table on screen covers Load balancer SG, App server SG, Database SG and Admin access. Be careful: 0 or 0 is a classic breach cause. Databases belong in private subnets, reachable only from the app.
+
+Now let's talk about Troubleshooting Tools. Follow along with the example on screen. In the industry: 'It works on localhost but not from the internet' is one of the most common DevOps tickets. 1 only, or a missing firewall rule.
+
+In class, you'll do a quick activity: Subnet plan. Then it's your turn with the practical: Network troubleshooting lab. You'll on your lab server, run a small app on port 3000, use ss -tulpn to confirm it's listening and on which address and try reaching it from your laptop; fix the bind address and firewall. What you'll submit: subnet or security group plan and a troubleshooting log with commands and findings.
+
+Let's recap. Today we covered IP addresses and CIDR, ports and protocols, the path of a web request, firewalls and security groups and troubleshooting tools. Remember: troubleshoot in request order, keep databases private and check what address the app binds to. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: DNS, Domains and HTTPS or TLS. See you there!

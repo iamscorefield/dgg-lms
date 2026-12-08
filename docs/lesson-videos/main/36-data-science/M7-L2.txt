@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M7-L2 — Time-Series Analysis & Forecasting
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 7, Lesson 2: Time-Series Analysis and Forecasting — predicting demand, sales and prices over time. By the end of this lesson, you'll be able to decompose time series into trend, seasonality and noise, build baseline, statistical and ML forecasting models, validate forecasts with time-based backtesting and communicate forecasts with uncertainty. Let's get started.
+
+Let's look at Time Series Basics. Forecasting answers questions every business asks: how much stock to order, how many staff to roster, what cash flow to expect. A time series is data recorded in time order — daily sales, monthly inflation, hourly electricity load. The table on screen covers Trend, Seasonality, Cycles and Noise.
+
+Next: Exploring and Decomposing. Follow along with the example on screen. Pro tip: ). Gaps silently break many forecasting methods.
+
+Now let's talk about Baselines and Statistical Models. Follow along with the example on screen. The table on screen covers Naive, Seasonal naive, Moving average and Exponential smoothing. Be careful: Always compare against the seasonal naive baseline. Surprisingly often, complex models fail to beat it.
+
+Moving on to Machine Learning for Forecasting. Gradient-boosted trees with lag, rolling and calendar features are often top performers, especially when forecasting many products or stores at once. Add holidays and promotions as features.
+
+Let's look at Backtesting and Uncertainty. Key points to remember. One: Backtest with rolling origins. Two: Measure MAE, RMSE, MAPE or sMAPE or WAPE per horizon. Three: Provide prediction intervals. Four: Monitor forecasts against actuals and retrain regularly. In the industry: FMCG distributors, pharmacies, airlines and power distribution companies in Nigeria rely on forecasts.
+
+In class, you'll do a quick activity: Spot the patterns. Then it's your turn with the practical: Sales forecasting project. You'll use a retail sales dataset, explore and decompose the series and build seasonal naive, Holt-Winters and a gradient boosting model with lag features. What you'll submit: forecasting notebook with backtest table, forecast chart and manager summary.
+
+Let's recap. Today we covered time series basics, exploring and decomposing, baselines and statistical models, machine learning for forecasting and backtesting and uncertainty. Remember: beat the seasonal naive, shift before rolling and forecast ranges, not points. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Deploying Predictive Pipelines and MLOps. See you there!

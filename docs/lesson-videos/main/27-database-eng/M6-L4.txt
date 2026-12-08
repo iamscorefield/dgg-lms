@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M6-L4 — Maintenance, VACUUM & Monitoring
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 6, Lesson 4: Maintenance, VACUUM and Monitoring — keeping a busy database healthy. By the end of this lesson, you'll be able to explain MVCC, dead tuples and VACUUM, tune autovacuum and handle bloat, use connection pooling and monitor key database health metrics. Let's get started.
+
+Next: MVCC and Dead Tuples. When PostgreSQL updates or deletes a row, it doesn't overwrite it — it creates a new version and marks the old one as dead (MVCC). VACUUM cleans up dead rows so space can be reused. Without it, tables bloat and queries slow down. The table on screen covers VACUUM, VACUUM ANALYZE, VACUUM FULL and Autovacuum.
+
+Now let's talk about Autovacuum and Bloat. Follow along with the example on screen. Be careful: Avoid VACUUM FULL on busy production tables — it locks the table. Use pg_repack to remove bloat online instead.
+
+Moving on to Connection Management. Key points to remember. One: Each PostgreSQL connection is a process using memory. Two: Serverless functions and autoscaled apps can open connections rapidly. Three: Use a pooler. Four: Transaction pooling mode suits most web apps. Did you know: 'Too many connections' errors during traffic spikes are often fixed with a connection pooler rather than a bigger server.
+
+Let's look at Key Metrics to Monitor. Follow along with the example on screen. The table on screen covers CPU, memory, disk I or O, free disk, Active connections, Cache hit ratio and Slow queries or p95 latency.
+
+Next: Monitoring Tools and Tuning Basics. Key points to remember. One: shared_buffers ~25% of RAM. Two: effective_cache_size ~50 to 75% of RAM. Three: work_mem. Four: random_page_cost lower. In the industry: On-call DBAs live by their dashboards and alerts. Knowing what 'normal' looks like for your database is how you catch problems before customers do.
+
+In class, you'll do a quick activity: Watch bloat happen. Then it's your turn with the practical: Health check toolkit. You'll write a health-check SQL script, tune autovacuum for one busy table and set up PgBouncer. What you'll submit: health_check.sql, config notes, screenshots and maintenance checklist.
+
+Let's recap. Today we covered MVCC and dead tuples, autovacuum and bloat, connection pooling, key metrics and monitoring and tuning. Remember: avoid VACUUM FULL on busy tables, use a connection pooler and change one setting at a time. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Migrations, Backups, High Availability and Production Database Capstone. See you there!

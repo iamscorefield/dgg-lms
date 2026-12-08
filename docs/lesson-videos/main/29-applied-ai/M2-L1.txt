@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M2-L1 — AI-Powered Research & Verification
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 2, Lesson 1: AI-Powered Research and Verification — find, synthesise and verify information faster without being fooled. By the end of this lesson, you'll be able to use AI search and deep research modes to gather information with sources, analyse your own documents with NotebookLM and file uploads, verify claims, statistics and citations systematically and produce a well-sourced research brief. Let's get started.
+
+Now let's talk about Three Ways to Research with AI. Research used to mean hours of searching and reading. AI can now gather, read and summarise dozens of sources in minutes — but only a disciplined researcher can tell good findings from confident nonsense. The table on screen covers AI search, Deep research and Grounded document research. Pro tip: Use AI search for quick facts, deep research for landscape reports, and grounded tools when accuracy against specific documents (policies, contracts, reports) matters most.
+
+Moving on to Writing Research Prompts. Follow along with the example on screen. Key points to remember. One: Specify geography, timeframe and audience. Two: Ask for sources on every number. Three: Request disagreements and gaps, not just a neat story. Four: Ask for primary-research questions.
+
+Let's look at NotebookLM and Document Analysis. NotebookLM (Google) lets you upload PDFs, Google Docs, websites and YouTube links, then ask questions answered only from those sources — with clickable citations. It can also produce study guides, briefing docs, mind maps and audio 'podcast' overviews. Here are the key steps. One: Create a notebook. Two: Add sources. Three: Ask. Four: Generate a briefing doc and a FAQ. Pro tip: For long PDFs (annual reports, policy documents), ask for a structured summary first, then drill into sections with targeted questions.
+
+Next: The Verification Workflow. Key points to remember. One: Open every cited link. Two: Check the date. Three: Check the source quality. Four: Triangulate important numbers with at least two independent sources. Be careful: AI tools have cited non-existent court cases, reports and statistics. Professionals have faced public embarrassment and sanctions for submitting unverified AI citations. Verification isn't optional.
+
+Now let's talk about From Findings to a Research Brief. The table on screen covers Question, Key findings, Data table and Implications. Did you know: A two-page, well-sourced research brief produced in an afternoon with AI is a deliverable consultants charge good money for — if the facts hold up.
+
+In class, you'll do a quick activity: Citation check race. Then it's your turn with the practical: Research brief with verified sources. You'll pick a business question relevant to Nigeria, run AI search, one deep research report and a NotebookLM notebook and verify every statistic and citation; keep a source log. What you'll submit: two-page research brief, source log with verification status, and a short reflection.
+
+Let's recap. Today we covered AI search, deep research and grounded research, writing research prompts, notebookLM, verification workflow and research brief structure. Remember: open every citation, triangulate key numbers and prefer official Nigerian data sources. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI Writing Workflows for Professional Content. See you there!

@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M5-L3 — Connecting Mobile to Your API: Data, Auth & Offline
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 5, Lesson 3: Connecting Mobile to Your API: Data, Auth and Offline — sync live data securely and handle bad networks gracefully. By the end of this lesson, you'll be able to fetch and cache server data with TanStack Query, authenticate mobile users and store tokens securely, handle loading, errors, retries and offline states and share types and validation between web, mobile and API. Let's get started.
+
+Moving on to One API, Many Clients. js API from Modules 3 to 4 can now serve the web app, the mobile app and partners. The mobile app is just another client — it must be treated as untrusted, just like a browser. Be careful: EXPO_PUBLIC_ variables are bundled into the app and can be extracted by anyone. Never put secret keys (Paystack secret, database URLs) in a mobile app — keep them on your server.
+
+Let's look at Server State with TanStack Query. Follow along with the example on screen. Key points to remember. One: Caching. Two: Automatic retries for flaky networks. Three: Pull-to-refresh with refetch. Four: invalidateQueries keeps lists up to date after mutations.
+
+Next: Mobile Authentication. Here are the key steps. One: User logs. Two: Server returns a short-lived access token and a longer-lived refresh token. Three: App stores tokens in expo-secure-store. Four: Every API call sends Authorization. Pro tip: Many auth libraries (for example Better Auth, Supabase Auth, Clerk) provide Expo or React Native integrations that handle secure storage and refresh for you. Use them — but understand the flow above.
+
+Now let's talk about Designing for Unreliable Networks. Follow along with the example on screen. The table on screen covers Slow 3G, Request fails, Offline and Payment request times out. Be careful: Retrying a 'create payment' or 'send money' request after a timeout can charge the user twice. Use idempotency keys on the server (Module 6) and check transaction status before retrying.
+
+Moving on to Sharing Code Across Web, Mobile and API. Define a Zod schema once (for example CreateOrderSchema) and use it to validate on the server, the web form and the mobile form. Change it once — all three update, and TypeScript flags any mismatch.
+
+In class, you'll do a quick activity: Bad network test. Then it's your turn with the practical: Connect mobile to your API. You'll point your Expo app at your Module 4 API, implement login and store tokens in SecureStore, with logout and load products and orders with TanStack Query. What you'll submit: repo (or monorepo) with an authenticated mobile app using live API data, offline handling and a shared schema.
+
+Let's recap. Today we covered typed API client, tanStack Query for server state, mobile auth and secure tokens, unreliable networks and offline and sharing code in a monorepo. Remember: no secrets in the app bundle, secureStore for tokens and never blindly retry payments. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Testing, Building and Publishing Mobile Apps. See you there!

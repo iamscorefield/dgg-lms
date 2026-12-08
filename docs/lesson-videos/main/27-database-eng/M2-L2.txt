@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M2-L2 — Constraints & Data Integrity
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 2, Lesson 2: Constraints and Data Integrity — NOT NULL, UNIQUE, CHECK, DEFAULT and foreign keys. By the end of this lesson, you'll be able to apply NOT NULL, UNIQUE, CHECK and DEFAULT constraints, enforce referential integrity with foreign keys, add and modify constraints on existing tables and use constraints to encode business rules. Let's get started.
+
+Now let's talk about Why Constraints. Applications have bugs; people make typos; scripts go wrong. Constraints are the database's last line of defence — rules it enforces on every write, no matter which app or person sends the data. The table on screen covers NOT NULL, UNIQUE, PRIMARY KEY and FOREIGN KEY.
+
+Moving on to Constraints in Action. Follow along with the example on screen. Pro tip: Name your constraints (CONSTRAINT wallets_balance_nonnegative CHECK …). Clear names make error messages and migrations much easier.
+
+Let's look at Business Rules as Constraints. The table on screen covers Exam scores 0 to 100, End date after start date, Nigerian phone format and One active wallet per user. Did you know: Paystack and Flutterwave can send the same webhook more than once. A UNIQUE constraint on the payment reference stops duplicate credits — a real-world fintech safeguard.
+
+Next: Adding Constraints to Existing Tables. Follow along with the example on screen. Be careful: Adding a constraint fails if existing data breaks it.
+
+Now let's talk about NULL Handling. Key points to remember. One: NULL means 'unknown or missing'. Two: NULL equals NULL is not true; use IS NULL or IS NOT. Three: UNIQUE allows multiple NULLs in Postgres. Four: Aggregates like AVG ignore NULLs. In the industry: Database engineers push business rules into constraints because every app, script and admin tool is then forced to respect them. It prevents whole classes of production incidents.
+
+In class, you'll do a quick activity: Break the rules. Then it's your turn with the practical: Constrain your schema. You'll add NOT NULL, UNIQUE, CHECK and DEFAULT constraints to your school_db, encode at least 6 business rules as named constraints and write a test script of invalid inserts that should fail. What you'll submit: updated schema.sql, constraint test script and error screenshots.
+
+Let's recap. Today we covered why constraints, constraints in action, business rules, altering constraints and NULL handling. Remember: name constraints, UNIQUE payment references and use IS NULL. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: INSERT and SELECT: Adding and Querying Data. See you there!

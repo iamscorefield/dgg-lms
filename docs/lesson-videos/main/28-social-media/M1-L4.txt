@@ -1,0 +1,18 @@
+Social Media Management & Brand Growth: Content Strategy, Reels, Ads & Analytics
+M1-L4 — The Social Media Manager's Toolkit, Workflow & Account Security
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Social Media Management and Brand Growth. Welcome to Module 1, Lesson 4: The Social Media Manager's Toolkit, Workflow and Account Security — tools, approval workflows and keeping client accounts safe. By the end of this lesson, you'll be able to choose tools for planning, design, video, scheduling and analytics, set up a client content workflow from idea to approval to publishing, organise client assets and access professionally and protect accounts from hacking and recover them if compromised. Let's get started.
+
+Now let's talk about The 2026 SMM Tool Stack. Professional social media managers don't work from their phone gallery and memory. They use a simple, repeatable tool stack that saves hours every week and makes them look organised to clients. The table on screen covers Planning and calendars, Design, Video editing and Scheduling.
+
+Moving on to The Content Workflow. Here are the key steps. One: Ideas backlog. Two: Plan. Three: Create. Four: Review. Pro tip: Use a status column: Idea to Drafting to Ready for review to Changes requested to Approved to Scheduled to Posted. You and the client always know where everything is.
+
+Let's look at Client Approvals and Assets. The table on screen covers Approve in batches, Set a rule, Limit revision rounds and One shared folder per client. For example: ClientName or 01-Brand-Kit or 02-Raw-Footage or 2026 to 01 or 03-Final-Posts or 2026 to 01 or 04-Reports or 05-Contracts-Invoices or
+
+Next: Account Security. Hacked Instagram accounts are a common crisis for Nigerian businesses. Losing a 20,000-follower account can wipe out a brand's main sales channel overnight. Security is part of the job. Key points to remember. One: Two-factor authentication on every account. Two: Unique, strong passwords stored in a password manager. Three: Access through Meta Business Portfolio roles, not shared logins. Four: Save backup codes offline. Be careful: Common scams: fake 'copyright violation' or 'blue tick verification' DMs and emails with links, and people asking for the 6-digit code sent to your phone.
+
+Now let's talk about If an Account Is Hacked. Here are the key steps. One: Check the email inbox for a security message from Instagram or Meta. Two: Use the official recovery flow. Three: Complete video selfie verification if offered. Four: Warn followers from other channels. In the industry: Experienced managers include an 'account security setup' in their onboarding checklist. Clients trust you more when you protect their business, not just post for it.
+
+In class, you'll do a quick activity: Security check. Then it's your turn with the practical: Build your SMM workspace. You'll create a client folder structure in Google Drive for your course brand, build a content calendar board in Notion, Trello or Google Sheets and set up a Canva brand kit with logo, colours and fonts. What you'll submit: folder structure, calendar board, brand kit and onboarding checklist (screenshots or links).
+
+Let's recap. Today we covered the SMM tool stack, the 8-step content workflow, client approvals and asset management, account security and recovering hacked accounts. Remember: batch approvals weekly or monthly, never share passwords — use roles and use authenticator-app 2FA. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Content Pillars, Audience Personas and 30-Day Content Calendars. See you there!

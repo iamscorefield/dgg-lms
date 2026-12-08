@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M5-L1 — Backlinks & Authority Fundamentals
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 5, Lesson 1: Backlinks and Authority Fundamentals — why links still matter and how to judge link quality. By the end of this lesson, you'll be able to explain how backlinks influence rankings, evaluate link quality and relevance, understand link attributes (follow, nofollow, sponsored, ugc) and analyse a backlink profile with free tools. Let's get started.
+
+Let's look at What Are Backlinks. A backlink is a link from another website to yours. Search engines treat quality backlinks as votes of confidence: if respected sites link to you, your content is probably trustworthy and useful. Links remain one of the strongest signals for competitive keywords. The table on screen covers Backlinks, Brand mentions, Reviews and Social signals.
+
+Next: Link Quality. The table on screen covers Relevant site in your industry, Real audience and traffic, Editorially given in content and Natural anchor text. Pro tip: ' If it could send real visitors or build reputation, it's probably a good link.
+
+Now let's talk about Link Attributes. The table on screen covers (none) or dofollow, rel equals 'nofollow', rel equals 'sponsored' and rel equals 'ugc'. Did you know: Nofollow links can still be valuable. They bring traffic, brand visibility and often lead to other natural links. A healthy profile has a natural mix.
+
+Moving on to Authority Metrics. The table on screen covers Domain Rating, Authority Score, Domain Authority and Referring domains. Be careful: DR or DA are not Google metrics. They're useful estimates, but don't buy links just because a site has a high score. Check relevance and real traffic.
+
+Let's look at Analysing a Backlink Profile. Here are the key steps. One: Use Search Console to Links. Two: Use Ahrefs Webmaster Tools. Three: Review top referring domains. Four: Review anchor text distribution. In the industry: Competitor backlink gap analysis, finding sites that link to competitors but not to you, is one of the most practical ways to build a link-building target list.
+
+In class, you'll do a quick activity: Good link or bad link?. Then it's your turn with the practical: Backlink profile analysis. You'll analyse your practice or client site's backlinks, analyse 3 competitors' backlinks and summarise referring domains, anchors and quality. What you'll submit: backlink analysis spreadsheet and findings summary with 20 opportunities.
+
+Let's recap. Today we covered what backlinks are, link quality, link attributes, authority metrics and backlink analysis. Remember: relevance over raw scores, referring domains matter and find competitor link gaps. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: White-Hat Link Building Tactics. See you there!

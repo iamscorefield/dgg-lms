@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M2-L2 — Store Setup, Structure & Policies
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 2, Lesson 2: Store Setup, Structure and Policies — building the foundation of a trustworthy store. By the end of this lesson, you'll be able to configure core store settings, add products and collections, build navigation and essential pages and write clear store policies. Let's get started.
+
+Next: Core Settings. Before design, get the foundations right: store details, currency, taxes, shipping zones, checkout settings and notifications. Mistakes here cause failed orders and confused customers. Key points to remember. One: Store name, contact email, phone or WhatsApp, address. Two: Currency. Three: Time zone. Four: Units.
+
+Now let's talk about Adding Products and Collections. Here are the key steps. One: Add products manually or import your catalog CSV. Two: Fill in title, description, images, price, compare-at price and cost. Three: Add variants with SKUs, stock and weights. Four: Set SEO title, meta description and URL handle.
+
+Moving on to Navigation and Essential Pages. Follow along with the example on screen. The table on screen covers Home, Collection pages, Product pages and About.
+
+Let's look at Writing Store Policies. The table on screen covers Shipping, Returns and refunds, Privacy and Terms of service. Did you know: A clear, visible returns policy increases trust and often increases sales, even though some customers will use it.
+
+Next: Trust Elements. Key points to remember. One: Real contact details and WhatsApp button. Two: Customer reviews with photos. Three: Secure payment badges. Four: Clear delivery timelines and fees. In the industry: Because of online scam fears, Nigerian shoppers often check a brand's Instagram, reviews and contact details before paying. Make trust signals visible on every key page.
+
+In class, you'll do a quick activity: Trust audit. Then it's your turn with the practical: Store foundation. You'll configure core settings in your platform, add at least 10 products with variants and 4 collections and build the main menu and footer menu. What you'll submit: store link or screenshots showing products, navigation, pages and policies.
+
+Let's recap. Today we covered core settings, products and collections, navigation and pages, policies and trust elements. Remember: get the foundations right first, write honest, clear policies and make trust visible. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Theme Customization and Brand Design. See you there!

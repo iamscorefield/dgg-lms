@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M5-L5 — Trends, Seasonality & Forecasting
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 5, Lesson 5: Trends, Seasonality and Forecasting — spot patterns over time and make sensible forecasts. By the end of this lesson, you'll be able to decompose time series into trend, seasonality and noise, use moving averages and growth comparisons to read trends, create simple forecasts in Excel and Python and communicate forecast uncertainty and assumptions. Let's get started.
+
+Now let's talk about Reading Time Series. Businesses want to know: are we growing, is this month unusual, and what should we plan for next quarter? Time series analysis answers these questions. The table on screen covers Trend, Seasonality, Cycles and Noise.
+
+Moving on to Smoothing and Comparing. Follow along with the example on screen. Pro tip: Compare like with like: this December versus last December (YoY), not December versus November. Seasonal businesses look 'amazing' every December and 'terrible' every January otherwise.
+
+Let's look at Forecasting in Excel. Follow along with the example on screen. Here are the key steps. One: Put dates in one column and values in another. Two: Select both to Data to Forecast Sheet. Three: Choose the end date and confidence interval. Four: Excel uses exponential smoothing. Be careful: Forecasts assume the future resembles the past. Big shocks (currency devaluation, policy changes, fuel price changes) break that assumption — adjust with business judgement and scenarios.
+
+Next: Forecasting in Python. Follow along with the example on screen. Key points to remember. One: Always backtest. Two: Start simple. Three: Seasonal models need at least two full seasons of history.
+
+Now let's talk about Communicating Forecasts. The table on screen covers Point forecast, Range, Assumptions and Scenarios.
+
+In class, you'll do a quick activity: Season spotting. Then it's your turn with the practical: Forecast with scenarios. You'll take at least 2 to 3 years of monthly data, plot, smooth and decompose it; describe trend and seasonality and forecast 6 months with Excel Forecast Sheet and with Python ETS. What you'll submit: workbook or notebook with decomposition, two forecasts, backtest error and a one-page forecast memo.
+
+Let's recap. Today we covered time series components, smoothing and YoY comparisons, excel forecasting, python forecasting and backtesting and communicating uncertainty. Remember: compare like with like (YoY), backtest every forecast and always give a range and assumptions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, Interactive Data Visualization and Executive Dashboard Design. See you there!

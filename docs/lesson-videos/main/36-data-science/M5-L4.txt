@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M5-L4 — Imbalanced Data, Fraud & Churn Modelling
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 5, Lesson 4: Imbalanced Data, Fraud and Churn Modelling — building useful models when the important class is rare. By the end of this lesson, you'll be able to recognise why accuracy fails on imbalanced data, apply class weighting, resampling and SMOTE correctly, build cost-sensitive models and thresholds and design end-to-end fraud and churn modelling workflows. Let's get started.
+
+Moving on to The Imbalance Problem. 7% accurate — and completely useless. Many high-value problems (fraud, default, churn, equipment failure) are imbalanced. The table on screen covers Card or transfer fraud, Loan default, Monthly churn and Insurance claims fraud. Be careful: Never use accuracy alone on imbalanced data. Use precision, recall, F1, PR AUC and cost-based metrics (Module 6).
+
+Let's look at Techniques for Imbalance. Follow along with the example on screen. The table on screen covers Class weights, Random undersampling, Random oversampling and SMOTE.
+
+Next: Cost-Sensitive Decisions. Follow along with the example on screen. For example: A missed fraud costs on average 180,000. nairaReviewing a flagged transaction costs 1,500 nairain analyst time and some customer friction. 5.
+
+Now let's talk about Fraud Modelling Workflow. Here are the key steps. One: Engineer behavioural features. Two: Split by time. Three: Train a boosted model with class weights; tune the threshold by cost. Four: Combine with business rules and analyst review queues. Did you know: Fraud labels arrive late — chargebacks and complaints can take weeks. Teams account for this 'label delay' when building training data.
+
+Moving on to Churn Modelling Workflow. Key points to remember. One: Define churn precisely. Two: Build features from a observation window and label from a later outcome. Three: Rank customers by churn probability; target the top deciles. Four: Better still, combine churn risk with customer value. In the industry: Telcos, banks and fintechs in Nigeria run churn and fraud models continuously. The best data scientists connect model output to concrete actions and measure the money saved.
+
+In class, you'll do a quick activity: The 99% accurate model. Then it's your turn with the practical: Fraud detection model. You'll use a public credit card or mobile money fraud dataset, compare class weights, undersampling and SMOTE with a boosted model and evaluate with precision, recall and PR AUC. What you'll submit: notebook with comparison, cost analysis and workflow write-up.
+
+Let's recap. Today we covered the imbalance problem, techniques for imbalance, cost-sensitive decisions, fraud modelling workflow and churn modelling workflow. Remember: never trust accuracy alone, resample only training data and choose thresholds by cost. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, Model Evaluation, Cross-Validation and Hyperparameter Optimization. See you there!

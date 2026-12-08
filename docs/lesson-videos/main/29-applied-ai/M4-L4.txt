@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M4-L4 — Short-Form Content: Scripting, Editing & Distribution
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 4, Lesson 4: Short-Form Content: Scripting, Editing and Distribution — make Reels, TikToks and Shorts that people actually watch. By the end of this lesson, you'll be able to write short-form scripts with strong hooks and retention, edit efficiently with CapCut and Descript AI features, repurpose long content into multiple short clips and publish, measure and improve across platforms. Let's get started.
+
+Now let's talk about Hooks and Retention. On TikTok, Reels and Shorts, you have about two seconds to stop the scroll. AI can generate dozens of hooks and scripts — your job is to pick the ones with real insight and personality. The table on screen covers Bold claim, Question, Pattern interrupt and Mistake.
+
+Moving on to Script Structures. The table on screen covers Hook – Value – CTA, Problem – Agitate – Solve, Before – After – Bridge and Story loop. Pro tip: Ask AI to rewrite your script 'for retention: cut every sentence that doesn't add value, add a curiosity gap before each tip'. Then read it aloud and trim again.
+
+Let's look at AI Editing with CapCut and Descript. The table on screen covers Auto captions, Remove filler words or silences, Text-based editing and Auto reframe. Be careful: Check auto-captions carefully — Nigerian names, places and Pidgin are often transcribed wrongly. Errors look unprofessional.
+
+Next: Repurposing Content. Here are the key steps. One: Record one long piece. Two: Transcribe with AI; ask for the 10 most clip-worthy moments with timestamps. Three: Cut clips with an AI clipper or manually in CapCut. Four: Add hooks, captions and B-roll. For example: A Lagos career coach records a 45-minute Instagram Live.
+
+Now let's talk about Publishing and Measuring. The table on screen covers 3-second view rate or hook rate, Average watch time or retention graph, Shares and saves and Comments. Pro tip: Post consistently and test one variable at a time (hook, length, format, time). Use AI to summarise your analytics weekly and suggest next experiments.
+
+In class, you'll do a quick activity: Hook battle. Then it's your turn with the practical: Short-form content sprint. You'll record or source a 10 to 20 minute long-form video, use AI to find highlights and produce 5 short clips with hooks and write captions and hashtags for each platform. What you'll submit: 5 edited short-form clips, scripts or hooks, platform captions and one-week analytics review.
+
+Let's recap. Today we covered hooks and retention, script structures, AI editing tools, repurposing content and publishing and measuring. Remember: win the first two seconds, always check auto-captions and test one variable at a time. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Standard Tier Mini-Project: AI-Powered Media Campaign. See you there!

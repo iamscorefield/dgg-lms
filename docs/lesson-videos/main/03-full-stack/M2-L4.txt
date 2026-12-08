@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M2-L4 — Data Fetching, Server Actions & Forms in Next.js
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 2, Lesson 4: Data Fetching, Server Actions and Forms in Next.js — read and write data the modern Next.js way. By the end of this lesson, you'll be able to fetch data in Server Components and control freshness, create API route handlers, handle form submissions with Server Actions and useActionState and validate input with Zod and revalidate pages after changes. Let's get started.
+
+Let's look at Fetching Data on the Server. js you can fetch data right inside an async Server Component — no useEffect, no loading spinners for the first render, no exposed API keys. The table on screen covers Rarely changes, Changes often and Personal. Be careful: Never cache personal data in a shared cache. js versions — always check the docs for your version.
+
+Next: Route Handlers (API Endpoints). js app — useful for webhooks, mobile apps and third parties. Pro tip: js UI needs an API (mobile app, webhook). For your own forms and buttons, Server Actions are simpler.
+
+Now let's talk about Server Actions. A Server Action is an async function marked 'use server' that runs on the server but can be called from a form or button. No API route needed. Be careful: Server Actions are public HTTP endpoints. Always validate input and check authentication or permissions inside the action — never trust the client.
+
+Moving on to Forms with useActionState. Follow along with the example on screen. Key points to remember. One: Forms work even before JavaScript loads. Two: pending lets you disable the button and show progress. Three: Validation errors come back from the server per field. Four: revalidatePath or revalidateTag refresh cached pages after data changes.
+
+Let's look at Environment Variables and AI-Assisted Development. js versions. Check generated code against current docs (for example async params, Server Actions, App Router versus old Pages Router). Be careful: Anything prefixed NEXT_PUBLIC_ is bundled into the browser JavaScript and visible to everyone. Never put secret keys there.
+
+In class, you'll do a quick activity: Fetch strategy. Then it's your turn with the practical: Data-driven Next.js features. You'll add a or products page fetching from a public API with revalidate, create GET and POST route handlers at or api or dishes and build a contact or enquiry form using a Server Action, Zod validation. What you'll submit: updated GitHub repo with server data fetching, route handlers and a validated Server Action form.
+
+Let's recap. Today we covered server-side fetching and freshness, route handlers, server Actions, useActionState forms with Zod, environment variables and checking AI-generated Next.js code. Remember: validate in every Server Action, never cache personal data publicly and NEXT_PUBLIC_ means public. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Basic Tier Mini-Project: Build and Deploy a Next.js Business Website. See you there!

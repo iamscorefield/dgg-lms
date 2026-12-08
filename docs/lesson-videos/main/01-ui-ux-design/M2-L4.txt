@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M2-L4 — Responsive Grids, Constraints & Basic Tier Mini-Project
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 2, Lesson 4: Responsive Grids, Constraints and Basic Tier Mini-Project — design for every screen size and ship your first complete project. By the end of this lesson, you'll be able to set up column grids for mobile, tablet and desktop, use constraints so elements behave when frames resize, adapt one design across breakpoints and complete the Basic Tier mini-project: a responsive landing page and sign-up screen. Let's get started.
+
+Let's look at Breakpoints: Designing for Every Screen. In Nigeria, over 80% of web traffic comes from phones. ' You must design for both. The table on screen covers Mobile, Tablet and Laptop or Desktop. Pro tip: Design mobile first. It forces you to prioritise the essential content; scaling up is much easier than squeezing down.
+
+Next: Layout Grids in Figma. Here are the key steps. One: Select a frame and click plus next to Layout grid. Two: Change Grid to Columns. Three: Set count. Four: Add a second Rows or 8px baseline grid if you want vertical. For example: On a 12-column grid, the headline and text span columns 1 to 6, the phone mock-up spans 8 to 12, and the sign-up button aligns to column 1's left edge. Did you know: The 12-column grid is popular because 12 divides into 2, 3, 4 and 6 — making halves, thirds and quarters easy.
+
+Now let's talk about Constraints: How Elements Behave When Resized. Constraints tell a layer what to do when its parent frame (not using auto layout) is resized: stay pinned left, right, centre, stretch, or scale. The table on screen covers Left or Top, Right, Left and Right and Center. Pro tip: Use auto layout for content that flows (lists, cards, forms) and constraints for things pinned to edges (floating buttons, bottom nav, overlays).
+
+Moving on to Adapting One Design Across Breakpoints. Key points to remember. One: Mobile, tablet and desktop frames exist. Two: Each frame has the right column grid. Three: Content aligns to columns. Four: Typography adjusts per breakpoint. Be careful: Don't just shrink the desktop design. Tap targets must be at least 44×44pt (iOS) or 48×48dp (Android), and text must stay readable.
+
+Let's look at Basic Tier Mini-Project Brief. This project proves you can complete the Basic Tier on your own. It goes straight into your portfolio. Here are the key steps. One: Foundations. Two: Landing page. Three: Landing page. Four: Sign-up screen.
+
+In class, you'll do a quick activity: Grid setup sprint. Then it's your turn with the practical: Basic Tier Mini-Project: SaveSmart. You'll complete the brief on the previous page, organise your file and self-check against the rubric and the accessibility checklist. What you'll submit: figma link with the SaveSmart desktop and mobile landing page, mobile sign-up screen, components page and a 150-word design rationale.
+
+Let's recap. Today we covered breakpoints and mobile-first design, column grids in Figma, constraints, adapting layouts across breakpoints and the Basic Tier mini-project. Remember: design mobile first, auto layout for flow, constraints for pinning and 44pt minimum touch targets. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, UX Research, User Flows and Information Architecture (Standard Tier). See you there!

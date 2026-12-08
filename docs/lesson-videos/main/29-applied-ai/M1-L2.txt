@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M1-L2 — The 2026 AI Tool Landscape & Choosing the Right Tool
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 1, Lesson 2: The 2026 AI Tool Landscape and Choosing the Right Tool — know which assistant, model and app fits each job. By the end of this lesson, you'll be able to compare leading AI assistants and their strengths, choose tools by task: text, research, images, video, voice and automation, evaluate cost, data policy and access constraints in Nigeria and set up an efficient personal AI toolkit. Let's get started.
+
+Moving on to The Major AI Assistants. There's no single 'best AI'. Professionals use the right tool for each job — and update their toolkit as models improve every few months. The table on screen covers ChatGPT, Claude, Gemini and Microsoft Copilot. Pro tip: Model names and rankings change constantly. Learn the skills (prompting, verification, workflows) — they transfer to whatever tool leads next year.
+
+Let's look at Tools by Task. You'll learn each category in depth: images in Module 3, video and voice in Module 4, assistants and knowledge bases in Module 5, and automation in Module 6. The table on screen covers Writing and reasoning, Research with sources, Images and Video.
+
+Next: Free versus Paid and Nigerian Realities. The table on screen covers Cost, Payments, Limits and Data. Pro tip: Share costs smartly and legally: some tools offer team plans, student discounts or startup credits. Never buy or share stolen accounts — they get banned and can expose your data.
+
+Now let's talk about How to Evaluate a Tool. Key points to remember. One: Output quality on YOUR real tasks. Two: Speed and usage limits. Three: Data and privacy policy. Four: Commercial usage rights for generated content. For example: ' Run it in three assistants, score each on tone, accuracy, creativity and need for edits (1 to 5), then pick a default writing tool.
+
+Moving on to Your Personal AI Toolkit. The table on screen covers Main assistant, Second opinion, Research and Design. Did you know: Using two different models to check each other ('second opinion') catches many errors — especially for facts, calculations and important documents.
+
+In class, you'll do a quick activity: Tool shoot-out. Then it's your turn with the practical: Build your AI toolkit. You'll test at least 3 assistants on 3 real tasks from your work, score them with the evaluation checklist and choose your toolkit. What you'll submit: tool comparison scorecard, personal toolkit table with justifications, and a prompt library document.
+
+Let's recap. Today we covered major AI assistants, tools by task, costs and Nigerian payment realities, evaluating tools and building a personal toolkit. Remember: test on your real tasks, use a second model to cross-check and start free; upgrade one tool at a time. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Structured Prompt Engineering. See you there!

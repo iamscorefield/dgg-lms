@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M2-L3 — Theme Customization & Brand Design
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 2, Lesson 3: Theme Customization and Brand Design — making the store look and feel like the brand. By the end of this lesson, you'll be able to choose and install a suitable theme, customise sections, colours and typography, design a high-converting homepage and make safe code edits when needed. Let's get started.
+
+Now let's talk about Choosing a Theme. A theme controls your store's look and layout. Choose for speed, mobile UX and features first, and looks second, because colours and fonts are easy to change. Key points to remember. One: Fast loading. Two: Excellent mobile layout. Three: Supports your catalog size. Four: Built-in features you need. Pro tip: Shopify's free 'Dawn'-style themes are fast and well-maintained, and a great starting point. Only buy a premium theme if you need specific features.
+
+Moving on to Brand Basics in the Theme. The table on screen covers Logo, Colours, Typography and Imagery.
+
+Let's look at Homepage Structure. Here are the key steps. One: Announcement bar. Two: Header. Three: Hero. Four: Featured collections or categories. Be careful: Avoid huge auto-playing sliders with many slides. They slow pages down and most users never see slides 2 to 5. A single strong hero usually performs better.
+
+Next: Customising Sections. Follow along with the example on screen. The table on screen covers Edit homepage sections, Product page layout, Colours and fonts and Menus. Be careful: Before editing theme code, duplicate the theme or use a child theme. Test on the copy, then publish. This protects the live store.
+
+Now let's talk about Accessibility and Performance. Key points to remember. One: Text contrast meets readability standards. Two: Alt text on images. Three: Buttons large enough to tap. Four: Limit apps or plugins. In the industry: Many Nigerian shoppers use mid-range Android phones on mobile data. A store that's fast on your office Wi-Fi may be painfully slow for customers, so test realistically.
+
+In class, you'll do a quick activity: Homepage teardown. Then it's your turn with the practical: Branded storefront. You'll install and duplicate a theme, apply brand logo, colours and fonts and build the homepage with at least 7 sections. What you'll submit: store link or screenshots (desktop and mobile) plus speed test result.
+
+Let's recap. Today we covered choosing themes, brand basics, homepage structure, customising sections and accessibility and performance. Remember: choose themes for speed and mobile, duplicate before code edits and test on real phones. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mobile-First UX and High-Converting Product Pages. See you there!

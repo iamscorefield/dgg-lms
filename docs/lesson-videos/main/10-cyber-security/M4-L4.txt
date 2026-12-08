@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M4-L4 — System Hardening: Linux, Windows, Servers & Databases
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 4, Lesson 4: System Hardening: Linux, Windows, Servers and Databases — reduce the attack surface of every machine you manage. By the end of this lesson, you'll be able to apply hardening principles and CIS Benchmarks, harden a Linux server: users, SSH, updates, firewall, services, harden Windows endpoints with built-in security features and secure web servers, databases and containers. Let's get started.
+
+Moving on to Hardening Principles. Hardening means removing everything unnecessary and configuring what's left securely. Fewer services, fewer accounts and fewer permissions mean fewer ways in. Key points to remember. One: Patch operating systems and software promptly. Two: Remove or disable unused services, ports, software and accounts. Three: Change all default passwords and settings. Four: Least privilege for users and services. Pro tip: CIS Benchmarks are free, detailed hardening guides for Windows, Ubuntu, nginx, PostgreSQL, Docker, cloud platforms and more. Tools like OpenSCAP, Lynis and CIS-CAT Lite can check compliance.
+
+Let's look at Hardening a Linux Server. Follow along with the example on screen. Key points to remember. One: Check file permissions on sensitive files. Two: Use separate service accounts with minimal permissions. Three: Enable auditd for detailed security logging. Four: Keep time synced.
+
+Next: Hardening Windows Endpoints. The table on screen covers Windows Update or Intune or WSUS, Microsoft Defender Antivirus plus Defender for Endpoint, BitLocker and Windows Firewall. Be careful: Users working as local administrators every day is one of the biggest Windows risks: any malware they run gets full control of the machine.
+
+Now let's talk about Web Servers, Databases and Containers. Follow along with the example on screen. The table on screen covers nginx or Apache, PostgreSQL or MySQL, Docker or containers and Cloud.
+
+Moving on to Patch and Configuration Management. Here are the key steps. One: Maintain an inventory of systems and software versions. Two: Subscribe to vendor and CISA or ngCERT advisories. Three: Prioritise patches by severity and exploitation. Four: Test patches on non-production first where possible. Did you know: Many major breaches exploited vulnerabilities for which patches had been available for months. Fast, reliable patching is one of the most effective security controls there is.
+
+In class, you'll do a quick activity: Hardening checklist race. Then it's your turn with the practical: Harden your lab servers. You'll run Lynis on your Ubuntu VM and save the baseline report, apply hardening and harden nginx with the configuration shown and verify headers with curl -I. What you'll submit: before or after Lynis reports, configuration evidence, Trivy summary and a server hardening standard.
+
+Let's recap. Today we covered hardening principles and CIS Benchmarks, linux server hardening, windows endpoint hardening, web server, database and container hardening and patch management. Remember: remove what you don't need, no daily admin accounts and measure with Lynis before and after. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Standard Tier Mini-Project: Web App Security Assessment. See you there!

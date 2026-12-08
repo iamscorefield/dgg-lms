@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M3-L1 — How AI Image Generation Works & the Tool Landscape
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 3, Lesson 1: How AI Image Generation Works and the Tool Landscape — understand diffusion models and pick the right image tool for each job. By the end of this lesson, you'll be able to explain how diffusion models turn text prompts into images, compare leading image tools and their strengths, understand resolution, aspect ratios, seeds and styles and recognise the limits of AI images (text, hands, likeness, brand accuracy). Let's get started.
+
+Moving on to From Noise to Image. AI image generators can produce in seconds what once took a photoshoot or a day of design work. Knowing how they work helps you control them instead of hoping for luck. Here are the key steps. One: Training. Two: Diffusion. Three: Guidance. Four: Native multimodal models. Pro tip: Because generation starts from random noise, the same prompt gives different results each time. Generate several variations and choose — that's normal professional practice.
+
+Let's look at The Image Tool Landscape (2026). The table on screen covers ChatGPT image generation, Google Gemini image models, Midjourney and Adobe Firefly or Photoshop.
+
+Next: Key Settings and Concepts. The table on screen covers Aspect ratio, Resolution or upscaling, Seed and Style or stylise.
+
+Now let's talk about Limits and Common Failures. Key points to remember. One: Text in images. Two: Hands, teeth and crowds. Three: Exact products and logos. Four: Representation. Be careful: Never generate fake images of real people, fake news photos, or images implying endorsements that don't exist. Misleading imagery can breach consumer protection rules (FCCPA) and advertising codes (ARCON), and damage trust.
+
+Moving on to Choosing the Right Tool. The table on screen covers Quick Instagram promo with text, Premium campaign visual, Product photo variations and Remove or replace background. Did you know: Professional AI designers rarely use one tool end to end. A typical pipeline: generate in one tool, edit in another, finish layout and text in Canva or Photoshop.
+
+In class, you'll do a quick activity: Tool comparison. Then it's your turn with the practical: Image tool scorecard. You'll create accounts on at least 3 image tools, generate images for 4 briefs and test 4 aspect ratios. What you'll submit: image tool scorecard with sample outputs, settings used and recommendations.
+
+Let's recap. Today we covered how diffusion models work, image tool landscape, aspect ratios, seeds and references, common failures and ethics and choosing the right tool. Remember: generate variations and choose, check every letter in AI text and never fake real people or endorsements. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Prompting for Images: Style, Composition and Consistency. See you there!

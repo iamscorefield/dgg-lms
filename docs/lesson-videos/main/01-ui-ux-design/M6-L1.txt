@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M6-L1 — Design System Foundations: Tokens, Atomic Design & Documentation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 6, Lesson 1: Design System Foundations: Tokens, Atomic Design and Documentation — understand how big product teams stay consistent across hundreds of screens. By the end of this lesson, you'll be able to define a design system and how it differs from a style guide or UI kit, apply atomic design to organise components, structure design tokens in primitive, semantic and component layers and plan documentation and governance for a design system. Let's get started.
+
+Moving on to What Is a Design System. When a company has 10 designers and 50 developers working on one product, consistency doesn't happen by accident. It happens through a design system. The table on screen covers Style guide, UI kit, Pattern library and Design system. Did you know: UK Design System.
+
+Let's look at Atomic Design. Brad Frost's atomic design organises UI from the smallest parts up: The table on screen covers Atoms, Molecules, Organisms and Templates. Pro tip: You don't need to label everything 'atom' or 'molecule' in Figma. Use the thinking: build small, reliable parts and combine them.
+
+Next: Design Tokens: Three Layers. Design tokens are named values for design decisions — colours, spacing, radius, typography, shadows — that can be shared between Figma and code. For example: A brand refresh changes action colour from green to teal. You update one semantic token, and every button, link and active tab updates in design and code — no hunting through 300 screens. Did you know: The W3C Design Tokens Community Group published a standard format for tokens (JSON), so tools like Figma, Tokens Studio and Style Dictionary can exchange tokens reliably.
+
+Now let's talk about Documentation That People Use. A component without documentation will be misused. Each component page should include: Key points to remember. One: Short description and when to use it. Two: When NOT to use it. Three: Anatomy diagram with labelled parts. Four: Variants and states. Pro tip: Many teams document directly in Figma (a documentation page per component) and also in a website using tools like Storybook, Zeroheight or Supernova.
+
+Moving on to Governance: Keeping It Alive. Key points to remember. One: A contribution process. Two: Versioning and changelogs. Three: Deprecation. Four: Regular reviews with developers. Be careful: The most common design system failure is building it once and never maintaining it. Budget time every sprint for system work.
+
+In class, you'll do a quick activity: Design system safari. Then it's your turn with the practical: Token architecture. You'll audit your project file, reduce them to a primitive set and create semantic tokens with clear role names. What you'll submit: A token table (primitive to semantic to component) and a one-page Button documentation in Figma.
+
+Let's recap. Today we covered design system versus style guide versus UI kit, atomic design, primitive, semantic and component tokens, documentation essentials and governance models. Remember: name tokens by role, document when NOT to use and maintain the system every sprint. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Component Variants and Properties. See you there!

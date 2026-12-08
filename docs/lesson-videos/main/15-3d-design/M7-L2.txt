@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M7-L2 — Compositing & Render Passes
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 7, Lesson 2: Compositing and Render Passes — polishing renders in post-production. By the end of this lesson, you'll be able to use view layers and render passes, composite in Blender's node-based compositor, use Cryptomatte for selective adjustments and grade colour and add final effects. Let's get started.
+
+Now let's talk about Why Composite. Compositing combines and adjusts rendered layers after rendering. Instead of re-rendering for every small change, you tweak glow, colour, shadows or backgrounds in minutes. The table on screen covers Combined, Diffuse or Glossy or Transmission, Emission and Mist or Z.
+
+Moving on to View Layers. View layers render different collections separately — for example product on one layer, background and props on another — so you can adjust them independently. Here are the key steps. One: Create view layers in the top-right dropdown. Two: Include or exclude collections per layer. Three: Enable needed passes per layer in View Layer Properties. Four: Render; each layer appears as a Render Layers node in the compositor.
+
+Let's look at Compositor Basics. The table on screen covers Render Layers, Alpha Over, Glare and Color Balance or Curves. Pro tip: Enable 'Backdrop' in the compositor to see results live, and use Viewer nodes (Ctrl plus Shift plus click with Node Wrangler) to preview any stage.
+
+Next: Cryptomatte and Selective Grading. Key points to remember. One: Enable Cryptomatte. Two: Add a Cryptomatte node and pick objects with the eyedropper. Three: Use the mask to brighten the product, desaturate the background or glow. Four: Combine masks with Mix nodes for precise control. Did you know: Brand teams frequently request 'make the label pop a bit more' late in projects. With Cryptomatte, that's a two-minute compositing tweak — not a full re-render.
+
+Now let's talk about Colour Grading and Finishing. Key points to remember. One: Balance exposure and contrast first. Two: Match brand colours. Three: Add subtle glow to highlights and emissive parts. Four: Use a gentle vignette to focus attention. In the industry: Many studios render passes from Blender and composite in Nuke, After Effects or DaVinci Resolve Fusion. Knowing passes and EXRs makes you compatible with professional pipelines.
+
+In class, you'll do a quick activity: Pass breakdown. Then it's your turn with the practical: Composited hero shot. You'll set up view layers for product and environment, enable passes and Cryptomatte and composite. What you'll submit: compositor node tree screenshot and before or after images.
+
+Let's recap. Today we covered why composite, view layers, compositor basics, cryptomatte and colour grading. Remember: fix in comp, not re-render, use Cryptomatte masks and grade consistently. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Editing, Sound Design and Delivery. See you there!

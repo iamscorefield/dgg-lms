@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M4-L2 — High-Fidelity Mobile UI: Patterns, Components & Polish
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 4, Lesson 2: High-Fidelity Mobile UI: Patterns, Components and Polish — turn wireframes into screens that look ready to ship. By the end of this lesson, you'll be able to apply iOS and Material Design 3 platform patterns, convert wireframes into polished high-fidelity screens, design forms, inputs and feedback that users trust and use icons, images and illustration consistently. Let's get started.
+
+Moving on to Platform Patterns: iOS versus Android. Users already know how apps work. Following platform patterns means they don't have to learn yours. The table on screen covers Main navigation, Back, Primary font and Touch target. Pro tip: Download the official iOS and Material 3 UI kits from the Figma Community and study the components before inventing your own.
+
+Let's look at From Wireframe to High Fidelity. Here are the key steps. One: Duplicate your wireframe page and rename it 'UI'. Two: Swap grey components for your styled components. Three: Apply text styles and colour variables from your Foundations. Four: Add real images, icons and brand illustrations. For example: Wireframe: grey box with 'Balance 245,800 naira'. Hi-fi: brand-green gradient card, white H1 amount with an eye icon to hide it, small caption 'Available balance', and two pill buttons 'Add money' and 'Send' with icons. Pro tip: Add depth subtly: one or two shadow styles and slight surface colour differences. Heavy shadows look dated.
+
+Next: Forms and Inputs Users Trust. Every input component needs states: default, focused, filled, error, disabled — build them as component variants (you'll master variants in Module 6). The table on screen covers Visible labels above inputs, Right keyboard, Inline validation after the field and Helpful error text. Be careful: For money, always show the currency symbol, use thousands separators (1,250,000 naira) and confirm the amount and recipient name before sending.
+
+Now let's talk about Feedback, Icons and Imagery. Key points to remember. One: Feedback. Two: Icons. Three: Icons plus labels. Four: Imagery. Pro tip: co), Unsplash and Pexels searches like 'Lagos', 'Nigerian woman phone'. Always check the licence.
+
+Moving on to Polish Checklist. Key points to remember. One: All text uses text styles. Two: All colours use variables. Three: Spacing on the 8-point scale. Four: Consistent corner radius. Did you know: Design teams often do a 'pixel polish' pass at the end where they zoom to 400% and fix misaligned items by 1px. Users may not notice each fix, but they feel the overall quality.
+
+In class, you'll do a quick activity: Platform spotting. Then it's your turn with the practical: High-fidelity flow. You'll turn your Module 4 Lesson 1 wireframes into high-fidelity screens, use your Foundations styles, variables and components and design the input states. What you'll submit: A Figma 'UI' page with the complete high-fidelity mobile flow and its states.
+
+Let's recap. Today we covered iOS and Material 3 patterns, wireframe-to-hi-fi process, trustworthy forms and inputs, feedback, icons and imagery and the polish checklist. Remember: follow platform patterns, labels above inputs and one icon set. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: UX Writing and Microcopy: Words That Make Interfaces Work. See you there!

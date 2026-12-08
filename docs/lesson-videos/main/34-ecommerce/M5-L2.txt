@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M5-L2 — Product Page & Checkout Optimization
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 5, Lesson 2: Product Page and Checkout Optimization — removing friction at the moment of decision. By the end of this lesson, you'll be able to identify why shoppers abandon checkout, optimise cart and checkout pages, use social proof and urgency ethically and optimise payment and delivery options at checkout. Let's get started.
+
+Moving on to Why Shoppers Abandon. Baymard Institute's research puts the average documented cart abandonment rate at about 70%. Many reasons are fixable checkout problems, not lack of interest. The table on screen covers Unexpected extra costs, Forced account creation, Long or complicated checkout and Didn't trust site with payment.
+
+Let's look at Cart Page Optimization. Key points to remember. One: Clear product images, variants and prices in cart. Two: Easy quantity edits and remove buttons. Three: Delivery estimate or fee shown or estimated. Four: Free shipping progress bar. Pro tip: Consider a slide-out cart drawer so shoppers can keep browsing without leaving the page, which is popular on mobile.
+
+Next: Checkout Optimization. The table on screen covers Guest checkout, Form fields, Address and Delivery options. Be careful: Never hide fees until the last step. Surprise costs are a top reason for abandonment and destroy trust.
+
+Now let's talk about Social Proof and Ethical Urgency. The table on screen covers Reviews and ratings, 'Bestseller' badges, Low stock indicators and Countdown timers. Be careful: Fake reviews, fake scarcity and fake countdown timers are deceptive. They can breach consumer protection rules (FCCPC) and destroy trust when discovered.
+
+Moving on to Product Page Conversion Boosters. Key points to remember. One: Video showing product in use. Two: Comparison tables for similar products. Three: FAQ accordion addressing top objections. Four: Guarantee statements. In the industry: Nigerian stores that add a visible 'Pay with transfer' option, clear delivery timelines and real customer videos often see conversion improvements because they address local trust concerns.
+
+In class, you'll do a quick activity: Checkout walkthrough. Then it's your turn with the practical: Checkout optimisation. You'll implement 5 cart improvements, simplify the checkout and add delivery and payment clarity. What you'll submit: before or after screenshots, change list and checkout timing comparison.
+
+Let's recap. Today we covered why shoppers abandon, cart optimisation, checkout optimisation, ethical social proof and product page boosters. Remember: never hide fees, always allow guest checkout and only genuine urgency. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Upsells, Cross-Sells and Bundles (AOV). See you there!

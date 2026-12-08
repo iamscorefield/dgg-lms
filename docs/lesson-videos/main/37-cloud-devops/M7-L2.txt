@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M7-L2 — Incident Response, SLOs & Postmortems
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 7, Lesson 2: Incident Response, SLOs and Postmortems — handling outages calmly and learning from them. By the end of this lesson, you'll be able to define SLIs, SLOs and error budgets, run an incident with clear roles and communication, restore service quickly with mitigation first and write blameless postmortems. Let's get started.
+
+Moving on to SLIs, SLOs and Error Budgets. No system is 100% reliable — and chasing 100% is wasteful. Site Reliability Engineering (SRE) sets explicit reliability targets so teams know when to ship features and when to fix stability. The table on screen covers SLI, SLO, SLA and Error budget. Pro tip: If the error budget is used up, pause risky releases and invest in reliability. If there's plenty left, ship faster.
+
+Let's look at Incident Roles and Severity. The table on screen covers Incident Commander, Operations or Tech lead, Communications lead and Scribe.
+
+Next: The Incident Lifecycle. Here are the key steps. One: Detect. Two: Declare. Three: Mitigate. Four: Communicate. Be careful: Don't hunt for the root cause while customers are down. If the problem started after a deploy, roll back first and investigate afterwards.
+
+Now let's talk about Blameless Postmortems. Blameless means focusing on systems and processes, not individuals. If one person's mistake caused an outage, the real question is why the system allowed that mistake through. The table on screen covers Summary, Impact, Timeline and Root cause and contributing factors.
+
+Moving on to On-Call and Runbooks. Key points to remember. One: Fair on-call rotation with handover notes. Two: Paging tool. Three: Runbook for every paging alert. Four: Status page for customers. In the industry: When a bank app or payment gateway goes down in Nigeria, social media notices within minutes. Calm, well-run incident response and honest communication protect customer trust.
+
+In class, you'll do a quick activity: Incident simulation. Then it's your turn with the practical: SLOs and postmortem. You'll define 2 SLIs and SLOs for your capstone app and calculate, write runbooks for your two most important alerts and break your staging app. What you'll submit: SLO document, two runbooks and a postmortem in your repo.
+
+Let's recap. Today we covered SLIs, SLOs and error budgets, incident roles and severity, incident lifecycle, blameless postmortems and on-call and runbooks. Remember: mitigate first, communicate on a schedule and blame systems, not people. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Backup, Disaster Recovery, Security Hardening and Cost Optimisation. See you there!

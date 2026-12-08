@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M3-L3 — Common Table Expressions (CTEs)
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 3, Lesson 3: Common Table Expressions (CTEs) — readable multi-step queries and recursive CTEs. By the end of this lesson, you'll be able to write queries with WITH clauses, chain multiple CTEs for step-by-step logic, use recursive CTEs for hierarchies and use data-modifying CTEs carefully. Let's get started.
+
+Let's look at What Is a CTE. A Common Table Expression (WITH clause) names a temporary result you can use in the main query. CTEs turn complicated nested subqueries into readable, step-by-step logic — like writing a recipe.
+
+Next: Chaining CTEs. Follow along with the example on screen. Pro tip: Name each CTE after what it contains (customer_spend, segmented). Anyone reading the query can follow the logic top to bottom.
+
+Now let's talk about Recursive CTEs. Follow along with the example on screen.
+
+Moving on to CTEs versus Subqueries versus Temp Tables. Key points to remember. One: Since PostgreSQL 12, simple CTEs are inlined. Two: Use WITH … AS MATERIALIZED to force computing once. Three: Use AS NOT MATERIALIZED to force inlining.
+
+Let's look at Data-Modifying CTEs. Follow along with the example on screen. Be careful: Data-modifying CTEs are powerful — test them on a copy first and run inside a transaction so you can roll back. In the industry: Most analytics and reporting SQL in modern teams is written as chains of CTEs — they're also how tools like dbt structure data models.
+
+In class, you'll do a quick activity: Untangle the nest. Then it's your turn with the practical: CTE reports. You'll write a customer segmentation report with chained CTEs, write a month-over-month revenue report using CTEs and build a category tree table and query it with a recursive CTE. What you'll submit: ctes.sql with outputs.
+
+Let's recap. Today we covered CTE basics, chaining CTEs, recursive CTEs, CTE versus alternatives and data-modifying CTEs. Remember: name CTEs clearly, anchor plus recursive step and test modifying CTEs in transactions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Window Functions. See you there!

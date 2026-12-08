@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M2-L4 — To-Be Design & Process Automation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 2, Lesson 4: To-Be Design and Process Automation — redesigning work to be faster, cheaper and better. By the end of this lesson, you'll be able to apply redesign principles to create To-Be processes, choose appropriate automation approaches, build a simple automated workflow and estimate the impact of improvements. Let's get started.
+
+Now let's talk about Redesign Principles. The To-Be process is the improved future state. Fix the process first, then automate. Automating a bad process just produces bad results faster. The table on screen covers Eliminate, Simplify, Integrate and Automate.
+
+Moving on to Automation Options. The table on screen covers Workflow or low-code, RPA, System integration and BPM platforms. Be careful: AI and automation must follow data protection rules (NDPA) and keep human oversight for high-impact decisions such as loan rejections. Document controls and audit trails.
+
+Let's look at Example: Before versus After. The table on screen covers Application, Identity check, Document review and Approval. Did you know: Combining simple changes such as parallel steps, delegated approvals and self-service often delivers bigger gains than one expensive new system.
+
+Next: Building a Simple Flow (Power Automate). Follow along with the example on screen. Pro tip: Start with a small, high-volume, rule-based process. Quick wins build confidence and support for bigger automation projects.
+
+Now let's talk about Estimating Impact. The table on screen covers Cycle time, Rework rate, Staff hours per case and Cost per case. In the industry: Process and automation analysts who can quantify savings, like 'this saves roughly 6 million naira a month', get attention and budget from executives.
+
+In class, you'll do a quick activity: Redesign sprint. Then it's your turn with the practical: To-Be process and automation. You'll redesign your process as a To-Be BPMN model, create a before or after comparison table and build one simple automated flow. What you'll submit: to-Be BPMN, comparison table, working flow screenshots, impact estimate and controls list.
+
+Let's recap. Today we covered redesign principles, automation options, before versus after, building a flow and estimating impact. Remember: fix, then automate, start with quick wins and keep human oversight. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Process Improvement Study. See you there!

@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M6-L2 — Building Checkout: Initialise, Pay & Verify
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 6, Lesson 2: Building Checkout: Initialise, Pay and Verify — implement a secure end-to-end checkout with Paystack and Flutterwave. By the end of this lesson, you'll be able to initialise transactions on the server with correct amounts, redirect or open the gateway checkout from web and mobile, verify transactions server-side and update orders and handle abandoned, failed and duplicate payments. Let's get started.
+
+Now let's talk about Step 1: Initialise on the Server. The server — never the client — decides the amount. A customer can edit anything in their browser, including a price.
+
+Moving on to Step 2: The Customer Pays. Follow along with the example on screen. The table on screen covers Redirect, Inline popup and Mobile. Pro tip: Show the customer the exact amount and what it's for before redirecting. Clear expectations reduce abandoned payments and disputes.
+
+Let's look at Step 3: Verify Before Giving Value. Follow along with the example on screen. Key points to remember. One: Status is success. Two: Amount equals the amount you stored. Three: Currency is correct. Four: Reference belongs to this order or user.
+
+Next: The Callback Page. The callback gives fast feedback, but customers sometimes close the tab or lose network before returning. That's why the webhook (next lesson) must also call the same verifyAndFulfil function.
+
+Now let's talk about Flutterwave and Handling Edge Cases. Flutterwave follows the same pattern: create a payment on the server, redirect to the hosted link, then verify the transaction via its verify endpoint, checking status, amount, currency and your tx_ref. Always follow the current API version in their docs. The table on screen covers Customer abandons checkout, Customer pays twice, Amount mismatch and Gateway down. Be careful: Never reuse a reference for a new payment attempt. Most gateways reject duplicate references — and reusing them breaks your audit trail.
+
+In class, you'll do a quick activity: Attack the checkout. Then it's your turn with the practical: Working test-mode checkout. You'll implement server-side initialisation with Paystack, redirect to checkout and build the callback page and implement verifyAndFulfil with amount or currency checks and idempotency. What you'll submit: repo with a working test-mode checkout, verification logic, tests and a short screen recording of a successful test payment.
+
+Let's recap. Today we covered server-side initialisation, redirect, popup and mobile checkout, safe verification and fulfilment, callback pages and flutterwave and edge cases. Remember: the server sets the amount, check status, amount, currency, reference and new reference per attempt. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Webhooks: Secure, Reliable Event Processing. See you there!

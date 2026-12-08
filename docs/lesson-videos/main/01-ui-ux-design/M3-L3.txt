@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M3-L3 — Information Architecture, Sitemaps & User Flows
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 3, Lesson 3: Information Architecture, Sitemaps and User Flows — structure content and journeys so users never get lost. By the end of this lesson, you'll be able to explain information architecture and its key components, run a card sort to understand users' mental models, create a sitemap for an app or website and draw task flows and user flows with standard notation. Let's get started.
+
+Moving on to What Is Information Architecture. If users can't find it, it doesn't exist. Information architecture (IA) decides where everything lives and what it's called. The table on screen covers Organisation, Labelling, Navigation and Search. Pro tip: Use the words your users use. If interviews show people say 'send money', don't label the button 'Initiate Transfer'.
+
+Let's look at Card Sorting. Card sorting asks users to group topics into categories that make sense to them — revealing their mental model. Here are the key steps. One: List 20 to 40 content items or features on cards. Two: Ask 10 to 15 users to sort them. Three: Look for groups most users agree on. Four: Use the results to shape your navigation and labels.
+
+Next: Sitemaps. A sitemap is a diagram of all screens or pages and how they're organised hierarchically. Pro tip: Keep navigation shallow: most important tasks should be reachable within 2 to 3 taps from Home. Bottom tab bars work best with 3 to 5 items.
+
+Now let's talk about Task Flows and User Flows. The table on screen covers Shows, Example and Use. Be careful: Don't forget the unhappy paths: wrong OTP, failed payment, no internet, expired session. In Nigeria, network failures mid-transaction are common — your flow must handle them clearly.
+
+Moving on to Mapping a Complete Flow. Follow along with the example on screen. Key points to remember. One: Clear start and end points. Two: Every decision has all branches. Three: Error and empty states included. Four: Labels match your sitemap. Did you know: Every extra step in a checkout or sign-up flow loses some users. Large e-commerce studies consistently find that complicated checkouts are a top reason for abandoned carts.
+
+In class, you'll do a quick activity: Paper card sort. Then it's your turn with the practical: IA and flows for your product. You'll using your problem from Lesson 2, list all content and features, run an online card sort with at least 5 people and create a sitemap in FigJam. What you'll submit: card sort summary, a sitemap and one complete user flow diagram in FigJam.
+
+Let's recap. Today we covered the four IA systems, card sorting and tree testing, sitemaps, task flows versus user flows and mapping unhappy paths. Remember: use users' words for labels, key tasks within 2 to 3 taps and always map error paths. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Ideation and Prioritisation: From Ideas to MVP Scope. See you there!

@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M6-L4 — Procurement & Vendor Management
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 6, Lesson 4: Procurement and Vendor Management — buying well and getting vendors to deliver. By the end of this lesson, you'll be able to plan procurement and choose contract types, run RFQ or RFP processes and evaluate bids fairly, manage vendor performance and relationships and handle disputes, compliance and ethics. Let's get started.
+
+Next: Procurement Planning. Most projects depend on external suppliers: software vendors, contractors, equipment suppliers, consultants. Procurement decides what to buy, how, and from whom. Vendor management makes sure suppliers actually deliver. The table on screen covers Make or buy, What to buy, When and How.
+
+Now let's talk about Contract Types. The table on screen covers Fixed price, Time and materials, Cost-plus and Unit price. Pro tip: Fixed price works best when scope is clear. If scope is uncertain, vendors either pad prices heavily or raise many change orders.
+
+Moving on to RFQ or RFP and Evaluation. Follow along with the example on screen. Be careful: Cheapest isn't always best. Check references, financial stability, local support capacity and past delivery. Insist on proper documentation such as CAC registration, tax clearance and relevant certifications.
+
+Let's look at Managing Vendors. Key points to remember. One: Clear SOW, deliverables, acceptance criteria and milestones in the contract. Two: Kick-off meeting with the vendor team. Three: Weekly progress meetings and shared tracker. Four: Milestone-based payments tied to acceptance. Did you know: Vendor cash-flow problems are a real risk. Small suppliers may struggle to pre-finance large orders, so reasonable advance payments with guarantees (for example advance payment bonds) can protect both sides.
+
+Next: Disputes, Compliance and Ethics. The table on screen covers Late delivery, Poor quality, Scope disputes and Unresolved conflict. Be careful: Never accept gifts, 'kickbacks' or 'appreciation' from vendors in exchange for awards or approvals. It's unethical, often illegal, and can end careers. Declare conflicts of interest. In the industry: Government projects in Nigeria follow the Public Procurement Act and Bureau of Public Procurement (BPP) guidelines. Donor projects follow donor procurement rules. Know the applicable rules before starting any purchase.
+
+In class, you'll do a quick activity: Bid evaluation. Then it's your turn with the practical: Procurement pack. You'll identify what your project must buy, write a short SOW or RFQ for one key purchase and build a weighted evaluation matrix. What you'll submit: make-or-buy analysis, SOW or RFQ, evaluation matrix, KPIs or payment plan and escalation email.
+
+Let's recap. Today we covered procurement planning, contract types, bid evaluation, managing vendors and disputes and ethics. Remember: cheapest isn't always best, tie payments to acceptance and never accept kickbacks. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Executive Reporting, Project Closure and End-to-End Delivery Capstone. See you there!

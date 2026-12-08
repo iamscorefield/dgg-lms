@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M7-L1 — Incident Response: Lifecycle, Playbooks & Communication
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 7, Lesson 1: Incident Response: Lifecycle, Playbooks and Communication — when prevention fails, a calm, practised response limits the damage. By the end of this lesson, you'll be able to explain the incident response lifecycle (NIST SP 800 to 61r3 and CSF 2.0 functions), build an IR plan, team roles and severity levels, write and run incident playbooks (phishing, BEC, ransomware) and handle communication, regulatory notification and lessons learned. Let's get started.
+
+Next: Events, Incidents and Breaches. Every organisation will have incidents. What separates a minor disruption from a headline-making disaster is preparation and a practised response. The table on screen covers Event, Alert, Incident and Breach. Did you know: 0 functions — Govern, Identify, Protect, Detect, Respond, Recover — treating IR as part of overall risk management, not a separate silo.
+
+Now let's talk about The IR Lifecycle. The table on screen covers Preparation, Detection and Analysis, Containment and Eradication. Pro tip: Don't rush to wipe a compromised machine. Contain first, preserve evidence (memory, disk, logs), then eradicate — otherwise you may never learn how the attacker got in.
+
+Moving on to Plan, Team and Severity. The table on screen covers Incident commander, Technical leads, Communications and Legal and compliance or DPO.
+
+Let's look at Playbooks. Key points to remember. One: Phishing. Two: BEC. Three: Lost device. Four: Web app compromise. For example: 1) Isolate affected hosts from the network (EDR isolation; don't power off — memory evidence). 2) Activate IR team and declare SEV1. 3) Identify ransomware strain, patient zero and spread path; disable compromised accounts. Be careful: Paying a ransom doesn't guarantee data recovery or deletion and may fund further crime. It's a business and legal decision involving executives, counsel and law enforcement — never a technician's call.
+
+Next: Communication and Regulatory Notification. After every significant incident, hold a blameless lessons-learned review: what happened, what went well, what didn't, root cause, and specific action items with owners and dates. The table on screen covers NDPA 2023 or NDPC, CBN, NCC and Cybercrimes Act. Pro tip: Use out-of-band communication (for example a separate messaging channel or phones) during major incidents — attackers may be reading your corporate email.
+
+In class, you'll do a quick activity: Tabletop exercise. Then it's your turn with the practical: IR plan and playbooks. You'll write an incident response plan for a mid-size Nigerian fintech, write detailed playbooks for phishing or BEC and ransomware and run your own tabletop with classmates or a study group using one. What you'll submit: IR plan, two playbooks, tabletop record and lessons-learned report.
+
+Let's recap. Today we covered events versus incidents versus breaches, IR lifecycle, IR team and severity, playbooks and communication and Nigerian notification rules. Remember: contain before you wipe, use out-of-band comms and practise with tabletops. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Digital Forensics Fundamentals and Evidence Handling. See you there!

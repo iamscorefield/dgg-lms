@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M6-L2 — Social Commerce: Instagram, WhatsApp & TikTok
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 6, Lesson 2: Social Commerce: Instagram, WhatsApp and TikTok — turning followers and chats into orders. By the end of this lesson, you'll be able to set up WhatsApp Business catalogs and tools, sell effectively through Instagram, use TikTok and short video for product discovery and connect social selling to your store and inventory. Let's get started.
+
+Moving on to Social Commerce in Nigeria. Social commerce is selling directly through social platforms. In Nigeria, a large share of online buying starts, and often finishes, in Instagram DMs and WhatsApp chats. Doing it professionally sets you apart. The table on screen covers WhatsApp Business, Instagram, Facebook and TikTok. Be careful: Platform shopping features vary by country and change often. Check current eligibility in Meta Commerce Manager or TikTok's seller pages before promising features to clients.
+
+Let's look at WhatsApp Business Selling. Key points to remember. One: Business profile complete. Two: Catalog with products, prices, photos and links. Three: Greeting and away messages. Four: Quick replies for FAQs, payment details and delivery info. Pro tip: Use payment links tied to orders. They're easier to reconcile and safer than asking customers to transfer and send screenshots.
+
+Next: Instagram Selling. The table on screen covers Bio, Highlights, Reels and Stories. Be careful: 'Price in DM' frustrates many shoppers and can cost sales. Show prices clearly, or link to the store where prices are visible.
+
+Now let's talk about TikTok and Short Video. Key points to remember. One: Hook in the first 1 to 2 seconds. Two: Demonstrate the product in real use. Three: Show packaging, unboxing and delivery. Four: Use trends and sounds while staying on-brand. Did you know: Short-form video lets small brands reach large audiences without big ad budgets. One viral demo video can drive weeks of orders, so be ready with stock and fast replies.
+
+Moving on to Connecting Social to Your Store. The table on screen covers Catalog sync, Links, UTM tracking and Orders from DMs. In the industry: Brands that move DM orders into the store system (draft orders or payment links) have cleaner records, accurate inventory and better customer data than those tracking orders in chat history.
+
+In class, you'll do a quick activity: Profile teardown. Then it's your turn with the practical: Social commerce setup. You'll set up WhatsApp Business with catalog, optimise an Instagram profile with bio, highlights and store link and create 3 short product videos. What you'll submit: screenshots of WhatsApp and Instagram setup, 3 videos, UTM links and process.
+
+Let's recap. Today we covered social commerce in Nigeria, whatsApp Business, instagram selling, tikTok and short video and connecting social to store. Remember: show prices clearly, use payment links and record DM orders in your store. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Selling on Marketplaces: Jumia, Konga and Global. See you there!

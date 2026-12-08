@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M2-L1 — The Data Life-Cycle, Data Collection & Data Quality
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 2, Lesson 1: The Data Life-Cycle, Data Collection and Data Quality — follow data from birth to deletion — and judge whether it can be trusted. By the end of this lesson, you'll be able to describe the stages of the data life-cycle, plan data collection with surveys, systems and samples, evaluate data quality using six key dimensions and document datasets with a simple data dictionary. Let's get started.
+
+Moving on to The Data Life-Cycle. Data isn't just analysed — it is planned, captured, stored, used, archived and eventually destroyed. Problems at any stage show up as wrong numbers later. The table on screen covers Plan, Capture, Manage and Analyse. Pro tip: Don't confuse the data life-cycle (how data itself lives) with the data analysis process (how you answer a question). You'll learn the 6-phase analysis process next lesson.
+
+Let's look at Collecting Data Well. A population is everyone you care about; a sample is the part you collect data from. A good sample is random and representative. Bigger samples give smaller margins of error, but a big biased sample is still biased. The table on screen covers System records, Surveys, Interviews or focus groups and Observation. For example: ' Better: 'How would you rate our delivery speed? ' (optional open text).
+
+Next: Six Dimensions of Data Quality. The table on screen covers Accuracy, Completeness, Consistency and Timeliness. Be careful: Garbage in, garbage out. A beautiful dashboard built on poor-quality data leads to confident wrong decisions — which is worse than no dashboard.
+
+Now let's talk about Data Integrity and Common Data Problems. Key points to remember. One: Human error. Two: System issues. Three: Merging problems. Four: Insufficient data. Did you know: Nigerian datasets often have the same place spelled many ways: 'Port Harcourt', 'PH', 'P or H', 'Portharcourt'. Standardising location names is one of the most common cleaning tasks.
+
+Moving on to Documenting Data: The Data Dictionary. The table on screen covers order_id, order_date, state and amount_ngn. Pro tip: Add a data dictionary to every portfolio project. It shows employers you think about quality and communication, not just charts.
+
+In class, you'll do a quick activity: Quality detective. Then it's your turn with the practical: Design a data collection. You'll choose a question, map the data life-cycle for it and design a 6 to 8 question survey in Google Forms with validation. What you'll submit: survey link, exported responses, life-cycle map, data dictionary and quality check notes.
+
+Let's recap. Today we covered data life-cycle stages, collection methods and sampling, six data quality dimensions, common data problems and data dictionaries. Remember: prevent errors at capture, big biased samples are still biased and document every dataset. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: The 6-Phase Data Analysis Process: Ask, Prepare, Process, Analyze, Share, Act. See you there!

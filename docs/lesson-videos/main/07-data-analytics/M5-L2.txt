@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M5-L2 — KPIs & Business Metrics That Matter
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 5, Lesson 2: KPIs and Business Metrics That Matter — measure what drives the business — and define it precisely. By the end of this lesson, you'll be able to distinguish metrics, KPIs and North Star metrics, calculate growth, AOV, conversion, CAC, LTV, churn and margin, write precise metric definitions and avoid vanity metrics and metric gaming. Let's get started.
+
+Moving on to Metrics, KPIs and the North Star. Every business tracks dozens of numbers. A KPI is one of the few that directly shows whether you're achieving a key goal. The table on screen covers Metric, KPI, North Star metric and Leading indicator. Pro tip: Good KPIs are SMART like good questions: specific, measurable, achievable, relevant and time-bound — with an owner.
+
+Let's look at Growth and Revenue Metrics. The table on screen covers Growth %, Month-on-month, CAGR and Average order value. Be careful: With Nigerian inflation, naira revenue can grow while real (inflation-adjusted) sales fall. Check volume (orders, units) alongside value, and consider adjusting by CPI from NBS for long-term comparisons.
+
+Next: Customer Metrics. The table on screen covers Conversion rate, Customer acquisition cost, Churn rate and Retention rate.
+
+Now let's talk about Operational and Sector KPIs. The table on screen covers E-commerce or retail, Logistics, Banking or fintech and Telecoms.
+
+Moving on to Defining Metrics Precisely. Follow along with the example on screen. The table on screen covers App downloads, Social media followers and Total registered users.
+
+In class, you'll do a quick activity: KPI tree. Then it's your turn with the practical: KPI framework. You'll pick a business, define a North Star metric and 6 to 8 supporting KPIs and write precise definitions. What you'll submit: A KPI framework document with a KPI tree, definitions and calculated values.
+
+Let's recap. Today we covered metrics, KPIs and North Star, growth and revenue metrics, customer metrics and unit economics, sector KPIs and precise definitions and vanity metrics. Remember: every KPI needs an owner and target, check volume alongside naira value and beware Goodhart's Law. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Cohort Retention and Funnel Analysis. See you there!

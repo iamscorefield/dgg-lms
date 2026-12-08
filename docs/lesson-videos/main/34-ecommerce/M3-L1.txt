@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M3-L1 — The Payment Landscape: Gateways & Methods
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 3, Lesson 1: The Payment Landscape: Gateways and Methods — how money moves from customer to your account. By the end of this lesson, you'll be able to explain how online payments work, compare Paystack, Flutterwave, Stripe and other options, choose payment methods for Nigerian customers and understand fees and settlement. Let's get started.
+
+Next: How Online Payments Work. A payment gateway securely collects payment details, sends them for authorisation and settles the money into your bank account. You never need to store card details yourself, and you shouldn't. Here are the key steps. One: Customer clicks 'Pay' at checkout. Two: Gateway collects payment details. Three: The card network or bank authorises. Four: Gateway confirms the result to your store.
+
+Now let's talk about Gateway Comparison. The table on screen covers Paystack, Flutterwave, Stripe and Moniepoint or Opay or others. Be careful: Never use someone else's gateway account or false information to access a payment provider. It breaks provider terms and can lead to frozen funds and legal problems.
+
+Moving on to Payment Methods Nigerians Use. The table on screen covers Debit cards, Bank transfer, USSD and Mobile money or wallets. Pro tip: Offer multiple payment methods. If a card fails, customers should be able to pay by transfer or USSD instantly instead of abandoning the order.
+
+Let's look at Fees and Settlement (Rough Estimates). The table on screen covers Local transactions, International cards, Settlement and Transfers or payouts. Did you know: Some stores pass gateway fees to customers. Others absorb them in the price. Absorbing usually converts better, so build fees into your unit economics.
+
+Next: Choosing a Payment Setup. For example: A Lagos fashion store uses Paystack (cards, transfer, USSD) plus pay on delivery for repeat customers within Lagos only. A Pan-African digital product seller uses Flutterwave for multi-currency African payments plus Paystack for Nigerian customers. In the industry: Payment reliability is a key conversion factor. Experienced developers monitor failed payment rates and offer fallback methods. Some large merchants run two gateways for redundancy.
+
+In class, you'll do a quick activity: Checkout survey. Then it's your turn with the practical: Payment strategy. You'll choose gateways and methods for your store, compare 2 gateways' features and fees and decide on pay-on-delivery rules. What you'll submit: payment strategy doc and gateway test account screenshot.
+
+Let's recap. Today we covered how payments work, gateway comparison, nigerian payment methods, fees and settlement and choosing a setup. Remember: offer multiple methods, build fees into pricing and use legitimate gateway accounts only. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Integrating Gateways: Plugins, Webhooks and Testing. See you there!

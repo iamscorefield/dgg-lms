@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M3-L2 — Building REST APIs with Express
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 3, Lesson 2: Building REST APIs with Express — create clean, structured endpoints for web and mobile apps. By the end of this lesson, you'll be able to explain REST principles and resource-based URLs, build CRUD endpoints with Express and TypeScript, use route parameters, query strings and request bodies and structure an API with routers, controllers and services. Let's get started.
+
+Let's look at REST in Plain English. A REST API is a menu of URLs that apps can call to read and change data. js site, your React Native app and your partners can all use the same API. Key points to remember. One: URLs name resources. Two: HTTP methods express the action. Three: Responses use JSON and correct status codes. Four: Requests are stateless.
+
+Next: Your First Express API. Follow along with the example on screen. Pro tip: Test endpoints with Thunder Client (versus Code), Postman, Bruno or curl. Save your requests in a collection so you can rerun them.
+
+Now let's talk about Create, Update and Delete. Follow along with the example on screen. Be careful: body directly into your data (as in the PATCH above) lets clients set fields you never intended. In the next lesson you'll validate and whitelist fields with Zod.
+
+Moving on to Query Strings: Filtering, Sorting and Pagination. Follow along with the example on screen. Pro tip: Always cap the page size (for example max 50). Without a limit, someone can request 1,000,000 rows and slow or crash your server.
+
+Let's look at Structuring a Real API. Separation of concerns: routes map URLs, controllers handle HTTP, services hold business logic. You can then test services without HTTP, and swap the database without touching routes.
+
+In class, you'll do a quick activity: Design the endpoints. Then it's your turn with the practical: Products and orders API. You'll build an Express plus TypeScript API with full CRUD for or api, add search, price filter, sorting and capped pagination and add or api or v1 or orders with POST. What you'll submit: gitHub repo of the structured API and an exported request collection.
+
+Let's recap. Today we covered REST principles, express setup, CRUD endpoints, filtering, sorting and pagination and routes, controllers and services. Remember: plural nouns for resources, cap page sizes and separate HTTP from business logic. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Middleware, Validation and Error Handling. See you there!

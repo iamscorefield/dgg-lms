@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M6-L4 — Multi-Location & Local Content Strategy
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 6, Lesson 4: Multi-Location and Local Content Strategy — scaling local visibility across branches and service areas. By the end of this lesson, you'll be able to manage SEO for multiple business locations, create unique, valuable location pages, handle service-area businesses correctly and build local content that attracts local searchers. Let's get started.
+
+Moving on to Multi-Location Businesses. Banks, pharmacies, restaurants, schools and fitness chains often have many branches across Lagos, Abuja, Port Harcourt and beyond. Each location needs its own Google Business Profile and usually its own location page on the website. The table on screen covers Google Business Profile, Location page, NAP and Reviews.
+
+Let's look at Creating Strong Location Pages. Key points to remember. One: Unique title or H1. Two: Full NAP, embedded map and clear directions or landmarks. Three: Opening hours. Four: Local photos. Be careful: Don't create dozens of near-identical 'doorway pages' that only swap the city name ('Best plumber in Lagos or Abuja or Kano…'). Google treats these as spam. Each page must offer unique, useful information.
+
+Next: Service-Area Businesses. The table on screen covers Customers visit you, You visit customers and Hybrid. Pro tip: Service-area businesses can create service pages for key areas they genuinely serve, with real projects, testimonials and photos from those areas, not just swapped city names.
+
+Now let's talk about Local Content Strategy. The table on screen covers Local guides, Local news or events, Area-specific FAQs and Case studies by area. Did you know: Local content can earn local links and mentions naturally. Local bloggers and news sites like linking to genuinely useful guides about their area. In the industry: Multi-location SEO for banks, retailers and chains is specialised work. Managing dozens of profiles and pages consistently takes processes, tools and attention to detail.
+
+Moving on to Managing at Scale. Key points to remember. One: Use a central spreadsheet of all locations. Two: Use GBP bulk management for 10+ locations. Three: Standardise photo guidelines and post templates. Four: Train branch managers to request and respond to reviews.
+
+In class, you'll do a quick activity: Doorway or useful?. Then it's your turn with the practical: Location page and local content plan. You'll choose a multi-location or service-area business, write one complete, unique location page and add LocalBusiness schema for it. What you'll submit: location page, schema, local content plan and management template.
+
+Let's recap. Today we covered multi-location businesses, location pages, service-area businesses, local content and managing at scale. Remember: one GBP per real location, no doorway pages and centralise location data. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Google Search Console, Organic Analytics and Full Site SEO Audit Capstone. See you there!

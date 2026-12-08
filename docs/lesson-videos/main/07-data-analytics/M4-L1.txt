@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M4-L1 — Python for Analysts: Setup & Core Basics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 4, Lesson 1: Python for Analysts: Setup and Core Basics — learn just enough Python to start automating analysis. By the end of this lesson, you'll be able to explain why analysts use Python (and where R fits), set up Jupyter notebooks in Google Colab or versus Code, use variables, data types, lists, dictionaries and f-strings and write conditions, loops and functions for simple data tasks. Let's get started.
+
+Next: Why Scripts. Spreadsheets are great for one-off work. But when the same messy file arrives every week, or the data is millions of rows, scripts clean and analyse it in seconds — the same way every time. The table on screen covers Manual clicks, hard to repeat exactly, Slow beyond ~1M rows, Hard to audit steps and Limited statistics.
+
+Now let's talk about Setting Up. Key points to remember. One: A notebook mixes code cells, outputs, charts and notes. Two: Run a cell with Shift plus Enter. Three: Use Markdown cells to explain your thinking. Four: Restart and 'Run All' before sharing to make sure it works top. Pro tip: On limited data plans, Colab is ideal: computation runs on Google's servers, so your laptop and data bundle do little work beyond loading the page.
+
+Moving on to Variables, Types and Collections. Follow along with the example on screen.
+
+Let's look at Conditions, Loops and Functions. Follow along with the example on screen. Pro tip: Write small functions with clear names and docstrings. You'll reuse them across projects — and readers (including future you) will understand them.
+
+Next: Libraries and Good Habits. Key points to remember. One: Import libraries at the top of the notebook. Two: Use clear variable names. Three: Keep raw files untouched; save cleaned outputs separately. Four: Comment the why, not the obvious. Did you know: AI assistants (Gemini in Colab, GitHub Copilot, ChatGPT, Claude) can write pandas code from plain English. They're great accelerators — but you must understand the code to catch mistakes, which is what this module teaches.
+
+In class, you'll do a quick activity: Python warm-up. Then it's your turn with the practical: Mini Python toolkit. You'll set up Google Colab, write functions and test each function on example values, including edge cases. What you'll submit: A clean, documented notebook on GitHub with reusable analyst functions and test examples.
+
+Let's recap. Today we covered why analysts use scripts, colab, Jupyter and versus Code, variables, types, lists and dicts, conditions, loops and functions and key libraries and good habits. Remember: colab saves data and laptop power, restart and Run All before sharing and understand AI-written code. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: pandas Fundamentals: Loading, Exploring and Selecting Data. See you there!

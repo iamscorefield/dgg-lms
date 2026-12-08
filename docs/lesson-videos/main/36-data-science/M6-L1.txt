@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M6-L1 — Classification & Regression Metrics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 6, Lesson 1: Classification and Regression Metrics — measuring what actually matters. By the end of this lesson, you'll be able to read a confusion matrix and compute precision, recall and F1, use ROC AUC and PR AUC appropriately, assess probability calibration and choose metrics that match business goals. Let's get started.
+
+Let's look at The Confusion Matrix. A model is only as good as the metric used to judge it. Choose the wrong metric and you'll optimise the wrong thing — confidently. The table on screen covers Actual positive and Actual negative.
+
+Next: Precision, Recall and F1. The table on screen covers Accuracy, Precision, Recall and Specificity. For example: If analysts can review only 200 alerts a day, precision matters — each false alarm wastes scarce time. If the regulator demands that most fraud is caught, recall matters. The business context decides the trade-off.
+
+Now let's talk about ROC AUC and PR AUC. The ROC curve plots recall (true positive rate) against false positive rate at every threshold. 0 is perfect. It measures how well the model ranks positives above negatives. Pro tip: On highly imbalanced problems (fraud), PR AUC is more informative than ROC AUC, which can look excellent even when precision is poor.
+
+Moving on to Calibration and Business Metrics. A model is calibrated if, among customers given a 20% churn probability, about 20% actually churn. Calibration matters whenever probabilities feed into pricing, provisioning or expected-value calculations. The table on screen covers Lift or gains in top decile, Expected profit or cost, Alerts per day and Approval rate and default rate.
+
+Let's look at Regression Metrics Revisited. The table on screen covers MAE, RMSE, MAPE or sMAPE and R². In the industry: ' That's what gets models adopted.
+
+In class, you'll do a quick activity: Metric match-up. Then it's your turn with the practical: Full evaluation report. You'll take your best classifier from Module 5, produce a confusion matrix, classification report, ROC and PR curves and plot a calibration curve; calibrate if needed. What you'll submit: evaluation notebook and a one-page metric summary for managers.
+
+Let's recap. Today we covered the confusion matrix, precision, recall and F1, ROC AUC and PR AUC, calibration and business metrics and regression metrics revisited. Remember: pick metrics from error costs, use PR AUC for rare events and translate metrics into naira. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Cross-Validation and Data Leakage. See you there!

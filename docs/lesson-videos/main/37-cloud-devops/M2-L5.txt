@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M2-L5 — Mini-Project: Deploy a Production Web App with Nginx & HTTPS
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 2, Lesson 5: Mini-Project: Deploy a Production Web App with Nginx and HTTPS — basic tier project — a hardened Linux server running a real app behind a reverse proxy. By the end of this lesson, you'll be able to configure Nginx as a reverse proxy for an application, deploy an app as a managed systemd service, secure the server with HTTPS, firewalls and hardening and document the deployment as a professional runbook. Let's get started.
+
+Let's look at Project Brief. js, Python or a static site plus API) to a Linux server — the way many Nigerian startups and agencies still run production. It must be secure, use HTTPS and survive reboots. The table on screen covers 1. Hardened server, 2. App service, 3. Reverse proxy and 4. HTTPS.
+
+Next: What a Reverse Proxy Does. Follow along with the example on screen. The table on screen covers Terminates TLS, Routes by domain or path, Serves static files and Adds headers, compression, caching.
+
+Now let's talk about Deployment Steps. Follow along with the example on screen. Pro tip: Always run sudo nginx -t before reloading. A typo in config can take every site on the server down.
+
+Moving on to Quality and Security Checklist. Key points to remember. One: App listens on 127.0.0.1 only; only 22. Two: HTTP redirects to HTTPS; SSL Labs grade A or better. Three: App survives sudo reboot. Four: Secrets in an environment file with 600 permissions. In the industry: This is exactly what many junior DevOps and backend roles in Nigeria involve — deploying and securing apps on VPS servers.
+
+Let's look at Assessment Rubric. The table on screen covers Server hardening, App service, Reverse proxy and HTTPS and Troubleshooting and logs.
+
+In class, you'll do a quick activity: Break and fix. Then it's your turn with the practical: Submit the Basic mini-project. You'll deploy your app meeting all 6 deliverables, run an SSL Labs test and screenshot the grade and reboot the server and prove everything comes back. What you'll submit: live HTTPS URL, SSL Labs result, reboot proof and runbook in GitHub.
+
+Let's recap. Today we covered project brief, what a reverse proxy does, deployment steps, quality and security checklist and assessment rubric. Remember: run nginx -t before reload, bind apps to localhost and prove it survives a reboot. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, Containerization Mastery with Docker and Multi-Container Compose. See you there!

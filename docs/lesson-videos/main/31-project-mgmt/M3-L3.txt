@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M3-L3 — Kanban & Flow-Based Delivery
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 3, Lesson 3: Kanban and Flow-Based Delivery — visualising work and limiting work in progress. By the end of this lesson, you'll be able to explain Kanban principles and practices, design a Kanban board with WIP limits, measure flow with lead time, cycle time and throughput and choose between Scrum, Kanban and Scrumban. Let's get started.
+
+Moving on to What Is Kanban. Kanban (Japanese for 'signboard') started in Toyota's factories and became a powerful method for knowledge work. Instead of fixed sprints, work flows continuously across a visual board, and teams limit work in progress to finish faster. The table on screen covers Visualise the workflow, Limit WIP, Manage flow and Make policies explicit.
+
+Let's look at Designing a Kanban Board. Follow along with the example on screen. Pro tip: ' WIP limits expose bottlenecks. If Review is always full, you may need more reviewers or smaller items.
+
+Next: Flow Metrics. The table on screen covers Lead time, Cycle time, Throughput and WIP. Did you know: Little's Law: average cycle time ≈ WIP ÷ throughput. Cut WIP and cycle time drops, so work finishes faster with the same people.
+
+Now let's talk about Scrum versus Kanban versus Scrumban. Scrumban mixes both: sprints and reviews from Scrum, plus WIP limits and flow from Kanban. Many real teams end up here. The table on screen covers Cadence, Roles, Change and Metric. In the industry: Kanban is common for IT support, marketing teams, content teams and operations in Nigerian organisations, because work arrives unpredictably and can't wait for a sprint.
+
+Moving on to Kanban Beyond Software. Key points to remember. One: Marketing campaigns. Two: Recruitment. Three: Procurement. Four: Customer complaints.
+
+In class, you'll do a quick activity: WIP limit game. Then it's your turn with the practical: Kanban board. You'll choose a workflow, design a Kanban board in Trello, Jira or ClickUp with WIP limits and write explicit policies for each column. What you'll submit: board screenshot, policies and flow metrics report.
+
+Let's recap. Today we covered kanban principles, board design, flow metrics, scrum versus Kanban versus Scrumban and kanban beyond software. Remember: stop starting, start finishing, make policies explicit and reduce WIP to cut cycle time. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Running Agile Projects in Jira. See you there!

@@ -1,0 +1,18 @@
+Social Media Management & Brand Growth: Content Strategy, Reels, Ads & Analytics
+M7-L1 — Social Media Analytics: Metrics That Matter
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Social Media Management and Brand Growth. Welcome to Module 7, Lesson 1: Social Media Analytics: Metrics That Matter — reading native insights and turning numbers into decisions. By the end of this lesson, you'll be able to distinguish vanity metrics from business metrics, read Instagram, TikTok, Facebook and LinkedIn insights, calculate engagement, retention and conversion metrics and track social traffic and sales with UTMs and codes. Let's get started.
+
+Next: Vanity versus Business Metrics. Analytics isn't about collecting numbers — it's about making better decisions. The best social media managers track metrics that connect content to business results, not just likes. The table on screen covers Reach, Engagement, Retention and Growth. Be careful: Likes and follower counts alone are 'vanity metrics' — they feel good but don't prove value. Always connect them to actions and sales.
+
+Now let's talk about Key Formulas. Follow along with the example on screen. Pro tip: Engagement rate by reach is usually fairer for modern feeds, because many viewers aren't followers. State which formula you use in every report.
+
+Moving on to Reading Native Insights. The table on screen covers Instagram, TikTok, Facebook and LinkedIn. Did you know: TikTok's 'traffic source' tells you if views came from For You, search or your profile — a high search share means your social SEO is working.
+
+Let's look at Tracking Clicks and Sales. Key points to remember. One: UTM links on bio and Story links so website analytics. Two: Unique discount codes per platform or creator. Three: WhatsApp labels and a simple 'Where did you hear about us?' question. Four: Separate wa.me links with different pre-filled messages per platform.
+
+Next: From Data to Decisions. The table on screen covers Carousels get 3× more saves than single images, Reels with founder on camera have 2× watch time, Most DMs come Sunday evening and TikTok search traffic rising. In the industry: '. Every metric in your work should lead to an insight and an action.
+
+In class, you'll do a quick activity: Metric match. Then it's your turn with the practical: Analytics tracker. You'll export or record 30 days of post data for your course brand, calculate engagement, share, save and follower growth rates and set up UTM links and unique codes or wa.me links per platform. What you'll submit: analytics tracker spreadsheet, tracking links and 5 insights with decisions.
+
+Let's recap. Today we covered vanity versus business metrics, key formulas, reading native insights, tracking clicks and sales and from data to decisions. Remember: use engagement rate by reach, track sources with UTMs and codes and every metric needs a 'so what?'. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Client Reporting and Dashboards. See you there!

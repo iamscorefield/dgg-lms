@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M3-L1 — Databases & SQL Foundations: SELECT, WHERE & ORDER BY
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 3, Lesson 1: Databases and SQL Foundations: SELECT, WHERE and ORDER BY — write your first queries against a real business database. By the end of this lesson, you'll be able to explain relational databases, tables, keys and schemas, set up a free SQL environment (PostgreSQL, BigQuery sandbox or browser tools), retrieve data with SELECT, WHERE, ORDER BY, LIMIT and DISTINCT and filter with comparison, logical, IN, BETWEEN, LIKE and NULL conditions. Let's get started.
+
+Let's look at Why Analysts Need SQL. Spreadsheets struggle beyond a million rows. Company data lives in databases with millions or billions of rows. SQL lets you ask those databases questions directly — fast. Did you know: SQL consistently appears among the most requested skills in data analyst job adverts worldwide. Most analyst interviews include a SQL test.
+
+Next: Our Practice Database: Naija Mart. Follow along with the example on screen. The table on screen covers PostgreSQL plus pgAdmin or DBeaver, Google BigQuery sandbox, DB Fiddle or SQLite Online and MySQL or SQL Server. Pro tip: SQL dialects differ slightly (for example LIMIT versus TOP, date functions). Learn standard SQL concepts and look up dialect specifics when needed.
+
+Now let's talk about SELECT, FROM, ORDER BY, LIMIT. SQL is written in this order: SELECT to FROM to WHERE to GROUP BY to HAVING to ORDER BY to LIMIT. But the database runs it roughly as: FROM to WHERE to GROUP BY to HAVING to SELECT to ORDER BY to LIMIT. That's why you can't use a SELECT alias inside WHERE.
+
+Moving on to Filtering with WHERE. Follow along with the example on screen. The table on screen covers AND or OR or NOT, IN and BETWEEN. Be careful: NULL means 'unknown', not zero or empty. And mixing AND with OR without brackets is a classic bug: use parentheses.
+
+Let's look at Writing Clean, Readable SQL. Key points to remember. One: Keywords in UPPERCASE, names in lowercase_snake_case. Two: One clause per line; indent conditions. Three: Select only the columns you need. Four: Use meaningful aliases.
+
+In class, you'll do a quick activity: Query sprint. Then it's your turn with the practical: First SQL notebook. You'll install PostgreSQL plus DBeaver, load the practice database and write 15 queries covering SELECT, DISTINCT, aliases, calculated columns, WHERE with each. What you'll submit: gitHub repo with a commented.sql file of 15 queries and a README describing the database.
+
+Let's recap. Today we covered databases, keys and schemas, SQL environments, SELECT, DISTINCT, ORDER BY, LIMIT, filtering with WHERE and readable SQL. Remember: use IS NULL, never equals NULL, bracket and or combinations and comment the business question. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Aggregating Data: GROUP BY, HAVING, CASE and Functions. See you there!

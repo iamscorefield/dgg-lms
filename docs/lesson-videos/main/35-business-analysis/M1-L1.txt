@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M1-L1 — The Business Analyst's Role in a Digital World
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 1, Lesson 1: The Business Analyst's Role in a Digital World — bridging business problems and the right solutions. By the end of this lesson, you'll be able to define business analysis and the BA's core responsibilities, describe the BA's place in projects and digital teams, recognise BA specialisations and where Nigerian BAs work and identify the core skills and mindset of an effective BA. Let's get started.
+
+Moving on to What Is Business Analysis. Business analysis is the practice of enabling change by defining needs and recommending solutions that deliver value to stakeholders. That is close to the IIBA's definition in the BABOK® Guide. In plain words, a Business Analyst (BA) finds out what the business really needs, then makes sure the solution delivers it. The table on screen covers Understand problems and root causes, Elicit and document requirements, Model processes and data and Analyse options, costs and benefits. Did you know: Many failed IT projects don't fail because of bad code. They fail because the team built the wrong thing. Clear requirements and stakeholder alignment, the BA's core work, prevent much of that waste.
+
+Let's look at Where BAs Fit. The table on screen covers Sponsor or executive, Business Analyst, Project Manager and Product Owner or Manager. Pro tip: In Agile teams the BA often works closely with, or acts as, the Product Owner by refining the backlog and writing user stories. In traditional projects the BA produces formal requirement documents.
+
+Next: Digital BA Specialisations. This course combines classic BA skills (requirements, processes, business cases) with visual intelligence: turning data into KPIs and executive dashboards. That combination is in high demand. The table on screen covers IT or Systems BA, Business Process Analyst, Data or BI Analyst and Product Analyst.
+
+Now let's talk about BAs in Nigeria. The table on screen covers Banks and fintechs, Telecoms, Insurance and pensions and FMCG and manufacturing. In the industry: Nigerian banks and fintechs are major BA employers because of constant digital change: new payment products, regulatory requirements and customer experience improvements.
+
+Moving on to Core Skills and Mindset. The table on screen covers Analytical thinking, Communication, Business knowledge and Technical literacy. Pro tip: ' When a manager says 'we need a new app', a great BA asks what problem it solves, for whom, and how we'll know it worked.
+
+In class, you'll do a quick activity: Role mapping. Then it's your turn with the practical: BA job market scan. You'll find 5 BA job adverts, extract required skills and tools and rate yourself on each. What you'll submit: job scan table, self-assessment and goal statement.
+
+Let's recap. Today we covered what business analysis is, where BAs fit, specialisations, BAs in Nigeria and core skills. Remember: understand the problem before the solution, stay neutral and always ask why. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Stakeholder Identification and Analysis. See you there!

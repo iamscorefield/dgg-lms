@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M2-L4 — WordPress SEO with Rank Math & Yoast
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 2, Lesson 4: WordPress SEO with Rank Math and Yoast — hands-on SEO on the world's most popular website platform. By the end of this lesson, you'll be able to install and configure an SEO plugin, optimise posts and pages inside WordPress, manage sitemaps, redirects and indexing settings and understand SEO on other platforms (Shopify, Wix). Let's get started.
+
+Next: Why WordPress. WordPress powers a large share of all websites, including many Nigerian business sites, blogs and news outlets. SEO plugins like Rank Math and Yoast SEO make on-page optimisation manageable for non-developers. The table on screen covers Rank Math, Yoast SEO and All in One SEO. Pro tip: Use one SEO plugin only. Running two can create duplicate tags and conflicts.
+
+Now let's talk about Setting Up Rank Math. Here are the key steps. One: Install and activate Rank Math. Two: Run the setup wizard. Three: Connect Google Search Console. Four: Enable sitemap; check it at or sitemap_index.xml. Be careful: Check Settings to Reading in WordPress. If 'Discourage search engines from indexing this site' is ticked, often left on after development, your whole site is hidden.
+
+Moving on to Optimising a Post. Key points to remember. One: Set the focus keyword in the plugin box. Two: Edit SEO title and meta description. Three: Edit the slug. Four: Use one H1. Did you know: A '100 or 100' plugin score doesn't guarantee rankings. Plugin scores are checklists. Intent, helpfulness and authority matter far more.
+
+Let's look at Sitemaps, Redirects and Indexing. The table on screen covers XML sitemap, 301 redirects, 404 monitor and Noindex. In the industry: Many Nigerian SMEs hire freelancers for 'WordPress SEO setup'. A clean plugin setup, sitemap submission, redirects and optimised key pages is a common, sellable package.
+
+Next: Other Platforms. The table on screen covers Shopify, Wix, Webflow and Custom sites.
+
+In class, you'll do a quick activity: Plugin tour. Then it's your turn with the practical: WordPress SEO setup. You'll set up a WordPress practice site with Rank Math or Yoast, configure titles, sitemap and indexing settings and publish your Lesson 2 article fully optimised. What you'll submit: wordPress site URL (or screenshots) with plugin configuration and optimised post.
+
+Let's recap. Today we covered wordPress SEO plugins, rank Math setup, optimising posts, sitemaps and redirects and other platforms. Remember: one SEO plugin only, check 'discourage indexing' setting and plugin scores aren't rankings. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Optimise Three Real Pages. See you there!

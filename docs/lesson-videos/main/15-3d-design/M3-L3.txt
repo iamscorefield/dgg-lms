@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M3-L3 — Realistic Materials: Plastic, Metal, Glass, Liquid & Fabric
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 3, Lesson 3: Realistic Materials: Plastic, Metal, Glass, Liquid and Fabric — the materials clients ask for most. By the end of this lesson, you'll be able to create convincing glass and liquid materials, build metals, plastics and fabrics, add imperfections for realism and match materials to real products. Let's get started.
+
+Moving on to Glass. Glass is one of the most requested — and most misunderstood — materials. Realistic glass needs thickness, correct IOR, and an environment to reflect. The table on screen covers Transmission, Roughness, IOR and Base Color. Be careful: Glass modeled as a single surface without thickness looks fake. Always add a Solidify modifier or model inner walls.
+
+Let's look at Liquids. Key points to remember. One: Model liquid as a separate object, slightly larger than the inner glass. Two: Use Transmission 1, IOR ~1.33 for water-based drinks. Three: Add colour with Volume Absorption for depth-based colour. Four: Add a meniscus. Did you know: Condensation droplets on cold bottles are a signature of Nigerian drinks ads — they're usually made with particle systems or geometry nodes scattering tiny water-drop shapes.
+
+Next: Plastics and Metals. The table on screen covers Glossy plastic, Matte plastic, Chrome and Gold. Pro tip: Use the Coat settings in Principled BSDF for lacquered surfaces like nail polish bottles, cosmetics packaging and glossy phone backs.
+
+Now let's talk about Fabric, Paper and Organic Materials. The table on screen covers Fabric, Paper or cardboard, Skin or fruit or soap and Wood. Did you know: Ankara and Adire prints make striking fabric materials in 3D fashion and lifestyle scenes — just make sure you have rights to use the specific print design.
+
+Moving on to Imperfections equals Realism. Key points to remember. One: Add subtle roughness variation. Two: Add tiny bevels to catch highlights. Three: Use slight colour variation instead of flat colour. Four: Add micro-scratches to metals. In the industry: Luxury and beauty brands want 'perfect but real' — very clean products with just enough imperfection to avoid a CGI look. Balancing this is a key skill for premium clients.
+
+In class, you'll do a quick activity: Glass of juice. Then it's your turn with the practical: Material your product. You'll apply realistic materials to every part of your product, include at least one transparent material and include at least one metal or coated material. What you'll submit: materialled product file and 3 close-up renders.
+
+Let's recap. Today we covered glass, liquids, plastics and metals, fabric, paper and organics and imperfections. Remember: glass needs thickness, use volume absorption for liquids and add subtle imperfections. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Procedural Textures, Image Textures and Labels. See you there!

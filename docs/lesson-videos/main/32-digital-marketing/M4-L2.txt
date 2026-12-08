@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M4-L2 — Keyword Research & Match Types
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 4, Lesson 2: Keyword Research and Match Types — find the searches that bring buyers — and block the ones that waste money. By the end of this lesson, you'll be able to research keywords with Google Keyword Planner and other tools, use match types (broad, phrase, exact) effectively, build negative keyword lists and group keywords into tightly themed ad groups. Let's get started.
+
+Next: Keyword Research Process. Keywords are the bridge between what people type and what you sell. Choose the right ones and every click is a potential customer; choose badly and you pay for curiosity. Here are the key steps. One: Brainstorm seed keywords from products, services, problems and customer language. Two: Expand with Google Keyword Planner. Three: Check Google autocomplete, 'People also ask' and related searches. Four: Review competitors' ads and landing pages. Pro tip: In Nigeria, many niche searches have low volumes in Keyword Planner. Don't ignore them — a few high-intent searches can be very profitable.
+
+Now let's talk about Match Types. Modern match types match on meaning, not just exact words. Broad match with smart bidding can work well with good conversion data — but monitor search terms closely. The table on screen covers Broad, Phrase and Exact.
+
+Moving on to Negative Keywords. The table on screen covers Jobs, Free or DIY, Wrong product and Wrong location. Pro tip: Review the Search Terms report weekly. It shows what people actually typed — your best source of new keywords and negatives.
+
+Let's look at Ad Group Structure. Key points to remember. One: One clear theme per ad group. Two: Ads mention the theme's keywords. Three: Landing page matches the theme. Four: Separate brand and non-brand campaigns. For example: Campaign: Search — Solar Lagos. Ad group 3: Home solar packages ("home solar system", "solar for house Lagos"). Each ad group has ads and a landing page section that match its theme.
+
+Next: Estimating Budgets from Keywords. For example: Target keywords' average CPC ≈ 250. nairaExpected landing page conversion rate ≈ 5%. nairaFor 60 leads or month to budget ≈ 300,000 naira or month (≈ 10,000 naira or day). Did you know: Keyword Planner's bid ranges are estimates. Real CPCs depend on competition, Quality Score and time — run a short test to get true numbers.
+
+In class, you'll do a quick activity: Negative keyword hunt. Then it's your turn with the practical: Keyword plan. You'll use Keyword Planner, autocomplete and competitor research to build a list, classify by intent and priority; choose match types and build a negative keyword list. What you'll submit: keyword spreadsheet with intent, match types, ad groups, negatives and budget estimate.
+
+Let's recap. Today we covered keyword research process, match types, negative keywords, ad group structure and budget estimates. Remember: prioritise intent over volume, review search terms weekly and keep ad groups tightly themed. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Building Search Campaigns: Ads, Assets and Landing Pages. See you there!

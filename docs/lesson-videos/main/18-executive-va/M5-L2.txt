@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M5-L2 — AI Meeting Notes, Summaries & Action Items
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 5, Lesson 2: AI Meeting Notes, Summaries and Action Items — from recordings to clear decisions and follow-ups. By the end of this lesson, you'll be able to use AI notetakers responsibly, turn transcripts into structured meeting notes, summarise long documents and email threads and track and follow up on action items. Let's get started.
+
+Next: AI Notetakers. AI notetakers record, transcribe and summarise meetings automatically. EVAs use them to produce accurate notes and action items within minutes — but must manage consent and quality. The table on screen covers Otter.ai, Fireflies.ai, Fathom and Microsoft Teams Copilot or Intelligent recap.
+
+Now let's talk about Consent and Etiquette. Key points to remember. One: Tell participants the meeting is being recorded or transcribed. Two: Follow client policy on which meetings can be recorded. Three: Never record board, HR, legal or sensitive meetings without explicit approval. Four: Store recordings securely and delete per retention policy. Be careful: Recording people without consent can breach privacy laws and destroy trust. External guests especially must be informed.
+
+Moving on to Structured Meeting Notes. Follow along with the example on screen. Pro tip: AI often misattributes who said what or invents deadlines. Check action items against your own notes before sending.
+
+Let's look at Summarising Documents and Threads. The table on screen covers 40-email thread, 30-page report, Contract draft and Industry article. Did you know: Claude and Gemini can handle very long documents in one go, making them strong choices for summarising reports and long threads.
+
+Next: Action Item Follow-Up. Key points to remember. One: Send recap email within 24 hours with action items. Two: Create tasks in Asana or ClickUp or Notion with owners and deadlines. Three: Add reminders 1 to 2 days before deadlines. Four: Include open action items in the next meeting agenda. In the industry: Executives judge meetings by whether things actually get done afterwards. An EVA who reliably closes the loop on action items is hard to replace.
+
+In class, you'll do a quick activity: Transcript to notes. Then it's your turn with the practical: Meeting workflow. You'll record a mock meeting, produce structured notes with AI and edit them and send a recap email with an action items table. What you'll submit: edited meeting notes, recap email, task screenshots and thread summary.
+
+Let's recap. Today we covered AI notetakers, consent, structured notes, summarising documents and action item follow-up. Remember: always get consent, check AI action items and close the loop. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Drafting Memos, Briefs and Executive Communications with AI. See you there!

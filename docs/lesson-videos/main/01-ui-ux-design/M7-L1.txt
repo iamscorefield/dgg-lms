@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M7-L1 — Usability Testing: Validate Designs With Real Users
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 7, Lesson 1: Usability Testing: Validate Designs With Real Users — find the problems before your users do. By the end of this lesson, you'll be able to plan a usability test with clear tasks and success metrics, moderate a test without leading participants, run unmoderated tests with tools like Maze and analyse findings, rate severity and iterate. Let's get started.
+
+Moving on to What Usability Testing Is. You are not your user. The only way to know if your design works is to watch real people try to use it. The table on screen covers Moderated, Unmoderated and Guerrilla. Did you know: Testing with about 5 users per round, then fixing and testing again, finds more problems than one big test with 20 users.
+
+Let's look at Planning the Test. Here are the key steps. One: Goals. Two: Participants. Three: Tasks. Four: Metrics. Be careful: Don't use the words on your buttons in the task. 'Click Create Goal' tests reading, not usability.
+
+Next: Moderating Without Leading. Key points to remember. One: Say. Two: Ask participants to think aloud. Three: When they ask 'Should I tap this?', reply 'What would you do. Four: Don't help unless they're completely stuck. Pro tip: Use the System Usability Scale (SUS) — a free 10-question survey — at the end of the test for a standard score you can compare across rounds (68 is roughly average).
+
+Now let's talk about Analysing Findings and Severity. Here are the key steps. One: Put every observation on a sticky note per participant. Two: Cluster by task and by issue. Three: Count how many users hit each issue. Four: Rate severity and propose a fix. For example: Round 1: 3 or 5 users missed the 'Withdraw' option hidden under '⋯'. Fix: added a visible Withdraw button on the goal screen.
+
+Moving on to Reporting Results. Stakeholders rarely read long reports. Keep it short and visual: Key points to remember. One: One-line summary of what was tested and with whom. Two: Task success table. Three: Top 3 to 5 issues with severity, evidence. Four: Before or after screens for fixes. Pro tip: A 30-second video clip of a user struggling convinces a stakeholder more than any paragraph you write.
+
+In class, you'll do a quick activity: Mock test. Then it's your turn with the practical: Test and iterate. You'll write a test plan and script for your main project prototype, run tests with 5 real users and measure task success, time and SUS. What you'll submit: test plan, findings report with severity ratings, SUS score and before or after screens.
+
+Let's recap. Today we covered types of usability testing, planning tasks and metrics, moderating without leading, severity and prioritisation and reporting results. Remember: 5 users per round, scenarios, not instructions and video clips persuade. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Developer Handoff With Dev Mode. See you there!

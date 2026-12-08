@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M2-L5 — Mini-Project: EDA & Statistical Insight Report on a Nigerian Dataset
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 2, Lesson 5: Mini-Project: EDA and Statistical Insight Report on a Nigerian Dataset — basic tier project — clean, explore, test and communicate. By the end of this lesson, you'll be able to apply the full wrangling and EDA workflow to a real dataset, test hypotheses with appropriate statistical methods, communicate findings with clear visuals and recommendations and publish a professional, reproducible portfolio project. Let's get started.
+
+Now let's talk about Project Brief. You'll produce an insight report that a real Nigerian organisation could use. Choose a dataset with local relevance, clean it, explore it, test at least three hypotheses and present recommendations. The table on screen covers Food prices across states, Education or WAEC results, Health facilities and Electricity or energy access.
+
+Moving on to Required Deliverables. The table on screen covers 1. Question, 2. Cleaning, 3. EDA and 4. Statistics.
+
+Let's look at Report Structure. Here are the key steps. One: Executive summary. Two: Question and data. Three: Method. Four: Findings. Pro tip: Write the executive summary last but put it first. Busy managers may read nothing else.
+
+Next: Quality Checklist. Key points to remember. One: Data source cited with licence and date. Two: No personal or sensitive data exposed. Three: Notebook restarts and runs top to bottom. Four: Every chart has an insight title, labelled axes and units. In the industry: A well-presented local dataset project shows employers you can handle messy, real data and communicate with decision-makers — exactly what entry-level data roles demand.
+
+Now let's talk about Assessment Rubric. The table on screen covers Question and relevance, Data cleaning, EDA and visualisation and Statistical inference.
+
+In class, you'll do a quick activity: Pitch your question. Then it's your turn with the practical: Submit the Basic mini-project. You'll complete all 7 deliverables, publish the repo on GitHub with a polished README and key charts and export the report as a PDF or publish it on Kaggle. What you'll submit: gitHub repo, PDF or published report and a short video walkthrough.
+
+Let's recap. Today we covered project brief, required deliverables, report structure, quality checklist and assessment rubric. Remember: executive summary first, cite your data and avoid causal claims. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, Data Mining Fundamentals: Pattern Discovery, Clustering and Association Rules. See you there!

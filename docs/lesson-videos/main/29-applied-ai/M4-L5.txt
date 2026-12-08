@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M4-L5 — Standard Tier Mini-Project: AI-Powered Media Campaign
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 4, Lesson 5: Standard Tier Mini-Project: AI-Powered Media Campaign — produce a complete visual, video and audio campaign for a real brief. By the end of this lesson, you'll be able to plan and produce a multi-format AI media campaign, combine image, video, voice and editing skills from Modules 3 to 4, maintain brand consistency, accuracy and ethical standards and present results with production logs and performance data. Let's get started.
+
+Moving on to The Brief. You're now a one-person AI creative studio. Your Standard tier mini-project is a complete launch campaign — visuals, video, voice and short-form content — for a Nigerian brand. For example: Choose one: (a) launch of a new zobo drink brand in Abuja, (b) a Lagos tech hub's coding bootcamp enrolment drive, (c) a Kano fashion label's Sallah collection, (d) a public awareness campaign on online scams for a bank, or (e) a real client (with permission).
+
+Let's look at Required Deliverables. The table on screen covers 1, 2, 3 and 4. Pro tip: Keep a production log from day one. It's much harder to reconstruct prompts, tools and licences at the end.
+
+Next: Production Plan. Here are the key steps. One: Day 1. Two: Day 2. Three: Day 3. Four: Day 4.
+
+Now let's talk about Quality and Ethics Checklist. Key points to remember. One: Products look exactly as customers will receive them. Two: All text, prices, dates and contact details are correct. Three: No real people's likeness or voice without written consent. Four: Music and assets properly licensed. Be careful: A campaign with misleading product visuals, unlicensed music or unconsented likeness fails this project, regardless of how good it looks.
+
+Moving on to Assessment Rubric. The table on screen covers Creative quality and brand consistency, Video and audio production quality, Short-form strategy and Accuracy, compliance and responsible AI. Did you know: This campaign is a ready-made portfolio piece. Agencies hiring AI creatives want to see exactly this: a coherent campaign with process evidence, not random AI images.
+
+In class, you'll do a quick activity: Creative critique. Then it's your turn with the practical: Deliver the AI-Powered Media Campaign. You'll complete all 7 deliverables for your chosen brief, organise files in a shared folder with a campaign overview PDF and publish or schedule at least 3 pieces. What you'll submit: full campaign package (7 deliverables), production log, early metrics and 5-minute presentation.
+
+Let's recap. Today we covered campaign brief, seven deliverables, production plan, quality and ethics checklist and assessment rubric. Remember: log everything from day one, accuracy beats flashiness and build it as a portfolio piece. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Custom AI Assistants, Knowledge Bases and Retrieval Workflows. See you there!

@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M3-L5 — SQL for Data Cleaning, Views & Interview-Ready Practice
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 3, Lesson 5: SQL for Data Cleaning, Views and Interview-Ready Practice — clean data inside the database and prepare for SQL tests. By the end of this lesson, you'll be able to clean and standardise data with SQL, remove duplicates safely with window functions, create views and reusable analysis tables and write efficient queries and approach SQL interview questions. Let's get started.
+
+Let's look at Profiling Data with SQL. Before analysing, profile the data: how many rows, how many blanks, which odd values? A 10-minute profile prevents hours of wrong conclusions.
+
+Next: Cleaning and Standardising. Follow along with the example on screen. Pro tip: For many variants, create a small mapping table (raw_value to clean_value) and JOIN to it. It's easier to maintain than a giant CASE statement.
+
+Now let's talk about Removing Duplicates Safely. Decide what counts as a duplicate with the business: same phone? Same email? Same name and date of birth? Different rules give different customer counts.
+
+Moving on to Views, Tables and Performance. Follow along with the example on screen. Key points to remember. One: Filter early. Two: Filter on indexed columns and avoid wrapping them in functions when possible. Three: In cloud warehouses. Four: Use EXPLAIN to see how a slow query runs.
+
+Let's look at Acing SQL Interviews. Here are the key steps. One: Clarify. Two: Plan out loud. Three: Write in steps with CTEs. Four: Check with a small example. Did you know: AI assistants can draft SQL quickly, and many companies now offer text-to-SQL tools. Interviewers still test fundamentals because someone must verify the query is correct — that someone is you.
+
+In class, you'll do a quick activity: Mock SQL interview. Then it's your turn with the practical: SQL cleaning and analysis project. You'll profile the raw Naija Mart, create clean views for customers and orders and answer 8 business questions using the clean views. What you'll submit: gitHub repo with profiling queries, clean views, analysis queries, insights README and a list of solved practice problems.
+
+Let's recap. Today we covered data profiling in SQL, cleaning and standardising, safe deduplication, views and performance and SQL interview approach. Remember: profile before analysing, clean in views, not production tables and practise timed SQL problems. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Scripts for Data Analytics: Automated Cleaning and Transformation. See you there!

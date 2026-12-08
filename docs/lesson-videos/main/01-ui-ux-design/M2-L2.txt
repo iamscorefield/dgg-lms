@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M2-L2 — Auto Layout: Building Flexible, Real-World Components
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 2, Lesson 2: Auto Layout: Building Flexible, Real-World Components — make buttons, cards and lists that resize themselves like real code. By the end of this lesson, you'll be able to explain what auto layout is and how it mirrors CSS flexbox, control direction, gap, padding and alignment, use hug, fill and fixed resizing correctly and build nested auto layout components such as cards and lists. Let's get started.
+
+Now let's talk about What Auto Layout Does. Type a longer label into a normal button and the text spills out. Type it into an auto layout button and the button grows. That is the whole idea. The table on screen covers Direction, Gap between items, Padding and Alignment.
+
+Moving on to Direction, Gap, Padding and Alignment. Here are the key steps. One: Select a text layer and press Shift+A. Two: Set padding. Three: Add an icon next to the text; set gap to 8. Four: Use the alignment grid to centre items. Pro tip: Set gap and padding from your 8-point spacing scale (4, 8, 12, 16, 24, 32). Better still, bind them to number variables such as space or 16.
+
+Let's look at Hug, Fill and Fixed — The Resizing Rules. Use min and max width on frames (for example a card min 280, max 400) so layouts stay sensible on very small and very large screens. The table on screen covers Hug contents, Fill container and Fixed. For example: The button frame is set to Fill container inside the screen, so it stretches from margin to margin on any phone. Be careful: If a card doesn't resize as expected, check every layer: one Fixed child inside a Fill parent is the usual culprit.
+
+Next: Nesting: Cards, Lists and Screens. Real interfaces are auto layout inside auto layout. Think in boxes from the outside in. Pro tip: Use absolute position for the rare item that should ignore the layout, such as a notification badge on an icon.
+
+Now let's talk about Common Mistakes and How to Fix Them. Key points to remember. One: Every component uses auto layout. Two: Spacing uses variables or the 8-point scale. Three: Resizing. Four: No invisible spacer rectangles.
+
+In class, you'll do a quick activity: Stress test. Then it's your turn with the practical: Build a wallet home screen. You'll recreate the nested structure from this lesson for a Nigerian wallet app, make a Transaction item component and use 5 instances with different text lengths. What you'll submit: A Figma frame of the wallet home screen fully built with nested auto layout, plus a short screen recording or two screenshots at 360 and 430 width.
+
+Let's recap. Today we covered what auto layout is and its link to flexbox, direction, gap, padding and alignment, hug, fill and fixed resizing, nesting auto layout and fixing common mistakes. Remember: shift+A is your best friend, test with long and short text and think in boxes, outside in. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Working Faster in Figma: Plugins, AI Features, Assets and Export. See you there!

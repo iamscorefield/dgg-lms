@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M6-L3 — SIEM & Detection Engineering
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 6, Lesson 3: SIEM and Detection Engineering — turn raw logs into alerts that catch real attackers. By the end of this lesson, you'll be able to explain how a SIEM ingests, normalises and correlates data, deploy Wazuh in a lab and onboard agents, write and tune detection rules and searches and map detections to MITRE ATTandCK and use Sigma rules. Let's get started.
+
+Moving on to How a SIEM Works. A SIEM collects logs from everywhere, makes them searchable in one place, and runs rules that raise alerts when suspicious patterns appear. Here are the key steps. One: Collect via agents, syslog, APIs and cloud connectors. Two: Parse and normalise fields. Three: Enrich with context. Four: Store and index for search and retention.
+
+Let's look at Lab: Deploying Wazuh. Here are the key steps. One: Create an Ubuntu VM. Two: Install Wazuh using the official quickstart all-in-one script or OVA. Three: Log in to the Wazuh dashboard. Four: Install agents on your Windows VM. Pro tip: If your laptop can't run a SIEM VM, use Splunk's free online training environments, Elastic's free trial, or TryHackMe or LetsDefend SIEM rooms.
+
+Next: Writing Searches and Detections. Follow along with the example on screen. The table on screen covers Signature or IOC match, Behavioural rule, Threshold and Correlation.
+
+Now let's talk about Detection Engineering Practice. Sigma is an open, vendor-neutral format for detection rules that can be converted into Splunk, Sentinel, Elastic and other queries — a shared language for detections. Key points to remember. One: Start from threats relevant to you. Two: Write the rule, test it with simulated activity. Three: Measure false positives and tune with exclusions carefully. Four: Document.
+
+Moving on to Mapping Coverage to ATTandCK. The table on screen covers Initial Access, Execution, Persistence and Privilege Escalation. Did you know: MITRE ATTandCK Navigator is a free tool for colouring in which techniques you can detect — a quick, visual way to show leadership your detection coverage and gaps.
+
+In class, you'll do a quick activity: Rule review. Then it's your turn with the practical: Build a mini-SIEM with detections. You'll deploy Wazuh, write or enable at least 5 detections and simulate each in your lab. What you'll submit: SIEM screenshots, detection documentation (logic, test, ATTandCK mapping), tuning notes and an ATTandCK Navigator layer.
+
+Let's recap. Today we covered how SIEMs work, deploying Wazuh, searches and detection types, detection engineering and Sigma and ATTandCK coverage mapping. Remember: test every rule with simulated activity, tune, don't just disable and document and version-control detections. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Threat Hunting, EDR and Threat Intelligence. See you there!

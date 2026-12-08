@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M4-L2 — pandas Fundamentals: Loading, Exploring & Selecting Data
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 4, Lesson 2: pandas Fundamentals: Loading, Exploring and Selecting Data — work with tables in Python like a pro. By the end of this lesson, you'll be able to load CSV, Excel and SQL data into DataFrames, inspect data with head, info, describe and value_counts, select, filter and sort rows and columns and create new columns and run quick aggregations. Let's get started.
+
+Now let's talk about DataFrames and Loading Data. A pandas DataFrame is like a supercharged spreadsheet table in code: rows, columns and powerful operations on millions of rows. Pro tip: Push heavy filtering and joining into SQL when data lives in a database; bring only what you need into pandas.
+
+Moving on to Exploring a New Dataset. Follow along with the example on screen. The table on screen covers info, describe, value_counts and isna.
+
+Let's look at Selecting and Filtering. Follow along with the example on screen.
+
+Next: Sorting, New Columns and Quick Summaries. Follow along with the example on screen. Pro tip: Vectorised operations (whole-column maths) are far faster than looping over rows. If you're writing 'for row in df', there's usually a better pandas way.
+
+Now let's talk about Exporting Results. Follow along with the example on screen. Did you know: Newer DataFrame libraries like Polars and DuckDB can be much faster than pandas on very large data, and DuckDB lets you run SQL directly on CSV or Parquet files.
+
+In class, you'll do a quick activity: pandas scavenger hunt. Then it's your turn with the practical: Explore a dataset with pandas. You'll load a real dataset, profile it and answer 8 business questions using filters, sorting and groupby. What you'll submit: A documented notebook with profiling, 8 answered questions and exported summaries.
+
+Let's recap. Today we covered dataFrames and loading data, exploring datasets, selecting and filtering, new columns and summaries and exporting results. Remember: profile before analysing, brackets around each filter condition and avoid row loops — vectorise. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Cleaning Messy Data with pandas. See you there!

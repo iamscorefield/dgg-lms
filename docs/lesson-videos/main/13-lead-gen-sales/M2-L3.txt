@@ -1,0 +1,18 @@
+B2B/B2C Lead Generation & Consultative Sales Pitch: Prospecting, Outreach & Closing
+M2-L3 — Data Enrichment & Email Verification
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for B2B or B2C Lead Generation and Consultative Sales Pitch. Welcome to Module 2, Lesson 3: Data Enrichment and Email Verification — finding contact details and keeping data clean. By the end of this lesson, you'll be able to use enrichment tools to find emails and phone numbers, guess and verify email formats, verify emails to protect deliverability and clean and deduplicate lead data. Let's get started.
+
+Moving on to Why Data Quality Matters. A lead without a valid contact is useless, and bad emails are dangerous: high bounce rates damage your sender reputation and push future emails to spam. Enrichment finds contact data; verification confirms it works. The table on screen covers Invalid emails, Outdated titles, Duplicates and Missing personalisation data.
+
+Let's look at Enrichment Tools. The table on screen covers Apollo.io, Hunter.io, Snov.io and RocketReach or Lusha. Be careful: Databases are less complete for Nigerian SMEs than for US companies. Expect to combine tools with manual research (websites, Google Maps, LinkedIn).
+
+Next: Finding Emails Manually. Here are the key steps. One: Find the company's domain from its website. Two: Use Hunter.io to see the most common pattern. Three: Build the likely email. Four: Verify it before using. Did you know: Many Nigerian SMEs still use Gmail or Yahoo addresses for business. Verification tools can't always confirm these — WhatsApp or phone may be more reliable channels.
+
+Now let's talk about Email Verification. The table on screen covers Valid or deliverable, Invalid, Catch-all or accept-all and Unknown. Pro tip: Keep bounce rates under about 2 to 3%. Verify every list with tools like NeverBounce, ZeroBounce, Hunter or MillionVerifier before sending.
+
+Moving on to Cleaning and Deduplicating. Follow along with the example on screen. Key points to remember. One: Remove duplicates. Two: Standardise names. Three: Format phone numbers consistently. Four: Split full names into first and last. In the industry: Lead gen freelancers who deliver verified, clean lists with clear verification status charge more and get fewer disputes. Always state your bounce guarantee.
+
+In class, you'll do a quick activity: Email detective. Then it's your turn with the practical: Enrich and verify your list. You'll take your 40 leads from Lesson 1, enrich them with emails and or phone numbers using Apollo, Hunter and verify all emails and record status. What you'll submit: enriched, verified and cleaned lead sheet with a short data quality report.
+
+Let's recap. Today we covered why data quality matters, enrichment tools, finding emails manually, email verification and cleaning and deduplicating. Remember: verify every list, keep bounces under 3% and combine tools with manual research. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Lead Scoring, Prospect Databases and Data Compliance. See you there!

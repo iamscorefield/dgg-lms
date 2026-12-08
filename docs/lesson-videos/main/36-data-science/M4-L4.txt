@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M4-L4 — Regularisation & Tree-Based Regression
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 4, Lesson 4: Regularisation and Tree-Based Regression — ridge, Lasso, decision trees and random forests for numeric targets. By the end of this lesson, you'll be able to explain the bias-variance trade-off and overfitting, apply Ridge, Lasso and Elastic Net regularisation, fit decision tree and random forest regressors and compare models fairly and choose the right one. Let's get started.
+
+Now let's talk about Bias, Variance and Overfitting. A model that's too simple misses patterns (high bias, underfitting). A model that's too complex memorises noise (high variance, overfitting). Good models balance the two. The table on screen covers Underfitting, Overfitting and Good fit.
+
+Moving on to Ridge, Lasso and Elastic Net. Follow along with the example on screen. The table on screen covers Ridge, Lasso and Elastic Net. Be careful: Regularised linear models need scaled features — otherwise the penalty unfairly targets features with small units.
+
+Let's look at Decision Tree Regression. ') and predicts the average target in each final leaf. Trees capture non-linear patterns and interactions automatically and are easy to visualise. Pro tip: Unlimited trees overfit badly. Control them with max_depth, min_samples_leaf and pruning.
+
+Next: Random Forest and Gradient Boosting Regressors. A random forest averages many trees trained on random samples of rows and features, cutting variance. Gradient boosting builds trees one after another, each correcting the last. You'll study both in depth in Module 5.
+
+Now let's talk about Comparing Models Fairly. Key points to remember. One: Same train or test split and preprocessing for all models. Two: Compare against a naive baseline. Three: Use cross-validation for stable comparisons. Four: Weigh accuracy against interpretability, speed and maintenance. In the industry: Teams often deploy a slightly less accurate but explainable model when decisions affect customers' money or access — such as loan limits or insurance premiums.
+
+In class, you'll do a quick activity: Overfit on purpose. Then it's your turn with the practical: Model shoot-out. You'll using your pipeline, train Linear, Ridge, Lasso, Decision Tree, Random Forest, record MAE, RMSE and R² on the same test set plus and inspect Lasso coefficients that become zero. What you'll submit: comparison table, charts and a model recommendation.
+
+Let's recap. Today we covered bias, variance and overfitting, ridge, Lasso and Elastic Net, decision tree regression, random forest and gradient boosting and comparing models fairly. Remember: scale for regularised models, limit tree depth and balance accuracy with explainability. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Predictive Pricing Model. See you there!

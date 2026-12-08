@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M3-L2 — Shader Nodes & PBR Fundamentals
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 3, Lesson 2: Shader Nodes and PBR Fundamentals — how light interacts with surfaces. By the end of this lesson, you'll be able to explain physically based rendering (PBR), use the Principled BSDF shader, build materials in the Shader Editor with nodes and use PBR texture maps correctly. Let's get started.
+
+Now let's talk about What Is PBR. Physically Based Rendering (PBR) simulates how light really behaves on surfaces. Using a few key properties — colour, roughness, metallic and more — you can create materials that look convincing in any lighting. The table on screen covers Base Color, Metallic, Roughness and IOR.
+
+Moving on to The Principled BSDF. Blender's Principled BSDF node combines all common PBR properties in one shader. Most realistic materials start here. Pro tip: Most real-world materials are either fully metallic (1) or not metallic (0). Values in between are rare — use them only for dusty or painted metal effects.
+
+Let's look at Working with Nodes. The table on screen covers Input, Texture, Color or Converter and Vector. Pro tip: Install or enable the Node Wrangler add-on: Ctrl plus T adds mapping nodes to textures and Ctrl plus Shift plus click previews any node.
+
+Next: PBR Texture Maps. With Node Wrangler, select a Principled BSDF and press Ctrl plus Shift plus T to load a full PBR texture set automatically. The table on screen covers Albedo or Base Color, Roughness, Metallic and Normal. Be careful: Setting data maps (roughness, normal) to sRGB instead of Non-Color is a very common mistake that makes materials look wrong.
+
+Now let's talk about Material Workflow. Key points to remember. One: Work in the Shading workspace with an HDRI for preview. Two: Use real-world reference photos of the material. Three: Start with Principled BSDF and adjust base properties. Four: Add textures for variation. In the industry: PBR is the standard across Blender, Unreal Engine, Substance and game engines. Understanding it means your material skills transfer anywhere.
+
+In class, you'll do a quick activity: Material sphere lineup. Then it's your turn with the practical: PBR material set. You'll download 3 PBR texture sets from Poly Haven or ambientCG, set them up with correct colour spaces using Node Wrangler and build 3 materials from scratch with nodes. What you'll submit: material lineup render and node tree screenshots.
+
+Let's recap. Today we covered what PBR is, principled BSDF, working with nodes, PBR texture maps and material workflow. Remember: metallic is usually 0 or 1, roughness drives realism and data maps equals Non-Color. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Realistic Materials: Plastic, Metal, Glass, Liquid and Fabric. See you there!

@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M1-L1 — The Data Science Workflow & Python Toolkit
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 1, Lesson 1: The Data Science Workflow and Python Toolkit — what data scientists do, and setting up Python, Jupyter and Colab. By the end of this lesson, you'll be able to describe the data science lifecycle and roles, set up Python with Jupyter, versus Code or Google Colab, use core Python data types, loops and functions for data work and organise a reproducible data science project. Let's get started.
+
+Now let's talk about What Is Data Science. Data science turns raw data into knowledge and predictions that drive decisions — which customers will churn, which loans will default, how much fuel a fleet will need next month. It combines programming, statistics and business understanding. The table on screen covers Data Analyst, Data Scientist, Machine Learning Engineer and Data Engineer. Did you know: Nigerian banks use credit-scoring models, telcos predict churn, fintechs detect fraud and agritech firms forecast yields — all built by data scientists.
+
+Moving on to The Data Science Lifecycle. Here are the key steps. One: Business understanding. Two: Data acquisition. Three: Data wrangling. Four: Exploration. Pro tip: This follows CRISP-DM, the most widely used data mining methodology. You'll meet it again in Module 3.
+
+Let's look at Setting Up Your Toolkit. Follow along with the example on screen. The table on screen covers Google Colab, Anaconda or Miniconda plus JupyterLab, versus Code plus Jupyter extension and Kaggle Notebooks. Pro tip: Data costs matter in Nigeria. Colab and Kaggle run in the cloud, so heavy computation doesn't use your laptop or much bandwidth beyond the browser.
+
+Next: Python Essentials for Data. Follow along with the example on screen. Be careful: Python is case-sensitive and indentation matters. Most beginner errors are typos, wrong indentation or mixing strings and numbers ("5" plus 5).
+
+Now let's talk about Reproducible Projects. Follow along with the example on screen. Key points to remember. One: Keep raw data untouched; save cleaned data separately. Two: Pin package versions in requirements.txt. Three: Use Git; don't commit large or sensitive data. Four: Restart and 'Run All' before sharing a notebook. In the industry: Hiring managers often open your GitHub notebooks. A clean, well-documented project that runs top to bottom is more impressive than a complex but messy one.
+
+In class, you'll do a quick activity: Lifecycle mapping. Then it's your turn with the practical: Set up and warm up. You'll set up Colab or a local JupyterLab environment, create the project folder structure and a GitHub repo and write Python functions for mean, minimum, maximum and percentage change. What you'll submit: A notebook in GitHub that runs top to bottom, plus the README.
+
+Let's recap. Today we covered what data science is, the data science lifecycle, setting up your toolkit, python essentials and reproducible projects. Remember: never edit raw data, restart and Run All before sharing and use Colab on low-spec machines. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: NumPy: Fast Numerical Computing. See you there!

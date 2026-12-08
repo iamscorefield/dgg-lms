@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M4-L5 — Mini-Project: Run a Two-Week Sprint
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 4, Lesson 5: Mini-Project: Run a Two-Week Sprint — plan, run and close a real sprint with a small team. By the end of this lesson, you'll be able to facilitate all Scrum events for a real sprint, manage a backlog and board in a collaboration tool, communicate progress to a stakeholder and reflect and improve through a retrospective. Let's get started.
+
+Next: Project Brief. In teams of 3 to 5, run a real two-week sprint with you as Scrum Master or PM. Choose a real deliverable, for example a simple website for a local business, a church event plan, a class study guide or a social media campaign. The table on screen covers Tool, Backlog, Events and Communication.
+
+Now let's talk about Sprint Plan. Follow along with the example on screen. Pro tip: Write a sprint goal that's a meaningful outcome, for example 'A working 3-page website the bakery can share with customers', not just 'complete tasks'.
+
+Moving on to During the Sprint. Key points to remember. One: Board updated daily by all members. Two: Blockers raised and resolved quickly. Three: Scope protected. Four: Burndown or flow tracked. Be careful: Common failure: everyone 'starts' everything and nothing finishes. Apply WIP limits and swarm to finish stories.
+
+Let's look at Review and Retrospective. The table on screen covers Sprint Review, Retrospective and Sprint report. Did you know: Retros work best when people feel safe. Formats like 'Start or Stop or Continue' or anonymous sticky notes help quieter team members speak up.
+
+Next: Assessment. The table on screen covers Backlog quality and sprint planning, Event facilitation, Tool usage and transparency and Stakeholder communication. In the industry: Real sprint artefacts like board screenshots, burndown charts and retro outputs make strong evidence for Scrum Master and junior PM interviews.
+
+In class, you'll do a quick activity: Planning dry run. Then it's your turn with the practical: Mini-project submission. You'll run the full two-week sprint, capture board screenshots at start, middle and end and submit stakeholder update and sprint report. What you'll submit: board screenshots, backlog, stakeholder update, sprint report, retro outputs, increment and reflection.
+
+Let's recap. Today we covered project brief, sprint plan, during the sprint, review and retro and assessment. Remember: make the sprint goal an outcome, swarm to finish and make retros safe. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Risk Management Registers, Quality Assurance and Change Control. See you there!

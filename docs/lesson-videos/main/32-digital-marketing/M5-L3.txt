@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M5-L3 — Automation Sequences & Lifecycle Marketing
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 5, Lesson 3: Automation Sequences and Lifecycle Marketing — emails that sell, onboard and retain — while you sleep. By the end of this lesson, you'll be able to design core automation flows (welcome, abandoned cart, post-purchase, win-back), write high-converting sequence emails, build automations with triggers, delays and conditions and map lifecycle marketing across the customer journey. Let's get started.
+
+Moving on to Core Automation Flows. Automated flows send the right email at the right moment based on what people do. Once built, they work 24 or 7 — often producing a large share of email revenue. The table on screen covers Welcome series, Abandoned cart or checkout, Browse abandonment and Post-purchase.
+
+Let's look at Welcome Series Blueprint. The table on screen covers 1. Welcome plus deliver, 2. Story, 3. Proof and 4. Objections. Pro tip: Exit people from the sales emails as soon as they buy — use conditions or goals so customers don't receive 'Complete your first order' after ordering.
+
+Next: Abandoned Cart Flow. Here are the key steps. One: 1 hour. Two: 24 hours. Three: 48 to 72 hours. Did you know: Combining abandoned cart emails with a WhatsApp reminder (where customers opted in) can recover more sales in markets like Nigeria where WhatsApp is the dominant channel.
+
+Now let's talk about Building Automations. The table on screen covers Trigger, Delay, Condition and Action. Pro tip: Draw flows on paper or Miro first. Then build in your ESP. Test with your own email using different paths before going live.
+
+Moving on to Lifecycle Marketing Map. The table on screen covers Acquisition, Activation, Revenue and Retention.
+
+In class, you'll do a quick activity: Flow design. Then it's your turn with the practical: Build lifecycle automations. You'll map the full lifecycle for your case-study business, build a 5-email welcome series in your ESP with conditions and exit and build one more flow. What you'll submit: lifecycle map, two live automation flows (screenshots), all email copy and test documentation.
+
+Let's recap. Today we covered core automation flows, welcome series, abandoned cart flows, building automations and lifecycle marketing map. Remember: exit buyers from sales flows, test every path and combine email with consented WhatsApp. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Deliverability, WhatsApp or SMS and Email Analytics. See you there!

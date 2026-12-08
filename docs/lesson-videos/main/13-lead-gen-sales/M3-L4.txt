@@ -1,0 +1,18 @@
+B2B/B2C Lead Generation & Consultative Sales Pitch: Prospecting, Outreach & Closing
+M3-L4 — Email Deliverability Basics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for B2B or B2C Lead Generation and Consultative Sales Pitch. Welcome to Module 3, Lesson 4: Email Deliverability Basics — landing in the primary inbox, not spam. By the end of this lesson, you'll be able to explain how inbox providers judge senders, set up SPF, DKIM and DMARC, warm up domains and manage sending volume and monitor and protect sender reputation. Let's get started.
+
+Next: Why Deliverability Matters. The best email is worthless in a spam folder. Deliverability is your ability to land in the inbox. Gmail, Outlook and Yahoo judge you on authentication, reputation, engagement and content. The table on screen covers Authentication, Reputation, Engagement and Content.
+
+Now let's talk about SPF, DKIM and DMARC. Follow along with the example on screen. The table on screen covers SPF, DKIM and DMARC. Did you know: Since 2024, Google and Yahoo require bulk senders to authenticate with SPF, DKIM and DMARC, offer easy unsubscribe and keep spam complaints low. These rules have pushed cold emailers to be much more careful.
+
+Moving on to Domains, Warm-Up and Volume. Key points to remember. One: Use a secondary domain for cold outreach. Two: Set up a real website or redirect and professional mailboxes on it. Three: Warm up new mailboxes gradually for 2 to 4 weeks. Four: Start with ~10 to 20 emails per day per mailbox, increasing slowly. Be careful: Never cold email in bulk from free Gmail or Yahoo accounts or your company's main domain. If reputation is damaged, even normal business emails may go to spam.
+
+Let's look at Content and Sending Best Practices. The table on screen covers Plain text, short emails, 0 to 1 links, Verified lists only and Easy opt-out line.
+
+Next: Monitoring Reputation. The table on screen covers Google Postmaster Tools, Mail-tester.com, MXToolbox and Sending platform stats. In the industry: Remote cold email specialists who can set up domains, authentication and warm-up are in high demand — clients pay well for 'infrastructure setup' because mistakes are costly.
+
+In class, you'll do a quick activity: DNS check. Then it's your turn with the practical: Deliverability plan. You'll write a deliverability setup plan for your practice business, if you have access to a domain, set up SPF, DKIM and create a 4-week warm-up and volume ramp schedule. What you'll submit: deliverability plan, DNS evidence or steps, warm-up schedule and test results.
+
+Let's recap. Today we covered why deliverability matters, SPF, DKIM and DMARC, domains, warm-up and volume, content best practices and monitoring reputation. Remember: use a secondary domain, warm up gradually and verify every list. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Multi-Channel LinkedIn Outreach and CRM Follow-Up Pipelines. See you there!

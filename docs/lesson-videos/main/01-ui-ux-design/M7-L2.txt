@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M7-L2 — Developer Handoff With Dev Mode
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 7, Lesson 2: Developer Handoff With Dev Mode — give developers everything they need to build your design accurately. By the end of this lesson, you'll be able to prepare a Figma file for handoff, use Dev Mode, ready-for-dev status and annotations, specify states, responsiveness, motion and edge cases and collaborate with developers through QA and design review. Let's get started.
+
+Let's look at Why Handoff Matters. A beautiful design that is built wrongly is a failed design. Handoff is where great designers separate themselves from good ones.
+
+Next: Preparing the File. Key points to remember. One: Clear pages. Two: Sections per feature with names and descriptions. Three: All screens use library components and variables. Four: Layers named meaningfully. Pro tip: Mark finished sections as Ready for dev. Developers see a clean list in Dev Mode and get notified when designs change.
+
+Now let's talk about Using Dev Mode. The table on screen covers Inspect, Ready for dev and status, Annotations and measurements and Assets export. Did you know: Figma's Dev Mode MCP server lets AI coding assistants read design context (components, variables, layout) directly — so well-structured files now produce better AI-generated code too.
+
+Moving on to Specifying Behaviour and Edge Cases. Developers ask the same questions on every project. Answer them in annotations before they ask: The table on screen covers What happens on tap?, Validation rules?, Long text? and Responsive behaviour?. Be careful: If you don't specify it, developers must guess — and every guess becomes a design bug.
+
+Let's look at Design QA and Working With Engineers. Here are the key steps. One: Attend sprint planning to explain the design and answer questions. Two: Be available on Slack or Teams during build. Three: Review builds on staging. Four: Log design bugs with screenshots. Pro tip: Learn basic HTML or CSS and how flexbox works. You don't need to code, but understanding constraints makes you a better collaborator and much more employable.
+
+In class, you'll do a quick activity: Developer for a day. Then it's your turn with the practical: Handoff package. You'll prepare your main project file for handoff using the checklist, mark sections Ready for dev and add annotations for behaviour, validation, responsive rules, motion, errors and accessibility. What you'll submit: A handoff-ready Figma file (view link) with annotated Ready-for-dev sections, exportable assets and a handoff note.
+
+Let's recap. Today we covered why handoff matters, preparing a file, dev Mode features, specifying behaviour and edge cases and design QA. Remember: mark Ready for dev, answer questions before they're asked and learn basic HTML or CSS. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Working in a Product Team: Agile, Metrics and Stakeholders. See you there!

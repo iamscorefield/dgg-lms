@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M7-L1 — Observability: Metrics, Logs, Traces & Alerts
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 7, Lesson 1: Observability: Metrics, Logs, Traces and Alerts — seeing inside production with Prometheus, Grafana and CloudWatch. By the end of this lesson, you'll be able to explain the three pillars of observability, collect metrics with Prometheus and visualise them in Grafana, centralise logs and use tracing and design actionable alerts. Let's get started.
+
+Now let's talk about Monitoring versus Observability. You can't fix what you can't see. Monitoring tells you *that* something is wrong; observability helps you work out *why*, even for problems you never predicted. The table on screen covers Metrics, Logs and Traces. Did you know: OpenTelemetry is now the vendor-neutral standard for collecting metrics, logs and traces. Instrument once, send to any backend.
+
+Moving on to What to Measure. Key points to remember. One: Business metrics matter too. Two: Track p95 or p99 latency, not just averages. Three: Monitor dependencies.
+
+Let's look at Prometheus and Grafana. Prometheus scrapes metrics from apps and exporters on a schedule and stores them as time series. Grafana builds dashboards on top. On Kubernetes, the kube-prometheus-stack Helm chart installs both plus Alertmanager.
+
+Next: Logs and Traces. Follow along with the example on screen. Key points to remember. One: Log in structured JSON with consistent fields. Two: Include a request or trace ID to connect logs across services. Three: Never log passwords, card numbers, BVNs or tokens. Four: Ship logs centrally. Pro tip: On AWS, CloudWatch gives metrics, logs, dashboards and alarms for managed services out of the box — a good starting point before running your own stack.
+
+Now let's talk about Alerting That Works. Follow along with the example on screen. The table on screen covers Based on user impact, Actionable, with a runbook link, Routed to the on-call engineer and Severity levels. In the industry: Alert fatigue is a real cause of outages — engineers ignore noisy alerts and miss the real one. Mature teams regularly delete or tune alerts that never lead to action.
+
+In class, you'll do a quick activity: Dashboard design. Then it's your turn with the practical: Observe your app. You'll install kube-prometheus-stack on your cluster, expose app metrics and build a Grafana dashboard with RED metrics and p95 latency. What you'll submit: dashboard screenshot and JSON, alert rule and evidence of the alert firing.
+
+Let's recap. Today we covered monitoring versus observability, what to measure, prometheus and Grafana, logs and traces and alerting that works. Remember: alert on user impact, use p95 or p99, not averages and never log sensitive data. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Incident Response, SLOs and Postmortems. See you there!

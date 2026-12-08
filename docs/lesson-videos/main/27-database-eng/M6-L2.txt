@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M6-L2 — Reading Query Execution Plans
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 6, Lesson 2: Reading Query Execution Plans — EXPLAIN and EXPLAIN ANALYZE in practice. By the end of this lesson, you'll be able to run EXPLAIN and EXPLAIN ANALYZE safely, identify scan and join node types, spot estimate errors and expensive nodes and use statistics to help the planner. Let's get started.
+
+Moving on to What Is a Query Plan. Before running a query, PostgreSQL's planner chooses how: which indexes, which join method, which order. EXPLAIN shows that plan; EXPLAIN ANALYZE runs the query and shows what actually happened. It's the single most important performance tool you'll use.
+
+Let's look at Scan Types. The table on screen covers Seq Scan, Index Scan, Index Only Scan and Bitmap Index or Heap Scan. Pro tip: A Seq Scan isn't automatically wrong. If the query needs 60% of the table, reading it all is faster than jumping around an index.
+
+Next: Join and Other Nodes. The table on screen covers Nested Loop, Hash Join, Merge Join and Sort. Did you know: 'Sort Method: external merge Disk: 120MB' means the sort spilled to disk because work_mem was too small — a common cause of slow reports.
+
+Now let's talk about Reading Estimates versus Actuals. Follow along with the example on screen. Key points to remember. One: cost equals startup..total. Two: rows equals. Three: loops equals. Four: Buffers.
+
+Moving on to Using EXPLAIN Safely. The table on screen covers explain.depesz.com, explain.dalibo.com, pgMustard and auto_explain extension. Be careful: EXPLAIN ANALYZE actually executes the query. For UPDATE or DELETE, wrap it: BEGIN; EXPLAIN ANALYZE UPDATE …; ROLLBACK; — and be careful on production. In the industry: ' is a classic senior database interview question. Practise narrating plans out loud.
+
+In class, you'll do a quick activity: Plan reading. Then it's your turn with the practical: Plan analysis report. You'll pick 5 slow queries from your 1M-row dataset, capture EXPLAIN and visualise them in explain.dalibo.com or depesz. What you'll submit: before or after plans and a written analysis.
+
+Let's recap. Today we covered query plans, scan types, join and other nodes, estimates versus actuals and using EXPLAIN safely. Remember: compare estimated versus actual rows, seq Scan isn't always bad and roll back EXPLAIN ANALYZE writes. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Query Optimisation and Eliminating N+1. See you there!

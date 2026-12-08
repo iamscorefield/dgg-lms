@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M5-L2 — Encryption, Secrets & SQL Injection Defence
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 5, Lesson 2: Encryption, Secrets and SQL Injection Defence — protecting data in transit, at rest and from attackers. By the end of this lesson, you'll be able to enforce encrypted connections with TLS, explain encryption at rest and column-level encryption, hash passwords correctly and manage secrets and prevent SQL injection. Let's get started.
+
+Moving on to Encryption in Transit. Data travelling between your app and the database can be intercepted. TLS (SSL) encrypts that connection. Managed services enable it by default, but you must make sure clients actually require it.
+
+Let's look at Encryption at Rest and Column Encryption. Follow along with the example on screen. The table on screen covers Disk or volume encryption, Encrypted backups, Column encryption and Tokenisation.
+
+Next: Passwords and Secrets. Key points to remember. One: Never store user passwords in plain text or with reversible encryption. Two: Hash with bcrypt or Argon2. Three: Database passwords live in a secret manager. Four: Use SCRAM-SHA-256 authentication, not md5. Be careful: env files and connection strings committed to public GitHub repos are a top cause of breaches. gitignore and secret scanning (GitHub push protection).
+
+Now let's talk about SQL Injection. Follow along with the example on screen. The table on screen covers Parameterised queries, ORMs or query builders, Least privilege and Dynamic SQL in PL or pgSQL.
+
+Moving on to Network Exposure. Key points to remember. One: Database not publicly reachable. Two: No default port open to 0.0.0.0 or 0. Three: Admin access via VPN, bastion host or cloud console. Four: Separate dev, staging and production credentials. In the industry: Security researchers regularly find thousands of databases exposed to the internet with weak or no passwords. Basic network hygiene prevents most of these incidents.
+
+In class, you'll do a quick activity: Injection demo (local only). Then it's your turn with the practical: Security hardening. You'll require SSL for your app role, hash sample user passwords with bcrypt via pgcrypto and encrypt a sensitive column with pgcrypto using a key passed as. What you'll submit: security.sql, screenshots and a security checklist.
+
+Let's recap. Today we covered encryption in transit, encryption at rest, passwords and secrets, SQL injection and network exposure. Remember: sslmode equals verify-full, hash, don't encrypt, passwords and always parameterise. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Row-Level Security (RLS). See you there!

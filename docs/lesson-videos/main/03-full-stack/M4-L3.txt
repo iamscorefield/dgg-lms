@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M4-L3 — ORMs in Practice: Prisma/Drizzle with Node & Next.js
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 4, Lesson 3: ORMs in Practice: Prisma or Drizzle with Node and Next.js — work with your database using type-safe TypeScript. By the end of this lesson, you'll be able to explain what an ORM is and its trade-offs, define a schema and run migrations with Prisma, perform type-safe CRUD, relations and transactions and avoid common performance pitfalls such as N+1 queries. Let's get started.
+
+Now let's talk about What Is an ORM. An ORM (Object-Relational Mapper) lets you query your database using TypeScript instead of raw SQL strings — with autocomplete and type checking. The table on screen covers Prisma, Drizzle, Kysely and Raw SQL. Pro tip: An ORM doesn't replace SQL knowledge. When queries get slow, you'll read the generated SQL and fix it — that's why Lesson 1 came first.
+
+Moving on to Prisma Schema and Migrations. Follow along with the example on screen. Be careful: Prisma's setup details (generator output, driver adapters, config file) change between major versions. Follow the current official 'Get started' guide for your version rather than copying old tutorials.
+
+Let's look at CRUD and Relations. Follow along with the example on screen. Pro tip: ts). js development, store it on globalThis so hot reloads don't open hundreds of connections.
+
+Next: Transactions and the N+1 Problem. Follow along with the example on screen. Did you know: N+1 queries are one of the most common performance bugs in real apps. 100 orders becomes 101 database round trips — on a remote database that can add seconds.
+
+Now let's talk about Using the Database in Next.js and Express. Follow along with the example on screen. Key points to remember. One: Database access only on the server. Two: Keep DATABASE_URL in environment variables. Three: Seed scripts. Four: Use connection pooling for serverless.
+
+In class, you'll do a quick activity: Prisma translation. Then it's your turn with the practical: Connect your API to Postgres. You'll add Prisma, translate your ERD into the schema and run migrations and write a seed script with realistic Nigerian data. What you'll submit: repo with schema, migrations, seed script, database-backed endpoints and a transactional order creation.
+
+Let's recap. Today we covered what ORMs do, prisma schema and migrations, CRUD and relations, transactions and N+1 and using the DB in Next.js and Express. Remember: one shared client, include or select to avoid N+1 and DB access on the server only. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Authentication and Authorisation Done Right. See you there!

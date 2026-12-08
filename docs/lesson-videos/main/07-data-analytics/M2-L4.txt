@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M2-L4 — Spreadsheet Analysis: Lookups, PivotTables & Charts
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 2, Lesson 4: Spreadsheet Analysis: Lookups, PivotTables and Charts — combine, summarise and visualise data to answer business questions. By the end of this lesson, you'll be able to combine tables with XLOOKUP (and understand VLOOKUP or INDEX-MATCH), summarise data with PivotTables, slicers and calculated fields, calculate common business metrics in spreadsheets and choose and format clear charts for findings. Let's get started.
+
+Now let's talk about Combining Data with Lookups. Real analysis needs data from more than one table: orders plus products plus customers. Lookups bring them together. The table on screen covers XLOOKUP, VLOOKUP and INDEX plus MATCH. Be careful: Lookup failures (#N or A) usually mean hidden spaces, different data types (text '1001' versus number 1001) or truly missing keys. Clean keys with TRIM and VALUE before looking up.
+
+Moving on to PivotTables. Here are the key steps. One: Click inside your Table to Insert to PivotTable. Two: Drag fields. Three: Change 'Summarise values by' to Count, Average, Max as needed. Four: Use 'Show values as' to % of Grand Total or % Difference. Pro tip: Pivot from a Table (Ctrl plus T), not a fixed range. New rows are then included automatically when you refresh.
+
+Let's look at Business Metrics in Spreadsheets. The table on screen covers Revenue, Number of orders, Average order value and Growth %.
+
+Next: Choosing the Right Chart. Key points to remember. One: Title states the insight. Two: Start bar chart axes at zero. Three: Remove clutter. Four: Use one highlight colour for what matters; grey for the rest.
+
+Now let's talk about From Analysis to Answer. A good spreadsheet analysis ends with a clear answer on a summary sheet: the question, 3 to 5 key findings with numbers, supporting charts and a recommendation. Did you know: Google Sheets has 'Explore' and Excel has 'Analyze Data' or Copilot to suggest pivots and charts automatically. Use them for ideas, then build and verify the final version yourself.
+
+In class, you'll do a quick activity: Pivot challenge. Then it's your turn with the practical: Multi-table analysis. You'll use orders, products and customers tables, bring category and customer state into the orders table with XLOOKUP and build PivotTables for revenue by month, state, category and payment method. What you'll submit: workbook with lookups, pivots, charts and a summary sheet answering a SMART question.
+
+Let's recap. Today we covered XLOOKUP, VLOOKUP and INDEX-MATCH, pivotTables and slicers, business metrics, choosing charts and summary sheets. Remember: clean keys before lookups, pivot from Tables and titles should state the insight. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Basic Tier Mini-Project: Spreadsheet Sales Analysis. See you there!

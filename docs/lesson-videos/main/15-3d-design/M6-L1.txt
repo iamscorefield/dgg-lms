@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M6-L1 — Rigid Body Physics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 6, Lesson 1: Rigid Body Physics — realistic collisions, drops and falling objects. By the end of this lesson, you'll be able to set up active and passive rigid bodies, control mass, friction and bounciness, use collision shapes efficiently and bake and art-direct simulations. Let's get started.
+
+Next: What Are Rigid Bodies. Rigid body simulations make solid objects fall, collide and bounce realistically — products dropping onto podiums, candies pouring, coins scattering, ice cubes tumbling into a glass. The table on screen covers Active, Passive and Animated passive.
+
+Now let's talk about Setting Up a Simulation. Here are the key steps. One: Apply scale on all objects. Two: Select falling objects to Physics Properties to Rigid Body. Three: Select floor or podium to Rigid Body to Type. Four: Press Space to play from frame 1 and watch the simulation. Be careful: Unapplied scale and wrong real-world size are the top causes of strange physics. A 2m 'drink can' falls like a slow giant.
+
+Moving on to Physics Properties. The table on screen covers Mass, Friction, Bounciness and Damping. Pro tip: Use Convex Hull or primitive shapes for speed. Use Mesh collision only for concave passive objects like a glass or bowl.
+
+Let's look at Art-Directing Physics. Key points to remember. One: Use 'Animated' checkbox to keyframe an object, then hand it over. Two: Increase Substeps per Frame and Solver Iterations for stable stacking. Three: Adjust Speed in the Rigid Body World for slow-motion effects. Four: Run several variations and choose the best-looking one. Did you know: Simulations rarely look perfect on the first try. Professionals run many variations and often hand-adjust the final result — physics is a tool, not the final word.
+
+Next: Product Ad Uses. The table on screen covers Ice cubes into a glass, Candies or chocolates pouring, Coins scattering and Product drop onto podium. In the industry: Satisfying physics clips perform very well on social media. Brands use them to make simple products feel exciting and shareable.
+
+In class, you'll do a quick activity: Stacking test. Then it's your turn with the practical: Physics product shot. You'll create a scene where objects, set active or passive bodies with appropriate collision shapes and tune mass, friction, bounciness and slow-motion speed. What you'll submit: simulation.blend file and rendered clip.
+
+Let's recap. Today we covered rigid body basics, setting up simulations, physics properties, art-directing physics and product ad uses. Remember: apply scale, use simple collision shapes and run variations. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Cloth and Soft Body Dynamics. See you there!

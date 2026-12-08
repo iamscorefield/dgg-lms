@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M7-L4 — Capstone: End-to-End Predictive Analytics Solution
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 7, Lesson 4: Capstone: End-to-End Predictive Analytics Solution — advance tier capstone — from business problem to deployed, explained model. By the end of this lesson, you'll be able to deliver a complete data science project for a realistic business problem, combine wrangling, EDA, mining, modelling, evaluation and deployment, explain, audit and document the model responsibly and present results persuasively to technical and business audiences. Let's get started.
+
+Now let's talk about Capstone Brief. Your capstone is a portfolio-grade project solving a realistic Nigerian business or social problem from start to finish — the kind of project you'll talk about in every interview. The table on screen covers Finance, Telecom or subscription, Retail or FMCG and Agriculture.
+
+Moving on to Requirements. The table on screen covers Framing, Data, EDA and mining and Modelling.
+
+Let's look at Milestones. The table on screen covers 1, 2, 3 and 4. Be careful: Use only data you're allowed to use. For workplace data, get written permission and anonymise thoroughly. Never publish personal information.
+
+Next: Presenting Your Capstone. Here are the key steps. One: The problem and why it matters. Two: The data and its challenges. Three: Key insights from EDA and mining. Four: The model, how it was validated and how good it is. Pro tip: Lead with business impact, not algorithms. 87' — though you should be ready to discuss both.
+
+Now let's talk about Assessment Rubric. The table on screen covers Problem framing and data, EDA and data mining, Modelling and validation and Explainability and responsibility. In the industry: Hiring managers often say a single excellent end-to-end project impresses more than ten tutorial notebooks. Your capstone is that project.
+
+In class, you'll do a quick activity: Capstone pitch. Then it's your turn with the practical: Submit your capstone. You'll complete all requirements in the brief, publish the GitHub repo with README, notebooks, src or, model card and deploy the app or API and include the link. What you'll submit: repo, live app or API, slides, presentation video and executive summary.
+
+Let's recap. Today we covered capstone brief, requirements, milestones, presenting your capstone and assessment rubric. Remember: lead with business impact, get data permission and demo something live. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Launching Your Data Science Career. See you there!

@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M6-L3 — Tableau & Looker Studio
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 6, Lesson 3: Tableau and Looker Studio — choosing and using the right BI tool. By the end of this lesson, you'll be able to compare Power BI, Tableau and Looker Studio, build a basic Tableau dashboard, build a Looker Studio report from Google data and choose tools based on organisational context. Let's get started.
+
+Moving on to Tool Comparison. The table on screen covers Vendor, Strengths, Typical users and Free option. Be careful: Tableau Public publishes your work to the public web. Use it only with public or anonymised data, never confidential business data.
+
+Let's look at Tableau Basics. The table on screen covers Data source, Dimensions, Measures and Shelves. Pro tip: In Tableau, drag a dimension to Columns and a measure to Rows to create a bar chart instantly. Then use 'Show Me' to try other chart types.
+
+Next: Looker Studio Basics. Here are the key steps. One: Go to lookerstudio.google.com and create a blank report. Two: Add a data source. Three: Add scorecards for KPIs with comparison to previous period. Four: Add time series, bar charts and tables. Did you know: Looker Studio connected to Google Sheets is a powerful free option for Nigerian SMEs and NGOs. Teams update the sheet and the dashboard updates automatically.
+
+Now let's talk about Calculated Fields Across Tools. Follow along with the example on screen. Pro tip: Learn concepts, not just clicks. If you understand measures, aggregation and filtering, you can move between BI tools quickly.
+
+Moving on to Choosing a Tool. The table on screen covers Corporate on Microsoft 365, SQL Server, Analytics consultancy, design-heavy dashboards, Salesforce users, SME or NGO on Google Workspace, tight budget and Marketing reporting from GA4 or Ads. In the industry: Power BI is very common in Nigerian banks and corporates. Tableau appears in some multinationals and consultancies. Looker Studio is popular with marketing teams and SMEs.
+
+In class, you'll do a quick activity: Tool recommendation. Then it's your turn with the practical: Multi-tool build. You'll build a 1-page dashboard in Tableau Public using anonymised or public data, build a 1-page Looker Studio report connected to Google Sheets and recreate the same 3 KPIs in both tools. What you'll submit: tableau Public link, Looker Studio link and comparison memo.
+
+Let's recap. Today we covered tool comparison, tableau basics, looker Studio basics, calculated fields and choosing a tool. Remember: tableau Public is public, learn concepts, not clicks and match tool to context. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Executive Dashboards and Data Storytelling. See you there!

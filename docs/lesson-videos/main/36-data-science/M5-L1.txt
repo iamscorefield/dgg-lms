@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M5-L1 — Classification & Logistic Regression
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 5, Lesson 1: Classification and Logistic Regression — predicting categories and probabilities. By the end of this lesson, you'll be able to frame business problems as classification tasks, explain how logistic regression produces probabilities, fit and interpret a logistic regression model and choose a decision threshold for business needs. Let's get started.
+
+Let's look at What Is Classification. Classification predicts a category: will this customer churn (yes or no)? Is this transaction fraud? Which of five loan risk grades fits this applicant? It's the most common machine learning task in business. The table on screen covers Binary, Multi-class and Multi-label. Did you know: Most classifiers output a probability, not just a label. That probability is often more useful — you can rank customers by churn risk and target the top 10%.
+
+Next: How Logistic Regression Works. Logistic regression computes a linear score (β₀ plus β₁x₁ plus …) and passes it through the sigmoid function, squeezing it into a probability between 0 and 1. It's trained by maximising the likelihood of the observed labels. Pro tip: Despite its name, logistic regression is a classification algorithm. It remains a strong, explainable baseline — and is still widely used in credit scoring.
+
+Now let's talk about Fitting and Predicting. Follow along with the example on screen.
+
+Moving on to Interpreting Coefficients. Logistic regression coefficients are in log-odds. 8, holding other features constant. For example: Many lenders convert logistic regression coefficients into points-based scorecards ('+25 points for 3+ years at current employer'), making decisions transparent to staff, customers and regulators.
+
+Let's look at Choosing a Threshold. 5 is just a default. The right threshold depends on the cost of each type of error, which is a business decision. You'll learn to pick it with precision-recall analysis in Module 6. The table on screen covers Fraud screening, Loan approval, Marketing offer and Medical referral. In the industry: Nigerian digital lenders score applicants in seconds using models like these, combined with policy rules and CBN and FCCPC consumer-protection requirements.
+
+In class, you'll do a quick activity: Frame the problem. Then it's your turn with the practical: Churn with logistic regression. You'll use a telco or bank churn dataset, build a pipeline and fit logistic regression with a stratified split and report accuracy and the churn probability distribution. What you'll submit: notebook with model, odds ratio table and threshold comparison.
+
+Let's recap. Today we covered what classification is, how logistic regression works, fitting and predicting, interpreting coefficients and choosing a threshold. Remember: stratify your split, use probabilities to rank and thresholds are business decisions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Decision Trees, KNN and Naive Bayes. See you there!

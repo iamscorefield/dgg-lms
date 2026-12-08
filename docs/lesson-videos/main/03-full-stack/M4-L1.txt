@@ -1,0 +1,20 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M4-L1 — Relational Databases & SQL with PostgreSQL
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 4, Lesson 1: Relational Databases and SQL with PostgreSQL — store, query and change data reliably. By the end of this lesson, you'll be able to explain tables, rows, columns, primary and foreign keys, write SELECT queries with filters, sorting and aggregates, insert, update and delete data safely and join tables and use transactions. Let's get started.
+
+Moving on to Why Relational Databases. Your API's in-memory array disappears every time the server restarts. Real apps store data in a database — and for money, orders and users, most teams choose a relational database like PostgreSQL. The table on screen covers Table, Row, Column and Primary key. Did you know: PostgreSQL is free, open source and powers huge systems. Hosted Postgres is offered by Supabase, Neon, Render, Railway, AWS RDS and others — many with free tiers for learning.
+
+Let's look at Creating Tables. Follow along with the example on screen. Pro tip: Let the database enforce rules (NOT NULL, UNIQUE, CHECK, foreign keys). Application code has bugs; constraints are your last line of defence for data quality.
+
+Next: Querying with SELECT. Follow along with the example on screen. The table on screen covers WHERE, ORDER, LIMIT or OFFSET and GROUP.
+
+Now let's talk about Changing Data Safely. Follow along with the example on screen. Be careful: An UPDATE or DELETE without WHERE changes EVERY row. Always write the WHERE clause first, and run a SELECT with the same WHERE to check which rows will be affected.
+
+Moving on to JOINs and Transactions. A transaction makes several changes succeed or fail together (ACID: Atomic, Consistent, Isolated, Durable). For wallets, orders and stock, transactions are not optional.
+
+Let's look at Indexes and Performance Basics. Follow along with the example on screen. Key points to remember. One: Index columns you filter, join or sort by often. Two: Indexes speed up reads but slow down writes slightly. Three: Use EXPLAIN ANALYZE to see if a query uses an index. Four: Select only the columns you need instead of SELECT *. Did you know: A missing index is one of the most common causes of slow apps. A query that takes 3 seconds on a million rows can drop to a few milliseconds with the right index.
+
+In class, you'll do a quick activity: SQL drills. Then it's your turn with the practical: Shop database. You'll create a free Postgres database, create tables and insert realistic Nigerian sample data. What you'll submit: gitHub repo with schema.sql, seed data and 10 documented queries including one index comparison.
+
+Let's recap. Today we covered relational concepts, creating tables with constraints, SELECT, filters and aggregates, safe INSERT or UPDATE or DELETE, JOINs and transactions and indexes. Remember: constraints protect data, WHERE first on UPDATE or DELETE and parameterised queries only. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Data Modelling: ERDs, Relationships and Normalisation. See you there!

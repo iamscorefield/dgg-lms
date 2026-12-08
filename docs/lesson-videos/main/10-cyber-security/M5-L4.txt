@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M5-L4 — Risk-Based Prioritisation, Remediation & Reporting
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 5, Lesson 4: Risk-Based Prioritisation, Remediation and Reporting — turn vulnerability data into fixes that actually reduce risk. By the end of this lesson, you'll be able to prioritise vulnerabilities using severity, exploitability and asset context, run the vulnerability management lifecycle with SLAs and owners, apply patching, mitigations and compensating controls and report vulnerability posture to technical teams and executives. Let's get started.
+
+Let's look at The Vulnerability Management Lifecycle. Scanning is easy. Getting vulnerabilities fixed — across many teams, systems and priorities — is the real job. Here are the key steps. One: Discover assets. Two: Assess with scanners, tests and advisories. Three: Prioritise by risk. Four: Remediate.
+
+Next: Prioritising by Real Risk. The table on screen covers Severity, Exploitation, Exposure and Asset criticality. For example: 8 on an isolated test server, no known exploit. 1 on the internet-facing VPN appliance, listed in CISA KEV and actively exploited by ransomware groups. Fix B first — today. Pro tip: Risk-based vulnerability management (RBVM) focuses effort on the small fraction of vulnerabilities attackers actually exploit — rather than chasing every 'high' score.
+
+Now let's talk about SLAs, Owners and Exceptions. Key points to remember. One: Every finding has an owner. Two: Track in a ticketing system. Three: Exceptions or risk acceptance. Four: Escalate overdue P1 or P2 items to management.
+
+Moving on to Remediation Options. The table on screen covers Patch or upgrade, Configuration change, Mitigation or workaround and Compensating control. Be careful: End-of-life systems (for example unsupported Windows versions) no longer receive patches. Plan replacement — compensating controls are a temporary measure only.
+
+Let's look at Reporting Vulnerability Posture. The table on screen covers System owners, IT or security management and Executives or board. Did you know: Regulators and auditors increasingly ask for evidence of timely patching. A clear vulnerability management dashboard is valuable for CBN examinations and ISO 27001 audits.
+
+In class, you'll do a quick activity: Prioritisation challenge. Then it's your turn with the practical: Vulnerability management programme. You'll take your Lesson 3 scan results and prioritise them using CVSS +, create a remediation tracker and remediate at least 5 findings in your lab and rescan to verify. What you'll submit: prioritised tracker, before or after rescan evidence, risk acceptance record, executive dashboard and policy outline.
+
+Let's recap. Today we covered vulnerability management lifecycle, risk-based prioritisation, SLAs, owners and exceptions, remediation options and reporting and metrics. Remember: KEV plus internet-facing equals fix now, every finding needs an owner and measure MTTR and coverage. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, Security Operations (SOC), Log Monitoring and Threat Detection. See you there!

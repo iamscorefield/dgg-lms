@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M1-L3 — Elicitation Techniques: Interviews, Workshops & More
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 1, Lesson 3: Elicitation Techniques: Interviews, Workshops and More — drawing out what people really need. By the end of this lesson, you'll be able to choose elicitation techniques for different situations, plan and run effective interviews, facilitate discovery workshops and confirm and document elicitation results. Let's get started.
+
+Next: Elicitation, Not Just Gathering. Requirements aren't lying around waiting to be 'gathered'. They must be elicited, which means drawn out through questions, observation and collaboration. Stakeholders often describe solutions ('add a button') rather than needs ('approve loans faster'). The table on screen covers Interviews, Workshops, Observation and Surveys or questionnaires.
+
+Now let's talk about Running Great Interviews. Here are the key steps. One: Prepare. Two: Open. Three: Ask open questions. Four: Probe.
+
+Moving on to Facilitating Workshops. Follow along with the example on screen. Key points to remember. One: Invite the right mix. Two: Share agenda and pre-reading in advance. Three: Use a neutral facilitator. Four: Manage dominant voices; invite quiet participants.
+
+Let's look at Observation and Document Analysis. The table on screen covers Shadowing a bank teller, Observing a warehouse dispatch, Reviewing forms and Reading policies or SLAs. Did you know: People often describe how work *should* happen, not how it really happens. Observation reveals workarounds like personal Excel sheets, WhatsApp approvals and paper registers that interviews miss.
+
+Next: Remote Elicitation and Confirmation. Key points to remember. One: Use video calls with cameras on where possible. Two: Use digital whiteboards. Three: Record sessions only with consent. Four: Plan for unreliable internet. In the industry: BAs on international projects often elicit requirements from stakeholders across time zones. Clear written follow-ups and visual models keep everyone aligned.
+
+In class, you'll do a quick activity: Interview role-play. Then it's your turn with the practical: Elicitation plan and execution. You'll for your case, choose 3 elicitation techniques and justify them, write an interview guide and conduct one real interview. What you'll submit: elicitation plan, interview guide, notes, workshop agenda and questions log.
+
+Let's recap. Today we covered elicitation techniques, interviews, workshops, observation and documents and remote elicitation. Remember: ask open questions, observe real work and confirm in writing. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Business Goals, Problem Statements and Scope. See you there!

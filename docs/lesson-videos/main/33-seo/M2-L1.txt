@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M2-L1 — Titles, Meta Descriptions, URLs & Headings
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 2, Lesson 1: Titles, Meta Descriptions, URLs and Headings — the on-page elements that tell Google — and searchers — what your page is about. By the end of this lesson, you'll be able to write click-worthy, optimised title tags, write meta descriptions that improve click-through, create clean, descriptive URLs and structure content with logical headings (H1–H3). Let's get started.
+
+Now let's talk about What Is On-Page SEO. On-page SEO covers everything on your own pages that helps search engines understand them and helps users choose and enjoy them: titles, descriptions, headings, content, images, links and structured data. You control all of it, so it's often the fastest place to improve rankings. The table on screen covers Title tag, Meta description, URL and H1.
+
+Moving on to Title Tags. Key points to remember. One: Include the primary keyword, ideally near the start. Two: Keep to roughly 50 to 60 characters so it isn't cut off. Three: Make it compelling. Four: Unique for every page. Be careful: Google may rewrite titles that are stuffed with keywords or don't match the page. Write for humans first.
+
+Let's look at Meta Descriptions. Meta descriptions aren't a direct ranking factor, but they influence click-through rate (CTR). A great description earns more clicks from the same ranking. For example: 'Compare 5kVA inverter prices in Nigeria for 2026. See top brands, battery options and installation costs in Lagos and Abuja. ' (about 150 characters, keyword included, clear benefit and call to action) Pro tip: Aim for roughly 140 to 160 characters. Include the keyword (Google bolds matching terms), a benefit and a call to action.
+
+Next: URLs. Key points to remember. One: Short, readable, lowercase, hyphens between words. Two: Include the main keyword. Three: Avoid dates if content will be updated. Four: Don't change URLs of ranking pages without 301 redirects.
+
+Now let's talk about Headings Structure. Follow along with the example on screen. Did you know: Clear headings help readers skim and help Google understand sections. They also help AI search tools extract answers to specific questions. In the industry: Fixing titles, metas and headings across a site is often the first billable task in an SEO engagement, because it's quick to do and often lifts CTR and rankings within weeks.
+
+In class, you'll do a quick activity: Title makeover. Then it's your turn with the practical: On-page element sheet. You'll take 5 pages from your keyword map, write optimised titles and meta descriptions and propose clean URLs. What you'll submit: spreadsheet with titles, metas, URLs and heading outlines for 5 pages.
+
+Let's recap. Today we covered on-page SEO, title tags, meta descriptions, URLs and headings. Remember: keyword near the start of titles, write metas for clicks and 301 redirect changed URLs. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Writing Helpful SEO Content and E-E-A-T. See you there!

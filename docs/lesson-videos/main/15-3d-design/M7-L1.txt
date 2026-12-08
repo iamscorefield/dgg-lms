@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M7-L1 — Render Optimisation & Render Farms
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 7, Lesson 1: Render Optimisation and Render Farms — delivering animations on time with limited hardware. By the end of this lesson, you'll be able to estimate and reduce render times, optimise scenes for animation rendering, use render farms and distributed rendering and plan renders around power and deadlines. Let's get started.
+
+Next: The Render-Time Problem. Animation multiplies render time by every frame. A beautiful 3-minute still becomes a 24-hour render for an 8-second clip. Optimisation is a professional skill — and in Nigeria, power and hardware limits make it essential.
+
+Now let's talk about Optimisation Techniques. The table on screen covers Adaptive sampling plus denoising, Lower max samples for animation, Reduce light bounces and Simplify. Pro tip: Test 3 to 5 representative frames (start, middle, busiest) before committing to the full render.
+
+Moving on to Render Farms. The table on screen covers SheepIt, BlenderGrid or GarageFarm or RebusFarm, Your own machines and Cloud GPUs. Be careful: Before uploading to a farm: pack resources, bake all simulations, use relative paths and check client confidentiality requirements.
+
+Let's look at Planning Around Power and Deadlines. Key points to remember. One: Render image sequences so interruptions don't lose finished frames. Two: Enable 'Overwrite' off and 'Placeholders' on to resume easily. Three: Use a UPS or inverter for overnight renders. Four: Schedule renders when power is most stable. Did you know: Many Nigerian 3D artists combine inverter or solar power with render farms for urgent jobs — planning infrastructure is part of running a 3D business here.
+
+Next: Output Formats for Animation. The table on screen covers Rendering, Compositing, Final delivery and Social media. In the industry: Studios quote render time as a real cost. Freelancers who can estimate and optimise renders avoid missed deadlines and unpaid overnight work.
+
+In class, you'll do a quick activity: Render estimate. Then it's your turn with the practical: Optimised animation render. You'll optimise your product reveal scene from Module 5, document before or after render times per frame and render the full animation as an image sequence. What you'll submit: optimisation report, rendered image sequence and render plan template.
+
+Let's recap. Today we covered render-time maths, optimisation techniques, render farms, power and deadlines and output formats. Remember: test representative frames, render image sequences and budget farm costs. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Compositing and Render Passes. See you there!

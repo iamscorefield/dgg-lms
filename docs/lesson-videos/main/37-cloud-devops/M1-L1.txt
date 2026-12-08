@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M1-L1 — Cloud Computing Fundamentals & the DevOps Mindset
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 1, Lesson 1: Cloud Computing Fundamentals and the DevOps Mindset — what the cloud is, how it's sold and why DevOps changed how software ships. By the end of this lesson, you'll be able to explain cloud computing and its key characteristics, compare IaaS, PaaS, SaaS and serverless models, compare public, private and hybrid deployment models and describe DevOps culture, practices and roles. Let's get started.
+
+Let's look at What Cloud Computing Is. Cloud computing means renting computing resources — servers, storage, databases, networking, AI services — over the internet, on demand, and paying only for what you use. Instead of buying and running your own servers, you use someone else's huge, professionally managed data centres. The table on screen covers On-demand self-service, Broad network access, Resource pooling and Rapid elasticity. Did you know: Most Nigerian fintechs, e-commerce platforms and streaming apps run on the cloud — usually AWS, Google Cloud or Azure — sometimes alongside local data centres such as Rack Centre, MainOne or Equinix or Galaxy Backbone.
+
+Next: Service Models. The table on screen covers IaaS, PaaS, SaaS and Serverless or FaaS. Pro tip: The higher up the stack (IaaS to PaaS to SaaS), the less you manage — but the less control you have. DevOps engineers choose the right level for each workload.
+
+Now let's talk about Deployment Models and Providers. The table on screen covers Public cloud, Private cloud, Hybrid cloud and Multi-cloud. Be careful: Nigeria's Data Protection Act (NDPA 2023) and sector regulators (for example CBN for financial institutions) may set rules on where personal or financial data can be stored.
+
+Moving on to What DevOps Is. DevOps is a culture and set of practices that brings development (building software) and operations (running software) together, so teams can ship changes faster, more often and more reliably. The table on screen covers Version control, CI, CD and Infrastructure as Code. Did you know: Industry research (the DORA reports) consistently finds that high-performing teams deploy more frequently AND have lower failure rates — speed and stability go together when you automate well.
+
+Let's look at Roles and the Course Roadmap. In this course you'll go from cloud basics to Linux servers to Docker to CI or CD to Terraform to Kubernetes to monitoring, ending with a production-grade capstone you can show employers. The table on screen covers Cloud engineer, DevOps engineer, Site Reliability Engineer and Platform engineer. In the industry: DevOps and cloud roles are among the best-paid tech jobs in Nigeria and are frequently hired remotely by companies in Europe and North America.
+
+In class, you'll do a quick activity: Classify the services. Then it's your turn with the practical: Set up your DevOps lab. You'll create a GitHub account, install versus Code and Git on your computer and install WSL2. What you'll submit: gitHub repo devops-lab with README, and screenshots of Git and a Linux terminal working.
+
+Let's recap. Today we covered what cloud computing is, iaaS, PaaS, SaaS and serverless, deployment models and providers, what DevOps is and roles and the course roadmap. Remember: choose the right level of abstraction, check data residency rules and automate for speed and stability. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Core Cloud Services: Compute, Storage, Networking and Databases. See you there!

@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M7-L2 — Project Closure, Handover & Lessons Learned
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 7, Lesson 2: Project Closure, Handover and Lessons Learned — finishing properly and making the next project better. By the end of this lesson, you'll be able to complete administrative and contractual closure, hand over deliverables to operations, run an effective lessons-learned session and measure benefits after the project. Let's get started.
+
+Moving on to Why Closure Matters. Many projects 'fade out' instead of closing: the team moves on, documents are scattered, vendors aren't paid properly and nobody learns anything. Formal closure confirms acceptance, releases resources, settles contracts and captures knowledge. The table on screen covers Support team doesn't know the system, Vendor disputes months later, Budget left open and Same mistakes repeated.
+
+Let's look at Closure Checklist. Key points to remember. One: Final deliverables accepted. Two: Handover to operations or support completed. Three: All contracts closed; final payments made; retentions tracked. Four: Financial closure. Pro tip: Projects can also close early if they're cancelled. Closure is still needed: capture what was done, settle contracts and record why it stopped.
+
+Next: Handover to Operations. The table on screen covers Documentation, Training, Support model and Access and credentials. Be careful: Never hand over credentials by WhatsApp or plain email. Use secure methods and change passwords after vendor handover.
+
+Now let's talk about Lessons Learned. Follow along with the example on screen. Did you know: Lessons learned only create value when they change future behaviour, for example by updating templates, checklists or policies. Otherwise they're 'lessons documented', not learned.
+
+Moving on to Benefits Realisation. Many benefits appear after the project closes. Agree who will track them, how and when, so the organisation knows whether the investment paid off. The table on screen covers Faster account opening, Reduced diesel cost, Customer satisfaction and Revenue. In the industry: PMOs in mature organisations run post-implementation reviews 3 to 6 months after go-live to confirm benefits. PMs who design benefits tracking stand out.
+
+In class, you'll do a quick activity: Lessons learned workshop. Then it's your turn with the practical: Closure pack. You'll complete a closure checklist for your course project, write a handover document for operations or support and write a lessons-learned report. What you'll submit: closure checklist, handover doc, lessons-learned report, benefits plan and final report.
+
+Let's recap. Today we covered why closure matters, closure checklist, handover, lessons learned and benefits realisation. Remember: close formally, even if cancelled, hand over credentials securely and turn lessons into changed templates. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI and the Future of Project Management. See you there!

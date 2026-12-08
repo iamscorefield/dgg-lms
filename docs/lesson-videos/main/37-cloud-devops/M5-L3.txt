@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M5-L3 — Remote State, Workspaces & Terraform in CI/CD
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 5, Lesson 3: Remote State, Workspaces and Terraform in CI or CD — running Terraform safely as a team. By the end of this lesson, you'll be able to configure an S3 remote backend with locking, separate environments safely, run plan on PRs and apply on merge in CI and scan and govern infrastructure code. Let's get started.
+
+Let's look at Remote State on S3. When state lives on one laptop, only one person can work — and a lost laptop means lost state. A remote backend stores state centrally, encrypted, versioned and locked. Pro tip: Create the state bucket once (with versioning, encryption and public access blocked), usually from a small separate 'bootstrap' configuration. Older setups use a DynamoDB table for locking.
+
+Next: Separating Environments. The table on screen covers Directory per environment, Workspaces, Separate AWS accounts and Terragrunt or HCP Terraform. Be careful: With workspaces, always check terraform workspace show before applying. Applying 'dev' changes to production is a classic mistake.
+
+Now let's talk about Terraform in CI or CD. The pattern: plan on pull request (post the plan as a PR comment for review), apply on merge to main. Production applies can also require a GitHub Environment approval.
+
+Moving on to Policy and Security Scanning. The table on screen covers Checkov or Trivy config, TFLint, Infracost and OPA or Sentinel. Did you know: Infracost can comment 'This PR increases monthly cost by $142' on a pull request — powerful when budgets are in naira and every dollar counts.
+
+Let's look at Team Practices. Key points to remember. One: All infra changes via PR with a visible plan. Two: CI role has only the permissions Terraform needs. Three: Humans don't have routine write access to production consoles. Four: Pin Terraform, provider and module versions; upgrade deliberately. In the industry: This plan-on-PR, apply-on-merge flow (sometimes via Atlantis, Spacelift or HCP Terraform) is how mature teams manage infrastructure. Being able to set it up is a mid-level DevOps skill.
+
+In class, you'll do a quick activity: Environment strategy. Then it's your turn with the practical: Infra pipeline. You'll create a bootstrap config for an encrypted, versioned state bucket, migrate your project to the S3 backend and add a GitHub Actions workflow. What you'll submit: bootstrap and backend config, workflow file and PR screenshot with plan.
+
+Let's recap. Today we covered remote state on S3, separating environments, terraform in CI or CD, policy and security scanning and team practices. Remember: plan on PR, apply on merge, separate accounts for prod and scan IaC before applying. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Building a Production VPC Environment with Terraform. See you there!

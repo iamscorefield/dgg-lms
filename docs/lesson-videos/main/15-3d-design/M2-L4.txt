@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M2-L4 — Scene Composition & Camera Basics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 2, Lesson 4: Scene Composition and Camera Basics — framing products so they look their best. By the end of this lesson, you'll be able to apply composition principles to 3D scenes, set up and control cameras, choose focal lengths for product shots and frame for different social and ad formats. Let's get started.
+
+Moving on to Composition Principles. A great model can look ordinary with poor framing. Composition guides the viewer's eye to the product and creates a balanced, professional image. The table on screen covers Rule of thirds, Centre composition, Leading lines and Negative space.
+
+Let's look at Camera Setup in Blender. Here are the key steps. One: Add a camera. Two: Navigate to a good view, then press Ctrl plus Alt plus Numpad. Three: Or enter camera view. Four: Enable composition guides in Camera properties to Viewport Display to Composition Guides. Pro tip: Use a Track To constraint so the camera always points at the product — very useful later for animation.
+
+Next: Focal Length. The table on screen covers 18 to 35mm, 50mm and 85 to 135mm. Did you know: Professional product photographers often use longer lenses (85mm+) so labels and shapes don't distort. Copy this in Blender for accurate, flattering product renders.
+
+Now let's talk about Formats and Aspect Ratios. The table on screen covers Square 1, Portrait 4, Vertical 9 and Landscape 16. Be careful: Plan the format before composing. A beautiful 16:9 frame can lose the product when cropped to 9:16. Keep the product within 'safe areas' for multiple formats.
+
+Moving on to Camera Angles for Products. The table on screen covers Eye level, straight, Low angle, High angle or top-down and Three-quarter view. In the industry: Agencies often request a 'shot list' — packshot, hero angle, detail close-ups and vertical social cuts. Delivering all formats from one scene is a valuable skill.
+
+In class, you'll do a quick activity: Angle exploration. Then it's your turn with the practical: Shot list renders. You'll write a shot list for your product scene, set up cameras with appropriate focal lengths and use composition guides to frame each shot. What you'll submit: shot list, camera screenshots and test renders in three formats.
+
+Let's recap. Today we covered composition principles, camera setup, focal length, formats and aspect ratios and camera angles. Remember: use long lenses for products, plan formats first and leave space for text. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Product Hero Scene. See you there!

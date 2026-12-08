@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M1-L2 — Core Cloud Services: Compute, Storage, Networking & Databases
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 1, Lesson 2: Core Cloud Services: Compute, Storage, Networking and Databases — the building blocks every cloud architecture uses. By the end of this lesson, you'll be able to explain regions, availability zones and edge locations, describe compute, storage, networking and database services, launch and connect to a virtual machine and sketch a simple, highly available web architecture. Let's get started.
+
+Next: Global Infrastructure. Cloud providers run data centres all over the world. Understanding where your resources live affects speed, cost, resilience and compliance. The table on screen covers Region, Availability Zone and Edge location or CDN PoP. Pro tip: For Nigerian users, test latency from Lagos to candidate regions (for example Cape Town, Ireland, Frankfurt). Put static assets on a CDN (CloudFront, Cloudflare) to make sites fast locally.
+
+Now let's talk about Compute. Key points to remember. One: Instance types trade CPU, memory and cost. Two: AMIs or images are templates for VMs. Three: Key pairs let you log in securely via SSH. Four: Security groups are virtual firewalls controlling traffic.
+
+Moving on to Storage. The table on screen covers Object storage, Block storage, File storage and Archive. Be careful: Publicly exposed storage buckets are one of the most common causes of data breaches worldwide. Keep S3 'Block Public Access' on unless you deliberately need a public website bucket.
+
+Let's look at Networking and Databases. The table on screen covers VPC, Subnets, Internet gateway or NAT gateway and Load balancer. Pro tip: Use managed databases where possible — the provider handles backups, patching and failover, which are hard to get right yourself.
+
+Next: A Simple Highly Available Architecture. If one AZ fails, the load balancer sends traffic to the healthy AZ, and the database fails over to its standby. This is the pattern you'll automate later with Terraform and Kubernetes. In the industry: Interviewers often ask you to draw an architecture like this on a whiteboard. Practise explaining each box and why it's there.
+
+In class, you'll do a quick activity: Service mapping. Then it's your turn with the practical: Launch your first VM. You'll in your AWS account, create a key pair and a security group allowing SSH only and SSH into the instance and run uname -a and df -h. What you'll submit: screenshots of the running instance, SSH session, private S3 bucket and termination.
+
+Let's recap. Today we covered regions, AZs and edge locations, compute services, storage types, networking and databases and A highly available architecture. Remember: spread across 2+ AZs, keep buckets private and prefer managed databases. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Identity and Access Management (IAM) and Cloud Security Basics. See you there!

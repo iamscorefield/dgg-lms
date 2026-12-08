@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M7-L4 — Advance Capstone: Full-Funnel Growth Campaign
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 7, Lesson 4: Advance Capstone: Full-Funnel Growth Campaign — plan, launch, measure and optimise a complete growth system. By the end of this lesson, you'll be able to integrate strategy, copy, paid media, email, analytics and CRO into one campaign, execute and optimise with real or simulated data, measure performance with blended metrics and attribution awareness and present results and recommendations like a growth lead. Let's get started.
+
+Let's look at The Capstone Brief. This is your graduation project: a full-funnel growth campaign that proves you can take a business from strategy to measurable results across every major channel. For example: Choose one: (a) your case-study business from Module 1, (b) a real client (with written permission), (c) a DGG-provided brand brief with a simulated dataset — for example 'NaijaFresh', a Lagos grocery delivery startup aiming to grow monthly orders from 1,500 to 3,000 in 8 weeks with a 6 million naira budget.
+
+Next: Required Components. The table on screen covers 1. Strategy, 2. Funnel and offer, 3. Paid media and 4. Email and messaging.
+
+Now let's talk about Execution and Optimisation. Here are the key steps. One: Weeks 1 to 2. Two: Weeks 3 to 4. Three: Weekly. Four: Mid-point. Be careful: Real campaigns must use client-owned accounts, approved budgets, compliant ads and lawful data collection. Simulation is fully acceptable if you can't run live spend.
+
+Moving on to Final Report Structure. The table on screen covers Executive summary, Strategy, Channel performance and Lifecycle.
+
+Let's look at Grading Rubric. The table on screen covers Strategic coherence across the funnel, Execution quality, Tracking and measurement rigour and Optimisation decisions and CRO. Did you know: Hiring managers love capstones that include honest failures and what was learned. It shows you can think like a growth marketer, not just follow tutorials.
+
+In class, you'll do a quick activity: Capstone stand-up. Then it's your turn with the practical: Deliver the full-funnel growth campaign. You'll complete all 8 components, run and build a final Looker Studio dashboard. What you'll submit: all 8 components, optimisation logs, dashboard, final report, presentation and portfolio case study.
+
+Let's recap. Today we covered capstone brief, eight required components, execution and optimisation, final report structure and grading rubric. Remember: reconcile platform data with real results, log every decision and include honest learnings. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Career Launch: Jobs, Freelancing and Agency Growth. See you there!

@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M4-L1 — Customer Journey Maps & Service Blueprints
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 4, Lesson 1: Customer Journey Maps and Service Blueprints — seeing the whole experience, online and offline. By the end of this lesson, you'll be able to create a customer journey map from research, identify pain points and moments that matter, build a service blueprint showing frontstage and backstage and find design opportunities across channels. Let's get started.
+
+Moving on to Why Map Journeys. Users don't experience your app in isolation. They hear about it from a friend, download it on weak data, call support, visit an agent, get an SMS. A journey map shows the whole experience so you can design it end to end. The table on screen covers Stages, Actions, Touchpoints and Thoughts and feelings.
+
+Let's look at Building a Journey Map. Here are the key steps. One: Choose a persona and a specific scenario. Two: Define the stages from start to finish. Three: Fill actions, touchpoints and thoughts using research evidence. Four: Draw the emotional curve. Pro tip: Map the current journey first (as-is), then design the future journey (to-be). The gap between them becomes your design work.
+
+Next: Moments That Matter. The table on screen covers First impression, First value, Failure moment and Recovery. Did you know: In Nigerian fintech, how a product handles failed or pending transactions is a huge driver of trust. Clear status messages and fast reversals can matter more than new features.
+
+Now let's talk about Service Blueprints. A service blueprint extends the journey map to show what happens behind the scenes — the people, systems and processes that make each step work. The table on screen covers Customer actions, Frontstage, Backstage and Support processes and systems. Pro tip: Many 'app problems' are really backstage problems — slow manual approvals, missing integrations or unclear handoffs between teams.
+
+Moving on to Designing Across Channels. Key points to remember. One: Not every user is app-first. Two: Keep information consistent across channels. Three: Design handoffs. Four: Account for offline moments. In the industry: Banks and fintechs in Nigeria use journey maps and service blueprints to reduce complaints and failed transactions. Product designers who think beyond screens are highly valued.
+
+In class, you'll do a quick activity: Map a familiar journey. Then it's your turn with the practical: Journey map and blueprint. You'll create an as-is journey map for your primary persona using your research, create a to-be journey map with your product and build a service blueprint for the most important stage. What you'll submit: as-is and to-be journey maps plus a service blueprint.
+
+Let's recap. Today we covered why map journeys, building a journey map, moments that matter, service blueprints and designing across channels. Remember: map as-is before to-be, design failure moments carefully and look backstage. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: User Flows and Information Architecture. See you there!

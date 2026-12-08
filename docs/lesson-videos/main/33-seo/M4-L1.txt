@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M4-L1 — Crawling a Site with Screaming Frog
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 4, Lesson 1: Crawling a Site with Screaming Frog — seeing your website the way search engines do. By the end of this lesson, you'll be able to run a site crawl with Screaming Frog, interpret status codes and key crawl reports, find broken links, redirects and duplicate content and export and prioritise technical issues. Let's get started.
+
+Moving on to What Is Technical SEO. Technical SEO makes sure search engines can crawl, render, index and understand your site efficiently, and that users get a fast, secure, mobile-friendly experience. Great content can't rank if technical problems block it. The table on screen covers Crawlability, Indexability, Performance and Mobile.
+
+Let's look at Running a Crawl. Here are the key steps. One: Download Screaming Frog SEO Spider. Two: Enter the site URL and click Start. Three: Wait for the crawl to finish. Four: Review tabs. Pro tip: js and similar, enable JavaScript rendering in configuration to see what Google sees after rendering.
+
+Next: HTTP Status Codes. The table on screen covers 200, 301, 302 and 404. Be careful: Frequent 5xx errors, often from cheap or overloaded hosting, can reduce how often Google crawls your site and hurt rankings. Monitor uptime.
+
+Now let's talk about Common Crawl Findings. The table on screen covers Broken internal links, Redirect chains, Duplicate titles or metas and Missing H1s. Did you know: Screaming Frog is used by SEO agencies worldwide and appears in many SEO job descriptions. The free version is enough for most small Nigerian business sites.
+
+Moving on to Prioritising Issues. The table on screen covers Critical, High, Medium and Low. In the industry: Clients don't want a 300-row spreadsheet. They want the top 10 issues ranked by impact, with clear fixes and who should do them (developer, content team, SEO).
+
+In class, you'll do a quick activity: First crawl. Then it's your turn with the practical: Crawl report. You'll crawl your practice or client site, export response codes, titles, metas, H1s and images reports and list all issues found. What you'll submit: crawl exports and prioritised top-10 issues summary.
+
+Let's recap. Today we covered technical SEO, running a crawl, status codes, common findings and prioritising issues. Remember: enable JS rendering for JS sites, fix 5xx urgently and report top 10, not 300 rows. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Crawlability and Indexing Controls. See you there!

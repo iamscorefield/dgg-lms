@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M6-L2 — Project Budgeting & Cost Control
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 6, Lesson 2: Project Budgeting and Cost Control — building budgets that survive Nigerian economic realities. By the end of this lesson, you'll be able to build a bottom-up, time-phased project budget, account for FX, inflation and contingency, track actuals, commitments and forecasts and control costs and report financial status. Let's get started.
+
+Moving on to Building the Budget. A project budget turns your WBS and estimates into money. A good budget is bottom-up, time-phased (when money is spent) and transparent about assumptions and reserves. The table on screen covers Labour, Labour, Equipment and materials and Software and licences.
+
+Let's look at Sample Budget. Follow along with the example on screen. Be careful: All naira figures below are rough illustrative estimates. Real costs vary widely by location, vendor, timing and exchange rate.
+
+Next: FX, Inflation and Timing. The table on screen covers USD-priced items, Inflation, Quote validity and Fuel or diesel prices.
+
+Now let's talk about Tracking Costs. The table on screen covers Budget, Actuals, Commitments and Forecast or Estimate at Completion. Did you know: Many PMs track only actuals and miss commitments. A project can look under budget while large signed POs are about to hit, so track both.
+
+Moving on to Cost Control and Reporting. Key points to remember. One: Approve spend against WBS codes. Two: Review actuals versus budget monthly with finance. Three: Update forecasts when risks or changes occur. Four: Release contingency only for identified risks, with documentation. In the industry: Donor-funded projects (USAID-legacy programmes, EU, World Bank, foundations) have strict budget lines and eligible-cost rules. Moving money between lines often needs donor approval, so learn the rules early.
+
+In class, you'll do a quick activity: Budget review. Then it's your turn with the practical: Project budget and tracker. You'll build a bottom-up budget for your project by WBS code, add contingency and FX or inflation reserves with assumptions and create a time-phased. What you'll submit: budget, spend plan, cost tracker and sponsor summary.
+
+Let's recap. Today we covered building budgets, sample budget, FX and inflation, tracking costs and cost control. Remember: state your planning exchange rate, track commitments, not just actuals and document contingency use. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Earned Value Management (EVM). See you there!

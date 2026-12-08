@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M2-L4 — Slack, Async Communication & Team Coordination
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 2, Lesson 4: Slack, Async Communication and Team Coordination — keeping distributed teams aligned without endless meetings. By the end of this lesson, you'll be able to set up and organise Slack workspaces, apply async communication best practices, run standups and updates asynchronously and coordinate teams across time zones. Let's get started.
+
+Next: Slack and Team Messaging. Remote teams live in Slack, Microsoft Teams or Google Chat. EVAs often manage channels, onboard people and keep communication organised so executives see what matters. The table on screen covers Channels, Threads, Direct messages and Huddles or Clips.
+
+Now let's talk about Channel Organisation. Follow along with the example on screen. Pro tip: Prefixes (team-, proj-, client-, help-) keep channels sorted and easy to find as the workspace grows.
+
+Moving on to Async Communication Best Practices. Key points to remember. One: Write complete messages. Two: Use threads for replies. Three: Use @mentions intentionally. Four: Set and respect status. For example: @Tunde — need the Q2 sales numbers for Daniel's investor update. Context: deck goes to investors Thursday. Request: total revenue, top 5 clients, churn %. Deadline: Wed 12pm WAT. Thanks!
+
+Let's look at Async Standups and Updates. The table on screen covers Daily standup, Weekly update, Decision log and Meeting notes. Did you know: Slack Workflow Builder and apps like Geekbot can automatically ask team members standup questions and post their answers.
+
+Next: Etiquette and Boundaries. Key points to remember. One: Respect time zones. Two: Don't expect instant replies outside agreed hours. Three: Keep sensitive matters in DMs or private channels. Four: Avoid long WhatsApp voice notes for work decisions. Be careful: Never share client confidential information in public or shared channels. Double-check which channel you're posting in before sending.
+
+In class, you'll do a quick activity: Message rewrite. Then it's your turn with the practical: Slack workspace setup. You'll create a free Slack workspace for a fictional company, create 8 channels with a naming convention and write channel descriptions and a communication guidelines post. What you'll submit: workspace screenshots, guidelines post and standup workflow.
+
+Let's recap. Today we covered team messaging tools, channel organisation, async best practices, standups and updates and etiquette. Remember: context, request, deadline, use threads and respect time zones. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Executive Operations Hub. See you there!

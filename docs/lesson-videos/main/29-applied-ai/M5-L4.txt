@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M5-L4 — Testing, Evaluating & Improving AI Assistants
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 5, Lesson 4: Testing, Evaluating and Improving AI Assistants — prove your assistant is accurate, safe and getting better. By the end of this lesson, you'll be able to build a test set (golden questions) and score assistant answers, use rubrics, human review and LLM-as-judge evaluation, analyse failures and fix root causes and report quality to clients and stakeholders. Let's get started.
+
+Moving on to Why Evaluate. 'It seemed fine when I tried it' isn't quality assurance. Professional AI builders prove accuracy with structured tests — and re-run them after every change. Key points to remember. One: Instructions, knowledge and models change. Two: Clients need evidence before trusting a bot with customers. Three: Metrics show improvement and justify retainers. Four: Systematic testing finds rare but costly failures.
+
+Let's look at Building a Golden Test Set. The table on screen covers Common FAQs, Edge cases, Ambiguous and Out of scope. Pro tip: Use real questions from customer chats, emails and call logs (anonymised). They're far more realistic than questions you invent.
+
+Next: Scoring Answers. LLM-as-judge: you can ask a strong model to score answers against your rubric and reference answers — useful for large test sets. Always spot-check its judgements with human review. The table on screen covers Correctness, Groundedness, Helpfulness and Tone and brand.
+
+Now let's talk about Analysing Failures. The table on screen covers Wrong price, Invented policy, Missed answer that exists and Rude or off-brand. Pro tip: Change one thing at a time, then re-run the full test set. Fixing one issue can break another.
+
+Moving on to Reporting Quality. For example: Test set: 120 questions. Accuracy 94% (up from 86%). Critical safety failures: 0. Top issues fixed: outdated Abuja delivery fees, missing refund timeline. 5 or 5 satisfaction. Did you know: Leading AI teams treat evaluations like automated tests in software: every change to prompts, knowledge or models triggers a re-run before deployment.
+
+In class, you'll do a quick activity: Red team the bot. Then it's your turn with the practical: Evaluation and improvement cycle. You'll build a golden test set of 40 questions across all categories, score answers with the rubric and identify the top 5 failure types and root causes. What you'll submit: test set spreadsheet with scores, failure analysis, fixes log and one-page quality report.
+
+Let's recap. Today we covered why evaluate, golden test sets, scoring rubrics and LLM-as-judge, failure analysis and quality reporting. Remember: use real anonymised questions, change one thing at a time and report before or after metrics. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, No-Code AI Automation Pipelines (Zapier, Make and Webhooks). See you there!

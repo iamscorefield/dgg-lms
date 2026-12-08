@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M7-L5 — Launching Your Cloud & DevOps Career
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 7, Lesson 5: Launching Your Cloud and DevOps Career — certifications, portfolio, job search and growth. By the end of this lesson, you'll be able to map cloud and DevOps career paths and salaries, plan certifications strategically, build a portfolio and CV that get interviews and prepare for technical interviews and land roles locally and remotely. Let's get started.
+
+Now let's talk about Career Paths. Cloud and DevOps skills are among the most in-demand in tech — in Nigerian banks, fintechs and telcos, and in remote roles for companies across Europe, North America and Africa. The table on screen covers Cloud Support or Junior Cloud Engineer, DevOps Engineer, Site Reliability Engineer and Platform Engineer. Pro tip: Many people enter DevOps from IT support, system administration, backend development or QA. Your previous experience is an asset — frame it that way.
+
+Moving on to Certifications. The table on screen covers AWS Certified Cloud Practitioner, AWS Solutions Architect – Associate, HashiCorp Terraform Associate and CKA or CKAD. Be careful: Certifications open doors but don't replace hands-on projects. Employers will ask you to explain what you've actually built.
+
+Let's look at Portfolio and CV. Key points to remember. One: GitHub profile with pinned repos. Two: Every repo has a README with diagram, how to run, and results. Three: A short blog or LinkedIn posts explaining what you built and learned. Four: CV bullets with impact. For example: "
+
+Next: Interviews. The table on screen covers Linux and networking, Hands-on task, System design and Scenario or incident. Pro tip: Practise explaining your capstone out loud in 2 minutes and in 10 minutes. Clear communication is often what separates candidates with similar skills.
+
+Now let's talk about Finding Work and Growing. Key points to remember. One: Local roles. Two: Remote roles. Three: Freelance. Four: Community. In the industry: Many Nigerian DevOps engineers grow from junior local roles to remote positions within 2 to 3 years. Consistent public work — repos, posts, talks — speeds this up.
+
+In class, you'll do a quick activity: Mock interview. Then it's your turn with the practical: Career launch pack. You'll polish your GitHub, rewrite your CV with 5 impact-focused DevOps bullets and update LinkedIn and publish a post about your capstone. What you'll submit: gitHub and LinkedIn links, updated CV, certification plan and application tracker.
+
+Let's recap. Today we covered career paths, certifications, portfolio and CV, interviews and finding work and growing. Remember: projects beat keyword lists, quantify your impact and learn in public. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. And that's the end of the course. Congratulations! Submit your capstone and claim your DGG Academy certificate. I'm proud of the work you've done. See you at the top!

@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M4-L3 — Core Web Vitals, Mobile & Page Experience
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 4, Lesson 3: Core Web Vitals, Mobile and Page Experience — fast, stable, mobile-friendly pages for real Nigerian users. By the end of this lesson, you'll be able to explain LCP, INP and CLS, measure performance with PageSpeed Insights and Search Console, identify common causes of slow pages and recommend practical fixes for developers and site owners. Let's get started.
+
+Next: Core Web Vitals. Core Web Vitals are Google's metrics for real-user experience. They're part of page experience signals, but more importantly, slow pages lose visitors, especially on mobile data in Nigeria. The table on screen covers LCP, INP and CLS. Did you know: INP replaced FID (First Input Delay) as a Core Web Vital in 2024. Older guides may still mention FID.
+
+Now let's talk about Measuring Performance. The table on screen covers PageSpeed Insights, Search Console to Core Web Vitals, Lighthouse and WebPageTest. Pro tip: Test on mobile with throttled 4G or 3G settings. Many Nigerian users browse on mid-range Android phones with variable connections.
+
+Moving on to Common Causes and Fixes. The table on screen covers Huge hero images, Slow hosting or server, Too many plugins or scripts and Images or ads without dimensions. Be careful: Cheap shared hosting can be very slow and unstable. For business sites, reliable hosting with good caching and a CDN often fixes many speed problems at once.
+
+Let's look at Mobile-First and Page Experience. Key points to remember. One: Responsive design on all screen sizes. Two: Readable text without zooming. Three: Tap targets spaced well. Four: No intrusive interstitials. In the industry: SEOs often work with developers on speed. Your job is to measure, explain business impact (lost visitors and sales) and prioritise fixes. Developers implement them.
+
+Next: Writing Developer-Friendly Recommendations. Follow along with the example on screen.
+
+In class, you'll do a quick activity: Speed comparison. Then it's your turn with the practical: Performance audit. You'll test 5 key templates, record Core Web Vitals and main opportunities and check mobile usability and page experience checklist. What you'll submit: performance audit with metrics, recommendations and (optional) before or after results.
+
+Let's recap. Today we covered core Web Vitals, measuring performance, common causes and fixes, mobile-first and page experience and developer recommendations. Remember: test mobile on throttled connections, good hosting plus CDN fixes a lot and explain business impact to devs. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Structured Data and Schema Markup. See you there!

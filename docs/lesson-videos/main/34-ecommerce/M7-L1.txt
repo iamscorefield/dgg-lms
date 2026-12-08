@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M7-L1 — Storefront Analytics & E-commerce KPIs
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 7, Lesson 1: Storefront Analytics and E-commerce KPIs — running the store by numbers, not feelings. By the end of this lesson, you'll be able to set up GA4 e-commerce tracking and platform analytics, track the core e-commerce KPIs, build a weekly performance dashboard and turn data into decisions. Let's get started.
+
+Now let's talk about Your Analytics Stack. Successful store owners know their numbers. Analytics tells you where customers come from, what they do and which actions make money, so you invest in what works. The table on screen covers Platform analytics, GA4 with e-commerce events, Meta or TikTok pixels and Payment gateway dashboard. Pro tip: Shopify and WooCommerce integrations can send standard GA4 e-commerce events like view_item, add_to_cart, begin_checkout and purchase. Verify them in GA4's DebugView after setup.
+
+Moving on to Core E-commerce KPIs. The table on screen covers Revenue, Orders, Conversion rate and AOV. Did you know: A common health check is the CLV:CAC ratio. If a customer's lifetime profit is around 3× what it costs to acquire them, the business can usually grow sustainably.
+
+Let's look at Weekly Dashboard. Follow along with the example on screen. Pro tip: Always include a 'top insight' and 'next action'. Dashboards exist to drive decisions.
+
+Next: Profit, Not Just Revenue. Follow along with the example on screen. Be careful: Revenue can grow while profit shrinks if ads, discounts and delivery subsidies rise faster. Review profit monthly.
+
+Now let's talk about From Data to Decisions. The table on screen covers High traffic, low conversion from TikTok, High failed payments, Low repeat rate and One product drives 40% of revenue. In the industry: E-commerce managers are expected to read dashboards fluently and explain 'what happened, why, and what we'll do next' in weekly meetings.
+
+In class, you'll do a quick activity: KPI drills. Then it's your turn with the practical: Analytics setup and dashboard. You'll connect GA4 e-commerce tracking to your store and verify events, install Microsoft Clarity and build a weekly dashboard. What you'll submit: GA4 event verification, dashboard, profit view and insights.
+
+Let's recap. Today we covered analytics stack, core KPIs, weekly dashboard, profit view and data to decisions. Remember: verify tracking events, track profit, not just revenue and every dashboard needs a next action. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Customer Retention, Email and Loyalty. See you there!

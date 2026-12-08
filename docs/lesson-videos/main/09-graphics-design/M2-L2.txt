@@ -1,0 +1,18 @@
+Commercial Graphics Design: Brand Identity, Marketing Visuals & Print Production
+M2-L2 — Vector Essentials in Illustrator
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Commercial Graphics Design. Welcome to Module 2, Lesson 2: Vector Essentials in Illustrator — shapes, the Pen tool, Pathfinder, type and artboards. By the end of this lesson, you'll be able to navigate the Illustrator workspace and artboards, build graphics from shapes using Pathfinder and Shape Builder, draw precise curves with the Pen tool and work with type, colour swatches and layers. Let's get started.
+
+Next: The Workspace. Illustrator (and similar vector apps like Affinity and Inkscape) is where logos, icons and print layouts are built. The skills in this lesson transfer to every vector tool. The table on screen covers Artboards, Tools panel, Properties panel and Layers panel. Pro tip: Learn shortcuts early: V (selection), A (direct selection), P (pen), T (type), M or L (rectangle or ellipse), Shift+M (Shape Builder), Ctrl or Cmd+G (group), Ctrl or Cmd+Z (undo).
+
+Now let's talk about Building With Shapes. Most icons and many logos are built from simple shapes combined cleverly — not drawn freehand. The table on screen covers Pathfinder, Pathfinder, Pathfinder and Shape Builder. For example: Circle plus rotated square (diamond) below it to Unite. Smaller circle in the centre to Minus Front. Result: a clean map pin in 1 minute.
+
+Moving on to The Pen Tool. Here are the key steps. One: Click to create corner points. Two: Click and drag to create smooth points with handles. Three: Use as few points as possible. Four: Place points at the extremes of curves. Pro tip: The Pen tool feels hard for everyone at first. Practise 15 minutes daily with tracing games like The Bézier Game (free online) — within two weeks it becomes natural.
+
+Let's look at Type, Colour and Layers. Key points to remember. One: Point type for headlines, area type for paragraphs. Two: Create Outlines converts text to shapes. Three: Use global swatches so changing one colour updates the whole design. Four: Set the document colour mode. Be careful: Auto-traced logos are messy, with hundreds of uneven points. Professionals redraw logos with the Pen and shape tools for clean results.
+
+Next: Saving and Exporting From Illustrator. The table on screen covers Editable master, Print file, Web logo and Social graphic. In the industry: Vector skills are what clients pay most for — logos, brand assets and print-ready artwork. A designer comfortable with the Pen tool is immediately more employable.
+
+In class, you'll do a quick activity: Pen tool drills. Then it's your turn with the practical: Icon set. You'll design a set of 8 consistent icons for a Nigerian small business, use the same grid and use Pathfinder or Shape Builder and the Pen tool. What you'll submit: 8-icon set in AI (or equivalent) with SVG and PNG exports.
+
+Let's recap. Today we covered illustrator workspace, building with shapes, the Pen tool, type, colour and layers and saving and exporting. Remember: practise the Pen tool daily, use global swatches and redraw, don't auto-trace. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Raster Essentials in Photoshop. See you there!

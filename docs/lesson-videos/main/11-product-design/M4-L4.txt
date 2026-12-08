@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M4-L4 — Usability Testing & Design Iteration
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 4, Lesson 4: Usability Testing and Design Iteration — watching real users and improving what you've built. By the end of this lesson, you'll be able to plan a usability test with clear tasks, facilitate moderated and unmoderated sessions, measure usability and rate issue severity and iterate designs based on findings. Let's get started.
+
+Now let's talk about Why Usability Testing. What seems obvious to you is often confusing to users. Usability testing means watching real people try to complete tasks with your prototype — the fastest way to find and fix problems before launch. Did you know: Testing with just 5 users typically uncovers most major usability problems in a flow. Test small and often, rather than big and rarely.
+
+Moving on to Planning a Test. The table on screen covers Goal, Participants, Tasks and Metrics.
+
+Let's look at Facilitating Sessions. Key points to remember. One: Explain you're testing the design, not them. Two: Ask them to think aloud. Three: Don't help or lead. Four: Observe hesitations, wrong taps and facial expressions. Pro tip: Have a teammate take notes while you facilitate. It's hard to do both well.
+
+Next: Analysing Results. Key points to remember. One: Calculate task success rate and average time. Two: Collect a System Usability Scale. Three: Group issues by screen and severity. Four: Note positive findings too.
+
+Now let's talk about Iterating Designs. Here are the key steps. One: Prioritise critical and major issues. Two: Brainstorm fixes as a team. Three: Update the prototype. Four: Test again with new participants. In the industry: Before or after usability results ('task success improved from 40% to 90%') are among the most convincing items in a product designer's portfolio.
+
+In class, you'll do a quick activity: Practice session. Then it's your turn with the practical: Test your prototype. You'll write a test plan with 3 to 5 realistic tasks, test with at least 5 target users and record success, time, errors and SUS scores. What you'll submit: test plan, findings report, updated prototype and retest results.
+
+Let's recap. Today we covered why usability testing, planning a test, facilitating sessions, analysing results and iterating designs. Remember: test with 5, often, scenarios, not instructions and don't help participants. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Clickable MVP Prototype and Test Report. See you there!

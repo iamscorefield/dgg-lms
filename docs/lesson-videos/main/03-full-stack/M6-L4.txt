@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M6-L4 — Third-Party Integrations: Email, SMS/WhatsApp, Files & AI
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 6, Lesson 4: Third-Party Integrations: Email, SMS or WhatsApp, Files and AI — connect your app to the services real products depend on. By the end of this lesson, you'll be able to send transactional emails with React Email and Resend, send SMS or WhatsApp notifications and OTPs, upload and serve files securely with object storage and integrate AI APIs responsibly and build resilient integrations. Let's get started.
+
+Let's look at Integration Principles. Modern apps are built from your code plus many services: email, SMS, storage, maps, AI, analytics. Integrating them well — securely and reliably — is a core professional skill. Key points to remember. One: Keep API keys on the server in environment variables. Two: Wrap each provider in your own module. Three: Set timeouts; don't let a slow provider freeze your app. Four: Retry safe operations with backoff; queue non-urgent work.
+
+Next: Transactional Email. Follow along with the example on screen. Pro tip: Send from a verified domain and set up SPF, DKIM and DMARC DNS records. Without them, your receipts land in spam.
+
+Now let's talk about SMS, WhatsApp and OTPs. Key points to remember. One: Generate OTPs on the server. Two: Limit attempts and resend frequency. Three: Never return the OTP in the API response or logs. Four: Get consent for marketing messages. Did you know: Because SMS delivery to some Nigerian networks can be delayed by DND or routing issues, many apps now offer WhatsApp OTPs as the default with SMS as a fallback.
+
+Moving on to File Uploads and Object Storage. Don't store uploaded files on your web server's disk (serverless servers don't keep files, and disks fill up). Use object storage: S3, Cloudflare R2, Supabase Storage or Cloudinary (with image transformations). Here are the key steps. One: Client asks your server for an upload URL. Two: Server checks auth, validates type or size and returns a short-lived pre-signed. Three: Client uploads directly to storage using that URL. Four: Server saves the file key in the database. Be careful: Validate file type and size on the server, keep sensitive documents (IDs, prescriptions, KYC) private, and never trust the file name from users. Scan uploads if users can share files with others.
+
+Let's look at Integrating AI APIs Responsibly. Follow along with the example on screen. Key points to remember. One: Keys on the server only; rate-limit per user. Two: Set max tokens and timeouts; show loading states. Three: Treat AI output as untrusted. Four: Don't send personal or confidential data without consent and a data agreement.
+
+In class, you'll do a quick activity: Integration risk map. Then it's your turn with the practical: Notifications, files and AI. You'll send a React Email receipt via Resend after successful payment, add OTP or order-status SMS or WhatsApp in test mode with one and add secure uploads. What you'll submit: repo with email receipts, SMS or WhatsApp notifications (test mode), secure uploads and one rate-limited AI feature.
+
+Let's recap. Today we covered integration principles, transactional email, SMS, WhatsApp and OTPs, file uploads with object storage and AI API integration. Remember: wrap providers in your own modules, pre-signed URLs for uploads and rate-limit AI calls. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Cloud Deployment, Performance Optimization and Full-Stack Capstone. See you there!

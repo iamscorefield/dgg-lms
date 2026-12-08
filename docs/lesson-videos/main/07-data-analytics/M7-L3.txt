@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M7-L3 — AI-Assisted Analytics & Working as a Modern Analyst
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 7, Lesson 3: AI-Assisted Analytics and Working as a Modern Analyst — use AI to work faster and smarter — without losing accuracy or trust. By the end of this lesson, you'll be able to use AI tools across the analysis workflow, write effective prompts for SQL, Python, Excel and summaries, validate AI outputs and protect data privacy and work effectively with stakeholders, data teams and governance. Let's get started.
+
+Next: AI Across the Analytics Workflow. In 2026, AI is part of everyday analytics work. Analysts who use it well produce more and better work; analysts who use it carelessly produce confident mistakes. The table on screen covers Ask, Prepare or Process, Analyze and Share.
+
+Now let's talk about Prompting for Analysis. Key points to remember. One: Give context. Two: State the goal and output format. Three: Ask for explanations or comments. Four: Provide a tiny sample of fake or anonymised data if needed.
+
+Moving on to Validating AI Output. Key points to remember. One: Check row counts and totals against a known source. Two: Test on a small sample you can verify by hand. Three: Read the code. Four: Watch for invented columns, functions or statistics. Be careful: AI can produce SQL that runs perfectly and returns the wrong answer — for example, double-counting through a join or using the wrong date filter. Running without errors is not the same as being correct.
+
+Let's look at Privacy, Security and Governance. Data governance covers who owns data, how quality is maintained, who can access what, and how definitions are agreed. Analysts contribute by documenting definitions, flagging quality issues and respecting access controls. The table on screen covers Use company-approved AI tools with data protection agreements, Share schemas and fake samples, Follow your organisation's AI policy and Disclose AI assistance where appropriate.
+
+Next: Thriving in a Data Team. The table on screen covers Clarify requests in writing, Set expectations on timelines, Version-control your SQL or Python and Document metrics and assumptions. Did you know: AI is shifting analyst work away from writing routine queries and toward framing problems, validating results, understanding the business and communicating — exactly the skills this course emphasises.
+
+In class, you'll do a quick activity: Catch the AI mistake. Then it's your turn with the practical: AI-assisted analysis log. You'll use an approved AI assistant to help with one full mini-analysis, keep a log and validate every key number independently. What you'll submit: AI usage log, validated analysis, reflection and a one-page team AI policy.
+
+Let's recap. Today we covered AI across the workflow, prompting for analysis, validating AI output, privacy and governance and thriving in a data team. Remember: share schemas, not personal data, runs without errors ≠ correct and log and validate AI-assisted work. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Advance Tier Capstone Case Study and Career Launch. See you there!

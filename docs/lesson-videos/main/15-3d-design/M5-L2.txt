@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M5-L2 — The Graph Editor & Motion Curves
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 5, Lesson 2: The Graph Editor and Motion Curves — turning stiff motion into smooth, premium movement. By the end of this lesson, you'll be able to read and edit animation curves, use interpolation and easing modes, create loops, holds and overshoots and polish motion for commercial quality. Let's get started.
+
+Now let's talk about Reading the Graph Editor. The Graph Editor shows how values change over time as curves. The horizontal axis is time; the vertical axis is value. The shape of the curve is the feel of the motion. The table on screen covers Straight diagonal line, S-curve, Steep slope and Flat section.
+
+Moving on to Interpolation and Easing. The table on screen covers Bezier, Linear, Constant and Easing presets. Pro tip: For premium product reveals, try Expo ease-out: very fast start, long elegant slow-down. It's a signature look in high-end tech ads.
+
+Let's look at Editing Handles. Key points to remember. One: Select keyframe handles and move them to reshape the curve. Two: V menu sets handle types. Three: Longer handles equals stronger easing. Four: Press N to type exact values for keys and handles. Did you know: Professional motion designers spend more time in the Graph Editor than setting keys. Two keyframes with beautiful curves beat ten keyframes with poor ones.
+
+Next: Modifiers on Curves. The table on screen covers Cycles, Noise, Stepped and Envelope or Limits. For example: Key the Z location at two values to add a Cycles modifier for continuous bobbing to add a gentle Noise modifier to rotation for organic floating.
+
+Now let's talk about Polishing Motion. Key points to remember. One: Remove unnecessary keyframes. Two: Offset timing between objects so things don't move in perfect sync. Three: Add holds so viewers can see the product. Four: Add slight overshoot on landings. In the industry: Clients often say 'make it feel smoother' or 'more premium'. Usually that means adjusting easing curves and adding holds — Graph Editor skills.
+
+In class, you'll do a quick activity: Easing comparison. Then it's your turn with the practical: Polished reveal. You'll open your product reveal from Lesson 1, refine all curves in the Graph Editor and add an Expo or Back ease to the main reveal. What you'll submit: before and after preview videos with Graph Editor screenshots.
+
+Let's recap. Today we covered reading the Graph Editor, interpolation and easing, editing handles, F-Curve modifiers and polishing motion. Remember: curve shape equals motion feel, try Expo ease-out and offset timing. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Camera Animation and Choreography. See you there!

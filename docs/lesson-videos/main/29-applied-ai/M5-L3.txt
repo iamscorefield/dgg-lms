@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M5-L3 — Deploying Assistants: Website, WhatsApp & Team Workflows
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 5, Lesson 3: Deploying Assistants: Website, WhatsApp and Team Workflows — put your AI assistant where customers and staff actually are. By the end of this lesson, you'll be able to deploy a knowledge-based chatbot on a website, understand WhatsApp Business API options for AI bots in Nigeria, design human handover and conversation flows and price and maintain chatbot services for clients. Let's get started.
+
+Now let's talk about Where to Deploy. In Nigeria, customers live on WhatsApp and Instagram, not on website chat widgets. The best assistant is useless if it's in the wrong place. The table on screen covers Website widget, WhatsApp, Instagram or Facebook DMs and Internal.
+
+Moving on to Building a Website Chatbot. Here are the key steps. One: Choose a no-code builder. Two: Upload your cleaned knowledge base. Three: Write system instructions and choose a model. Four: Configure branding, welcome message and suggested questions. Pro tip: Start with 'answer FAQs plus capture leads plus hand over to a human'. Add advanced actions (order lookup, booking) only after the basics work reliably.
+
+Let's look at WhatsApp AI Bots. Key points to remember. One: The WhatsApp Business app. Two: The WhatsApp Business Platform. Three: Conversations are charged by Meta. Four: Business verification and an approved display name are required. Be careful: Never use unofficial WhatsApp automation tools or 'WhatsApp mods' for business bots — numbers get banned and customer data may be exposed. Use the official Business Platform.
+
+Next: Conversation Design and Handover. The table on screen covers Simple FAQ, Order or account specific, Complaint or angry customer and Payment issues. Pro tip: Always tell users they're talking to an AI assistant and how to reach a human. Transparency reduces frustration and builds trust.
+
+Now let's talk about Monitoring, Pricing and Maintenance. The table on screen covers Resolution rate, Accuracy, Handover time and Customer satisfaction. For example: Setup fee (knowledge base cleanup, build, testing, embedding) plus monthly retainer (monitoring, monthly knowledge updates, reporting, platform costs passed through). Price in naira for local clients, dollars for international clients.
+
+In class, you'll do a quick activity: Conversation flow mapping. Then it's your turn with the practical: Deploy a customer assistant. You'll build a knowledge-based chatbot with a no-code builder using your Lesson 2, embed it on a simple website and configure lead capture with a consent notice and human handover. What you'll submit: live chatbot link, test conversation log with accuracy, handover design and client proposal.
+
+Let's recap. Today we covered deployment channels, website chatbot setup, whatsApp Business Platform, conversation design and handover and monitoring and pricing. Remember: deploy where customers already are, always offer a human and use official WhatsApp channels only. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Testing, Evaluating and Improving AI Assistants. See you there!

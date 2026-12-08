@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M1-L4 — Security Careers, Law & Ethics + Your Home Lab
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 1, Lesson 4: Security Careers, Law and Ethics plus Your Home Lab — understand the rules, plan your path and build a safe place to practise. By the end of this lesson, you'll be able to describe cybersecurity career paths and certifications, explain Nigerian cyber laws and ethical boundaries for security work, understand key frameworks: NIST CSF 2.0, ISO 27001 and CIS Controls and build a safe, isolated home lab with virtual machines. Let's get started.
+
+Now let's talk about Career Paths in Cybersecurity. Cybersecurity is a broad field. You don't need to be a 'hacker' — there are roles for analysts, engineers, auditors, risk managers, investigators and trainers. The table on screen covers Security Operations, Offensive security, Engineering and architecture and GRC.
+
+Moving on to Law in Nigeria. Key points to remember. One: Cybercrimes. Two: Nigeria Data Protection Act. Three: CBN cybersecurity framework and guidelines. Four: Sector rules. Be careful: Scanning, testing or accessing any system you don't own or don't have written permission to test is illegal — even 'just to look' or 'to help'. Always get written authorisation that defines scope and timing.
+
+Let's look at Ethics and Frameworks. Key points to remember. One: Only test with written permission and stay within scope. Two: Protect any data you see; never misuse it. Three: Report vulnerabilities responsibly. Four: Be honest about your findings and limitations.
+
+Next: Building Your Home Lab. A home lab lets you practise attacks and defences legally on systems you own. Everything runs inside virtual machines (VMs) on your laptop or in a free cloud tier. The table on screen covers VirtualBox or VMware Workstation Pro, Kali Linux, Ubuntu Server or Desktop and Windows evaluation VM. Pro tip: Minimum: 8 GB RAM (16 GB better) and 100 GB free disk. If your laptop is low-spec, use online platforms like TryHackMe, Hack The Box Academy, PortSwigger Academy or Blue Team Labs Online instead.
+
+Now let's talk about Lab Safety Rules. Here are the key steps. One: Put vulnerable VMs on a Host-only or Internal network. Two: Take snapshots before experiments so you can roll back. Three: Never run unknown malware on your main computer. Four: Keep the host machine patched and backed up. Did you know: Many hiring managers say a well-documented home lab (with write-ups on GitHub or a blog) can matter as much as a certificate for entry-level security roles.
+
+In class, you'll do a quick activity: Legal or not?. Then it's your turn with the practical: Build your lab and career plan. You'll install VirtualBox, configure an isolated Host-only or NAT Network and confirm the VMs can and take snapshots of clean VMs. What you'll submit: screenshots of your working lab and network settings, a lab README on GitHub and a one-page career plan.
+
+Let's recap. Today we covered cybersecurity career paths, certifications, nigerian cyber laws, ethics and frameworks and building and securing a home lab. Remember: written permission before any testing, keep vulnerable VMs isolated and document your lab work. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Networking Essentials, Identity Hygiene and Access Control. See you there!

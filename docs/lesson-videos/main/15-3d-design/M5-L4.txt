@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M5-L4 — Product Reveal Animation Techniques
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 5, Lesson 4: Product Reveal Animation Techniques — signature moves used in real commercials. By the end of this lesson, you'll be able to animate exploded views and assemblies, create cap pops, rotations and transformations, animate light sweeps and material changes and build a complete product reveal sequence. Let's get started.
+
+Let's look at Signature Reveal Techniques. Commercial product animations rely on a set of proven techniques. Combine them creatively to tell the product's story in seconds. The table on screen covers Light sweep, Exploded view, Cap pop or open and Spin reveal.
+
+Next: Exploded Views. Here are the key steps. One: Ensure each part is a separate object with its origin set correctly. Two: Keyframe all parts in their assembled positions. Three: Move to a later frame and spread parts along logical axes; keyframe. Four: Offset timing so parts move in sequence, not all at once. Pro tip: Exploded views are especially powerful for tech products — power banks, phones, POS devices and smart meters.
+
+Now let's talk about Light Sweeps and Material Animation. Key points to remember. One: Animate an area light or emissive plane moving across the product. Two: Animate HDRI rotation for moving reflections. Three: Keyframe material properties. Four: Use a Mix Shader with an animated factor to transition materials. Did you know: A slow light sweep across a dark bottle is one of the most-used openings in premium drinks and perfume commercials — simple, dramatic and inexpensive to render.
+
+Moving on to Constraints and Drivers for Smarter Animation. The table on screen covers Child, Copy Rotation or Location, Limit Rotation and Drivers. For example: 002. As you animate rotation, the cap rises naturally like real threads.
+
+Let's look at Building the Sequence. Key points to remember. One: Hook in the first 1 to 2 seconds. Two: Clear hero moment showing the full product. Three: Feature or benefit moment. Four: Brand moment. In the industry: Nigerian brands increasingly launch products with short 3D reels on Instagram and TikTok. A strong 10-second reveal is one of the most in-demand 3D deliverables.
+
+In class, you'll do a quick activity: Technique test. Then it's your turn with the practical: 10-second product reveal. You'll plan a 10-second reveal with hook, hero, feature, brand and end card, use at least 3 techniques and use constraints or drivers for at least one mechanical motion. What you'll submit: plan,.blend file and 10-second preview video.
+
+Let's recap. Today we covered signature reveal techniques, exploded views, light sweeps and material animation, constraints and drivers and building the sequence. Remember: hook in 2 seconds, offset part timing and hold the end card. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, Physics Simulations, Dynamics and Motion Effects. See you there!

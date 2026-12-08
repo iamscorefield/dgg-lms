@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M2-L1 — Google Drive & Cloud File Organization
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 2, Lesson 1: Google Drive and Cloud File Organization — folder systems, naming conventions and secure sharing. By the end of this lesson, you'll be able to design a scalable folder structure, apply consistent file naming conventions, share files securely with the right permissions and maintain a clean shared drive over time. Let's get started.
+
+Now let's talk about Why File Organization Matters. Executives lose hours every week searching for files. An EVA who builds a logical, searchable cloud workspace saves time for the whole team — and becomes the person everyone relies on to 'find that document'. The table on screen covers Google Drive or Shared Drives, Microsoft OneDrive or SharePoint, Dropbox and Box.
+
+Moving on to Folder Structure Design. Follow along with the example on screen. Pro tip: Keep folders no more than 3 to 4 levels deep. Deep nesting makes files hard to find and easy to lose.
+
+Let's look at File Naming Conventions. Key points to remember. One: Start with dates in YYYY-MM-DD format so files sort chronologically. Two: Include client or project and document type. Three: Use version numbers. Four: Avoid spaces and special characters where possible.
+
+Next: Sharing and Permissions. The table on screen covers Viewer, Commenter, Editor and Restricted. Be careful: Never share HR, payroll, bank or legal files with 'Anyone with the link'. Audit sharing settings regularly and remove access when people leave.
+
+Now let's talk about Maintenance and Search. Key points to remember. One: Use Shared Drives for team files. Two: Star or shortcut frequently used files. Three: Archive completed projects monthly. Four: Use Drive search operators. In the industry: Reorganising a messy Google Drive is a common first project for new EVAs — and a great before or after portfolio piece.
+
+In class, you'll do a quick activity: Rename challenge. Then it's your turn with the practical: Executive Drive system. You'll create a Shared Drive or folder system for a fictional company, write a naming convention guide and upload and rename 20 sample files. What you'll submit: folder structure screenshots, naming guide, permissions plan and index doc.
+
+Let's recap. Today we covered why organization matters, folder structures, naming conventions, sharing and permissions and maintenance. Remember: date-first file names, max 3 to 4 folder levels and audit permissions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Notion as a Knowledge and Operations Hub. See you there!

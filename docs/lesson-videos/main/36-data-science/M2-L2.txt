@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M2-L2 — Descriptive Statistics & Distributions
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 2, Lesson 2: Descriptive Statistics and Distributions — summarising data with the right numbers. By the end of this lesson, you'll be able to calculate and interpret measures of centre and spread, use percentiles, IQR and z-scores, recognise common probability distributions and detect outliers with statistical rules. Let's get started.
+
+Moving on to Measures of Centre. Descriptive statistics summarise data in a few numbers. Picking the wrong summary can mislead — 'average income' in a city with a few billionaires tells you little about ordinary residents. The table on screen covers Mean, Median and Mode. For example: Nine staff earn 250 thousand to 400 thousand naira monthly; the MD earns 6 million naira.
+
+Let's look at Measures of Spread. Follow along with the example on screen. The table on screen covers Range, Variance, Standard deviation and IQR.
+
+Next: Percentiles and Z-Scores. A percentile tells you the value below which a given percentage falls — 'your score is in the 90th percentile' means you beat 90% of people. Pro tip: Use the IQR rule for skewed data and z-scores for roughly normal data. Then investigate outliers — don't just delete them. In fraud detection, outliers are the point.
+
+Now let's talk about Common Distributions. The table on screen covers Normal, Log-normal, Binomial and Poisson. Did you know: 7% within 3 SD.
+
+Moving on to Transformations. Log transforms make right-skewed data more symmetric, which helps both visualisation and many models. Report results back in original units (naira) for stakeholders. In the industry: Reports from the National Bureau of Statistics often use medians and percentiles for income and expenditure data. Choosing robust statistics is a sign of a careful analyst.
+
+In class, you'll do a quick activity: Mean or median?. Then it's your turn with the practical: Statistical profile. You'll pick 4 numeric columns from your dataset, report mean, median, SD, IQR, skew and percentiles for each and identify outliers with both IQR and z-score rules and investigate 5. What you'll submit: notebook with a summary statistics table, outlier investigation and distribution notes.
+
+Let's recap. Today we covered measures of centre, measures of spread, percentiles and z-scores, common distributions and transformations. Remember: median for skewed data, investigate outliers before removing and log-transform right-skewed variables. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Probability, Sampling and the Central Limit Theorem. See you there!

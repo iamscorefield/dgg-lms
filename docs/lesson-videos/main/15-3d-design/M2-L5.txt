@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M2-L5 — Mini-Project: Product Hero Scene
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 2, Lesson 5: Mini-Project: Product Hero Scene — basic tier project — a modeled, composed product scene. By the end of this lesson, you'll be able to model a commercial product and environment end to end, compose professional camera shots, deliver clay renders for approval and present your work as a portfolio piece. Let's get started.
+
+Let's look at Project Brief. A Nigerian brand has hired you to create the 3D model and scene layout for its next campaign. Deliver an accurate product model, a designed environment and composed clay renders ready for client approval. The table on screen covers 1. Reference board, 2. Product model, 3. Environment and 4. Cameras.
+
+Next: Wireframe and Clay Presentation. Key points to remember. One: Clay render. Two: Wireframe render. Three: Side-by-side clay plus wireframe images show modeling skill on portfolios. Four: Include a turntable. Pro tip: Portfolio viewers on ArtStation and Behance love seeing wireframes — they prove your models are clean, not just nicely lit.
+
+Now let's talk about Assessment Rubric. The table on screen covers Model accuracy, Topology and cleanliness, Environment and props and Composition and cameras.
+
+Moving on to Common Pitfalls. The table on screen covers Wrong proportions, No bevels, Shading artefacts and Busy scene distracts from product. In the industry: This clay-and-wireframe stage is exactly what studios review before approving the next phase. Treat it as real client delivery.
+
+Let's look at Writing Your Process Summary. Here are the key steps. One: Brand and product chosen. Two: References and dimensions used. Three: Modeling approach and key techniques. Four: Environment concept and props.
+
+In class, you'll do a quick activity: Critique session. Then it's your turn with the practical: Submit the Basic mini-project. You'll complete all 7 deliverables, export renders as PNG and package the.blend file. What you'll submit: packed.blend file, renders, process summary and portfolio link.
+
+Let's recap. Today we covered project brief, clay and wireframe presentation, assessment rubric, common pitfalls and process summary. Remember: accuracy first, show wireframes and pack your files. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, UV Unwrapping, Shaders and Realistic PBR Materials. See you there!

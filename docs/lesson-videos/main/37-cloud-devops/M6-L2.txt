@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M6-L2 — Services, Ingress, ConfigMaps & Secrets
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 6, Lesson 2: Services, Ingress, ConfigMaps and Secrets — exposing apps and managing configuration in Kubernetes. By the end of this lesson, you'll be able to use Service types to expose Pods, route external HTTP(S) traffic with Ingress and TLS, inject configuration with ConfigMaps and Secrets and persist data with PersistentVolumeClaims. Let's get started.
+
+Moving on to Services. Pods come and go with new IPs. A Service gives a stable name and virtual IP, and load-balances across the matching healthy Pods. The table on screen covers ClusterIP, NodePort, LoadBalancer and ExternalName.
+
+Let's look at Ingress and TLS. Follow along with the example on screen. Pro tip: cert-manager automatically gets and renews Let's Encrypt certificates for your Ingress — the Kubernetes equivalent of certbot.
+
+Next: ConfigMaps and Secrets. Follow along with the example on screen. Key points to remember. One: External Secrets Operator. Two: Sealed Secrets or SOPS. Three: IRSA or EKS Pod Identity. Be careful: Kubernetes Secrets are only base64-encoded, not encrypted, by default. Enable encryption at rest, restrict access with RBAC, and never commit Secret YAML with real values to Git.
+
+Now let's talk about Storage. The table on screen covers PersistentVolume, PersistentVolumeClaim, StorageClass and StatefulSet. Pro tip: Running databases inside Kubernetes is possible but demanding. Most teams use managed databases (RDS, Cloud SQL) and keep the cluster for stateless services.
+
+Moving on to Access Control and Isolation. The table on screen covers RBAC, ServiceAccount, NetworkPolicy and ResourceQuota or LimitRange. In the industry: Regulated organisations such as banks and payment companies need RBAC, network policies and secret management on their clusters to satisfy audits.
+
+In class, you'll do a quick activity: Route the traffic. Then it's your turn with the practical: Expose your app. You'll install ingress-nginx on your local cluster, create Services and an Ingress for your web and API and move configuration into a ConfigMap and credentials into a Secret. What you'll submit: manifests and a README with curl results and an architecture diagram.
+
+Let's recap. Today we covered services, ingress and TLS, configMaps and Secrets, storage and access control and isolation. Remember: clusterIP by default, secrets aren't encrypted by default and default-deny network policies. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Load Balancing and Auto-Scaling. See you there!

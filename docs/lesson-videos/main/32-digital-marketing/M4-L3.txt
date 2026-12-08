@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M4-L3 — Building Search Campaigns: Ads, Assets & Landing Pages
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 4, Lesson 3: Building Search Campaigns: Ads, Assets and Landing Pages — write ads that win the click and pages that win the customer. By the end of this lesson, you'll be able to build a Search campaign step by step, write responsive search ads (RSAs) with strong headlines and descriptions, use ad assets to increase visibility and CTR and align landing pages with keywords and ads. Let's get started.
+
+Now let's talk about Campaign Build Walkthrough. A well-built campaign is mostly decisions made before you click 'Publish': goals, locations, budgets, bidding and tight relevance between keyword, ad and page. Here are the key steps. One: New campaign to choose goal. Two: Select conversion goals to optimise for. Three: Networks. Four: Locations. Be careful: The default location option 'Presence or interest' can show your ads to people outside Nigeria who are merely interested. For local services, choose 'Presence' only.
+
+Moving on to Responsive Search Ads. RSAs let you provide up to 15 headlines (30 characters each) and 4 descriptions (90 characters each). Google mixes them to find the best combinations. Key points to remember. One: Include main keywords in several headlines. Two: Mix benefits, proof, offer and CTA. Three: Pin only when necessary. Four: Aim for 'Good' or 'Excellent' ad strength.
+
+Let's look at Ad Assets. The table on screen covers Sitelinks, Callouts, Call and Location. Pro tip: Assets increase ad size and CTR at no extra cost per se — you still pay per click. Add as many relevant assets as possible.
+
+Next: Landing Page Alignment. Key points to remember. One: Headline echoes the keyword or ad. Two: Offer and price consistent with the ad. Three: Fast mobile load. Four: Clear phone or WhatsApp or form CTA above the fold. Did you know: Landing page experience is one of the three Quality Score components. Better pages can lower your CPCs as well as raise conversion rates.
+
+Now let's talk about Launch Checklist. Key points to remember. One: Conversion actions verified. Two: Locations set to 'Presence'. Three: Display Network off. Four: Negative keyword lists applied.
+
+In class, you'll do a quick activity: RSA writing sprint. Then it's your turn with the practical: Build a Search campaign. You'll build a full Search campaign in Google Ads for your case-study business, create 3+ ad groups with keywords, negatives and RSAs and add at least 5 asset types. What you'll submit: campaign screenshots (structure, ads, assets, settings), landing page alignment notes, launch checklist and any live results.
+
+Let's recap. Today we covered campaign build, responsive search ads, ad assets, landing page alignment and launch checklist. Remember: use 'Presence' location targeting, turn off Display for Search and add every relevant asset. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Bidding, Quality Score, Performance Max and YouTube. See you there!

@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M4-L5 — Standard Tier Mini-Project: Web App Security Assessment
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 4, Lesson 5: Standard Tier Mini-Project: Web App Security Assessment — assess, report and harden a web application end to end — in your lab. By the end of this lesson, you'll be able to plan and scope an authorised web application assessment, find and evidence vulnerabilities using a structured methodology, rate severity with CVSS and business impact and write a professional report with remediation guidance. Let's get started.
+
+Let's look at The Brief. You've completed the Standard Tier. Now perform a full security assessment of a web application in your lab and deliver a professional report — exactly what junior AppSec consultants do. Key points to remember. One: Rules of engagement or scope document. Two: Application map and threat model. Three: At least 8 findings across at least 5 OWASP categories. Four: Evidence.
+
+Next: Step 1: Scope and Threat Model. Threat model: who would attack this app (fraudsters, competitors, bots), what they want (customer data, free products, admin access), and which assets matter most (payment flow, user accounts, order data). The table on screen covers Target, In scope, Out of scope and Testing window.
+
+Now let's talk about Step 2: Test Systematically. The table on screen covers Information gathering, Authentication, Authorisation and Input handling. Pro tip: Supplement manual testing with an automated scan (OWASP ZAP baseline or full scan in the lab), but verify every scanner finding manually — false positives damage credibility.
+
+Moving on to Step 3: Rate Severity. 1 still widely used) rates technical severity from 0 to 10 based on attack vector, complexity, privileges required, user interaction and impact on CIA. The table on screen covers 9.0 to 10.0, 7.0 to 8.9, 4.0 to 6.9 and 0.1 to 3.9. For example: Title: IDOR in basket API exposes other customers' baskets. 5 AV:N or AC:L or PR:L or UI:N or S:U or C:H or I:N or A:N).
+
+Let's look at Step 4: Report. The table on screen covers Executive summary, Scope and methodology, Findings summary and Detailed findings.
+
+In class, you'll do a quick activity: Report peer review. Then it's your turn with the practical: Standard Tier mini-project submission. You'll write the scope or rules of engagement and threat model, test the target systematically; record evidence for at least 8 findings across and run and triage a ZAP scan. What you'll submit: professional web application security assessment report, evidence pack and recorded debrief.
+
+Let's recap. Today we covered assessment brief, scope and threat model, systematic testing, CVSS severity rating and professional reporting. Remember: scope first, even in labs, verify every scanner finding and write findings developers can reproduce. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Vulnerability Assessment, Network Scanning and Ethical Testing Concepts. See you there!

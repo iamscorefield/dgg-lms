@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M5-L3 — Row-Level Security (RLS)
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 5, Lesson 3: Row-Level Security (RLS) — fine-grained access to individual rows. By the end of this lesson, you'll be able to enable RLS and write policies, use USING and WITH CHECK correctly, build multi-tenant and per-user policies and test and debug RLS policies. Let's get started.
+
+Let's look at What Is RLS. GRANT controls which tables a role can touch. Row-Level Security controls which rows within a table it can see or change — for example a customer sees only their own orders, a branch manager only their branch. The database enforces it on every query. The table on screen covers Users see own data, Multi-tenant SaaS, Branch-based banking staff and Published versus draft content.
+
+Next: Enabling RLS and Policies. Follow along with the example on screen. Be careful: Once RLS is enabled with no policies, normal roles see zero rows (default deny). Table owners and superusers bypass RLS unless you use FORCE ROW LEVEL SECURITY.
+
+Now let's talk about USING versus WITH CHECK. The table on screen covers USING, WITH CHECK and Both on UPDATE. Pro tip: Without WITH CHECK on UPDATE, a user could change customer_id to someone else's and 'give away' rows. Always pair USING with WITH CHECK for updates.
+
+Moving on to RLS in Supabase and Multi-Tenant Apps. Follow along with the example on screen. Did you know: In Supabase, the browser talks to the database through an API using a public key — RLS is what stops one user reading everyone's data.
+
+Let's look at Testing and Performance. Key points to remember. One: Test as each role. Two: Try reading, inserting, updating and deleting other users' rows. Three: Check that admins or service roles behave as intended. Four: Index the columns used in policies. In the industry: Misconfigured or missing RLS is one of the most common security issues in apps built on Supabase and similar platforms.
+
+In class, you'll do a quick activity: Default deny. Then it's your turn with the practical: RLS for your project. You'll enable RLS on customers, orders and wallet tables, write SELECT or INSERT or UPDATE policies so users only access their and add a support role policy limited to assigned tickets or a region. What you'll submit: rls.sql, test script output and policy documentation.
+
+Let's recap. Today we covered what RLS is, policies, USING versus WITH CHECK, supabase and multi-tenant and testing and performance. Remember: default deny, pair USING with WITH CHECK and index policy columns. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Auditing, Compliance and Data Protection. See you there!

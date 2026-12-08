@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M1-L2 — Problem Discovery & Customer Interviews
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 1, Lesson 2: Problem Discovery and Customer Interviews — learning the truth from users without leading them. By the end of this lesson, you'll be able to plan a discovery interview study, ask good questions using The Mom Test principles, recruit the right participants and capture and summarise interview insights. Let's get started.
+
+Moving on to Why Talk to Customers. You are not your user. The fastest, cheapest way to avoid building the wrong thing is to talk to real people about their lives and problems before writing any code. The table on screen covers Interviews, Observation or contextual inquiry, Surveys and Support tickets and reviews.
+
+Let's look at The Mom Test. Rob Fitzpatrick's Mom Test says: ask questions even your mum can't lie to you about. People are polite — if you pitch your idea, they'll say it's great. Instead, ask about their past behaviour and real life. The table on screen covers "Would you pay 2,000 nairaa month for this?", "Do you think this is a good idea?" and "Would you use feature X?". Pro tip: Talk less, listen more. Aim for the user to speak 80% of the time. Silence after a question is fine — people often add the most useful detail after a pause.
+
+Next: Planning and Recruiting. Here are the key steps. One: Write your learning goals. Two: Define who to talk. Three: Recruit 5 to 10 people per segment through networks, communities, WhatsApp groups. Four: Prepare a discussion guide. Be careful: Interviewing only friends and family gives biased answers. Push yourself to talk to strangers who match your target user.
+
+Now let's talk about Running the Interview. The table on screen covers Warm-up, Context, Problem deep-dive and Current solutions. Pro tip: ' to uncover the root cause.
+
+Moving on to Capturing Insights. Key points to remember. One: Write notes within an hour, while memory is fresh. Two: Separate facts. Three: Capture direct quotes. Four: Note strong emotions. In the industry: Strong product teams in Nigerian startups run weekly customer conversations. Bringing real customer quotes to a meeting is one of the most persuasive things a product person can do.
+
+In class, you'll do a quick activity: Fix the questions. Then it's your turn with the practical: Run 5 discovery interviews. You'll choose one problem from your problem journal, write learning goals and a discussion guide and interview at least 5 people who experience the problem. What you'll submit: discussion guide, 5 interview snapshots and a patterns summary.
+
+Let's recap. Today we covered why talk to customers, the Mom Test, planning and recruiting, running the interview and capturing insights. Remember: ask about past behaviour, listen 80% of the time and talk to strangers, not just friends. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Market Research, Sizing and Competitive Analysis. See you there!

@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M1-L4 — Keyword Mapping & Prioritisation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 1, Lesson 4: Keyword Mapping and Prioritisation — assigning the right keywords to the right pages. By the end of this lesson, you'll be able to group keywords into topics and clusters, map keyword groups to existing or new pages, avoid keyword cannibalisation and prioritise keywords into a realistic SEO roadmap. Let's get started.
+
+Next: What Is Keyword Mapping. Keyword mapping assigns each group of related keywords to one page on your site. It ensures every important search has a home, and that your own pages don't compete with each other.
+
+Now let's talk about Grouping Keywords. The table on screen covers Same intent and same SERP results, Synonyms and Plural or singular variants. Pro tip: Quick test: search both keywords. If the top results overlap heavily, target them with one page. If they're different, use separate pages.
+
+Moving on to Keyword Cannibalisation. Cannibalisation happens when several pages on your site target the same keyword and intent. Google isn't sure which to rank, so often none of them rank well. The table on screen covers Two blog posts on 'best POS machines', Rankings flip between URLs and Category and blog both target 'buy X'. Be careful: Before creating a new page, check your map. If the keyword is already assigned, improve the existing page instead.
+
+Let's look at Prioritising Keywords. The table on screen covers Business value, Ranking feasibility, Effort and Current position. Did you know: Pages ranking in positions 5 to 20 are often the fastest wins. Small improvements can move them to the top positions, where most clicks happen.
+
+Next: Building the SEO Roadmap. Follow along with the example on screen. In the industry: Clients pay for results, not keyword lists. Turning research into a prioritised, page-by-page roadmap is what makes an SEO specialist valuable.
+
+In class, you'll do a quick activity: Group or split?. Then it's your turn with the practical: Keyword map and roadmap. You'll group your keyword list into topics, map each group to an existing or new URL and check for cannibalisation risks. What you'll submit: keyword map spreadsheet and 3-month SEO roadmap.
+
+Let's recap. Today we covered keyword mapping, grouping keywords, cannibalisation, prioritisation and SEO roadmap. Remember: one intent, one page, check SERP overlap and start with quick wins. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, On-Page SEO Mastery and SEO Content Optimization. See you there!

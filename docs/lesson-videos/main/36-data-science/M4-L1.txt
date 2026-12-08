@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M4-L1 — Feature Engineering & Preprocessing Pipelines
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 4, Lesson 1: Feature Engineering and Preprocessing Pipelines — turning raw columns into signals models can learn from. By the end of this lesson, you'll be able to explain why feature engineering often matters more than the algorithm, encode categorical variables and transform numeric ones, create date, text, aggregate and domain features and build leak-free preprocessing with scikit-learn Pipelines. Let's get started.
+
+Moving on to Why Features Matter. A model only sees the columns you give it. Feature engineering — creating, transforming and selecting inputs — is often what separates a mediocre model from a great one. Good features encode domain knowledge. The table on screen covers Ratios, Date parts, Aggregates and Flags. For example: Raw columns: income, loan amount, monthly repayment. This single ratio often predicts default better than either raw column.
+
+Let's look at Encoding Categorical Variables. Follow along with the example on screen. The table on screen covers One-hot encoding, Ordinal encoding, Target or mean encoding and Frequency encoding.
+
+Next: Numeric Transformations. The table on screen covers Scaling, Log or Box-Cox or Yeo-Johnson, Binning and Polynomial or interaction terms. Pro tip: Tree-based models (random forest, XGBoost) don't need scaling, but linear models, KNN and neural networks do.
+
+Now let's talk about Pipelines and ColumnTransformer. Follow along with the example on screen. Be careful: Data leakage: if you scale or impute using the whole dataset before splitting, information from the test set leaks into training and your scores are over-optimistic. Pipelines fit preprocessing on training data only.
+
+Moving on to Feature Selection. The table on screen covers Remove useless, Filter, Wrapper and Embedded. In the industry: In credit scoring, regulators and ethics teams may forbid some features (for example religion, ethnicity) and proxies for them.
+
+In class, you'll do a quick activity: Feature brainstorm. Then it's your turn with the practical: Build a preprocessing pipeline. You'll pick a regression dataset with numeric and categorical columns, engineer at least 5 new features and justify each and build a ColumnTransformer plus Pipeline with imputation, scaling and encoding. What you'll submit: notebook with engineered features, pipeline code and a feature log.
+
+Let's recap. Today we covered why features matter, encoding categorical variables, numeric transformations, pipelines and ColumnTransformer and feature selection. Remember: encode domain knowledge as features, preprocess inside pipelines and check features are available at prediction time. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Simple Linear Regression. See you there!

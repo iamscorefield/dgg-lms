@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M6-L4 — Executive Dashboard Design, Looker Studio & Publishing
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 6, Lesson 4: Executive Dashboard Design, Looker Studio and Publishing — design dashboards leaders actually use — then share them securely. By the end of this lesson, you'll be able to design dashboards for specific audiences and decisions, apply layout, hierarchy and performance best practices, build a dashboard in Looker Studio as a free alternative and publish, refresh, secure and maintain dashboards. Let's get started.
+
+Now let's talk about Design for the Audience. A dashboard is a product. If the intended users don't open it every week, it has failed — no matter how beautiful it is. Key points to remember. One: Who uses it and how often?. Two: Which decisions will it support?. Three: Which 5 to 7 metrics matter most?. Four: What comparisons.
+
+Moving on to Layout and Visual Hierarchy. Follow along with the example on screen. Key points to remember. One: Most important information top-left. Two: KPI cards with comparison. Three: Consistent grid, spacing and alignment. Four: Maximum ~6 to 8 visuals per page.
+
+Let's look at Looker Studio: The Free Alternative. Looker Studio (formerly Google Data Studio) is free, browser-based and connects natively to Google Sheets, BigQuery, Google Analytics 4 and Google Ads — popular with startups, marketers and NGOs. Here are the key steps. One: Go to lookerstudio.google.com to Blank report. Two: Add data. Three: Check field types. Four: Add scorecards.
+
+Next: Performance and Trust. Key points to remember. One: Import only needed columns and rows; aggregate where possible. Two: Use a star schema; avoid complex bi-directional relationships. Three: Limit visuals per page; avoid huge table visuals. Four: Use Performance Analyzer. Pro tip: Add an 'About this dashboard' page: purpose, owner, data sources, refresh schedule, metric definitions and contact. It answers 80% of user questions.
+
+Now let's talk about Publishing, Security and Governance. Key points to remember. One: Gather feedback after 2 weeks and iterate. Two: Version and document changes. Three: Retire unused dashboards. Be careful: Never 'Publish to web' a report with internal or personal data — it makes the report public on the internet. Use secure sharing within your organisation.
+
+In class, you'll do a quick activity: Dashboard critique. Then it's your turn with the practical: Executive dashboard. You'll write a one-paragraph brief, sketch a wireframe before building and build the executive page in Power BI. What you'll submit: power BI.pbix and Looker Studio link, wireframe, brief, About page and screenshots for your portfolio.
+
+Let's recap. Today we covered designing for audiences, layout and hierarchy, looker Studio, performance and trust and publishing, security and governance. Remember: most important info top-left, add an About page and never Publish to web with internal data. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Stakeholder Storytelling, Decision Implementation and Capstone Case Study. See you there!

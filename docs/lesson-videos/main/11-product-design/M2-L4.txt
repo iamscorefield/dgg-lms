@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M2-L4 — Value Proposition Design & Positioning
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 2, Lesson 4: Value Proposition Design and Positioning — defining why your product is worth choosing. By the end of this lesson, you'll be able to use the Value Proposition Canvas, write a clear value proposition statement, define positioning against alternatives and test messaging with real users. Let's get started.
+
+Next: The Value Proposition Canvas. The Value Proposition Canvas (Strategyzer) helps you design a product that fits what customers actually need. It has two sides: the customer profile and the value map. The table on screen covers Customer jobs, Pains and Gains. Pro tip: Fit happens when your pain relievers and gain creators match the most important jobs, pains and gains — not every possible one.
+
+Now let's talk about Filling the Canvas. For example: Jobs: take orders, confirm payments, arrange delivery. Pains: lost DMs, unpaid reservations, fake alerts, delivery mix-ups. Gains: more sales, less admin time, professional image. Pain relievers: one inbox for orders, auto payment confirmation, delivery booking. Be careful: Fill the customer side from research first. Starting with your features leads to imagined pains that justify what you already wanted to build.
+
+Moving on to Writing the Value Proposition. Follow along with the example on screen. Pro tip: '
+
+Let's look at Positioning. This approach (from April Dunford's 'Obviously Awesome') helps you position based on real alternatives and strengths rather than vague claims like 'the best app'. The table on screen covers Competitive alternatives, Unique attributes, Value and Target customers.
+
+Next: Testing Your Messaging. Key points to remember. One: 5-second test. Two: A or B landing pages with different value propositions; compare sign-ups. Three: Ad tests on Instagram or Facebook with small budgets. Four: Customer interviews. In the industry: Clear value propositions win in crowded Nigerian markets such as fintech and e-commerce. Customers decide in seconds whether an app is for them.
+
+In class, you'll do a quick activity: Canvas a known product. Then it's your turn with the practical: Design your value proposition. You'll complete a Value Proposition Canvas for your primary persona using research, write the full value proposition and a headline version and complete the five positioning elements. What you'll submit: canvas, value proposition, positioning summary and test results.
+
+Let's recap. Today we covered the Value Proposition Canvas, filling the canvas, writing the value proposition, positioning and testing your messaging. Remember: customer side first, position against real alternatives and use customers' words. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Product Discovery and Validation Report. See you there!

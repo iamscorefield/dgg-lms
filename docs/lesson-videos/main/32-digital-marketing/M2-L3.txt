@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M2-L3 — Landing Page Architecture That Converts
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 2, Lesson 3: Landing Page Architecture That Converts — structure every section to move visitors to one action. By the end of this lesson, you'll be able to explain the difference between websites and landing pages, structure a high-converting landing page section by section, apply mobile-first design, speed and trust principles and audit landing pages for conversion issues. Let's get started.
+
+Next: Landing Page versus Website. Sending paid traffic to a homepage is like inviting guests to a party and telling them to find the room themselves. A landing page has one job, one message and one action. The table on screen covers Goal, Navigation, Audience and Message.
+
+Now let's talk about Section-by-Section Structure. Here are the key steps. One: Hero. Two: Problem. Three: Solution or benefits. Four: How it works. Pro tip: The hero section must answer three questions in five seconds: What is this? Is it for me? What do I do next?
+
+Moving on to Mobile-First and Speed. Key points to remember. One: Design for 360 to 414px phone screens first. Two: Large readable text. Three: Thumb-friendly buttons; sticky CTA or WhatsApp button. Four: Compress images. Be careful: Every extra second of load time loses visitors — especially on slower networks. Test your page on a mid-range Android phone on mobile data, not just office Wi-Fi.
+
+Let's look at Trust and Legitimacy. The table on screen covers Real reviews, Business details, Secure payment and Media or clients. Did you know: Trust signals near the CTA (for example 'Secure payment by Paystack · 7-day exchange') often lift conversions because they answer fears at the moment of decision.
+
+Next: Landing Page Audit. The table on screen covers Message match, Clarity, Single goal and Proof.
+
+In class, you'll do a quick activity: 5-second test. Then it's your turn with the practical: Landing page wireframe and copy. You'll audit 2 competitor landing pages with the checklist, wireframe a landing page for your case-study offer and write full copy for all 10 sections. What you'll submit: competitor audits, landing page wireframe (desktop and mobile), full copy and test notes.
+
+Let's recap. Today we covered landing pages versus websites, section-by-section structure, mobile-first and speed, trust and legitimacy and landing page audits. Remember: one page, one goal, test on mobile data and put trust signals near the CTA. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Building Landing Pages Without Code. See you there!

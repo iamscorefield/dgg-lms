@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M2-L3 — Brand Props, Blockouts & Environments
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 2, Lesson 3: Brand Props, Blockouts and Environments — building the world around the product. By the end of this lesson, you'll be able to blockout scenes quickly, model props and podiums for product ads, use asset libraries effectively and design environments that support the brand. Let's get started.
+
+Now let's talk about Products Need a Stage. Most 3D ads place the product in a designed setting — podiums, splashes, fruit, ingredients, abstract shapes or lifestyle scenes. These props and environments tell the brand's story. The table on screen covers Juice or drinks, Skincare, Tech or fintech and Food and seasoning.
+
+Moving on to Blockout First. A blockout uses simple shapes to plan the scene layout, scale and camera angle before detailed modeling. It's fast to change and lets you test ideas. Here are the key steps. One: Place the product. Two: Add simple shapes for podiums, props and backgrounds. Three: Set up the camera and test several compositions. Four: Get feedback on the layout. Pro tip: Make 3 quick blockout variations. Clients find it much easier to choose from options than describe what they want.
+
+Let's look at Modeling Props and Podiums. The table on screen covers Cylinder podium, Arch backdrop, Fruit and Leaves.
+
+Next: Asset Libraries. The table on screen covers Poly Haven, Blender Asset Browser, Sketchfab and BlenderKit. Be careful: Always check licences before using third-party assets in client work. 'Free to download' doesn't always mean 'free for commercial use'.
+
+Now let's talk about Designing for the Brand. Key points to remember. One: Use the brand's colour palette in props and backgrounds. Two: Match the brand personality. Three: Keep the product as the hero. Four: Reflect the audience. In the industry: Nigerian FMCG ads increasingly feature local ingredients and cultural details in 3D scenes. Artists who blend global production quality with local authenticity stand out.
+
+In class, you'll do a quick activity: Mood board. Then it's your turn with the practical: Product environment. You'll create 3 blockout variations for your product from Lesson 2, choose the best and model detailed podiums and props and add at least 2 assets from a CC0 library. What you'll submit: blockout screenshots, final environment file and asset list with licences.
+
+Let's recap. Today we covered why products need a stage, blockouts, props and podiums, asset libraries and designing for the brand. Remember: blockout before detail, check licences and product is the hero. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Scene Composition and Camera Basics. See you there!

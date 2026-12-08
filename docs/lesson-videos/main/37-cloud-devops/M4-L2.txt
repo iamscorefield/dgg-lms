@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M4-L2 — Continuous Integration with GitHub Actions
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 4, Lesson 2: Continuous Integration with GitHub Actions — automatically building, linting and testing every change. By the end of this lesson, you'll be able to explain CI and its benefits, write GitHub Actions workflows with jobs, steps and triggers, use caching, matrices and artifacts and make pipelines fast and reliable. Let's get started.
+
+Now let's talk about What CI Means. Continuous Integration means every push and pull request is automatically built and tested. Bugs are caught in minutes — on the PR — instead of in production on a Friday night. The table on screen covers Install and build, Lint and format, Unit tests and Integration tests.
+
+Moving on to GitHub Actions Building Blocks. The table on screen covers Workflow, Event, Job and Step. Pro tip: Public repos get free GitHub-hosted minutes; private repos get a free monthly allowance. Watch usage on the billing page.
+
+Let's look at A Real CI Workflow. Follow along with the example on screen.
+
+Next: Speed and Reliability. Follow along with the example on screen. The table on screen covers Dependency caching, Docker layer cache, Matrix builds and Path filters. Be careful: Flaky tests destroy trust in CI — people start ignoring red builds. Fix or quarantine flaky tests quickly.
+
+Now let's talk about Reusable and Secure Workflows. Key points to remember. One: Pin third-party actions to a version or commit SHA. Two: Set least-privilege permissions. Three: Use reusable workflows. Four: Don't expose secrets to pull requests from forks. In the industry: GitHub Actions is the most widely used CI tool in Nigerian startups; GitLab CI, Jenkins, CircleCI and Azure DevOps also appear in bank and enterprise roles.
+
+In class, you'll do a quick activity: Pipeline design. Then it's your turn with the practical: Build your CI. You'll add a CI workflow to your project repo, add caching and concurrency cancellation and make CI a required status check on main. What you'll submit: repo link with green CI, a screenshot of a blocked PR and the README badge.
+
+Let's recap. Today we covered what CI means, gitHub Actions building blocks, A real CI workflow, speed and reliability and reusable and secure workflows. Remember: cheap checks first, cache dependencies and make CI a required check. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Continuous Delivery: Building and Deploying Containers. See you there!

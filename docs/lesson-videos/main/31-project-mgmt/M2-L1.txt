@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M2-L1 — Building a Work Breakdown Structure (WBS)
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 2, Lesson 1: Building a Work Breakdown Structure (WBS) — breaking big projects into manageable pieces. By the end of this lesson, you'll be able to explain what a WBS is and why it matters, decompose deliverables into work packages, apply the 100% rule and the 8 or 80 guideline and write a WBS dictionary. Let's get started.
+
+Let's look at What Is a WBS. A Work Breakdown Structure breaks the total project scope into smaller, manageable deliverables. It's the bridge between the scope statement and the schedule: you can't estimate, schedule or assign work you haven't broken down.
+
+Next: WBS Rules. The table on screen covers 100% rule, Deliverable-oriented, Mutually exclusive and Work packages. Pro tip: Build the WBS with the team, not alone. The people doing the work know what it really involves, and they'll own the plan more.
+
+Now let's talk about Ways to Structure a WBS. The table on screen covers By phase, By deliverable or component, By location and By team or discipline. For example: 7 Commissioning and handover.
+
+Moving on to The WBS Dictionary. The table on screen covers Description, Owner, Acceptance criteria and Effort estimate. Did you know: A WBS dictionary prevents the 'I thought you meant…' problem by describing exactly what each work package includes.
+
+Let's look at Tools for WBS. Key points to remember. One: Sticky notes or whiteboard. Two: Miro or FigJam. Three: Excel or Google Sheets. Four: MS Project, ProjectLibre, GanttProject. In the industry: In oil and gas, construction and big infrastructure projects in Nigeria, WBS codes often link directly to cost codes, so every naira spent maps to a WBS element.
+
+In class, you'll do a quick activity: Sticky-note WBS. Then it's your turn with the practical: Project WBS. You'll use your project from Module 1, create a 3-level WBS with numbering and identify all work packages. What you'll submit: WBS diagram or outline and WBS dictionary.
+
+Let's recap. Today we covered what a WBS is, WBS rules, ways to structure, WBS dictionary and tools. Remember: apply the 100% rule, build it with the team and include PM work. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Estimating Time, Effort and Cost. See you there!

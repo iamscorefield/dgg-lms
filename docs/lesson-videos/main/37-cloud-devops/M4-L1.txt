@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M4-L1 — Git Workflows for Teams
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 4, Lesson 1: Git Workflows for Teams — branching strategies, pull requests and code review. By the end of this lesson, you'll be able to use Git confidently for daily work, compare GitFlow, GitHub Flow and trunk-based development, run an effective pull request and code review process and protect the main branch and write good commits. Let's get started.
+
+Next: Git as the Source of Truth. In DevOps, everything lives in Git — app code, Dockerfiles, pipelines, infrastructure and even documentation. If it isn't in Git, it doesn't exist, can't be reviewed and can't be rolled back. Be careful: Never git push --force to a shared branch like main. Use git revert to undo published commits.
+
+Now let's talk about Branching Strategies. The table on screen covers GitFlow, GitHub Flow and Trunk-based. Pro tip: Most modern web teams use GitHub Flow or trunk-based development. Short-lived branches mean fewer painful merge conflicts.
+
+Moving on to Pull Requests and Code Review. Key points to remember. One: Small PRs. Two: Clear title and description. Three: Linked issue or ticket. Four: CI checks pass before review. Did you know: Linters and formatters in CI handle style automatically, so human reviewers can focus on design and correctness.
+
+Let's look at Protecting Main. Use rulesets or branch protection on GitHub (or protected branches on GitLab). They turn good habits into enforced rules. The table on screen covers Require pull request before merging, Require approvals, Require status checks and CODEOWNERS.
+
+Next: Commit Messages and Versioning. PATCH) tells users what changed. Tools like release-please or semantic-release can generate versions and changelogs from conventional commits. The table on screen covers feat, fix, chore and docs. In the industry: ' Clear, confident answers signal real team experience.
+
+In class, you'll do a quick activity: Team Git simulation. Then it's your turn with the practical: Professional repo setup. You'll set up your project repo with branch protection on main, add CODEOWNERS, a PR template and an issue template and make 3 changes via PRs using conventional commits. What you'll submit: repo link showing protection rules, templates and PR history.
+
+Let's recap. Today we covered git as the source of truth, branching strategies, pull requests and code review, protecting main and commit messages and versioning. Remember: keep PRs small, revert, don't force-push and enforce rules with branch protection. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Continuous Integration with GitHub Actions. See you there!

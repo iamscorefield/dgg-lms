@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M3-L1 — The Agile Mindset
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 3, Lesson 1: The Agile Mindset — values, principles and why agile took over modern delivery. By the end of this lesson, you'll be able to explain the Agile Manifesto's values and key principles, describe iterative and incremental delivery, compare agile with predictive delivery and recognise when agile is — and isn't — a good fit. Let's get started.
+
+Next: Why Agile. In software and digital products, requirements change fast. Customers don't know exactly what they want until they see it, and competitors move quickly. Agile delivers small working pieces frequently, learns from feedback and adapts, instead of betting everything on a big plan made at the start. The table on screen covers Build for 12 months, launch once, Users see it at the end, Change is expensive and Risk discovered late.
+
+Now let's talk about The Agile Manifesto. Key points to remember. One: Satisfy the customer through early and continuous delivery. Two: Welcome changing requirements. Three: Deliver working software frequently. Four: Business people and developers work together daily. Pro tip: The manifesto says the items on the right still have value, but the items on the left are valued more. Agile doesn't mean no documentation or no plan.
+
+Moving on to Iterative and Incremental. The table on screen covers Iterative, Incremental, MVP and Feedback loop. For example: Increment 1: book a ride in Lagos Island with cash payment. Increment 2: add card payments via Paystack. Increment 3: add ride-sharing and scheduled rides. Increment 4: expand to Abuja.
+
+Let's look at When Agile Fits (and When It Doesn't). The table on screen covers Software, apps, digital products, Uncertain or changing requirements, Customer available for feedback and Small cross-functional teams. Be careful: 'Agile' is sometimes used as an excuse for no planning, no documentation and constant chaos. That isn't agile. Real agile is disciplined: clear priorities, regular cadence and transparency.
+
+Next: Agile in Nigerian Organisations. Key points to remember. One: Fintechs and startups often run Scrum or Kanban as standard. Two: Banks and telcos run agile 'squads' or 'tribes' for digital products. Three: Many organisations use hybrid. Four: Remote teams across Nigeria and abroad collaborate with agile tools. In the industry: Roles like Scrum Master, Agile Delivery Manager and Product Owner are in demand in Nigerian tech and in remote international roles. org) and CSM (Scrum Alliance) are common.
+
+In class, you'll do a quick activity: Paper airplane iterations. Then it's your turn with the practical: Agile fit assessment. You'll choose 3 projects, assess each against agile fit criteria and recommend agile, predictive or hybrid with justification. What you'll submit: agile fit assessment and MVP or increment plan.
+
+Let's recap. Today we covered why agile, agile Manifesto, iterative and incremental delivery, when agile fits and agile in Nigeria. Remember: agile ≠ no planning, deliver small and often and choose approach by fit. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Scrum: Roles, Events and Artefacts. See you there!

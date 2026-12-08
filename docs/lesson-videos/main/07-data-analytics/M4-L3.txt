@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M4-L3 — Cleaning Messy Data with pandas
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 4, Lesson 3: Cleaning Messy Data with pandas — handle missing values, duplicates, wrong types, text and dates automatically. By the end of this lesson, you'll be able to decide how to handle missing values (drop, fill, flag), remove duplicates and fix data types, clean and standardise text and dates and detect outliers and build reusable, validated cleaning functions. Let's get started.
+
+Moving on to Handling Missing Values. Missing data is normal. The skill is deciding what to do about it — and being transparent about your decision. The table on screen covers Drop rows, Fill with a value, Fill with median or mean and Fill from related data. Be careful: Never silently fill missing revenue with 0 — that makes sales look lower than they were. Missing and zero are different things.
+
+Let's look at Duplicates and Data Types. Follow along with the example on screen.
+
+Next: Cleaning Text. Follow along with the example on screen.
+
+Now let's talk about Dates and Outliers. Follow along with the example on screen. Be careful: Flag outliers, investigate, then decide. A 5 million naira order might be a typo — or your biggest corporate customer. Removing real values distorts results.
+
+Moving on to Reusable, Validated Cleaning. Follow along with the example on screen. Pro tip: )) and functions make cleaning readable and reusable. Validation checks stop bad data before it reaches a dashboard.
+
+In class, you'll do a quick activity: Clean-off. Then it's your turn with the practical: Automated cleaning pipeline. You'll take a messy dataset, write clean_* and handle missing values with documented decisions. What you'll submit: notebook or.py script with reusable cleaning functions, validation, outputs and a cleaning report.
+
+Let's recap. Today we covered missing value strategies, duplicates and data types, text cleaning, dates and outliers and reusable validated pipelines. Remember: missing ≠ zero, investigate coerced NaNs and validate before you report. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Transforming, Combining and Automating Reports. See you there!

@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M2-L5 — Basic Tier Mini-Project: AI Business Assistant Toolkit
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 2, Lesson 5: Basic Tier Mini-Project: AI Business Assistant Toolkit — combine research, writing and strategy into a real client deliverable. By the end of this lesson, you'll be able to plan and deliver an end-to-end AI-assisted project for a real or realistic business, apply structured prompting, research verification and writing workflows, present prompts, outputs and verification transparently and reflect on quality, ethics and time savings. Let's get started.
+
+Now let's talk about The Brief. Time to prove your Basic tier skills. You'll act as an AI consultant for a small Nigerian business and deliver a complete toolkit they could use from Monday morning. For example: Choose one: (a) a family restaurant in Ibadan, (b) a fashion designer in Lagos selling on Instagram, (c) a private secondary school in Enugu, (d) a pharmacy in Kano, or (e) a real business you know (with their permission).
+
+Moving on to Required Deliverables. The table on screen covers 1, 2, 3 and 4. Pro tip: Design everything for a non-technical owner. If the client can't use your prompts without you, the toolkit isn't finished.
+
+Let's look at Step-by-Step Plan. Here are the key steps. One: Day 1. Two: Day 2. Three: Day 3. Four: Day 4.
+
+Next: Transparency and Quality. Key points to remember. One: Include an appendix of key prompts and which tool you used. Two: Show at least 3 before or after edits proving your human contribution. Three: Every statistic has a verified source. Four: No customer personal data was uploaded to public tools. Be careful: Projects with unverified statistics, invented sources or copied content will not pass. Accuracy and honesty are graded as heavily as creativity.
+
+Now let's talk about Assessment Rubric. The table on screen covers Research quality and verification, Strategic insight and practicality, Content quality and brand consistency and Prompt library usability. Did you know: This mini-project is designed to be a real portfolio piece. Many students turn it into their first paid gig by offering a similar 'AI toolkit' package to local businesses.
+
+In class, you'll do a quick activity: Peer review. Then it's your turn with the practical: Deliver the AI Business Assistant Toolkit. You'll complete all 6 deliverables for your chosen client, package them in a clean PDF or shared folder with a cover and record a 5-minute walkthrough video explaining the toolkit. What you'll submit: complete AI Business Assistant Toolkit (6 deliverables), prompt appendix, time log and 5-minute walkthrough video.
+
+Let's recap. Today we covered mini-project brief, six required deliverables, step-by-step plan, transparency and quality checks and assessment rubric. Remember: design for a non-technical client, verify every statistic and show your human edits. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, AI Visual Design, Image Generation and Commercial Mockups. See you there!

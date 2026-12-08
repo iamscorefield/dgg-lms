@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M5-L4 — Testing, Building & Publishing Mobile Apps
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 5, Lesson 4: Testing, Building and Publishing Mobile Apps — ship your app to the Play Store and App Store professionally. By the end of this lesson, you'll be able to test mobile components and flows, configure app identity, icons and splash screens, create production builds with EAS Build and submit to stores and ship updates safely and monitor crashes. Let's get started.
+
+Let's look at Testing Mobile Apps. A bug in a web app can be fixed in minutes. A bug in a mobile app may sit on users' phones for weeks while store review and updates roll out. Test before you ship. The table on screen covers Unit, Component, End-to-end and Manual.
+
+Next: App Identity: Config, Icons and Splash. Follow along with the example on screen. Key points to remember. One: The package or bundle identifier is permanent. Two: Icons. Three: Splash screen with brand colour and logo. Four: Version and build numbers must increase for each store upload.
+
+Now let's talk about Production Builds with EAS. Follow along with the example on screen. The table on screen covers Google Play and Apple App Store. Pro tip: EAS builds in the cloud, so you can build iOS apps without owning a Mac — very useful for Nigerian developers on Windows laptops.
+
+Moving on to Store Listing and Review. Key points to remember. One: Clear app name, short and full description with keywords. Two: Screenshots for phone. Three: Privacy policy URL. Four: Data safety or privacy labels completed honestly. Be careful: Common rejection reasons: crashes, broken login for reviewers, missing privacy policy, vague permission explanations, and apps that are just a website wrapper with no app-like value.
+
+Let's look at Updates, Crash Reporting and Analytics. Key points to remember. One: Native changes. Two: Use release channels. Three: Roll out gradually. Four: Reply to reviews.
+
+In class, you'll do a quick activity: Store listing teardown. Then it's your turn with the practical: Ship your app. You'll write at least 5 tests, configure app.json and create an Android preview build with EAS and install the APK. What you'll submit: APK download link (EAS), test results, Sentry set up, store listing draft and privacy policy.
+
+Let's recap. Today we covered unit, component and E2E testing, app identity and assets, EAS Build and Submit, store listing and review and updates, crash reporting and analytics. Remember: identifiers are permanent, give reviewers a test account and roll out gradually. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, Payment Gateways, Webhooks and Third-Party Integrations. See you there!

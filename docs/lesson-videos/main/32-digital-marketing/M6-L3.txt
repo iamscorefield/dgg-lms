@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M6-L3 — Attribution & Measuring What Really Works
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 6, Lesson 3: Attribution and Measuring What Really Works — give credit to the right channels — and avoid expensive illusions. By the end of this lesson, you'll be able to explain attribution models and their biases, compare platform-reported results with GA4 and business data, use incrementality thinking, holdout tests and blended metrics (MER) and make budget decisions despite imperfect data. Let's get started.
+
+Moving on to The Attribution Problem. A customer sees your Instagram Reel, clicks a Google ad a week later, opens your email and finally buys after a WhatsApp chat. Who gets the credit? The answer shapes where your money goes. The table on screen covers Last click, First click, Linear and Time decay.
+
+Let's look at Why Platforms Disagree. Key points to remember. One: Meta, Google and TikTok each claim credit using their own attribution windows. Two: View-through conversions count people who saw. Three: GA4 uses its own attribution and can't see views on other platforms. Four: Offline or WhatsApp sales may not be tracked anywhere. For example: Meta reports 180 purchases, Google Ads reports 120 and GA4 reports 210 — but the store's actual orders were 240, including 50 via WhatsApp. Platform totals (300) exceed real online orders.
+
+Next: Blended Metrics and MER. The table on screen covers MER, Blended CAC, New customer ROAS and Contribution margin. Pro tip: Track MER and blended CAC weekly alongside platform metrics. If platforms say ROAS is great but MER is falling, something's off.
+
+Now let's talk about Incrementality Testing. ' It's the most honest measure of marketing impact. The table on screen covers Geo holdout, Platform lift studies, On or off tests and Post-purchase survey. Did you know: Brand search campaigns often show very high ROAS, but many of those customers would have found you anyway. Incrementality tests reveal the true value.
+
+Moving on to Making Decisions with Imperfect Data. Here are the key steps. One: Use one 'source of truth' for revenue. Two: Use platform data for within-channel optimisation. Three: Use GA4 and UTMs for cross-channel comparison. Four: Use MER or blended CAC for overall budget health. Be careful: Don't cut top-of-funnel channels just because last-click attribution undervalues them. Test before cutting — demand creation often fuels the search and retargeting conversions.
+
+In class, you'll do a quick activity: Attribution debate. Then it's your turn with the practical: Measurement framework. You'll compare attribution models in GA4, build a spreadsheet reconciling platform-reported conversions with actual sales and calculate MER, blended CAC and new-customer ROAS. What you'll submit: attribution comparison, reconciliation sheet, blended metrics, incrementality test design and survey question evidence.
+
+Let's recap. Today we covered attribution models, why platforms disagree, MER and blended metrics, incrementality testing and decisions with imperfect data. Remember: have one source of truth for revenue, track MER weekly and test before cutting awareness channels. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Conversion Rate Optimisation and A or B Testing. See you there!

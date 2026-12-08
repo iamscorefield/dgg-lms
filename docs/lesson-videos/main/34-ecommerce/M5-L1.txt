@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M5-L1 — Conversion Rate Optimization (CRO) Fundamentals
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 5, Lesson 1: Conversion Rate Optimization (CRO) Fundamentals — getting more sales from the traffic you already have. By the end of this lesson, you'll be able to calculate and benchmark conversion rates, map the conversion funnel and find drop-offs, form evidence-based hypotheses and run and interpret A or B tests. Let's get started.
+
+Now let's talk about What CRO Is. Conversion Rate Optimization (CRO) is the systematic process of increasing the percentage of visitors who take a desired action, usually buying. Doubling your conversion rate can double revenue without spending more on ads. Did you know: E-commerce conversion rates commonly range from about 1% to 4% depending on industry, device and traffic source. Compare against your own past performance more than against generic benchmarks.
+
+Moving on to The Conversion Funnel. The table on screen covers Sessions, Product page views, Add to cart and Reached checkout. Pro tip: Find the biggest drop-off in your funnel and fix that first. Improving a weak stage gives the largest gains.
+
+Let's look at Research: Finding Problems. The table on screen covers Analytics, Heatmaps, Session recordings and Customer surveys or post-purchase polls. Pro tip: Microsoft Clarity is free and offers heatmaps and session recordings, a great starting point for small stores.
+
+Next: Hypotheses and A or B Testing. Follow along with the example on screen. Be careful: A or B tests need enough traffic and conversions to be reliable. Small stores often can't reach significance quickly, so make research-backed improvements and monitor before or after trends instead.
+
+Now let's talk about Prioritising Ideas (ICE). The table on screen covers Add delivery estimate to product pages, Add 'Pay with transfer' option, Redesign homepage and Add customer photo reviews. In the industry: CRO specialists are in demand globally. Brands pay well for people who can turn data into experiments that lift revenue.
+
+In class, you'll do a quick activity: Funnel maths. Then it's your turn with the practical: CRO audit. You'll install Microsoft Clarity, map your funnel and collect insights from 3 research methods. What you'll submit: funnel analysis, research notes, ICE-scored hypotheses and implementation plan.
+
+Let's recap. Today we covered what CRO is, the conversion funnel, research methods, hypotheses and testing and ICE prioritisation. Remember: fix the biggest drop-off first, use research, not guesses and small stores: monitor trends. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Product Page and Checkout Optimization. See you there!

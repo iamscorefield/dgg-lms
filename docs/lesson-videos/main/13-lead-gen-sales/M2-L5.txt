@@ -1,0 +1,18 @@
+B2B/B2C Lead Generation & Consultative Sales Pitch: Prospecting, Outreach & Closing
+M2-L5 — Mini-Project: Verified, Scored Lead Database
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for B2B or B2C Lead Generation and Consultative Sales Pitch. Welcome to Module 2, Lesson 5: Mini-Project: Verified, Scored Lead Database — basic tier project — a client-ready prospect list. By the end of this lesson, you'll be able to deliver a professional lead database for a real business, demonstrate ICP, sourcing, verification and scoring skills, document methods and data quality and present the work as a portfolio or client sample. Let's get started.
+
+Next: Project Brief. Act as a lead generation specialist hired by your practice business. Deliver a verified, scored database of 100 prospects plus the strategy behind it — the kind of deliverable clients pay for. The table on screen covers 1. ICP and personas, 2. Trigger research, 3. Lead database and 4. Verification.
+
+Now let's talk about Required Database Fields. Key points to remember. One: Lead ID, first name, last name, job title. Two: Company, industry, size, location, website. Three: Email plus verification status. Four: Phone or WhatsApp. Pro tip: Use data validation dropdowns in Google Sheets for status and tier — it keeps data consistent and looks professional.
+
+Moving on to Presenting to a Client. Here are the key steps. One: Summary. Two: ICP and targeting logic. Three: Sources used and why. Four: Data quality. In the industry: This mini-project doubles as a portfolio sample for Upwork, Fiverr and LinkedIn. Redact personal data before sharing publicly — show structure and quality, not people's private details.
+
+Let's look at Assessment Rubric. The table on screen covers ICP and targeting, Data completeness, Verification quality and Scoring and prioritisation.
+
+Next: Common Pitfalls. The table on screen covers Leads don't match ICP, Unverified emails, Generic info@ emails only and No personalisation notes.
+
+In class, you'll do a quick activity: Peer data audit. Then it's your turn with the practical: Submit the Basic mini-project. You'll complete all 7 deliverables, share the database and submit a 1 to 2 page client report. What you'll submit: lead database link, client report, walkthrough video and redacted portfolio sample.
+
+Let's recap. Today we covered project brief, required fields, presenting to a client, assessment rubric and common pitfalls. Remember: quality over quantity, verify everything and redact before sharing. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, High-Converting Cold Email Copywriting and Deliverability Basics. See you there!

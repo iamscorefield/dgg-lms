@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M2-L4 — Mobile-First UX & High-Converting Product Pages
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 2, Lesson 4: Mobile-First UX and High-Converting Product Pages — designing for thumbs, trust and quick decisions. By the end of this lesson, you'll be able to apply mobile-first UX principles, design product pages that convert, improve search, filters and navigation and run basic usability tests. Let's get started.
+
+Moving on to Mobile-First Principles. Mobile-first means designing for small screens and thumbs first, then scaling up. For most Nigerian stores, the majority of visits come from phones. Key points to remember. One: Key actions reachable with a thumb. Two: Sticky 'Add to Cart' on product pages. Three: Simple, collapsible menus. Four: Readable text without zooming.
+
+Let's look at Anatomy of a Product Page. The table on screen covers Images, Title and price, Variant selectors and Add to cart.
+
+Next: Search, Filters and Navigation. Key points to remember. One: Visible search bar with autocomplete and typo tolerance. Two: Filters for size, colour, price, category and availability. Three: Sort by best selling, newest, price. Four: Breadcrumbs on collection and product pages. Did you know: Baymard Institute's large-scale e-commerce UX research shows many sites still have poor product-list filtering and mobile usability. Fixing basics can give you an edge.
+
+Now let's talk about Reducing Doubt. The table on screen covers Will it fit?, Is it original?, When will it arrive? and What if I don't like it?. Pro tip: Review your WhatsApp and DM enquiries. The most common questions show exactly what's missing from your product pages.
+
+Moving on to Quick Usability Testing. Here are the key steps. One: Recruit 3 to 5 people from your target audience. Two: Give tasks. Three: Watch silently; note where they hesitate or get stuck. Four: Ask what confused them. In the industry: Even five informal usability tests uncover most major problems. Store builders who test with real users deliver stores that convert better and keep clients happier.
+
+In class, you'll do a quick activity: Product page scoring. Then it's your turn with the practical: Optimised product page. You'll upgrade one product page with all 10 elements, add filters and sorting to a collection and add WhatsApp chat and delivery estimate info. What you'll submit: before or after screenshots and usability test notes.
+
+Let's recap. Today we covered mobile-first principles, product page anatomy, search and filters, reducing doubt and usability testing. Remember: sticky Add to Cart on mobile, answer doubts on the page and test with 5 real users. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Launch-Ready Storefront. See you there!

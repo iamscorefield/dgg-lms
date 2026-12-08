@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M3-L2 — Making Sense of Research: Personas, Journey Maps & Problem Statements
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 3, Lesson 2: Making Sense of Research: Personas, Journey Maps and Problem Statements — turn messy notes into clear insights the whole team can act on. By the end of this lesson, you'll be able to synthesise research with affinity mapping in FigJam, create evidence-based personas, map a user journey with emotions and pain points and write problem statements and 'How Might We' questions. Let's get started.
+
+Now let's talk about Synthesis: Affinity Mapping. After interviews you have pages of notes. Synthesis turns them into a small number of clear patterns. Here are the key steps. One: Write one observation or quote per sticky note in FigJam. Two: Put all stickies on the board. Three: Group similar notes together. Four: Name each cluster with an insight sentence, for example 'Users don't trust. Pro tip: A good insight is specific and surprising: not 'users want an easy app' but 'users screenshot every transfer because they don't trust in-app receipts'.
+
+Moving on to Personas Built on Evidence. A persona is a realistic profile representing a group of users with similar goals and behaviours. It keeps the team designing for real people instead of 'everyone'. For example: 28, accountant in Lagos, earns 450 thousand naira or month. Goal: save 3 million naira for a car in 2 years. Behaviours: uses two bank apps, keeps a spreadsheet, transfers savings on payday. Pro tip: Focus on goals, behaviours and frustrations. Stock photos and hobbies add little; 2 to 3 personas are enough for most products.
+
+Let's look at User Journey Maps. A journey map shows the steps a persona takes to achieve a goal, what they think and feel at each step, and where things go wrong. The table on screen covers Actions, Thoughts, Emotion and Opportunity. Pro tip: The emotional low points are your design opportunities. Fix the biggest dips first.
+
+Next: Problem Statements and 'How Might We'. A problem statement defines exactly what you are solving and for whom. A common format: Key points to remember. One: HMW make savings growth visible every day?. Two: HMW make users feel safe trusting a new fintech?. Three: HMW make it harder to break savings on impulse.
+
+Now let's talk about Competitor Analysis. Key points to remember. One: Download and use 3 to 5 competitor apps. Two: Screenshot key flows. Three: Read app store reviews. Four: Note patterns users expect.
+
+In class, you'll do a quick activity: Affinity sprint. Then it's your turn with the practical: From research to problem. You'll synthesise your interview notes in FigJam, create one evidence-based persona and map that persona's journey with emotions and opportunities. What you'll submit: A FigJam board with affinity map, persona, journey map, problem statement, HMW questions and competitor table.
+
+Let's recap. Today we covered affinity mapping, evidence-based personas, journey maps, problem statements and HMW and competitor analysis. Remember: every persona detail needs evidence, emotional lows are opportunities and 1 to 3 star reviews are gold. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Information Architecture, Sitemaps and User Flows. See you there!

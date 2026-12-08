@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M2-L3 — INSERT & SELECT: Adding and Querying Data
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 2, Lesson 3: INSERT and SELECT: Adding and Querying Data — writing clean queries to add and retrieve data. By the end of this lesson, you'll be able to insert single and multiple rows safely, write SELECT queries with filtering and sorting, use operators: comparison, LIKE, IN, BETWEEN and limit and paginate results. Let's get started.
+
+Moving on to CRUD Overview. CRUD — Create, Read, Update, Delete — covers most of what applications do with data. In SQL these are INSERT, SELECT, UPDATE and DELETE. Clean CRUD is the foundation for everything else in this course. The table on screen covers Create, Read, Update and Delete.
+
+Let's look at INSERT. Follow along with the example on screen. Pro tip: Always list column names in INSERT. It keeps working when someone adds a new column to the table.
+
+Next: SELECT Basics. Follow along with the example on screen. The table on screen covers equals , <>, <, >, BETWEEN, IN and LIKE or ILIKE.
+
+Now let's talk about Expressions, Aliases and DISTINCT. Follow along with the example on screen. Did you know: SQL runs clauses in a logical order — FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY, LIMIT — which is why you can't use a SELECT alias inside WHERE.
+
+Moving on to Pagination and Good Habits. Key points to remember. One: Avoid SELECT * in applications. Two: LIMIT or OFFSET for simple pagination. Three: Keyset pagination for large tables. Four: Always ORDER BY when paginating. Be careful: Building SQL by joining strings with user input opens the door to SQL injection (Module 5). ) from your app or driver. In the industry: SQL screening tests (HackerRank, StrataScratch-style) start with filtering and sorting. Fast, accurate SELECTs are the first thing hiring managers check.
+
+In class, you'll do a quick activity: Query drill. Then it's your turn with the practical: Seed and query. You'll write a seed.sql inserting at least 50 realistic Nigerian rows across, use multi-row INSERT and RETURNING and write one upsert with ON CONFLICT. What you'll submit: seed.sql and queries.sql in GitHub with result screenshots.
+
+Let's recap. Today we covered CRUD overview, INSERT and upsert, SELECT basics, expressions and CASE and pagination. Remember: list columns in INSERT, avoid SELECT * in apps and use parameters. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: UPDATE, DELETE and Aggregation. See you there!

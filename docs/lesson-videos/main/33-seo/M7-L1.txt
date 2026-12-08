@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M7-L1 — Google Search Console Deep Dive
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 7, Lesson 1: Google Search Console Deep Dive — google's own data on how your site performs in search. By the end of this lesson, you'll be able to set up and verify Search Console properties, analyse the Performance report with filters and comparisons, use URL Inspection, Indexing and Experience reports and find quick wins and diagnose traffic drops. Let's get started.
+
+Let's look at Setting Up Search Console. Google Search Console (GSC) is a free tool that shows how Google sees your site: which queries bring impressions and clicks, which pages are indexed, and what problems exist. Every SEO project should start here. The table on screen covers Domain property and URL-prefix property. Pro tip: Use a Domain property where possible. It captures everything. Add users with the right permission levels instead of sharing logins.
+
+Next: The Performance Report. Key points to remember. One: Dimensions. Two: Filter by query. Three: Compare date ranges. Four: Export to Sheets or connect to Looker Studio. Be careful: Average position is an average across many queries and locations. Use it for trends, not exact rankings.
+
+Now let's talk about Finding Quick Wins. The table on screen covers High impressions, low CTR, Positions 5 to 20, Queries without a dedicated page and Declining pages. Did you know: GSC shows the queries people actually used to find you, including long-tail and local phrases keyword tools often miss.
+
+Moving on to Indexing, URL Inspection and Experience. The table on screen covers Pages, Sitemaps, URL Inspection and Core Web Vitals.
+
+Let's look at Diagnosing Traffic Drops. Here are the key steps. One: Confirm the drop is real. Two: Check manual actions and security issues. Three: Identify affected pages, queries, devices and countries. Four: Check indexing report for sudden changes. In the industry: ' is one of the most common client questions. A structured diagnosis process using GSC builds huge credibility.
+
+In class, you'll do a quick activity: GSC demo account exploration. Then it's your turn with the practical: GSC opportunity report. You'll set up GSC for your practice or client site, submit the sitemap and review indexing and export 3 months of query or page data. What you'll submit: GSC setup screenshots, data export, quick-win list and health summary.
+
+Let's recap. Today we covered GSC setup, performance report, quick wins, indexing and other reports and diagnosing drops. Remember: use a Domain property, position is an average — watch trends and diagnose drops step by step. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: GA4 and SEO Reporting with Looker Studio. See you there!

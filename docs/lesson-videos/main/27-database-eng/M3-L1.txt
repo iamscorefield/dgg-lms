@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M3-L1 — Mastering Joins
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 3, Lesson 1: Mastering Joins — INNER, LEFT, RIGHT, FULL, CROSS and self joins. By the end of this lesson, you'll be able to combine tables with INNER and LEFT joins, use RIGHT, FULL, CROSS and self joins appropriately, join three or more tables correctly and avoid row multiplication and other join pitfalls. Let's get started.
+
+Now let's talk about Why Joins. Normalized data is spread across many tables. ' needs customers, addresses, orders, order_items and products together. The table on screen covers INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN.
+
+Moving on to INNER and LEFT Joins. Follow along with the example on screen. Pro tip: id IS NULL finds 'missing' relationships — for example customers who have never ordered.
+
+Let's look at Multi-Table Joins. Follow along with the example on screen. Did you know: Short table aliases (o, c, oi) keep multi-join queries readable. Always qualify columns with the alias when more than one table is involved.
+
+Next: Self, CROSS and FULL Joins. Follow along with the example on screen. In the industry: FULL JOIN reconciliation — matching bank statements against payment records — is a real daily task in Nigerian fintechs and finance teams.
+
+Now let's talk about Join Pitfalls. The table on screen covers Row multiplication, Filtering LEFT JOIN in WHERE, Missing join condition and Joining on wrong column. Be careful: Summing order totals after joining to order_items multiplies each order by its number of items. Sum at the right level of detail.
+
+In class, you'll do a quick activity: Predict the rows. Then it's your turn with the practical: Join challenge. You'll using your Mama Put Market database, write 12 join queries, include at least and revisit Module 2 business questions that needed joins and complete them. What you'll submit: joins.sql with outputs and a note on the fan-out fix.
+
+Let's recap. Today we covered join types, INNER and LEFT, multi-table joins, self, CROSS and FULL joins and join pitfalls. Remember: anti-join with LEFT plus IS NULL, right-side filters in ON and watch for fan-out. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Subqueries. See you there!

@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M4-L2 — User Flows & Information Architecture
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 4, Lesson 2: User Flows and Information Architecture — structuring how users move through your product. By the end of this lesson, you'll be able to create user flows for key tasks, design information architecture and navigation, use card sorting to organise content and reduce steps and friction in critical flows. Let's get started.
+
+Let's look at User Flows. A user flow maps the steps a user takes to complete a task — from entry point to success. It's where you catch confusing steps, dead ends and missing screens before designing pixels. The table on screen covers Rounded rectangle or oval, Rectangle, Diamond and Arrow.
+
+Next: Designing a Flow. Follow along with the example on screen. Key points to remember. One: Start from the user's goal, not the app's structure. Two: Include error and alternative paths. Three: Count the steps. Four: Mark where users need information to decide.
+
+Now let's talk about Information Architecture. Information architecture (IA) is how content and features are organised, labelled and found. Good IA makes a product feel obvious; poor IA makes users hunt. The table on screen covers Sitemap or app map, Navigation, Labels and Hierarchy.
+
+Moving on to Card Sorting and Tree Testing. The table on screen covers Open card sort, Closed card sort and Tree testing. Pro tip: Free tools like Optimal Workshop's free tier, Lyssna or even paper cards work well. 15 to 20 participants give useful patterns.
+
+Let's look at Reducing Friction. The table on screen covers Long sign-up forms, Re-typing information, Unclear next step and Slow loading on weak data. In the industry: Shortening onboarding and payment flows directly increases conversion. Product teams often celebrate removing a screen as much as adding a feature.
+
+In class, you'll do a quick activity: Flow audit. Then it's your turn with the practical: Flows and IA for your MVP. You'll draw user flows for your 3 most important MVP tasks, including errors, create an app map and run a card sort with at least 8 people. What you'll submit: user flows, app map, card sort results and revisions.
+
+Let's recap. Today we covered user flows, designing a flow, information architecture, card sorting and tree testing and reducing friction. Remember: include error paths, use users' words for labels and remove steps relentlessly. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Wireframing and Prototyping in Figma. See you there!

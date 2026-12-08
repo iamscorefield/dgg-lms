@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M4-L3 — Camera Framing, Depth of Field & Lens Effects
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 4, Lesson 3: Camera Framing, Depth of Field and Lens Effects — photographic techniques for cinematic renders. By the end of this lesson, you'll be able to use depth of field to focus attention, set focus distance and f-stop correctly, add subtle lens effects and frame shots for impact. Let's get started.
+
+Now let's talk about Depth of Field. Depth of field (DoF) blurs objects in front of or behind the focus point — just like a real camera. It directs attention to the product and adds a premium, photographic feel. The table on screen covers Focus object or distance, F-stop, Focal length and Distance to subject.
+
+Moving on to Setting Up DoF in Blender. Here are the key steps. One: Select the camera to Object Data Properties to Depth of Field. Two: Set Focus Object to an empty placed on the product label. Three: Adjust F-Stop. Four: Check in Rendered view through the camera. Pro tip: Use real-world scale! DoF is calculated physically — a product modeled 10× too big will look like a miniature or have no blur.
+
+Let's look at Lens Effects. The table on screen covers Bokeh shapes, Bloom or glare, Lens distortion and chromatic aberration and Vignette. Be careful: Too many lens effects scream 'CGI'. Real product photography is usually clean — add effects only when they serve the story.
+
+Next: Framing for Impact. Key points to remember. One: Fill the frame with the product for hero shots. Two: Leave negative space where text or logos will go. Three: Keep the label readable and facing camera. Four: Avoid cutting off caps or bottoms awkwardly. Did you know: Camera Shift (lens shift) keeps vertical lines straight — architectural visualisers and product artists use it to avoid bottles looking like they're leaning.
+
+Now let's talk about Macro and Detail Shots. Key points to remember. One: Use long focal lengths. Two: Very shallow DoF for drama. Three: Show texture. Four: Increase texture resolution for macro shots. In the industry: Macro detail shots are standard in cosmetics and drinks ads — 'the texture of the cream', 'the bubbles in the drink'. They often become the most-shared frames on social media.
+
+In class, you'll do a quick activity: F-stop ladder. Then it's your turn with the practical: Cinematic shot set. You'll set up a hero shot with DoF focused on the label, create a macro detail shot showing material texture and add subtle glare or vignette in the compositor. What you'll submit: hero and macro renders in two formats, with camera settings noted.
+
+Let's recap. Today we covered depth of field, doF setup, lens effects, framing for impact and macro shots. Remember: focus on the label, model at real scale and use lens effects sparingly. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Render Engines and Photorealistic Render Settings. See you there!

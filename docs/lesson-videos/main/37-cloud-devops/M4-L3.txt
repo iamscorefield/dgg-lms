@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M4-L3 — Continuous Delivery: Building & Deploying Containers
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 4, Lesson 3: Continuous Delivery: Building and Deploying Containers — from merged code to a running release, automatically. By the end of this lesson, you'll be able to explain continuous delivery versus continuous deployment, build and push versioned images in a pipeline, deploy automatically to servers or managed platforms and use environments, approvals and rollbacks. Let's get started.
+
+Moving on to Delivery versus Deployment. CI proves the code works. CD gets it to users. The goal: any merged change can be in production in minutes, safely and repeatably — no one copying files by hand at midnight. The table on screen covers Continuous Delivery, Continuous Deployment and Environments.
+
+Let's look at Build and Push Images in CI. Follow along with the example on screen. Pro tip: Build the image once and promote the same image through staging and production. Rebuilding per environment risks shipping something you didn't test.
+
+Next: Deployment Targets. Follow along with the example on screen. The table on screen covers VPS with Compose, AWS ECS, Google Cloud Run or App Runner and Kubernetes.
+
+Now let's talk about Environments, Approvals and Cloud Auth. Follow along with the example on screen. Key points to remember. One: GitHub Environments hold per-environment secrets and can require reviewers before a production. Two: OIDC federation. Three: Deploy to staging automatically; promote to production after checks or approval. Four: Run smoke tests after every deploy.
+
+Moving on to Release Strategies and Rollback. Rollback should be one command or click: redeploy the previous image tag. Because every image is tagged with its commit SHA, you always know what to roll back to. Database migrations must be backwards-compatible so rollbacks don't break. The table on screen covers Recreate, Rolling, Blue or green and Canary. In the industry: DORA metrics — deployment frequency, lead time for changes, change failure rate and time to restore — are how engineering leaders measure delivery performance. Good CD improves all four.
+
+In class, you'll do a quick activity: Choose a release strategy. Then it's your turn with the practical: Automated deployment. You'll extend your pipeline, deploy automatically to staging and add a production environment with required approval. What you'll submit: workflow files, a successful deploy run screenshot and rollback instructions in README.
+
+Let's recap. Today we covered delivery versus deployment, building and pushing images in CI, deployment targets, environments, approvals and OIDC and release strategies and rollback. Remember: build once, promote everywhere, smoke test after deploy and make rollback one step. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Pipeline Security, Secrets and DevSecOps. See you there!

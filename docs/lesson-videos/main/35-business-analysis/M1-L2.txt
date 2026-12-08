@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M1-L2 — Stakeholder Identification & Analysis
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 1, Lesson 2: Stakeholder Identification and Analysis — knowing who matters, and how to work with them. By the end of this lesson, you'll be able to identify internal and external stakeholders, analyse stakeholders with power–interest grids, assign responsibilities with a RACI matrix and plan stakeholder communication and engagement. Let's get started.
+
+Let's look at Who Are Stakeholders. A stakeholder is anyone who affects, or is affected by, a change. Missing a key stakeholder is one of the fastest ways to get wrong requirements, resistance or a failed launch. The table on screen covers Sponsor, Business users, Customers and Technical teams. Pro tip: ' It's the simplest way to uncover hidden stakeholders.
+
+Next: Power–Interest Grid. The table on screen covers High power, high interest, High power, low interest, Low power, high interest and Low power, low interest. For example: The Head of Compliance (high power, low daily interest) is someone to keep satisfied.
+
+Now let's talk about RACI Matrix. The table on screen covers Approve business case, Elicit requirements, Approve requirements and Design solution.
+
+Moving on to Stakeholder Attitudes and Influence. The table on screen covers Champion, Supporter, Neutral and Sceptic. Did you know: Resistance often comes from fear of losing control, status or jobs. In Nigeria, staff may fear automation means retrenchment. Address this honestly and show how roles will evolve.
+
+Let's look at Communication Plan. The table on screen covers Sponsor, Compliance, Branch staff and IT. In the industry: Experienced BAs say that 'stakeholder management is half the job'. Strong relationships make elicitation, sign-offs and adoption much easier.
+
+In class, you'll do a quick activity: Stakeholder brainstorm. Then it's your turn with the practical: Stakeholder analysis pack. You'll choose a case, create a stakeholder register and build a power–interest grid. What you'll submit: stakeholder register, grid, RACI and communication plan.
+
+Let's recap. Today we covered stakeholder categories, power–interest grid, RACI, attitudes and influence and communication planning. Remember: ask 'who else?', one Accountable per activity and address resistance honestly. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Elicitation Techniques: Interviews, Workshops and More. See you there!

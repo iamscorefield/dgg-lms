@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M2-L3 — As-Is Analysis: Bottlenecks & Waste
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 2, Lesson 3: As-Is Analysis: Bottlenecks and Waste — finding where time, money and quality leak. By the end of this lesson, you'll be able to measure process performance, identify bottlenecks and constraints, spot the 8 wastes of Lean and separate value-adding from non-value-adding steps. Let's get started.
+
+Next: Measuring the As-Is. You can't improve what you don't measure. Before redesigning a process, collect baseline data so you can prove improvement later. The table on screen covers Cycle time, Touch time, Wait time and Volume. Did you know: In many office processes, the work itself is a small fraction of total cycle time. Most of the time is waiting in queues, inboxes and approval chains.
+
+Now let's talk about Bottlenecks. A bottleneck is the step with the lowest capacity relative to demand. It limits the entire process, so improving other steps won't increase output until the bottleneck is fixed. The table on screen covers Work piles up before it, Long waits after hand-off, People downstream idle and One person or system everything depends. Pro tip: Common bottleneck fixes: delegate approval limits, add capacity at the constraint, automate checks, batch less and run steps in parallel.
+
+Moving on to The 8 Wastes (DOWNTIME). The table on screen covers Defects, Overproduction, Waiting and Non-utilised talent. For example: A company prints a vendor invoice, sends it by dispatch rider to head office for 3 signatures, scans it and re-types it into the accounting system.
+
+Let's look at Value-Added Analysis. Follow along with the example on screen. The table on screen covers Value-adding, Business value-adding and Non-value-adding.
+
+Next: Pain Point Log. The table on screen covers 1, 2 and 3. In the industry: Lean and Six Sigma approaches are widely used in Nigerian banks, manufacturing and telecoms. BAs who combine process modeling with Lean thinking deliver measurable savings.
+
+In class, you'll do a quick activity: Waste hunt. Then it's your turn with the practical: As-Is analysis. You'll collect baseline metrics for your process, mark each step VA, BVA or NVA on your BPMN model and identify the bottleneck with evidence. What you'll submit: annotated As-Is model, metrics, pain point log and efficiency calculation.
+
+Let's recap. Today we covered process metrics, bottlenecks, the 8 wastes, value-added analysis and pain point logs. Remember: baseline before improving, fix the bottleneck first and evidence every pain point. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: To-Be Design and Process Automation. See you there!

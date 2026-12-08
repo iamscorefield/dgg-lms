@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M1-L4 — Data Wrangling: Cleaning, Merging & Reshaping
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 1, Lesson 4: Data Wrangling: Cleaning, Merging and Reshaping — turning messy real-world data into analysis-ready tables. By the end of this lesson, you'll be able to detect and handle missing values, duplicates and wrong types, clean text, dates and categorical data, merge and concatenate datasets and reshape data between wide and long formats. Let's get started.
+
+Next: Why Wrangling Matters. Real data is messy: 'Lagos', 'lagos ', 'LAG' and 'Lagos State' all in one column; phone numbers as floats; dates in three formats; missing incomes. Garbage in, garbage out — your models are only as good as your cleaning. The table on screen covers Missing values, Duplicates, Inconsistent categories and Wrong data types.
+
+Now let's talk about Missing Values and Duplicates. Follow along with the example on screen. Pro tip: Missingness itself can be informative — customers who skip the income field may behave differently. A flag column preserves that signal.
+
+Moving on to Cleaning Types, Text and Dates. Follow along with the example on screen. Be careful: Excel often turns phone numbers like 08031234567 into 8031234567.
+
+Let's look at Merging and Concatenating. Follow along with the example on screen. The table on screen covers inner, left, right and outer. Pro tip: Always check row counts before and after a merge.
+
+Next: Reshaping Data. Tidy data: each variable is a column, each observation is a row. Most plotting and modelling tools expect tidy (long) data. In the industry: Writing cleaning steps as reusable functions in src or means next month's data can be cleaned in seconds. Document every cleaning decision — stakeholders will ask why numbers changed.
+
+In class, you'll do a quick activity: Spot the mess. Then it's your turn with the practical: Clean and combine. You'll take a messy dataset, write a clean and merge with a second table and validate the result. What you'll submit: clean dataset, reusable cleaning function and cleaning log in GitHub.
+
+Let's recap. Today we covered why wrangling matters, missing values and duplicates, cleaning types, text and dates, merging and concatenating and reshaping data. Remember: read IDs as strings, validate merges and log every cleaning decision. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Exploratory Data Analysis (EDA) and Applied Statistical Inference. See you there!

@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M4-L2 — AI Voice, Narration & Audio Production
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 4, Lesson 2: AI Voice, Narration and Audio Production — professional voiceovers, cloning, music and sound — ethically. By the end of this lesson, you'll be able to generate natural voiceovers with text-to-speech tools, clone your own voice responsibly for content production, create music, sound effects and clean audio with AI and apply consent, rights and anti-fraud safeguards. Let's get started.
+
+Let's look at Text-to-Speech Today. AI voices now sound remarkably human — with emotion, pacing and accents. That opens doors for narration, ads, e-learning and accessibility, and raises serious questions about consent and fraud. The table on screen covers ElevenLabs, OpenAI or Gemini voice, Descript and CapCut text-to-speech. Pro tip: Choose voices that suit your audience. A Nigerian-accented English voice often connects better with local audiences than an American one — test both.
+
+Next: Scripting for Voice. Follow along with the example on screen. Key points to remember. One: Write for the ear. Two: Spell out numbers and acronyms how they should be read. Three: Use punctuation and line breaks to control pauses. Four: Add emotion cues where supported.
+
+Now let's talk about Voice Cloning — Responsibly. Here are the key steps. One: Clone only your own voice or a voice you have explicit written. Two: Record clean samples. Three: Follow the tool's verification steps. Four: Test with varied scripts; adjust stability and style settings. Be careful: Voice cloning scams are rising — fraudsters fake relatives' or executives' voices to request urgent transfers. Never clone others without consent, and advise clients to verify voice requests for money through a second channel.
+
+Moving on to Music, Sound Effects and Cleanup. The table on screen covers Background music, Sound effects, Noise removal and enhancement and Transcription. Pro tip: Check music licences carefully. AI music tools have different commercial terms on free versus paid plans, and popular songs used without licence get videos muted or removed.
+
+Let's look at Rights, Consent and Nigerian Context. Key points to remember. One: Written consent for any voice that isn't yours. Two: Contracts specify how long and where a cloned voice can be used. Three: Disclose synthetic voices where audiences could be misled. Four: Don't imitate famous Nigerian artists, presenters or politicians. Did you know: AI voice and dubbing let Nigerian educators and creators reach audiences in Hausa, Yoruba, Igbo and Pidgin — but always have native speakers review pronunciation and meaning.
+
+In class, you'll do a quick activity: Voice casting. Then it's your turn with the practical: Audio production pack. You'll write a 60-second voiceover script for a Nigerian product or cause, produce it with 2 AI voices and add AI or licensed background music and 2 sound effects. What you'll submit: final 60-second audio, alternative voice versions, script, and consent or rights note.
+
+Let's recap. Today we covered text-to-speech tools, scripting for voice, responsible voice cloning, music, SFX and cleanup and rights and consent. Remember: write for the ear, clone only with consent and check music licences. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI Avatars, Presenters and Video Translation. See you there!

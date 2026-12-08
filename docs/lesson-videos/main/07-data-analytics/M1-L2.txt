@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M1-L2 — Analytical Thinking & Asking the Right Questions
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 1, Lesson 2: Analytical Thinking and Asking the Right Questions — think like an analyst before you touch any tool. By the end of this lesson, you'll be able to describe the five key aspects of analytical thinking, turn vague requests into SMART, answerable questions, use root-cause techniques like the 5 Whys and issue trees and avoid common thinking traps and biases. Let's get started.
+
+Let's look at The Analyst's Mindset. Tools change every few years. Thinking skills last a career. The best analysts are curious, structured and sceptical — they ask 'why' and 'so what' constantly. The table on screen covers Visualisation, Strategy, Problem orientation and Correlation. Pro tip: Before opening Excel, write the question you're answering at the top of your notes. If you can't write it in one sentence, you're not ready to analyse.
+
+Next: Asking SMART Questions. The table on screen covers S, M, A and R. Be careful: '), closed yes or no questions when you need detail, and questions so broad no data can answer them.
+
+Now let's talk about Finding Root Causes. An issue tree breaks a big question into smaller, mutually exclusive parts. ' splits into fewer customers OR fewer orders per customer OR lower order value — each can be checked with data. For example: Problem: Deliveries in Ibadan are late. Why? Riders leave the hub late. Why? Orders are packed late. Why? Packers wait for stock. Why? m. Why? m. and hits traffic.
+
+Moving on to Correlation, Causation and Thinking Traps. Correlation means two things move together. Causation means one causes the other. Ice-cream sales and generator fuel sales both rise in hot, dry months — neither causes the other; the weather drives both. The table on screen covers Confirmation bias, Survivorship bias, Small samples and Cherry-picking dates.
+
+Let's look at Working with Stakeholders. Key points to remember. One: Ask. Two: Ask. Three: Ask. Four: Agree on scope, deadline and format. Did you know: Many failed analytics projects answered the wrong question perfectly. Ten minutes of clarifying questions can save two weeks of wasted analysis.
+
+In class, you'll do a quick activity: SMART makeover. Then it's your turn with the practical: Problem breakdown. You'll choose a real problem, write a SMART question for it and build an issue tree with at least 3 branches. What you'll submit: A one-page problem breakdown: SMART question, issue tree, 5 Whys and data plan.
+
+Let's recap. Today we covered the analyst mindset, SMART questions, 5 Whys and issue trees, correlation versus causation and biases and working with stakeholders. Remember: write the question first, correlation ≠ causation and confirm definitions in writing. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: The Data Ecosystem: Data Types, Sources and Roles. See you there!

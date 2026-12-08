@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M6-L2 — Power BI Fundamentals: Power Query & Data Modelling
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 6, Lesson 2: Power BI Fundamentals: Power Query and Data Modelling — connect, clean and model data the right way. By the end of this lesson, you'll be able to navigate Power BI Desktop and the Power BI Service, connect to and clean data with Power Query, build a star-schema data model with relationships and create a date table and avoid common modelling mistakes. Let's get started.
+
+Let's look at The Power BI Ecosystem. Power BI is one of the most widely used BI tools in Nigerian banks, telecoms, FMCG companies and consulting firms — largely because many already use Microsoft 365. The table on screen covers Power BI Desktop, Power Query, Data model plus DAX and Power BI Service. Pro tip: Power BI Desktop is free. You can learn and build a full portfolio without paying; sharing reports with others in an organisation typically requires a Pro or Fabric licence.
+
+Next: Power Query: Get and Transform. Here are the key steps. One: Home to Get Data. Two: Transform Data opens Power Query Editor. Three: Set correct data types first. Four: Remove unnecessary columns and filter out invalid rows. Be careful: Fix data types in Power Query, not later. ) and broken DAX.
+
+Now let's talk about The Star Schema. Power BI works best with a star schema: a central fact table of events (sales, transactions) surrounded by dimension tables describing them (date, customer, product, branch). The table on screen covers Many rows, numeric measures, What happened and Used in calculations.
+
+Moving on to Relationships. Key points to remember. One: Create relationships in Model view. Two: Use one-to-many. Three: Prefer single-direction filtering. Four: Avoid many-to-many and bi-directional filters unless you understand the consequences. For example: One wide flat table with 60 columns and 5 million rows is slow and confusing.
+
+Let's look at The Date Table. Follow along with the example on screen. Key points to remember. One: Mark as Date Table. Two: Sort 'Month' by 'Month Number' so Jan comes before Feb. Three: Relate DimDate[Date] to the fact table's date column. Four: Add Nigerian public holidays as a column for analysis if relevant.
+
+In class, you'll do a quick activity: Flat to star. Then it's your turn with the practical: Build a Power BI model. You'll install Power BI Desktop, import your mini-project data and clean it in Power Query. What you'll submit.pbix file with a clean star-schema model, a documented list of Power Query steps and a model diagram screenshot.
+
+Let's recap. Today we covered the Power BI ecosystem, power Query transformations, star schemas, relationships and date tables. Remember: fix data types first, dimensions filter facts (1:*) and always add a date table. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: DAX Measures and Interactive Reports. See you there!

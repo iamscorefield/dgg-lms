@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M3-L2 — Integrating Gateways: Plugins, Webhooks & Testing
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 3, Lesson 2: Integrating Gateways: Plugins, Webhooks and Testing — connecting payments reliably and verifying every transaction. By the end of this lesson, you'll be able to install gateway apps on Shopify and WooCommerce, explain test versus live keys, verify transactions and handle webhooks securely and test the full payment flow. Let's get started.
+
+Now let's talk about Plugin and App Integrations. Most stores connect gateways with an official app or plugin. You paste API keys, configure settings and test. Custom stores use the gateway's API directly. The table on screen covers Shopify, WooCommerce and Custom. Pro tip: Always use the official app or plugin from the gateway or the platform's marketplace. Unofficial plugins may be outdated or insecure.
+
+Moving on to API Keys: Test versus Live. The table on screen covers Test public key, Test secret key, Live public key and Live secret key. Be careful: Never expose secret keys in frontend code, screenshots, GitHub repos or chat messages. Store them in environment variables. If a secret key leaks, roll (regenerate) it immediately.
+
+Let's look at Verifying Transactions. Never trust the browser alone to say 'payment successful'. Always verify on your server with the gateway before giving value: marking an order paid, sending goods or unlocking a course.
+
+Next: Webhooks. A webhook is a message the gateway sends to your server when something happens, like a successful charge or a refund. Webhooks catch payments even if the customer closes the browser before returning to your site. Key points to remember. One: Verify the webhook signature. Two: Make handling idempotent. Three: Check amount and currency match the order. Four: Respond 200 quickly; do heavy work in the background.
+
+Now let's talk about Testing the Payment Flow. The table on screen covers Successful card, Failed or declined card, Customer closes tab after paying and Duplicate webhook. Be careful: Test only in test mode with test cards from the gateway docs. Never test with real cards on live keys unless it's a planned, tiny verification payment approved by the business owner. In the industry: Payment bugs cost real money and trust. Developers who document a payment test plan and run it before every launch are highly valued.
+
+In class, you'll do a quick activity: Spot the bug. Then it's your turn with the practical: Gateway integration. You'll install the official gateway app or plugin on your store in test, configure payment methods and checkout settings and run all 7 test cases from the table. What you'll submit: integrated test checkout, test results document and go-live checklist.
+
+Let's recap. Today we covered plugin integrations, test versus live keys, server-side verification, webhooks and payment testing. Remember: never expose secret keys, verify on the server and make webhooks idempotent. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Checkout Security, Fraud and Compliance. See you there!

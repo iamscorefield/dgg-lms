@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M6-L4 — AI Agents & n8n: Automations That Think and Act
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 6, Lesson 4: AI Agents and n8n: Automations That Think and Act — build agentic workflows with tools, memory and human checkpoints. By the end of this lesson, you'll be able to distinguish fixed workflows from AI agents, build an AI agent in n8n with tools and memory, design human-in-the-loop approvals for risky actions and monitor cost, reliability and safety of agents. Let's get started.
+
+Moving on to Workflows versus Agents. A workflow follows fixed steps you design. An AI agent decides which steps to take — choosing tools, looking things up and acting toward a goal. Agents are powerful, but need guardrails. The table on screen covers Control, Predictability, Best and Example. Pro tip: Use the simplest thing that works. Many 'agent' problems are solved more reliably with a well-designed workflow plus one AI step.
+
+Let's look at Anatomy of an Agent. The table on screen covers Model, Instructions, Tools and Memory.
+
+Next: Building an Agent in n8n. Follow along with the example on screen. Here are the key steps. One: Start n8n. Two: Add a Chat Trigger. Three: Add an AI Agent node; connect a chat model with your API. Four: Write the system message.
+
+Now let's talk about Human-in-the-Loop and Guardrails. Key points to remember. One: Give agents only the tools they need. Two: Read-only tools by default; write actions need approval at first. Three: Require human approval for money, contracts, public posts and deleting data. Four: Set limits. Be careful: Agents that read emails, web pages or documents can be manipulated by hidden instructions in that content (prompt injection). Never give such agents unchecked power to send money or data.
+
+Moving on to Cost, Reliability and Monitoring. The table on screen covers Cost, Reliability, Latency and Quality. Did you know: AI agents are moving fast: Zapier Agents, Make AI Agents, OpenAI's agent tools, Claude's computer-use and Model Context Protocol (MCP) servers all let AI take actions.
+
+In class, you'll do a quick activity: Agent or workflow?. Then it's your turn with the practical: Build a booking or support agent. You'll build an n8n AI agent with a chat trigger, memory, write a detailed system message with rules and limits and add human approval before any write action. What you'll submit: working n8n agent (screenshots or export), test log, and agent design document.
+
+Let's recap. Today we covered workflows versus agents, agent components, building agents in n8n, human-in-the-loop guardrails and cost and monitoring. Remember: use the simplest approach that works, approve risky actions manually and log every tool call. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, AI Governance, Quality Control and End-to-End Automated Media Capstone. See you there!

@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M3-L3 — AI Design Workflows with Canva, Firefly & Photoshop
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 3, Lesson 3: AI Design Workflows with Canva, Firefly and Photoshop — turn AI images into finished, on-brand designs. By the end of this lesson, you'll be able to use Canva Magic Studio for fast branded designs, apply Photoshop or Firefly generative tools for professional edits, build brand kits and templates for repeatable output and produce social, print and presentation assets efficiently. Let's get started.
+
+Next: Canva Magic Studio. Canva is the design tool most Nigerian SMEs, churches, schools and creators already use. Its AI features turn it into a design studio that works at the speed of a WhatsApp chat. The table on screen covers Magic Design, Magic Media or Dream Lab, Magic Edit or Grab or Expand or Eraser and Background Remover. Pro tip: Nonprofits and educators may qualify for free Canva Pro or Canva for Education. Check eligibility before paying.
+
+Now let's talk about Photoshop and Firefly. Photoshop gives pixel-level control for client and agency work. A common professional workflow: generate in Midjourney or Firefly to fix and composite in Photoshop to layout and variations in Canva or Illustrator. The table on screen covers Generative Fill, Generative Expand, Remove tool and Firefly Text to Image.
+
+Moving on to Brand Kits and Templates. Key points to remember. One: Logo versions. Two: Colour palette with hex codes. Three: Typography. Four: Photo or illustration style guide and AI style block. For example: Create 6 master templates (Menu of the Day, Weekend Promo, Customer Review, New Dish, Event, Hiring).
+
+Let's look at Multi-Format Production. The table on screen covers Instagram feed, Stories or Reels or WhatsApp Status or TikTok, X and YouTube thumbnail. Be careful: AI images are often too low-resolution for large prints. Upscale and check at 100% zoom; confirm DPI and colour mode with your printer before paying for a print run.
+
+Next: Presentations and Documents. Key points to remember. One: Gamma, Canva and Copilot can generate slide decks from an outline. Two: Start with your own outline and key messages. Three: Replace generic stock-style AI images with brand-consistent visuals. Four: Check every chart and number against your data. Did you know: Pitch decks, church programmes, school brochures and event flyers are some of the most requested design gigs in Nigeria — all faster with AI-assisted templates.
+
+In class, you'll do a quick activity: One design, many formats. Then it's your turn with the practical: Brand kit and template system. You'll build a Canva Brand Kit for a real or imagined Nigerian business, design 6 reusable templates using AI images and Magic tools and use Generative Fill or Expand. What you'll submit: brand kit, 6 templates, 7 posts, print-ready flyer (PDF) and 6-slide deck.
+
+Let's recap. Today we covered canva Magic Studio, photoshop and Firefly generative tools, brand kits and templates, multi-format production and AI presentations. Remember: build templates once, reuse weekly, check print resolution and add real text and logos in design tools. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Commercial Mockups, Product Visuals and Licensing. See you there!

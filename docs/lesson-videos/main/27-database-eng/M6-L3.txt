@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M6-L3 — Query Optimisation & Eliminating N+1
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 6, Lesson 3: Query Optimisation and Eliminating N+1 — rewriting queries and fixing application access patterns. By the end of this lesson, you'll be able to identify and fix N+1 query patterns, write sargable conditions that use indexes, optimise pagination, aggregation and joins and find the slowest queries with pg_stat_statements. Let's get started.
+
+Let's look at The N+1 Problem. N+1 happens when an app runs one query to get a list, then one more query per item. Each is fast alone, but together they make pages crawl — especially over slower networks.
+
+Next: Detecting N+1. Key points to remember. One: ORM logging shows dozens of near-identical queries per request. Two: pg_stat_statements. Three: APM tools. Four: ORM fixes.
+
+Now let's talk about Sargable Queries. The table on screen covers WHERE date, WHERE lower, WHERE amount_kobo or 100 > 5000 and WHERE phone LIKE '%4567'. Did you know: 'Sargable' comes from 'Search ARGument ABLE' — a condition the database can satisfy with an index seek.
+
+Moving on to Common Optimisations. The table on screen covers Deep OFFSET pagination, SELECT * over wide rows, COUNT and OR across different columns. Be careful: Optimise based on evidence. Measure with EXPLAIN ANALYZE and real data volumes — guesses often target the wrong query.
+
+Let's look at Finding Slow Queries. Follow along with the example on screen. In the industry: Fixing the top 5 queries by total time usually delivers most of the gains.
+
+In class, you'll do a quick activity: Make it sargable. Then it's your turn with the practical: Optimisation sprint. You'll write a small script, enable pg_stat_statements and run a workload against your dataset and identify the top 5 queries by total time. What you'll submit: scripts, pg_stat_statements output and an optimisation report.
+
+Let's recap. Today we covered the N+1 problem, detecting N+1, sargable queries, common optimisations and finding slow queries. Remember: eager load related data, keep conditions sargable and work the top of pg_stat_statements. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Maintenance, VACUUM and Monitoring. See you there!

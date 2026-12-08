@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M6-L2 — Logs & Telemetry: What to Collect and How to Read It
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 6, Lesson 2: Logs and Telemetry: What to Collect and How to Read It — evidence lives in logs — learn to find it. By the end of this lesson, you'll be able to identify key log sources across endpoints, network, identity and cloud, read important Windows Event IDs and Linux authentication logs, analyse firewall, web server and DNS logs for suspicious activity and plan log collection, retention and time synchronisation. Let's get started.
+
+Now let's talk about Log Sources That Matter. You can't detect what you can't see. Choosing the right log sources — and collecting them reliably — is the foundation of detection. The table on screen covers Identity, Endpoints, Network and Applications and web servers. Pro tip: Start with high-value sources: identity, EDR or endpoint, firewall or VPN, email and cloud audit logs. They catch most real-world attacks.
+
+Moving on to Key Windows Event IDs. The table on screen covers 4624, 4625, 4648 and 4672. Pro tip: Install Sysmon with a well-known configuration (for example SwiftOnSecurity or Olaf Hartong's sysmon-modular) for much richer process, network and file telemetry on Windows.
+
+Let's look at Linux, Web and Firewall Logs. Firewall logs show allowed or denied connections: watch for denied bursts (scans), allowed connections to unusual ports or countries, and internal hosts connecting to known-bad IPs.
+
+Next: Log Management Essentials. Key points to remember. One: Centralise logs. Two: Synchronise time. Three: Enable the right audit settings. Four: Parse or normalise logs so fields are searchable. Be careful: Logs often contain personal data (usernames, IPs, sometimes more). Apply NDPA principles: access control, minimisation and defined retention.
+
+Now let's talk about Building a Timeline. The table on screen covers 02, 02, 02 and 02. Did you know: Correlating events from different sources into a single timeline is the core skill of incident investigation — and exactly what a SIEM is designed to make easier.
+
+In class, you'll do a quick activity: Event ID hunt. Then it's your turn with the practical: Log analysis lab. You'll enable advanced auditing and PowerShell logging on a Windows evaluation VM; install, generate events in your lab and analyse Windows events and Linux auth.log; extract attacker IPs and accounts. What you'll submit: log analysis report with queries or commands, findings, timeline and audit configuration evidence.
+
+Let's recap. Today we covered high-value log sources, windows Event IDs, linux, web and firewall logs, log management essentials and building timelines. Remember: centralise logs off the host, sync time everywhere and watch for Event ID 1102. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: SIEM and Detection Engineering. See you there!

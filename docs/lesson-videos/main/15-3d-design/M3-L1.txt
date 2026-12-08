@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M3-L1 — UV Unwrapping
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 3, Lesson 1: UV Unwrapping — flattening 3D surfaces so textures fit perfectly. By the end of this lesson, you'll be able to explain what UV maps are and why they matter, mark seams and unwrap meshes, fix stretching and organise UV islands and use quick projection methods for simple shapes. Let's get started.
+
+Next: What Are UVs. A 2D image can't wrap onto a 3D object without instructions. UV unwrapping flattens the 3D surface into 2D — like unfolding a cardboard box — so labels, logos and textures land exactly where you want. The table on screen covers U and V, UV map, Seam and UV island.
+
+Now let's talk about Seams and Unwrapping. Here are the key steps. One: Open the UV Editing workspace. Two: In Edit Mode, select edges where cuts should be. Three: Mark Seam. Four: Select all faces. Pro tip: Place seams where they're least visible — the back of a bottle, under a cap, along sharp edges. Seams on the front of a label are very noticeable.
+
+Moving on to Checking for Stretching. Key points to remember. One: Apply a checker texture. Two: Squares should look even and square on the model. Three: Enable Stretch overlay in the UV Editor to see distortion. Four: Fix by adding or moving seams or adjusting islands. Did you know: Unapplied object scale is one of the most common causes of stretched textures. Always Ctrl plus A to Scale before unwrapping.
+
+Let's look at Quick Projection Methods. The table on screen covers Smart UV Project, Cylinder Projection, Cube Projection and Sphere Projection. For example: Select the label faces of a can to front orthographic view to U to Cylinder Projection (Align to Object) to scale the island to fit the label image width in the UV Editor.
+
+Next: Organising UV Islands. Key points to remember. One: Keep islands within the 0 to 1 UV space. Two: Pack islands. Three: Give important visible areas more space. Four: Keep islands straight where text or labels appear. In the industry: Packaging visualisation depends on perfect UVs — a client's label artwork must appear without distortion. Studios check label alignment carefully before approving renders.
+
+In class, you'll do a quick activity: Checker test. Then it's your turn with the practical: Unwrap your product. You'll unwrap every part of your product from Module 2, use appropriate seams and projection methods and check for stretching with a UV grid. What you'll submit: unwrapped.blend file and UV or checker screenshots.
+
+Let's recap. Today we covered what UVs are, seams and unwrapping, checking stretching, projection methods and organising islands. Remember: hide seams, apply scale first and test with a checker. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Shader Nodes and PBR Fundamentals. See you there!

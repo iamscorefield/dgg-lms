@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M6-L4 — Integrations, Documentation & Automation Maintenance
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 6, Lesson 4: Integrations, Documentation and Automation Maintenance — keeping automated operations reliable and secure. By the end of this lesson, you'll be able to connect operations tools into an integrated stack, document automations for handover, monitor, maintain and troubleshoot workflows and manage access and security across tools. Let's get started.
+
+Moving on to The Integrated Operations Stack. Most businesses run on 8 to 15 tools. An EVA or operations specialist designs how they connect and share data so information flows automatically and nothing falls through the cracks.
+
+Let's look at Common Integration Points. The table on screen covers Forms, Calendar bookings, Payments and CRM deal won. Did you know: Nigerian payment gateways like Paystack and Flutterwave offer webhooks and Zapier or Make integrations, so local businesses can automate payment tracking too.
+
+Next: Documenting Automations. The table on screen covers Name, Purpose, Platform and account and Trigger and steps. Pro tip: Keep an 'Automation Register' (a Notion database or Sheet) listing every automation. When something breaks, it's the first place to look.
+
+Now let's talk about Maintenance and Troubleshooting. Key points to remember. One: Weekly. Two: Monthly. Three: Quarterly.
+
+Moving on to Access and Security. Key points to remember. One: Build automations in client-owned accounts, not your personal one. Two: Use shared service emails. Three: Store credentials in a password manager with shared vaults. Four: Grant least-privilege access. Be careful: If your automations run on your personal account and you leave, the client's operations break. Always plan for handover from day one.
+
+In class, you'll do a quick activity: Troubleshooting drill. Then it's your turn with the practical: Operations integration plan. You'll map a tool stack, design 5 integrations with triggers and benefits and build an Automation Register with your Zapier and Make automations. What you'll submit: stack map, integration designs, automation register, maintenance guide and handover policy.
+
+Let's recap. Today we covered integrated stacks, integration points, documentation, maintenance and troubleshooting and access and security. Remember: keep an Automation Register, use client-owned accounts and plan for handover. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Remote Client Acquisition, Retainer Pricing and VA Business Capstone. See you there!

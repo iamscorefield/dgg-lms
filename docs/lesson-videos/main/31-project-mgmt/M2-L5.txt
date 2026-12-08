@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M2-L5 — Mini-Project: Build a Complete Project Plan
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 2, Lesson 5: Mini-Project: Build a Complete Project Plan — from charter to baselined schedule for a real-world project. By the end of this lesson, you'll be able to combine charter, scope, WBS, estimates and schedule into one plan, present the plan to a sponsor, defend estimates and trade-offs and respond to sponsor feedback. Let's get started.
+
+Let's look at Project Brief. Build a complete, sponsor-ready project plan for one of these: (A) launch a school fee payment portal for a private secondary school, (B) install a 30kVA solar system for a clinic, or (C) organise a 1,000-attendee tech conference in Lagos. Or propose your own with tutor approval. The table on screen covers Business case summary, Project charter, Requirements and scope statement and WBS plus dictionary.
+
+Next: Planning Steps. Here are the key steps. One: Write a short business case and charter. Two: Gather requirements. Three: Write the scope statement with exclusions and acceptance criteria. Four: Build the WBS and dictionary. Pro tip: Keep everything consistent: the same scope in the charter, WBS and Gantt. Inconsistency is the most common mini-project mistake.
+
+Now let's talk about The Project Management Plan Document. Follow along with the example on screen. Did you know: Many real projects in Nigerian banks, NGOs and agencies require a plan like this before funds are released, so you're practising a real job task.
+
+Moving on to Sponsor Presentation. Key points to remember. One: 8 to 10 minute presentation, 8 to 10 slides. Two: Lead with objectives, timeline and budget. Three: Show the Gantt and critical path visually. Four: Explain key assumptions and risks. Be careful: Don't cut estimates on the spot just to please a sponsor. '
+
+Let's look at Assessment. The table on screen covers Charter and scope clarity, WBS completeness, Estimate quality and assumptions and Schedule logic and critical path. In the industry: A polished project plan is a strong portfolio piece for entry-level PM and project coordinator roles. Remove any confidential details and share it with interviewers.
+
+In class, you'll do a quick activity: Peer plan review. Then it's your turn with the practical: Mini-project submission. You'll complete all plan components, compile into one project plan document and build the Gantt chart file. What you'll submit: project plan document, Gantt file, presentation deck and reflection.
+
+Let's recap. Today we covered project brief, planning steps, plan document, sponsor presentation and assessment. Remember: keep documents consistent, offer options, not on-the-spot cuts and use it as a portfolio piece. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, Agile, Scrum and Kanban Frameworks for Modern Teams. See you there!

@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M2-L3 — Probability, Sampling & the Central Limit Theorem
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 2, Lesson 3: Probability, Sampling and the Central Limit Theorem — reasoning from samples to populations. By the end of this lesson, you'll be able to apply core probability rules including conditional probability, use Bayes' theorem in practical problems, distinguish sampling methods and sampling bias and explain the Central Limit Theorem and standard error. Let's get started.
+
+Let's look at Probability Basics. Probability is the language of uncertainty — and data science is decision-making under uncertainty. Every prediction a model makes is really a probability. The table on screen covers Complement, Addition, Multiplication and Conditional.
+
+Next: Bayes' Theorem. For example: 5% of transactions are fraud. A fraud model flags 90% of real fraud, but also flags 5% of legitimate ones. 3%. Most alerts are false alarms — because fraud is rare. Pro tip: This 'base rate' effect explains why rare-event models (fraud, disease screening) need careful thresholds and follow-up checks.
+
+Now let's talk about Populations and Samples. The table on screen covers Simple random, Stratified, Cluster and Convenience. Be careful: An online survey on Twitter or X about Nigerian spending habits over-represents young, urban, connected people. Sampling bias can't be fixed by a bigger sample.
+
+Moving on to The Central Limit Theorem. The Central Limit Theorem (CLT) says: if you take many random samples of a reasonable size (often n ≥ 30) and calculate each sample's mean, those means form an approximately normal distribution — even if the original data is skewed. Did you know: The CLT is why confidence intervals and many hypothesis tests work on real-world, non-normal business data.
+
+Let's look at Standard Error and Confidence Intervals. Follow along with the example on screen. In the industry: Reporting 'average basket 8,450 naira (95% CI 8,100 to 8,800 naira)' is far more honest than a single number. Decision-makers can see how precise the estimate really is.
+
+In class, you'll do a quick activity: Bayes by hand. Then it's your turn with the practical: Simulate the CLT. You'll create a skewed 'population' of transaction values, draw sample means for n equals 5, 30 and 200; plot each and compute the standard error for each n and compare with theory. What you'll submit: notebook with simulations, plots and interpretation.
+
+Let's recap. Today we covered probability basics, bayes' theorem, populations and samples, central Limit Theorem and standard error and confidence intervals. Remember: mind the base rate, bigger samples don't fix bias and report intervals, not just averages. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Hypothesis Testing and A or B Experiments. See you there!

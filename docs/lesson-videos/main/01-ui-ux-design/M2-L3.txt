@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M2-L3 — Working Faster in Figma: Plugins, AI Features, Assets & Export
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 2, Lesson 3: Working Faster in Figma: Plugins, AI Features, Assets and Export — professional workflows that save hours every week. By the end of this lesson, you'll be able to use essential Figma plugins safely, use Figma's built-in AI features for speed, manage images, icons and assets properly and export assets in the right formats and sizes. Let's get started.
+
+Moving on to Speed Is a Professional Skill. Two designers with the same talent: one finishes in 3 hours, the other in 8. The difference is usually workflow — shortcuts, plugins, reusable assets and smart tools. The table on screen covers Keyboard shortcuts, Components and styles, Plugins for repetitive tasks and AI features for drafts and content. Pro tip: Press Ctrl or Cmd plus or for Quick Actions — search any command, plugin or setting without leaving the keyboard.
+
+Let's look at Essential Plugins. The table on screen covers Unsplash or Pexels, Iconify, Content Reel and Stark or Contrast. Did you know: The Figma Community hosts thousands of free plugins and widgets. Many popular ones were built by individual designers who needed to solve their own problem.
+
+Next: Figma's Built-in AI Features. Figma now includes AI features (availability depends on your plan). Used well, they remove repetitive work so you can focus on decisions. Key points to remember. One: Rename layers automatically based on content. Two: Generate or rewrite text. Three: Visual search. Four: Remove background or boost resolution for images. Be careful: Always review AI output. AI-generated text can sound generic or wrong for Nigerian users (for example US-style addresses, dollar prices). Edit it to match your audience.
+
+Now let's talk about Managing Images and Icons. Key points to remember. One: Use one icon library and make icons components. Two: Use image fills inside frames so you can swap images easily. Three: Crop images to set ratios. Four: Compress large images before placing them. Pro tip: Convert SVG icons to components with a fixed frame size. That way swapping 'send' for 'receive' keeps the same alignment everywhere.
+
+Moving on to Exporting Correctly. For mobile apps, export raster images at 1x, 2x and 3x so they look sharp on all screen densities. png. The table on screen covers SVG, PNG, JPG and WebP. Pro tip: Mark layers as exportable (bottom of the right panel) so developers can download them themselves in Dev Mode.
+
+In class, you'll do a quick activity: Plugin speed run. Then it's your turn with the practical: Workflow upgrade. You'll add an Assets page to your Foundations file with icon components, use plugins to add realistic content to two screens and use an AI feature to rename layers, then check and correct. What you'll submit: updated Figma file with an Assets page and exportable layers, plus a zipped asset pack.
+
+Let's recap. Today we covered why speed matters, essential plugins, figma AI features, managing images and icons and export formats and sizes. Remember: ctrl or Cmd plus or for Quick Actions, review all AI output and SVG for icons, WebP for web photos. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Responsive Grids, Constraints and Basic Tier Mini-Project. See you there!

@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M1-L4 — Scope Definition & Requirements Gathering
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 1, Lesson 4: Scope Definition and Requirements Gathering — defining exactly what will — and won't — be delivered. By the end of this lesson, you'll be able to gather requirements using interviews, workshops and observation, prioritise requirements with MoSCoW, write a detailed project scope statement and recognise and prevent scope creep. Let's get started.
+
+Moving on to Requirements Gathering. Projects often fail because people built the wrong thing. Requirements describe what stakeholders need. Gathering them well means talking to the right people, asking good questions and writing things down clearly. The table on screen covers Interviews, Workshops, Surveys and Observation or job shadowing. Pro tip: ' to uncover the real need behind a request. 'We need a report' might really mean 'We need to know daily sales by branch by 9am'.
+
+Let's look at Types of Requirements. The table on screen covers Business, Functional, Non-functional and Regulatory or compliance. Did you know: Non-functional requirements like speed on poor networks, offline mode and low-data usage are especially important for Nigerian users. They're often forgotten until users complain.
+
+Next: Prioritising With MoSCoW. The table on screen covers Must have, Should have, Could have and Won't have. Be careful: If everything is a 'Must', nothing is. A useful guide is keeping Musts to roughly 60% of effort so there's room to absorb surprises.
+
+Now let's talk about The Scope Statement. Follow along with the example on screen. Pro tip: Acceptance criteria are your best defence against endless 'one more change' at the end. Agree how each deliverable will be judged as complete.
+
+Moving on to Scope Creep. The table on screen covers Vague scope, Informal requests, New stakeholders join late and Gold-plating by team. In the industry: Saying 'yes, and here's the impact on time and cost' is a key PM skill.
+
+In class, you'll do a quick activity: Requirements interview. Then it's your turn with the practical: Requirements and scope pack. You'll interview at least 2 real or role-play stakeholders for your project, build a requirements list and prioritise with MoSCoW. What you'll submit: requirements register, MoSCoW list, scope statement and scope creep plan.
+
+Let's recap. Today we covered requirements gathering, requirement types, moSCoW, scope statement and scope creep. Remember: ask why behind every request, not everything is a Must and agree acceptance criteria early. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Work Breakdown Structures (WBS), Scheduling and Milestone Planning. See you there!

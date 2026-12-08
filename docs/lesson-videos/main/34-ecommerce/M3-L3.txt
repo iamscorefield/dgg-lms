@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M3-L3 — Checkout Security, Fraud & Compliance
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 3, Lesson 3: Checkout Security, Fraud and Compliance — protecting customers, revenue and data. By the end of this lesson, you'll be able to explain PCI DSS and how hosted checkouts reduce scope, recognise common e-commerce fraud patterns, handle disputes and chargebacks and comply with NDPA data protection basics. Let's get started.
+
+Moving on to Securing the Store. Checkout security protects your customers' money and data and your business's reputation. Most risk is avoided by using reputable gateways, keeping software updated and following simple rules. Key points to remember. One: HTTPS on every page. Two: Strong, unique passwords and two-factor authentication. Three: Staff accounts with least-privilege permissions. Four: Platform, themes and plugins kept updated.
+
+Let's look at PCI DSS Basics. PCI DSS (Payment Card Industry Data Security Standard) is the security standard for handling card data. The easiest way to reduce your burden is to never touch card data: let the gateway's hosted checkout, popup or redirect collect it. The table on screen covers Hosted payment page or popup, Embedded fields from gateway and Collecting card numbers in your own form. Be careful: Never store card numbers, CVVs or PINs in your database, spreadsheets or WhatsApp. If you need repeat billing, use the gateway's tokenised authorisations or subscriptions.
+
+Next: Common Fraud Patterns. The table on screen covers Stolen card use, Fake transfer proof, Pay-on-delivery abuse and Friendly fraud. Pro tip: Never ship based on a screenshot of a transfer. Always confirm the money has landed in your account or gateway dashboard first.
+
+Now let's talk about Disputes and Chargebacks. A chargeback or dispute happens when a customer asks their bank to reverse a payment. You'll usually be asked to provide evidence within a deadline. Here are the key steps. One: Respond quickly. Two: Gather evidence. Three: Upload a clear, organised response before the deadline. Four: Learn from it. Did you know: Clear product descriptions, accurate photos, honest delivery timelines and responsive customer service prevent many disputes before they happen.
+
+Moving on to Data Protection (NDPA). The table on screen covers Lawful basis and consent, Transparency, Data minimisation and Security. In the industry: The Nigeria Data Protection Act (2023) and the NDPC's guidance apply to businesses processing personal data. Businesses that handle customer data carefully avoid penalties and earn long-term trust.
+
+In class, you'll do a quick activity: Fraud scenarios. Then it's your turn with the practical: Security and fraud playbook. You'll run a security checklist on your store, write fraud rules for your store and create a dispute response template and evidence checklist. What you'll submit: security checklist results, fraud rules, dispute template and privacy review.
+
+Let's recap. Today we covered store security, PCI DSS, fraud patterns, disputes and chargebacks and NDPA data protection. Remember: never touch card data, never ship on a screenshot and enable 2FA everywhere. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Multi-Currency and Cross-Border Selling. See you there!

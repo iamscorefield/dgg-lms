@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M3-L3 — JOINs: Combining Tables to Answer Real Questions
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 3, Lesson 3: JOINs: Combining Tables to Answer Real Questions — connect customers, orders and products correctly — without double counting. By the end of this lesson, you'll be able to use INNER, LEFT, RIGHT and FULL joins correctly, join three or more tables, find missing or unmatched records with anti-joins and avoid join fan-out and combine results with UNION. Let's get started.
+
+Now let's talk about How Joins Work. Data is split into tables to avoid repetition. Joins put it back together — and most real business questions need them. The table on screen covers INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN.
+
+Moving on to INNER and LEFT JOIN in Practice. Follow along with the example on screen. Pro tip: With LEFT JOIN, put conditions on the right table in the ON clause, not WHERE.
+
+Let's look at Joining Many Tables. Draw the relationships before writing: customers 1—many orders 1—many order_items many—1 products. Follow the keys from table to table.
+
+Next: Finding What's Missing. Follow along with the example on screen. For example: Finding 4,200 customers who signed up but never ordered gives marketing a ready list for a 'first order' discount campaign — a direct revenue opportunity.
+
+Now let's talk about Join Pitfalls and UNION. Follow along with the example on screen. Key points to remember. One: Check row counts before and after each join. Two: Join on keys with matching types and clean values. Three: Watch for duplicate keys in lookup tables. Four: Know whether you need INNER or LEFT. Be careful: Fan-out: joining orders to order_items repeats each order once per item. delivery_fee_ngn), you'll double- or triple-count delivery fees.
+
+In class, you'll do a quick activity: Join detective. Then it's your turn with the practical: Multi-table business questions. You'll answer 10 questions requiring joins across 2 to 4 tables, include 2 anti-joins and include 1 query where LEFT JOIN is required and explain why. What you'll submit: commented.sql file with 10+ join queries, a fan-out before or after example and written insights.
+
+Let's recap. Today we covered join types, INNER and LEFT joins, multi-table joins, anti-joins for missing data and fan-out and UNION. Remember: right-table filters go in ON for LEFT JOIN, check row counts after joins and aggregate at the right level. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Subqueries, CTEs and Window Functions. See you there!

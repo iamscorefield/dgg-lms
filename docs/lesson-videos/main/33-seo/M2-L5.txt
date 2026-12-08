@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M2-L5 — Mini-Project: Optimise Three Real Pages
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 2, Lesson 5: Mini-Project: Optimise Three Real Pages — applying on-page SEO from research to results. By the end of this lesson, you'll be able to audit real pages for on-page issues, implement keyword-driven optimisations, document before or after changes and set up tracking to measure impact. Let's get started.
+
+Now let's talk about Project Brief. Choose a real website: a local business, church, NGO, friend's shop, or your own blog. Optimise three pages: one money page (service or product), one informational page (blog or guide) and the homepage or a key category page. The table on screen covers Keyword research and mapping, On-page audit, Optimisations and Implementation.
+
+Moving on to On-Page Audit Checklist. Key points to remember. One: Is the page indexed?. Two: Does it target a clear keyword and intent?. Three: Title. Four: Meta description. Pro tip: Take full-page screenshots before making changes. Clients love seeing the difference.
+
+Let's look at Implementation Tips. Key points to remember. One: Get the owner's permission before editing a live site. Two: Back up the site. Three: Make changes one page at a time and record dates. Four: If you can't edit, deliver a 'ready-to-paste' optimisation doc. Be careful: Never ask for or store a client's passwords insecurely. Ask them to create a separate user account with limited permissions for you.
+
+Next: Measuring Impact. The table on screen covers Impressions, Average position, CTR and Clicks or traffic. Did you know: SEO changes can take weeks to months to show results. Set expectations early and track leading indicators like impressions and positions. In the industry: A documented before or after case study, even for a small local business, is one of the strongest tools for landing your first paid SEO clients.
+
+Now let's talk about Assessment. The table on screen covers Keyword research and intent match, Audit thoroughness, Quality of optimisations and Implementation and documentation.
+
+In class, you'll do a quick activity: Peer audit. Then it's your turn with the practical: Mini-project submission. You'll complete keyword mapping for 3 pages, audit each page and screenshot the before-state and implement or document optimisations. What you'll submit: keyword map, audits, optimisation docs or screenshots, baseline data and client report.
+
+Let's recap. Today we covered project brief, audit checklist, implementation, measuring impact and assessment. Remember: screenshot before changes, get permission and backups and set realistic timelines. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, Site Architecture, Topical Authority and Content Clustering. See you there!

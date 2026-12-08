@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M7-L3 — Risk Management, Governance & Compliance (GRC)
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 7, Lesson 3: Risk Management, Governance and Compliance (GRC) — speak the language of the board: risk, controls and frameworks. By the end of this lesson, you'll be able to conduct a qualitative and quantitative risk assessment, apply NIST CSF 2.0 and ISO or IEC 27001:2022, map Nigerian regulatory requirements (NDPA, CBN, NCC, SEC) and write security policies and manage third-party risk. Let's get started.
+
+Moving on to Risk Fundamentals. Security exists to reduce business risk to an acceptable level. GRC professionals translate technical issues into risk decisions leaders can make. The table on screen covers Mitigate, Transfer, Avoid and Accept.
+
+Let's look at Risk Register. The table on screen covers R1, R2, R3 and R4. Pro tip: Every risk needs an owner who is accountable — usually a business leader, not the security team.
+
+Next: Frameworks: NIST CSF 2.0 and ISO 27001. ISO or IEC 27001:2022 is the certifiable international standard for an Information Security Management System (ISMS). Its Annex A has 93 controls in 4 themes (Organisational, People, Physical, Technological). Certification requires scope, risk assessment, Statement of Applicability, internal audit, management review and continual improvement. The table on screen covers Govern, Identify, Protect and Detect.
+
+Now let's talk about Nigerian Regulatory Landscape. The table on screen covers NDPA 2023 plus GAID 2025, CBN Risk-Based Cybersecurity Framework, NCC regulations and SEC Nigeria rules. Be careful: Regulations and guidance change — always check the latest from NDPC, CBN, NCC and SEC before advising a client. In your career, citing the current version matters.
+
+Moving on to Policies and Third-Party Risk. Key points to remember. One: Policy. Two: Core policies. Three: Third-party risk. Did you know: Many major breaches start at a supplier. 0 made supply chain risk management a core part of the new Govern function.
+
+In class, you'll do a quick activity: Risk workshop. Then it's your turn with the practical: GRC pack for a Nigerian fintech. You'll create a risk register with at least 10 risks, scores, owners, map current controls to NIST CSF 2.0 functions and identify gaps and write an information security policy and an acceptable use policy. What you'll submit: risk register, CSF gap analysis, two policies, regulatory matrix and vendor questionnaire.
+
+Let's recap. Today we covered risk fundamentals and treatments, risk registers and ALE, NIST CSF 2.0 and ISO 27001:2022, nigerian regulations and policies and third-party risk. Remember: every risk needs a business owner, speak in business impact and check for the latest regulations. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Security Audits and Posture Assessment. See you there!

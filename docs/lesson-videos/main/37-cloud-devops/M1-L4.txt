@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M1-L4 — Cloud Costs, Billing Safety & the AWS CLI
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 1, Lesson 4: Cloud Costs, Billing Safety and the AWS CLI — avoiding surprise bills and managing the cloud from the command line. By the end of this lesson, you'll be able to explain cloud pricing models and main cost drivers, set up budgets, alerts and cost safeguards, install and configure the AWS CLI securely and tag resources and clean up after labs. Let's get started.
+
+Moving on to How Cloud Pricing Works. The cloud is pay-as-you-go — powerful, but dangerous if you forget a running resource. Every cloud engineer must understand cost, especially when paying in dollars with a naira card. The table on screen covers On-demand, Savings Plans or Reserved, Spot instances and Free tier or credits.
+
+Let's look at Common Cost Drivers. The table on screen covers Running instances, NAT gateways, Load balancers and Data transfer out. Be careful: Students have woken up to bills of hundreds of dollars from a forgotten NAT gateway, Kubernetes cluster or GPU instance. Always tear down labs the same day.
+
+Next: Billing Safety Setup. Here are the key steps. One: Use a virtual dollar card with a limited balance where possible, rather. Two: Create AWS Budgets alerts. Three: Turn on Cost Anomaly Detection. Four: Check Cost Explorer weekly. Did you know: Nigerian bank cards sometimes have international spend limits or FX restrictions. Virtual dollar cards from fintechs are popular for paying cloud bills — but keep receipts and track spend carefully.
+
+Now let's talk about The AWS CLI. The AWS CLI lets you manage AWS from your terminal — essential for automation and DevOps work. Pro tip: Use named profiles (--profile lab) to separate accounts. Never paste access keys into chat, code or screenshots.
+
+Moving on to Tagging and Clean-Up. Key points to remember. One: Terminate instances. Two: Delete load balancers and NAT gateways. Three: Delete unattached EBS volumes and old snapshots. Four: Release unused Elastic IPs. In the industry: FinOps (cloud financial operations) is a growing specialty. Engineers who design cost-aware systems — and can explain the bill — are highly valued.
+
+In class, you'll do a quick activity: Estimate a bill. Then it's your turn with the practical: Billing safety and CLI. You'll create budgets with alerts at $1, $5 and $10, enable Cost Anomaly Detection and install the AWS CLI and configure a named profile. What you'll submit: budget screenshots, CLI command history (no secrets) and clean-up checklist.
+
+Let's recap. Today we covered cloud pricing models, common cost drivers, billing safety setup, the AWS CLI and tagging and clean-up. Remember: set budget alerts first, tear down labs the same day and use a limited virtual card. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Linux Server Administration, Networking, DNS and Reverse Proxies. See you there!

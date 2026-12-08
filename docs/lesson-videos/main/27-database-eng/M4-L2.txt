@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M4-L2 — Functions & Stored Procedures (PL/pgSQL)
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 4, Lesson 2: Functions and Stored Procedures (PL or pgSQL) — putting reusable logic inside the database. By the end of this lesson, you'll be able to write SQL and PL or pgSQL functions, create stored procedures with transaction control, use parameters, variables, conditions and exceptions and decide what logic belongs in the database. Let's get started.
+
+Moving on to Functions versus Procedures. PostgreSQL lets you store logic in the database as functions (return values, usable in queries) and procedures (called with CALL, can COMMIT inside). Used well, they enforce rules consistently for every app. The table on screen covers Called, Returns, Use inside queries and COMMIT or ROLLBACK inside.
+
+Let's look at SQL Functions. Follow along with the example on screen. Pro tip: Mark functions IMMUTABLE, STABLE or VOLATILE correctly — it tells the planner whether results can be cached or used in indexes.
+
+Next: PL or pgSQL Logic. Follow along with the example on screen.
+
+Now let's talk about Stored Procedures. Follow along with the example on screen. Did you know: Supabase and PostgREST expose PostgreSQL functions as API endpoints (RPC). Many modern apps call database functions directly from the frontend, protected by RLS.
+
+Moving on to What Belongs in the Database. The table on screen covers Data integrity rules, Atomic multi-table operations, Audit logging and Reusable calculations. Be careful: SECURITY DEFINER functions run with the owner's privileges. Always SET search_path in them and validate inputs — otherwise they can become privilege-escalation holes. In the industry: Banks and legacy enterprise systems (Oracle PL or SQL, SQL Server T-SQL) rely heavily on stored procedures. PL or pgSQL skills transfer directly to those roles.
+
+In class, you'll do a quick activity: Function warm-up. Then it's your turn with the practical: Database logic layer. You'll write 2 SQL functions, write place_order in PL or pgSQL with stock checks and exceptions and write an archive procedure using CALL. What you'll submit: functions.sql, test script and documentation.
+
+Let's recap. Today we covered functions versus procedures, SQL functions, PL or pgSQL, stored procedures and where logic belongs. Remember: set volatility correctly, lock rows with FOR UPDATE and secure SECURITY DEFINER functions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Triggers and Audit Logging. See you there!

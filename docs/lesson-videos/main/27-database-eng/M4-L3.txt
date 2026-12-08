@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M4-L3 — Triggers & Audit Logging
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 4, Lesson 3: Triggers and Audit Logging — automatic actions when data changes. By the end of this lesson, you'll be able to create BEFORE and AFTER triggers, use NEW and OLD records, build an audit log with triggers and avoid trigger pitfalls. Let's get started.
+
+Let's look at What Are Triggers. A trigger runs a function automatically when rows are inserted, updated or deleted. Triggers enforce rules and record history no matter which app, script or admin makes the change. The table on screen covers BEFORE INSERT or UPDATE, AFTER INSERT or UPDATE or DELETE, INSTEAD and FOR EACH ROW versus STATEMENT.
+
+Next: updated_at Trigger. Follow along with the example on screen. Pro tip: In BEFORE triggers you can change NEW before it's saved. Returning NULL from a BEFORE row trigger skips the operation for that row.
+
+Now let's talk about Building an Audit Log. Follow along with the example on screen. Did you know: Regulators expect financial institutions to keep records of who changed what and when. Audit triggers are one common way Nigerian fintechs meet these expectations.
+
+Moving on to Validation and Derived Data. Follow along with the example on screen. Key points to remember. One: Use CHECK constraints for simple single-row rules. Two: UPDATE OF column fires only when those columns are updated. Three: WHEN.
+
+Let's look at Trigger Pitfalls. The table on screen covers Hidden logic surprises developers, Slow bulk operations, Cascading or recursive triggers and Calling external services. In the industry: Audit triggers are standard in finance, health and government systems. Being able to build and explain one is a strong signal in DBA interviews.
+
+In class, you'll do a quick activity: NEW versus OLD. Then it's your turn with the practical: Triggers for your project. You'll add an updated_at trigger to 3 tables, build the generic audit log and attach it to orders and payments and add a status-guard trigger on orders. What you'll submit: triggers.sql, audit log screenshots and documentation.
+
+Let's recap. Today we covered trigger basics, updated_at trigger, audit logging, validation triggers and pitfalls. Remember: document every trigger, keep triggers light and no external calls in triggers. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: ACID Transactions, Isolation and Locking. See you there!

@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M3-L1 — Data Mining, CRISP-DM & Similarity
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 3, Lesson 1: Data Mining, CRISP-DM and Similarity — the knowledge discovery process and how machines measure 'alike'. By the end of this lesson, you'll be able to explain knowledge discovery and the main data mining tasks, apply the CRISP-DM process to a project, distinguish supervised and unsupervised learning and compute distance and similarity measures, and scale features correctly. Let's get started.
+
+Moving on to Knowledge Discovery in Data. Data mining is the discovery of useful, non-obvious patterns in large datasets — customer segments nobody defined, products bought together, transactions that don't fit. It's the 'knowledge discovery' heart of data science. The table on screen covers Clustering, Association rules, Anomaly detection and Classification.
+
+Let's look at CRISP-DM in Practice. The table on screen covers Business understanding, Data understanding, Data preparation and Modelling. Pro tip: CRISP-DM is a cycle, not a straight line. Evaluation often sends you back to business understanding or data preparation — that's normal.
+
+Next: Supervised versus Unsupervised Learning. The table on screen covers Has a target label?, Goal, Examples and Evaluation. Did you know: Unsupervised results often feed supervised models — for example, a customer's segment becomes a feature in a churn model.
+
+Now let's talk about Distance and Similarity. Follow along with the example on screen. The table on screen covers Euclidean, Manhattan, Cosine similarity and Jaccard.
+
+Moving on to Why Scaling Matters. In the example above, a 2,000 nairaspend difference outweighs a 20-year age gap because of units. Distance-based methods need features on comparable scales. In the industry: Forgetting to scale is one of the most common reasons clustering results look meaningless. '
+
+In class, you'll do a quick activity: Task matching. Then it's your turn with the practical: CRISP-DM plan and distances. You'll write a one-page CRISP-DM plan for segmenting customers of a Nigerian retailer, load a customer dataset and compute distances between 5 customers before and explain how scaling changed which customers look 'similar'. What you'll submit: CRISP-DM plan and notebook with distance comparisons.
+
+Let's recap. Today we covered knowledge discovery and mining tasks, CRISP-DM in practice, supervised versus unsupervised, distance and similarity and why scaling matters. Remember: start with the business question, scale before distance methods and match the distance to the data type. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: K-Means Clustering and Customer Segmentation. See you there!

@@ -1,0 +1,18 @@
+B2B/B2C Lead Generation & Consultative Sales Pitch: Prospecting, Outreach & Closing
+M2-L4 — Lead Scoring, Prospect Databases & Data Compliance
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for B2B or B2C Lead Generation and Consultative Sales Pitch. Welcome to Module 2, Lesson 4: Lead Scoring, Prospect Databases and Data Compliance — prioritising leads and handling data responsibly. By the end of this lesson, you'll be able to build a lead scoring model, organise a prospect database with tiers, comply with Nigeria's data protection rules in outreach and maintain data over time. Let's get started.
+
+Let's look at Why Score Leads. Not all leads are equal. Lead scoring assigns points based on fit and intent so you spend your time on the prospects most likely to buy. The table on screen covers Fit score and Intent or engagement score.
+
+Next: Building a Scoring Model. Follow along with the example on screen. The table on screen covers Industry in top segment, Company size in ICP range, Decision-maker title and Located in target city.
+
+Now let's talk about Organising Your Prospect Database. Key points to remember. One: One master sheet or CRM. Two: Unique ID per lead and per company. Three: Status column. Four: Owner column if working in a team. Did you know: B2B contact data decays quickly — people change jobs, companies close or rebrand. Plan to refresh important records every few months.
+
+Moving on to Data Protection and Compliance. The table on screen covers Nigeria Data Protection Act, Right to object or opt out, GDPR and CAN-SPAM. Be careful: Never buy random 'Nigerian email lists' or scrape personal data you have no legitimate reason to use. It's legally risky, damages deliverability and rarely converts.
+
+Let's look at Responsible Outreach Practices. Key points to remember. One: Contact people in their professional capacity about relevant business offers. Two: Include who you are and how you got their details if asked. Three: Make opting out easy in every message. Four: Keep a suppression. In the industry: International clients increasingly ask remote SDRs about GDPR and data handling. Knowing the basics makes you a safer, more hireable contractor.
+
+In class, you'll do a quick activity: Score these leads. Then it's your turn with the practical: Scored, compliant prospect database. You'll design a scoring model for your ICP with at least 6 criteria, add a score formula and tier column to your lead sheet and add status, owner, last contacted and next step columns. What you'll submit: scored prospect database and one-page data handling policy.
+
+Let's recap. Today we covered why score leads, building a scoring model, organising your database, data protection and compliance and responsible outreach. Remember: score fit and intent, keep one master database and honour opt-outs immediately. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Verified, Scored Lead Database. See you there!

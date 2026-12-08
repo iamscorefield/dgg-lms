@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M3-L2 — K-Means Clustering & Customer Segmentation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 3, Lesson 2: K-Means Clustering and Customer Segmentation — discovering natural groups and turning them into business personas. By the end of this lesson, you'll be able to explain how the k-means algorithm works, choose k with the elbow method and silhouette score, build an RFM customer segmentation and profile and name clusters for business use. Let's get started.
+
+Let's look at How K-Means Works. K-means groups data into k clusters so that points in a cluster are close to its centre. It's simple, fast and the most widely used clustering method in business. Here are the key steps. One: Choose k. Two: Place k centroids. Three: Assign each point to the nearest centroid. Four: Move each centroid to the mean of its points. Be careful: K-means assumes roughly round, similarly sized clusters and is sensitive to outliers and scale. Always scale features and check for extreme values first.
+
+Next: Choosing k. Follow along with the example on screen. The table on screen covers Elbow, Silhouette score and Business sense. Pro tip: Statistics suggest k; the business decides. Four actionable segments beat nine confusing ones.
+
+Now let's talk about RFM Segmentation. RFM describes customers by Recency (days since last purchase), Frequency (number of purchases) and Monetary value (total spend). It's a classic, powerful basis for segmentation.
+
+Moving on to Profiling and Naming Clusters. Follow along with the example on screen. The table on screen covers Champions, Loyal regulars, At risk and New or low value.
+
+Let's look at Visualising Clusters. Follow along with the example on screen. In the industry: Nigerian retailers, banks and fintechs use RFM-style segments to target SMS, email and app campaigns.
+
+In class, you'll do a quick activity: Name the segments. Then it's your turn with the practical: RFM segmentation project. You'll use an online retail transactions dataset, clean the data and build RFM features, log-transform and scale them. What you'll submit: notebook, segment profile table and a one-page segment playbook.
+
+Let's recap. Today we covered how k-means works, choosing k, RFM segmentation, profiling and naming clusters and visualising clusters. Remember: scale and log-transform first, let the business choose k and pair segments with actions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Hierarchical Clustering, DBSCAN and Dimensionality Reduction. See you there!

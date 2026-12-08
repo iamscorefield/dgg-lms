@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M1-L1 — Relational Databases & Setting Up PostgreSQL
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 1, Lesson 1: Relational Databases and Setting Up PostgreSQL — how RDBMSs work and getting your environment ready. By the end of this lesson, you'll be able to explain what a relational database and an RDBMS are, compare popular database systems in 2026, install PostgreSQL and a client tool and create your first database and run a query. Let's get started.
+
+Next: Why Databases Matter. Every bank transfer, Jumia order, JAMB registration and ride you book is stored in a database. Database engineers and administrators design, secure and tune these systems so data stays correct, fast and safe — one of the most dependable careers in tech. The table on screen covers Database, Relational database, RDBMS and SQL.
+
+Now let's talk about Popular Database Systems. The table on screen covers PostgreSQL, MySQL or MariaDB, Microsoft SQL Server and Oracle Database. Did you know: PostgreSQL has topped developer surveys as the most used and most admired database in recent years. This course uses PostgreSQL throughout, but the SQL skills transfer to MySQL, SQL Server and Oracle.
+
+Moving on to How an RDBMS Works. Key points to remember. One: Client. Two: Query parser and planner decide the best way to run it. Three: Executor reads or writes data pages on disk and in memory. Four: Transaction manager keeps data consistent when many users write at once. Pro tip: You don't need to know every internal detail yet — but knowing the planner and WAL exist will make performance (Module 6) and backups (Module 7) much easier to understand.
+
+Let's look at Installing PostgreSQL. Follow along with the example on screen. The table on screen covers PostgreSQL installer plus pgAdmin, Docker, Supabase or Neon free tier and DBeaver or pgAdmin or TablePlus.
+
+Next: Database Careers. The table on screen covers Database Developer or SQL Developer, Database Administrator, Data Engineer and Backend Engineer. In the industry: Nigerian banks, fintechs (payments, lending, wallets) and telcos all run large databases and hire DBAs and SQL developers — and these skills are in demand for remote international roles too.
+
+In class, you'll do a quick activity: Spot the database. Then it's your turn with the practical: Environment setup. You'll install PostgreSQL and pgAdmin or DBeaver, create a database called school_db and run SELECT version. What you'll submit: screenshots of your running database and query results, plus the repo link.
+
+Let's recap. Today we covered why databases matter, popular systems, how an RDBMS works, installing PostgreSQL and database careers. Remember: use cloud Postgres if your laptop is slow, keep your work in GitHub and SQL skills transfer across systems. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Tables, Data Types and Keys. See you there!

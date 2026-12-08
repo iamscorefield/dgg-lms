@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M6-L2 — Customer Feedback Systems & NPS
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 6, Lesson 2: Customer Feedback Systems and NPS — listening to users continuously and at scale. By the end of this lesson, you'll be able to set up feedback channels across the product, measure NPS, CSAT and CES correctly, organise and analyse feedback to find themes and close the loop with customers. Let's get started.
+
+Next: Feedback Channels. Users tell you what's wrong every day — in support chats, app reviews, tweets and WhatsApp messages. A feedback system captures this, organises it and turns it into product decisions. The table on screen covers In-app surveys, Support tickets and chat, App store or Play Store reviews and Social media.
+
+Now let's talk about Satisfaction Metrics. The table on screen covers NPS, CSAT and CES. For example: 200 responses: 90 promoters (45%), 60 passives, 50 detractors (25%). NPS ranges from −100 to +100. Pro tip: ' The reason is more valuable than the number.
+
+Moving on to Organising Feedback. Here are the key steps. One: Collect feedback in one place. Two: Tag each item. Three: Link duplicates and count frequency. Four: Weigh by impact. Did you know: AI tools can now cluster thousands of reviews and tickets into themes in minutes — but always read real examples to check the AI's grouping makes sense.
+
+Let's look at Avoiding Feedback Traps. The table on screen covers Building whatever the loudest user asks, Taking feature requests literally, Only hearing from angry users and Survey fatigue.
+
+Next: Closing the Loop. Key points to remember. One: Thank users for feedback and tell them what happens next. Two: Notify users when their requested fix ships. Three: Reach out personally to detractors to understand and recover. Four: Share 'You asked, we built' updates in release notes and communities. In the industry: Many Nigerian consumers complain publicly on X (Twitter). Product and support teams that respond fast and fix root causes visibly protect their brand and turn critics into advocates.
+
+In class, you'll do a quick activity: Review mining. Then it's your turn with the practical: Feedback system design. You'll design feedback channels for your product, with triggers and questions, write an NPS survey and a CSAT survey for a key action and create a feedback repository with tags. What you'll submit: feedback system design, surveys, tagged repository and insights summary.
+
+Let's recap. Today we covered feedback channels, NPS, CSAT and CES, organising feedback, avoiding feedback traps and closing the loop. Remember: always ask why, look for patterns, not loud voices and tell users what changed. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Iteration Cycles and Continuous Discovery. See you there!

@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M2-L4 — Reusable AI Workflows: Projects, Custom Instructions & Prompt Libraries
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 2, Lesson 4: Reusable AI Workflows: Projects, Custom Instructions and Prompt Libraries — stop starting from scratch — build a personal AI operating system. By the end of this lesson, you'll be able to set up custom instructions and memory for consistent results, use Projects or Gems or GPTs to store context and files for recurring work, organise and version a prompt library and design daily and weekly AI workflows that save measurable time. Let's get started.
+
+Next: Custom Instructions and Memory. If you explain who you are and how you like to work every single time, you're wasting effort. Set it once, and every chat starts smarter. Pro tip: Review memory and custom instructions monthly. Remove anything outdated or sensitive — and remember shared or work accounts may be visible to others.
+
+Now let's talk about Projects, Gems and Custom GPTs. You'll build fully fledged custom assistants with knowledge bases in Module 5. Here, the goal is to stop repeating yourself. The table on screen covers Projects, Gems, Custom GPTs and Spaces. For example: Project: 'Mama Put Kitchens — Social Media'. Files: brand voice guide, menu with prices, past top posts, monthly calendar template. ' Every chat in the project now knows the client.
+
+Moving on to Organising a Prompt Library. Key points to remember. One: Store in Notion, Google Docs or Sheets, Airtable or a notes app. Two: Use text expanders. Three: Share team libraries so everyone gets consistent outputs. Four: Retire prompts that stop working well after model updates.
+
+Let's look at Designing AI Workflows. The table on screen covers Daily, 10 min, Daily, Weekly and Weekly. Pro tip: Track time saved for a month. Concrete numbers ('AI saves me 8 hours a week') are powerful in performance reviews, client pitches and job interviews.
+
+Next: Meeting and Voice Workflows. Key points to remember. One: Record meetings. Two: Dictate rough ideas by voice on your phone, then ask AI. Three: Use voice mode in ChatGPT or Gemini for hands-free brainstorming during commutes. Four: Convert voice notes from clients into structured briefs. Did you know: Many professionals find voice-first workflows — talking to AI rather than typing — double their idea output, especially on mobile where most Nigerians work.
+
+In class, you'll do a quick activity: Workflow mapping. Then it's your turn with the practical: Personal AI operating system. You'll write and apply custom instructions in your main assistant, create 2 Projects or Gems for recurring workstreams with files and instructions and organise your prompt library. What you'll submit: screenshots of custom instructions and Projects, prompt library link, one-week time log and reflection.
+
+Let's recap. Today we covered custom instructions and memory, projects, Gems and custom GPTs, prompt libraries, daily and weekly AI workflows and meeting and voice workflows. Remember: set context once, reuse forever, version your prompts and track time saved. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Basic Tier Mini-Project: AI Business Assistant Toolkit. See you there!

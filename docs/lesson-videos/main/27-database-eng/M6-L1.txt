@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M6-L1 — How Indexes Work & Indexing Strategies
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 6, Lesson 1: How Indexes Work and Indexing Strategies — B-tree, composite, partial, expression and GIN indexes. By the end of this lesson, you'll be able to explain how a B-tree index speeds up lookups, design single-column, composite and covering indexes, use partial, expression, GIN and BRIN indexes and understand the cost of indexes on writes. Let's get started.
+
+Now let's talk about Why Indexes. Without an index, finding one customer among 10 million rows means reading every row — a sequential scan. An index is like the index at the back of a textbook: it points straight to the right pages. Good indexing often turns a 5-second query into 5 milliseconds. The table on screen covers B-tree, Hash, GIN and GiST or SP-GiST.
+
+Moving on to Single and Composite Indexes. Follow along with the example on screen. Pro tip: Column order matters in composite indexes: put equality-filtered columns first, then range or sort columns (the 'leftmost prefix' rule).
+
+Let's look at Partial, Expression and Covering Indexes. Follow along with the example on screen. Did you know: Partial indexes can be tiny compared to full ones. If only 1% of payments are pending, an index on just those rows is ~100× smaller and faster to maintain.
+
+Next: GIN, BRIN and Full-Text. Follow along with the example on screen. Pro tip: For 'contains' searches like ILIKE '%rice%', a B-tree won't help. Use the pg_trgm extension with a GIN trigram index.
+
+Now let's talk about The Cost of Indexes. The table on screen covers Slower writes, Storage, Memory pressure and Maintenance. Be careful: Don't index every column 'just in case'. In the industry: Missing foreign-key indexes and unused duplicate indexes are among the first things a DBA checks when called in to fix a slow database.
+
+In class, you'll do a quick activity: Which index?. Then it's your turn with the practical: Indexing lab. You'll generate 1 million+ order rows with generate_series, time 5 key queries with no extra indexes and add appropriate single, composite, partial and expression indexes. What you'll submit: indexing.sql, a before or after timing table and a short analysis.
+
+Let's recap. Today we covered why indexes, single and composite, partial, expression and covering, GIN, BRIN and full-text and index costs. Remember: index foreign keys, equality columns first and drop unused indexes. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Reading Query Execution Plans. See you there!

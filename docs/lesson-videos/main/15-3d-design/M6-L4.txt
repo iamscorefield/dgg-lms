@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M6-L4 — Fluids, Smoke & Simulation Baking
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 6, Lesson 4: Fluids, Smoke and Simulation Baking — splashes, pours and atmospheric effects. By the end of this lesson, you'll be able to set up liquid simulations with Mantaflow, create smoke and fire effects, manage resolution, caching and baking and fake fluids when simulation isn't practical. Let's get started.
+
+Let's look at Fluid Simulation Basics. Splashes, pours and swirling liquids are iconic in drinks, juice and cosmetics ads. Blender's Mantaflow system simulates liquids and gases — powerful but demanding on hardware. The table on screen covers Domain, Flow, Effector and Outflow.
+
+Next: Setting Up a Liquid Pour. Here are the key steps. One: Create a domain box surrounding the pour area; Physics to Fluid. Two: Add a small sphere as Flow. Three: Make the glass an Effector. Four: Set domain resolution. Be careful: High-resolution fluids can take hours and gigabytes of disk space. Test at low resolution, save often and ensure stable power before final bakes.
+
+Now let's talk about Smoke and Fire. Key points to remember. One: Domain type. Two: Use the 'Quick Smoke' operator. Three: Smoke material. Four: Fire. Did you know: A subtle wisp of steam over a bowl of jollof rice or a cup of tea can be done with a low-resolution smoke sim — or even a simple animated volume texture.
+
+Moving on to Faking It: Smart Alternatives. The table on screen covers Splash crown, Liquid swirl, Steam or mist and Bubbles. Pro tip: Choose the method based on deadline and hardware. Clients judge the result, not how it was made.
+
+Let's look at Baking and Cache Management. Key points to remember. One: Always set a dedicated cache folder per simulation. Two: Bake all simulations. Three: Name caches clearly and delete unused ones to free disk space. Four: Keep the cache with the project when moving to a render farm. In the industry: Beverage brands value juicy splash shots highly. Artists who can deliver convincing liquids — simulated or faked — command premium rates.
+
+In class, you'll do a quick activity: Quick fluid. Then it's your turn with the practical: Liquid or atmosphere shot. You'll choose a liquid pour into a glass or a steam or mist, simulate at test resolution, then final resolution and or create a faked version and explain your choice. What you'll submit: simulation file, cache notes, rendered clip and method explanation.
+
+Let's recap. Today we covered fluid simulation basics, liquid pour setup, smoke and fire, faking alternatives and baking and caches. Remember: test at low resolution, manage cache folders and fake when smarter. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Render Optimization, Compositing and Commercial Product Reel Capstone. See you there!

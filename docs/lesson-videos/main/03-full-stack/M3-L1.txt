@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M3-L1 — Node.js Fundamentals: The Server-Side Runtime
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 3, Lesson 1: Node.js Fundamentals: The Server-Side Runtime — run JavaScript and TypeScript on the server. By the end of this lesson, you'll be able to explain what Node.js is and how its event loop works, set up a TypeScript Node.js project with npm scripts, use core modules: fs, path, process and environment variables and build a basic HTTP server. Let's get started.
+
+Moving on to What Is Node.js. js lets JavaScript run outside the browser — on servers, in command-line tools and in build systems. With it, one language powers your whole stack. The table on screen covers REST and GraphQL APIs, Real-time chat, notifications, Webhooks, payments, integrations and Serverless functions. Did you know: js services in production. Newer runtimes like Bun and Deno are compatible with much of the Node ecosystem.
+
+Let's look at The Event Loop in Plain English. Think of a restaurant with one very fast waiter. They take order 1, pass it to the kitchen, take order 2, pass it on, serve order 1 when ready… The waiter never stands still waiting for food. That's the event loop. Be careful: Blocking the event loop (for example a huge synchronous loop or readFileSync on a big file in a request) freezes every user's request. Keep request handlers asynchronous.
+
+Next: Setting Up a TypeScript Node Project. Follow along with the example on screen. Pro tip: tsx runs TypeScript directly during development and restarts on changes. For production, compile with tsc and run the JavaScript output.
+
+Now let's talk about Core Modules and Environment Variables. Follow along with the example on screen. Key points to remember. One: Use the node. Two: Prefer promise-based APIs. Three: Store config and secrets in environment variables, loaded from.env in development. Four: Provide a.env.example.
+
+Moving on to Your First HTTP Server. This works, but routing, parsing JSON bodies and handling errors by hand gets messy fast. That's why we use a framework like Express (next lesson) — it's built on this same http module.
+
+In class, you'll do a quick activity: Predict the output. Then it's your turn with the practical: Mini file-based API. You'll set up a TypeScript Node project with tsx, scripts and.env, create data or products.json with 10 Nigerian products and build a plain http server with GET or health and GET. What you'll submit: gitHub repo of a TypeScript Node server with or health and or products endpoints.
+
+Let's recap. Today we covered what Node.js is, the event loop, typeScript project setup, core modules and env vars and A basic HTTP server. Remember: never block the event loop, use node: prefixes and fs or promises and ship a.env.example. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Building REST APIs with Express. See you there!

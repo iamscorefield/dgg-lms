@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M4-L1 — Inventory Management
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 4, Lesson 1: Inventory Management — having the right stock, at the right time, without tying up cash. By the end of this lesson, you'll be able to track stock accurately across variants, calculate reorder points and safety stock, use ABC analysis to prioritise products and run stock counts and handle discrepancies. Let's get started.
+
+Next: Why Inventory Matters. Inventory is cash sitting on shelves. Too little and you lose sales and disappoint customers. Too much and your money is trapped, products may expire or go out of fashion, and storage costs rise. The table on screen covers Stockouts, Overstock, Overselling and Inaccurate counts.
+
+Now let's talk about Tracking Stock. Key points to remember. One: Enable inventory tracking per variant or SKU on your platform. Two: Set 'stop selling when out of stock'. Three: Record cost per item for profit reports. Four: Use one source of truth across channels.
+
+Moving on to Reorder Points and Safety Stock. Follow along with the example on screen. Pro tip: Increase safety stock before peak seasons like Black Friday, Detty December, Valentine's and Sallah, and when supplier lead times are unreliable.
+
+Let's look at ABC Analysis. The table on screen covers A, B and C. Did you know: In many stores a small number of products drives most of the revenue. Focusing restocking money on 'A' items can dramatically improve cash flow.
+
+Next: Stock Counts and Discrepancies. Here are the key steps. One: Do cycle counts weekly on A items and monthly on others. Two: Do a full count quarterly or before year end. Three: Compare physical count with system stock. Four: Investigate gaps. In the industry: Growing Nigerian brands often hit trouble when selling on Instagram, WhatsApp and the website from the same stock without a single system. Centralising inventory early prevents overselling.
+
+In class, you'll do a quick activity: Reorder maths. Then it's your turn with the practical: Inventory system. You'll enable inventory tracking on all your store's SKUs, build an inventory sheet with reorder points and safety stock and do an ABC analysis. What you'll submit: inventory sheet, ABC analysis, count procedure and alert setup screenshots.
+
+Let's recap. Today we covered why inventory matters, tracking stock, reorder points, ABC analysis and stock counts. Remember: one source of truth, never stock out of A items and raise safety stock before peaks. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Shipping and Logistics in Nigeria. See you there!

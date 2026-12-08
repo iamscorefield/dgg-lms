@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M2-L5 — Mini-Project: Design & Build a Normalized Database
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 2, Lesson 5: Mini-Project: Design and Build a Normalized Database — an e-commerce database for a Lagos online store. By the end of this lesson, you'll be able to turn business requirements into a 3NF schema, enforce business rules with constraints, seed realistic data and answer business questions with SQL. Let's get started.
+
+Next: Project Brief. Client: 'Mama Put Market', a Lagos online grocery store delivering across Lagos, Ogun and Oyo. They currently run everything in Excel and WhatsApp. Your job: design and build their PostgreSQL database and answer the owner's key business questions. Key points to remember. One: Customers can have multiple delivery addresses. Two: Products belong to one or more categories and have stock levels. Three: Orders contain many products; prices must be preserved per order. Four: Payments come via Paystack, transfer or pay-on-delivery; references must be unique.
+
+Now let's talk about Deliverables. The table on screen covers ERD, Normalization notes, schema.sql and seed.sql. Pro tip: Commit after each stage (ERD, schema, seed, queries). A clean Git history shows employers how you work.
+
+Moving on to Business Questions to Answer. Here are the key steps. One: Total revenue this month. Two: Revenue by state. Three: Top 10 products by quantity sold. Four: Customers with 3 or more orders. Did you know: Some of these questions need joins across several tables — you'll master joins fully in Module 3. Use simple joins now, or answer with what you know and revisit later.
+
+Let's look at Quality Checklist. Key points to remember. One: Every table has a primary key. Two: All relationships enforced with foreign keys. Three: Money stored as NUMERIC or kobo integers. Four: Timestamps use TIMESTAMPTZ. Be careful: Use realistic but fictional data. Don't use real people's phone numbers, emails or addresses.
+
+Next: Presenting Your Database. For example: sql ## Sample results — revenue by state, top products (screenshots) ## Next steps — indexes, views, security (coming modules) In the industry: A well-documented schema project on GitHub is concrete proof of skill. Recruiters and interviewers frequently ask candidates to walk through a schema they designed.
+
+In class, you'll do a quick activity: Design review. Then it's your turn with the practical: Mini-project submission. You'll draw the ERD and write normalization notes, build schema.sql with named constraints and write seed.sql with 100+ rows. What you'll submit: gitHub repo with ERD, schema.sql, seed.sql, queries.sql and README.
+
+Let's recap. Today we covered project brief, deliverables, business questions, quality checklist and presenting your database. Remember: commit after each stage, fictional seed data and document design decisions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, Advanced SQL Querying: Joins, Subqueries, CTEs and Window Functions. See you there!

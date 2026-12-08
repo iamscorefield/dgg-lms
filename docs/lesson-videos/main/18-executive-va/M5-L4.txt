@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M5-L4 — AI-Assisted Slides & Reports
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 5, Lesson 4: AI-Assisted Slides and Reports — turning data and notes into polished presentations. By the end of this lesson, you'll be able to structure presentations for executives, use AI tools like Gamma, Copilot and Gemini for slides, build clear reports with charts and summaries and apply brand consistency and quality checks. Let's get started.
+
+Moving on to Presentations Executives Need. Board decks, client pitches, quarterly reviews, conference talks — executives present often. EVAs who can turn messy notes into clean, on-brand slides fast become indispensable. The table on screen covers Gamma, Microsoft PowerPoint plus Copilot, Google Slides plus Gemini and Canva.
+
+Let's look at Structuring a Deck. Follow along with the example on screen. Pro tip: One message per slide. Write slide titles as conclusions: 'Revenue grew 38% in Q2' beats 'Revenue'.
+
+Next: AI Slide Workflow. Here are the key steps. One: Write the outline and key messages yourself. Two: Generate a draft deck in Gamma or Copilot or Gemini. Three: Apply the company template, fonts and colours. Four: Replace generic AI images with real data, charts and photos. Be careful: AI may invent statistics or use images with unclear rights. Use your own data and licensed or company-owned images.
+
+Now let's talk about Reports and Charts. The table on screen covers Executive summary, Charts, Tables and Recommendations. Did you know: ') — a great starting point, but always validate the numbers.
+
+Moving on to Brand and Quality Checklist. Key points to remember. One: Company template, logo, fonts and colours applied. Two: Consistent capitalisation and spelling. Three: All numbers match source data. Four: Charts labelled with units and dates. In the industry: Many executives now send EVAs a voice note or rough bullets and expect a polished deck the same day.
+
+In class, you'll do a quick activity: Slide title rewrite. Then it's your turn with the practical: AI-assisted quarterly deck. You'll use your expense data, write a 10-slide outline with conclusion titles and generate a draft deck in Gamma, Canva or Slides with AI. What you'll submit: final deck (PDF), AI first draft screenshot and executive summary.
+
+Let's recap. Today we covered AI presentation tools, deck structure, AI slide workflow, reports and charts and brand and quality checks. Remember: conclusion-style titles, check every number and use your own data and images. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, No-Code Workflow Automation and Operations Integration. See you there!

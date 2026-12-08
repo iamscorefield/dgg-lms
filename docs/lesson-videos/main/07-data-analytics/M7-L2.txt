@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M7-L2 — From Insight to Decision: Recommendations, Implementation & Impact
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 7, Lesson 2: From Insight to Decision: Recommendations, Implementation and Impact — make sure your analysis changes something — and prove it worked. By the end of this lesson, you'll be able to turn insights into specific, prioritised recommendations, estimate impact and build simple business cases, support implementation with pilots, owners and tracking and measure impact and close the loop. Let's get started.
+
+Let's look at From 'So What' to 'Now What'. An insight tells people what's happening. A recommendation tells them what to do about it. The Act phase of the 6-phase process is where analysts earn their seat at the table. Key points to remember. One: Specific action. Two: Owner. Three: Timeline. Four: Expected impact.
+
+Next: Estimating Impact. Follow along with the example on screen. Pro tip: Always show assumptions and a range. Decision-makers trust honest estimates with scenarios more than a single precise-looking number.
+
+Now let's talk about Prioritising Recommendations. Other frameworks: ICE (Impact × Confidence × Ease, each scored 1 to 10) and RICE (Reach × Impact × Confidence ÷ Effort) — popular in product teams to rank ideas objectively. The table on screen covers High impact and Low impact.
+
+Moving on to Supporting Implementation. Here are the key steps. One: Agree the decision and owner in writing after the meeting. Two: Design a pilot or experiment where possible. Three: Define success metrics and a baseline before starting. Four: Build a simple tracking dashboard or weekly report. Be careful: Without a baseline and a comparison group, it's hard to prove impact. Sales may rise for other reasons (season, price changes, competitors) — plan measurement before the change goes live.
+
+Let's look at Measuring Impact and Closing the Loop. The table on screen covers A or B test, Pilot versus control regions or branches, Before versus after with trend adjustment and Difference-in-differences. For example: Eight weeks later: repeat rate in PH or Ibadan rose from 31% to 39% while comparable cities stayed flat (+1 pt). 98 million naira extra gross profit per month. Did you know: Teams that track the results of their recommendations build a portfolio of proven impact.
+
+In class, you'll do a quick activity: Prioritisation workshop. Then it's your turn with the practical: Business case and measurement plan. You'll pick your top recommendation from a previous project, build an impact estimate with assumptions and three scenarios in Excel and write an implementation plan. What you'll submit: A 2-page business case with impact model, implementation plan, measurement design and tracking dashboard mock-up.
+
+Let's recap. Today we covered insights to recommendations, impact estimation, prioritisation frameworks, implementation support and measuring impact. Remember: every recommendation needs an owner and metric, show ranges, not false precision and set a baseline before changes go live. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI-Assisted Analytics and Working as a Modern Analyst. See you there!

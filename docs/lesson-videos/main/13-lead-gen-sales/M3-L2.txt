@@ -1,0 +1,18 @@
+B2B/B2C Lead Generation & Consultative Sales Pitch: Prospecting, Outreach & Closing
+M3-L2 — Personalisation at Scale & AI-Assisted Copy
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for B2B or B2C Lead Generation and Consultative Sales Pitch. Welcome to Module 3, Lesson 2: Personalisation at Scale and AI-Assisted Copy — relevant messages to many prospects without losing quality. By the end of this lesson, you'll be able to apply levels of personalisation by lead tier, use merge fields and custom variables, use AI tools to research and draft personalised lines and quality-check AI output before sending. Let's get started.
+
+Moving on to Levels of Personalisation. Writing every email from scratch doesn't scale; sending identical emails doesn't work. The answer is tiered personalisation — matching effort to lead value. The table on screen covers Basic, Segment, Trigger or 1 and Account-based.
+
+Let's look at Merge Fields and Variables. Follow along with the example on screen. Pro tip: Always check for blank variables.
+
+Next: Using AI for Personalisation. The table on screen covers Research, First lines, Variations and Segment messaging. For example: "You are an SDR writing to a Nigerian school bursar. " Did you know: Tools like Clay, Instantly and Apollo now include AI columns that generate personalised lines for each row in a list — but the best teams still review samples before sending.
+
+Now let's talk about Quality Control for AI Copy. Key points to remember. One: Fact-check every claim. Two: Remove generic flattery. Three: Keep Nigerian context correct. Four: Read it aloud. Be careful: Don't paste confidential client data into public AI tools without permission. Use approved tools and only the data needed.
+
+Moving on to Writing for Different Segments. The table on screen covers Private schools, Hospitals, Logistics and Diaspora clients. In the industry: Outbound agencies now hire 'GTM engineers' and 'AI SDRs' who combine data tools and AI to personalise thousands of emails.
+
+In class, you'll do a quick activity: AI first-line lab. Then it's your turn with the practical: Personalised campaign copy. You'll build a template with merge fields for your ICP, write segment-specific pain and proof lines for 2 segments and write custom first lines for 20 Tier A leads. What you'll submit: email template, segment copy and a sheet of 20 personalised first lines.
+
+Let's recap. Today we covered levels of personalisation, merge fields, AI for personalisation, quality control and segment messaging. Remember: match effort to lead tier, fact-check AI output and use fallbacks for blanks. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Follow-Up Sequences That Get Replies. See you there!

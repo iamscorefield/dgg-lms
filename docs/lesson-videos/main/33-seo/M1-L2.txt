@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M1-L2 — Keyword Research Tools & Techniques
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 1, Lesson 2: Keyword Research Tools and Techniques — finding the words your customers actually search. By the end of this lesson, you'll be able to generate keyword ideas from seeds, competitors and questions, use free and paid keyword tools, evaluate search volume, difficulty and business value and find long-tail and local Nigerian keywords. Let's get started.
+
+Moving on to Why Keyword Research. Keyword research shows you what people search, how often, and how hard it is to rank. Without it, businesses write content nobody searches for, or chase terms they can never win. For example: A business selling solar systems might assume people search 'photovoltaic energy solutions'. 5hp AC'.
+
+Let's look at Generating Keyword Ideas. The table on screen covers Seed keywords, Google autocomplete, People Also Ask and Related searches. Pro tip: Read customer WhatsApp chats and reviews. People write exactly how they search, including local phrases like 'how much is…', 'price in Nigeria' and 'near me'.
+
+Next: Keyword Tools. The table on screen covers Google Keyword Planner, Google Search Console, Google Trends and AnswerThePublic or AlsoAsked. Be careful: Keyword volumes are estimates, and data for Nigeria is often less precise than for the US or UK. Use tools for direction, and confirm with Search Console data once you have traffic.
+
+Now let's talk about Evaluating Keywords. Follow along with the example on screen. The table on screen covers Search volume, Keyword difficulty, CPC and Business value.
+
+Moving on to Long-Tail and Local Keywords. The table on screen covers Head term, Long-tail, Local and Question. Did you know: Long-tail keywords together often make up a large share of total searches. Small businesses usually win by targeting many specific long-tail and local terms, not one big head term. In the industry: ' A good SEO explains why long-tail and local terms will bring revenue sooner, and plans the path towards bigger terms.
+
+In class, you'll do a quick activity: Autocomplete mining. Then it's your turn with the practical: Keyword research sheet. You'll choose a business, list 10 seed keywords and expand to 80+ keywords using free tools and SERP features. What you'll submit: keyword research spreadsheet with 80+ keywords and a 20-keyword shortlist.
+
+Let's recap. Today we covered why keyword research, generating ideas, keyword tools, evaluating keywords and long-tail and local. Remember: use customers' real words, treat volumes as estimates and win with long-tail and local first. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Search Intent and SERP Analysis. See you there!

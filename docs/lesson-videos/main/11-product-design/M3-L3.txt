@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M3-L3 — PRDs, User Stories & Acceptance Criteria
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 3, Lesson 3: PRDs, User Stories and Acceptance Criteria — documenting what to build so teams can build it well. By the end of this lesson, you'll be able to write a clear, lean Product Requirements Document, write user stories with acceptance criteria, define edge cases and non-functional requirements and collaborate with design and engineering on requirements. Let's get started.
+
+Next: What a PRD Is For. A Product Requirements Document (PRD) explains the problem, goals and requirements for a feature or product so design, engineering, QA and stakeholders share one understanding. It's a living document, not a contract. The table on screen covers Background and problem, Goals and success metrics, Users and use cases and Scope.
+
+Now let's talk about User Stories. Follow along with the example on screen. The table on screen covers Independent, Negotiable, Valuable and Estimable.
+
+Moving on to Acceptance Criteria. Follow along with the example on screen. Pro tip: Given or When or Then (Gherkin) format makes criteria testable. QA engineers can turn them directly into test cases.
+
+Let's look at Edge Cases and Non-Functional Requirements. The table on screen covers Customer pays twice, Link expires mid-payment, Network drops and Bank delays confirmation.
+
+Next: Working with the Team. Key points to remember. One: Write the problem and goals first; share early drafts. Two: Run a kick-off with design and engineering to discuss approach. Three: Let engineers propose technical solutions. Four: Keep the PRD updated as decisions are made. In the industry: Many teams now draft PRDs with AI assistants, then refine with real research and team input. The thinking — problem, outcomes, edge cases — is still the PM's job.
+
+In class, you'll do a quick activity: Edge case hunt. Then it's your turn with the practical: Write a PRD. You'll choose your top-priority feature from Lesson 1, write a PRD with all sections and write at least 6 user stories with Given or When or Then. What you'll submit: PRD in Notion or Google Docs with user stories and acceptance criteria.
+
+Let's recap. Today we covered what a PRD is for, user stories, acceptance criteria, edge cases and non-functional requirements and working with the team. Remember: problem and goals first, write testable criteria and hunt edge cases early. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: MVP Scoping and Build Options. See you there!

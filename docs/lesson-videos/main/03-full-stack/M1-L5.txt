@@ -1,0 +1,20 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M1-L5 — TypeScript Essentials for Reliable Code
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 1, Lesson 5: TypeScript Essentials for Reliable Code — catch bugs before they reach users. By the end of this lesson, you'll be able to explain why teams use TypeScript, use basic types, interfaces, type aliases and unions, type functions, arrays, objects and async code and use generics and utility types and configure strict mode. Let's get started.
+
+Moving on to Why TypeScript. TypeScript is JavaScript with types. It catches mistakes like 'price is undefined' while you type — not after a customer's payment fails. Key points to remember. One: Errors caught in the editor, before running code. Two: Better autocomplete and refactoring. Three: Types act as living documentation. Four: Standard in most professional React, Next.js and Node codebases.
+
+Let's look at Basic Types, Aliases and Interfaces. Follow along with the example on screen.
+
+Next: Unions, Literal Types and Narrowing. Follow along with the example on screen. Did you know: This 'discriminated union' pattern (a shared ok or status field) is used everywhere in real apps for API responses and state machines — it makes impossible states impossible.
+
+Now let's talk about Typing Functions, Async Code and Generics. Follow along with the example on screen.
+
+Moving on to Utility Types and Strict Mode. Follow along with the example on screen. The table on screen covers Partial<T>, Pick<T, K>, Omit<T, K> and Record<K, V>. Pro tip: Always use strict: true. Avoid 'any' — use 'unknown' when you don't know a type yet, then narrow it with checks.
+
+Let's look at Converting JavaScript to TypeScript. Here are the key steps. One: Create a Vite project with the TypeScript template. Two: Rename.js files to.ts. Three: Fix red errors one by one. Four: Add types for your data. For example: price could be undefined. price?? 0) and a check — prevented 'NaN' totals that a user had actually reported.
+
+In class, you'll do a quick activity: Type the data. Then it's your turn with the practical: Basic Tier checkpoint: TypeScript cart. You'll convert your Lesson 4 menu and cart to TypeScript using Vite, define types or interfaces for all data and use a discriminated union for API results. What you'll submit: live URL and repo of the TypeScript version with strict mode, zero errors and a README.
+
+Let's recap. Today we covered why TypeScript, types, aliases and interfaces, unions and narrowing, functions, async and generics, utility types and strict mode and converting JS to TS. Remember: strict: true always, unknown instead of any and validate API data at runtime. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Component-Driven UI Engineering with React and Next.js. See you there!

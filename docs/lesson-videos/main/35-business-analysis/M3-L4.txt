@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M3-L4 — Validation, Wireframes & User Acceptance Testing
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 3, Lesson 4: Validation, Wireframes and User Acceptance Testing — making sure we built the right thing, and it works. By the end of this lesson, you'll be able to validate requirements with stakeholders, use wireframes and prototypes to clarify needs, plan and run User Acceptance Testing (UAT) and manage defects and go-live sign-off. Let's get started.
+
+Moving on to Verification versus Validation. The table on screen covers Question, Methods and Example. Pro tip: Hold requirements walkthroughs where you go through key requirements and models with stakeholders. Misunderstandings found now cost far less than after development.
+
+Let's look at Wireframes and Prototypes. The table on screen covers Low, Medium and High. Did you know: Showing a simple wireframe often triggers feedback that hours of interviews didn't. People react more easily to something they can see.
+
+Next: UAT Planning. User Acceptance Testing (UAT) is when real business users test the solution in realistic scenarios to confirm it meets their needs before go-live. The table on screen covers Scope, Entry criteria, Testers and Scenarios and scripts.
+
+Now let's talk about UAT Test Scripts. Follow along with the example on screen. Be careful: Use test data, not real customer data, in test environments. Using live personal data in testing can breach the NDPA and internal policies.
+
+Moving on to Defects and Go-Live. The table on screen covers Critical, High, Medium and Low. In the industry: BAs often coordinate UAT: preparing scripts, supporting testers, triaging defects and producing the UAT sign-off report. It's a highly visible, trusted role.
+
+In class, you'll do a quick activity: Wireframe sprint. Then it's your turn with the practical: Validation and UAT pack. You'll create medium-fidelity wireframes for 3 key screens, run a requirements walkthrough with a peer acting as a stakeholder and write a UAT plan. What you'll submit: wireframes, walkthrough notes, UAT plan, scripts, defect log and sign-off template.
+
+Let's recap. Today we covered verification versus validation, wireframes and prototypes, UAT planning, test scripts and defects and go-live. Remember: show, don't just tell, test data only and clear exit criteria. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Operational Gap Analysis, Feasibility and Financial Business Cases. See you there!

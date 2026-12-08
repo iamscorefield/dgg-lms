@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M1-L2 — Objects, Transforms & Edit Mode
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 1, Lesson 2: Objects, Transforms and Edit Mode — moving, rotating, scaling and editing geometry. By the end of this lesson, you'll be able to add, select, duplicate and delete objects, move, rotate and scale with precision, switch between Object and Edit Mode and edit vertices, edges and faces. Let's get started.
+
+Next: Objects and Selection. Everything in a 3D scene is an object — meshes, lights, cameras. Learning to add and manipulate objects quickly is the foundation of all 3D work. The table on screen covers Add object, Select or multi-select, Select all or none and Box select.
+
+Now let's talk about Transforms: G, R, S. Follow along with the example on screen. The table on screen covers Move, Rotate and Scale. Pro tip: After scaling, apply the scale with Ctrl+A to Scale. Unapplied scale causes problems with bevels, modifiers and physics later.
+
+Moving on to Pivot Points and Snapping. Key points to remember. One: Origin. Two: Pivot point options. Three: Set origin. Four: Snapping. Did you know: Real-world scale matters. 22m tall so lighting, depth of field and physics behave realistically.
+
+Let's look at Edit Mode: Vertices, Edges, Faces. Press Tab to enter Edit Mode and change the shape of a mesh. Meshes are made of three components: Key points to remember. One: Use G, R, S on components just like objects. Two: Alt plus click selects an edge loop. Three: Ctrl plus numpad +. Four: Toggle X-ray.
+
+Next: Organising Your Scene. Key points to remember. One: Name objects clearly. Two: Group related objects into Collections. Three: Use parenting. Four: Keep the Outliner tidy. In the industry: Studios often reject or charge extra to fix files with unnamed objects and messy collections. Clean scenes are part of professional delivery.
+
+In class, you'll do a quick activity: Transform challenge. Then it's your turn with the practical: Simple furniture set. You'll model a desk, chair and shelf using primitives and Edit Mode adjustments, use real-world dimensions and apply scale on all objects. What you'll submit: blender file and 3 screenshots of a tidy, correctly scaled furniture set.
+
+Let's recap. Today we covered objects and selection, transforms (G, R, S), pivots and snapping, edit Mode components and scene organisation. Remember: apply scale, model at real-world size and name everything. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Core Polygon Modeling Tools. See you there!

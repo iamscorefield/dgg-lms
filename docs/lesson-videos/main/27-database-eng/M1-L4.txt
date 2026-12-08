@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M1-L4 — ER Modelling & Schema Design
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 1, Lesson 4: ER Modelling and Schema Design — from business requirements to a clean database diagram. By the end of this lesson, you'll be able to gather data requirements from business rules, draw Entity-Relationship Diagrams (ERDs) with crow's foot notation, convert an ERD into a PostgreSQL schema and review a schema for common design mistakes. Let's get started.
+
+Let's look at From Requirements to Entities. Good databases start on paper. ER modelling turns business rules ('a customer can have many orders') into entities, attributes and relationships before any SQL is written. Here are the key steps. One: Interview stakeholders and collect forms, spreadsheets and reports. Two: Underline nouns to candidate entities. Three: Identify attributes for each entity. Four: Find relationships from verbs.
+
+Next: ERD Notation. The table on screen covers Rectangle, List inside rectangle, Line and or . Did you know: Chen notation (diamonds for relationships) is common in university exams, while crow's foot notation is what you'll see in industry tools like dbdiagram, Lucidchart and DBeaver.
+
+Now let's talk about Diagramming Tools. Follow along with the example on screen. The table on screen covers dbdiagram.io, drawSQL, Lucidchart or draw.io and DBeaver or pgAdmin ERD tool.
+
+Moving on to Case Study: E-commerce Schema. Follow along with the example on screen. Pro tip: Store unit_price on order_items. Product prices change — the order must remember what the customer actually paid.
+
+Let's look at Common Design Mistakes. The table on screen covers Comma-separated lists in a column, Repeating columns, Storing derived totals that drift and No foreign keys. In the industry: Schema design questions ('design the database for a ride-hailing app') are standard in backend and database interviews. Practise drawing ERDs quickly and explaining trade-offs.
+
+In class, you'll do a quick activity: Noun hunt. Then it's your turn with the practical: ERD and schema. You'll choose a domain, write 10 business rules and draw the ERD in dbdiagram.io with PKs, FKs and cardinality. What you'll submit: business rules, ERD image, schema.sql in GitHub and a design note.
+
+Let's recap. Today we covered requirements to entities, ERD notation, diagramming tools, E-commerce case study and common mistakes. Remember: model before you code, store prices on order lines and enforce FKs in the database. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Database Normalization (1NF–3NF), Constraints and Core SQL CRUD. See you there!

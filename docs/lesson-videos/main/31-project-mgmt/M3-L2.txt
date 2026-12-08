@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M3-L2 — Scrum: Roles, Events & Artefacts
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 3, Lesson 2: Scrum: Roles, Events and Artefacts — the world's most popular agile framework, step by step. By the end of this lesson, you'll be able to describe Scrum's three accountabilities, run the five Scrum events, manage product backlog, sprint backlog and increments and write user stories with acceptance criteria and estimate with story points. Let's get started.
+
+Now let's talk about Scrum Overview. Scrum organises work into fixed-length sprints (usually 1 to 4 weeks, most often 2). Each sprint produces a usable increment. Scrum is defined in the free Scrum Guide by Ken Schwaber and Jeff Sutherland.
+
+Moving on to Scrum Accountabilities. The table on screen covers Product Owner, Scrum Master and Developers. Pro tip: Ideal Scrum teams have 10 or fewer people. Larger groups should split into multiple teams working from one product backlog.
+
+Let's look at Scrum Events. The table on screen covers Sprint, Sprint Planning, Daily Scrum and Sprint Review. Did you know: Backlog refinement isn't a formal event, but most teams spend some time each sprint clarifying and estimating upcoming items.
+
+Next: Artefacts and Commitments. Follow along with the example on screen. The table on screen covers Product Backlog, Sprint Backlog and Increment.
+
+Now let's talk about User Stories and Story Points. Follow along with the example on screen. The table on screen covers Story points, Planning poker and Velocity. In the industry: Velocity is a planning tool, not a performance score. Comparing velocities across teams or pushing teams to 'increase points' destroys its usefulness.
+
+In class, you'll do a quick activity: Story writing and planning poker. Then it's your turn with the practical: Scrum starter kit. You'll define a product goal for an app idea, write a product backlog of 15+ user stories, ordered by value and write a Definition of Done. What you'll submit: product backlog, DoD, Sprint 1 plan and event agendas.
+
+Let's recap. Today we covered scrum overview, accountabilities, events, artefacts and commitments and user stories and story points. Remember: scrum Master serves, not bosses, write a clear Definition of Done and velocity is for planning, not judging. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Kanban and Flow-Based Delivery. See you there!

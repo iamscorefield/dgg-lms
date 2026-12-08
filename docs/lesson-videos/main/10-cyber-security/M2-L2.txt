@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M2-L2 — DNS, HTTP & Traffic Analysis with Wireshark
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 2, Lesson 2: DNS, HTTP and Traffic Analysis with Wireshark — see what's really happening on the wire. By the end of this lesson, you'll be able to explain how DNS and HTTP or HTTPS work and how they're abused, capture and filter traffic with Wireshark, identify plain-text credentials, suspicious DNS and scanning in packet captures and document network findings professionally. Let's get started.
+
+Let's look at DNS: The Internet's Phone Book. ng into IP addresses. Almost every connection starts with a DNS query — which makes DNS both a great source of evidence and a favourite attacker tool. The table on screen covers A or AAAA, CNAME, MX and TXT.
+
+Next: HTTP and HTTPS. Follow along with the example on screen. Key points to remember. One: Methods. Two: Status codes. Three: Cookies carry sessions. Four: HTTP is plain text; HTTPS wraps it in TLS encryption.
+
+Now let's talk about Wireshark Basics. Here are the key steps. One: Install Wireshark in your lab. Two: Select the interface. Three: Generate traffic. Four: Stop capture and apply display filters. Be careful: Only capture traffic on networks you own or are authorised to monitor. Capturing other people's traffic without authorisation is illegal interception.
+
+Moving on to What to Look For. The table on screen covers Credentials in plain text, Many SYNs to many ports from one host, Regular 'beacon' connections to an unknown IP and Large outbound transfers at odd hours. Pro tip: net exercises, Wireshark sample captures) — they contain real attack patterns without risk to your network.
+
+Let's look at Writing Up Network Findings. Follow along with the example on screen. Did you know: '
+
+In class, you'll do a quick activity: Catch the password. Then it's your turn with the practical: Packet analysis report. You'll capture lab traffic including DNS, HTTP, HTTPS and a ping sweep you, use 6 different display filters and screenshot results and analyse one public practice PCAP. What you'll submit: packet analysis report with screenshots, filters used, findings and a short timeline.
+
+Let's recap. Today we covered DNS records and abuse, HTTP and HTTPS, wireshark capture and filters, suspicious traffic patterns and writing findings. Remember: capture only authorised traffic, follow streams to see conversations and practise with public PCAPs. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Firewalls, VPNs, Segmentation and Secure Wi-Fi. See you there!

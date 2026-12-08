@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M1-L3 — Identity & Access Management (IAM) and Cloud Security Basics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 1, Lesson 3: Identity and Access Management (IAM) and Cloud Security Basics — users, roles, policies, least privilege and the shared responsibility model. By the end of this lesson, you'll be able to explain the shared responsibility model, create IAM users, groups, roles and policies, apply least privilege and MFA and avoid the most common cloud security mistakes. Let's get started.
+
+Now let's talk about The Shared Responsibility Model. In the cloud, security is shared. The provider secures the cloud itself; you secure what you put in it. Most cloud breaches are caused by customer misconfiguration — not provider failure. The table on screen covers Physical data centres, Hardware and global network, Virtualisation layer and Managed service infrastructure.
+
+Moving on to IAM Building Blocks. The table on screen covers Root user, IAM user, Group and Role. Pro tip: Prefer roles over long-lived access keys. Give EC2 instances, Lambda functions and CI pipelines roles so they get temporary credentials automatically.
+
+Let's look at Reading an IAM Policy. Follow along with the example on screen. The table on screen covers Effect, Action, Resource and Condition. Be careful: Avoid policies with "Action": "*" and "Resource": "*" except for trusted admins. Explicit Deny always overrides Allow.
+
+Next: Least Privilege and MFA. Key points to remember. One: Enable MFA on the root user and all human users. Two: Don't use the root user for daily work. Three: Grant only the permissions needed. Four: Use groups and roles, not individual user policies. Did you know: Attackers scan GitHub constantly for leaked cloud keys. A key pushed to a public repo can be abused within minutes — often to run crypto-mining servers that create huge bills.
+
+Now let's talk about Secrets and Common Mistakes. The table on screen covers Access keys in code or.env committed to Git, SSH open to 0.0.0.0 or 0, Public S3 buckets and Everyone is admin. In the industry: IAM questions appear in almost every cloud interview and certification exam. Being able to write and explain a least-privilege policy is a core skill.
+
+In class, you'll do a quick activity: Policy reading. Then it's your turn with the practical: Secure your account. You'll enable MFA on the root user, create an Admins group and a Developers group with appropriate managed policies and create an IAM user. What you'll submit: screenshots of MFA, groups, custom policy JSON, EC2 role test and CloudTrail.
+
+Let's recap. Today we covered shared responsibility model, IAM building blocks, reading IAM policies, least privilege and MFA and secrets and common mistakes. Remember: lock down the root user, prefer roles over keys and never commit secrets. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Cloud Costs, Billing Safety and the AWS CLI. See you there!

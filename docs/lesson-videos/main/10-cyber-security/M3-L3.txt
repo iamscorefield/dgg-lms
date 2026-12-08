@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M3-L3 — PKI, Certificates & HTTPS/TLS
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 3, Lesson 3: PKI, Certificates and HTTPS or TLS — how the web decides who to trust. By the end of this lesson, you'll be able to explain PKI components: CAs, certificates, chains of trust, read an X.509 certificate and detect problems, describe the TLS 1.3 handshake step by step and configure and test HTTPS securely. Let's get started.
+
+Now let's talk about The Trust Problem. When you visit your bank's website, how do you know the public key really belongs to your bank and not an attacker? Public Key Infrastructure (PKI) answers this with certificates signed by trusted Certificate Authorities. The table on screen covers Certificate Authority, Root CA, Intermediate CA and Certificate.
+
+Moving on to Reading a Certificate. Follow along with the example on screen. The table on screen covers Subject or SAN, Issuer, Validity dates and Key type or size. Pro tip: Certificate lifetimes are getting shorter (CA or Browser Forum rules are moving toward much shorter maximum validity), so automated renewal with ACME (for example Let's Encrypt, Certbot) is now essential.
+
+Let's look at The TLS 1.3 Handshake. 3 removed old, weak options and made forward secrecy mandatory. 3 is preferred. Here are the key steps. One: Client Hello. Two: Server Hello. Three: Server certificate plus CertificateVerify. Four: Client verifies the certificate chain, domain and validity.
+
+Next: HTTPS Done Right. Key points to remember. One: Certificates from a trusted CA with automated renewal. Two: TLS 1.2+ only. Three: Redirect HTTP to HTTPS. Four: HSTS header. Be careful: Expired certificates cause outages and train users to click through warnings. Many major outages worldwide have been caused simply by a forgotten certificate renewal.
+
+Now let's talk about When TLS Goes Wrong. The table on screen covers Browser warning ignored by users, Mobile app not validating certificates, Self-signed certificates on internal apps and Private key leaked. Did you know: Organisations sometimes inspect TLS traffic (TLS interception) at the firewall for malware detection by installing their own root CA on company devices. It must be done transparently, lawfully and with care for privacy.
+
+In class, you'll do a quick activity: Certificate inspection. Then it's your turn with the practical: Build and test HTTPS. You'll create your own lab CA with OpenSSL and issue a certificate, install the lab root CA on your Kali VM and confirm and configure TLS 1.2 or 1.3 only, HTTP to HTTPS redirect and HSTS. What you'll submit: lab write-up with CA and server configuration, testssl.sh results, labelled handshake capture and an SSL Labs interpretation.
+
+Let's recap. Today we covered PKI components, reading certificates, TLS 1.3 handshake, secure HTTPS configuration and common TLS failures. Remember: automate certificate renewal, TLS 1.2+ only with HSTS and watch CT logs for your domains. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Applied Cryptography: Passwords, Data Protection, Keys and the Quantum Future. See you there!

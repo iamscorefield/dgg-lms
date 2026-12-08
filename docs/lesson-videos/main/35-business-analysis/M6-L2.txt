@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M6-L2 — Building Dashboards in Power BI
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 6, Lesson 2: Building Dashboards in Power BI — from data model to interactive executive dashboard. By the end of this lesson, you'll be able to import and model data in Power BI Desktop, write core DAX measures, build interactive visuals with slicers and drill-down and publish and schedule refresh. Let's get started.
+
+Now let's talk about Power BI Overview. Microsoft Power BI is one of the most widely used BI tools in Nigerian corporates and globally. Power BI Desktop (free) is where you build. The Power BI Service is where you publish, share and schedule refreshes (sharing typically needs a Pro or Premium or Fabric licence). The table on screen covers Power Query Editor, Model view, Data or Table view and Report view.
+
+Moving on to Essential DAX Measures. Follow along with the example on screen.
+
+Let's look at Building the Report. Here are the key steps. One: Add KPI cards. Two: Add a line chart. Three: Add a sorted bar chart. Four: Add a matrix. Did you know: Bookmarks and buttons in Power BI let you build guided 'story' navigation, such as switching between Overview, Regions and Branch Detail, without users getting lost.
+
+Next: Publishing, Refresh and Security. The table on screen covers Publish to workspace, Scheduled refresh, On-premises data gateway and Row-Level Security. Be careful: Never use 'Publish to web' for confidential business data. It makes reports publicly accessible. Use secure workspace sharing and RLS.
+
+Now let's talk about Performance and Quality Checks. Key points to remember. One: Star schema with one-to-many relationships. Two: Measures named clearly and organised in display folders. Three: Totals reconcile with source or finance reports. Four: Visuals load quickly. In the industry: Power BI skills appear in many Nigerian BA, data and finance job adverts. The Microsoft PL-300 (Power BI Data Analyst) certification is a widely recognised credential.
+
+In class, you'll do a quick activity: DAX drills. Then it's your turn with the practical: Power BI executive dashboard. You'll load your Module 5 star schema into Power BI Desktop, create at least 8 DAX measures, including one time-intelligence measure and build a 2 to 3 page report with KPI cards, trends, comparisons. What you'll submit: power BI file (.pbix), screenshots and measure documentation.
+
+Let's recap. Today we covered power BI overview, DAX measures, building the report, publishing and security and quality checks. Remember: use DIVIDE(), never 'Publish to web' confidential data and reconcile totals. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Tableau and Looker Studio. See you there!

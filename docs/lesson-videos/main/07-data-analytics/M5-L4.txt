@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M5-L4 — Statistical Thinking: Correlation, Variance & A/B Testing
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 5, Lesson 4: Statistical Thinking: Correlation, Variance and A or B Testing — know when a difference is real — and when it's just noise. By the end of this lesson, you'll be able to measure and interpret correlation without confusing it with causation, understand sampling, confidence intervals and margin of error, design and analyse A or B tests with significance testing and explain statistical results in plain business language. Let's get started.
+
+Next: Correlation. Correlation measures how strongly two numeric variables move together, from −1 (perfect opposite) through 0 (no linear relationship) to +1 (perfect together). The table on screen covers 0.7 to 1.0, 0.4 to 0.7, 0.1 to 0.4 and Around 0. Be careful: Correlation is not causation. Also, r only captures straight-line relationships, and outliers can distort it. Always look at the scatter plot.
+
+Now let's talk about Samples, Confidence and Margin of Error. We rarely measure everyone, so we estimate from samples. A confidence interval gives a range likely to contain the true value. '62% satisfied, ±4% at 95% confidence' means we're fairly confident the true figure is between 58% and 66%. Key points to remember. One: Larger samples to smaller margin of error. Two: Biased samples stay biased no matter how big. Three: For a proportion, a rough 95% margin of error ≈ 1 ÷. Four: Report intervals, not just single numbers, for survey results.
+
+Moving on to A or B Testing. Here are the key steps. One: Hypothesis. Two: Primary metric. Three: Randomly split users. Four: Decide sample size and duration in advance. Pro tip: Use an online sample size calculator (for example Evan Miller's) before starting. Small expected improvements need many users to detect reliably.
+
+Let's look at Significance and p-values. Follow along with the example on screen. The table on screen covers Null hypothesis, p-value, Statistically significant and Practically significant. Be careful: A p-value is not 'the probability the variant is better'. 1%) may not be worth the cost of building it. Report effect size and confidence intervals too.
+
+Next: Explaining Statistics to Stakeholders. The table on screen covers 'p equals 0.03, reject H0', 'r equals −0.62' and 'Not significant'. Did you know: Many Nigerian fintechs and e-commerce platforms run continuous experiments on onboarding, pricing and notifications. Product analyst roles centred on experimentation are among the better-paid analytics jobs.
+
+In class, you'll do a quick activity: Significant or not?. Then it's your turn with the practical: Stats in practice. You'll calculate correlations between 4 to 5 numeric variables in your dataset; plot, write causal hypotheses and design an A or B test for a business improvement. What you'll submit: notebook with correlation analysis, an A or B test design document, test analysis and a manager-friendly summary.
+
+Let's recap. Today we covered correlation, samples and confidence intervals, A or B test design, significance and p-values and explaining statistics simply. Remember: always plot before trusting r, fix sample size before testing and report effect size, not just p-values. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Trends, Seasonality and Forecasting. See you there!

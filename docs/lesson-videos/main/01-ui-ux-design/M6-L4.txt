@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M6-L4 — Accessibility at Scale: Inclusive Components & WCAG 2.2
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 6, Lesson 4: Accessibility at Scale: Inclusive Components and WCAG 2.2 — build accessibility into your design system so every product is usable by everyone. By the end of this lesson, you'll be able to explain WCAG 2.2 principles (POUR) and AA requirements for designers, design accessible components: focus, labels, targets and states, annotate accessibility for developers and audit a design for accessibility issues. Let's get started.
+
+Now let's talk about Why Accessibility Belongs in the System. If every component in your design system is accessible, every product built from it starts accessible. Fixing it screen by screen later costs ten times more. The table on screen covers Perceivable, Operable, Understandable and Robust.
+
+Moving on to WCAG 2.2 Essentials for Designers. The table on screen covers Contrast 4.5, Don't use colour alone, Focus visible and Target size. Did you know: 2 (2023) added criteria such as Focus Not Obscured, Target Size (Minimum), Dragging Movements, Consistent Help, Redundant Entry and Accessible Authentication — many directly affect designers.
+
+Let's look at Designing Accessible Components. Key points to remember. One: Buttons. Two: Inputs. Three: Icons-only buttons. Four: Toggles or checkboxes. Pro tip: Add a 'Focus' variant to every interactive component in your library. If it's missing in Figma, it's usually missing in code too.
+
+Next: Annotating Accessibility for Developers. Developers can't guess screen reader labels or focus order. Annotate them: The table on screen covers Accessible name, Heading levels, Focus order and Landmarks. Pro tip: Free annotation kits in the Figma Community (search 'accessibility annotation kit') give ready-made stickers for these notes.
+
+Now let's talk about Running an Accessibility Audit. Here are the key steps. One: Check contrast of all text and UI with Stark or a contrast. Two: Simulate colour blindness. Three: Check every target size against 24px minimum. Four: Review focus states and order for each screen. Be careful: Automated tools catch only part of accessibility issues. Manual checks and testing with real disabled users are essential for serious products.
+
+In class, you'll do a quick activity: Screen reader experience. Then it's your turn with the practical: Accessible design system upgrade. You'll audit your design system components with the WCAG 2.2 checklist, add Focus variants and fix any contrast or target-size issues and add accessibility documentation to Button, Input and Toggle pages. What you'll submit: updated components with focus states, accessibility documentation, one fully annotated screen and an audit report.
+
+Let's recap. Today we covered why accessibility belongs in the system, WCAG 2.2 essentials, accessible components, accessibility annotations and running an audit. Remember: add a Focus variant to every component, annotate names and focus order and automated tools aren't enough. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Usability Testing, Developer Handoff and Job-Ready UX Portfolio. See you there!

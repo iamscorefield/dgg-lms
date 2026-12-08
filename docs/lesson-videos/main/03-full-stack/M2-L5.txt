@@ -1,0 +1,20 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M2-L5 — Basic Tier Mini-Project: Build & Deploy a Next.js Business Website
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 2, Lesson 5: Basic Tier Mini-Project: Build and Deploy a Next.js Business Website — ship a real, live product that proves your Basic Tier skills. By the end of this lesson, you'll be able to plan a small production web project from a brief, build it with Next.js, TypeScript and Tailwind, deploy to Vercel with environment variables and a custom domain and document and present the project professionally. Let's get started.
+
+Next: The Brief. Small businesses all over Nigeria need a fast, professional website that brings customers. This mini-project is a real service you can sell after this tier. Key points to remember. One: Home page with hero, services or products and testimonials. Two: Products or services listing from data. Three: Cart or 'request quote' interaction. Four: Contact or booking form using a Server Action with Zod validation.
+
+Now let's talk about Plan Before You Code. Follow along with the example on screen. Here are the key steps. One: Write a one-paragraph brief. Two: Sketch or wireframe the pages. Three: Define the data types in TypeScript. Four: Plan the folder structure.
+
+Moving on to Deploying to Vercel. Here are the key steps. One: Push your code to GitHub. Two: Sign in at vercel.com with GitHub. Three: Import the repository. Four: Add environment variables in Project Settings to Environment Variables. Pro tip: Run npm run build locally before pushing. If it fails locally, it will fail on Vercel too.
+
+Let's look at Quality Checks Before Launch. Key points to remember. One: npm run build passes with zero TypeScript and ESLint errors. Two: Lighthouse. Three: Works on a real Android phone on mobile data. Four: Forms show errors and success correctly.
+
+Next: Writing a Great README. Follow along with the example on screen. Pro tip: Recruiters often read only the README. Lead with the live link, a one-line summary, the tech stack and a screenshot.
+
+Now let's talk about Present and Sell Your Work. Key points to remember. One: Record a 3-minute Loom demo. Two: Post the project on LinkedIn with screenshots and the live link. Three: Offer a similar site to a real local business. Four: Typical small-business website projects in Nigeria range roughly from 150,000 nairato 800,000. For example: A student built a site for her aunt's catering business as her mini-project. She posted it on LinkedIn and WhatsApp status; two other caterers asked for similar sites within a month.
+
+In class, you'll do a quick activity: Peer code review. Then it's your turn with the practical: Basic Tier Mini-Project. You'll complete the brief and the folder plan, build all required pages and features and pass the quality checklist and Lighthouse targets. What you'll submit: live URL, GitHub repository with README and a 3-minute demo video.
+
+Let's recap. Today we covered project brief and planning, folder structure, deploying to Vercel, quality checks and rubric and README and presentation. Remember: build locally before pushing, lead README with the live link and test on a real phone. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, Backend Engineering with Node.js and REST API Architecture (Standard Tier). See you there!

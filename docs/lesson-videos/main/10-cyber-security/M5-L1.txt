@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M5-L1 — Ethical Testing Frameworks & Authorised Reconnaissance (OSINT)
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 5, Lesson 1: Ethical Testing Frameworks and Authorised Reconnaissance (OSINT) — plan legal, professional assessments and see your organisation as attackers do. By the end of this lesson, you'll be able to distinguish vulnerability assessments, penetration tests and red teaming, write rules of engagement and obtain proper authorisation, perform passive OSINT reconnaissance on your own or authorised targets and map an organisation's external attack surface. Let's get started.
+
+Next: Types of Security Testing. Organisations test themselves before attackers do. Each type of test answers a different question — and all require written permission. The table on screen covers Vulnerability assessment, Penetration test, Red team exercise and Purple teaming.
+
+Now let's talk about Authorisation and Rules of Engagement. Key points to remember. One: Written authorisation signed by someone with authority over the systems. Two: Defined scope. Three: Testing windows and blackout periods. Four: Allowed techniques. Be careful: Scope mistakes are dangerous: scanning an IP that belongs to someone else — for example a shared hosting provider or a neighbouring company — is unauthorised access. Verify ownership of every target.
+
+Moving on to Methodologies. Here are the key steps. One: Pre-engagement. Two: Reconnaissance. Three: Scanning and enumeration. Four: Vulnerability analysis.
+
+Let's look at Passive Reconnaissance (OSINT). Open-Source Intelligence uses publicly available information. Passive recon doesn't touch the target's systems directly — but it still must be part of an authorised engagement or used on your own organisation. The table on screen covers WHOIS or RDAP, DNS records and subdomain enumeration, Shodan or Censys and Company website, LinkedIn, job adverts. Pro tip: Job adverts are a goldmine: 'Experience with Fortinet VPN and SAP' tells an attacker exactly what to target. Organisations should be mindful of what they publish.
+
+Next: External Attack Surface Management. Your attack surface is everything an attacker could reach: domains, IPs, cloud services, APIs, exposed admin panels, third-party systems. Attack Surface Management (ASM) continuously discovers and monitors it. For example: ng' — a forgotten test server running outdated software with a real database copy. It was never in the asset inventory, so it was never patched. Did you know: Many breaches start from assets the organisation didn't know it had. That's why asset inventory is the very first CIS Control.
+
+In class, you'll do a quick activity: Draft the RoE. Then it's your turn with the practical: Authorised OSINT and attack surface map. You'll choose a domain you own, or use a target provided, perform passive OSINT and build an attack surface inventory table. What you'll submit: attack surface inventory, OSINT findings with sources, risk recommendations and a rules-of-engagement document.
+
+Let's recap. Today we covered types of security testing, authorisation and rules of engagement, testing methodologies, passive OSINT and attack surface management. Remember: verify ownership of every target, job adverts leak tech stacks and asset inventory comes first. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Network Scanning and Enumeration with Nmap. See you there!

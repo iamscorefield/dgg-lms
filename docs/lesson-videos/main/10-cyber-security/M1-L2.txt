@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M1-L2 — The Modern Threat Landscape: Actors, Malware & Attacks
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 1, Lesson 2: The Modern Threat Landscape: Actors, Malware and Attacks — know your adversaries and the tools they use. By the end of this lesson, you'll be able to describe major threat actor types and their motives, explain common malware types including ransomware and infostealers, recognise common attack types against networks, apps and users and describe how attacks unfold using the Cyber Kill Chain and MITRE ATTandCK. Let's get started.
+
+Let's look at Who Attacks — and Why. Understanding who might attack you, and why, helps you focus defences where they matter most. The table on screen covers Cybercriminals or organised crime, Ransomware groups, Nation-state groups and Hacktivists. Did you know: Business Email Compromise (BEC) — tricking staff into paying fake invoices — causes some of the largest financial losses worldwide, often more than ransomware, because it targets people and processes, not technology.
+
+Next: Malware Types. The table on screen covers Virus, Worm, Trojan and Ransomware. Be careful: Cracked software, fake 'APK' downloads and pirated games are a major source of infostealers and banking trojans. One infected laptop can expose a whole company's passwords.
+
+Now let's talk about Common Attack Types. The table on screen covers Phishing or smishing or vishing, Credential stuffing, Brute force or password spraying and Man-in-the-middle.
+
+Moving on to How Attacks Unfold. MITRE ATTandCK is a free, detailed knowledge base of real attacker tactics (goals like Initial Access, Persistence, Exfiltration) and techniques (specific methods like phishing or credential dumping). SOC teams use it to map detections and gaps. The table on screen covers 1. Reconnaissance, 2. Weaponisation, 3. Delivery and 4. Exploitation. Pro tip: Defenders win by breaking the chain early. Blocking a phishing email (Delivery) is far cheaper than recovering from ransomware (Actions on Objectives).
+
+Let's look at AI and the 2026 Threat Landscape. Key points to remember. One: AI-written phishing emails with perfect grammar and personal details. Two: Voice cloning and deepfake video used in CEO fraud and scam calls. Three: Faster discovery of vulnerabilities by attackers. Four: Attacks on AI systems themselves. For example: A finance officer receives a video call from someone who looks and sounds like the CFO, asking for an urgent transfer.
+
+In class, you'll do a quick activity: Map the attack. Then it's your turn with the practical: Threat landscape briefing. You'll research 3 recent cyber incidents, for each and map one incident to MITRE ATTandCK tactics. What you'll submit: A 2-page threat briefing with incident summaries, an ATTandCK mapping and recommendations.
+
+Let's recap. Today we covered threat actors and motives, malware types, common attacks, kill Chain and MITRE ATTandCK and AI-driven threats. Remember: avoid cracked software, break the chain early and verify urgent payment requests. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Social Engineering, Phishing and Fraud. See you there!

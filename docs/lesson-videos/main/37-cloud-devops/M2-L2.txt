@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M2-L2 — Users, Permissions, Packages, Services & SSH
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 2, Lesson 2: Users, Permissions, Packages, Services and SSH — administering a Linux server safely. By the end of this lesson, you'll be able to manage users, groups and sudo access, read and set file permissions and ownership, install software with package managers and manage services with systemd and connect securely with SSH keys. Let's get started.
+
+Next: Users, Groups and sudo. Linux is multi-user. Every file and process belongs to a user. Good administration means everyone (and every app) has only the access they need — the same least-privilege idea as cloud IAM. Pro tip: Run applications as dedicated non-root users (for example appuser). If the app is compromised, the attacker doesn't get root.
+
+Now let's talk about File Permissions. Follow along with the example on screen. The table on screen covers 4, 2, 1 and 750. Be careful: Never fix a permission problem with chmod 777. It lets anyone read, write and execute — a serious security hole.
+
+Moving on to Packages and Updates. Follow along with the example on screen. Pro tip: Patching is part of your responsibility under the shared responsibility model. Unpatched servers are a top cause of compromises.
+
+Let's look at Services with systemd. After creating a unit file: sudo systemctl daemon-reload andand sudo systemctl enable --now myapp. systemd restarts the app if it crashes and starts it on boot.
+
+Next: SSH and Server Hardening. Follow along with the example on screen. Key points to remember. One: Use SSH keys; disable password login. Two: Disable root login. Three: Restrict SSH in the cloud firewall to your IP. Four: Enable a host firewall. In the industry: Fresh internet-facing servers receive SSH login attempts within minutes. Hardening a new server is one of the first things any DevOps engineer does.
+
+In class, you'll do a quick activity: Permission puzzles. Then it's your turn with the practical: Harden a server. You'll launch an Ubuntu VM, create a sudo user, set up SSH key login and disable password and enable ufw and fail2ban; turn on unattended upgrades. What you'll submit: hardened server runbook with screenshots (no private keys or IPs you want kept private).
+
+Let's recap. Today we covered users, groups and sudo, file permissions, packages and updates, services with systemd and SSH and server hardening. Remember: run apps as non-root users, never chmod 777 and disable password SSH login. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Networking Fundamentals for DevOps. See you there!

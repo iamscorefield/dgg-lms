@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M3-L1 — Requirement Types & the BRD
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 3, Lesson 1: Requirement Types and the BRD — documenting what the business needs, clearly and completely. By the end of this lesson, you'll be able to classify business, stakeholder, solution and transition requirements, separate functional from non-functional requirements, write clear, testable requirement statements and structure a Business Requirements Document (BRD). Let's get started.
+
+Let's look at Types of Requirements. Requirements describe what a solution must do or be to deliver value. The BABOK® Guide groups them into four types, and knowing them helps you ask the right questions and spot gaps. The table on screen covers Business, Stakeholder, Solution and Solution.
+
+Next: Non-Functional Requirements. The table on screen covers Performance, Availability, Security and Privacy or compliance. Did you know: Non-functional requirements are often forgotten, then discovered painfully after launch, for example when a system crashes on salary day. Always ask about volumes, peak times and network conditions.
+
+Now let's talk about Writing Good Requirements. The table on screen covers Unambiguous, Testable, Atomic and Solution-neutral. Be careful: Avoid vague words like 'fast', 'easy', 'flexible', 'and so on', 'and or' and 'as appropriate'. If it can't be tested, it isn't a good requirement yet.
+
+Moving on to BRD Structure. The table on screen covers 1. Document control, 2. Executive summary, 3. Background and scope and 4. Stakeholders. Pro tip: Put a 1-page executive summary at the front. Most senior approvers won't read 40 pages.
+
+Let's look at Requirement Catalogue Format. Follow along with the example on screen. In the industry: Banks and large corporates in Nigeria often require formal BRDs signed off by business, IT, risk and compliance before development begins, especially for regulated products.
+
+In class, you'll do a quick activity: Requirement repair. Then it's your turn with the practical: BRD draft. You'll using your Module 2 To-Be process, draft a BRD, write at least 15 functional and 6 non-functional requirements and add transition requirements. What you'll submit: BRD draft with requirement catalogue and executive summary.
+
+Let's recap. Today we covered requirement types, non-functional requirements, writing good requirements, BRD structure and requirement catalogues. Remember: make every requirement testable, ask about peak volumes and lead with an executive summary. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: User Stories and Acceptance Criteria. See you there!

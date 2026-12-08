@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M1-L1 — What Cybersecurity Is: The CIA Triad & Core Principles
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 1, Lesson 1: What Cybersecurity Is: The CIA Triad and Core Principles — the foundation every security decision is built on. By the end of this lesson, you'll be able to define cybersecurity and why it matters to people, businesses and Nigeria, explain Confidentiality, Integrity and Availability with real examples, describe AAA, non-repudiation, least privilege and defence in depth and use basic risk vocabulary: asset, threat, vulnerability, risk, control. Let's get started.
+
+Moving on to Why Cybersecurity Matters. Banks, hospitals, schools, government agencies and small businesses all run on computers. When attackers break in, people lose money, privacy and trust — and services stop working. Cybersecurity is the practice of protecting systems, networks and data from attack, damage and unauthorised access. For example: A Lagos-based logistics company's systems are hit by ransomware on a Monday morning. Drivers can't see deliveries, customers can't track parcels and invoices can't be generated. Did you know: Nigeria's financial sector is one of the most targeted in Africa because of its size and rapid digital payment growth. Regulators like the CBN require banks and payment companies to run formal cybersecurity programmes.
+
+Let's look at The CIA Triad. The table on screen covers Confidentiality, Integrity and Availability. Pro tip: For every security incident or control, ask: which part of CIA does this affect? It's the first question in exams like CompTIA Security+ and in real incident triage.
+
+Next: Beyond CIA: AAA and Non-Repudiation. Together these let organisations control access and investigate incidents. Without logging (accounting), you may never know an attacker was inside. The table on screen covers Identification, Authentication, Authorisation and Accounting.
+
+Now let's talk about Key Security Principles. Key points to remember. One: Least privilege. Two: Defence in depth. Three: Zero trust. Four: Separation of duties.
+
+Moving on to Risk Vocabulary. The table on screen covers Asset, Threat, Vulnerability and Exploit.
+
+In class, you'll do a quick activity: CIA classification. Then it's your turn with the practical: Personal and small-business risk map. You'll list 6 assets you or a small business you know rely, for each, identify one threat, one vulnerability and the CIA impact and rate risk as low or medium or high. What you'll submit: A one-page risk map table with controls and proof (screenshot) of two quick wins applied.
+
+Let's recap. Today we covered why cybersecurity matters, confidentiality, integrity, availability, AAA and non-repudiation, least privilege, defence in depth, zero trust and risk vocabulary and control types. Remember: ask 'which part of CIA?' first, layer your defences and risk equals likelihood × impact. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: The Modern Threat Landscape: Actors, Malware and Attacks. See you there!

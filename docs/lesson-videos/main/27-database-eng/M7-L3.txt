@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M7-L3 — Replication, High Availability & Managed Databases
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 7, Lesson 3: Replication, High Availability and Managed Databases — keeping databases online and scaling reads. By the end of this lesson, you'll be able to explain streaming and logical replication, compare synchronous and asynchronous replication, describe failover and HA architectures and choose between self-managed and managed databases. Let's get started.
+
+Let's look at Why Replication. A single database server is a single point of failure. Replication keeps copies of data on other servers — for failover when the primary dies, for spreading read traffic, and for keeping a copy in another region. The table on screen covers Streaming, Logical, Synchronous and Asynchronous.
+
+Next: Read Replicas and Replication Lag. Follow along with the example on screen. Key points to remember. One: Send reports and analytics to replicas to protect the primary. Two: Replicas are read-only. Three: Async replicas can lag. Four: Read your own writes from the primary when freshness matters.
+
+Now let's talk about High Availability and Failover. Follow along with the example on screen. Did you know: Several major cloud providers now operate data centre regions in Africa (for example Johannesburg and Cape Town), and local providers operate Lagos data centres — useful for latency and data residency requirements.
+
+Moving on to Managed versus Self-Managed. The table on screen covers AWS RDS or Aurora, Google Cloud SQL or AlloyDB, Azure Database for PostgreSQL and Supabase or Neon. Pro tip: Most startups should start on a managed service. Self-managing PostgreSQL in production requires real DBA capacity — that's often why companies hire you.
+
+Let's look at Scaling Beyond One Primary. The table on screen covers Vertical scaling, Read replicas, Table partitioning and Caching. In the industry: Fast-growing Nigerian fintechs often move from a single database to replicas, partitioning and HA clusters as transaction volumes explode — exactly the work senior DBAs lead.
+
+In class, you'll do a quick activity: Design the architecture. Then it's your turn with the practical: Replication lab. You'll using Docker, set up a primary and a streaming replica, insert data on the primary and confirm it appears on the replica and measure replication lag under a bulk insert. What you'll submit: docker-compose file, lab screenshots and recommendation document.
+
+Let's recap. Today we covered replication types, read replicas and lag, HA and failover, managed versus self-managed and scaling techniques. Remember: read your own writes from primary, use proven HA tools and start managed. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Capstone: Production Database Deployment. See you there!

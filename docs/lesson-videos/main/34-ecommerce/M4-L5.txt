@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M4-L5 — Mini-Project: Operations Playbook
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 4, Lesson 5: Mini-Project: Operations Playbook — applying Modules 3 to 4 to run a store reliably. By the end of this lesson, you'll be able to integrate payments end to end in test mode, document inventory, shipping and fulfillment SOPs, simulate orders through the full workflow and present a professional operations playbook. Let's get started.
+
+Next: Project Brief. Create an Operations Playbook for your store: a document that would let a new staff member run day-to-day operations. Back it up with a working test-mode payment integration and simulated orders. The table on screen covers 1. Payments, 2. Security and fraud, 3. Inventory and 4. Shipping.
+
+Now let's talk about Writing Good SOPs. Follow along with the example on screen. Pro tip: Good SOPs are short, numbered, specific and include who, when and what to do if something goes wrong. Add screenshots for platform steps.
+
+Moving on to Order Simulation. The table on screen covers Normal Lagos order, Interstate order, Failed payment and Suspicious order. Be careful: Use test mode only for payment simulations. Never process real payments for project testing.
+
+Let's look at Assessment Rubric. The table on screen covers Payment integration and testing, Security and fraud controls, Inventory and shipping setup and Fulfillment and service SOPs. In the industry: Business owners value freelancers who don't just build a store but also hand over a clear operations playbook. It's a strong upsell and differentiator.
+
+Next: Presenting Your Playbook. Here are the key steps. One: Overview. Two: Demo a test order end to end. Three: Walk through key SOPs and controls. Four: Share simulation results and fixes. Did you know: Documented processes make a business easier to delegate, scale and even sell. Investors and buyers value well-run operations.
+
+In class, you'll do a quick activity: SOP peer test. Then it's your turn with the practical: Mini-project submission. You'll complete all 6 playbook sections, run all 6 simulation scenarios and document results and fix issues found. What you'll submit: operations playbook, simulation evidence and presentation.
+
+Let's recap. Today we covered playbook brief, writing SOPs, order simulation, rubric and presentation. Remember: keep SOPs short and numbered, test mode only and have someone else follow your SOPs. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Checkout Conversion Optimization, Upsells and Abandoned-Cart Recovery. See you there!

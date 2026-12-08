@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M3-L4 — Running Agile Projects in Jira
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 3, Lesson 4: Running Agile Projects in Jira — hands-on with the industry's most-used agile tool. By the end of this lesson, you'll be able to set up a Jira Scrum or Kanban project, create epics, stories, tasks and bugs, plan, run and complete a sprint and use boards, reports and filters. Let's get started.
+
+Let's look at Why Jira. Jira by Atlassian is one of the most widely used agile tools in tech companies, banks and agencies worldwide, Nigeria included. Many PM, Scrum Master and Product Owner job adverts list Jira experience. The free plan supports small teams, so you can practise for real. The table on screen covers Project, Epic, Story and Task or Sub-task.
+
+Next: Setting Up a Scrum Project. Here are the key steps. One: Sign up for Jira. Two: Create project to choose Scrum template. Three: Invite teammates. Four: Create epics for major features. Pro tip: Use clear, consistent issue names starting with a verb or user outcome, for example 'Pay school fees with card'. Avoid vague titles like 'Fix stuff'.
+
+Now let's talk about Running a Sprint. The table on screen covers Plan sprint, Start sprint, Daily work and Track. Be careful: Don't add lots of new work mid-sprint. If something urgent comes up, the Product Owner should agree on what comes out to make room.
+
+Moving on to Reports and Dashboards. The table on screen covers Burndown chart, Velocity chart, Sprint report and Cumulative flow.
+
+Let's look at Alternatives and Integrations. The table on screen covers Azure DevOps Boards, ClickUp or Monday.com or Asana, Trello and Linear. In the industry: Atlassian and other vendors increasingly add AI features to summarise issues, draft stories and generate reports. Learn the fundamentals first so you can judge whether the AI output is right.
+
+In class, you'll do a quick activity: Jira setup sprint. Then it's your turn with the practical: Jira project. You'll load your Lesson 2 backlog into Jira with epics and stories, estimate and order the backlog and plan and start a 1-week sprint with classmates. What you'll submit: jira project screenshots, burndown, sprint report and short reflection.
+
+Let's recap. Today we covered jira concepts, project setup, running sprints, reports and alternatives. Remember: use clear issue names, protect the sprint from new work and learn basic JQL. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Project Collaboration Toolkits and Stakeholder Communication. See you there!

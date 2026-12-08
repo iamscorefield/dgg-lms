@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M5-L3 — Conversion Funnels & Optimisation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 5, Lesson 3: Conversion Funnels and Optimisation — finding and fixing where users drop off. By the end of this lesson, you'll be able to build and read conversion funnels, diagnose drop-off causes with mixed methods, apply conversion rate optimisation (CRO) techniques and prioritise funnel improvements by impact. Let's get started.
+
+Now let's talk about What Is a Funnel. A funnel is the sequence of steps users take toward a goal. At every step some users drop off. Finding the biggest leaks — and fixing them — is one of the highest-impact things a product team can do. The table on screen covers Landing page visit, Sign-up started, Phone verified and BVN verified.
+
+Moving on to Diagnosing Drop-offs. The table on screen covers Segment the funnel, Session recordings, Error logs and Exit surveys. Pro tip: Always check technical causes first. Many 'UX problems' in Nigeria are actually OTP delivery failures, slow networks or third-party API downtime.
+
+Let's look at CRO Techniques. The table on screen covers Too many fields, Lack of trust, Unclear value and Fear of BVN sharing. Did you know: Showing a simple progress indicator ('Step 2 of 3') often increases completion of multi-step forms because users can see the end.
+
+Next: Prioritising Funnel Work. Here are the key steps. One: Find the step with the largest absolute drop-off. Two: Estimate impact. Three: Generate hypotheses for the cause. Four: Score ideas with ICE or RICE.
+
+Now let's talk about Ethical Optimisation. Be careful: Avoid dark patterns — hidden fees, pre-ticked consent boxes, fake countdown timers, making cancellation difficult. They may boost short-term numbers but destroy trust and can break consumer protection rules (FCCPC). In the industry: Growth PMs and CRO specialists are in demand across Nigerian fintech, e-commerce and ed-tech. Showing a funnel analysis with clear impact estimates is a strong portfolio piece.
+
+In class, you'll do a quick activity: Funnel maths. Then it's your turn with the practical: Funnel analysis and CRO plan. You'll define your product's activation funnel, use real data, test data or realistic estimates to populate it and identify the biggest drop-off and diagnose possible causes. What you'll submit: funnel analysis with diagnosis, scored CRO ideas and impact estimate.
+
+Let's recap. Today we covered funnels and conversion maths, diagnosing drop-offs, CRO techniques, prioritising funnel work and ethical optimisation. Remember: fix the biggest leak first, check technical causes and avoid dark patterns. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Retention, Cohorts and Growth Loops. See you there!

@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M3-L3 — Hierarchical Clustering, DBSCAN & Dimensionality Reduction
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 3, Lesson 3: Hierarchical Clustering, DBSCAN and Dimensionality Reduction — beyond k-means: flexible clustering, anomalies and PCA. By the end of this lesson, you'll be able to build and read dendrograms from hierarchical clustering, use DBSCAN to find irregular clusters and noise, reduce dimensions with PCA and interpret components and detect anomalies with unsupervised methods. Let's get started.
+
+Next: Hierarchical Clustering. Hierarchical (agglomerative) clustering starts with each point as its own cluster and repeatedly merges the closest pair, building a tree called a dendrogram. You don't need to choose k in advance — you cut the tree where it makes sense. The table on screen covers Ward, Complete, Average and Single.
+
+Now let's talk about DBSCAN: Density-Based Clustering. DBSCAN groups points that are densely packed and labels isolated points as noise (−1). It finds clusters of any shape and doesn't need k — but needs two parameters: eps (neighbourhood radius) and min_samples. For example: A Lagos logistics company runs DBSCAN on delivery GPS points to find dense demand hotspots (for example around Computer Village, Yaba, Lekki Phase 1) for placing pickup lockers — while scattered one-off deliveries become noise.
+
+Moving on to Principal Component Analysis (PCA). PCA turns many correlated features into a few uncorrelated principal components that capture most of the variation. Use it to visualise high-dimensional data, reduce noise and speed up models. Be careful: Always scale before PCA, and remember components are harder to explain to stakeholders than original features. Use loadings to describe them ('PC1 ≈ overall spending level').
+
+Let's look at Unsupervised Anomaly Detection. Follow along with the example on screen. The table on screen covers Statistical rules, DBSCAN noise, Isolation Forest and Local Outlier Factor. In the industry: Nigerian banks and payment companies combine unsupervised anomaly scores with rules and supervised models to flag unusual transactions for review — fraud teams then label them, creating data for future supervised models.
+
+Next: Choosing a Clustering Method. The table on screen covers Large dataset, round clusters, known rough k, Small–medium data, want a hierarchy, Irregular shapes, noise, geographic data and Soft membership probabilities. Pro tip: Try two methods and compare. If very different methods find similar groups, you can trust the structure more.
+
+In class, you'll do a quick activity: Read the dendrogram. Then it's your turn with the practical: Compare methods. You'll run k-means, hierarchical and DBSCAN on the same scaled dataset, compare cluster counts, sizes and silhouette scores and use PCA to visualise each result in 2D and interpret loadings. What you'll submit: comparison notebook with plots, metrics and a recommendation.
+
+Let's recap. Today we covered hierarchical clustering, DBSCAN, PCA, unsupervised anomaly detection and choosing a method. Remember: scale before PCA, use DBSCAN for locations and compare methods for robustness. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Association Rules and Market Basket Analysis. See you there!

@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M4-L2 — Data Modelling: ERDs, Relationships & Normalisation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 4, Lesson 2: Data Modelling: ERDs, Relationships and Normalisation — design databases that stay clean as your product grows. By the end of this lesson, you'll be able to model entities and relationships with an ERD, implement one-to-one, one-to-many and many-to-many relationships, normalise data to 3NF and know when to denormalise and plan migrations, soft deletes and audit fields. Let's get started.
+
+Next: From Features to Entities. A bad database design is expensive to fix later — every feature built on it inherits the mess. Ten minutes of modelling saves months of pain. Here are the key steps. One: List the nouns in your feature list. Two: Decide which nouns are entities. Three: Identify relationships between entities. Four: Draw an ERD. Pro tip: io, drawSQL or Excalidraw. Share them in pull requests so teammates can review your design before you code it.
+
+Now let's talk about Relationship Types. Follow along with the example on screen. The table on screen covers One-to-one, One-to-many, Many-to-many and Many-to-many with data. Pro tip: Store the unit price on order_items at the time of purchase. Product prices change; old orders must keep the price the customer actually paid.
+
+Moving on to Normalisation (1NF to 3NF). Normalisation removes duplicated data so each fact is stored once. The table on screen covers 1NF, 2NF and 3NF. For example: A shop stored customer phone numbers on every order. When a customer changed their number, old orders kept the wrong one and delivery riders called the wrong person.
+
+Let's look at IDs, Timestamps, Soft Deletes and Audit. The table on screen covers UUID or prefixed IDs, created_at, updated_at, deleted_at and created_by or updated_by. Be careful: Sequential IDs in URLs ( or orders or 1001, or orders or 1002) let attackers guess other records. Combine non-guessable IDs with proper authorisation checks.
+
+Next: Migrations. A migration is a versioned script that changes the database schema (add table, add column). Migrations live in Git, so every developer and every server gets the same schema in the same order. Key points to remember. One: Never edit a migration that has already run in production. Two: Make changes backward compatible. Three: Back up before big migrations. Four: ORMs like Prisma and Drizzle generate migrations for you.
+
+In class, you'll do a quick activity: Spot the design flaws. Then it's your turn with the practical: Model your capstone domain. You'll choose the domain for your Standard Tier mini-project, list entities, attributes and relationships and draw an ERD. What you'll submit: ERD image, migrations folder and a short design note explaining key decisions.
+
+Let's recap. Today we covered entities and ERDs, relationship types, normalisation to 3NF, IDs, timestamps, soft deletes, audit and migrations. Remember: store purchase-time prices, non-guessable IDs plus auth checks and never edit applied migrations. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: ORMs in Practice: Prisma or Drizzle with Node and Next.js. See you there!

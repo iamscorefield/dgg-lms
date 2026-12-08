@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M5-L4 — Deliverability, WhatsApp/SMS & Email Analytics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 5, Lesson 4: Deliverability, WhatsApp or SMS and Email Analytics — make sure messages land in the inbox — and prove their value. By the end of this lesson, you'll be able to set up SPF, DKIM and DMARC and maintain sender reputation, follow bulk sender requirements of major inbox providers, integrate WhatsApp and SMS into lifecycle marketing compliantly and measure and report email and messaging performance. Let's get started.
+
+Let's look at Deliverability Basics. The best email in the world is worthless in the spam folder. Deliverability is the technical and reputational foundation of email marketing. The table on screen covers SPF, DKIM, DMARC and Custom sending domain. Be careful: Google and Yahoo require bulk senders to authenticate email (SPF, DKIM, DMARC), offer one-click unsubscribe and keep spam complaints low. Unauthenticated bulk email increasingly gets rejected.
+
+Next: Protecting Sender Reputation. Key points to remember. One: Send only to consented, engaged subscribers. Two: Warm up new domains gradually. Three: Remove hard bounces immediately; suppress long-term inactive contacts. Four: Keep spam complaints under ~0.1%. Pro tip: ' re-engagement email before removing inactive subscribers improves list health and gives people a chance to stay.
+
+Now let's talk about WhatsApp and SMS Marketing. The table on screen covers WhatsApp Business app, WhatsApp Business Platform and SMS. Be careful: Sending unsolicited bulk SMS or WhatsApp messages can breach NCC Do-Not-Disturb rules, the NDPA and platform policies — and get your number banned. Always get opt-in.
+
+Moving on to Email and Messaging Metrics. The table on screen covers Delivery rate, Click rate, Click-to-open rate and Conversion rate. Pro tip: Use UTM parameters on email links so GA4 attributes visits and sales to specific emails and flows (Module 6).
+
+Let's look at Testing and Reporting. Key points to remember. One: A or B test subject lines, send times, offers and CTA placement. Two: Test one variable at a time with enough recipients. Three: Report monthly. Four: Tie email results to CRM or store data for true revenue impact. Did you know: Automated flows often generate a large share of email revenue from a small share of sends, because they're triggered by real behaviour.
+
+In class, you'll do a quick activity: Spam folder rescue. Then it's your turn with the practical: Deliverability and reporting setup. You'll set up a custom sending domain with SPF, DKIM and DMARC, verify records with an online checker and design a consented WhatsApp or SMS plan complementing your email flows. What you'll submit: DNS or authentication evidence, WhatsApp or SMS plan, A or B test results and report template.
+
+Let's recap. Today we covered email authentication, sender reputation, whatsApp and SMS marketing, email metrics and testing and reporting. Remember: authenticate your domain, suppress inactive contacts and always get opt-in for WhatsApp and SMS. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, Marketing Analytics (GA4), Attribution and Conversion Rate Optimization (CRO). See you there!

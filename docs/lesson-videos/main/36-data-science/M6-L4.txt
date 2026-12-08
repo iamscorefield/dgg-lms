@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M6-L4 — Model Interpretability, Fairness & Responsible AI
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 6, Lesson 4: Model Interpretability, Fairness and Responsible AI — explaining predictions and making sure models treat people fairly. By the end of this lesson, you'll be able to explain models globally and locally with SHAP and partial dependence, measure fairness across groups, recognise sources of bias in data and models and document models responsibly in line with Nigerian data protection law. Let's get started.
+
+Now let's talk about Why Interpretability Matters. When a model declines a loan or flags a transaction, people deserve to know why — and businesses need to trust and debug their models. Interpretability turns a black box into something stakeholders can question. The table on screen covers Global, Local and Model-intrinsic.
+
+Moving on to SHAP Values. SHAP (SHapley Additive exPlanations) uses game theory to split a prediction into contributions from each feature. Contributions add up from the average prediction to the individual prediction. For example: 'This applicant's predicted default risk is 31% versus an average of 8%. '
+
+Let's look at Partial Dependence. Follow along with the example on screen. Pro tip: Partial dependence shows how the predicted outcome changes as one feature changes, on average. Look for surprising shapes — they often reveal data problems or leakage.
+
+Next: Fairness and Bias. Follow along with the example on screen. The table on screen covers Historical bias, Representation bias, Measurement bias and Proxy features. Be careful: Removing a sensitive column doesn't remove bias if other features act as proxies. Measure outcomes by group and investigate differences.
+
+Now let's talk about Responsible AI and Documentation. Key points to remember. One: Lawful basis and purpose for personal data under the Nigeria Data Protection. Two: Data minimisation. Three: Fairness checks across relevant groups. Four: Human review for high-impact decisions and a route for customers to contest. In the industry: Regulators worldwide, and increasingly in Nigeria, expect automated decisions to be explainable and fair. Data scientists who can document and defend models are trusted with the highest-impact work.
+
+In class, you'll do a quick activity: Explain this decision. Then it's your turn with the practical: Explain and audit your model. You'll produce SHAP beeswarm and waterfall plots for your best model, create partial dependence plots for the top 3 features and run a fairness check across at least one group attribute with Fairlearn. What you'll submit: interpretability notebook, fairness table and model card.
+
+Let's recap. Today we covered why interpretability matters, SHAP values, partial dependence, fairness and bias and responsible AI and documentation. Remember: explain globally and locally, watch for proxy features and write a model card. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Text or Time-Series Mining and Predictive Pipeline Deployment Capstone. See you there!

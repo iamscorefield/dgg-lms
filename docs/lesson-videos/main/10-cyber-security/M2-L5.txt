@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M2-L5 — Basic Tier Mini-Project: Secure a Small Office
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 2, Lesson 5: Basic Tier Mini-Project: Secure a Small Office — assess and harden a real-world small business environment. By the end of this lesson, you'll be able to perform a basic security assessment of a small business, prioritise risks using likelihood and impact, produce a practical hardening plan using CIS Controls and communicate findings to a non-technical business owner. Let's get started.
+
+Moving on to The Brief. You've completed the Basic Tier. Now apply everything — CIA, threats, social engineering, networking, firewalls and identity — to secure a small business like the thousands of SMEs across Nigeria. Key points to remember. One: Asset inventory. Two: Risk assessment. Three: Network diagram. Four: Identity and access review.
+
+Let's look at Step 1: Inventory and Discovery. The table on screen covers Devices, Software and services, Data and People and roles. Pro tip: Use an interview questionnaire for the owner and staff. Many risks (shared passwords, no backups) are discovered by asking, not scanning.
+
+Next: Step 2: Risk Assessment. The table on screen covers Ransomware on the single records laptop with no backup, Default router password and Shared bank portal login.
+
+Now let's talk about Step 3: The Hardening Plan. The table on screen covers First 30 days, Days 31 to 60 and Days 61 to 90. Pro tip: Include rough costs (many controls are free) and who's responsible. Owners act on plans they can afford and understand.
+
+Moving on to Step 4: Report to the Owner. The table on screen covers Executive summary, Current state, Findings and Recommendations.
+
+In class, you'll do a quick activity: Owner role-play. Then it's your turn with the practical: Basic Tier mini-project submission. You'll complete the inventory, risk assessment and network diagrams for your chosen scenario, write the 30 to 60 to 90 day hardening plan with costs and create a payment verification procedure and a staff awareness one-pager. What you'll submit: security assessment report (PDF), current and proposed network diagrams, procedures and a 5-minute recorded presentation.
+
+Let's recap. Today we covered project brief, inventory and discovery, risk scoring, 30 to 60 to 90 hardening plan and reporting to an owner. Remember: ask before you scan, explain impact in money and downtime and quick wins first. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, Applied Cryptography, PKI and Secure Communications. See you there!

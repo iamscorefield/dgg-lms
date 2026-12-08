@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M7-L5 — Launching Your Data Science Career
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 7, Lesson 5: Launching Your Data Science Career — portfolio, interviews and finding roles locally and remotely. By the end of this lesson, you'll be able to map data science career paths and specialisations, build a portfolio and CV that stand out, prepare for technical and case interviews and plan continuous learning and job search. Let's get started.
+
+Moving on to Career Paths. Data science skills are valued across Nigerian banking, fintech, telecoms, FMCG, agritech, health, consulting and government — and by remote employers worldwide. The table on screen covers Junior Data Scientist, Data Scientist, Machine Learning Engineer and Decision or Product Data Scientist. Pro tip: Many people enter through data analyst roles and grow into data science. Domain knowledge — banking, health, agriculture — is a major advantage.
+
+Let's look at Portfolio That Gets Interviews. Key points to remember. One: 3 to 5 strong projects. Two: Each with a clear README. Three: At least one deployed app or API. Four: Clean, reproducible code. For example: "
+
+Next: Interviews. The table on screen covers Screening, SQL and Python, Statistics and Machine learning. Pro tip: Practise explaining technical ideas simply. '
+
+Now let's talk about Finding Roles and Growing. Key points to remember. One: Local. Two: Remote. Three: Communities. Four: Freelance. In the industry: Zindi, the African data science competition platform, has helped many Nigerian data scientists build visible portfolios and get hired. Competitions with African datasets make great talking points.
+
+Moving on to Your 90-Day Plan. The table on screen covers 1 to 30, 31 to 60 and 61 to 90. Did you know: Consistency beats intensity. One meaningful application, post or practice session every day adds up to a strong pipeline within three months.
+
+In class, you'll do a quick activity: Mock case interview. Then it's your turn with the practical: Career launch pack. You'll polish your GitHub with pinned projects and strong READMEs, rewrite your CV with 5 impact-focused data science bullets and publish a LinkedIn post or blog about your capstone. What you'll submit: portfolio links, updated CV, published post and 90-day plan.
+
+Let's recap. Today we covered career paths, portfolio that gets interviews, interviews, finding roles and growing and your 90-day plan. Remember: quantify impact, explain simply and be consistent. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. And that's the end of the course. Congratulations! Submit your capstone and claim your DGG Academy certificate. I'm proud of the work you've done. See you at the top!

@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M5-L2 — Network Scanning & Enumeration with Nmap
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 5, Lesson 2: Network Scanning and Enumeration with Nmap — discover hosts, ports and services — safely and accurately. By the end of this lesson, you'll be able to explain host discovery, port scanning and service detection, run and interpret common Nmap scans in your lab, enumerate services such as HTTP, SSH and SMB and scan responsibly with minimal disruption and clear records. Let's get started.
+
+Now let's talk about What Scanning Reveals. Scanning answers three questions: which hosts are alive, which ports are open, and what's running on them. Attackers do this constantly against the internet — defenders must know the answer first. The table on screen covers open, closed, filtered and open or filtered. Be careful: Only scan systems you own or are explicitly authorised to scan. org, which the Nmap project permits for light testing.
+
+Moving on to Essential Nmap Scans. Follow along with the example on screen. The table on screen covers -sn, -sS, -sT and -sV.
+
+Let's look at Reading the Results. Follow along with the example on screen. Key points to remember. One: Is each service expected?. Two: Are versions current or outdated?. Three: Are admin interfaces exposed. Four: Are plain-text protocols in use. Pro tip: Version numbers let you look up known vulnerabilities (CVEs) — the bridge to vulnerability assessment in the next lesson. But banners can be wrong or hidden, so validate before concluding.
+
+Next: Service Enumeration. Follow along with the example on screen. The table on screen covers HTTP or HTTPS, SSH, SMB and DNS.
+
+Now let's talk about Scanning Responsibly. Key points to remember. One: Confirm scope and authorisation before every scan. Two: Start gentle. Three: Notify the SOC or IT team of scan windows and your source. Four: Log commands, times and outputs. Did you know: Defenders run scans too: regular internal and external scans catch new exposures, such as a developer accidentally opening a database port to the internet.
+
+In class, you'll do a quick activity: Interpret the scan. Then it's your turn with the practical: Lab network scan and enumeration. You'll add Metasploitable 2, run host discovery, full TCP scans with version detection and a top-UDP and enumerate HTTP, SSH and SMB services with NSE scripts and tools. What you'll submit: saved Nmap outputs (-oA), enumeration notes and a prioritised findings table.
+
+Let's recap. Today we covered port states, essential Nmap scans, interpreting results, service enumeration and responsible scanning. Remember: scan only authorised targets, save outputs with -oA and gentle timing on production. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Vulnerability Scanning and Assessment. See you there!

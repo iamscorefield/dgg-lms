@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M3-L1 — Cryptography Foundations: Symmetric Encryption & Hashing
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 3, Lesson 1: Cryptography Foundations: Symmetric Encryption and Hashing — protect confidentiality and prove integrity. By the end of this lesson, you'll be able to explain plaintext, ciphertext, keys and algorithms, describe symmetric encryption (AES, ChaCha20) and modes like GCM, explain hashing, its properties and common algorithms and use OpenSSL and command-line tools to encrypt and hash files. Let's get started.
+
+Let's look at Why Cryptography. Cryptography is the maths that keeps your bank app, WhatsApp chats and card payments private and tamper-proof. Security professionals don't need to invent algorithms — but they must choose, configure and use them correctly. Be careful: Never 'roll your own crypto' or rely on secret algorithms. Use well-tested, standard libraries and algorithms.
+
+Next: Symmetric Encryption. Symmetric encryption uses the same key to encrypt and decrypt. It's fast, so it's used for bulk data: disks, files, databases and the data inside TLS connections. The table on screen covers AES-128 or AES-256, ChaCha20-Poly1305, 3DES and DES, RC4. Pro tip: The hardest part of symmetric crypto is key distribution: how do two parties share a secret key safely? Asymmetric cryptography (next lesson) solves this.
+
+Now let's talk about Hashing. A hash function turns any input into a fixed-length fingerprint. It's one-way: you can't get the input back from the hash. The table on screen covers Deterministic, One-way, Avalanche effect and Collision-resistant. For example: A software vendor publishes the SHA-256 hash of its installer. After downloading, you compute the hash. If it matches, the file wasn't altered or corrupted in transit.
+
+Moving on to Hands-On with OpenSSL. Follow along with the example on screen. Pro tip: For real file and disk encryption, use mature tools: BitLocker (Windows), FileVault (macOS), LUKS (Linux), 7-Zip AES-256 or age for files. OpenSSL here is for learning.
+
+Let's look at HMAC and Encoding versus Encryption. An HMAC combines a hash with a secret key to prove both integrity and authenticity. Paystack webhooks, API request signing and JWTs (HS256) use HMACs. The table on screen covers Encoding, Encryption and Hashing. Be careful: Base64 is NOT encryption. Credentials 'protected' with Base64 are effectively plain text — a common finding in security assessments.
+
+In class, you'll do a quick activity: Crypto or not?. Then it's your turn with the practical: Crypto lab. You'll hash files and demonstrate the avalanche effect, encrypt and decrypt a file with AES-256 using OpenSSL; show that and verify a downloaded tool's SHA-256 hash against the vendor's published value. What you'll submit: lab write-up with commands, outputs and explanations, plus confirmation of disk encryption (no keys shown).
+
+Let's recap. Today we covered crypto vocabulary, symmetric encryption and modes, hashing, openSSL hands-on and HMAC and encoding versus encryption. Remember: never roll your own crypto, avoid MD5, SHA-1, DES, ECB and base64 is not encryption. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Asymmetric Cryptography, Key Exchange and Digital Signatures. See you there!

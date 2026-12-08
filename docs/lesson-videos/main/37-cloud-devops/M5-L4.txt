@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M5-L4 — Building a Production VPC Environment with Terraform
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 5, Lesson 4: Building a Production VPC Environment with Terraform — network, compute, load balancer and database — all as code. By the end of this lesson, you'll be able to design a multi-AZ VPC with public and private subnets, provision a load-balanced application tier, provision a private managed database and apply security, tagging and cost controls in code. Let's get started.
+
+Next: The Target Architecture. This lesson brings everything together: a classic, production-ready three-tier AWS architecture built entirely with Terraform — the same pattern used by countless Nigerian and global SaaS products.
+
+Now let's talk about The Network Layer. Follow along with the example on screen. Be careful: NAT gateways cost money every hour plus data charges. For learning labs, apply, test and destroy the same day — or use VPC endpoints and a single NAT.
+
+Moving on to Security Groups as Code. Follow along with the example on screen. Pro tip: Referencing security groups instead of IP ranges means rules stay correct as instances scale up and down.
+
+Let's look at App Tier and Database. Follow along with the example on screen. Key points to remember. One: ALB with an HTTPS listener using an ACM certificate; HTTP redirects. Two: Target group with a or health check. Three: App. Four: RDS Postgres in database subnets.
+
+Next: Cost, Tags and Teardown. Use default_tags on the provider so every resource carries Project, Environment and Owner tags. Set an AWS Budget alarm before you start, and run terraform destroy at the end of each lab session. The table on screen covers NAT gateway, ALB, RDS db.t4g.micro single-AZ and ECS Fargate small task. In the industry: Being able to explain this architecture — and why each piece is where it is — is a staple of cloud engineering interviews and the AWS Solutions Architect Associate exam.
+
+In class, you'll do a quick activity: Architecture walk-through. Then it's your turn with the practical: Build the environment. You'll set a budget alarm first, write modules for network, app and deploy your containerised app behind the ALB with HTTPS and a Route. What you'll submit: terraform repo with modules, architecture diagram, screenshots, Checkov or Infracost output and destroy confirmation.
+
+Let's recap. Today we covered target three-tier architecture, network layer, security groups as code, app tier and database and cost, tags and teardown. Remember: reference security groups, not IPs, keep databases private and destroy lab environments. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, Container Orchestration, Load Balancing and Auto-Scaling. See you there!

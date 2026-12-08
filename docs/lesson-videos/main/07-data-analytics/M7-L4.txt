@@ -1,0 +1,20 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M7-L4 — Advance Tier Capstone Case Study & Career Launch
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 7, Lesson 4: Advance Tier Capstone Case Study and Career Launch — deliver an end-to-end business analysis — then turn it into job offers. By the end of this lesson, you'll be able to complete an end-to-end capstone using SQL, Python and a BI dashboard, present a business recommendation with measurable impact, build a portfolio, CV and LinkedIn profile that get interviews and prepare for analyst interviews and plan your career path. Let's get started.
+
+Now let's talk about The Capstone Brief. This is your proof of skill. You'll take a business from question to decision using everything in this course — the same way you'll work in a real analyst job. Key points to remember. One: SMART question, stakeholders and KPI framework. Two: Data in a SQL database; extraction with joins, CTEs and window functions. Three: Python cleaning pipeline with validation. Four: EDA, statistics.
+
+Moving on to Capstone Plan. The table on screen covers 1, 2, 3 and 4. Pro tip: Choose a question you're genuinely curious about, ideally in the industry you want to work in. Your enthusiasm shows in interviews, and domain relevance makes your project memorable.
+
+Let's look at Portfolio, CV and LinkedIn. The table on screen covers Portfolio, Case study write-up, CV and LinkedIn.
+
+Next: Interviews and Career Paths. The table on screen covers Screening, Technical test, Case study and Portfolio presentation. In the industry: Microsoft PL-300 (Power BI Data Analyst), Google Data Analytics Certificate, Tableau Desktop Specialist, and later dbt or cloud data certifications.
+
+Now let's talk about Your 90-Day Job Search Plan. Here are the key steps. One: Days 1 to 14. Two: Days 15 to 45. Three: Days 46 to 75. Four: Days 76 to 90.
+
+Moving on to Capstone Submission and Demo Day. Key points to remember. One: Maven Analytics Data Playground and Kaggle. Two: NovyPro. Three: DataLemur and StrataScratch. Four: Microsoft PL-300 study guide. In the industry: A capstone that shows the full journey — messy data to a clear, quantified recommendation — is exactly what hiring managers want to see.
+
+In class, you'll do a quick activity: Demo day. Then it's your turn with the practical: Advance Tier capstone and career pack. You'll complete the capstone meeting every checklist item, publish the GitHub repo, dashboard and record a 10-minute presentation video. What you'll submit: capstone repo, dashboard, slides, case study, presentation video, updated CV or LinkedIn or portfolio and job search tracker.
+
+Let's recap. Today we covered capstone brief and checklist, capstone plan, portfolio, CV and LinkedIn, interviews and career paths and 90-day job search plan. Remember: pick a question in your target industry, quantify every CV bullet and analyse your own job search funnel. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. And that's the end of the course. Congratulations! Submit your capstone and claim your DGG Academy certificate. I'm proud of the work you've done. See you at the top!

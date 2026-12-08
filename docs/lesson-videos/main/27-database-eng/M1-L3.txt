@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M1-L3 — Relationships: One-to-One, One-to-Many & Many-to-Many
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 1, Lesson 3: Relationships: One-to-One, One-to-Many and Many-to-Many — linking tables correctly with foreign keys. By the end of this lesson, you'll be able to identify 1:1, 1:N and M:N relationships, implement each with foreign keys, build junction (bridge) tables and choose ON DELETE behaviour. Let's get started.
+
+Moving on to Relationship Types. Relationships describe how entities connect. Modelling them correctly prevents duplicated data and makes queries natural. Every relationship you'll ever design is one of three types. The table on screen covers One-to-one, One-to-many and Many-to-many.
+
+Let's look at One-to-Many. Follow along with the example on screen. Pro tip: The foreign key always goes on the 'many' side. ' — if yes, Y gets the X_id column.
+
+Next: Many-to-Many with Junction Tables. Follow along with the example on screen. Did you know: Junction tables often carry their own data — like grade, enrolled_at or quantity. In e-commerce, order_items is the junction between orders and products, storing quantity and unit price.
+
+Now let's talk about One-to-One. Follow along with the example on screen. Key points to remember. One: Use when splitting optional or sensitive data. Two: Implement with a foreign key that is also UNIQUE. Three: Keeps the main table lean and lets you restrict access to sensitive. Four: If data is always needed together, consider just one table.
+
+Moving on to ON DELETE and Referential Integrity. The table on screen covers RESTRICT or NO ACTION, CASCADE, SET NULL and SET DEFAULT. Be careful: CASCADE on the wrong relationship can wipe out thousands of rows with one DELETE. Never cascade from customers to transactions in a financial system.
+
+In class, you'll do a quick activity: Name the relationship. Then it's your turn with the practical: Relationships in school_db. You'll add courses and an enrollments junction table, link students to departments and add a 1. What you'll submit: updated schema.sql and a short note explaining each relationship and ON DELETE choice.
+
+Let's recap. Today we covered relationship types, one-to-many, many-to-many junction tables, one-to-one and ON DELETE options. Remember: FK goes on the many side, junction tables carry extra data and be careful with CASCADE. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: ER Modelling and Schema Design. See you there!

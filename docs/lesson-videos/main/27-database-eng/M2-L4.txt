@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M2-L4 — UPDATE, DELETE & Aggregation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 2, Lesson 4: UPDATE, DELETE and Aggregation — changing data safely and summarising it. By the end of this lesson, you'll be able to update and delete rows safely, use soft deletes where appropriate, summarise data with COUNT, SUM, AVG, MIN, MAX and group results with GROUP BY and filter groups with HAVING. Let's get started.
+
+Let's look at UPDATE Safely. UPDATE and DELETE are where real damage happens. A missing WHERE clause can change every row in a table. Professionals follow a safe change routine every time.
+
+Next: DELETE and Soft Deletes. Follow along with the example on screen. Be careful: Never run UPDATE or DELETE without a WHERE clause on production unless you truly mean every row. Many tools (like DBeaver) can warn you — turn that on.
+
+Now let's talk about Aggregate Functions. Follow along with the example on screen. The table on screen covers COUNT, COUNT, SUM and AVG.
+
+Moving on to GROUP BY and HAVING. Follow along with the example on screen. Pro tip: WHERE filters rows before grouping; HAVING filters groups after aggregation. Every non-aggregated column in SELECT must be in GROUP BY.
+
+Let's look at Reporting Patterns. The table on screen covers Sales per month, Top 5 products, Customers with 3+ orders and Pass rate per course. In the industry: ' — come down to filtered, grouped aggregates. These queries are daily work for DB developers and analysts.
+
+In class, you'll do a quick activity: Safe change drill. Then it's your turn with the practical: Data changes and reports. You'll add soft delete to one table and update queries to respect it, write 5 safe UPDATE or DELETE scripts using transactions and write 8 aggregate reports. What you'll submit: changes.sql, reports.sql and result screenshots.
+
+Let's recap. Today we covered safe UPDATE, DELETE and soft deletes, aggregate functions, GROUP BY and HAVING and reporting patterns. Remember: preview, transact, verify, WHERE before, HAVING after and consider soft deletes. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Design and Build a Normalized Database. See you there!

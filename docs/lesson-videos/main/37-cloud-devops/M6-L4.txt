@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M6-L4 — EKS, Helm, GitOps & Deployment Strategies
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 6, Lesson 4: EKS, Helm, GitOps and Deployment Strategies — running Kubernetes in production on AWS. By the end of this lesson, you'll be able to provision a managed EKS cluster, package applications with Helm charts, deploy continuously with GitOps (Argo CD) and apply rolling, blue or green and canary strategies in Kubernetes. Let's get started.
+
+Next: Managed Kubernetes. Running your own control plane is hard. Amazon EKS, Google GKE and Azure AKS run it for you so you can focus on workloads. The table on screen covers EKS plus managed node groups, EKS Auto Mode or Fargate, GKE Autopilot and AKS. Be careful: 10 or hour (~$73 or month) plus nodes, load balancers and NAT. Build, test, screenshot and destroy in one session for labs.
+
+Now let's talk about Helm Charts. Helm is Kubernetes' package manager. A chart templates your manifests; a values file customises them per environment. Install third-party software (ingress-nginx, cert-manager, Prometheus) with one command.
+
+Moving on to GitOps with Argo CD. With GitOps, a Git repo holds the desired state of the cluster. A controller like Argo CD or Flux continuously syncs the cluster to match Git. Deploying means merging a PR that changes an image tag. Here are the key steps. One: CI builds and pushes shop-api. Two: CI. Three: Reviewer approves and merges. Four: Argo CD detects the change and syncs the cluster. Pro tip: GitOps means CI doesn't need cluster admin credentials — the cluster pulls changes. That's a big security win.
+
+Let's look at Deployment Strategies in Kubernetes. Follow along with the example on screen. The table on screen covers Rolling update, Recreate, Blue or green and Canary. In the industry: Helm, Argo CD and progressive delivery appear frequently in senior DevOps and platform engineering job descriptions. Platform teams build these 'golden paths' so product teams deploy safely.
+
+Next: Production Readiness Checklist. Key points to remember. One: Cluster and node groups defined in Terraform. Two: Multiple AZs; PodDisruptionBudgets; minReplicas ≥ 2. Three: Probes, requests or limits on every container. Four: Ingress with TLS; network policies; RBAC.
+
+In class, you'll do a quick activity: Strategy match. Then it's your turn with the practical: Helm plus GitOps. You'll create a Helm chart for your API with values for staging, install Argo CD on your local cluster and point Argo CD at your GitOps repo and deploy via a PR. What you'll submit: helm chart, GitOps repo, Argo CD screenshots of sync and rollback.
+
+Let's recap. Today we covered managed Kubernetes, helm charts, gitOps with Argo CD, deployment strategies in Kubernetes and production readiness checklist. Remember: destroy EKS labs the same day, deploy by pull request and maxUnavailable: 0 for critical services. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Production Monitoring, Incident Recovery and Cloud DevOps Capstone. See you there!

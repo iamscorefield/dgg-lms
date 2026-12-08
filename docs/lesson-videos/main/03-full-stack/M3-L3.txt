@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M3-L3 — Middleware, Validation & Error Handling
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 3, Lesson 3: Middleware, Validation and Error Handling — make your API safe, predictable and easy to debug. By the end of this lesson, you'll be able to explain and write Express middleware, validate requests with Zod schemas, handle errors centrally with consistent responses and add security middleware: CORS, Helmet, rate limiting and logging. Let's get started.
+
+Next: What Is Middleware. Middleware are functions that run between the request arriving and the response leaving — like security checks at an airport before you reach the gate.
+
+Now let's talk about Validation with Zod. Follow along with the example on screen.
+
+Moving on to Centralised Error Handling. Follow along with the example on screen. Did you know: In Express 5, errors thrown inside async route handlers are automatically passed to your error handler.
+
+Let's look at Security Middleware. Follow along with the example on screen. The table on screen covers helmet, cors, Body size limit and Rate limiting.
+
+Next: Logging and Request IDs. When a customer says 'my payment failed at 2:14pm', you need logs to find out why. Use a structured logger like pino and attach a request ID to each request. Be careful: Never log passwords, full card numbers, BVNs, PINs or tokens. Under the NDPA 2023, logs containing personal data must be protected too.
+
+In class, you'll do a quick activity: Break the API. Then it's your turn with the practical: Harden your API. You'll add Zod schemas and a validate middleware to all create or update, add AppError and a central error handler with consistent error JSON and add helmet, cors. What you'll submit: updated API repo with validation, central errors, security middleware and structured logging.
+
+Let's recap. Today we covered how middleware works, zod validation, central error handling, security middleware and structured logging and request IDs. Remember: validate and whitelist all input, money in kobo and never leak stack traces or log secrets. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Professional API Design: Docs, Testing and Versioning. See you there!

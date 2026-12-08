@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M3-L4 — Procedural Textures, Image Textures & Labels
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 3, Lesson 4: Procedural Textures, Image Textures and Labels — adding brand artwork and infinite detail. By the end of this lesson, you'll be able to build procedural textures with noise and patterns, apply brand labels and logos accurately, combine image and procedural textures and use bump and displacement for surface detail. Let's get started.
+
+Let's look at Procedural versus Image Textures. Image textures use photos or artwork. Procedural textures are generated mathematically by nodes — infinitely scalable with no seams. Professionals combine both. The table on screen covers Image texture and Procedural.
+
+Next: Procedural Building Blocks. The table on screen covers Noise Texture, Voronoi Texture, Wave Texture and Gradient Texture. For example: 35) to Roughness. The surface gains realistic, uneven gloss.
+
+Now let's talk about Applying Labels and Logos. Here are the key steps. One: Get the label artwork from the client. Two: Separate label faces as their own material slot or object. Three: Unwrap with cylinder or cube projection and match the artwork's aspect ratio. Four: Add an Image Texture node with the artwork to Base Color. Be careful: Never stretch or redraw a client's logo. Use their official files and check alignment carefully — brand teams will notice any distortion.
+
+Moving on to Bump, Normal and Displacement. The table on screen covers Bump, Normal map and Displacement. Pro tip: Use bump or normal maps for small detail (embossed logos, fabric weave) and true displacement only for large, visible changes in silhouette.
+
+Let's look at Texture Resolution and Organisation. Key points to remember. One: Use 2K–4K textures for hero products; smaller for background props. Two: Keep textures in a or textures folder with relative paths. Three: Pack resources before sending files. Four: Name image nodes and materials clearly. In the industry: Packaging agencies use 3D mockups to show clients new label designs before printing. Fast, accurate label application is a valuable service for print and design studios.
+
+In class, you'll do a quick activity: Procedural challenge. Then it's your turn with the practical: Branded product. You'll design or obtain label artwork for your product, apply the label accurately with correct UVs and materials and add an embossed logo or texture with bump or normal. What you'll submit: branded product file, label artwork and 2 hero renders.
+
+Let's recap. Today we covered procedural versus image textures, procedural building blocks, applying labels and logos, bump, normal and displacement and resolution and organisation. Remember: use official brand files, bump for small detail and pack resources. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Studio Lighting, Camera Framing and Photorealistic Rendering. See you there!

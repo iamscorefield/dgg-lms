@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M6-L1 — Automation Fundamentals & Your First Zapier AI Workflows
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 6, Lesson 1: Automation Fundamentals and Your First Zapier AI Workflows — triggers, actions and AI steps that work while you sleep. By the end of this lesson, you'll be able to explain triggers, actions, filters and data mapping, identify high-value processes to automate, build multi-step Zapier workflows with AI steps and test, monitor and document automations. Let's get started.
+
+Let's look at How Automation Works. Prompting saves minutes. Automation saves hours every week — forever. When you connect AI to your apps, work happens without anyone opening a chat window. The table on screen covers Trigger, Action, AI step and Filter or condition.
+
+Next: What to Automate. Key points to remember. One: Repetitive. Two: Rule-based or AI-classifiable. Three: Involves copying data between apps. Four: Has clear inputs and outputs. Be careful: Don't automate final decisions that seriously affect people (hiring, loans, firing) with AI alone. Use AI to assist and keep a human decision-maker.
+
+Now let's talk about Building in Zapier. Follow along with the example on screen. Here are the key steps. One: Create a Zap and choose the trigger app or event. Two: Test the trigger to pull sample data. Three: Add an AI step. Four: Ask for structured output.
+
+Moving on to Zapier Features to Know. The table on screen covers Zaps, Tables, Interfaces and Agents. Pro tip: Zapier's free tier is limited (tasks and steps). Design efficient Zaps — filter early so unnecessary runs don't consume tasks.
+
+Let's look at Testing, Monitoring and Documentation. Key points to remember. One: Test with realistic data including edge cases. Two: Check Zap History regularly for errors. Three: Set error notifications to your email. Four: Add human review for AI outputs before they reach customers. Did you know: Starting with 'AI drafts, human sends' builds trust. Once accuracy is proven over weeks, you can safely automate more steps.
+
+In class, you'll do a quick activity: Process mapping. Then it's your turn with the practical: AI lead and enquiry handler. You'll create a Google Form for a Nigerian business enquiry page, build a Zapier workflow and test with 10 varied enquiries including edge cases. What you'll submit: working Zap (screenshots), test results for 10 enquiries, documentation and demo video.
+
+Let's recap. Today we covered triggers, actions and AI steps, choosing what to automate, building Zaps, key Zapier features and testing and documentation. Remember: filter early to save tasks, AI drafts, humans send — at first and document every automation. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Advanced Automation with Make. See you there!

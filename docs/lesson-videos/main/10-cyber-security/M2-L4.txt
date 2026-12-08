@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M2-L4 — Identity Hygiene: Passwords, MFA, Passkeys & Access Control
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 2, Lesson 4: Identity Hygiene: Passwords, MFA, Passkeys and Access Control — identity is the new perimeter. By the end of this lesson, you'll be able to apply modern password guidance and password managers, compare MFA methods and explain why passkeys resist phishing, implement least privilege with access control models and manage the identity lifecycle: joiners, movers and leavers. Let's get started.
+
+Now let's talk about Why Identity Matters Most. Most breaches involve stolen or misused credentials. Attackers increasingly 'log in' rather than 'break in'. Protecting identities is therefore one of the highest-impact things a defender can do. The table on screen covers Credential stuffing, Password spraying, Phishing for credentials and MFA fatigue.
+
+Moving on to Modern Password Guidance. Key points to remember. One: Length beats complexity. Two: Unique password for every account. Three: Use a password manager. Four: Check passwords against breached lists. For example: '.
+
+Let's look at Multi-Factor Authentication and Passkeys. Passkeys use public-key cryptography: your device keeps a private key, the website stores the public key. A fake website can't use it because the passkey is tied to the real domain — so phishing pages fail. The table on screen covers SMS OTP, Email OTP, Authenticator app and Push with number matching. Pro tip: Protect admin, email, finance and cloud accounts with phishing-resistant MFA first. Those are the accounts attackers want most.
+
+Next: Access Control Models. Key points to remember. One: Separate admin accounts from daily-use accounts. Two: Privileged Access Management. Three: Conditional access. Four: Single sign-on.
+
+Now let's talk about The Identity Lifecycle. The table on screen covers Joiner, Mover, Leaver and Review. Be careful: Former staff with active accounts are a serious risk. Many organisations discover months later that ex-employees could still log in to email, cloud storage or payment portals.
+
+In class, you'll do a quick activity: Access matrix. Then it's your turn with the practical: Identity hardening. You'll install a password manager and migrate your 5 most important accounts, enable passkeys or authenticator-app MFA on email and one other key account and check your email on Have I Been Pwned and act on results. What you'll submit: screenshots of MFA or passkey setup (hide secrets), Linux RBAC configuration evidence and a JML checklist.
+
+Let's recap. Today we covered identity-based attacks, modern password guidance, MFA and passkeys, access control models and identity lifecycle. Remember: unique passphrases plus password manager, phishing-resistant MFA for admins and disable leavers on day one. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Basic Tier Mini-Project: Secure a Small Office. See you there!

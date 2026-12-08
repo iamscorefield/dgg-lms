@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M5-L2 — Segmentation & Personalisation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 5, Lesson 2: Segmentation and Personalisation — send the right message to the right person at the right time. By the end of this lesson, you'll be able to segment lists by demographics, behaviour and lifecycle stage, use tags, custom fields and RFM analysis, personalise content dynamically and measure the impact of segmentation. Let's get started.
+
+Now let's talk about Why Segment. Sending the same email to everyone is like shouting in a market. Segmentation lets you speak to each group about what they actually care about — and results improve dramatically. The table on screen covers Demographic or firmographic, Behavioural, Purchase history and Lifecycle stage.
+
+Moving on to Tags, Fields and Data Collection. Key points to remember. One: Custom fields. Two: Tags. Three: Progressive profiling. Four: Preference centre. Pro tip: Ask subscribers what they want: 'Click the topic you care about most' in a welcome email automatically tags them and improves future relevance.
+
+Let's look at RFM Analysis. The table on screen covers Recency, Frequency and Monetary.
+
+Next: Personalisation. The table on screen covers Basic, Location, Behavioural and Dynamic content blocks. Be careful: Always set fallbacks for personalisation (for example 'Hi there' if no name).
+
+Now let's talk about Measuring Segmentation Impact. The table on screen covers Click rate, Conversion rate and revenue per email, Unsubscribe rate and Spam complaint rate. Did you know: Segmented campaigns routinely achieve much higher click and conversion rates than one-size-fits-all blasts, because each message is more relevant.
+
+In class, you'll do a quick activity: RFM sorting. Then it's your turn with the practical: Segmentation strategy. You'll define 6 segments for your case-study business, set up tags or custom fields and a preference question and run an RFM analysis on real or sample purchase data in Google. What you'll submit: segment map, ESP tag or field setup, RFM spreadsheet, 3 segmented emails and measurement plan.
+
+Let's recap. Today we covered why segment, tags, fields and data collection, RFM analysis, personalisation and measuring impact. Remember: ask subscribers what they want, use clicks over opens and always set personalisation fallbacks. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Automation Sequences and Lifecycle Marketing. See you there!

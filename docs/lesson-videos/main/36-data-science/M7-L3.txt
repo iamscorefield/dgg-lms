@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M7-L3 — Deploying Predictive Pipelines & MLOps
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 7, Lesson 3: Deploying Predictive Pipelines and MLOps — from notebook to a model people can actually use. By the end of this lesson, you'll be able to refactor notebooks into reproducible training pipelines, serve models through a FastAPI endpoint and a Streamlit app, containerise and deploy a model service and monitor models for data drift and performance decay. Let's get started.
+
+Next: From Notebook to Pipeline. A model in a notebook helps nobody. Deployment puts predictions where decisions happen — a loan app, a CRM, a dashboard. MLOps keeps those models reliable over time. Pro tip: train). If it only works by clicking through a notebook, it isn't reproducible.
+
+Now let's talk about Serving with FastAPI. A REST API lets any system — a mobile app, CRM or batch job — request predictions. Pydantic validates inputs so bad data is rejected clearly.
+
+Moving on to Apps, Containers and Hosting. Follow along with the example on screen. The table on screen covers Streamlit Community Cloud or Hugging Face Spaces, Docker plus Render or Railway or Fly.io, AWS SageMaker or GCP Vertex AI or Azure ML and Batch scoring.
+
+Let's look at Monitoring and Retraining. Tools like Evidently, MLflow and cloud ML platforms help track drift and versions. Set a retraining policy — scheduled (for example monthly) or triggered by drift or performance drops. The table on screen covers Data drift, Prediction drift, Performance and Data quality. Be careful: Naira devaluation and inflation can shift money-based features quickly. A model trained on 2024 prices may misjudge 2026 customers — monitor and retrain.
+
+Next: MLOps Practices. Key points to remember. One: Version code. Two: Automated tests for data checks and prediction function. Three: CI pipeline that trains or tests on changes. Four: Model cards and approval before production. In the industry: Data scientists who can deploy and monitor their own models are far more valuable than those who stop at notebooks.
+
+In class, you'll do a quick activity: Deployment design. Then it's your turn with the practical: Deploy your model. You'll refactor your best model into src or scripts that train and save, build a FastAPI endpoint with input validation and test it and build a Streamlit app and deploy it free. What you'll submit: repo with scripts, API, Dockerfile, live app link and drift report.
+
+Let's recap. Today we covered from notebook to pipeline, serving with FastAPI, apps, containers and hosting, monitoring and retraining and MLOps practices. Remember: train from scripts, validate API inputs and monitor drift after launch. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Capstone: End-to-End Predictive Analytics Solution. See you there!

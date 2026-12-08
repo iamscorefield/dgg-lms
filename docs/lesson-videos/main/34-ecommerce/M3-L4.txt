@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M3-L4 — Multi-Currency & Cross-Border Selling
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 3, Lesson 4: Multi-Currency and Cross-Border Selling — selling beyond Nigeria the right way. By the end of this lesson, you'll be able to plan international selling markets, set up multi-currency pricing and payments, understand cross-border shipping and duties basics and handle FX and legal considerations responsibly. Let's get started.
+
+Let's look at Why Sell Internationally. Nigerian products such as fashion, hair, skincare, art, food items and digital products have strong demand in the diaspora (UK, US, Canada) and across Africa. Selling abroad can bring foreign currency revenue and higher margins. The table on screen covers Diaspora demand, African markets, Digital products and B2B exports.
+
+Next: Multi-Currency Setup. The table on screen covers Display currency, Pricing, Payment acceptance and Settlement. Pro tip: Set international prices to cover higher shipping, payment fees and returns risk. Diaspora customers expect to pay more than local prices.
+
+Now let's talk about Cross-Border Shipping and Duties. The table on screen covers Carriers, Restricted items, Customs duties and Documentation. Be careful: Never under-declare item values or mislabel goods to avoid duties. It's illegal and can lead to seized packages and penalties.
+
+Moving on to FX, Legal and Tax Considerations. Key points to remember. One: FX. Two: Stripe. Three: Foreign entities. Four: Comply with CBN foreign exchange rules for receiving and repatriating funds. In the industry: Successful Nigerian brands selling abroad often start with diaspora customers via Instagram and a multi-currency store, then partner with UK or US fulfilment services to cut delivery times.
+
+Let's look at International Selling Checklist. Key points to remember. One: Choose 1 to 2 target markets first. Two: Confirm gateway supports those currencies or cards. Three: Set market-specific prices. Four: Get shipping quotes and set rates. Did you know: Digital products avoid shipping and customs entirely, which makes them one of the easiest ways for Nigerian creators to earn internationally.
+
+In class, you'll do a quick activity: Market selection. Then it's your turn with the practical: International selling plan. You'll choose your first international market, set up multi-currency display and set market prices covering all costs. What you'll submit: international selling plan with pricing, shipping and policy updates.
+
+Let's recap. Today we covered international opportunities, multi-currency setup, shipping and duties, FX, legal and tax and international checklist. Remember: start with 1 to 2 markets, never under-declare values and get legal or tax advice for foreign entities. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Inventory Management, Shipping Logistics and Order Fulfillment Workflows. See you there!

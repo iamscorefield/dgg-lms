@@ -1,0 +1,20 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M1-L1 — How the Web Works & Your Developer Toolkit
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 1, Lesson 1: How the Web Works and Your Developer Toolkit — understand requests, responses and set up a professional coding environment. By the end of this lesson, you'll be able to explain what happens when you type a URL into a browser, describe clients, servers, HTTP methods and status codes, set up versus Code, Node.js and the terminal and use Git and GitHub to track and share code. Let's get started.
+
+Next: What a Full-Stack Engineer Does. Every app you use — Paystack checkout, Jumia, your bank app — has two halves: what users see (frontend) and what powers it behind the scenes (backend). A full-stack engineer can build both. The table on screen covers Frontend, Backend, Database and Infrastructure. Did you know: JavaScript and TypeScript are consistently among the most used languages in the Stack Overflow Developer Survey. Learning one language for frontend, backend and mobile is a huge career advantage.
+
+Now let's talk about From URL to Web Page. Here are the key steps. One: You type https. Two: DNS translates the domain name into a server's IP address. Three: The browser opens a secure TLS or HTTPS connection to the server. Four: The browser sends an HTTP request.
+
+Moving on to HTTP Methods and Status Codes. The table on screen covers GET, POST, PUT or PATCH and DELETE. Pro tip: Open your browser's DevTools (F12) to Network tab and reload any website. You'll see every request, its method, status code and timing. Developers live in this tab.
+
+Let's look at Setting Up Your Toolkit. Follow along with the example on screen. Here are the key steps. One: Install versus Code. Two: Install Node.js LTS. Three: Install Git. Four: Create a free GitHub account. Pro tip: On Windows, use Git Bash or WSL (Windows Subsystem for Linux) so your commands match tutorials and servers, which mostly run Linux.
+
+Next: Git and GitHub Essentials. Git tracks every change to your code so you can go back in time, work on features safely and collaborate. GitHub hosts your repositories online and is your public portfolio as a developer. Be careful: env files). gitignore. Bots scan GitHub for leaked keys within minutes.
+
+Now let's talk about AI Coding Assistants — Use Them Like a Pro. In 2026 most developers use AI assistants (GitHub Copilot, Cursor, Claude Code, ChatGPT) to write and explain code. They make you faster — but only if you understand what they produce. The table on screen covers Explain an error message or unfamiliar code, Generate boilerplate you then review, Write tests and documentation and Suggest refactors you evaluate. Pro tip: Rule for this course: write it yourself first, then ask AI to review or improve it. Interviews and real debugging still require you to think without AI.
+
+In class, you'll do a quick activity: Network detective. Then it's your turn with the practical: Your first repository. You'll install versus Code, Node.js LTS and Git; take a screenshot, create a folder 'dgg-fullstack' with a README.md describing your learning goals and initialise Git, commit and push to a new public GitHub repository. What you'll submit: A public GitHub repository link with at least 2 commits and 1 merged pull request.
+
+Let's recap. Today we covered frontend, backend, database, infrastructure, URL to web page, HTTP methods and status codes, versus Code, Node.js and terminal, git and GitHub and using AI assistants responsibly. Remember: live in the Network tab, never commit secrets and write first, then ask AI. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Semantic HTML and Accessible Page Structure. See you there!

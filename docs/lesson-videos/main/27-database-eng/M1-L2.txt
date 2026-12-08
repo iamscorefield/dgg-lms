@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M1-L2 — Tables, Data Types & Keys
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 1, Lesson 2: Tables, Data Types and Keys — choosing the right columns and identifying rows uniquely. By the end of this lesson, you'll be able to create tables with appropriate data types, choose types for money, dates, text and IDs, define primary keys (natural versus surrogate) and understand candidate, composite and foreign keys. Let's get started.
+
+Now let's talk about Tables, Rows and Columns. A table represents one kind of thing (an entity): students, customers, orders. Each row is one instance and each column is an attribute. Getting columns and types right at the start saves painful fixes later.
+
+Moving on to Choosing Data Types. The table on screen covers Whole numbers, Money, Text and True or false. Be careful: 3). Fintechs typically store amounts as NUMERIC or as integers in the smallest unit (kobo or cents).
+
+Let's look at Primary Keys. The table on screen covers Surrogate, Surrogate, Natural and Composite. Pro tip: Use a surrogate primary key for most tables, and add UNIQUE constraints on natural identifiers like email or matric number.
+
+Next: Candidate and Foreign Keys. Follow along with the example on screen. Key points to remember. One: Candidate key. Two: Primary key. Three: Alternate key. Four: Foreign key.
+
+Now let's talk about Naming Conventions. Key points to remember. One: snake_case for tables and columns. Two: Plural table names. Three: Primary keys. Four: Foreign keys match the referenced column name. In the industry: Consistent naming is a sign of a professional schema. Reviewers in interviews and code reviews notice immediately.
+
+In class, you'll do a quick activity: Pick the type. Then it's your turn with the practical: Create core tables. You'll in school_db, create departments, students and lecturers tables, use appropriate types and surrogate primary keys and add UNIQUE on email and matric_no. What you'll submit: schema.sql in your repo and screenshots of the tables with data.
+
+Let's recap. Today we covered tables, rows and columns, data types, primary keys, candidate and foreign keys and naming conventions. Remember: never FLOAT for money, use TIMESTAMPTZ and surrogate PK plus UNIQUE natural keys. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Relationships: One-to-One, One-to-Many and Many-to-Many. See you there!

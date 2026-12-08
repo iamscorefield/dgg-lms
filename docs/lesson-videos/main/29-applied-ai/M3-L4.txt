@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M3-L4 — Commercial Mockups, Product Visuals & Licensing
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 3, Lesson 4: Commercial Mockups, Product Visuals and Licensing — create sellable visuals — and stay on the right side of copyright. By the end of this lesson, you'll be able to create product photography and mockups from simple phone photos, produce packaging, merchandise and ad creative concepts, understand copyright, licensing and IP issues for AI images in Nigeria and abroad and package AI visual services for clients. Let's get started.
+
+Now let's talk about AI Product Photography. A professional product shoot in Lagos can cost hundreds of thousands of naira. With a clean phone photo and AI, small businesses can get studio-quality visuals for a fraction of that — if done carefully. Here are the key steps. One: Take a sharp phone photo in good daylight on a plain background. Two: Remove the background. Three: Use the product as a reference in Gemini image, ChatGPT, Firefly. Four: Prompt the scene. Be careful: Never let AI change what the product actually looks like in ads. Showing a bigger, shinier or different product than customers receive is misleading advertising under consumer protection law.
+
+Moving on to Mockups and Merchandise. The table on screen covers T-shirts, caps, tote bags, Packaging concepts, Billboards and signage and Apps and websites. Pro tip: Label concept mockups clearly as 'concept' in client presentations. Final packaging must meet NAFDAC labelling rules and printer specs — AI concepts are a starting point, not print files.
+
+Let's look at Ad Creatives. Key points to remember. One: Generate 10 to 20 creative variations for testing. Two: Combine with AI-written headlines; test on Meta or TikTok ads with small. Three: Use real customer photos and testimonials. Four: Keep claims accurate and compliant. For example: A Lagos skincare brand tests 6 AI-generated lifestyle images with the same headline. One featuring a woman in a busy Lagos office outperforms studio shots by 2× click-through.
+
+Next: Copyright, Licensing and IP. The table on screen covers Ownership of AI output, Tool terms, Third-party IP and Training data disputes. Be careful: If a client needs to register a logo as a trademark or claim exclusive copyright, rely on substantial human design work and document your process. Purely AI-generated logos are risky for exclusive rights.
+
+Now let's talk about Packaging AI Visual Services. The table on screen covers Starter product pack, Monthly social visuals, Brand launch kit and Ad creative testing. Did you know: Clients pay for outcomes — better-looking products, more sales, saved time — not for 'AI images'. Position your service around results, and show before or after examples.
+
+In class, you'll do a quick activity: Phone photo makeover. Then it's your turn with the practical: Commercial visual portfolio piece. You'll choose a real local product, create 6 product photos, 3 mockups and verify product accuracy and document every edit. What you'll submit: before or after product visuals, mockups, ad creatives, licensing note and service package.
+
+Let's recap. Today we covered AI product photography, mockups and merchandise, ad creatives and testing, copyright and licensing and packaging visual services. Remember: never alter how the product really looks, check tool licences and sell outcomes, not 'AI images'. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding.

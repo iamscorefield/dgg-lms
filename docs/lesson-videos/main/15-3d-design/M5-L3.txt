@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M5-L3 — Camera Animation & Choreography
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 5, Lesson 3: Camera Animation and Choreography — cinematic camera moves that sell the product. By the end of this lesson, you'll be able to animate cameras with keyframes and constraints, use follow-path and track-to setups, plan shot types and transitions and animate focus and focal length. Let's get started.
+
+Moving on to Camera Moves. In product ads, the camera often moves more than the product. Smooth, purposeful camera choreography makes even a still product feel dynamic and premium. The table on screen covers Push in or dolly, Pull out, Orbit and Truck or slide.
+
+Let's look at Track To and Follow Path. Here are the key steps. One: Add an Empty at the product's centre. Two: Add a Track To constraint on the camera targeting the empty. Three: Add a Bezier curve or Circle as the camera path. Four: Add a Follow Path constraint on the camera; set the curve. Pro tip: Parent the camera to an empty at the product's centre and rotate the empty — the simplest way to create a perfect orbit.
+
+Next: Animating Lens and Focus. Key points to remember. One: Keyframe Focal Length for zoom effects. Two: 'Dolly zoom'. Three: Animate the focus empty for rack focus between product and props. Four: Keep motion blur on in final renders for natural camera movement. Did you know: Many high-end product ads use very slow, continuous camera moves with shallow depth of field — the motion is barely noticeable, but it makes the shot feel alive.
+
+Now let's talk about Multiple Cameras and Cuts. Commercials are made of several shots. In Blender, you can switch active cameras on the timeline using markers. Here are the key steps. One: Create several cameras for different shots. Two: Add a marker. Three: Select a camera, select the marker, press Ctrl plus B to bind. Four: Play. Be careful: Keep shots short in social ads (1 to 3 seconds each). Long, slow shots work for luxury TV ads but lose attention on TikTok.
+
+Moving on to Shot Planning. The table on screen covers 1, 2, 3 and 4. In the industry: Agencies send animatics (rough previews) to clients before final renders. EEVEE animatics let you get camera timing approved quickly.
+
+In class, you'll do a quick activity: Orbit rig. Then it's your turn with the practical: Multi-shot camera sequence. You'll plan a 5-shot sequence using the table format, create cameras with appropriate moves and bind cameras to markers for cuts. What you'll submit: shot plan,.blend file and animatic video.
+
+Let's recap. Today we covered camera moves, track To and Follow Path, animating lens and focus, multiple cameras and cuts and shot planning. Remember: move the camera, not just the product, bind cameras to markers and get animatics approved. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Product Reveal Animation Techniques. See you there!

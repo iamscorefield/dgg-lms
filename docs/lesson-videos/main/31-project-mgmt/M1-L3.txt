@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M1-L3 — Writing the Project Charter
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 1, Lesson 3: Writing the Project Charter — the document that authorises your project. By the end of this lesson, you'll be able to explain the purpose of a project charter, write clear objectives using SMART criteria, document high-level scope, milestones, budget and risks and run a kick-off meeting and get sign-off. Let's get started.
+
+Now let's talk about Why a Charter. A project charter formally authorises a project and gives the PM authority to use resources. It's a short agreement between the sponsor and the PM on why, what, when, how much and who. Without one, projects drift, and people later argue about what was agreed. The table on screen covers 'I thought we were also doing the website…', Nobody knows who approves changes, PM has no authority over resources and Success means different things to different people.
+
+Moving on to Charter Template. Follow along with the example on screen. Pro tip: Keep the charter to 1 to 3 pages. It's a high-level agreement; detail comes later in the scope statement and plans.
+
+Let's look at SMART Objectives. The table on screen covers S, M, A and R. Be careful: Vague objectives like 'digitise operations' make it impossible to prove success or say no to extra work. Push sponsors for measurable targets.
+
+Next: Assumptions, Constraints and Risks. The table on screen covers Assumption, Constraint, Risk and Dependency. Did you know: Unchecked assumptions are a classic cause of project failure. Write them down so they can be tested early.
+
+Now let's talk about Kick-off and Sign-off. Here are the key steps. One: Review the draft charter with the sponsor one-to-one. Two: Circulate to key stakeholders for comments. Three: Update and get formal sign-off. Four: Hold a kick-off meeting. In the industry: ' A strong answer covers the charter, stakeholder mapping and a kick-off meeting.
+
+In class, you'll do a quick activity: SMART rewrite. Then it's your turn with the practical: Charter and kick-off pack. You'll use your business case project from Lesson 2, write a full project charter using the template and include SMART objectives, in or out scope, milestones, budget and risks. What you'll submit: project charter, kick-off deck and sign-off email.
+
+Let's recap. Today we covered purpose of a charter, charter template, SMART objectives, assumptions, constraints, risks and kick-off and sign-off. Remember: keep it 1 to 3 pages, state what's OUT of scope and get formal sign-off. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Scope Definition and Requirements Gathering. See you there!

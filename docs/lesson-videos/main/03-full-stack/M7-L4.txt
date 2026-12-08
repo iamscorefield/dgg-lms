@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M7-L4 — Security & Professional Engineering Practice
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 7, Lesson 4: Security and Professional Engineering Practice — OWASP Top 10, Git workflow, code review and working well with AI assistants. By the end of this lesson, you'll be able to recognise and prevent the OWASP Top 10 risks in full-stack apps, apply security headers, rate limiting and dependency hygiene, work in a professional Git and code review workflow and use AI coding assistants productively and safely. Let's get started.
+
+Let's look at OWASP Top 10 (2025) for Full-Stack Developers. Most breaches don't come from genius hackers — they come from ordinary mistakes developers make. The OWASP Top 10 lists the most common ones. The table on screen covers Broken Access Control, Security Misconfiguration, Software Supply Chain Failures and Cryptographic Failures. Pro tip: Broken Access Control is #1 for a reason. '
+
+Next: Hardening Your App. Follow along with the example on screen. Key points to remember. One: HTTPS only; secure, HttpOnly, SameSite cookies. Two: Content-Security-Policy to limit XSS. Three: Rate-limit auth, OTP, AI and payment endpoints. Four: Validate all input with Zod; never trust client data.
+
+Now let's talk about Professional Git Workflow. Follow along with the example on screen. Here are the key steps. One: Pull the latest main and create a short-lived branch. Two: Make small, focused commits with clear messages. Three: Push and open a pull request with a description. Four: CI runs; teammates review; you respond and update. Pro tip: Small pull requests (under ~400 lines) get reviewed faster and more carefully. Big PRs get rubber-stamped — and that's where bugs slip through.
+
+Moving on to Code Review Like a Professional. Key points to remember. One: Be kind and specific. Two: Separate must-fix from nice-to-have. Three: Review your own PR first before asking others. Four: As the author, don't take feedback personally.
+
+Let's look at Working with AI Coding Assistants. In 2026, most professional developers use AI assistants and agents (Claude Code, GitHub Copilot, Cursor and others) to write, explain, test and refactor code. Employers expect you to use them well — and to remain fully responsible for the result. The table on screen covers Give clear context, Ask for tests alongside code, Review diffs line by line; run the tests and Use AI to explain unfamiliar code and errors. Did you know: 'Package hallucination' is a real attack: AI suggests a package name that doesn't exist, attackers publish a malicious package with that name, and developers install it.
+
+In class, you'll do a quick activity: Hack your neighbour (ethically). Then it's your turn with the practical: Security and workflow upgrade. You'll audit your project against the OWASP Top 10 and record findings, add helmet, strict CORS, rate limiting and body-size limits and enable Dependabot or Renovate and GitHub secret scanning; fix npm audit issues. What you'll submit: SECURITY.md audit, hardened app, 3 reviewed PRs and a short AI-usage reflection.
+
+Let's recap. Today we covered OWASP Top 10 (2025), hardening an app, professional Git workflow, code review and AI coding assistants. Remember: check ownership on every request, small PRs, kind reviews and you own every line AI writes. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Advance Tier Capstone and Career Launch. See you there!

@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M6-L2 — Cross-Validation & Data Leakage
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 6, Lesson 2: Cross-Validation and Data Leakage — getting honest estimates of real-world performance. By the end of this lesson, you'll be able to use k-fold, stratified and group cross-validation, apply time-series cross-validation for temporal data, recognise and prevent common forms of leakage and use train or validation or test splits correctly. Let's get started.
+
+Next: Why One Split Isn't Enough. A single train or test split can be lucky or unlucky. Cross-validation (CV) trains and tests the model several times on different splits, giving a more reliable estimate and a sense of variability. Pro tip: Compare train and validation scores: a large gap signals overfitting.
+
+Now let's talk about Choosing the Right CV Scheme. The table on screen covers KFold, StratifiedKFold, GroupKFold and TimeSeriesSplit. Be careful: If one customer has 12 monthly rows and some go to training and some to validation, the model 'recognises' the customer and scores look too good. Use GroupKFold.
+
+Moving on to Train, Validation and Test. If you keep checking the test set and adjusting, you're effectively training on it. Lock it away until your choices are final. The table on screen covers Training, Validation and Test.
+
+Let's look at Data Leakage. The table on screen covers Target leakage, Future information, Preprocessing leakage and Duplicate or group leakage. Be careful: 99 on a hard problem), assume leakage until proven otherwise. Check feature importance for suspicious features.
+
+Next: Time-Series Validation. Follow along with the example on screen. In the industry: Many models that looked great in notebooks fail in production because of leakage. '
+
+In class, you'll do a quick activity: Leak hunt. Then it's your turn with the practical: Honest validation. You'll re-evaluate your Module 5 model with stratified 5-fold CV and report mean, if your data has repeated customers or time order, use GroupKFold and deliberately introduce a leakage feature, show the inflated score, then remove it. What you'll submit: notebook comparing validation schemes with a leakage demonstration.
+
+Let's recap. Today we covered why one split isn't enough, choosing the right CV scheme, train, validation and test, data leakage and time-series validation. Remember: lock away the test set, group or time splits when needed and too good to be true equals leakage. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Hyperparameter Optimisation. See you there!

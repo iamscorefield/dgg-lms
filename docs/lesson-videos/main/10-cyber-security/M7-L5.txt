@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M7-L5 — Advance Capstone & Cybersecurity Career Launch
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 7, Lesson 5: Advance Capstone and Cybersecurity Career Launch — prove your skills end to end and land your first security role. By the end of this lesson, you'll be able to complete an end-to-end security capstone combining defence, detection, response and governance, build a professional cybersecurity portfolio, choose a certification roadmap for your target role and prepare for interviews and the Nigerian and remote job market. Let's get started.
+
+Next: The Capstone Brief. Your Advance capstone simulates a real engagement: secure, monitor, attack-test (in your lab), respond and report on a small organisation's environment — the work of a full security team, done by you. Here are the key steps. One: Assess. Two: Harden. Three: Test. Four: Detect. For example: NaijaPay Lite runs a web app (OWASP Juice Shop or DVWA in your lab), a Windows workstation, an Ubuntu server and a Microsoft 365 or Google Workspace tenant (or simulation).
+
+Now let's talk about Capstone Deliverables and Grading. The table on screen covers Executive summary report, Technical report, SIEM detections, alerts and ATTandCK coverage map and Incident simulation. Pro tip: Publish a sanitised version on GitHub and write a blog post (Medium, Hashnode, LinkedIn article). Recruiters and hiring managers read these.
+
+Moving on to Building Your Security Portfolio. Key points to remember. One: GitHub. Two: Blog. Three: Platform profiles. Four: LinkedIn.
+
+Let's look at Certification Roadmap. The table on screen covers Entry, Intermediate, Advanced and Senior or leadership. Pro tip: Certifications open doors, but hands-on skills get you hired. Pair every certification with a portfolio project that proves you can do the work.
+
+Next: Interviews and the Job Market. Here are the key steps. One: Expect technical questions. Two: Practical tasks. Three: Scenario questions. Four: Behavioural questions. Did you know: Remote SOC and GRC roles pay in foreign currency and are open to Nigerian talent. Strong written English, reliable internet or power backup and documented portfolio work are key differentiators.
+
+In class, you'll do a quick activity: Mock interview. Then it's your turn with the practical: Capstone and career pack. You'll complete the NaijaPay Lite capstone with all deliverables, record a 10-minute walkthrough video presenting your findings to a 'CEO' and publish a sanitised capstone repo and one blog post. What you'll submit: full capstone submission, presentation video, portfolio links, updated CV or LinkedIn, certification plan and application tracker.
+
+Let's recap. Today we covered end-to-end capstone, deliverables and grading, portfolio building, certification roadmap and interviews and the job market. Remember: show, don't just tell — portfolio first, pair certs with projects and practise structured interview answers. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. And that's the end of the course. Congratulations! Submit your capstone and claim your DGG Academy certificate. I'm proud of the work you've done. See you at the top!

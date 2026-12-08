@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M7-L2 — Customer Retention, Email & Loyalty
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 7, Lesson 2: Customer Retention, Email and Loyalty — turning first-time buyers into loyal fans. By the end of this lesson, you'll be able to explain why retention drives profit, build automated email or WhatsApp retention flows, design loyalty and referral programmes and segment customers for targeted marketing. Let's get started.
+
+Moving on to Why Retention Matters. Acquiring a new customer is usually far more expensive than selling to an existing one. Retention means getting customers to buy again, and it is often the difference between a struggling store and a profitable one. The table on screen covers Great first experience, Automated flows, Loyalty programme and Referral programme.
+
+Let's look at Essential Automated Flows. Follow along with the example on screen. The table on screen covers Welcome series, Post-purchase, Replenishment and Cross-sell.
+
+Next: Loyalty and Referrals. The table on screen covers Points, VIP tiers, Referral and Paid membership. Did you know: Word of mouth is powerful in Nigeria. A simple WhatsApp-shareable referral link can turn happy customers into your best marketers.
+
+Now let's talk about Customer Segmentation. The table on screen covers Champions, Loyal, New customers and At risk. Pro tip: RFM stands for Recency, Frequency and Monetary value. Even a simple spreadsheet RFM analysis helps you send the right message to the right customer.
+
+Moving on to Retention Metrics. The table on screen covers Repeat purchase rate, Time between purchases, CLV and Email or WhatsApp revenue share. In the industry: Retention and email or CRM marketing specialists are in demand at growing brands because owned channels like email and WhatsApp lists reduce dependence on rising ad costs.
+
+In class, you'll do a quick activity: RFM exercise. Then it's your turn with the practical: Retention system. You'll set up an email tool, build welcome and post-purchase flows and design a loyalty or referral programme. What you'll submit: flow screenshots and copy, programme design, messages and KPI targets.
+
+Let's recap. Today we covered why retention matters, automated flows, loyalty and referrals, segmentation and retention metrics. Remember: automate the essentials, use RFM segments and only message opted-in customers. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Scaling Your Store: Ads, Influencers and Operations. See you there!

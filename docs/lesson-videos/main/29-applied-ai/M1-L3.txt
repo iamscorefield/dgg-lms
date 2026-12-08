@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M1-L3 — Structured Prompt Engineering
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 1, Lesson 3: Structured Prompt Engineering — turn vague requests into precise instructions that get excellent results. By the end of this lesson, you'll be able to apply a structured prompt framework (role, task, context, format, constraints), write prompts that specify audience, tone and output format, use delimiters, examples and checklists to improve reliability and iterate prompts systematically instead of starting over. Let's get started.
+
+Let's look at Why Structure Matters. The quality of AI output depends mostly on the quality of your instructions. A vague prompt gets a generic answer; a structured prompt gets work you can actually use. Pro tip: Think of the AI as a brilliant new intern who knows a lot but knows nothing about your situation. Give them everything they need to succeed.
+
+Next: The R-T-C-F-C Framework. Other popular frameworks (CO-STAR, RISEN, CRAFT) use similar ideas. What matters is consistently including role, goal, context, audience, format and constraints. The table on screen covers Role, Task, Context and Format.
+
+Now let's talk about Audience, Tone and Format. Follow along with the example on screen. Key points to remember. One: Audience. Two: Tone. Three: Format. Four: Length.
+
+Moving on to Delimiters, Examples and Checklists. Adding a short quality checklist at the end of your prompt ('Before answering, check that: all prices are in naira, no claims are invented, the CTA is clear') measurably improves output.
+
+Let's look at Iterating Like a Pro. Here are the key steps. One: Start with a structured prompt. Two: Review the output against your goal. Three: Give specific feedback. Four: Ask the AI to critique itself. Did you know: Asking the AI to ask you questions first — 'Before writing, ask me up to 5 questions you need answered' — often produces far better results for complex tasks like proposals and plans.
+
+In class, you'll do a quick activity: Prompt makeover. Then it's your turn with the practical: Build 10 prompt templates. You'll pick a real or imagined Nigerian business, write 10 structured prompt templates for its recurring tasks and use placeholders like product, audience, tone. What you'll submit: 10 tested prompt templates with sample outputs and iteration notes.
+
+Let's recap. Today we covered why structure matters, R-T-C-F-C framework, audience, tone and format, delimiters, examples and checklists and iterating systematically. Remember: treat AI like a smart intern who needs context, give specific feedback and save winning prompts as templates. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Advanced Prompting Techniques. See you there!

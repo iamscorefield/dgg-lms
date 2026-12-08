@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M3-L1 — Containers & Docker Fundamentals
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 3, Lesson 1: Containers and Docker Fundamentals — why containers changed deployment, and how Docker works. By the end of this lesson, you'll be able to explain containers versus virtual machines, describe images, containers, registries and layers, run, inspect and manage containers with the Docker CLI and debug a running container. Let's get started.
+
+Next: The Problem Containers Solve. "It works on my machine" used to be the most expensive sentence in software. Containers package an app with its runtime, libraries and config so it runs the same on a laptop in Yaba, a CI runner and a production cluster in Frankfurt. The table on screen covers Includes, Size, Start time and Density. Did you know: Containers are built on Linux kernel features — namespaces (isolation of processes, network, filesystem) and cgroups (limits on CPU and memory). Docker made them easy to use.
+
+Now let's talk about Core Concepts. The table on screen covers Image, Container, Dockerfile and Layer. Pro tip: Install Docker Desktop (Windows or macOS, with WSL2 on Windows) or Docker Engine on Linux. Check with docker version and docker run hello-world.
+
+Moving on to Running Containers. Follow along with the example on screen. Be careful: Avoid the latest tag in production. It changes silently, so two servers can run different code. Pin versions.
+
+Let's look at Inspecting and Debugging. Follow along with the example on screen. Here are the key steps. One: Container exits immediately? Check docker logs <name>. Two: Port not reachable? Check the -p mapping and that the app listens. Three: Out of memory? Look for exit code 137 in docker ps -a.
+
+Next: Containers Are Ephemeral. Treat containers as cattle, not pets. You don't fix a running container by hand — you change the image, rebuild and replace it. Anything written inside a container is lost when it's removed, unless stored in a volume. Key points to remember. One: One main process per container. Two: Configuration through environment variables. Three: Logs to stdout or stderr, not files. Four: Persistent data in volumes or managed services.
+
+In class, you'll do a quick activity: Container versus VM debate. Then it's your turn with the practical: Docker CLI drills. You'll run Nginx, Postgres and Redis containers with pinned versions, map ports, set environment variables and memory limits and exec into each, read logs and inspect config. What you'll submit: command log with screenshots and a short debugging write-up.
+
+Let's recap. Today we covered the problem containers solve, images, containers, layers and registries, running containers, inspecting and debugging and containers as ephemeral. Remember: pin image versions, read logs first and rebuild, don't patch live. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Writing Production-Grade Dockerfiles. See you there!

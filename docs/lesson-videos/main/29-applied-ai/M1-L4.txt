@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M1-L4 — Advanced Prompting Techniques
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 1, Lesson 4: Advanced Prompting Techniques — few-shot, step-by-step reasoning, prompt chaining and structured outputs. By the end of this lesson, you'll be able to use zero-shot, one-shot and few-shot prompting appropriately, apply step-by-step reasoning and self-critique to complex tasks, break big tasks into prompt chains and produce structured outputs (tables, JSON) and reduce hallucinations. Let's get started.
+
+Next: Zero-, One- and Few-Shot. Showing the AI examples of what you want is often more powerful than describing it. This is the secret behind consistent brand voice and formatting. The table on screen covers Zero-shot, One-shot and Few-shot.
+
+Now let's talk about Step-by-Step Reasoning. For maths, logic, planning and analysis, asking the model to work step by step improves accuracy. Modern 'reasoning' or 'thinking' models do this automatically, but clear structure still helps. Pro tip: For important numbers, ask the AI to use its code or calculation tool (for example 'use Python to calculate') or verify in a spreadsheet. Don't trust mental arithmetic from a language model for financial decisions.
+
+Moving on to Prompt Chaining. Big tasks work better broken into steps, where each output feeds the next prompt. You keep control and can correct errors early. Here are the key steps. One: Research. Two: Strategy. Three: Choose. Four: Create. Did you know: Prompt chaining is the foundation of AI automation. In Module 6, you'll connect steps like these in Zapier and Make so they run automatically.
+
+Let's look at Structured Outputs. Follow along with the example on screen. Key points to remember. One: Tables for comparisons and plans. Two: JSON for automation and data extraction. Three: CSV for spreadsheets. Four: Markdown headings for documents.
+
+Next: Reducing Hallucinations. Key points to remember. One: Provide source material and say 'answer only from the text provided'. Two: Allow uncertainty. Three: Ask for citations or quotes from your documents. Four: Use web search or deep research modes for current facts. For example: 'Using ONLY the attached CBN circular, list the requirements for agent banking operators. Quote the relevant section number for each point. "'
+
+In class, you'll do a quick activity: Technique lab. Then it's your turn with the practical: Advanced prompt toolkit. You'll create a few-shot prompt that writes in a specific brand voice, build a 4-step prompt chain for launching a product and write a JSON extraction prompt and test it on 3 sample receipts. What you'll submit: few-shot prompt with outputs, documented prompt chain, JSON extraction tests, grounded QandA test and updated prompt library.
+
+Let's recap. Today we covered zero-, one- and few-shot prompting, step-by-step reasoning, prompt chaining, structured outputs and reducing hallucinations. Remember: show examples for consistent style, verify numbers with tools and ground answers in provided sources. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding.

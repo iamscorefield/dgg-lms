@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M1-L4 — Data Ethics, Privacy & Your Analytics Career Path
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 1, Lesson 4: Data Ethics, Privacy and Your Analytics Career Path — use data responsibly — and plan where your skills can take you. By the end of this lesson, you'll be able to apply core data ethics principles: consent, transparency, fairness and security, explain the basics of Nigeria's Data Protection Act (NDPA) 2023 for analysts, anonymise and protect personal data in analysis and identify analytics niches, career paths and the skills to build. Let's get started.
+
+Now let's talk about Why Data Ethics Matters. Data is about people. A careless spreadsheet can expose someone's salary, health status or home address. Analysts are trusted with this data — and must earn that trust. The table on screen covers Consent, Transparency, Purpose limitation and Data minimisation.
+
+Moving on to NDPA 2023 Basics for Analysts. The Nigeria Data Protection Act (NDPA) 2023 governs how personal data of people in Nigeria is processed. It is enforced by the Nigeria Data Protection Commission (NDPC). Global companies may also follow GDPR (EU) and other laws. Key points to remember. One: Personal data. Two: Sensitive data needs extra care. Three: There must be a lawful basis. Four: People have rights. Be careful: Never download customer data to personal devices, share it on WhatsApp or paste it into unapproved AI tools. Many data breaches start with one careless analyst export.
+
+Let's look at Protecting Data in Practice. The table on screen covers Anonymisation, Pseudonymisation, Aggregation and Masking. Pro tip: Watch out for small groups: 'the only female manager in the Kano branch' can be identified even without a name. Suppress or combine groups with very few people.
+
+Next: Bias and Fairness. The table on screen covers Sampling bias, Observer bias, Historical bias and Interpretation bias. For example: A credit-scoring analysis finds applicants from certain areas default more.
+
+Now let's talk about Analytics Niches and Career Paths. Key points to remember. One: Core skills. Two: Domain knowledge multiplies your value. Three: Typical path. Did you know: Many successful Nigerian analysts switched careers from banking, teaching, accounting, health and engineering. Combining your old domain with new data skills is a powerful advantage.
+
+In class, you'll do a quick activity: Ethics dilemmas. Then it's your turn with the practical: Privacy-safe dataset and career plan. You'll take a sample customer dataset with names, phones and addresses, pseudonymise IDs, mask phones, remove unnecessary columns and aggregate by state and write a short note on which NDPA principles you applied. What you'll submit: A privacy-safe version of the dataset, an NDPA note and a one-page career plan.
+
+Let's recap. Today we covered data ethics principles, NDPA 2023 basics, anonymisation and protection techniques, bias and fairness and analytics niches and careers. Remember: use only the data you need, never share personal data on WhatsApp and your past domain is an asset. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Exploring Data: Data Life-Cycle, 6-Phase Analysis Process and Spreadsheets. See you there!

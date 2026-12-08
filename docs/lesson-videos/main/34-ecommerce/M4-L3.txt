@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M4-L3 — Order Fulfillment Workflow
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 4, Lesson 3: Order Fulfillment Workflow — from 'order received' to 'delivered', every time. By the end of this lesson, you'll be able to map the full order fulfillment process, set order statuses and notifications, run efficient pick, pack and ship operations and track fulfillment KPIs. Let's get started.
+
+Moving on to The Fulfillment Process. Fulfillment is everything that happens after a customer pays until they receive their order. A clear, repeatable workflow means fewer mistakes, faster delivery and happier customers. Here are the key steps. One: Order received and payment verified. Two: Order reviewed. Three: Pick. Four: Pack.
+
+Let's look at Order Statuses and Notifications. The table on screen covers Paid or Processing, Packed or Ready to ship, Shipped or Out for delivery and Delivered. Pro tip: Customise notification templates with your brand voice and include WhatsApp support links. ' messages.
+
+Next: Pick, Pack and Ship Efficiency. Key points to remember. One: Organise storage by SKU with labelled shelves or bins. Two: Print packing slips and pick lists. Three: Batch orders by delivery zone and dispatch time. Four: Double-check items against the packing slip. For example: 9am: verify overnight orders. 10am–12pm: pick and pack. 12pm: rider pickup for Lagos orders. 2pm: interstate drop-off at courier hub. 4pm: send shipping updates. 5pm: reconcile delivered orders and cash-on-delivery remittances.
+
+Now let's talk about Outsourced Fulfillment. The table on screen covers Control, Cost, Scalability and Best. Did you know: Marketplaces like Jumia offer fulfillment services where they store and ship your products. This is useful for scaling, but read the fees and terms carefully.
+
+Moving on to Fulfillment KPIs. The table on screen covers Order processing time, On-time delivery rate, Order accuracy and Failed delivery rate. In the industry: Operations managers in e-commerce live by these KPIs. Tracking them weekly helps you spot problems, like a partner slowing down, before customers complain.
+
+In class, you'll do a quick activity: Process map. Then it's your turn with the practical: Fulfillment workflow. You'll map your store's fulfillment process, customise order notification templates and create a packing slip and pick list format. What you'll submit: process map, notification templates, packing slip, routine and KPI sheet.
+
+Let's recap. Today we covered fulfillment process, statuses and notifications, pick, pack and ship, outsourced fulfillment and KPIs. Remember: set dispatch cut-offs, photograph packed orders and track KPIs weekly. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Returns, Refunds and Customer Service. See you there!

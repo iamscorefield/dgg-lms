@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M3-L4 — Internal Linking Strategy & Fixing Cannibalisation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 3, Lesson 4: Internal Linking Strategy and Fixing Cannibalisation — directing authority to the pages that matter most. By the end of this lesson, you'll be able to design an internal linking strategy, find internal linking opportunities efficiently, diagnose keyword cannibalisation with data and fix cannibalisation through merging, re-targeting or canonicals. Let's get started.
+
+Now let's talk about Strategic Internal Linking. Internal links are one of the few SEO levers fully in your control. Used strategically, they tell Google which pages are most important and help pages rank faster. The table on screen covers Prioritise money pages, Relevance first, Descriptive anchors and Topical clusters.
+
+Moving on to Finding Link Opportunities. Here are the key steps. One: Use Google. Two: Use Search Console to Links to see which pages have the most. Three: Use Screaming Frog to find pages with few inlinks. Four: Use plugin suggestions. Pro tip: Pages with the most backlinks carry the most authority. Linking from them to key pages passes that strength internally.
+
+Let's look at Diagnosing Cannibalisation. The table on screen covers Search Console to Performance to Query to Pages, site, Rank tracking history and Content audit. Be careful: Not all overlap is bad. If two pages serve different intents (a guide and a product page) and both rank well, that's fine. Fix only when it hurts performance.
+
+Next: Fixing Cannibalisation. The table on screen covers Merge plus 301 redirect, Re-target or differentiate, Canonical tag and Noindex. For example: Three posts: 'Best POS in Nigeria', 'Top POS Machines 2025' and 'Which POS to Buy'. All lost rankings.
+
+Now let's talk about Internal Linking Maintenance. Key points to remember. One: Fix broken internal links. Two: Update links after URL changes. Three: Avoid redirect chains in internal links. Four: Check orphan pages after each crawl. In the industry: Internal linking projects are popular SEO quick wins: low cost, no outreach needed, and often measurable ranking gains within weeks.
+
+In class, you'll do a quick activity: Cannibalisation detective. Then it's your turn with the practical: Internal linking and cannibalisation plan. You'll crawl your practice or client site, list pages with few inlinks and any orphans and create an internal linking plan for 5 priority pages. What you'll submit: crawl findings, internal linking plan and cannibalisation fix list.
+
+Let's recap. Today we covered strategic internal linking, finding opportunities, diagnosing cannibalisation, fixing cannibalisation and maintenance. Remember: link from strong pages to money pages, fix only harmful overlap and update links after URL changes. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Technical SEO Audits, Crawlability and Structured Schema Markup. See you there!

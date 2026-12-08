@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M7-L1 — Digital Transformation Roadmapping
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 7, Lesson 1: Digital Transformation Roadmapping — sequencing change into a realistic plan. By the end of this lesson, you'll be able to explain what digital transformation really involves, build a phased transformation roadmap, sequence initiatives by value, dependency and capacity and define governance and success measures. Let's get started.
+
+Next: What Digital Transformation Is (and Isn't). Digital transformation is changing how an organisation creates value by using digital technology together with new processes, skills and ways of working. It isn't just buying software. Many transformations fail because they treat it as an IT project. The table on screen covers 'New system equals transformation', 'Do everything at once', 'IT owns it' and 'It ends at go-live'.
+
+Now let's talk about Roadmap Structure. Follow along with the example on screen. Pro tip: Organise roadmaps in horizons: quick wins (0 to 3 months), core changes (3 to 12 months) and strategic capabilities (12+ months). Quick wins build momentum and fund later phases.
+
+Moving on to Sequencing Initiatives. The table on screen covers Value, Dependencies, Capacity and Risk. Be careful: Change saturation is real. Launching five major changes on the same branch staff at once leads to burnout, resistance and failure. Stagger the impact.
+
+Let's look at Governance. The table on screen covers Steering committee, Transformation lead or PMO, Business owners and Design authority. Did you know: Roadmaps should be living documents, reviewed quarterly as priorities, budgets and results change.
+
+Next: Measuring Transformation. The table on screen covers Delivery, Adoption, Operational and Business outcome. In the industry: Nigerian banks, telcos, insurers and government agencies run multi-year digital transformation programmes. BAs who can connect detailed analysis to a strategic roadmap move into senior and consulting roles.
+
+In class, you'll do a quick activity: Sequencing exercise. Then it's your turn with the practical: Transformation roadmap. You'll list initiatives from your gap analysis and business case, score them on value, effort and dependencies and build a phased 12 to 18 month roadmap. What you'll submit: roadmap visual, initiative scoring, governance outline and KPI set.
+
+Let's recap. Today we covered what transformation is, roadmap structure, sequencing, governance and measuring transformation. Remember: start with quick wins, avoid change saturation and review roadmaps quarterly. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Change Management and Adoption. See you there!

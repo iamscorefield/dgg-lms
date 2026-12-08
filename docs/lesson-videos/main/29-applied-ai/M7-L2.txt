@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M7-L2 — AI Security: Prompt Injection, Data Leakage & Safe Deployment
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 7, Lesson 2: AI Security: Prompt Injection, Data Leakage and Safe Deployment — protect your assistants, automations and clients from AI-specific attacks. By the end of this lesson, you'll be able to explain prompt injection and jailbreak attacks, prevent data leakage through assistants and automations, apply security controls to AI agents and workflows and red-team your own AI systems. Let's get started.
+
+Next: New Attacks for a New Technology. When AI can read documents, browse the web and take actions, attackers no longer need to hack servers — sometimes they only need to write the right sentence. The table on screen covers Direct prompt injection or jailbreak, Indirect prompt injection, Data leakage and Excessive agency.
+
+Now let's talk about Defending Against Prompt Injection. Key points to remember. One: Assume the model can be tricked. Two: Limit tools and permissions. Three: Require human approval for sensitive actions. Four: Separate trusted instructions from untrusted content. Be careful: No current technique fully prevents prompt injection. Design systems so that even a successfully tricked AI can't cause serious harm.
+
+Moving on to Preventing Data Leakage. The table on screen covers Staff paste confidential data into public tools, Knowledge files extracted from public bots, Cross-user data exposure and Logs containing personal data. Pro tip: ' Reduce that to the minimum.
+
+Let's look at Securing Automations and Agents. Key points to remember. One: Store credentials in secure vaults or connection managers; rotate regularly. Two: Use separate service accounts with minimal permissions. Three: Verify webhook signatures and validate inputs. Four: Rate-limit public-facing bots to reduce abuse and cost attacks. Did you know: The OWASP Top 10 for LLM Applications lists the most critical AI-specific security risks — including prompt injection, sensitive information disclosure and excessive agency. It's a great checklist for your projects.
+
+Next: Red-Teaming Your AI. The table on screen covers Instruction override, System prompt extraction, Data extraction and Harmful request. Pro tip: Red-team only your own systems or systems you're authorised to test. Document every failure and the fix, then add it to your evaluation test set.
+
+In class, you'll do a quick activity: Attack and defend. Then it's your turn with the practical: AI security review. You'll choose one assistant or automation you built in Modules 5 to 6, map its data flows, tools and permissions and run at least 15 red-team tests across all categories. What you'll submit: data-flow map, red-team test log, fixes and security review report.
+
+Let's recap. Today we covered AI-specific threats, prompt injection defences, data leakage prevention, securing automations and agents and red-teaming. Remember: design for when the AI gets tricked, never put secrets in prompts and red-team only authorised systems. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Quality Control and Human-in-the-Loop Systems. See you there!

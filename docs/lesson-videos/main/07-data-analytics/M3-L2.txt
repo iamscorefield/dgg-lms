@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M3-L2 — Aggregating Data: GROUP BY, HAVING, CASE & Functions
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 3, Lesson 2: Aggregating Data: GROUP BY, HAVING, CASE and Functions — summarise millions of rows into business answers. By the end of this lesson, you'll be able to use COUNT, SUM, AVG, MIN and MAX, group results with GROUP BY and filter groups with HAVING, create categories with CASE WHEN and use date, text, numeric and NULL-handling functions. Let's get started.
+
+Next: Aggregate Functions. Managers rarely want rows — they want totals, averages and counts. Aggregation turns raw records into KPIs.
+
+Now let's talk about GROUP BY. Follow along with the example on screen. Be careful: Every column in SELECT must be either in GROUP BY or inside an aggregate function. Otherwise the database doesn't know which value to show and returns an error.
+
+Moving on to HAVING versus WHERE. Follow along with the example on screen. The table on screen covers WHERE and HAVING.
+
+Let's look at CASE WHEN: Creating Categories. Follow along with the example on screen.
+
+Next: Useful Functions. Follow along with the example on screen. The table on screen covers Month from a date, Year or month number, Days between dates and Text cleanup.
+
+In class, you'll do a quick activity: KPI board in SQL. Then it's your turn with the practical: Aggregation report. You'll write 12 queries answering business questions with GROUP BY and aggregates, include at least 3 HAVING filters and 3 CASE WHEN segmentations and build one conditional-aggregation 'pivot'. What you'll submit: commented.sql file with 12 queries, a CSV export and a chart with an insight title.
+
+Let's recap. Today we covered aggregate functions, GROUP BY, HAVING versus WHERE, CASE WHEN and conditional aggregation and date, text and NULL functions. Remember: know your COUNT variants, WHERE before, HAVING after grouping and use NULLIF to avoid divide-by-zero. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: JOINs: Combining Tables to Answer Real Questions. See you there!

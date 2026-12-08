@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M1-L4 — Catalog Planning: SKUs, Descriptions & Product Photos
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 1, Lesson 4: Catalog Planning: SKUs, Descriptions and Product Photos — building a product catalog that sells. By the end of this lesson, you'll be able to structure products, variants and SKUs, organise collections and categories, write product descriptions that convert and plan product photography on a budget. Let's get started.
+
+Moving on to Products, Variants and SKUs. A catalog is your organised list of products. Good catalog structure makes your store easy to browse, easy to manage and ready for inventory tracking and multiple sales channels. The table on screen covers Product, Variant options, Variant and SKU. Pro tip: Use a consistent SKU pattern like CATEGORY-PRODUCT-SIZE-COLOUR. Clear SKUs prevent packing mistakes and make inventory reports readable.
+
+Let's look at Collections and Navigation. The table on screen covers Category, Use or occasion, Audience and Promotion. Did you know: Shoppers often browse by occasion. An 'Owambe Collection' can outsell a generic 'Dresses' category because it matches how customers think.
+
+Next: Writing Product Descriptions. Here are the key steps. One: Clear title. Two: Opening line. Three: Bullet points. Four: Specifications. For example: ' Lead with benefits, then support them with features. Pro tip: Answer the questions customers ask on WhatsApp in the description itself, such as size guides, ingredients and delivery time. This reduces enquiries and builds trust.
+
+Now let's talk about Product Photography on a Budget. Key points to remember. One: Use natural window light or affordable ring or softbox lights. Two: Use a plain backdrop. Three: Use a phone tripod for consistency. Four: Keep image sizes consistent.
+
+Moving on to Catalog Spreadsheet. Follow along with the example on screen. In the industry: Store builders often receive messy product lists from clients. Turning them into a clean catalog spreadsheet that imports into Shopify or WooCommerce is a valuable, billable skill.
+
+In class, you'll do a quick activity: Description makeover. Then it's your turn with the practical: Catalog plan. You'll plan 10 products, create SKUs and a catalog spreadsheet and design 4 to 6 collections. What you'll submit: catalog spreadsheet, collection plan, 3 descriptions and photos.
+
+Let's recap. Today we covered products, variants and SKUs, collections, product descriptions, photography and catalog spreadsheets. Remember: use consistent SKUs, lead with benefits and show accurate colours. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Storefront Architecture, Theme Customization and Mobile-First UX. See you there!

@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M2-L2 — The 6-Phase Data Analysis Process: Ask, Prepare, Process, Analyze, Share, Act
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 2, Lesson 2: The 6-Phase Data Analysis Process: Ask, Prepare, Process, Analyze, Share, Act — A repeatable roadmap for every analytics project. By the end of this lesson, you'll be able to explain each of the six phases and its key outputs, apply the process to a real business question, know which tools and deliverables fit each phase and avoid common mistakes at each phase. Let's get started.
+
+Let's look at The Process at a Glance. Professionals don't jump straight to charts. They follow a process that makes their work reliable, explainable and repeatable. The table on screen covers 1. Ask, 2. Prepare, 3. Process and 4. Analyze. Pro tip: The process is iterative. Findings in Analyze often send you back to Ask or Prepare with better questions.
+
+Next: Ask and Prepare. Key points to remember. One: Define the problem and the decision it supports. Two: Identify stakeholders and their expectations. Three: Write a SMART question and agree on success metrics. Four: Output.
+
+Now let's talk about Process and Analyze. Key points to remember. One: Remove duplicates, fix formats, handle blanks. Two: Standardise categories. Three: Check ranges and outliers. Four: Keep the raw data untouched. Be careful: Skipping Process is the most common beginner mistake. Cleaning often takes 50 to 80% of an analyst's project time — and it's where many errors are caught.
+
+Moving on to Share and Act. Key points to remember. One: Know your audience. Two: Lead with the key finding, then the evidence. Three: Use clear charts with titles that state the insight. Four: Be honest about limitations.
+
+Let's look at Worked Example: Naija Mart. The table on screen covers Ask, Prepare, Process and Analyze.
+
+In class, you'll do a quick activity: Phase sorting. Then it's your turn with the practical: Process plan. You'll pick a public dataset, write a SMART question it can answer and write what you'll do in each of the six phases, including tools. What you'll submit: A one-page 6-phase project plan for your chosen dataset.
+
+Let's recap. Today we covered the six phases, ask and Prepare, process and Analyze, share and Act and A worked example. Remember: never skip cleaning, keep raw data untouched and every analysis should end in action. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Spreadsheet Fundamentals and Data Cleaning. See you there!

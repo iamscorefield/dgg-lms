@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M5-L3 — Cohort Retention & Funnel Analysis
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 5, Lesson 3: Cohort Retention and Funnel Analysis — see how customers move, convert and stick over time. By the end of this lesson, you'll be able to build and read a cohort retention table, calculate retention and churn by cohort in SQL or pandas, analyse conversion funnels and find drop-off points and segment customers with RFM analysis. Let's get started.
+
+Let's look at What a Cohort Is. Overall averages blend old and new customers together. Cohort analysis groups customers by when they started, so you can see whether newer customers behave better or worse than older ones. The table on screen covers Oct 2025, Nov 2025, Dec 2025 and Jan 2026.
+
+Next: Building Cohorts in pandas. Follow along with the example on screen.
+
+Now let's talk about Building Cohorts in SQL. Follow along with the example on screen.
+
+Moving on to Funnel Analysis. Key points to remember. One: Find the biggest drop-off. Two: Segment the funnel. Three: Check payment step by method. Four: Pair with qualitative data. Pro tip: A 1-point improvement at the biggest drop-off often beats a 10-point improvement at a small one. Focus where the leak is largest.
+
+Let's look at RFM Segmentation. Follow along with the example on screen. The table on screen covers R, F and M. For example: Champions (444): early access and referral rewards. At-risk high spenders (2 to 1 recency, high M): personal win-back offer. New customers (high R, low F): onboarding messages to drive a second order.
+
+In class, you'll do a quick activity: Read the cohort. Then it's your turn with the practical: Retention deep-dive. You'll build a monthly cohort retention table and heatmap, build a 4 to 5 step funnel from event or order data and segment customers with RFM and size each segment. What you'll submit: notebook or SQL file with cohort heatmap, funnel chart, RFM segments and a written recommendation summary.
+
+Let's recap. Today we covered cohorts and retention tables, cohorts in pandas, cohorts in SQL, funnel analysis and RFM segmentation. Remember: compare cohorts at the same age, fix the biggest funnel leak first and act on segments, not averages. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Statistical Thinking: Correlation, Variance and A or B Testing. See you there!

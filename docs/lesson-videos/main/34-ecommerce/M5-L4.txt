@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M5-L4 — Abandoned-Cart Recovery: Email, SMS & WhatsApp
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 5, Lesson 4: Abandoned-Cart Recovery: Email, SMS and WhatsApp — winning back shoppers who almost bought. By the end of this lesson, you'll be able to set up abandoned checkout recovery flows, write effective recovery messages, use WhatsApp and SMS responsibly and measure recovery performance. Let's get started.
+
+Next: How Recovery Works. When shoppers enter contact details at checkout but don't complete payment, your store can send automated reminders with a link back to their cart. Recovery flows often win back a meaningful share of lost sales. The table on screen covers 1, 2 and 3.
+
+Now let's talk about Writing Recovery Messages. Follow along with the example on screen. Pro tip: Payment failures are a common reason for abandonment in Nigeria. Mention alternative payment methods in your first reminder.
+
+Moving on to WhatsApp and SMS Recovery. The table on screen covers Email, SMS and WhatsApp. Be careful: Only send marketing messages to people who have consented, as the NDPA requires. Include opt-out options. Spammy messaging can get your WhatsApp number restricted and damage your brand.
+
+Let's look at Incentives: Use Carefully. Key points to remember. One: Start without discounts; many shoppers just need a reminder. Two: If offering incentives, prefer free delivery or a gift over deep discounts. Three: Use unique, expiring codes to prevent abuse. Four: Watch for customers 'training' themselves to abandon for discounts. Did you know: Some stores test recovery flows without any discount and find they recover a similar number of orders. Test before giving away margin.
+
+Next: Measuring Recovery. The table on screen covers Abandoned checkouts, Recovery rate, Recovered revenue and Open or click rates. In the industry: Email marketing platforms like Klaviyo and Omnisend, and WhatsApp tools built on the official Business Platform, are standard in growing stores. Retention marketers who master them are in demand.
+
+In class, you'll do a quick activity: Message makeover. Then it's your turn with the practical: Recovery flow. You'll enable abandoned checkout emails in your platform, write a 3-message sequence and add consent checkboxes for marketing messages. What you'll submit: recovery sequence copy, settings screenshots, test evidence and metrics plan.
+
+Let's recap. Today we covered how recovery works, writing messages, whatsApp and SMS, incentives and measuring recovery. Remember: mention alternative payment methods, get consent first and test before discounting. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 6, Omnichannel Sales, Social Commerce and Marketplace Syncing. See you there!

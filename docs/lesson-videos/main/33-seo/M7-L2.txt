@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M7-L2 — GA4 & SEO Reporting with Looker Studio
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 7, Lesson 2: GA4 and SEO Reporting with Looker Studio — connecting organic traffic to business results. By the end of this lesson, you'll be able to find and analyse organic traffic in GA4, track conversions from organic search, build an SEO dashboard in Looker Studio and write monthly SEO reports clients understand. Let's get started.
+
+Next: Organic Traffic in GA4. Search Console shows what happens before the click. Google Analytics 4 (GA4) shows what happens after: engagement, conversions and revenue from organic visitors. Here are the key steps. One: Reports to Acquisition to Traffic acquisition. Two: Set primary dimension to 'Session default channel group'. Three: Filter or look at 'Organic Search'. Four: Add secondary dimension 'Landing page' to see which pages bring organic visitors. Pro tip: Link GA4 with Search Console in GA4 admin to see query and landing page data side by side.
+
+Now let's talk about Tracking Conversions. The table on screen covers Contact form submissions, WhatsApp clicks, Phone calls and E-commerce purchases. Did you know: AI assistants like ChatGPT and Perplexity now send referral traffic. You can segment these referrers in GA4 to track AI-driven visits.
+
+Moving on to Building a Looker Studio Dashboard. The table on screen covers Overview, Trends, Top queries and Top landing pages. Pro tip: Use date comparison (previous period and previous year) on scorecards. Clients understand '+32% versus last month' instantly.
+
+Let's look at Monthly SEO Report. Follow along with the example on screen. In the industry: Clients keep paying for SEO when they clearly understand progress. Lead with business outcomes like leads, sales and calls, then rankings and traffic.
+
+Next: Reporting Pitfalls. The table on screen covers Vanity metrics only, Too much data, No context and Hiding bad news.
+
+In class, you'll do a quick activity: GA4 demo exploration. Then it's your turn with the practical: SEO dashboard and report. You'll connect GSC, build a one-page SEO dashboard with comparisons and define 3 key events to track for your site. What you'll submit: looker Studio dashboard link, key event plan and monthly report.
+
+Let's recap. Today we covered organic traffic in GA4, conversion tracking, looker Studio dashboards, monthly reports and reporting pitfalls. Remember: link GA4 and GSC, track key events early and lead with business outcomes. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: SEO for AI Search (AEO and GEO). See you there!

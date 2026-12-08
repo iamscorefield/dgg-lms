@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M1-L3 — Search Intent & SERP Analysis
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 1, Lesson 3: Search Intent and SERP Analysis — giving searchers exactly what they're looking for. By the end of this lesson, you'll be able to classify keywords by search intent, analyse the SERP to identify the content type Google rewards, match page format and angle to intent and spot opportunities from SERP features. Let's get started.
+
+Let's look at The Four Types of Intent. Search intent is the reason behind a search. Google's goal is to satisfy that intent. If your page doesn't match it, it won't rank well, no matter how many times it uses the keyword. The table on screen covers Informational, Navigational, Commercial investigation and Transactional.
+
+Next: Reading the SERP. The best way to understand intent is to look at what already ranks. Google has tested what satisfies searchers, and the top results show you. The table on screen covers Content type, Content format and Content angle. Pro tip: Always check the SERP from Nigeria and on mobile. Results for 'best bank app' differ hugely between Lagos and London.
+
+Now let's talk about Matching Pages to Intent. The table on screen covers 'office chairs', 'how to choose office chair', 'best office chairs under 100k' and 'office chair shop Ikeja'. Be careful: A common mistake is writing a blog post for a transactional keyword like 'buy office chair Lagos'. Google wants product or category pages there.
+
+Moving on to SERP Features as Opportunities. The table on screen covers Featured snippet, People Also Ask, Local map pack and Video results. Did you know: Pages that win featured snippets often answer the question in the first paragraph right under a heading that matches the query.
+
+Let's look at Mixed and Changing Intent. Key points to remember. One: Some SERPs mix intents. Two: Intent can change with seasons. Three: News events shift intent quickly. Four: Re-check SERPs when rankings drop. In the industry: Professional SEOs always do a SERP analysis before writing a content brief. It saves weeks of creating the wrong type of page.
+
+In class, you'll do a quick activity: Intent sorting. Then it's your turn with the practical: SERP analysis. You'll take your top 10 keywords from Lesson 2, for each, analyse the top 5 results and note SERP features present. What you'll submit: SERP analysis sheet for 10 keywords with recommended page types.
+
+Let's recap. Today we covered intent types, reading the SERP, matching pages to intent, SERP features and mixed intent. Remember: check SERPs from Nigeria on mobile, match page type to intent and re-check when rankings drop. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Keyword Mapping and Prioritisation. See you there!

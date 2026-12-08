@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M7-L2 — Performance Optimisation: Core Web Vitals, Caching & Databases
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 7, Lesson 2: Performance Optimisation: Core Web Vitals, Caching and Databases — make your apps fast on real Nigerian networks and devices. By the end of this lesson, you'll be able to measure performance with Core Web Vitals and Lighthouse, optimise images, fonts, JavaScript and rendering in Next.js, use caching at the browser, CDN, server and data layers and find and fix slow database queries with indexes and EXPLAIN. Let's get started.
+
+Now let's talk about Measure First: Core Web Vitals. Many of your users are on mid-range Android phones and patchy 3G or 4G. A page that feels instant on your laptop on office Wi-Fi may take 8 seconds for them. Measure, don't guess. Key points to remember. One: Lab tools. Two: Field data. Three: Server. Pro tip: Always test on a real low-end Android phone at least once before launch. It reveals problems no laptop will.
+
+Moving on to Frontend Optimisation in Next.js. Follow along with the example on screen. The table on screen covers Huge images, Layout shift, Font flash or shift and Too much JavaScript.
+
+Let's look at Caching at Every Layer. The table on screen covers Browser, CDN or edge, Next.js and Server or data. Be careful: Never cache personalised or private data in a shared cache (CDN). A misconfigured cache can show one customer's orders to another customer.
+
+Next: Database Performance. Follow along with the example on screen. Key points to remember. One: Index columns used in WHERE, JOIN and ORDER. Two: Fix N+1 queries. Three: Select only needed columns; paginate with cursors for large lists. Four: Use connection pooling. For example: 3 s. One query with a join (Prisma include) cut it to 1 query and 90 ms.
+
+Now let's talk about Backend and Network Efficiency. Key points to remember. One: Compress responses. Two: Return small JSON payloads; paginate lists. Three: Run independent async work in parallel. Four: Move slow work. Did you know: Data costs money for many Nigerian users. A lighter app isn't just faster — it's cheaper to use, which directly affects whether people keep coming back.
+
+In class, you'll do a quick activity: Speed audit race. Then it's your turn with the practical: Performance pass. You'll measure Core Web Vitals and record a baseline, optimise images, fonts and client JavaScript and add caching for one public page and one expensive query. What you'll submit: A PERFORMANCE.md report with before or after metrics, screenshots and explanations of each change.
+
+Let's recap. Today we covered core Web Vitals, next.js frontend optimisation, caching layers, database indexes and N+1 and backend efficiency. Remember: measure on a low-end phone, never cache private data in shared caches and EXPLAIN before indexing. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Deployment and DevOps: Cloud Hosting, Docker, CI or CD and Monitoring. See you there!

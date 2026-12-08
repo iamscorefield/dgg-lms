@@ -1,0 +1,16 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M4-L1 — Lighting Fundamentals & HDRI
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 4, Lesson 1: Lighting Fundamentals and HDRI — light is what makes 3D look real. By the end of this lesson, you'll be able to explain key properties of light, use Blender's light types, light scenes with HDRI environments and use colour management (AgX or Filmic) correctly. Let's get started.
+
+Next: Why Lighting Matters. The same model can look cheap or premium depending purely on lighting. Good lighting reveals form, shows material qualities and sets mood. Great 3D artists think like photographers. The table on screen covers Intensity, Size, Colour or temperature and Direction.
+
+Now let's talk about Blender Light Types. The table on screen covers Point, Sun, Spot and Area.
+
+Moving on to HDRI Lighting. An HDRI (High Dynamic Range Image) is a 360° photo containing real-world lighting information. Used as the World background, it lights the scene and gives realistic reflections instantly. Here are the key steps. One: Download a free HDRI from Poly Haven. Two: Go to World Properties to Color to Environment Texture to open. Three: Use a Mapping node. Four: Adjust Strength to control brightness. Pro tip: Studio HDRIs (softboxes in a grey room) are perfect for product renders — they create clean, controlled reflections on glass and metal.
+
+Let's look at Colour Management. The table on screen covers View Transform, Look, Exposure and Display Device. Be careful: Using 'Standard' view transform clips bright highlights to flat white and looks CG. Use AgX or Filmic for photoreal work.
+
+In class, you'll do a quick activity: HDRI comparison. Then it's your turn with the practical: Lighting study. You'll light your product scene with an HDRI only, rotate the HDRI to find the best reflections and try AgX versus Standard view transform and compare. What you'll submit: comparison renders and a short note explaining choices.
+
+Let's recap. Today we covered why lighting matters, light types, HDRI lighting, colour management and practical tips. Remember: large lights equals soft shadows, start with a studio HDRI and use AgX or Filmic. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Studio Light Rigs for Products. See you there!

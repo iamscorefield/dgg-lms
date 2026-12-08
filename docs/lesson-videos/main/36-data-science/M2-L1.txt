@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M2-L1 — Exploratory Data Analysis & Visualisation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 2, Lesson 1: Exploratory Data Analysis and Visualisation — understanding a dataset before you model it. By the end of this lesson, you'll be able to follow a structured EDA process, analyse univariate, bivariate and multivariate patterns, create clear plots with Matplotlib and Seaborn and spot outliers, skew and data quality issues. Let's get started.
+
+Now let's talk about What EDA Is For. Exploratory Data Analysis (EDA) is how you get to know your data — its shape, quirks, patterns and problems — before trusting it for decisions or models. Skipping EDA is how analysts end up presenting confident nonsense. Here are the key steps. One: Understand structure. Two: Univariate. Three: Bivariate. Four: Multivariate.
+
+Moving on to Univariate Analysis. Follow along with the example on screen. The table on screen covers Skew, Outliers, Rare categories and Impossible values.
+
+Let's look at Bivariate Analysis. Follow along with the example on screen. The table on screen covers Numeric versus numeric, Categorical versus numeric, Categorical versus categorical and Time versus numeric.
+
+Next: Correlation and Multivariate Views. Follow along with the example on screen. Pro tip: Pearson correlation only captures straight-line relationships. Always plot the data — a correlation near 0 can hide a strong curved pattern.
+
+Now let's talk about Making Plots That Communicate. Key points to remember. One: A clear title that states the insight. Two: Labelled axes with units. Three: Readable number formats. Four: Sorted bars; limited colours; highlight what matters. In the industry: Stakeholders rarely read notebooks. The 3 to 5 charts you choose to show, with one-line takeaways, are often what decides whether your work is acted on.
+
+In class, you'll do a quick activity: Chart critique. Then it's your turn with the practical: EDA on a churn dataset. You'll load a telecom or bank churn dataset, run univariate analysis for every column and note issues and plot churn rate against 5 features and rank which look most related. What you'll submit: EDA notebook with labelled charts and a written insights section.
+
+Let's recap. Today we covered purpose of EDA, univariate analysis, bivariate analysis, correlation and multivariate views and plots that communicate. Remember: always plot before modelling, correlation isn't causation and title charts with the insight. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Descriptive Statistics and Distributions. See you there!

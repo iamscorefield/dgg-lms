@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M5-L1 — Risk Management & the Risk Register
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 5, Lesson 1: Risk Management and the Risk Register — identifying, assessing and responding to uncertainty. By the end of this lesson, you'll be able to distinguish risks, issues and opportunities, identify risks with structured techniques, assess probability and impact with a risk matrix and plan responses and maintain a risk register. Let's get started.
+
+Now let's talk about What Is Risk. A risk is an uncertain event that, if it happens, affects project objectives. Negative risks are threats; positive ones are opportunities. Risk management means finding and handling these uncertainties before they become problems. The table on screen covers Risk, Risk, Issue and Assumption.
+
+Moving on to Identifying Risks. The table on screen covers Brainstorming workshop, Checklists and past projects, Assumption analysis and Expert interviews. For example: FX volatility, import and clearing delays, power outages, fuel price changes, security issues around sites, regulatory changes (CBN, NCC, tax), election-period disruption, flooding in the rainy season, key staff leaving for remote jobs abroad, and vendor cash-flow problems. Pro tip: ' This makes them clear and actionable.
+
+Let's look at Assessing Risks. Follow along with the example on screen.
+
+Next: Risk Responses. The table on screen covers Avoid, Mitigate, Transfer and Accept.
+
+Now let's talk about The Risk Register. Follow along with the example on screen. Be careful: A risk register created once and never updated is useless. Review risks weekly or at every status meeting, close old ones and add new ones. In the industry: Every risk should have a named owner: a person, not a department. 'IT' can't own a risk; 'Chidi, IT Infrastructure Lead' can.
+
+In class, you'll do a quick activity: PESTLE risk hunt. Then it's your turn with the practical: Risk register. You'll run a risk workshop, write 12+ risks in cause–event–effect format, including 2 opportunities and score probability and impact. What you'll submit: risk register, heat map and top-risk summary.
+
+Let's recap. Today we covered risks, issues, opportunities, identifying risks, assessing risks, risk responses and risk register. Remember: use cause–event–effect, name a person as owner and review weekly. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Issues, RAID Logs and Escalation. See you there!

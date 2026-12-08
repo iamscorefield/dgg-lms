@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M4-L5 — Standard Tier Mini-Project: SQL + Python Analysis Pipeline
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 4, Lesson 5: Standard Tier Mini-Project: SQL plus Python Analysis Pipeline — extract with SQL, clean and analyse with Python, and deliver an automated report. By the end of this lesson, you'll be able to design an analysis pipeline from database to report, use SQL for extraction and pandas for cleaning and analysis, automate outputs and validate results and present a professional, reproducible project on GitHub. Let's get started.
+
+Next: The Brief. You've completed the Standard Tier skills: SQL and Python. Now combine them into a reproducible analysis pipeline — the way analysts work in real data teams. Key points to remember. One: Data in PostgreSQL. Two: Cleaning with reusable pandas functions and validation. Three: At least 6 business questions answered. Four: At least 4 charts.
+
+Now let's talk about Step 1: Ask and Prepare. Follow along with the example on screen. Here are the key steps. One: Write the stakeholder, SMART question and 6 sub-questions. Two: Load the raw data into your database. Three: Write SQL to profile tables. Four: Document tables and columns in a data dictionary.
+
+Moving on to Step 2: Process and Analyze. Key points to remember. One: Extract with SQL. Two: Clean with your functions; validate with assertions; log before or after counts. Three: Calculate KPIs. Four: Segment by time, location, channel, product or customer group. For example: 'Only 31% of customers who first ordered in January 2026 ordered again in February, versus 44% for the October 2025 cohort. '
+
+Let's look at Step 3: Share — Automated Report. Key points to remember. One: report.py runs end-to-end. Two: Output a multi-sheet Excel report or an HTML report with charts. Three: Include a summary sheet. Four: Make it parameterised. Pro tip: Add a 'Data quality' section to the report: rows processed, rows excluded and why. It builds trust with stakeholders and shows professional maturity.
+
+Next: Step 4: Act — Recommendations and GitHub. The table on screen covers Overview, Data, Process and Findings.
+
+In class, you'll do a quick activity: Pipeline review. Then it's your turn with the practical: Standard Tier mini-project submission. You'll build the full pipeline for your chosen option following the folder structure, answer at least 6 business questions with SQL and pandas and generate an automated report with at least 4 charts. What you'll submit: public GitHub repo with SQL, Python scripts, notebook, generated report, README and a walkthrough video.
+
+Let's recap. Today we covered project brief, ask and Prepare with SQL, process and Analyze with pandas, automated report and recommendations and GitHub. Remember: never edit raw data, add a data quality section and test your README from scratch. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Exploratory Data Analysis, KPIs and Statistical Business Metrics. See you there!

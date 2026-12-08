@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M3-L4 — MVP Scoping & Build Options
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 3, Lesson 4: MVP Scoping and Build Options — defining the smallest product that delivers real value. By the end of this lesson, you'll be able to define what an MVP is — and isn't, scope an MVP with user story mapping, choose between code, no-code and AI-assisted build options and plan an MVP launch and learning goals. Let's get started.
+
+Now let's talk about What an MVP Really Is. A Minimum Viable Product (MVP) is the smallest version of your product that delivers real value to early users and lets you learn whether you're on the right track. It's minimal in scope, not in quality. The table on screen covers Focused on one core job, Usable and trustworthy, Designed to learn and For early adopters. Pro tip: Think of it as a skateboard before a car — something that genuinely gets people from A to B, not a single car wheel.
+
+Moving on to User Story Mapping. A user story map lays out the user's journey left to right (activities) with tasks underneath, from essential at the top to nice-to-have at the bottom. Draw a line to define the first release.
+
+Let's look at Build Options. The table on screen covers Manual or concierge, No-code, Low-code plus APIs and AI-assisted coding. Be careful: No-code and AI-built MVPs still need care with security, data protection and payments. Use established payment providers and never store card details yourself.
+
+Next: MVP Success Criteria. Key points to remember. One: Define the learning goals. Two: Set metrics. Three: Choose early adopters who feel the pain most. Four: Plan feedback. In the industry: Many Nigerian startups launched MVPs using WhatsApp, Google Sheets and Paystack payment links before writing serious code. Speed to learning beats perfect architecture early on.
+
+Now let's talk about Avoiding MVP Traps. The table on screen covers Adding 'just one more feature', Building for everyone, No measurement and Poor quality core flow.
+
+In class, you'll do a quick activity: Skateboard, not wheel. Then it's your turn with the practical: Scope your MVP. You'll create a user story map for your product, draw the MVP line and justify every item above it and choose a build option and explain why. What you'll submit: story map, MVP scope, build choice, metrics and plan.
+
+Let's recap. Today we covered what an MVP really is, user story mapping, build options, MVP success criteria and avoiding MVP traps. Remember: minimal scope, not minimal quality, serve early adopters and instrument from day one. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, End-to-End Experience Mapping and Rapid Product Prototyping. See you there!

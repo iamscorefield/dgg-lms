@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M2-L1 — Choosing Your E-commerce Platform
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 2, Lesson 1: Choosing Your E-commerce Platform — shopify, WooCommerce and Nigerian alternatives. By the end of this lesson, you'll be able to compare hosted and self-hosted platforms, evaluate Shopify, WooCommerce and Nigerian options, factor in payments, costs and skills and recommend a platform for a given client. Let's get started.
+
+Let's look at Hosted versus Self-Hosted. Your platform is the software that runs your store: product pages, cart, checkout, orders and admin. The first big choice is hosted (the platform manages hosting and security) or self-hosted (you manage the server). The table on screen covers Setup, Cost, Control and Maintenance.
+
+Next: Platform Options. The table on screen covers Shopify, WooCommerce, Bumpa and Selar. Be careful: Before choosing, confirm the platform supports Nigerian payment gateways (Paystack, Flutterwave) for your use case. Features and availability change, so always check current documentation.
+
+Now let's talk about Cost Comparison (Rough Estimates). The table on screen covers Platform, Hosting, Domain and Theme. Be careful: All costs are rough 2026 estimates. Plans, prices and exchange rates change often, so check official pricing before quoting a client.
+
+Moving on to Decision Framework. Here are the key steps. One: What's the budget for setup and monthly costs?. Two: Who will maintain the store, and how technical are they?. Three: Which payment methods must be supported?. Four: How many products and variants?. For example: A Lagos fashion brand with a marketing team and growth plans: Shopify. A clinic blog adding a small product shop: WooCommerce on their existing WordPress site. An Instagram seller wanting simple inventory and invoices: Bumpa.
+
+Let's look at Domains and Business Basics. Key points to remember. One: Choose a short, memorable domain. Two: Set up a business email. Three: Register the business with CAC. Four: Open a business bank account. In the industry: Payment gateways require KYC (Know Your Customer) verification. Clients often get delayed here, so start business registration and documentation early in any store project.
+
+In class, you'll do a quick activity: Platform debate. Then it's your turn with the practical: Platform recommendation. You'll apply the decision framework to your store idea, compare 2 to 3 platforms in a table and choose your platform for this course. What you'll submit: comparison table, platform choice and recommendation memo.
+
+Let's recap. Today we covered hosted versus self-hosted, platform options, rough costs, decision framework and domains and KYC. Remember: confirm local payment support, start KYC early and match the platform to the client's skills. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Store Setup, Structure and Policies. See you there!

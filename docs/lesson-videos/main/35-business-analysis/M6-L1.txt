@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M6-L1 — Data Visualization Principles
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 6, Lesson 1: Data Visualization Principles — choosing visuals that make insights obvious. By the end of this lesson, you'll be able to choose the right chart for each question, apply visual hierarchy and decluttering, use colour purposefully and accessibly and avoid misleading visuals. Let's get started.
+
+Next: Start With the Question. Great visualisation starts with the business question, not the chart type. Ask: what decision will this visual support, and what comparison does the viewer need to see? The table on screen covers Comparison across categories, Trend over time, Part-to-whole and Distribution.
+
+Now let's talk about Visual Hierarchy. Here are the key steps. One: Put the most important information top-left, where eyes start. Two: Use size. Three: Group related visuals together. Four: Use consistent alignment and spacing. Pro tip: Replace generic titles like 'Sales by Region' with insight titles like 'North-Central sales fell 12% QoQ'. Executives get the message instantly.
+
+Moving on to Decluttering. Key points to remember. One: Remove unnecessary gridlines, borders and backgrounds. Two: Avoid 3D charts and heavy effects. Three: Label data directly instead of using legends where possible. Four: Round numbers sensibly. Did you know: Edward Tufte's 'data-ink ratio' idea says to maximise the share of ink used for actual data. Every non-data element should earn its place.
+
+Let's look at Purposeful Colour. The table on screen covers Highlight, Show status, Show sequence and Distinguish categories. Be careful: Around 1 in 12 men have some colour vision deficiency. Don't rely on red versus green alone. Add icons, labels or patterns, and use colour-blind-friendly palettes.
+
+Next: Avoiding Misleading Visuals. The table on screen covers Truncated bar chart axes, Inconsistent time intervals, Cherry-picked date ranges and Dual axes that imply false correlation. In the industry: Executives make big decisions from dashboards. Analysts who present data honestly and clearly become trusted advisers.
+
+In class, you'll do a quick activity: Chart makeover. Then it's your turn with the practical: Visual design brief. You'll list 8 business questions from your KPI framework, choose the best chart for each, with justification and sketch a dashboard layout. What you'll submit: question-to-chart table, dashboard wireframe, palette and titles.
+
+Let's recap. Today we covered question-first charting, visual hierarchy, decluttering, purposeful colour and avoiding misleading visuals. Remember: use insight titles, start bar axes at zero and don't rely on colour alone. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Building Dashboards in Power BI. See you there!

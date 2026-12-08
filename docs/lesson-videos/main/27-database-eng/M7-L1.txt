@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M7-L1 — Schema Migrations & Zero-Downtime Changes
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 7, Lesson 1: Schema Migrations and Zero-Downtime Changes — changing production schemas safely. By the end of this lesson, you'll be able to manage schema changes with versioned migrations, use migration tools in a CI or CD workflow, apply the expand-and-contract pattern and avoid locking pitfalls on large tables. Let's get started.
+
+Now let's talk about Why Migrations. Running ALTER TABLE by hand on production is how outages happen. Migrations are versioned, reviewed SQL files applied in order to every environment — dev, staging, production — so the schema is reproducible and every change is tracked in Git. The table on screen covers Flyway or Liquibase, Supabase CLI migrations, Prisma Migrate or Drizzle Kit and Alembic.
+
+Moving on to Migration Workflow. Follow along with the example on screen. Pro tip: Never edit a migration that has already run in production. Write a new migration to change things — history must stay reproducible.
+
+Let's look at Expand and Contract. Here are the key steps. One: Expand. Two: Deploy app code that writes to both old and new. Three: Backfill. Four: Switch reads to the new column; verify. Did you know: Renaming a column in one step breaks any running app version still using the old name. Expand-and-contract lets old and new app versions run side by side during deployment.
+
+Next: Locking Pitfalls. Follow along with the example on screen. The table on screen covers CREATE INDEX on a big table, ADD COLUMN … NOT NULL with volatile default, ADD FOREIGN KEY or CHECK and ALTER COLUMN TYPE. Be careful: A migration waiting for a lock blocks every query behind it. Always set lock_timeout so a stuck migration fails fast instead of freezing your app.
+
+Now let's talk about Rollbacks and Safety Nets. Key points to remember. One: Prefer forward fixes; write down-migrations only where meaningful. Two: Take a backup or snapshot before risky migrations. Three: Run migrations in transactions where possible. Four: Test against production-sized data to catch slow migrations. In the industry: ' is a favourite senior interview question. Expand-and-contract is the answer they're looking for.
+
+In class, you'll do a quick activity: Plan the change. Then it's your turn with the practical: Migration pipeline. You'll convert your project schema into versioned migrations with a tool, add 3 new migrations and run a batched backfill script. What you'll submit: migrations folder, CI workflow file, backfill script and migration rules.
+
+Let's recap. Today we covered why migrations, migration workflow, expand and contract, locking pitfalls and rollbacks and safety nets. Remember: never edit applied migrations, CREATE INDEX CONCURRENTLY and always set lock_timeout. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Backups, Restores and Point-in-Time Recovery. See you there!

@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M5-L1 — Roles, Privileges & Least Privilege
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 5, Lesson 1: Roles, Privileges and Least Privilege — controlling who can do what in PostgreSQL. By the end of this lesson, you'll be able to create login and group roles, grant and revoke privileges on schemas, tables and functions, apply the principle of least privilege and design a role model for an application. Let's get started.
+
+Now let's talk about Why Database Security Matters. Databases hold the crown jewels: customer identities, balances, health records. Most breaches don't involve genius hackers — they exploit over-privileged accounts, leaked passwords and exposed databases. Security starts with deciding exactly who can do what. The table on screen covers Network, Authentication, Authorization and Encryption.
+
+Moving on to Roles in PostgreSQL. Follow along with the example on screen. Pro tip: Grant privileges to group roles, then add people and services to groups. When someone leaves, you remove one membership instead of hunting through dozens of grants.
+
+Let's look at GRANT and REVOKE. Follow along with the example on screen. Did you know: ALTER DEFAULT PRIVILEGES only affects objects created later by that role. Forgetting it is a common reason new tables are mysteriously inaccessible.
+
+Next: Least Privilege in Practice. The table on screen covers Application API, Migrations role, Analysts or BI and Support staff. Be careful: Connecting your app as the postgres superuser means any SQL injection bug gives an attacker total control. This is one of the most common — and dangerous — mistakes.
+
+Now let's talk about Reviewing Access. Follow along with the example on screen. In the industry: Quarterly access reviews are standard in banks and are required by many security frameworks (for example PCI DSS, ISO 27001). DBAs are often responsible for producing these reports.
+
+In class, you'll do a quick activity: Permission denied. Then it's your turn with the practical: Role model for your project. You'll move your project tables into a dedicated schema, create group roles and create login roles for an API, an analyst and a support user. What you'll submit: roles.sql, access review output and a role matrix document.
+
+Let's recap. Today we covered security layers, roles, GRANT and REVOKE, least privilege and access reviews. Remember: grant to groups, not people, never connect apps as superuser and remember default privileges. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Encryption, Secrets and SQL Injection Defence. See you there!

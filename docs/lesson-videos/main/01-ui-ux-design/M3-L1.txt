@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M3-L1 — UX Research Methods: Talking to Real Users
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 3, Lesson 1: UX Research Methods: Talking to Real Users — find out what users actually need before you design a single screen. By the end of this lesson, you'll be able to explain the design thinking process and where research fits, choose between qualitative and quantitative research methods, plan and run a user interview with good, unbiased questions and use AI tools responsibly to speed up research work. Let's get started.
+
+Next: Why Research Comes First. Most failed apps were not badly designed — they solved a problem nobody actually had. UX research stops you building the wrong thing beautifully. For example: A team assumed traders in Balogun Market wanted a full inventory app. Interviews showed their real pain was tracking who owes them money.
+
+Now let's talk about Choosing a Research Method. The table on screen covers User interviews, Surveys, Competitor analysis and Contextual inquiry. Pro tip: Qualitative tells you why, quantitative tells you how many. The best research combines both: interview 5 to 8 people, then survey 50 to 200 to confirm what you heard.
+
+Moving on to Planning a User Interview. Here are the key steps. One: Goal. Two: Participants. Three: Recruiting. Four: Discussion guide. Be careful: Under Nigeria's Data Protection Act 2023, research recordings and notes are personal data. Store them securely, anonymise names in reports and delete raw recordings when no longer needed.
+
+Let's look at Asking Good Questions. Key points to remember. One: Ask about past behaviour, not future intentions. Two: Use the funnel. Three: Probe. Four: Stay quiet.
+
+Next: AI in UX Research — Speed Without Losing Truth. In 2026 most research teams use AI assistants (ChatGPT, Claude, Gemini, Dovetail AI, FigJam AI) to draft discussion guides, transcribe interviews, cluster notes and summarise themes. It saves hours — but AI cannot replace talking to real people. The table on screen covers Drafting interview questions to then edit, Transcribing recordings, Clustering hundreds of survey answers and Suggesting themes to verify. Be careful: Remove names, phone numbers and other personal details before pasting research notes into any AI tool, and check your client's policy on AI use.
+
+In class, you'll do a quick activity: Fix the questions. Then it's your turn with the practical: Run 3 user interviews. You'll pick a problem space, write a discussion guide with 8 to 12 questions and interview 3 real people. What you'll submit: discussion guide, anonymised notes from 3 interviews and a one-page list of 5 key insights with quotes.
+
+Let's recap. Today we covered design thinking and the role of research, qualitative versus quantitative methods, planning and recruiting for interviews, writing unbiased questions and using AI responsibly in research. Remember: ask about past behaviour, listen 80%, talk 20% and anonymise before using AI. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Making Sense of Research: Personas, Journey Maps and Problem Statements. See you there!

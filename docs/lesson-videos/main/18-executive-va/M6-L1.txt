@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M6-L1 — Automation Fundamentals for Operations
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 6, Lesson 1: Automation Fundamentals for Operations — triggers, actions and spotting what to automate. By the end of this lesson, you'll be able to explain triggers, actions, filters and data mapping, identify tasks worth automating, use built-in automations in everyday tools and map a workflow before building it. Let's get started.
+
+Let's look at Why Automation Matters for EVAs. Automation lets software handle repetitive tasks — copying form entries into a sheet, sending reminders, creating tasks from emails. EVAs who automate save clients hours weekly and can charge premium rates as operations specialists. The table on screen covers Trigger, Action, Filter or condition and Data mapping.
+
+Next: What to Automate. Key points to remember. One: Repetitive. Two: Rule-based. Three: Uses digital data already in tools. Four: Error-prone when done manually. Pro tip: Use the 'rule of 3': if you've done the same manual task three times, consider automating it.
+
+Now let's talk about Built-In Automations. The table on screen covers Gmail, Google Forms plus Sheets, Trello and Asana or ClickUp. Did you know: Many automations don't need Zapier at all. Check each tool's built-in rules first — they're often free and more reliable.
+
+Moving on to Mapping a Workflow. Follow along with the example on screen. Be careful: Don't automate a broken process. Fix and simplify the manual process first, then automate it.
+
+Let's look at Measuring Value. In the industry: Showing clients 'this automation saves you 9 hours a month' is a powerful way to justify higher retainers or one-off automation project fees.
+
+In class, you'll do a quick activity: Automation audit. Then it's your turn with the practical: Built-in automations. You'll create a Google Form that saves to Sheets, set up a Trello Butler rule or Asana or ClickUp rule and create a Slack Workflow Builder reminder. What you'll submit: screenshots of 3 built-in automations, a workflow map and time-saved calculation.
+
+Let's recap. Today we covered automation terms, what to automate, built-in automations, workflow mapping and measuring value. Remember: rule of 3, fix before automating and measure time saved. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Building Automations with Zapier. See you there!

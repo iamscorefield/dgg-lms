@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M5-L3 — Ensemble Methods: Random Forests & Gradient Boosting
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 5, Lesson 3: Ensemble Methods: Random Forests and Gradient Boosting — combining many models for state-of-the-art tabular performance. By the end of this lesson, you'll be able to explain bagging, boosting and stacking, train and tune random forest classifiers, use gradient boosting libraries (XGBoost, LightGBM, CatBoost) and interpret feature importance carefully. Let's get started.
+
+Now let's talk about The Wisdom of Crowds. Ensembles combine many models so their errors cancel out. On tabular business data — customers, loans, transactions — gradient-boosted tree ensembles are usually the most accurate approach, often beating deep learning. The table on screen covers Bagging, Boosting and Stacking.
+
+Moving on to Random Forests. Follow along with the example on screen. The table on screen covers n_estimators, max_features, min_samples_leaf or max_depth and class_weight. Pro tip: Random forests are a superb 'first strong model' — robust, hard to badly overfit, and need little tuning.
+
+Let's look at Gradient Boosting. Gradient boosting adds small trees one at a time, each fitted to the errors (gradients) of the current ensemble. A learning rate controls how much each tree contributes. The table on screen covers XGBoost, LightGBM, CatBoost and sklearn HistGradientBoosting.
+
+Next: Feature Importance — With Care. Follow along with the example on screen. Be careful: Built-in 'impurity' importance is biased towards high-cardinality features. Permutation importance on test data is more trustworthy. Importance shows what the model uses — not what causes the outcome.
+
+Now let's talk about Stacking and When to Stop. Stacking can squeeze out extra accuracy, but adds complexity. Ask whether the gain is worth harder maintenance, slower predictions and weaker explainability. In the industry: XGBoost and LightGBM power many fraud, credit and churn models in African fintechs and banks. Knowing how to tune and explain them is a core data scientist skill.
+
+In class, you'll do a quick activity: Bagging versus boosting. Then it's your turn with the practical: Ensemble challenge. You'll train random forest, XGBoost, compare with logistic regression using cross-validated ROC AUC and compute permutation importance for the best model. What you'll submit: comparison table, importance chart and recommendation.
+
+Let's recap. Today we covered bagging, boosting and stacking, random forests, gradient boosting libraries, feature importance with care and stacking and when to stop. Remember: random forest as first strong model, lower learning rate, more trees and prefer permutation importance. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Imbalanced Data, Fraud and Churn Modelling. See you there!

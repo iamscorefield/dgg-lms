@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M7-L1 — Text Mining & NLP Fundamentals
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 7, Lesson 1: Text Mining and NLP Fundamentals — turning reviews, complaints and messages into insight. By the end of this lesson, you'll be able to preprocess text for analysis, represent text with bag-of-words, TF-IDF and embeddings, build text classifiers and sentiment models and discover topics in large text collections. Let's get started.
+
+Moving on to Why Text Mining. Most business data is unstructured text — customer complaints, app reviews, call-centre notes, social media posts, survey comments. Text mining turns it into structured signals you can count, classify and act on. The table on screen covers Classification, Sentiment analysis, Topic modelling and Named entity recognition. Did you know: Nigerian text often mixes English, Pidgin, Yoruba, Hausa and Igbo ('Abeg una app no dey work since morning'). Models trained only on standard English can miss this, so test on real local data.
+
+Let's look at Text Preprocessing. Follow along with the example on screen. The table on screen covers Lower-casing, removing noise, Tokenisation, Stop-word removal and Stemming or lemmatisation.
+
+Next: Representing Text. Follow along with the example on screen. The table on screen covers Bag of words, TF-IDF, N-grams and Word or sentence embeddings.
+
+Now let's talk about Sentiment and Topic Modelling. Sentiment can come from a lexicon tool (VADER), a classifier you train on labelled reviews, or a pre-trained transformer. Topic models (NMF, LDA, BERTopic) group documents into themes without labels — great for exploring survey comments. Pro tip: Always read samples from each topic or predicted class. Numbers alone can hide nonsense topics.
+
+Moving on to Using Pre-trained Language Models. Key points to remember. One: Hugging Face Transformers gives access to thousands of pre-trained models for sentiment. Two: Multilingual and African-language models. Three: Sentence embeddings power semantic search and clustering of tickets. Four: LLMs can label data, summarise feedback and extract fields. In the industry: Banks, telcos and e-commerce companies in Nigeria analyse millions of support messages to spot outages, scams and product issues early. Text mining skills are in growing demand.
+
+In class, you'll do a quick activity: Label and learn. Then it's your turn with the practical: Complaint classifier and topics. You'll use a public complaints or reviews dataset, clean and mask personal data and build a TF-IDF plus logistic regression classifier; report per-class precision and recall. What you'll submit: notebook with classifier, evaluation, topics and error analysis.
+
+Let's recap. Today we covered why text mining, text preprocessing, representing text, sentiment and topic modelling and pre-trained language models. Remember: mask personal data, TF-IDF is a strong baseline and read examples, not just scores. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Time-Series Analysis and Forecasting. See you there!

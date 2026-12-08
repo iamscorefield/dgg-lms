@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M1-L2 — Typography for Screens: Type Scales, Pairing & Readability
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 1, Lesson 2: Typography for Screens: Type Scales, Pairing and Readability — choose, size and style text so every screen is easy to read. By the end of this lesson, you'll be able to explain the main type classifications and when to use each, build a type scale using a ratio, set line height, line length and weight for readability and create a simple text style system for an app. Let's get started.
+
+Next: Why Typography Is 90% of UI. Most of what users see on a screen is text: labels, buttons, prices, messages. If the type is wrong, the whole product feels wrong. The table on screen covers Sans-serif, Serif, Monospace and Display. Pro tip: For UI work, start with one good sans-serif family such as Inter or Roboto. It will cover 90% of your needs.
+
+Now let's talk about Type Scales: Sizes That Belong Together. A type scale is a set of font sizes created by multiplying a base size by a fixed ratio. This gives sizes that feel related instead of random. The common UI base is 16px for body text. The table on screen covers 1.125, 1.25, 1.333 and 1.5+. Did you know: Phones need smaller ratios than desktop. A 48px headline looks great on a laptop but can break onto four lines on a phone, so many design systems use a separate mobile scale.
+
+Moving on to Readability: Line Height, Length and Weight. Key points to remember. One: Body size. Two: Line height. Three: Line length. Four: Weights. For example: 0, stretching across a 1400px desktop screen. 5, inside a 640px column — the same words, but users actually finish reading them. Be careful: Light grey text on white, tiny 11px labels and ALL-CAPS paragraphs are the three most common readability killers in beginner designs.
+
+Let's look at Pairing Typefaces. Many great products use a single typeface in different weights. If you pair two, make them clearly different and give each a job: one for headings, one for body. The table on screen covers Poppins, Playfair Display, Montserrat and Space Grotesk. Pro tip: Never use more than two typefaces in one product. A third almost always makes it feel messy.
+
+Next: Building a Text Style System. Instead of styling each text box by hand, designers create named text styles (in Figma: Text Styles or typography variables). Change the style once and every screen updates. Key points to remember. One: Base size 16px. Two: Scale built from one ratio. Three: Line heights on the 4 or 8-point grid. Four: Maximum two typefaces.
+
+In class, you'll do a quick activity: Typography detective. Then it's your turn with the practical: Create your type scale. You'll pick one sans-serif family from Google Fonts, choose a base of 16px and a ratio of 1.25 and calculate and round 7 sizes from Caption to Display. What you'll submit: A type specimen sheet (image or Figma frame) showing 7 named text styles with size, weight and line height.
+
+Let's recap. Today we covered typeface classifications, type scales and ratios, line height, line length and weight, pairing typefaces and text style systems. Remember: 16px body, 1.5 line height, max two typefaces, three weights and name styles clearly for developers. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Colour Systems and Accessible Palettes. See you there!

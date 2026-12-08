@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M2-L5 — Mini-Project: Executive Operations Hub
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 2, Lesson 5: Mini-Project: Executive Operations Hub — bringing inbox, calendar, files, tasks and comms together. By the end of this lesson, you'll be able to design an integrated operations system for an executive, connect tools into one workflow, document the system for handover and present the system professionally. Let's get started.
+
+Now let's talk about Project Brief. Client: Chioma Eze, founder of a 15-person Lagos fintech startup with investors in London and a partner in New York. She's overwhelmed: messy inbox, double-booked calendar, files everywhere, tasks in WhatsApp. Your job: build her an Executive Operations Hub. The table on screen covers Inbox, Calendar, Files and Tasks.
+
+Moving on to Planning the Hub. Here are the key steps. One: Write a short discovery summary. Two: Map her week. Three: Choose tools. Four: Sketch how tools connect. Pro tip: Executives want fewer tools, not more. Integrate around what they already use.
+
+Let's look at Building the Components. Key points to remember. One: Gmail. Two: Calendar. Three: Drive. Four: Tasks. Did you know: Using Google appointment schedules, Gmail templates and Notion templates means most of this hub can be built entirely on free plans.
+
+Next: Documenting the System. Key points to remember. One: One-page 'How Chioma's Operations Hub works' overview. Two: Daily routine. Three: Weekly routine. Four: Tool list with owners and access levels. Be careful: Use fictional data. Don't use real client names, emails or confidential information in your portfolio projects.
+
+Now let's talk about Presenting to the Client. For example: 1. The problem (messy inbox, double bookings, lost files) 2. The hub (show dashboard) 3. How a day works (morning brief to tasks to EOD) 4. Results expected (time saved, fewer missed meetings) 5. In the industry: A documented ops hub with a Loom walkthrough is one of the strongest EVA portfolio pieces — it proves you can organise an executive's entire working life.
+
+In class, you'll do a quick activity: Peer review. Then it's your turn with the practical: Mini-project submission. You'll build all six hub components for Chioma, write the system documentation and record a 3 to 5 minute Loom walkthrough. What you'll submit: executive Operations Hub (links or screenshots), documentation, Loom video and presentation.
+
+Let's recap. Today we covered project brief, planning the hub, building components, documentation and presentation. Remember: fewer tools, better integration, document everything and use fictional data. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, CRM Administration, Lead Tracking and Customer Support Operations. See you there!

@@ -1,0 +1,16 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M6-L3 — Hyperparameter Optimisation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 6, Lesson 3: Hyperparameter Optimisation — tuning models efficiently without overfitting the validation set. By the end of this lesson, you'll be able to distinguish parameters from hyperparameters, use grid search and random search with cross-validation, apply Bayesian optimisation with Optuna and use early stopping and nested CV appropriately. Let's get started.
+
+Now let's talk about Parameters versus Hyperparameters. Parameters are learned from data (regression coefficients, tree splits). Hyperparameters are set before training (tree depth, learning rate, regularisation strength). Tuning them well can noticeably improve performance. The table on screen covers Logistic or Ridge or Lasso, Decision tree, Random forest and XGBoost or LightGBM.
+
+Moving on to Grid Search and Random Search. Follow along with the example on screen. Pro tip: Random search usually finds good settings much faster than grid search when there are many hyperparameters, because only a few really matter.
+
+Let's look at Bayesian Optimisation with Optuna. Optuna learns from earlier trials which regions look promising, focusing effort there. It also supports pruning unpromising trials early.
+
+Next: Early Stopping and Nested CV. Key points to remember. One: Early stopping. Two: Nested CV. Three: Overfitting the validation set. Be careful: Tuning gains are usually smaller than gains from better features and data. Don't spend a week tuning before fixing data quality.
+
+In class, you'll do a quick activity: Search space design. Then it's your turn with the practical: Tune and track. You'll tune your best Module 5 model with RandomizedSearchCV, then with Optuna, log each experiment's parameters and scores in MLflow and compare tuned versus default performance with CV mean ± std. What you'll submit: tuning notebook, experiment log and conclusions.
+
+Let's recap. Today we covered parameters versus hyperparameters, grid and random search, bayesian optimisation with Optuna, early stopping and nested CV and practical tuning strategy. Remember: features before tuning, random search over grid and track every experiment. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Model Interpretability, Fairness and Responsible AI. See you there!

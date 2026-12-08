@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M2-L4 — Hypothesis Testing & A/B Experiments
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 2, Lesson 4: Hypothesis Testing and A or B Experiments — deciding whether differences are real or just noise. By the end of this lesson, you'll be able to set up null and alternative hypotheses, interpret p-values, significance and errors correctly, choose and run common tests (t-test, chi-square, correlation) and design and analyse A or B tests. Let's get started.
+
+Next: The Logic of Hypothesis Testing. The marketing team says the new SMS campaign increased sales. Did it really, or was it random variation? Hypothesis testing gives a disciplined way to answer. The table on screen covers Null hypothesis, Alternative, Significance level and p-value.
+
+Now let's talk about Interpreting p-values and Errors. The table on screen covers Reject H₀ and Don't reject H₀. Pro tip: Statistical significance ≠ business significance. 1% conversion lift may be 'significant' with millions of users but not worth the engineering cost.
+
+Moving on to Choosing a Test. The table on screen covers Do two groups differ in mean?, Before versus after, same customers?, Do 3+ groups differ? and Are two categorical variables related?.
+
+Let's look at A or B Testing. Follow along with the example on screen. Here are the key steps. One: Define one primary metric. Two: Calculate the sample size needed for the smallest effect worth detecting. Three: Randomly assign users. Four: Run for the planned duration. Be careful: 05 — this inflates false positives. Decide sample size and duration in advance.
+
+Next: Common Pitfalls. Key points to remember. One: Multiple testing. Two: Simpson's paradox. Three: Novelty effect. Four: Non-random assignment. In the industry: Nigerian e-commerce, fintech and telco product teams run A or B tests on pricing, onboarding and messaging. Analysts who can design and interpret them correctly are trusted with big decisions.
+
+In class, you'll do a quick activity: Pick the test. Then it's your turn with the practical: Analyse an A or B test. You'll use a public A or B test dataset, check randomisation balance between groups and run the appropriate test; report effect size, CI and p-value. What you'll submit: notebook plus one-page recommendation memo.
+
+Let's recap. Today we covered logic of hypothesis testing, p-values and errors, choosing a test, A or B testing and common pitfalls. Remember: report effect sizes and CIs, don't peek and significant isn't always important. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: EDA and Statistical Insight Report on a Nigerian Dataset. See you there!

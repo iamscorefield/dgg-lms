@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M7-L1 — Responsible AI, Law & Governance
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 7, Lesson 1: Responsible AI, Law and Governance — use AI powerfully without harming people, clients or your reputation. By the end of this lesson, you'll be able to apply responsible AI principles: fairness, transparency, privacy, accountability and safety, understand key laws affecting AI work in Nigeria and abroad, write an organisational AI use policy and conduct a simple AI risk assessment for a use case. Let's get started.
+
+Let's look at Principles of Responsible AI. The professionals who last in AI are the ones clients can trust. Governance isn't red tape — it's how you keep powerful tools from causing costly harm. The table on screen covers Fairness, Transparency, Privacy and Accountability.
+
+Next: The Legal Landscape. The table on screen covers Nigeria Data Protection Act 2023 plus GAID 2025, Copyright Act 2022, Cybercrimes Act and FCCPA 2018 and ARCON Act 2022. Be careful: This is general guidance, not legal advice. For client projects involving personal data, finance, health or children, involve a qualified lawyer or data protection officer.
+
+Now let's talk about Organisational AI Use Policy. Key points to remember. One: Approved tools. Two: Data rules. Three: Required human review for external content, code and decisions. Four: Disclosure rules for clients and the public. Pro tip: Keep the policy short (2 to 3 pages) and practical with examples. Long policies nobody reads create 'shadow AI' — staff using unapproved tools secretly.
+
+Moving on to AI Risk Assessment. The table on screen covers Who is affected?, What could go wrong?, Severity and Data involved. Did you know: Many global frameworks (for example NIST AI Risk Management Framework, ISO or IEC 42001 AI management systems) follow the same idea: identify risks, apply controls proportionate to impact, monitor and improve.
+
+Let's look at Bias and Fairness Testing. Here are the key steps. One: Create test prompts that vary only one attribute. Two: Compare outputs for differences in tone, recommendations or scores. Three: Test multiple Nigerian languages and accents for voice tools. Four: Check images for representation and stereotypes. For example: A loan-advice assistant gave more cautious advice to an applicant from a northern state than an identical applicant from Lagos. Fix: removed location from inputs where irrelevant, added fairness instructions and human review, and re-tested.
+
+In class, you'll do a quick activity: Policy debate. Then it's your turn with the practical: AI governance pack. You'll write a 2 to 3 page AI use policy for a Nigerian, complete an AI risk assessment for one realistic use case and run a fairness test with at least 8 paired prompts and document. What you'll submit: AI use policy, risk assessment, fairness test report, disclosure template and legal summary.
+
+Let's recap. Today we covered responsible AI principles, nigerian and global legal landscape, AI use policies, AI risk assessment and bias and fairness testing. Remember: name a human owner for every AI system, keep policies short and practical and test for bias with paired prompts. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI Security: Prompt Injection, Data Leakage and Safe Deployment. See you there!

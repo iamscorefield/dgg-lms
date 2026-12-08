@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M7-L3 — Go-to-Market & Launch Planning
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 7, Lesson 3: Go-to-Market and Launch Planning — getting your product into customers' hands. By the end of this lesson, you'll be able to build a go-to-market (GTM) strategy, choose launch channels and tactics for Nigeria, create a launch plan with timeline and owners and define launch success metrics and post-launch review. Let's get started.
+
+Now let's talk about What Is Go-to-Market. A great product with no customers fails. Go-to-market (GTM) is the plan for how you reach your target customers, convince them and get them using the product — positioning, pricing, channels and launch. The table on screen covers Target segment, Positioning and messaging, Pricing and Channels.
+
+Moving on to GTM Motions. The table on screen covers Product-led, Sales-led, Agent or field-led and Partner-led. Did you know: Many of Nigeria's biggest fintech successes grew through physical agent networks, not just apps — trust and distribution on the ground matter enormously.
+
+Let's look at Launch Channels and Tactics. Key points to remember. One: Owned. Two: Social. Three: Communities. Four: Influencers and creators. Pro tip: Launch first to a small, well-defined segment (for example fashion vendors in Lagos markets) and win them completely before expanding.
+
+Next: The Launch Plan. The table on screen covers T−6 weeks, T−4 weeks, T−2 weeks and T−1 week. Be careful: Have a rollback plan and on-call engineers for launch. A payment bug on launch day can destroy trust instantly.
+
+Now let's talk about Launch Metrics and Review. The table on screen covers Sign-ups in first 30 days, Activation rate, Week-4 retention and CAC by channel. In the industry: Product marketing managers (PMMs) and growth PMs lead launches at many Nigerian tech companies. A documented launch plan with real metrics is excellent portfolio evidence.
+
+In class, you'll do a quick activity: Launch teardown. Then it's your turn with the practical: GTM and launch plan. You'll define your beachhead segment and GTM motion, write positioning and key messages and choose 3 to 5 channels with tactics and budget. What you'll submit: GTM strategy and launch plan document.
+
+Let's recap. Today we covered what GTM is, GTM motions, launch channels and tactics, the launch plan and launch metrics and review. Remember: win a beachhead segment first, plan owners and timelines and have a rollback plan. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Capstone: Product Case Study and Launch Plan. See you there!

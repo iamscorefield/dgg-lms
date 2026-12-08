@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M7-L3 — Deployment & DevOps: Cloud Hosting, Docker, CI/CD & Monitoring
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 7, Lesson 3: Deployment and DevOps: Cloud Hosting, Docker, CI or CD and Monitoring — get your app to production — and keep it healthy there. By the end of this lesson, you'll be able to choose the right hosting for frontend, backend and database, containerise a Node.js API with Docker, build a CI or CD pipeline with GitHub Actions and manage environments, secrets, migrations, monitoring and rollbacks. Let's get started.
+
+Moving on to Choosing Where to Host. Deployment is not the end of development — it's the start of your app's real life. Choose hosting that fits your stage, budget and team. The table on screen covers Next.js frontend or full-stack, Node.js API or workers, PostgreSQL and Files. Pro tip: Start with managed platforms (PaaS). Move to raw cloud infrastructure only when cost, compliance or scale clearly demands it.
+
+Let's look at Containerising with Docker. Follow along with the example on screen. Key points to remember. One: Multi-stage builds keep images small. Two: Run as a non-root user. Three: Add a.dockerignore. Four: Use docker compose locally to run API plus Postgres plus Redis together. Be careful: env file into an image or bake secrets into it. Images get shared and pushed to registries; secrets belong in the platform's environment settings.
+
+Next: CI or CD with GitHub Actions. Follow along with the example on screen. Here are the key steps. One: CI. Two: Branch protection. Three: CD. Four: Preview environments.
+
+Now let's talk about Environments, Secrets and Migrations. Key points to remember. One: Store secrets in the platform's env settings or GitHub Actions secrets. Two: Validate env vars at startup. Three: Run database migrations as a deploy step. Four: Make migrations backward-compatible. Be careful: Run destructive migrations (dropping columns or tables) only after confirming no code uses them and you have a fresh backup.
+
+Moving on to Monitoring, Logging and Rollbacks. Key points to remember. One: Structured JSON logs with request IDs. Two: Alerts to Slack or email for error spikes and downtime. Three: Know how to roll back. Four: Write a short incident note after any outage. For example: A PR passes CI, gets reviewed and is tested on its preview URL. It's merged, deploys automatically, Sentry shows no new errors and the uptime check stays green.
+
+In class, you'll do a quick activity: Break the pipeline. Then it's your turn with the practical: Production deployment. You'll deploy your frontend to Vercel and your API to Render or Railway, use a managed Postgres with backups enabled and set up GitHub Actions CI with lint, typecheck, tests and build, plus. What you'll submit: live URLs, a green CI badge in the README, Sentry receiving events and a RUNBOOK.md.
+
+Let's recap. Today we covered choosing hosting, docker multi-stage builds, CI or CD with GitHub Actions, environments, secrets and migrations and monitoring and rollbacks. Remember: secrets never in images or repos, branch protection plus CI on every PR and practise rollbacks before you need them. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Security and Professional Engineering Practice. See you there!

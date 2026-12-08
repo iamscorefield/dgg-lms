@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M4-L1 — Google Ads Fundamentals & Search Intent
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 4, Lesson 1: Google Ads Fundamentals and Search Intent — show up at the exact moment people are looking for you. By the end of this lesson, you'll be able to explain how Google Ads works: auction, Ad Rank and pay-per-click, distinguish search intent types and match offers to them, understand campaign types and account structure and set up a Google Ads account and conversion tracking basics. Let's get started.
+
+Let's look at Why Search Is Different. Social ads interrupt people. Search ads answer them. When someone types 'emergency plumber in Lekki' or 'best laptop for students Nigeria', they're telling you exactly what they want — right now. The table on screen covers Demand, Targeting, Mindset and Best.
+
+Next: Search Intent. The table on screen covers Informational, Navigational, Commercial investigation and Transactional. Pro tip: Transactional and 'near me' keywords usually convert best — and cost most. Commercial keywords are great for lead magnets and comparisons.
+
+Now let's talk about How the Google Ads Auction Works. When someone searches, Google runs an auction among advertisers bidding on matching keywords. Position is decided by Ad Rank, which combines your bid, ad quality (Quality Score components), expected impact of assets and context — not just money. The table on screen covers CPC, Impression share, Quality Score and Ad assets. Did you know: A higher Quality Score can let you rank above competitors while paying less per click. Relevance is rewarded.
+
+Moving on to Campaign Types. The table on screen covers Search, Performance Max, Display and Video.
+
+Let's look at Account Setup and Tracking. Here are the key steps. One: Create a Google Ads account. Two: Set billing country, currency and time zone carefully. Three: Link Google Analytics 4 and Google Business Profile. Four: Set up conversion actions. Be careful: Running Google Ads without conversion tracking is like driving blindfolded. Smart bidding needs conversion data to work — and you need it to know if you're profitable.
+
+In class, you'll do a quick activity: Intent sorting. Then it's your turn with the practical: Search opportunity analysis. You'll for your case-study business, brainstorm 50 queries customers might use, classify by intent and estimate value and search the top 10 queries on Google. What you'll submit: query list with intent classification, competitor SERP notes, conversion action screenshot and search strategy.
+
+Let's recap. Today we covered search versus social, search intent, auction and Ad Rank, campaign types and setup and tracking. Remember: bid on intent, not just keywords, relevance lowers costs and never run ads without conversion tracking. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Keyword Research and Match Types. See you there!

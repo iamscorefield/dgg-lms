@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M5-L3 — Vulnerability Scanning & Assessment
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 5, Lesson 3: Vulnerability Scanning and Assessment — find known weaknesses at scale and separate real risks from noise. By the end of this lesson, you'll be able to explain CVEs, CWEs and how vulnerability scanners work, run authenticated and unauthenticated scans with OpenVAS or Greenbone, interpret scan reports and validate findings and scan web apps, containers and cloud configurations. Let's get started.
+
+Moving on to The Language of Vulnerabilities. Tens of thousands of new vulnerabilities are published every year. A shared language helps everyone track them. The table on screen covers CVE, CWE, CVSS and EPSS.
+
+Let's look at How Scanners Work. The table on screen covers Network or host, Web application, Container or code or dependencies and Cloud configuration. Pro tip: Use a dedicated, least-privilege scanning account for credentialed scans and protect its credentials carefully.
+
+Next: Running OpenVAS or Greenbone in the Lab. Here are the key steps. One: Install Greenbone Community Edition. Two: Log in to the web interface. Three: Create a target. Four: Create a task using 'Full and fast' scan config. Be careful: Vulnerability scans can crash fragile systems and generate heavy traffic. In real environments, agree schedules, exclusions and scan intensity, and inform the SOC.
+
+Now let's talk about Validating Findings. The table on screen covers True positive, False positive, False negative and Accepted risk. For example: A scanner flags OpenSSH on Ubuntu as vulnerable based on its version string, but Ubuntu backported the security fix without changing the main version number.
+
+Moving on to Beyond Servers: Apps, Containers and Cloud. Follow along with the example on screen. Did you know: Misconfigurations — public storage buckets, overly permissive IAM roles, exposed management ports — cause a large share of cloud breaches. CSPM tools check these automatically against benchmarks like CIS.
+
+In class, you'll do a quick activity: True or false positive?. Then it's your turn with the practical: Lab vulnerability assessment. You'll install Greenbone, run unauthenticated and authenticated scans of your Ubuntu and Metasploitable VMs; compare and validate at least 5 findings. What you'll submit: scan reports, an authenticated versus unauthenticated comparison, validation notes and a CVE research table.
+
+Let's recap. Today we covered CVE, CWE, CVSS, EPSS, KEV, scanner types, openVAS or Greenbone scanning, validating findings and app, container and cloud scanning. Remember: credentialed scans are more accurate, validate before reporting and KEV-listed equals urgent. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Risk-Based Prioritisation, Remediation and Reporting. See you there!

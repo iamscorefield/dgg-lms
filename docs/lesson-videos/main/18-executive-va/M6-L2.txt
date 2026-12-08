@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M6-L2 — Building Automations with Zapier
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 6, Lesson 2: Building Automations with Zapier — zaps, multi-step workflows and AI steps. By the end of this lesson, you'll be able to build single and multi-step Zaps, use filters, paths and formatter, add AI steps to workflows and test and monitor Zaps. Let's get started.
+
+Next: Zapier Overview. Zapier connects thousands of apps without code. A 'Zap' is a workflow: when something happens in one app, Zapier does something in others. It's the most widely requested automation tool in VA job posts. The table on screen covers Zaps, Filters, Paths and Formatter.
+
+Now let's talk about Building Your First Zap. Here are the key steps. One: Click Create to Zap. Two: Choose trigger app and event. Three: Connect your account and test the trigger to pull sample data. Four: Add action. Pro tip: Always test with realistic sample data. A Zap that works with 'test test' may fail with real names, Naira symbols or long messages.
+
+Moving on to Multi-Step and Conditional Zaps. Follow along with the example on screen. Did you know: Free Zapier plans limit you to simpler Zaps. Multi-step Zaps and paths need a paid plan — factor this into client recommendations.
+
+Let's look at AI Inside Zaps. The table on screen covers Summarise, Classify, Extract and Draft. Be careful: Keep a human in the loop for AI-drafted replies. Send drafts to a review queue (for example Gmail drafts or Slack) rather than directly to customers.
+
+Next: Testing and Monitoring. Key points to remember. One: Test each step individually and end-to-end. Two: Name Zaps clearly. Three: Turn on error notifications by email. Four: Check Zap History weekly for failures. In the industry: Zapier Certified Experts and freelancers with Zapier portfolios command higher rates. Even a few well-documented Zaps make a strong portfolio.
+
+In class, you'll do a quick activity: First Zap. Then it's your turn with the practical: Lead intake automation. You'll build a lead intake Zap, add a filter or path based on budget or service type and add an AI step to classify or summarise the enquiry. What you'll submit: zap screenshots, test results and documentation.
+
+Let's recap. Today we covered zapier overview, building Zaps, multi-step and paths, AI steps and testing and monitoring. Remember: test with realistic data, human review for AI drafts and document every Zap. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Advanced Workflows with Make.com. See you there!

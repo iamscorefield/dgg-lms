@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M1-L3 — Pandas: DataFrames for Real-World Data
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 1, Lesson 3: Pandas: DataFrames for Real-World Data — loading, selecting, filtering and summarising tabular data. By the end of this lesson, you'll be able to load data from CSV, Excel and SQL into DataFrames, inspect, select and filter data, create new columns and sort data and group and aggregate to answer business questions. Let's get started.
+
+Let's look at Series and DataFrames. Pandas is the workhorse of data science — think Excel with superpowers, code and reproducibility. A DataFrame is a table; each column is a Series.
+
+Next: Selecting and Filtering. Follow along with the example on screen. Pro tip: loc uses labels, iloc uses integer positions. Mixing them up is one of the most common pandas mistakes.
+
+Now let's talk about New Columns and Sorting. Follow along with the example on screen. Be careful: If you see SettingWithCopyWarning, you're modifying a slice.
+
+Moving on to Group By and Aggregation. Group-by follows split to apply to combine: split rows into groups, apply a calculation, combine results into a new table. Most business questions are a group-by in disguise.
+
+Let's look at Method Chaining and Saving. Follow along with the example on screen. In the industry: ' Practise group-bys until they're second nature.
+
+In class, you'll do a quick activity: Question to code. Then it's your turn with the practical: Retail analysis with pandas. You'll load a public retail or e-commerce dataset, inspect with head, info and describe; list three data issues you notice and answer 6 business questions using filters, new columns and group-bys. What you'll submit: notebook with code, outputs and a written findings summary.
+
+Let's recap. Today we covered series and DataFrames, selecting and filtering, new columns and sorting, group by and aggregation and method chaining and saving. Remember: know loc versus iloc, use.copy() for subsets and think in group-bys. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Data Wrangling: Cleaning, Merging and Reshaping. See you there!

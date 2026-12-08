@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M4-L4 — Pipeline Security, Secrets & DevSecOps
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 4, Lesson 4: Pipeline Security, Secrets and DevSecOps — shifting security left without slowing delivery. By the end of this lesson, you'll be able to explain DevSecOps and 'shift-left' security, manage secrets safely in pipelines, add dependency, code, secret and image scanning to CI and protect the software supply chain. Let's get started.
+
+Let's look at What DevSecOps Means. DevSecOps builds security into every stage of delivery instead of a final check before launch. Finding a vulnerability on a pull request costs minutes; finding it after a breach can cost the business. The table on screen covers Code, Build, Package and Deploy.
+
+Next: Secrets in Pipelines. Key points to remember. One: Store secrets in GitHub Secrets or Environments or a secrets manager. Two: Prefer OIDC short-lived credentials over long-lived cloud keys. Three: Scope secrets to environments. Four: Never echo secrets in logs; GitHub masks known secrets but not derived. Be careful: Bots scan public GitHub for leaked keys within minutes. If you commit a secret, deleting the commit isn't enough — rotate the key immediately.
+
+Now let's talk about Scanning in CI. Follow along with the example on screen. The table on screen covers Secret scanning, SCA, SAST and Image scanning.
+
+Moving on to Supply Chain Security. Key points to remember. One: Pin actions and base images to versions or digests. Two: Use Dependabot or Renovate to keep dependencies patched with automated PRs. Three: Generate an SBOM. Four: Sign images. Did you know: Supply-chain attacks — compromised packages or CI tools — have hit thousands of companies worldwide. Pinning and least privilege limit the damage.
+
+Let's look at Balancing Security and Speed. The table on screen covers Ignore unfixed CVEs, Fast scans on PRs, deeper scans nightly and Track exceptions with expiry dates. In the industry: Nigerian banks and fintechs operate under CBN and PCI DSS requirements, and NDPA 2023 applies to personal data. DevSecOps engineers who can show automated security evidence are in strong demand.
+
+In class, you'll do a quick activity: Leak response drill. Then it's your turn with the practical: Secure your pipeline. You'll enable Dependabot, secret scanning and push protection on your repo, add Gitleaks, CodeQL or Semgrep, and Trivy image scanning to CI and fail builds on critical or high findings; fix or document at least. What you'll submit: updated workflows, scan results before or after and SECURITY.md.
+
+Let's recap. Today we covered what DevSecOps means, secrets in pipelines, scanning in CI, supply chain security and balancing security and speed. Remember: rotate leaked keys immediately, block on critical or high and pin and least-privilege everything. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: End-to-End CI or CD Pipeline for a Containerised App. See you there!

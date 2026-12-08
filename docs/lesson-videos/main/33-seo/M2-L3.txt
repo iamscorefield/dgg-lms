@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M2-L3 — Images, Internal Links & Other On-Page Elements
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 2, Lesson 3: Images, Internal Links and Other On-Page Elements — small details that add up to big gains. By the end of this lesson, you'll be able to optimise images for SEO and speed, build a smart internal linking habit, use external links and anchor text appropriately and add FAQs, tables and multimedia to improve engagement. Let's get started.
+
+Let's look at Image SEO. The table on screen covers File name, Alt text, Format and Size. Pro tip: Heavy images are the biggest cause of slow pages on many Nigerian sites, and users on mobile data feel it. Compress every image before uploading.
+
+Next: Internal Links. Internal links connect pages on your own site. They help users navigate, help Google discover pages, and pass authority to important pages. Key points to remember. One: Link from high-traffic blog posts to money pages. Two: Use descriptive anchor text. Three: Link related articles to each other. Four: Make sure every important page has internal links pointing to it. Be careful: Orphan pages, which have no internal links pointing to them, are hard for Google to find and often perform poorly.
+
+Now let's talk about External Links and Anchor Text. The table on screen covers Link to authoritative sources, Use rel equals 'sponsored' for paid links, Use rel equals 'nofollow' or 'ugc' for user content and Open external links thoughtfully. Did you know: Anchor text, the clickable words, helps Google understand the linked page. Natural, varied anchors are best. Exact-match anchors everywhere look manipulative.
+
+Moving on to Engagement Elements. The table on screen covers Table of contents, Comparison tables, FAQs and Videos. In the industry: Nigerian sites that add simple tools, such as solar size calculators, loan calculators or school fee comparisons, often earn natural backlinks and loyal users.
+
+Let's look at On-Page Optimisation Workflow. Here are the key steps. One: Confirm target keyword and intent. Two: Optimise title, meta, URL and H1. Three: Improve content depth and structure. Four: Optimise images.
+
+In class, you'll do a quick activity: Alt text and anchors. Then it's your turn with the practical: Page enhancement. You'll take your Lesson 2 article, optimise all images and add 5+ relevant internal links and 2+ authoritative external links. What you'll submit: enhanced page with before or after notes and page-weight comparison.
+
+Let's recap. Today we covered image SEO, internal links, external links and anchors, engagement elements and optimisation workflow. Remember: compress every image, no orphan pages and descriptive anchors. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: WordPress SEO with Rank Math and Yoast. See you there!

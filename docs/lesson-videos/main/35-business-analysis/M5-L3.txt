@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M5-L3 — Dimensional Modeling: Star Schemas
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 5, Lesson 3: Dimensional Modeling: Star Schemas — structuring data for fast, accurate dashboards. By the end of this lesson, you'll be able to distinguish fact and dimension tables, design a star schema from business questions, define grain correctly and avoid common modeling mistakes. Let's get started.
+
+Moving on to Why Data Models Matter. Dashboards are only as good as the data model behind them. A clean star schema, the standard pattern for BI tools like Power BI, makes reports faster, simpler and more accurate. The table on screen covers One giant flat table, Many-to-many relationships everywhere, No date table and Inconsistent definitions.
+
+Let's look at Facts and Dimensions. Follow along with the example on screen. The table on screen covers Contains, Examples, Columns and Size.
+
+Next: Defining the Grain. The grain is what one row in the fact table represents. Define it first, since everything else depends on it. The table on screen covers One row per transaction, One row per order line, One row per application and One row per day per branch. Be careful: Mixing grains in one fact table, such as order-level shipping fees alongside line-level product sales, causes double counting. Keep each fact table at one grain.
+
+Now let's talk about Designing from Business Questions. Here are the key steps. One: List the business questions. Two: Identify the business process or event. Three: Declare the grain. Four: Choose dimensions. Pro tip: Always include a dedicated Date dimension (with year, quarter, month, week and Nigerian public holidays if useful). Time intelligence like month-on-month and year-to-date depends on it.
+
+Moving on to Relationships and Common Mistakes. The table on screen covers One-to-many from dimension to fact, Single-direction filters, Surrogate keys and Hide technical keys from report users. Did you know: A snowflake schema normalises dimensions into further tables, for example Branch to State to Region. BI tools generally perform best and are easiest to use with a star schema. In the industry: Data modeling is a key topic in the Microsoft Power BI Data Analyst certification (PL-300) and in BI interviews. Star schema knowledge sets candidates apart.
+
+In class, you'll do a quick activity: Fact or dimension?. Then it's your turn with the practical: Star schema design. You'll list 8 business questions for your case KPIs, declare the grain for your main fact table and design a star schema with 4+ dimensions. What you'll submit: star schema diagram, data dictionary and question mapping.
+
+Let's recap. Today we covered why models matter, facts and dimensions, grain, designing from questions and relationships and mistakes. Remember: declare the grain first, always have a Date table and prefer star over snowflake. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Data Preparation with Power Query. See you there!

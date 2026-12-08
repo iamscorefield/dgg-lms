@@ -1,0 +1,18 @@
+UI/UX Design Mastery: User Research, Wireframing & Figma Interface Systems
+M4-L1 — From Sketch to Wireframe: Low and Mid-Fidelity Design
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for UI or UX Design Mastery. Welcome to Module 4, Lesson 1: From Sketch to Wireframe: Low and Mid-Fidelity Design — explore ideas fast before you invest in pixels. By the end of this lesson, you'll be able to explain the difference between low, mid and high fidelity, generate many ideas quickly with Crazy 8s sketching, build clean mid-fidelity wireframes in Figma and annotate wireframes so stakeholders understand them. Let's get started.
+
+Now let's talk about Fidelity Levels. Professionals don't jump straight to beautiful screens. They sketch, test the structure, then polish — because changing a sketch costs seconds, but changing finished UI costs days. The table on screen covers Low, Mid and High. Pro tip: Keep wireframes greyscale. When colour appears, stakeholders start debating shades of blue instead of whether the layout works.
+
+Moving on to Crazy 8s: Many Ideas, Fast. Crazy 8s is a sketching exercise from Google's Design Sprint: fold an A4 sheet into 8 panels and sketch 8 different ideas for one screen in 8 minutes. Here are the key steps. One: Pick one screen from your user flow. Two: Set a timer for 8 minutes. Three: Sketch one idea per minute. Four: Pick the best 1 to 2 ideas. Did you know: The first idea is rarely the best. Forcing 8 ideas pushes you past the obvious solutions everyone else would design.
+
+Let's look at Building Mid-Fidelity Wireframes in Figma. Here are the key steps. One: Create a 'Wireframes' page and mobile frames. Two: Use only greys, one font and simple shapes. Three: Use real content. Four: Use auto layout and simple components. Pro tip: Free wireframe kits in the Figma Community (search 'wireframe kit') save hours. Learn to use them but understand how they're built.
+
+Next: Designing All the States. Every screen has more than one state. Junior designers design only the 'perfect data' state; professionals design them all. The table on screen covers Empty, Loading, Ideal and Error. Pro tip: Empty states are a great place to guide and motivate — add a helpful illustration and a clear call to action.
+
+Now let's talk about Annotating and Reviewing Wireframes. Annotations are short numbered notes explaining behaviour that the picture can't show: what happens on tap, validation rules, where data comes from. Key points to remember. One: Every screen in the main flow is wireframed. Two: Real content used. Three: Empty, loading and error states included. Four: Annotations explain behaviour. For example: ① Amount field accepts numbers only, minimum 1,000 naira. ② 'Continue' disabled until all fields are valid. ③ Target date cannot be in the past.
+
+In class, you'll do a quick activity: Crazy 8s challenge. Then it's your turn with the practical: Wireframe your main flow. You'll wireframe every screen in your Module 3 user flow at mid-fidelity, use real content and simple auto layout components and add empty, loading and error states for at least one screen. What you'll submit: A Figma 'Wireframes' page with the full annotated flow including states, and a link to the click-through.
+
+Let's recap. Today we covered low, mid and high fidelity, crazy 8s sketching, mid-fi wireframes in Figma, designing all screen states and annotations. Remember: stay greyscale, use real content and design empty, loading and error states. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: High-Fidelity Mobile UI: Patterns, Components and Polish. See you there!

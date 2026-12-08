@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M3-L2 — Asymmetric Cryptography, Key Exchange & Digital Signatures
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 3, Lesson 2: Asymmetric Cryptography, Key Exchange and Digital Signatures — share secrets with strangers and prove who signed what. By the end of this lesson, you'll be able to explain public or private key pairs and what each is used for, compare RSA and elliptic-curve cryptography, describe key exchange (Diffie-Hellman or ECDHE) and forward secrecy and create and verify digital signatures; use SSH keys securely. Let's get started.
+
+Next: Public and Private Keys. Asymmetric cryptography uses a key pair: a public key you can share with anyone and a private key you must never share. What one key does, only the other can undo. The table on screen covers Send someone a secret and Prove you signed something.
+
+Now let's talk about RSA versus Elliptic Curves. Asymmetric crypto is slow, so in practice it's used to exchange or protect a symmetric key, which then encrypts the bulk data. This combination is called hybrid encryption — it's how TLS, PGP and secure messaging work. The table on screen covers RSA, ECC and X25519 or ECDHE.
+
+Moving on to Key Exchange and Forward Secrecy. Diffie-Hellman lets two parties create a shared secret over a public channel without ever sending it. Modern TLS uses ephemeral elliptic-curve Diffie-Hellman (ECDHE): fresh keys for each session. For example: If an attacker records encrypted traffic today and steals the server's private key next year, they still can't decrypt the recorded sessions — because each session used temporary keys that were thrown away. Did you know: Signal, WhatsApp and most modern messengers use end-to-end encryption built on these ideas, so even the service provider can't read message content.
+
+Let's look at Digital Signatures. Signatures protect software updates, code (code signing), emails (DKIM), documents, blockchain transactions and certificates. Here are the key steps. One: The signer hashes the document. Two: The hash is signed with the signer's private key to signature. Three: The verifier hashes the received document. Four: The verifier checks the signature using the signer's public key.
+
+Next: SSH Keys in Practice. Follow along with the example on screen. Key points to remember. One: Protect private keys with a passphrase. Two: Never copy private keys to servers or share them. Three: Use ed25519 keys. Four: Disable password login and root login for SSH.
+
+In class, you'll do a quick activity: Which key?. Then it's your turn with the practical: Keys and signatures lab. You'll generate RSA and Ed25519 key pairs; compare key sizes, sign a document and verify it; modify one character and show verification and set up SSH key login from Kali to Ubuntu and disable password. What you'll submit: lab write-up with commands, outputs, SSH hardening evidence and a hybrid-encryption diagram.
+
+Let's recap. Today we covered public and private keys, RSA versus ECC, key exchange and forward secrecy, digital signatures and SSH keys. Remember: encrypt to their public key; sign with your private key, prefer Ed25519 or X25519 and disable SSH passwords and root login. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: PKI, Certificates and HTTPS or TLS. See you there!

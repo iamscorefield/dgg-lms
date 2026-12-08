@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M3-L2 — Lead Tracking & Sales Pipeline Support
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 3, Lesson 2: Lead Tracking and Sales Pipeline Support — keeping deals moving and follow-ups on time. By the end of this lesson, you'll be able to build and maintain a sales pipeline, track leads from source to close, manage follow-up tasks and sequences and produce pipeline reports for executives. Let's get started.
+
+Let's look at The Sales Pipeline. A pipeline shows every deal and where it stands. EVAs support sales by keeping stages accurate, chasing follow-ups and giving the executive a clear picture of expected revenue. The table on screen covers New lead, Qualified, Meeting booked and Proposal sent.
+
+Next: Lead Sources and Capture. Key points to remember. One: Website forms. Two: LinkedIn conversations. Three: Referrals and events. Four: WhatsApp Business enquiries. Pro tip: Always record the lead source. It tells the business which channels actually bring paying customers.
+
+Now let's talk about Follow-Up Systems. The table on screen covers Tasks with due dates, Email templates and snippets, Sequences and Meeting links. Did you know: Most deals need several follow-ups before closing, yet many businesses stop after one. A disciplined EVA follow-up system directly increases revenue.
+
+Moving on to Pipeline Reporting. Key points to remember. One: Weighted pipeline equals deal value × stage probability. Two: Conversion rate between stages. Three: Average deal size and sales cycle length. Four: Win or loss reasons.
+
+Let's look at Your Role versus the Sales Team. Key points to remember. One: Update stages only with confirmed information. Two: Log notes after calls you join or hear about. Three: Prepare proposals from templates for review. Four: Never offer discounts or prices without approval. In the industry: Many US or UK founders hire EVAs specifically as 'sales admin' — managing the CRM, scheduling demos and sending follow-ups — so salespeople can focus on selling.
+
+In class, you'll do a quick activity: Weighted pipeline. Then it's your turn with the practical: Pipeline build. You'll set up a deal pipeline in HubSpot with 6 stages, create 15 deals across stages with values, owners and sources and create follow-up tasks for every open deal. What you'll submit: pipeline screenshots, templates and a weekly summary.
+
+Let's recap. Today we covered pipeline stages, lead sources, follow-up systems, pipeline reporting and your role. Remember: record lead sources, follow up consistently and no discounts without approval. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Customer Support Operations and Helpdesk Tools. See you there!

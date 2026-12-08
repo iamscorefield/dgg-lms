@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M2-L3 — AI for Business Strategy & Analysis
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 2, Lesson 3: AI for Business Strategy and Analysis — use AI as your strategy partner — market research, planning and decisions. By the end of this lesson, you'll be able to apply AI to market research, competitor analysis and customer insight, use strategy frameworks (SWOT, PESTLE, Porter's Five Forces, Lean Canvas) with AI, analyse spreadsheets and data with AI assistants and stress-test plans and decisions using AI as a critical thinking partner. Let's get started.
+
+Let's look at AI as a Strategy Partner. Great strategy needs good information, clear frameworks and tough questions. AI helps with all three — as long as you supply real context and make the final calls. The table on screen covers Market research, Competitor analysis, Customer insight and Planning.
+
+Next: Frameworks with AI. Follow along with the example on screen. The table on screen covers SWOT, PESTLE, Porter's Five Forces and Lean Canvas or Business Model Canvas.
+
+Now let's talk about Analysing Data with AI. Upload spreadsheets (CSV or Excel) to ChatGPT, Claude or Gemini, or use Copilot in Excel and Gemini in Sheets. AI can clean data, calculate metrics, create charts and explain patterns. Pro tip: Ask the AI to show its calculations or code. Spot-check a few numbers manually in Excel or Sheets before presenting results.
+
+Moving on to Customer Insight at Scale. For example: Paste 200 anonymised customer reviews or WhatsApp complaints (remove names and phone numbers). Be careful: Anonymise customer data before uploading — remove names, phone numbers, account numbers and addresses. This protects customers and keeps you aligned with the NDPA.
+
+Let's look at Stress-Testing Decisions. Key points to remember. One: Devil's advocate. Two: Pre-mortem. Three: Persona critique. Four: Scenarios. Did you know: Pre-mortems — imagining failure in advance — are used by top consulting and investment teams. AI makes them fast, and the output often reveals risks the team was too optimistic to see.
+
+In class, you'll do a quick activity: Framework sprint. Then it's your turn with the practical: AI-assisted strategy pack. You'll choose a real or realistic Nigerian business, produce a SWOT, PESTLE and Lean Canvas with AI, then refine and analyse a dataset. What you'll submit: strategy pack: frameworks, data analysis with verification notes, pre-mortem and 2-page recommendation.
+
+Let's recap. Today we covered AI as a strategy partner, frameworks with AI, data analysis with AI, customer insight and stress-testing decisions. Remember: supply real context, verify numbers in a spreadsheet and anonymise customer data. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Reusable AI Workflows: Projects, Custom Instructions and Prompt Libraries. See you there!

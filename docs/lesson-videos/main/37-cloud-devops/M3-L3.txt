@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M3-L3 — Volumes, Networks & Registries
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 3, Lesson 3: Volumes, Networks and Registries — persisting data and letting containers talk to each other. By the end of this lesson, you'll be able to persist data with volumes and bind mounts, connect containers with user-defined networks, use private registries such as ECR and GHCR and manage configuration and secrets for containers. Let's get started.
+
+Moving on to Persisting Data. Containers are disposable, but your customers' data isn't. Volumes store data outside the container lifecycle so you can upgrade or replace containers safely. The table on screen covers Named volume, Bind mount and tmpfs.
+
+Let's look at Backing Up Volumes. Follow along with the example on screen. Pro tip: In production on the cloud, prefer managed databases (RDS, Cloud SQL, Supabase) — backups, patching and failover are handled for you.
+
+Next: Container Networking. Follow along with the example on screen. The table on screen covers bridge, user-defined bridge, host and none. Did you know: Only publish (-p) the ports users need. The database above has no -p, so it's reachable from the API but not from the internet.
+
+Now let's talk about Registries. Follow along with the example on screen. The table on screen covers Docker Hub, GitHub Container Registry, AWS ECR and Google Artifact Registry or Azure ACR. Pro tip: Enable image scanning on push and lifecycle policies (for example keep the last 20 images) in ECR to control cost and risk.
+
+Moving on to Configuration and Secrets. The table on screen covers -e or --env-file, Docker or Compose secrets, Cloud secret managers and Kubernetes Secrets. In the industry: Leaked API keys for payment gateways like Paystack or Flutterwave can drain real money. Production teams keep keys in secret managers and rotate them on any suspicion of exposure.
+
+In class, you'll do a quick activity: Persistence proof. Then it's your turn with the practical: Two-container app by hand. You'll create a user-defined network, run Postgres and run your API on the same network using the container name as. What you'll submit: commands, screenshots of the working app and restore proof, plus registry link.
+
+Let's recap. Today we covered volumes and bind mounts, backing up volumes, container networking, registries and configuration and secrets. Remember: use user-defined networks, don't publish database ports and test restores, not just backups. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Multi-Container Apps with Docker Compose. See you there!

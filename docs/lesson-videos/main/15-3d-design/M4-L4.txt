@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M4-L4 — Render Engines & Photorealistic Render Settings
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 4, Lesson 4: Render Engines and Photorealistic Render Settings — cycles, EEVEE and getting clean final images. By the end of this lesson, you'll be able to choose between Cycles and EEVEE, configure samples, denoising and light paths, balance quality and render time and export renders in the right formats. Let's get started.
+
+Moving on to Cycles versus EEVEE. Blender has two main render engines. Cycles is a path tracer — physically accurate and photoreal, but slower. EEVEE is a real-time engine — fast and great for stylised or quick work, with less accurate light behaviour. The table on screen covers Realism, Speed, Glass and liquids and Best.
+
+Let's look at Key Cycles Settings. The table on screen covers Device, Noise threshold, Max samples and Denoise. Pro tip: Use a Render Region (Ctrl plus B in camera view) to test settings on a small area before rendering the full frame.
+
+Next: Resolution and Output. The table on screen covers Stills for web or social, Stills with transparency, Compositing or high-end and Animation frames. Be careful: Never render long animations directly to MP4. If Blender crashes or power goes off, you lose everything. Render image sequences, then encode.
+
+Now let's talk about Balancing Quality and Time. Key points to remember. One: Lower samples plus denoising often gives near-identical results much faster. Two: Simplify. Three: Use EEVEE for previews and animatics, Cycles for finals. Four: Turn off unnecessary bounces and caustics. Did you know: A 15-second ad at 30fps is 450 frames. At 2 minutes per frame, that's 15 hours of rendering — planning and optimisation matter, especially with unstable power.
+
+Moving on to Final Image Polish. Key points to remember. One: Check for fireflies. Two: Check exposure and contrast with AgX looks. Three: Light colour grading in Blender's compositor or Photoshop or Photopea. Four: Add brand text and logos in Photoshop, Canva or Figma. In the industry: Most commercial 3D stills get final touches in Photoshop. Knowing basic retouching and layout complements your 3D skills and increases what you can charge.
+
+In class, you'll do a quick activity: Engine shoot-out. Then it's your turn with the practical: Optimised final render. You'll configure Cycles with adaptive sampling, denoising and GPU, test with render regions and find a good quality or time balance and render a final hero still at 4K. What you'll submit: 4K render, transparent PNG and a settings or time report.
+
+Let's recap. Today we covered cycles versus EEVEE, key Cycles settings, resolution and output, quality versus time and final polish. Remember: use denoising, render image sequences and test with render regions. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Photorealistic Product Shot. See you there!

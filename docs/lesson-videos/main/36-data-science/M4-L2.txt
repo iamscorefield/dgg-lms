@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M4-L2 — Simple Linear Regression
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 4, Lesson 2: Simple Linear Regression — modelling a straight-line relationship and measuring fit. By the end of this lesson, you'll be able to explain the linear regression equation and least squares, fit and interpret a simple regression, split data into training and test sets and evaluate regression with MAE, RMSE and R². Let's get started.
+
+Let's look at The Regression Idea. The table on screen covers y, x, β₀ and β₁.
+
+Next: Least Squares. Ordinary Least Squares (OLS) chooses the line that minimises the sum of squared residuals. Squaring makes all errors positive and penalises large errors more. For example: If the slope is 45,000, each extra square metre is associated with about 45,000 nairahigher annual rent — within the range of sizes in the data.
+
+Now let's talk about Train or Test Split. A model must be judged on data it hasn't seen. The training set teaches the model; the test set estimates performance on new data. A model that fits training data perfectly but fails on new data is overfitting. Pro tip: For time-based data (sales, prices over time), split by date — train on the past, test on the future — never randomly.
+
+Moving on to Evaluating Regression. Follow along with the example on screen. The table on screen covers MAE, RMSE, MAPE and R².
+
+Let's look at Statistical View with statsmodels. scikit-learn focuses on prediction; statsmodels gives statistical inference — p-values and confidence intervals for coefficients. ' In the industry: Property platforms, insurers and pricing teams still rely on regression because they can explain every coefficient to managers and regulators.
+
+In class, you'll do a quick activity: Line by hand. Then it's your turn with the practical: First regression model. You'll pick a dataset with a numeric target, choose one strong feature from EDA and fit a simple linear regression and evaluate MAE, RMSE and R² on the test set and compare. What you'll submit: notebook with model, metrics, plots and interpretation.
+
+Let's recap. Today we covered the regression idea, least squares, train or test split, evaluating regression and statistical view with statsmodels. Remember: always beat a baseline, split by time for time data and explain MAE in naira. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Multiple Regression and Model Diagnostics. See you there!

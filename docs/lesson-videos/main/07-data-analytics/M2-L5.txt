@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M2-L5 — Basic Tier Mini-Project: Spreadsheet Sales Analysis
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 2, Lesson 5: Basic Tier Mini-Project: Spreadsheet Sales Analysis — apply the full 6-phase process to a real dataset and present your findings. By the end of this lesson, you'll be able to complete an end-to-end analysis using the 6-phase process, clean, combine and analyse data in Excel or Google Sheets, build a one-page interactive spreadsheet dashboard and present findings and recommendations professionally. Let's get started.
+
+Moving on to The Brief. Congratulations — you've reached the end of the Basic Tier. This mini-project proves you can take messy data and turn it into decisions, using only a spreadsheet. Key points to remember. One: A SMART question and stakeholder. Two: Data dictionary and cleaning log. Three: Lookups combining at least two tables. Four: At least 4 PivotTables and 4 charts.
+
+Let's look at Phases 1 to 3: Ask, Prepare, Process. Here are the key steps. One: Ask. Two: Prepare. Three: Process. Four: Check. Pro tip: Create a 'README' sheet at the front of your workbook explaining each sheet. Reviewers love it — and so will you in three months.
+
+Next: Phase 4: Analyze. Key points to remember. One: Combine tables with XLOOKUP. Two: Calculate revenue, orders, AOV, growth % and share of total. Three: Compare by time. Four: Identify top and bottom performers. For example: '
+
+Now let's talk about Phase 5: Build the Dashboard. Key points to remember. One: Fits on one screen. Two: Consistent colours and number formats. Three: Insight titles on every chart. Four: Slicers connected to all pivots.
+
+Moving on to Phase 6: Act — Recommendations and Presentation. The table on screen covers 1. Question and context, 2. Key findings, 3. Dashboard and 4. Recommendations. Pro tip: Practise presenting in 5 minutes. Executives rarely give you more — and it forces you to focus on what matters.
+
+In class, you'll do a quick activity: Peer review. Then it's your turn with the practical: Basic Tier mini-project submission. You'll complete all six phases on your chosen option, build the one-page interactive dashboard and write a 1-page summary or 5-slide presentation with recommendations. What you'll submit: excel or Google Sheets workbook (README, raw, clean, log, analysis, dashboard), summary or slides, and a walkthrough video.
+
+Let's recap. Today we covered project brief, ask, Prepare and Process, analysis and findings, building a dashboard and recommendations and presentation. Remember: add a README sheet, one finding equals one sentence plus one number and present in 5 minutes. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 3, Structured Query Language (SQL) for Data Extraction and Joins. See you there!

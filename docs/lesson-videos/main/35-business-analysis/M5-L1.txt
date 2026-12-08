@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M5-L1 — KPI Frameworks: North Star, OKRs & Balanced Scorecard
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 5, Lesson 1: KPI Frameworks: North Star, OKRs and Balanced Scorecard — measuring what truly matters. By the end of this lesson, you'll be able to distinguish metrics, KPIs, leading and lagging indicators, define a North Star metric and its input metrics, write OKRs and departmental KPIs and document KPIs with a KPI definition card. Let's get started.
+
+Next: Metrics versus KPIs. A metric is any measurement. A KPI (Key Performance Indicator) is a metric that directly tracks progress toward a strategic goal. Organisations drown in metrics. Good BAs help them focus on the few KPIs that drive decisions. The table on screen covers Lagging indicator, Leading indicator, Vanity metric and Actionable metric.
+
+Now let's talk about North Star Metric. A North Star Metric (NSM) captures the core value a business delivers to customers and correlates with long-term success. Input metrics are the levers teams can pull to move it. The table on screen covers Payments app, E-commerce store, Learning platform and Logistics company. Pro tip: A good North Star reflects customer value, not just revenue. Revenue usually follows when customers get value repeatedly.
+
+Moving on to OKRs. Follow along with the example on screen. Be careful: Key results are outcomes, not tasks. 'Launch the portal' is an initiative. 'Reduce approval time to 3 days' is a key result.
+
+Let's look at Balanced Scorecard and Departmental KPIs. The table on screen covers Financial, Customer, Internal process and Learning and growth.
+
+Next: KPI Definition Cards. Follow along with the example on screen. Did you know: Different teams often calculate the 'same' KPI differently, for example 'active customer' meaning 30 days for one team and 90 days for another. Definition cards prevent conflicting numbers in executive meetings. In the industry: BI and BA professionals who own a clear KPI dictionary become central to how leadership makes decisions.
+
+In class, you'll do a quick activity: Metric sorting. Then it's your turn with the practical: KPI framework. You'll define a North Star and 4 input metrics for your case organisation, write one Objective with 3 Key Results and build a balanced scorecard with 2 KPIs per perspective. What you'll submit: north Star tree, OKRs, scorecard and 5 KPI definition cards.
+
+Let's recap. Today we covered metrics versus KPIs, north Star metric, OKRs, balanced scorecard and KPI definition cards. Remember: avoid vanity metrics, key results are outcomes and define every KPI precisely. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Data and SQL Basics for Business Analysts. See you there!

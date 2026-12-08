@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M6-L2 — Cloth & Soft Body Dynamics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 6, Lesson 2: Cloth and Soft Body Dynamics — fabrics, drapes and squishy objects. By the end of this lesson, you'll be able to simulate cloth draping and reveals, pin cloth and use colliders, simulate soft bodies and use cloth for product reveals. Let's get started.
+
+Now let's talk about Cloth Simulation Basics. Cloth simulation makes fabric fall, drape, wave and slide realistically. In product ads it's used for silk reveals, flowing banners, draped podiums and fashion visuals. Here are the key steps. One: Add a plane and subdivide it. Two: Physics Properties to Cloth. Three: Add Collision physics to objects the cloth should touch. Four: Play the timeline to simulate.
+
+Moving on to Cloth Settings and Presets. The table on screen covers Silk, Cotton, Denim or leather and Quality steps. Pro tip: Silk reveals look best with a light preset, self collision on and a little wind (Force Field to Wind) for movement.
+
+Let's look at Pinning and Animation. Key points to remember. One: Create a vertex group for points that should stay fixed. Two: Set it as the Pin Group in Cloth to Shape. Three: Animate pinned points. Four: Use wind and turbulence force fields for natural movement. For example: Drape silk over the product (bake 60 frames), then pin one corner to a hook empty, animate the empty pulling away, and re-bake — the silk slides off to reveal the product.
+
+Next: Soft Bodies. Soft body physics makes solid objects squish and wobble — jelly, stress balls, cushions, cartoony bouncing products. The table on screen covers Goal strength, Edges stiffness, Mass and friction and Self collision. Did you know: Squishy, satisfying soft-body animations are a popular trend in 3D social content — great for playful brands like snacks, sweets and kids' products.
+
+Now let's talk about Performance and Fixing Problems. The table on screen covers Cloth passes through object, Too slow, Jittering and Folds too stiff or too floppy. In the industry: Fashion and textile brands use 3D cloth for digital fashion and Ankara or print showcases. Tools like Marvelous Designer specialise in garments, but Blender cloth handles most ad effects.
+
+In class, you'll do a quick activity: Flag in the wind. Then it's your turn with the practical: Silk reveal shot. You'll drape silk over your product, animate a pinned corner pulling the silk away and add wind for movement. What you'll submit: cloth simulation.blend file and rendered reveal clip.
+
+Let's recap. Today we covered cloth basics, cloth settings, pinning and animation, soft bodies and performance and fixes. Remember: simulate low-res, smooth after, pin with vertex groups and use wind for life. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Geometry Nodes and Procedural Motion Graphics. See you there!

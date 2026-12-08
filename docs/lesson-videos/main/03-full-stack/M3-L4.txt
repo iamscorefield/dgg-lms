@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M3-L4 — Professional API Design: Docs, Testing & Versioning
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 3, Lesson 4: Professional API Design: Docs, Testing and Versioning — build APIs that other developers love to use. By the end of this lesson, you'll be able to apply consistent API response, naming and versioning conventions, document an API with OpenAPI or Swagger, write automated tests for endpoints with Vitest and Supertest and understand alternatives: GraphQL, tRPC and real-time APIs. Let's get started.
+
+Now let's talk about Consistency Is a Feature. Mobile developers, frontend teams and partners build on your API. If every endpoint behaves differently, every one of them wastes time. Consistency is kindness — and professionalism. Key points to remember. One: Same envelope for every response. Two: camelCase. Three: ISO 8601 dates in UTC. Four: Money as integers with the unit in the name.
+
+Moving on to Versioning and Backward Compatibility. Mobile apps can't all update instantly — some users keep an old version for months. Breaking your API breaks their app. The table on screen covers Add a new optional field to a response, Add a new endpoint, Rename or remove a field and Make an optional request field required. Pro tip: Use URL versioning ( or api or v1) for simplicity. When you must break something, launch or api or v2, keep v1 running and announce a deprecation date.
+
+Let's look at Documenting with OpenAPI. OpenAPI (formerly Swagger) is the standard format for describing REST APIs. From it you get interactive docs, client code generation and testing tools. Pro tip: Libraries like zod-to-openapi or @asteasolutions or zod-to-openapi can generate OpenAPI docs from your Zod schemas, so docs never drift from validation. Serve docs with Swagger UI or Scalar.
+
+Next: Automated API Tests. Follow along with the example on screen. Key points to remember. One: Export the Express app separately from app.listen. Two: Test happy paths AND error paths. Three: Run tests on every push with GitHub Actions.
+
+Now let's talk about Beyond REST: GraphQL, tRPC and Real-Time. The table on screen covers REST, GraphQL, tRPC and WebSockets or Server-Sent Events. Did you know: Many Nigerian fintech and logistics apps use WebSockets for live updates — for example rider location on a map or instant transfer notifications.
+
+In class, you'll do a quick activity: API review. Then it's your turn with the practical: Production-ready API polish. You'll standardise all responses into the data or meta and error envelopes, add OpenAPI documentation and write at least 10 Vitest plus Supertest tests covering success and error. What you'll submit: API repo with consistent responses, interactive docs at or docs, a passing test suite and versioning notes.
+
+Let's recap. Today we covered consistent response formats, versioning and compatibility, openAPI documentation, automated API tests and graphQL, tRPC and real-time APIs. Remember: one envelope everywhere, never break v1 silently and test error paths too. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Relational Databases, Data Modeling and Authentication. See you there!

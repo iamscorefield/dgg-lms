@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M7-L3 — AI & the Future of Project Management
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 7, Lesson 3: AI and the Future of Project Management — using AI tools to work faster — and staying the human in charge. By the end of this lesson, you'll be able to identify practical AI uses across the project lifecycle, write effective prompts for PM tasks, recognise AI risks: accuracy, privacy and bias and plan which PM skills stay uniquely human. Let's get started.
+
+Let's look at AI Across the Lifecycle. AI assistants like ChatGPT, Claude, Gemini and Copilot, plus AI features built into Jira, Asana, ClickUp, Notion and Microsoft 365, are changing PM work. They draft, summarise and analyse quickly. You still own judgement, relationships and accountability. The table on screen covers Initiating, Planning, Executing and Monitoring.
+
+Next: Prompting for PM Work. Follow along with the example on screen. Pro tip: Good prompts include role, context, task, constraints and format. Then review, correct and adapt the output with your team.
+
+Now let's talk about Risks of AI. The table on screen covers Hallucinations, Confidential data leaks, Generic output and Bias. Be careful: Don't paste customer data, salaries, contracts or confidential business plans into public AI tools. A data leak could breach the NDPA and your employment terms.
+
+Moving on to What Stays Human. Key points to remember. One: Building trust and relationships with stakeholders. Two: Negotiation and conflict resolution. Three: Judgement in ambiguous, political situations. Four: Ethical decisions and accountability. Did you know: PMI and other bodies increasingly describe the future PM as a 'strategic leader' focused on value, people and decisions, with AI handling more routine administration. In the industry: Job adverts increasingly mention AI tools. PMs who can show responsible AI use, with faster reports and better analysis and no data breaches, have an advantage in interviews.
+
+Let's look at Building Your AI Workflow. The table on screen covers Weekly status report, Meeting notes, Risk brainstorm and Stakeholder emails.
+
+In class, you'll do a quick activity: Prompt challenge. Then it's your turn with the practical: AI-assisted PM toolkit. You'll create 8 reusable prompts for PM tasks, test each and document what you had to correct and write a personal AI usage policy. What you'll submit: prompt library, test notes, AI usage policy, annotated deliverable and reflection.
+
+Let's recap. Today we covered AI across the lifecycle, prompting, AI risks, human skills and AI workflows. Remember: role, context, task, constraints, format, never paste confidential data into unapproved tools and you own the final output. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Capstone: End-to-End Project Delivery. See you there!

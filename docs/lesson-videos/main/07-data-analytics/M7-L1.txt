@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M7-L1 — Data Storytelling & Stakeholder Presentations
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 7, Lesson 1: Data Storytelling and Stakeholder Presentations — turn analysis into a story that leaders understand, remember and act on. By the end of this lesson, you'll be able to structure a data story with context, conflict and resolution, use the pyramid principle to lead with the answer, design clear slides and narrate dashboards and handle questions, pushback and difficult findings. Let's get started.
+
+Moving on to Why Stories Beat Spreadsheets. Analysis only creates value when someone acts on it. People remember stories far better than tables — so the best analysts are also storytellers. The table on screen covers Data, Narrative and Visuals.
+
+Let's look at Story Structure. The table on screen covers Context, Conflict, Insight and Resolution. Pro tip: Write your story as 3 to 5 sentences before making any slides. If the story doesn't work in words, slides won't save it.
+
+Next: Lead with the Answer. The pyramid principle (from consulting): start with the main recommendation, then the 2 to 4 key reasons, then the supporting data. Busy executives may only hear the first minute. Be careful: Don't present your analysis in the order you did it ('First I cleaned the data…'). Stakeholders care about the answer, not your journey. Keep methodology in the appendix.
+
+Now let's talk about Slides and Dashboard Walkthroughs. Key points to remember. One: One message per slide; the title is the message. Two: One main chart per slide with the key point highlighted. Three: Big numbers for key figures. Four: Executive summary slide first; appendix at the end. For example: 'We're at risk of losing 60 million naira in annual revenue because customers in Port Harcourt and Ibadan are not reordering. '
+
+Moving on to Handling Questions and Pushback. The table on screen covers 'Your numbers are wrong', 'That's not what I expected', A question you can't answer and Bad news for the person in the room. Did you know: Pre-wiring — sharing key findings with important stakeholders one-on-one before the big meeting — is a common practice in consulting and large organisations. It avoids surprises and builds support.
+
+In class, you'll do a quick activity: 60-second pitch. Then it's your turn with the practical: Executive presentation. You'll choose your strongest analysis from Modules 4 to 6, write a pyramid-structured storyline and build an 8 to 10 slide deck with action titles, one chart. What you'll submit: slide deck (PDF), recorded presentation and a QandA preparation sheet.
+
+Let's recap. Today we covered why stories matter, context, conflict, insight, resolution, pyramid principle, slides and dashboard walkthroughs and handling pushback. Remember: write the story before the slides, lead with the recommendation and follow up on every open question. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: From Insight to Decision: Recommendations, Implementation and Impact. See you there!

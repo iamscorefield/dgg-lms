@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M4-L4 — Financial Business Cases: ROI, NPV & Payback
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 4, Lesson 4: Financial Business Cases: ROI, NPV and Payback — speaking the language of money. By the end of this lesson, you'll be able to identify costs and benefits, tangible and intangible, calculate ROI and payback period, calculate NPV using a discount rate and run sensitivity analysis on key assumptions. Let's get started.
+
+Moving on to Costs and Benefits. Executives approve projects that create value. A financial business case translates your analysis into costs, benefits and returns, in naira, over time. The table on screen covers One-off, Recurring, Change costs and Opportunity costs. Pro tip: Convert time savings into money carefully. Saving 2 hours a day only saves money if that time is redeployed to valuable work or reduces overtime and hiring.
+
+Let's look at ROI and Payback. Follow along with the example on screen. Be careful: Simple ROI and payback ignore the time value of money. 35 million naira received in year 3 is worth less than 35 million naira today, especially with high inflation and interest rates.
+
+Next: Net Present Value (NPV). NPV discounts future cash flows to today's value using a discount rate, the organisation's required return. NPV above zero means the project creates value at that required return.
+
+Now let's talk about Sensitivity Analysis. The table on screen covers Optimistic, Expected and Pessimistic. Pro tip: Show which assumptions matter most, such as adoption rate, FX rate or licence cost. If a small change flips the decision, highlight it and propose mitigations like a phased rollout.
+
+Moving on to Credible Business Cases. Key points to remember. One: State all assumptions clearly. Two: Use conservative benefit estimates. Three: Include all costs. Four: Validate figures with finance. In the industry: Finance directors quickly spot inflated benefits. BAs who partner with finance and present honest, conservative numbers get projects approved, and keep their credibility when results come in.
+
+In class, you'll do a quick activity: NPV drill. Then it's your turn with the practical: Financial model. You'll list costs and benefits for your recommended option, build a 3-year cash flow model in Excel or Sheets and calculate payback, ROI, NPV. What you'll submit: financial model spreadsheet with scenarios and summary.
+
+Let's recap. Today we covered costs and benefits, ROI and payback, NPV, sensitivity analysis and credible business cases. Remember: be conservative, show scenarios and partner with finance. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Business Case. See you there!

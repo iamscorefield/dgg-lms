@@ -1,0 +1,18 @@
+Commercial Graphics Design: Brand Identity, Marketing Visuals & Print Production
+M2-L1 — The Designer's Toolkit: Vector vs Raster, Files & Resolution
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Commercial Graphics Design. Welcome to Module 2, Lesson 1: The Designer's Toolkit: Vector versus Raster, Files and Resolution — choosing the right software, file types and settings for every job. By the end of this lesson, you'll be able to explain the difference between vector and raster graphics, choose suitable software for different design tasks, select correct file formats for print, web and handover and set up documents with the right resolution and colour mode. Let's get started.
+
+Let's look at Vector versus Raster. Every digital image is either vector (built from mathematical paths) or raster (built from pixels). Knowing which to use is the foundation of professional work — it decides whether a logo prints sharp on a billboard or blurry on a business card. The table on screen covers Made, Scaling, Best and Software. Be careful: Never design a logo as a raster image only. A logo made in Photoshop at 500 px will look terrible on a 3-metre banner. Logos must be vector.
+
+Next: Choosing Your Software. The table on screen covers Adobe Illustrator, Adobe Photoshop, Adobe InDesign and Affinity. Pro tip: Learn principles, not just software. Agencies expect Adobe; many freelancers succeed with Affinity, Canva and Figma. In this course we teach concepts that work in any tool, with Illustrator and Photoshop as the main examples.
+
+Now let's talk about Resolution and Document Setup. The table on screen covers Social media or web, Standard print and Large format. For example: An A5 flyer (148 × 210 mm) at 300 ppi needs about 1748 × 2480 pixels. A 1080 px Instagram image printed at A5 would only be ~185 ppi — likely soft.
+
+Moving on to File Formats. The table on screen covers JPG, PNG, WebP and SVG. Pro tip: Keep source files (AI, PSD, Affinity) and export delivery files (PDF, PNG, JPG, SVG). Clients usually receive delivery files; source files may cost extra (agree this in contracts).
+
+Let's look at Hardware and File Organisation. Key points to remember. One: A laptop with at least 8 GB RAM. Two: A mouse. Three: Calibrate or at least check your screen brightness. Four: Cloud backup. In the industry: Messy files cost money. Agencies expect organised folders, named layers and clear versioning so anyone can open your file and continue the work.
+
+In class, you'll do a quick activity: Zoom test. Then it's your turn with the practical: Set up your studio. You'll install your chosen vector and raster tools, create document presets and create a folder template. What you'll submit: screenshots of presets, folder template and file format cheat sheet.
+
+Let's recap. Today we covered vector versus raster, choosing software, resolution and document setup, file formats and hardware and file organisation. Remember: logos must be vector, print at 300 ppi in CMYK and keep source and delivery files separate. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Vector Essentials in Illustrator. See you there!

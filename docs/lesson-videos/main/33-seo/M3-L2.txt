@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M3-L2 — Topical Authority & Pillar-Cluster Models
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 3, Lesson 2: Topical Authority and Pillar-Cluster Models — becoming the go-to source on your subject. By the end of this lesson, you'll be able to explain topical authority and why it matters, design pillar pages and supporting cluster content, map clusters from keyword research and link clusters to strengthen rankings. Let's get started.
+
+Let's look at What Is Topical Authority. Topical authority means your site covers a subject so thoroughly and well that search engines, and readers, see you as a trusted source. Instead of random one-off posts, you build connected content that answers every important question in your niche. The table on screen covers No internal structure, Thin coverage and Weak rankings across the board.
+
+Next: The Pillar-Cluster Model. Follow along with the example on screen. Pro tip: The pillar covers the broad topic well, then links to clusters for depth. Clusters each target a specific long-tail keyword and intent.
+
+Now let's talk about Building Clusters from Keywords. Here are the key steps. One: Pick a core topic central to the business. Two: Gather all related keywords and questions. Three: Group by subtopic or intent. Four: Choose the broadest group as the pillar. Did you know: AI search tools also favour sources that cover a topic comprehensively and consistently. Topical authority helps visibility in both classic and AI-powered search.
+
+Moving on to Pillar Page Best Practices. Key points to remember. One: Targets a broad, valuable keyword. Two: Comprehensive overview with clear sections. Three: Table of contents and jump links. Four: Links to every cluster page with descriptive anchors. Be careful: Don't make the pillar a giant wall of text that duplicates every cluster. Summarise and link out. Otherwise you create cannibalisation.
+
+Let's look at Topical Authority for Businesses. The table on screen covers Solar company, Fintech, Real estate and Private school. In the industry: Agencies increasingly sell 'topical authority' content packages: a pillar plus 10 to 20 clusters over a few months. It's a structured, results-focused alternative to random blogging.
+
+In class, you'll do a quick activity: Cluster brainstorm. Then it's your turn with the practical: Topical map. You'll choose one core topic for your practice or client site, build a pillar-cluster map with 1 pillar plus 10 to 15 clusters and assign keywords and intent to each. What you'll submit: topical map with keywords, linking plan and pillar outline.
+
+Let's recap. Today we covered topical authority, pillar-cluster model, building clusters, pillar best practices and business examples. Remember: depth beats randomness, pillar summarises, clusters go deep and link up, down and across. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Content Strategy, Calendars and Content Refresh. See you there!

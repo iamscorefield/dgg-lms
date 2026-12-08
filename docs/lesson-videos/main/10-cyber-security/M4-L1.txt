@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M4-L1 — How Web Apps Are Attacked: OWASP Top 10 & Your Testing Toolkit
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 4, Lesson 1: How Web Apps Are Attacked: OWASP Top 10 and Your Testing Toolkit — understand the most common web risks and set up a safe testing lab. By the end of this lesson, you'll be able to explain the OWASP Top 10 (2025) risks with real-world examples, understand web app architecture and the attack surface, set up OWASP Juice Shop and DVWA in an isolated lab and intercept and inspect requests with Burp Suite or OWASP ZAP. Let's get started.
+
+Let's look at The Web Attack Surface. Web apps and APIs are the front door of most organisations — online banking, e-commerce, school portals, government services. That makes them the most attacked part of the internet. The table on screen covers Browser or client, Network, Web server or proxy and Application logic.
+
+Next: OWASP Top 10 (2025). The table on screen covers A01, A02, A03 and A04. Pro tip: OWASP also publishes the API Security Top 10 and a Top 10 for LLM applications. Modern assessments often cover all three.
+
+Now let's talk about Building Your Web Testing Lab. Follow along with the example on screen. Be careful: Deliberately vulnerable apps must stay on your isolated lab network. Never expose them to the internet, and never use these techniques against real websites without written authorisation.
+
+Moving on to Intercepting Proxies: Burp Suite and ZAP. An intercepting proxy sits between your browser and the web app, letting you see and modify every request and response. It's the core tool for web security testing. Here are the key steps. One: Open Burp Suite Community. Two: Browse the lab app; watch requests appear in HTTP history. Three: Send an interesting request to Repeater to modify and resend it. Four: Observe parameters, cookies, headers and responses. Pro tip: Look for anything the client controls that the server trusts: IDs in URLs, prices in hidden fields, roles in cookies, quantities in JSON. Those are where logic and access control bugs hide.
+
+Let's look at A Tester's Mindset and Methodology. Here are the key steps. One: Get written authorisation and scope. Two: Map the application. Three: Understand normal behaviour before trying to break it. Four: Test systematically against a checklist. Did you know: Many Nigerian fintechs and banks run bug bounty or vulnerability disclosure programmes, and global platforms like HackerOne and Bugcrowd allow testing within strict published rules.
+
+In class, you'll do a quick activity: Risk spotting. Then it's your turn with the practical: Lab setup and recon. You'll deploy Juice Shop and DVWA in your isolated lab with Docker, configure Burp Suite and map the application. What you'll submit: lab setup evidence, an application map (endpoints and parameters) and write-ups of two solved challenges.
+
+Let's recap. Today we covered web attack surface, OWASP Top 10 (2025), isolated web testing lab, burp Suite and ZAP and testing methodology. Remember: lab apps stay isolated, look for client-controlled values the server trusts and evidence for every finding. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Injection and Cross-Site Scripting (XSS). See you there!

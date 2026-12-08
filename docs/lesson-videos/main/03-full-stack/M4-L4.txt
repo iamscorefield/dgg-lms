@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M4-L4 — Authentication & Authorisation Done Right
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 4, Lesson 4: Authentication and Authorisation Done Right — let the right people in — and keep everyone else out. By the end of this lesson, you'll be able to distinguish authentication from authorisation, store passwords securely and manage sessions or tokens, implement auth with a modern library and protect routes and apply role-based access control and avoid common security flaws. Let's get started.
+
+Moving on to AuthN versus AuthZ. Most serious data breaches come from broken authentication or missing authorisation checks — not from clever hacking. Get this right and you protect your users and your employer. The table on screen covers Question, Example and Failure code. Be careful: The #1 risk in the OWASP Top 10 is Broken Access Control — for example a user changing or orders or 123 to or orders or 124 and seeing someone else's order.
+
+Let's look at Passwords and OTPs. Follow along with the example on screen. Key points to remember. One: Never store plain passwords. Two: Never use MD5 or SHA-256 alone for passwords. Three: Enforce sensible length. Four: Rate-limit login and OTP endpoints. Did you know: In Nigeria, phone-number OTP via SMS or WhatsApp is very common for sign-up. Providers like Termii and Twilio offer OTP APIs — but SIM-swap fraud means OTP alone isn't enough for high-value actions.
+
+Next: Sessions versus JWTs. Follow along with the example on screen. The table on screen covers Stored, Revoke instantly and Best. Be careful: Don't store tokens in localStorage for web apps — any XSS bug can steal them. Prefer httpOnly cookies. For mobile apps, use secure device storage (Module 5).
+
+Now let's talk about Use a Proven Auth Library. Rolling your own auth is risky. Use a well-maintained library or service, and understand what it does: The table on screen covers Better Auth, Auth.js, Supabase Auth and Clerk.
+
+Moving on to Role-Based Access Control (RBAC). Follow along with the example on screen. Key points to remember. One: Check permissions on the server for every protected action. Two: Hide UI buttons users can't use. Three: Check ownership. Four: Log sensitive actions.
+
+In class, you'll do a quick activity: Hack your own app. Then it's your turn with the practical: Add authentication and roles. You'll add auth to your app with Better Auth, Auth.js or Supabase Auth, protect pages and Server Actions or API routes on the server and add roles. What you'll submit: repo with working sign-up or login, protected routes, RBAC, ownership checks and auth tests.
+
+Let's recap. Today we covered authN versus AuthZ, password hashing and OTPs, sessions versus JWTs and secure cookies, auth libraries and RBAC and ownership checks. Remember: argon2 or bcrypt only, httpOnly cookies on web and check ownership on every request. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Standard Tier Mini-Project: Full-Stack App with Database and Auth. See you there!

@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M4-L2 — Crawlability & Indexing Controls
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 4, Lesson 2: Crawlability and Indexing Controls — robots.txt, XML sitemaps, canonicals, noindex and redirects. By the end of this lesson, you'll be able to write and test robots.txt rules, create and submit XML sitemaps, use canonical tags and noindex correctly and handle duplicate content, pagination and parameters. Let's get started.
+
+Let's look at robots.txt. txt that tells crawlers which areas they may or may not crawl. It controls crawling, not indexing. Be careful: Disallow: or blocks your entire site. It's a common mistake after moving a site from staging to live. txt doesn't remove it from the index if other sites link to it.
+
+Next: XML Sitemaps. Key points to remember. One: List canonical, indexable URLs you want found. Two: Exclude noindex, redirected and error URLs. Three: Split large sites into multiple sitemaps. Four: Auto-generate with CMS or plugins. Pro tip: Compare sitemap URLs with indexed pages in Search Console. A big gap points to quality or technical issues worth investigating.
+
+Now let's talk about Canonical Tags. A canonical tag tells Google which version of similar or duplicate pages is the main one to index. The table on screen covers Parameter URLs, HTTP or HTTPS, www or non-www variants, Syndicated content and Self-referencing. Did you know: Canonicals are a strong hint, not a command. If signals conflict, for example internal links pointing to the non-canonical version, Google may choose a different canonical.
+
+Moving on to noindex, Redirects and Duplicates. The table on screen covers meta robots noindex, 301 redirect, Canonical and robots.txt disallow. For example: ng.
+
+Let's look at Search Console Indexing Report. The table on screen covers Indexed, Crawled – currently not indexed, Discovered – currently not indexed and Excluded by 'noindex' tag. In the industry: 'Crawled – currently not indexed' is one of the most common client questions. The answer is usually to improve quality, uniqueness and internal links, not to resubmit repeatedly.
+
+In class, you'll do a quick activity: robots.txt review. Then it's your turn with the practical: Indexing controls audit. You'll review your site's robots.txt and sitemap, check domain versions redirect to one preferred URL and check canonicals on 10 pages. What you'll submit: indexing controls audit with robots, sitemap, redirects, canonicals and recommended fixes.
+
+Let's recap. Today we covered robots.txt, XML sitemaps, canonical tags, noindex, redirects, duplicates and indexing report. Remember: robots.txt controls crawling, not indexing, sitemaps list only canonical indexable URLs and pick one domain version. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Core Web Vitals, Mobile and Page Experience. See you there!

@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M6-L2 — Advanced Automation with Make
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 6, Lesson 2: Advanced Automation with Make — visual scenarios, routers, iterators and AI at scale. By the end of this lesson, you'll be able to build Make scenarios with modules, routers and filters, process lists with iterators and aggregators, integrate AI modules for content and data processing and handle errors and schedule scenarios efficiently. Let's get started.
+
+Next: Why Make. Make (formerly Integromat) offers a visual canvas where you can see data flowing through every step. It handles complex logic and large volumes affordably — popular with automation agencies. The table on screen covers Ease of use, Complex logic, Pricing and Integrations.
+
+Now let's talk about Make Building Blocks. The table on screen covers Scenario, Module, Router and Filter. Pro tip: Click the bubble above any module after a run to inspect input and output data. It's the fastest way to understand and debug Make scenarios.
+
+Moving on to AI Content Pipeline Example. Here are the key steps. One: Trigger. Two: AI module. Three: AI module. Four: AI image module. Be careful: Auto-publishing AI content without review risks errors, brand damage and low-quality SEO content. Keep an editor approval step for public content.
+
+Let's look at Working with Lists. For example: Every Monday: fetch all Google reviews from the past week to Iterator processes each review to AI module classifies sentiment and theme to Aggregator combines results to AI module writes a summary with top issues to Email to the manager and post in Slack. Pro tip: Batch AI calls where possible (for example send 20 reviews in one prompt and ask for JSON results) to reduce operations and cost.
+
+Next: Error Handling and Efficiency. The table on screen covers Error handlers, Retries, Notifications and Filters early. Did you know: AI APIs sometimes return malformed output. Validating AI responses (for example checking JSON fields exist) before using them prevents downstream failures.
+
+In class, you'll do a quick activity: Scenario reading. Then it's your turn with the practical: AI content pipeline in Make. You'll build a scenario, add an iterator or aggregator weekly digest of feedback or reviews and add error handling and failure notifications. What you'll submit: two working Make scenarios (screenshots or blueprints), sample outputs, error handling setup and documentation with operation costs.
+
+Let's recap. Today we covered zapier versus Make versus n8n, make building blocks, AI content pipelines, iterators and aggregators and error handling. Remember: inspect data bubbles to debug, batch AI calls and keep human approval for public content. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Webhooks, APIs and Connecting Anything. See you there!

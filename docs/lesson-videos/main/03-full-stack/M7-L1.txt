@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M7-L1 — Testing & Code Quality: Vitest, Testing Library & Playwright
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 7, Lesson 1: Testing and Code Quality: Vitest, Testing Library and Playwright — ship with confidence by proving your code works — automatically. By the end of this lesson, you'll be able to explain the testing pyramid and what to test at each level, write unit and component tests with Vitest and React Testing Library, write end-to-end tests with Playwright and enforce code quality with TypeScript, ESLint, Prettier and pre-commit hooks. Let's get started.
+
+Next: Why Professionals Test. Untested code is code you are afraid to change. m. The table on screen covers Static, Unit, Integration or component and End-to-end. Pro tip: Prioritise tests where bugs cost the most: payments, auth and permissions, pricing calculations, and data that can't be recovered.
+
+Now let's talk about Unit Tests with Vitest. Follow along with the example on screen. Key points to remember. One: Arrange to Act to Assert. Two: Test behaviour, not implementation details. Three: Cover edge cases. Four: Mock external services.
+
+Moving on to Component and API Integration Tests. Follow along with the example on screen. Pro tip: Query elements the way users find them — by role, label or visible text. If a test can't find a button by its accessible name, screen-reader users can't either.
+
+Let's look at End-to-End Tests with Playwright. Follow along with the example on screen. Key points to remember. One: Run against a seeded test database, never production. Two: Use Playwright's codegen. Three: Use the trace viewer to debug failures. Four: Test on Chromium, Firefox, WebKit and a mobile viewport. Did you know: AI coding agents can now draft Playwright tests from a description of a user flow.
+
+Next: Code Quality Tooling. Follow along with the example on screen. The table on screen covers TypeScript, ESLint, Prettier and Husky plus lint-staged. Be careful: Never commit with --no-verify to skip failing checks. Fix the problem; a red check is information, not an obstacle.
+
+In class, you'll do a quick activity: Bug hunt by test. Then it's your turn with the practical: Test your project. You'll add Vitest and write at least 10 unit tests for business logic, write 3 component tests with React Testing Library and write 3 API integration tests. What you'll submit: repo with passing unit, component, API and E2E tests, a coverage report screenshot and a 'How to run tests' section in the README.
+
+Let's recap. Today we covered the testing pyramid, unit tests with Vitest, component and API tests, E2E with Playwright and code quality tooling. Remember: test what costs most when broken, query by role and label and never skip failing checks. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Performance Optimisation: Core Web Vitals, Caching and Databases. See you there!

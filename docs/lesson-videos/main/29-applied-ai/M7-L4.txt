@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M7-L4 — Advance Capstone: End-to-End Automated Media System
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 7, Lesson 4: Advance Capstone: End-to-End Automated Media System — build an AI pipeline that researches, creates, checks and publishes content. By the end of this lesson, you'll be able to design and build an end-to-end automated AI media pipeline, integrate research, writing, image, video or voice, QC and publishing steps, apply governance, security and human-in-the-loop controls and present measurable results with documentation. Let's get started.
+
+Moving on to The Capstone Brief. This is where everything comes together. You'll build a working AI media system for a Nigerian brand that turns a single idea into researched, designed, voiced, quality-checked content ready to publish — with humans in control. For example: An edtech startup wants 5 short educational videos and 5 social posts per week on money skills for young Nigerians. Today it takes their team 20 hours a week.
+
+Let's look at System Requirements. The table on screen covers 1. Intake, 2. Research, 3. Scripting and copy and 4. Visuals. Pro tip: Not every stage must be fully automated. A strong capstone automates the repetitive steps and keeps humans where judgement matters — and explains why.
+
+Next: Governance and Security Requirements. Key points to remember. One: AI use policy and disclosure approach for the brand. Two: Risk assessment for the content type. Three: Credentials stored securely; least-privilege accounts. Four: Prompt-injection-aware design. Be careful: A capstone that publishes AI content without human approval, uses unconsented likenesses or exposes API keys fails, regardless of technical sophistication.
+
+Now let's talk about Deliverables and Grading. The table on screen covers Working pipeline, Content output, QC system and results and Governance pack.
+
+Moving on to Documentation and Handover. Key points to remember. One: Architecture diagram. Two: Runbook. Three: Prompt library. Four: Cost sheet. Did you know: Good documentation is what turns a one-off project into a long-term retainer. Clients renew with builders whose systems they understand and trust.
+
+In class, you'll do a quick activity: Architecture review. Then it's your turn with the practical: Build and present the capstone. You'll design the architecture and get tutor sign-off, build all 8 stages with your chosen tools and run the system for one simulated week producing 5 videos and 5. What you'll submit: working automated media system, weekly content output, QC log, governance pack, documentation, impact report and presentation.
+
+Let's recap. Today we covered capstone brief, eight-stage system requirements, governance and security requirements, deliverables and grading and documentation and handover. Remember: automate repetition, keep humans for judgement, log everything and document for handover. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Career Launch: Jobs, Freelancing and AI Services Business. See you there!

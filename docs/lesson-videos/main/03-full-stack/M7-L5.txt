@@ -1,0 +1,20 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M7-L5 — Advance Tier Capstone & Career Launch
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 7, Lesson 5: Advance Tier Capstone and Career Launch — build a production-grade product, then turn it into job offers and clients. By the end of this lesson, you'll be able to plan, build and launch a production-grade full-stack capstone, present your work with a strong portfolio, GitHub profile and case study, prepare for technical interviews, including coding and system design basics and map your path to local, remote and freelance full-stack work. Let's get started.
+
+Next: The Capstone Brief. This capstone is your proof. It combines everything from all seven modules into one product that a real Nigerian business or user could actually use. Key points to remember. One: Next.js web app plus Expo mobile app sharing one API. Two: PostgreSQL with migrations, seed data and proper indexes. Three: Authentication with roles and ownership checks. Four: At least one payment flow in test mode with verified webhooks.
+
+Now let's talk about Building It Like a Professional. Key points to remember. One: Work in issues and PRs as if on a team. Two: Ship a thin working version end-to-end early, then deepen. Three: Cut scope rather than miss quality. Four: Record key decisions in docs or decisions.md. Be careful: Use test keys only for payments. If you onboard real users, add clear terms, a privacy notice (NDPA) and never store card details yourself.
+
+Moving on to Portfolio, GitHub and Case Study. The table on screen covers README, Case study, Demo video and GitHub profile. For example: 'Built ClinicQ, a clinic queue system used in a 2-week pilot by a Lagos clinic with 120+ bookings. Reduced average waiting-room time by an estimated 35% using SMS reminders and live queue status. ' Pro tip: Recruiters spend under a minute on a portfolio. Put the live link, the demo video and the problem you solved at the very top.
+
+Let's look at Your CV and Online Presence. Key points to remember. One: One page. Two: Lead with a 2-line summary. Three: Projects section with impact bullets. Four: Skills grouped.
+
+Next: Interviews and the Job Market. The table on screen covers Recruiter screen, Take-home or live coding, Technical deep dive and System design. Pro tip: Apply consistently (for example 5 to 10 tailored applications per week), follow up, and keep building in public. Referrals from people who've seen your work beat cold applications.
+
+Now let's talk about Capstone Submission and Next Steps. Key points to remember. One: roadmap.sh. Two: NeetCode. Three: System Design Primer. Four: Tech Interview Handbook. In the industry: Certifications that complement this course include AWS Certified Cloud Practitioner or Developer – Associate, Meta Front-End or Back-End Developer certificates and GitHub Foundations.
+
+In class, you'll do a quick activity: Capstone demo day. Then it's your turn with the practical: Advance Tier capstone and career pack. You'll build and deploy your capstone, write the README, case study, architecture diagram and record a 2 and update your CV, LinkedIn and GitHub profile; publish your portfolio site. What you'll submit: live capstone links, repo, demo video, case study, updated CV or portfolio or LinkedIn and an application tracker.
+
+Let's recap. Today we covered capstone brief and checklist, professional build plan, portfolio, GitHub and case study, CV and online presence and interviews and job paths. Remember: ship thin, then deepen, numbers make CV bullets powerful and apply consistently and build in public. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. And that's the end of the course. Congratulations! Submit your capstone and claim your DGG Academy certificate. I'm proud of the work you've done. See you at the top!

@@ -1,0 +1,18 @@
+Applied Data Science & Knowledge Discovery: Python, Data Mining, Machine Learning & Predictive Models
+M4-L3 — Multiple Regression & Model Diagnostics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied Data Science and Knowledge Discovery. Welcome to Module 4, Lesson 3: Multiple Regression and Model Diagnostics — many features, honest interpretation and checking assumptions. By the end of this lesson, you'll be able to fit and interpret multiple linear regression, use categorical variables and interactions in regression, check assumptions with residual diagnostics and detect and handle multicollinearity. Let's get started.
+
+Next: Multiple Linear Regression. Real outcomes depend on many factors. For example: 12 for 'serviced' means serviced flats rent for roughly 12 to 13% more, holding size, bedrooms, age and area constant.
+
+Now let's talk about Categorical Variables and Interactions. Categorical features become dummy variables compared with a reference category. If 'Yaba' is the reference, the coefficient for 'Lekki' is the average difference between Lekki and Yaba, other things equal. Pro tip: An interaction lets the effect of one feature depend on another — for example an extra square metre may be worth more in Ikoyi than in Ikorodu.
+
+Moving on to Regression Assumptions. Follow along with the example on screen. The table on screen covers Linearity, Independence, Constant variance and Normal residuals.
+
+Let's look at Multicollinearity. When features are highly correlated (for example size_sqm and number_of_rooms), coefficients become unstable and hard to interpret, even if predictions are fine. The Variance Inflation Factor (VIF) measures this. Pro tip: VIF above about 5 to 10 signals a problem. Drop one of the correlated features, combine them, or use regularisation (next lesson).
+
+Next: Influential Points and Honest Interpretation. Key points to remember. One: Check Cook's distance for points that strongly change the model. Two: Investigate them. Three: Coefficients describe associations in observational data, not guaranteed causes. Four: Don't extrapolate far beyond the data range. In the industry: Economists and policy analysts in Nigeria use multiple regression to study drivers of inflation, school performance and health outcomes. Careful diagnostics are what make those findings credible.
+
+In class, you'll do a quick activity: Interpret the table. Then it's your turn with the practical: Diagnose your model. You'll fit a multiple regression with numeric and categorical features, interpret coefficients with confidence intervals and produce residual versus fitted and Q-Q plots; compute VIFs and Cook's distance. What you'll submit: notebook with model summaries, diagnostics and an interpretation section.
+
+Let's recap. Today we covered multiple linear regression, categorical variables and interactions, regression assumptions, multicollinearity and influential points and honest interpretation. Remember: interpret 'holding others constant', plot residuals and check VIF. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Regularisation and Tree-Based Regression. See you there!

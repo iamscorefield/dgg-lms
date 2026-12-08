@@ -1,0 +1,18 @@
+E-commerce Store Development & Operations: Storefronts, Payment Gateways, Logistics & Growth
+M6-L4 — Inventory Sync & Channel Operations
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for E-commerce Store Development and Operations. Welcome to Module 6, Lesson 4: Inventory Sync and Channel Operations — running many channels without chaos. By the end of this lesson, you'll be able to sync inventory across channels, centralise order management, allocate stock and prevent overselling and track performance by channel. Let's get started.
+
+Next: Why Sync Matters. When you sell the same stock on your website, WhatsApp, Instagram and a marketplace, every sale must update all channels. Otherwise you oversell, cancel orders and damage ratings. The table on screen covers Manual updates, Website as central hub plus channel apps, Multichannel inventory software and ERP systems.
+
+Now let's talk about Centralised Order Management. Here are the key steps. One: All orders flow into one system. Two: Stock updates automatically after each sale. Three: One fulfillment queue for the operations team. Four: Customer records unified across channels. Pro tip: For DM and WhatsApp sales, create a draft order or use a POS or manual order in the store. Never deduct stock only in your head.
+
+Moving on to Stock Allocation and Buffers. The table on screen covers Shared pool, Channel buffer, Dedicated allocation and Pre-orders. Be careful: Sync delays can happen. Buffers on high-velocity items protect your marketplace ratings during flash sales.
+
+Let's look at Channel Performance. The table on screen covers Website, Instagram or WhatsApp and Jumia. Did you know: Some channels are better for acquiring new customers while others are better for repeat purchases. Judge channels on lifetime value, not just first-order profit.
+
+Next: Operational Rhythm. Key points to remember. One: Daily. Two: Weekly. Three: Monthly. Four: Before campaigns. In the industry: E-commerce operations managers who can run multi-channel sales smoothly, with no overselling, fast fulfillment and clear reports, are in high demand at growing brands.
+
+In class, you'll do a quick activity: Oversell scenario. Then it's your turn with the practical: Channel operations system. You'll design your central inventory and order flow, research one multichannel sync tool or app for your platform and set buffer rules for your top products. What you'll submit: flow diagram, tool research, buffer rules, report template and routines.
+
+Let's recap. Today we covered why sync matters, centralised orders, stock allocation, channel performance and operational rhythm. Remember: one system for all orders, use buffers on fast sellers and judge channels on lifetime value. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Storefront Analytics, Customer Retention and Live E-commerce Capstone. See you there!

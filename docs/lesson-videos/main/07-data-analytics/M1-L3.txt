@@ -1,0 +1,18 @@
+Data Analytics & Business Intelligence: The 6-Phase Analysis Process, SQL, Scripts & Dashboards
+M1-L3 — The Data Ecosystem: Data Types, Sources & Roles
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Data Analytics and Business Intelligence. Welcome to Module 1, Lesson 3: The Data Ecosystem: Data Types, Sources and Roles — understand where data lives, what shape it takes and who works with it. By the end of this lesson, you'll be able to distinguish structured, semi-structured and unstructured data, identify data types and levels of measurement, describe first-, second- and third-party data and common storage systems and explain roles in a modern data team and the analytics tool landscape. Let's get started.
+
+Next: Shapes of Data. A data ecosystem is all the elements that produce, store, manage, analyse and share data — hardware, software, people and processes. The table on screen covers Structured, Semi-structured and Unstructured. Did you know: Most of the world's data is unstructured. AI tools are making it much easier to turn reviews, chats and documents into structured data analysts can count and chart.
+
+Now let's talk about Data Types and Levels of Measurement. The table on screen covers Text or string, Number, Date or time and Boolean. Pro tip: Also know qualitative (descriptive: why, how) versus quantitative (measurable: how many, how much). Strong analysis often combines both — numbers show what, interviews show why.
+
+Moving on to Data Sources. Key points to remember. One: Internal systems. Two: Surveys and forms. Three: Web and app analytics. Four: APIs. Be careful: Always check a source's reliability: who collected it, how, when, and with what possible bias. Remember ROCCC — Reliable, Original, Comprehensive, Current, Cited.
+
+Let's look at Where Data Lives. ETL or ELT pipelines Extract data from sources, Transform it (clean, join) and Load it into a warehouse. Analysts increasingly do the 'T' themselves with SQL tools like dbt. The table on screen covers Spreadsheets, Relational databases, Data warehouses and Data lakes or lakehouses.
+
+Next: Who's Who in a Data Team. The table on screen covers Data analyst, BI analyst or developer, Analytics engineer and Data engineer. Pro tip: Data analyst is the most common entry point. From there people specialise into BI, analytics engineering, data science or product analytics.
+
+In class, you'll do a quick activity: Classify the data. Then it's your turn with the practical: Map a data ecosystem. You'll pick a business, list its data sources and draw how data flows. What you'll submit: A data ecosystem diagram with sources, storage, tools, roles and a ROCCC assessment.
+
+Let's recap. Today we covered structured, semi-structured and unstructured data, data types and levels of measurement, first-, second- and third-party data, storage systems and ETL and data team roles. Remember: check sources with ROCCC, watch date formats and analyst is the common entry point. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Data Ethics, Privacy and Your Analytics Career Path. See you there!

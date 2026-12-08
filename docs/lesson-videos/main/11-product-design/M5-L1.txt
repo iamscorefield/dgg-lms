@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M5-L1 — North Star Metrics & the AARRR Framework
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 5, Lesson 1: North Star Metrics and the AARRR Framework — choosing the numbers that truly reflect product success. By the end of this lesson, you'll be able to define a North Star Metric and its input metrics, apply the AARRR (pirate metrics) framework, distinguish vanity metrics from actionable metrics and build a simple metrics tree for your product. Let's get started.
+
+Let's look at Why Metrics Matter. Without metrics, product decisions become opinions. The right metrics tell you whether users get value, where they drop off, and whether the business is healthy. The wrong metrics make you feel busy while the product fails. The table on screen covers Total downloads, Page views, Registered users and Social media followers. Pro tip: ' If not, it's probably a vanity metric.
+
+Next: The North Star Metric. A North Star Metric (NSM) is the single number that best captures the value customers get from your product. When it grows sustainably, the business grows. Key points to remember. One: Reflects customer value, not just revenue. Two: Leads to revenue over time. Three: Measurable and understandable by the whole team. Four: Influenced by the team's work.
+
+Now let's talk about AARRR: Pirate Metrics. The table on screen covers Acquisition, Activation, Retention and Referral. Did you know: Many Nigerian startups grow acquisition with heavy cashback and promo spend, then struggle when the promos stop. Strong activation and retention are what make growth sustainable.
+
+Moving on to Building a Metrics Tree. Input metrics are the levers teams can move. Each squad can own one branch of the tree while everyone aligns to the North Star. Be careful: Pair growth metrics with guardrail metrics (for example failed transactions, complaints, fraud rate) so you don't 'win' by harming users.
+
+Let's look at Metrics in Practice. Key points to remember. One: Review metrics weekly in a short team ritual. Two: Use dashboards everyone can access. Three: Segment by user type, channel, region and device. Four: Compare against targets and previous periods. In the industry: ' Practise answering for apps you use.
+
+In class, you'll do a quick activity: Pick the North Star. Then it's your turn with the practical: Your product's metrics framework. You'll define your product's North Star Metric, define one metric per AARRR stage with targets and draw a metrics tree with input metrics. What you'll submit: metrics framework document with NSM, AARRR metrics, tree and guardrails.
+
+Let's recap. Today we covered vanity versus actionable metrics, north Star Metric, AARRR framework, metrics trees and guardrails and metrics in practice. Remember: measure value, not vanity, pair growth with guardrails and review weekly. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Product Analytics and Event Instrumentation. See you there!

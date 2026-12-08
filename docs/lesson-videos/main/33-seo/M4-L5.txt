@@ -1,0 +1,18 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M4-L5 — Mini-Project: Technical SEO Audit
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 4, Lesson 5: Mini-Project: Technical SEO Audit — A professional technical audit with prioritised fixes. By the end of this lesson, you'll be able to conduct a complete technical SEO audit, combine crawl, indexing, performance and schema findings, prioritise issues by impact and effort and present a client-ready audit report. Let's get started.
+
+Moving on to Project Brief. Perform a full technical SEO audit of a real website, ideally a Nigerian business, NGO or institution (with permission), or your practice site. Deliver a professional report with prioritised recommendations a developer and business owner can act on. The table on screen covers Crawlability, Indexability, Architecture and Performance.
+
+Let's look at Audit Process. Here are the key steps. One: Get permission. Two: Crawl with Screaming Frog. Three: Check robots.txt, sitemap and domain redirects. Four: Review Search Console indexing and CWV reports. Pro tip: Use a template so audits are consistent and faster. Agencies reuse audit frameworks across clients.
+
+Next: Impact versus Effort Prioritisation. Follow along with the example on screen. Be careful: Don't alarm clients with jargon. '
+
+Now let's talk about Report Structure. Follow along with the example on screen. In the industry: Technical audits are one of the most common paid SEO services. Freelancers often sell them as a fixed-price entry offer, then win ongoing work implementing fixes.
+
+Moving on to Assessment. The table on screen covers Coverage of all audit areas, Accuracy of findings and evidence, Prioritisation and Clarity of fixes and owners.
+
+In class, you'll do a quick activity: Exec summary pitch. Then it's your turn with the practical: Mini-project submission. You'll complete the full technical audit, build a findings spreadsheet with evidence and prioritise with impact or effort. What you'll submit: technical audit report, findings spreadsheet and presentation.
+
+Let's recap. Today we covered project brief, audit process, impact versus effort, report structure and assessment. Remember: use a reusable template, explain in business terms and quick wins first. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Off-Page SEO, White-Hat Link Building and Digital PR Outreach. See you there!

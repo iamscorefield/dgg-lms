@@ -1,0 +1,16 @@
+Search Engine Optimization (SEO): Keyword Strategy, On-Page, Technical SEO & Authority Growth
+M7-L3 — SEO for AI Search (AEO & GEO)
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Search Engine Optimization (SEO). Welcome to Module 7, Lesson 3: SEO for AI Search (AEO and GEO) — staying visible as search becomes conversational. By the end of this lesson, you'll be able to explain how AI Overviews and AI assistants choose sources, apply AEO or GEO practices to content, strengthen brand and entity signals and measure AI search visibility. Let's get started.
+
+Now let's talk about Search Is Changing. Google's AI Overviews and AI Mode, plus assistants like ChatGPT, Gemini, Copilot and Perplexity, increasingly answer questions directly and cite sources. AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization) describe efforts to be the source these systems trust and mention. The table on screen covers Rank in top 10 links, Earn the click and Keyword targeting. Did you know: Google states that its AI features draw on its search index and ranking systems, so solid SEO fundamentals remain the foundation of AI visibility.
+
+Moving on to Content That AI Systems Use. Key points to remember. One: Answer questions clearly and directly near the top. Two: Use descriptive headings that match questions. Three: Provide specific facts, numbers, dates and local details. Four: Include original data, experience and expert insight. Pro tip: Write so a single paragraph could stand alone as a correct answer. AI systems often extract passages, not whole pages.
+
+Let's look at Brand and Entity Signals. The table on screen covers Consistent brand info, Organization or Person schema, Mentions on trusted sites and Reviews and discussions. Be careful: Don't try to 'trick' AI systems with hidden text, fake reviews or spammy mass-produced content. The same spam policies apply, and the risk to your brand is real.
+
+Next: Measuring AI Visibility. The table on screen covers Manual prompts, GSC, GA4 referrals and Brand search volume. In the industry: ' SEOs who can explain AI visibility, test it and improve it have an edge in 2026.
+
+In class, you'll do a quick activity: AI answer audit. Then it's your turn with the practical: AI visibility plan. You'll list 20 key customer questions for your site, test them in 2 to 3 AI tools and record results and rewrite 2 pages to be more 'answer-ready'. What you'll submit: question list, AI test results, 2 improved pages, schema and monitoring plan.
+
+Let's recap. Today we covered AI search changes, answer-ready content, brand and entity signals, measuring AI visibility and AEO playbook. Remember: fundamentals still matter, write standalone answers and don't try to trick AI. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Capstone: Full Site SEO Audit and Strategy. See you there!

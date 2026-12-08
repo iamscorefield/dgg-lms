@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M2-L2 — AI Writing Workflows for Professional Content
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 2, Lesson 2: AI Writing Workflows for Professional Content — from blank page to polished, on-brand writing — fast. By the end of this lesson, you'll be able to use AI across the writing process: outline, draft, edit and polish, create a brand voice guide that AI can follow, write emails, proposals, articles and social posts efficiently and keep writing original, accurate and human. Let's get started.
+
+Moving on to The AI Writing Process. AI doesn't replace good writers — it removes the slowest parts of writing. Your job shifts from typing every word to directing, editing and adding the insight only you have. Here are the key steps. One: Brief. Two: Outline. Three: Draft. Four: Edit. Pro tip: Bring your own raw material — voice notes, bullet points, past documents. AI turns your rough ideas into clean prose far better than it invents ideas from nothing.
+
+Let's look at Brand Voice Guide. Paste your voice guide and examples at the start of a conversation (or save it in a Project or custom instructions) so every output sounds like your brand. The table on screen covers Personality, We say, We avoid and Formality.
+
+Next: Everyday Business Writing. Follow along with the example on screen. The table on screen covers Emails, Proposals, Reports and Blog or LinkedIn articles.
+
+Now let's talk about Editing with AI. Key points to remember. One: 'Cut this by 30% without losing key points'. Two: 'Rewrite for a secondary school reading level'. Three: 'Make the opening sentence a stronger hook'. Four: 'Turn this into 5 bullet points for busy executives'. Be careful: AI-generated text often sounds generic ('In today's fast-paced world…', 'delve', 'game-changer'). Readers notice. Cut clichés and add specific details, numbers and real stories.
+
+Moving on to Originality, Accuracy and Ethics. Key points to remember. One: Fact-check every claim, quote and number. Two: Don't present AI-written work as fully your own where rules require disclosure. Three: Avoid copying others' content. Four: Respect confidentiality. Did you know: Google's guidance focuses on content quality and helpfulness rather than whether AI was used — but thin, generic, mass-produced AI content performs poorly in search and erodes trust.
+
+In class, you'll do a quick activity: Cliché cleanup. Then it's your turn with the practical: Brand writing kit. You'll create a one-page brand voice guide for a real or imagined Nigerian, using AI, produce and show your prompts, the AI drafts and your edited finals. What you'll submit: brand voice guide, writing kit (emails, proposal, article, posts) with prompts, drafts, finals and time comparison.
+
+Let's recap. Today we covered AI writing process, brand voice guides, business writing types, AI editing prompts and originality and ethics. Remember: bring your own raw ideas, cut AI clichés and always fact-check before sending. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI for Business Strategy and Analysis. See you there!

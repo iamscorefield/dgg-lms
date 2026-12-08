@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M7-L2 — Budgeting, Forecasting & Growth Economics
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 7, Lesson 2: Budgeting, Forecasting and Growth Economics — plan spend like a CFO, optimise like a marketer. By the end of this lesson, you'll be able to build a marketing budget from goals and unit economics, forecast results with scenarios and diminishing returns, track pacing and reallocate budgets mid-campaign and present budgets and forecasts to decision-makers. Let's get started.
+
+Now let's talk about From Goals to Budget. Asking for 'more budget' rarely works. Showing exactly how X naira becomes Y customers and Z naira profit — with assumptions — gets approved. Here are the key steps. One: Set the revenue or customer goal. Two: Use unit economics. Three: Estimate funnel rates per channel. Four: Calculate required spend per channel to hit the goal. For example: Goal: 500 new customers in Q1. Allowable CAC: 8,000 naira (from LTV of 40,000 nairaat 5:1 target). nairaSplit by channel based on expected CPA from past tests.
+
+Moving on to Forecasting with Scenarios. Diminishing returns: as spend rises, CPA usually rises too because you reach less-interested people. Forecasts should assume efficiency falls as budgets scale. The table on screen covers Conservative, Base and Optimistic. Pro tip: Base forecasts on real test data, not platform estimates or hope. Run small tests first, then forecast from the actual CPAs you achieved.
+
+Let's look at Pacing and Reallocation. The table on screen covers Pacing tracker, Performance thresholds, Weekly reallocation meeting and Holdback reserve. Be careful: FX movements affect dollar-billed ad platforms. Monitor exchange rates and card charges; a budget planned in naira can buy fewer impressions if the naira weakens.
+
+Next: Profitability Beyond ROAS. The table on screen covers Contribution margin after marketing, CAC payback period, New versus returning customer revenue and MER trend. Did you know: For many Nigerian e-commerce brands, failed pay-on-delivery orders significantly reduce real revenue. Forecasts must use delivered and paid orders, not just orders placed.
+
+Now let's talk about Presenting to Leadership. Key points to remember. One: Start with the business goal and the ask. Two: Show expected outcomes in naira and customers, with scenarios. Three: State assumptions clearly and their sources. Four: Show risks and mitigation.
+
+In class, you'll do a quick activity: Budget defence. Then it's your turn with the practical: Budget and forecast model. You'll build a Google Sheets model for your case-study business, add conservative, base and optimistic scenarios with diminishing returns and create a weekly pacing tracker with reallocation rules. What you'll submit: budget and forecast spreadsheet, pacing tracker, profitability metrics and one-page budget proposal.
+
+Let's recap. Today we covered goal-based budgets, scenario forecasting, pacing and reallocation, profitability beyond ROAS and presenting to leadership. Remember: forecast from real test data, expect diminishing returns and use delivered and paid orders. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: SEO, Content and Organic Growth. See you there!

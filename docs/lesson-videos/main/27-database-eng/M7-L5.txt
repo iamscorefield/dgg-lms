@@ -1,0 +1,18 @@
+Database Engineering & Administration: Relational Modeling, Advanced SQL, Security & Performance
+M7-L5 — Your Database Engineering Career
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Database Engineering and Administration. Welcome to Module 7, Lesson 5: Your Database Engineering Career — roles, certifications, portfolio and job search. By the end of this lesson, you'll be able to compare database career paths, choose certifications and next skills, build a portfolio and CV that get interviews and prepare for database interviews. Let's get started.
+
+Now let's talk about Career Paths. Database skills sit at the heart of every software system, so they open many doors: specialist DBA roles, backend engineering, data engineering and reliability engineering — locally and remotely. The table on screen covers Junior DBA or Database Support, SQL or Database Developer, Database Administrator and Data Engineer.
+
+Moving on to Rough Pay Ranges (2026). The table on screen covers Junior or entry, Mid-level and Senior. Be careful: These are rough estimates that vary widely by company, sector (banks versus startups), location and skills. Check current job posts and salary surveys before negotiating.
+
+Let's look at Certifications and Next Skills. The table on screen covers EDB PostgreSQL Associate or Professional, AWS Certified Database or Cloud certs, Oracle Database SQL or OCA and Microsoft SQL Server or Azure SQL. Pro tip: Certifications help you pass CV filters; projects and interview performance get you hired. Pair one certification with your capstone.
+
+Next: Portfolio, CV and Job Search. Key points to remember. One: GitHub. Two: Pinned READMEs with diagrams and before or after metrics. Three: CV bullets with results. Four: LinkedIn headline. Did you know: Many Nigerian DBAs start in bank IT support or as SQL report developers, then grow into DBA roles — internal moves are a common path.
+
+Now let's talk about Interview Preparation. The table on screen covers SQL test, Schema design, Performance and Operations. In the industry: ' Your capstone drills (restore tests, RLS fixes) give you honest stories to tell.
+
+In class, you'll do a quick activity: Mock interview. Then it's your turn with the practical: Career launch pack. You'll polish your GitHub portfolio with 3 pinned projects, rewrite your CV with 6 result-focused database bullets and update your LinkedIn headline and About section. What you'll submit: portfolio link, CV, LinkedIn screenshot, certification plan and application tracker.
+
+Let's recap. Today we covered career paths, pay ranges, certifications and next skills, portfolio and job search and interview preparation. Remember: results-focused CV bullets, one certification plus capstone and pay figures are rough estimates. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. And that's the end of the course. Congratulations! Submit your capstone and claim your DGG Academy certificate. I'm proud of the work you've done. See you at the top!

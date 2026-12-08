@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M3-L2 — User Stories & Acceptance Criteria
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 3, Lesson 2: User Stories and Acceptance Criteria — agile requirements that teams can build and test. By the end of this lesson, you'll be able to write user stories in the standard format, apply the INVEST criteria, write acceptance criteria, including Given or When or Then and split large stories and epics. Let's get started.
+
+Next: User Story Basics. A user story is a short description of a need from the user's perspective. It's a placeholder for a conversation, not a full specification. The table on screen covers Card, Conversation and Confirmation.
+
+Now let's talk about INVEST Criteria. The table on screen covers I, N, V and E. Be careful: 'As a developer, I want a database table…' is usually a technical task, not a user story. Focus on user value.
+
+Moving on to Acceptance Criteria. Acceptance criteria define the conditions a story must meet to be accepted. The Given or When or Then (Gherkin) format makes them precise and test-ready. Pro tip: Always include negative and edge cases: wrong file type, network failure, duplicate submission, expired session. That's where bugs hide.
+
+Let's look at Epics and Story Splitting. The table on screen covers By workflow step, By user type, By business rule and By data or variation. Did you know: Small stories reduce risk. Teams deliver working pieces each sprint and get feedback early instead of waiting months for a big release.
+
+Next: Definition of Ready and Done. The table on screen covers Story written in user format, Acceptance criteria agreed, Dependencies identified and Estimated by team. In the industry: Nigerian fintechs and tech companies mostly run Agile (Scrum or Kanban) with Jira or similar tools. Writing sharp user stories is a core daily BA or PO skill.
+
+In class, you'll do a quick activity: INVEST check. Then it's your turn with the practical: Backlog writing. You'll convert your BRD into 2 to 3 epics, write 12 user stories across the epics and write Given or When or Then acceptance criteria. What you'll submit: epics, 12 stories, acceptance criteria and backlog screenshot.
+
+Let's recap. Today we covered user story basics, INVEST, acceptance criteria, epics and splitting and definition of Ready or Done. Remember: stories are conversation starters, include negative cases and keep stories small. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Prioritisation, Backlogs and Traceability. See you there!

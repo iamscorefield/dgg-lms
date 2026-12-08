@@ -1,0 +1,18 @@
+Digital Product Design: Problem Discovery, MVP Prototyping & Growth Execution
+M4-L5 — Mini-Project: Clickable MVP Prototype & Test Report
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Product Design. Welcome to Module 4, Lesson 5: Mini-Project: Clickable MVP Prototype and Test Report — standard tier project — a tested, evidence-backed MVP design. By the end of this lesson, you'll be able to turn your PRD and MVP scope into a complete prototype, test and iterate with real users, document design decisions and results and prepare a developer-ready handoff. Let's get started.
+
+Moving on to Project Brief. Bring your product to life. Using your discovery work, PRD and MVP scope, design and test a clickable MVP prototype — and show how real user feedback improved it. The table on screen covers 1. Journey map, 2. Flows and IA, 3. Prototype and 4. Usability test.
+
+Let's look at Developer Handoff. Key points to remember. One: Organised Figma pages. Two: Named layers and components. Three: All states designed. Four: Annotations for behaviour and edge cases. Pro tip: Walk engineers through the prototype in a short handoff meeting. Questions now save rework later.
+
+Next: Writing the Case Study. Here are the key steps. One: Overview. Two: Problem. Three: Process. Four: Design. In the industry: Hiring managers for product roles want to see your thinking, not just pretty screens. A case study showing research to decisions to testing to iteration stands out.
+
+Now let's talk about Assessment Rubric. The table on screen covers Experience mapping and flows, Prototype quality, Usability testing and Iteration.
+
+Moving on to Common Pitfalls. The table on screen covers Only the happy path designed, Testing with classmates only, Ignoring negative feedback and Messy Figma file.
+
+In class, you'll do a quick activity: Design critique. Then it's your turn with the practical: Submit the Standard mini-project. You'll complete all 7 deliverables, share the Figma prototype link and publish the case study on Behance, Notion, Medium or your portfolio. What you'll submit: figma link, test report, case study link and walkthrough video.
+
+Let's recap. Today we covered project brief, developer handoff, writing the case study, assessment rubric and common pitfalls. Remember: design every state, test with real users and show your thinking. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Product Metrics, Conversion Funnels and Retention Loops. See you there!

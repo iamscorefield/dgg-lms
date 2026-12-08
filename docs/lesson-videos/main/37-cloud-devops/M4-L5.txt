@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M4-L5 — Mini-Project: End-to-End CI/CD Pipeline for a Containerised App
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 4, Lesson 5: Mini-Project: End-to-End CI or CD Pipeline for a Containerised App — standard tier project — from pull request to production, automated and secure. By the end of this lesson, you'll be able to build a complete, secure CI or CD pipeline, deploy a containerised multi-service app automatically, demonstrate approvals, smoke tests and rollback and document and present the pipeline professionally. Let's get started.
+
+Next: Project Brief. You'll take your Compose-based app from Module 3 and give it a production-grade delivery pipeline: every PR tested and scanned, every merge built and shipped to staging, production behind an approval, and rollback in one step. The table on screen covers 1. Repo hygiene, 2. CI, 3. Security and 4. Build.
+
+Now let's talk about Reference Pipeline. Follow along with the example on screen. Pro tip: sh TAG) that the pipeline calls. You can then run the same script by hand during an emergency.
+
+Moving on to Building It Step by Step. Here are the key steps. One: Start with CI on pull requests and make it required. Two: Add security scans; tune thresholds until the pipeline is green. Three: Add the build-and-push job on main with SHA tags. Four: Set up staging. Be careful: Use test keys for any payment integration in staging. Never put live payment keys in a learning project.
+
+Let's look at Quality Checklist. Key points to remember. One: No secrets in the repo or logs; OIDC or scoped SSH key. Two: PR pipeline under ~10 minutes. Three: Staging and production use the same image. Four: Smoke tests fail the pipeline on a bad deploy. In the industry: A working pipeline with a live demo is one of the strongest junior DevOps portfolio pieces.
+
+Next: Assessment Rubric. The table on screen covers CI quality, Security, Build and CD and Reliability.
+
+In class, you'll do a quick activity: Pipeline peer review. Then it's your turn with the practical: Submit the Standard mini-project. You'll complete all 7 deliverables, record a 5-minute demo and publish the repo with README and pipeline diagram. What you'll submit: repo link, demo video and README with pipeline diagram and metrics.
+
+Let's recap. Today we covered project brief, reference pipeline, step-by-step build, quality checklist and assessment rubric. Remember: put deploy logic in a script, same image everywhere and rehearse rollback. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 5, Infrastructure-as-Code (IaC) with Terraform. See you there!

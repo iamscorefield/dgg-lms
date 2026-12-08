@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M5-L2 — Data & SQL Basics for Business Analysts
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 5, Lesson 2: Data and SQL Basics for Business Analysts — getting your own answers from data. By the end of this lesson, you'll be able to understand tables, keys and relationships, write basic SQL queries (SELECT, WHERE, GROUP BY, JOIN), assess data quality and handle data responsibly. Let's get started.
+
+Now let's talk about Data Fundamentals. Most business data lives in relational databases: tables of rows and columns linked by keys. A BA who can query data directly validates assumptions faster and builds more credible analysis. The table on screen covers Table, Row, Column and Primary key.
+
+Moving on to SELECT, WHERE and ORDER BY. Follow along with the example on screen. Pro tip: Practise on sample datasets first. In real organisations, use read-only access and never run UPDATE or DELETE statements on production data.
+
+Let's look at Aggregation with GROUP BY. Follow along with the example on screen. The table on screen covers COUNT, SUM, AVG and MIN or MAX.
+
+Next: JOINs. Follow along with the example on screen. The table on screen covers INNER JOIN, LEFT JOIN and RIGHT or FULL JOIN.
+
+Now let's talk about Data Quality and Responsibility. The table on screen covers Completeness, Accuracy, Consistency and Timeliness. Be careful: Personal data (names, phone numbers, BVN, account details) must be handled under the NDPA: minimum access, no copying to personal devices, anonymise for analysis where possible, and follow your organisation's data policies. In the industry: SQL is one of the most requested skills in BA and data job adverts. Even basic SQL makes you more independent and valuable.
+
+In class, you'll do a quick activity: Query reading. Then it's your turn with the practical: SQL analysis. You'll load a sample dataset into a free SQL tool, write 8 queries and answer 3 business questions with your queries. What you'll submit: SQL script, results, data quality findings and insight summary.
+
+Let's recap. Today we covered data fundamentals, SELECT and WHERE, GROUP BY, JOINs and data quality and responsibility. Remember: read-only access, check data quality first and protect personal data. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Dimensional Modeling: Star Schemas. See you there!

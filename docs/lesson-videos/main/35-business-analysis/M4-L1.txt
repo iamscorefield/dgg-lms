@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M4-L1 — Gap Analysis: Current vs Future State
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 4, Lesson 1: Gap Analysis: Current versus Future State — measuring the distance between where you are and where you need to be. By the end of this lesson, you'll be able to define current and future states across key dimensions, identify and categorise gaps, use capability and maturity assessments and turn gaps into actionable change areas. Let's get started.
+
+Let's look at What Is Gap Analysis. Gap analysis compares the current state of an organisation with its desired future state, then identifies what must change to close the gap. It turns vague ambitions into concrete action areas. Here are the key steps. One: Define the area and the goal. Two: Describe the current state with evidence. Three: Describe the desired future state. Four: Identify gaps between the two.
+
+Next: Dimensions to Assess. The table on screen covers People, Process, Technology and Data. Pro tip: The People, Process, Technology triangle is a quick, memorable framework. Most change needs all three, and buying technology alone rarely closes a gap.
+
+Now let's talk about Gap Analysis Table. The table on screen covers Onboarding time, Staff skills, Data and Reporting.
+
+Moving on to Capability and Maturity Assessment. The table on screen covers 1, 2, 3 and 4. Did you know: '
+
+Let's look at From Gaps to Change Areas. Key points to remember. One: Group related gaps into change areas or initiatives. Two: Estimate size, cost and value of closing each. Three: Note dependencies. Four: Prioritise with stakeholders. In the industry: Consulting firms in Lagos and Abuja frequently start digital transformation engagements with a current-state assessment and gap analysis. It's a core consulting deliverable.
+
+In class, you'll do a quick activity: Gap spotting. Then it's your turn with the practical: Gap analysis report. You'll choose an organisation or your case from earlier modules, assess the current state across at least 5 dimensions and define measurable future states. What you'll submit: gap analysis table, maturity assessment and change areas.
+
+Let's recap. Today we covered gap analysis, dimensions, gap tables, maturity assessment and change areas. Remember: people, Process, Technology, evidence the current state and make the future state measurable. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Root Cause Analysis: 5 Whys, Fishbone and Pareto. See you there!

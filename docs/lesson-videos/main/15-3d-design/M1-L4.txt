@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M1-L4 — Modifiers & Clean Topology
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 1, Lesson 4: Modifiers and Clean Topology — non-destructive modeling and good mesh structure. By the end of this lesson, you'll be able to apply key modifiers non-destructively, use Mirror, Subdivision Surface, Bevel, Solidify and Array, understand good topology and edge flow and fix common mesh problems. Let's get started.
+
+Moving on to What Are Modifiers. Modifiers change an object's geometry automatically without permanently altering the original mesh. You can tweak, reorder or remove them at any time — this is called non-destructive modeling. The table on screen covers Mirror, Subdivision Surface, Bevel and Solidify.
+
+Let's look at Subdivision Surface and Support Loops. The Subdivision Surface modifier (Ctrl plus 1 or 2 or 3) smooths shapes. To keep some edges sharp, add support loops — extra edge loops close to the edge you want to tighten. The table on screen covers Cube becomes a blob or sphere and Phone edges look melted. Pro tip: Use Shade Smooth (right-click) with subdivision. For hard-surface models without subdivision, use Shade Auto Smooth to avoid shading errors.
+
+Next: Modifier Stack Order. Modifiers are applied top to bottom. Order changes the result. Be careful: Avoid applying modifiers too early. Keep them live until you're sure — applying makes the change permanent.
+
+Now let's talk about Good Topology. The table on screen covers Mostly quads, Even, flowing edge loops, Poles and Only as many polygons as needed. Did you know: For still product renders, topology only needs to look good when rendered. For animation, deformation and game assets, clean quad topology is essential.
+
+Moving on to Fixing Common Problems. The table on screen covers Dark patches or weird shading, Duplicate vertices, Bevel looks uneven and Holes in mesh. In the industry: When selling 3D models on marketplaces like CGTrader or TurboSquid, clean topology and non-overlapping geometry are required — and they directly affect your ratings and sales.
+
+In class, you'll do a quick activity: Support loop lab. Then it's your turn with the practical: Modifier-driven product. You'll model a skincare cream jar or a cosmetic bottle using Mirror, Solidify, use support loops to control edge sharpness and use Array to create a row of jars for a display. What you'll submit: blender file, wireframe screenshot and modifier stack screenshot.
+
+Let's recap. Today we covered modifiers, subdivision and support loops, stack order, good topology and fixing common problems. Remember: stay non-destructive, use support loops and check normals. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Hard-Surface Asset Creation and Scene Composition. See you there!

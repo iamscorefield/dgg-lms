@@ -1,0 +1,18 @@
+Executive Virtual Assistant & Remote Operations: Admin Systems, CRMs & AI Automation
+M2-L3 — Project Tracking with Trello, Asana & ClickUp
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Executive Virtual Assistant and Remote Operations. Welcome to Module 2, Lesson 3: Project Tracking with Trello, Asana and ClickUp — boards, tasks and workflows that keep teams on track. By the end of this lesson, you'll be able to compare popular project management tools, build Kanban boards and task lists, track deadlines, owners and dependencies and report project status to executives. Let's get started.
+
+Let's look at Project Management Tools Compared. Executives juggle many projects. EVAs keep them moving by maintaining clear task boards with owners, deadlines and status — and by chasing what's stuck. The table on screen covers Trello, Asana, ClickUp and Monday.com.
+
+Next: Kanban Boards. Follow along with the example on screen. Pro tip: Limit work in progress. If 'In Progress' has 20 cards, nothing is really progressing.
+
+Now let's talk about Good Task Hygiene. Key points to remember. One: Every task has one clear owner. Two: Every task has a due date. Three: Titles start with a verb. Four: Big tasks broken into subtasks or checklists. Did you know: Asana and ClickUp can turn emails into tasks automatically — forward an email to a project address and it becomes a task.
+
+Moving on to Views and Reporting. The table on screen covers Board, List, Calendar and Timeline or Gantt. For example: Q3 Offsite — On track (venue booked, 60% of tasks done) Website relaunch — At risk (copy delayed; new date 28 June) Investor update — Blocked (waiting for finance numbers; chasing CFO Monday)
+
+Let's look at Choosing and Implementing a Tool. Here are the key steps. One: Understand the team's size, workflow and budget. Two: Pick the simplest tool that meets needs. Three: Set up projects, statuses and templates. Four: Train the team with a short Loom video. In the industry: Tools fail when people don't use them. The EVA's real value is in driving adoption — reminders, clean boards and weekly status updates.
+
+In class, you'll do a quick activity: Tool comparison. Then it's your turn with the practical: Project board build. You'll create a project board for a fictional event, add 20 tasks with owners, due dates, labels and checklists and create board, calendar and list views. What you'll submit: board link or screenshots and a written weekly status update.
+
+Let's recap. Today we covered tool comparison, kanban boards, task hygiene, views and reporting and implementation. Remember: one owner per task, limit work in progress and drive adoption. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Slack, Async Communication and Team Coordination. See you there!

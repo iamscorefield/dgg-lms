@@ -1,0 +1,18 @@
+Modern Project Management: Agile Sprints, Risk Control, Budgeting & End-to-End Delivery
+M2-L4 — Milestones, Baselines & Schedule Control
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Modern Project Management. Welcome to Module 2, Lesson 4: Milestones, Baselines and Schedule Control — locking the plan and tracking progress against it. By the end of this lesson, you'll be able to define meaningful milestones, set and use schedule, cost and scope baselines, track progress and variance and re-plan and re-baseline appropriately. Let's get started.
+
+Moving on to Milestones. A milestone is a significant point in a project with zero duration, such as 'Design approved', 'UAT signed off' or 'Go-live'. Milestones give sponsors simple checkpoints and often trigger payments to vendors. The table on screen covers 'UAT signed off by Operations', 'Generator and inverter installed and commissioned', 'Contract signed with vendor' and Clear, verifiable, dated. Pro tip: Link vendor payments to verifiable milestones, for example 30% on design approval, 40% on installation and 30% on acceptance. It protects your budget and motivates delivery.
+
+Let's look at Baselines. Once approved, a baseline becomes the yardstick for measuring performance. Without a baseline, you can't say whether you're late or over budget, because there's nothing to compare against. The table on screen covers Scope baseline, Schedule baseline and Cost baseline. Be careful: Never quietly change the baseline to hide delays. Baseline changes need formal approval through change control.
+
+Next: Tracking Progress. Follow along with the example on screen. Key points to remember. One: Update % complete and forecast dates weekly. Two: Compare forecast to baseline. Three: Use RAG status. Four: Investigate causes, not just symptoms.
+
+Now let's talk about Schedule Recovery and Re-baselining. The table on screen covers Use float, Fast-track or crash, Re-sequence work and Reduce or phase scope. Did you know: 'Watermelon projects' look green on the outside but are red inside: reports say on track while the team knows they aren't. Honest early warnings build more trust than late surprises. In the industry: '
+
+Moving on to Schedule Control in Practice. Key points to remember. One: Weekly progress update from task owners. Two: Update the schedule and forecast. Three: Check critical path changes. Four: Update milestone tracker and RAG status.
+
+In class, you'll do a quick activity: Variance analysis. Then it's your turn with the practical: Baseline and tracker. You'll define 6 to 10 milestones for your project, save your schedule as a baseline and simulate 4 weeks of progress with some delays. What you'll submit: milestone list, baselined schedule, tracker and recovery plan.
+
+Let's recap. Today we covered milestones, baselines, tracking progress, recovery and re-baselining and schedule control routine. Remember: link payments to milestones, never hide baseline changes and flag problems early with options. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Mini-Project: Build a Complete Project Plan. See you there!

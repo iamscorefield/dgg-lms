@@ -1,0 +1,18 @@
+Digital Business Analysis & Visual Intelligence: Requirements, Process Modeling & Executive Dashboards
+M1-L4 — Business Goals, Problem Statements & Scope
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Digital Business Analysis and Visual Intelligence. Welcome to Module 1, Lesson 4: Business Goals, Problem Statements and Scope — defining the right problem before solving it. By the end of this lesson, you'll be able to write clear, evidence-based problem statements, turn business goals into SMART objectives, define scope with in or out lists and context diagrams and produce a concise project brief. Let's get started.
+
+Now let's talk about Problem Statements. A problem statement describes the gap between the current and desired situation, who is affected and the impact, without prescribing a solution. Be careful: 'We need a mobile app' is not a problem statement. It's a solution. Always describe the underlying problem and its impact first.
+
+Moving on to From Goals to SMART Objectives. The table on screen covers Improve customer service, Grow digital sales and Reduce costs.
+
+Let's look at Defining Scope. The table on screen covers SME loan applications up to 10 million naira, Online application portal and officer dashboard, Document upload and verification workflow and Lagos and Abuja branches. Pro tip: An explicit out-of-scope list prevents scope creep. When a new request appears, you can point to it and discuss whether to change scope formally.
+
+Next: Context Diagrams. Follow along with the example on screen. Did you know: A context diagram shows the system as one box and all external people and systems it exchanges information with. It's one of the quickest ways to agree boundaries with stakeholders.
+
+Now let's talk about The Project Brief. The table on screen covers Background, Problem statement, Objectives and Scope. In the industry: A sharp 2 to 3 page brief that gets sponsor sign-off early saves weeks of rework later. Executives appreciate clarity and brevity.
+
+In class, you'll do a quick activity: Problem statement makeover. Then it's your turn with the practical: Project brief. You'll using your Lesson 2 to 3 case, write a problem statement, define 3 SMART objectives and create in or out of scope lists and a context diagram. What you'll submit: project brief with problem statement, objectives, scope, context diagram and risks.
+
+Let's recap. Today we covered problem statements, SMART objectives, scope definition, context diagrams and project brief. Remember: problems before solutions, always write out-of-scope and keep briefs short and sharp. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 2, Business Process Modeling (BPMN) and Workflow Optimization. See you there!

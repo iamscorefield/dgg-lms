@@ -1,0 +1,18 @@
+Cloud Computing & DevOps Engineering: Linux, Docker, CI/CD Pipelines, IaC & Production Scaling
+M7-L3 — Backup, Disaster Recovery, Security Hardening & Cost Optimisation
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cloud Computing and DevOps Engineering. Welcome to Module 7, Lesson 3: Backup, Disaster Recovery, Security Hardening and Cost Optimisation — keeping production safe, recoverable and affordable. By the end of this lesson, you'll be able to define RPO and RTO and choose DR strategies, implement and test backups, harden cloud accounts and workloads and apply FinOps practices to reduce cloud cost. Let's get started.
+
+Let's look at RPO, RTO and DR Strategies. Disasters happen: a region outage, ransomware, an engineer dropping a production table. Disaster recovery (DR) planning decides how much data you can lose and how fast you must recover. The table on screen covers RPO and RTO.
+
+Next: Backups Done Right. Key points to remember. One: Follow 3 to 2-1. Two: Enable automated RDS backups with point-in-time recovery. Three: S3 versioning plus lifecycle rules; Object Lock for ransomware protection. Four: Back up Terraform state, Kubernetes manifests. Be careful: Infrastructure-as-Code is part of DR: if your whole environment is in Terraform and Git, you can rebuild in another region far faster than by hand.
+
+Now let's talk about Security Hardening. The table on screen covers Accounts, Detection, Network and Data. Did you know: Nigeria's NDPA 2023 requires appropriate technical and organisational measures to protect personal data, and data breaches must be reported to the NDPC. Good cloud hardening is a legal requirement, not just best practice.
+
+Moving on to FinOps: Cloud Cost Optimisation. The table on screen covers Right-size over-provisioned instances, Savings Plans or Reserved Instances for steady workloads, Spot for stateless and batch workloads and Shut down non-prod at night and weekends. Pro tip: With costs billed in dollars and revenue often in naira, exchange-rate swings make cloud cost control a board-level concern for Nigerian companies. Engineers who save money are noticed.
+
+Let's look at Cost Visibility. Key points to remember. One: Tag every resource. Two: AWS Cost Explorer and Budgets with alerts per team. Three: Kubecost or OpenCost for Kubernetes cost per namespace. Four: Infracost on infrastructure PRs. In the industry: 'We cut our AWS bill by 35% in three months' is one of the strongest lines a DevOps engineer can put on a CV. FinOps is now a dedicated discipline.
+
+In class, you'll do a quick activity: DR strategy debate. Then it's your turn with the practical: Recover, harden, save. You'll enable automated backups for your capstone database and perform a point-in-time restore, enable CloudTrail, GuardDuty and a budget alarm on your account and run AWS Trusted Advisor or Security Hub checks and fix three findings. What you'll submit: restore evidence, security findings fixed, cost report and DR plan.
+
+Let's recap. Today we covered RPO, RTO and DR strategies, backups done right, security hardening, finOps levers and cost visibility. Remember: test restores, enable GuardDuty and CloudTrail and tag everything for cost. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Capstone: Production-Grade Cloud DevOps Platform. See you there!

@@ -1,0 +1,18 @@
+Full Stack Software Engineering: Modern Web, Mobile Apps, Next.js & Node.js
+M1-L2 — Semantic HTML & Accessible Page Structure
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full Stack Software Engineering. Welcome to Module 1, Lesson 2: Semantic HTML and Accessible Page Structure — build the skeleton of every web page correctly. By the end of this lesson, you'll be able to write a valid HTML document structure, use semantic elements instead of generic divs, build accessible forms with labels and validation and add metadata for SEO and social sharing. Let's get started.
+
+Moving on to HTML: The Structure Layer. HTML is not 'just markup'. It tells browsers, search engines and screen readers what every part of your page means. Pro tip: The viewport meta tag is essential — without it, phones show a zoomed-out desktop page.
+
+Let's look at Semantic Elements. Follow along with the example on screen. The table on screen covers <header>, <nav>, <main> and <section>.
+
+Next: Headings, Links and Images. Follow along with the example on screen. Key points to remember. One: One <h1> per page; don't skip levels. Two: Headings describe structure. Three: Link text should make sense alone. Four: Every informative image needs alt text. Did you know: Screen reader users often navigate by headings and landmarks (header, nav, main). Good semantic HTML gives them a table of contents for free.
+
+Now let's talk about Accessible Forms. Follow along with the example on screen. Key points to remember. One: Every input has a <label> linked with for or id. Two: Correct input types. Three: autocomplete attributes for faster filling. Four: Hints linked with aria-describedby.
+
+Moving on to Metadata, SEO and Social Sharing. When someone shares your link on WhatsApp, X or LinkedIn, Open Graph tags control the preview card. Search engines use the title and description in results. Pro tip: org and run Lighthouse in Chrome DevTools to check accessibility and SEO scores.
+
+In class, you'll do a quick activity: Div soup rescue. Then it's your turn with the practical: Restaurant landing page (HTML only). You'll build index.html for a Nigerian restaurant or small business, include header with nav, main with hero, menu section and use proper headings, alt text, labelled form fields and Open Graph tags. What you'll submit: A GitHub repository with a valid, semantic index.html and a Lighthouse accessibility score of 90+.
+
+Let's recap. Today we covered HTML document structure, semantic elements, headings, links and images, accessible forms and metadata and Open Graph. Remember: one h1 per page, buttons for actions, links for navigation and label every input. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Modern CSS: Flexbox, Grid, Responsive Design and Tailwind. See you there!

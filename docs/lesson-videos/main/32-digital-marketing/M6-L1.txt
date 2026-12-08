@@ -1,0 +1,18 @@
+Full-Funnel Digital Marketing: Paid Ads, Email Automation, Copywriting & Growth Analytics
+M6-L1 — Google Analytics 4: Setup, Events & Key Reports
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Full-Funnel Digital Marketing. Welcome to Module 6, Lesson 1: Google Analytics 4: Setup, Events and Key Reports — see what visitors really do on your site. By the end of this lesson, you'll be able to set up a GA4 property and data stream correctly, understand GA4's event-based data model, configure key events (conversions) and UTM tracking and navigate core reports to answer marketing questions. Let's get started.
+
+Next: Why Analytics Matters. Ad platforms tell you their side of the story. Google Analytics 4 shows the full picture of what visitors do on your website, from every channel — so you can make decisions on evidence, not opinions. The table on screen covers Where do visitors come from?, What do they do?, Who converts? and Where do they drop off?.
+
+Now let's talk about Setting Up GA4. Here are the key steps. One: Create a GA4 account and property. Two: Add a web data stream with your website URL. Three: Install the Google tag. Four: Enable Enhanced Measurement. Be careful: com' instead of the real marketing source.
+
+Moving on to GA4's Event Model. In GA4, everything is an event: page_view, scroll, click, form_submit, purchase. Events can have parameters (for example value, currency, item_name). You mark important events as key events (formerly 'conversions'). The table on screen covers Automatically collected, Enhanced measurement, Recommended events and Custom events. Pro tip: Use Google's recommended event names where possible (for example generate_lead, purchase). They unlock built-in reports and integrations.
+
+Let's look at UTM Tracking. Follow along with the example on screen. The table on screen covers utm_source, utm_medium, utm_campaign and utm_content. Pro tip: Create a UTM naming convention (lowercase, underscores, consistent names) and keep a shared UTM log. Inconsistent tags ('Facebook' versus 'facebook') split your data.
+
+Next: Core Reports. The table on screen covers Realtime, Acquisition to Traffic acquisition, Engagement to Pages and screens and Engagement to Events or Key events. Did you know: GA4 uses consent and modelling features; numbers won't perfectly match ad platforms or your bank account. Use each source for what it does best and reconcile against real sales.
+
+In class, you'll do a quick activity: Report scavenger hunt. Then it's your turn with the practical: GA4 implementation. You'll set up GA4 on your landing page or site with Enhanced Measurement, create key events and create a UTM convention and tag all your campaign links. What you'll submit: GA4 setup screenshots, verified key events, UTM convention and log, test results and tracking plan.
+
+Let's recap. Today we covered why analytics matters, GA4 setup, event model and key events, UTM tracking and core reports. Remember: exclude payment gateway referrals, use recommended event names and keep a UTM naming convention. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Google Tag Manager and Dashboards. See you there!

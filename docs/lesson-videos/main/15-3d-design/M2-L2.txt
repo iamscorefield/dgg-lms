@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M2-L2 — Modeling a Commercial Product
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 2, Lesson 2: Modeling a Commercial Product — from reference photos to an accurate packshot model. By the end of this lesson, you'll be able to model a real product accurately from references, build multi-part products (body, cap, label area), prepare models for labels and materials and check accuracy against the real product. Let's get started.
+
+Next: Product Modeling Brief. Clients expect their product to look exactly right — shape, proportions and details. An inaccurate bottle shape can get a whole ad rejected. Precision starts with good references. Key points to remember. One: Front, side, top and back photos. Two: Real dimensions. Three: Packaging or label artwork files. Four: Close-ups of caps, textures and embossing.
+
+Now let's talk about Setting Up References in Blender. Here are the key steps. One: Add to Image to Reference. Two: Align front and side images to Numpad 1 and Numpad 3 views. Three: Scale reference images to real dimensions using a known measurement. Four: Set opacity to ~50% and enable 'Display in front' if needed. Pro tip: Take your own product photos with a phone using zoom from a distance — this reduces perspective distortion and gives cleaner orthographic references.
+
+Moving on to Modeling Multi-Part Products. The table on screen covers Bottle body, Cap, Liquid and Label. Did you know: Modeling the liquid as a separate object (slightly overlapping the inner glass wall) is a standard trick for realistic drinks renders — the next modules cover the glass and liquid materials.
+
+Let's look at Accuracy Checks. Key points to remember. One: Overlay the model on references in front and side views. Two: Measure key dimensions with the MeasureIt add-on or N panel. Three: Compare silhouettes against photos. Four: Check proportions in camera view. Be careful: Get shape sign-off before doing materials and lighting. Changing the model after texturing and animation is expensive and slow.
+
+Next: Clay Renders for Approval. A clay render shows the model with a plain grey material and simple lighting. It lets clients judge form without being distracted by colour. Key points to remember. One: Use a neutral grey material. Two: Add a simple three-point light or HDRI. Three: Render front, side and three-quarter views. Four: Send with a short note listing what feedback you need. In the industry: Freelancers who build a clear approval stage (clay to materials to lighting to animation) avoid endless revision cycles and get paid faster.
+
+In class, you'll do a quick activity: Reference setup. Then it's your turn with the practical: Model a real Nigerian product. You'll choose a product, collect references and dimensions and model all parts as separate, named objects. What you'll submit: product Blender file and 3 clay renders.
+
+Let's recap. Today we covered product modeling brief, reference setup, multi-part products, accuracy checks and clay renders. Remember: precision builds trust, separate parts and get clay approval first. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Brand Props, Blockouts and Environments. See you there!

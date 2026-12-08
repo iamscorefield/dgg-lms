@@ -1,0 +1,18 @@
+3D Design & Commercial Animation: Modeling, Lighting, Rendering & Motion
+M2-L1 — Hard-Surface Modeling Techniques
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for 3D Design and Commercial Animation. Welcome to Module 2, Lesson 1: Hard-Surface Modeling Techniques — booleans, bevels and crisp manufactured shapes. By the end of this lesson, you'll be able to explain hard-surface versus organic modeling, use Boolean operations for cuts and panels, control shading on hard-surface models and apply a reliable hard-surface workflow. Let's get started.
+
+Let's look at What Is Hard-Surface Modeling. Hard-surface modeling creates manufactured objects with crisp edges and precise shapes — phones, speakers, gadgets, packaging, furniture, vehicles. It's the core skill for commercial product visualisation. The table on screen covers Phones, bottles, machines, furniture, Precise measurements, Bevels, booleans, sharp edges and Used heavily in product ads.
+
+Next: Boolean Operations. Here are the key steps. One: Create the main object and a 'cutter' object. Two: Add a Boolean modifier to the main object; set the cutter as. Three: Hide the cutter in render. Four: Add a Bevel modifier after the Boolean for rounded cut edges. Pro tip: The built-in Bool Tool add-on (Edit to Preferences to Add-ons) speeds up Boolean workflows with shortcuts like Ctrl plus Numpad minus.
+
+Now let's talk about Bevels and Shading Control. Key points to remember. One: Use Bevel modifier with 'Angle' limit method to bevel only sharp edges. Two: Use bevel weights to control which edges are bevelled. Three: Set Shade Auto Smooth to keep flat faces flat and curves smooth. Four: Add Weighted Normal modifier for clean highlights on large flat faces. Did you know: Many professional product artists avoid subdivision on hard-surface models entirely, relying on bevels and weighted normals for fast, clean results.
+
+Moving on to A Hard-Surface Workflow. The table on screen covers 1. Reference, 2. Blockout, 3. Secondary forms and 4. Tertiary detail. Be careful: Too many Booleans stacked on one object can slow Blender and create shading artefacts. Apply them in stages once you're happy, and keep a backup copy.
+
+Let's look at Common Hard-Surface Details. The table on screen covers Speaker grille, Buttons, Panel lines and Screws. In the industry: Electronics brands, POS terminal makers and fintech companies need clean hard-surface models of their devices for ads and websites. Precise detail and clean shading are what clients pay for.
+
+In class, you'll do a quick activity: Boolean practice. Then it's your turn with the practical: Model a gadget. You'll choose a gadget, gather references and dimensions and follow the hard-surface workflow from blockout to tertiary detail. What you'll submit: gadget Blender file and stage-by-stage screenshots.
+
+Let's recap. Today we covered hard-surface versus organic, boolean operations, bevels and shading, hard-surface workflow and common details. Remember: reference first, bevel after Booleans and use weighted normals. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Modeling a Commercial Product. See you there!

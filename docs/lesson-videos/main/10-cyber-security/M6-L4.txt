@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M6-L4 — Threat Hunting, EDR & Threat Intelligence
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 6, Lesson 4: Threat Hunting, EDR and Threat Intelligence — go looking for attackers who haven't triggered an alert yet. By the end of this lesson, you'll be able to explain hypothesis-driven threat hunting, use EDR telemetry to investigate endpoints, consume and apply threat intelligence and IOCs and understand the Pyramid of Pain and turn hunts into detections. Let's get started.
+
+Let's look at Why Hunt. Detections only catch what you've thought of. Threat hunting assumes an attacker may already be inside and proactively searches for evidence. Here are the key steps. One: Hypothesis. Two: Data. Three: Investigate. Four: Findings. Pro tip: Good hypotheses come from threat intelligence ('Groups targeting African banks use X'), ATTandCK techniques, recent incidents and gaps in detection coverage.
+
+Next: Hunting with EDR. Attackers often 'live off the land' using built-in tools (LOLBins) like PowerShell, certutil, mshta and rundll32 so their activity blends in. Context — parent process, command line, user and timing — reveals the difference. The table on screen covers Process tree, Command lines, Network connections per process and File and registry events.
+
+Now let's talk about Threat Intelligence. Key points to remember. One: Sources. Two: Use STIX or TAXII formats and MISP to share indicators. Three: Always check relevance and age.
+
+Moving on to The Pyramid of Pain. The table on screen covers Hash values, IP addresses, Domain names and Network or host artefacts. Pro tip: IOC blocking is quick but short-lived. Behaviour-based detections (TTPs) are harder to build but far harder for attackers to evade — aim higher on the pyramid.
+
+Let's look at From Hunt to Detection. For example: 005). Data: Event 4698 and Sysmon process events for 30 days. Did you know: Every successful hunt should leave behind something permanent: a new detection, a new log source or a fixed visibility gap. That's how a SOC matures.
+
+In class, you'll do a quick activity: Hypothesis workshop. Then it's your turn with the practical: Threat hunt and intel report. You'll in your lab SIEM, use process trees and command lines to analyse suspicious activity and extract IOCs and enrich them with free intel sources. What you'll submit: two hunt reports (hypothesis, data, queries, findings, outcomes), a new detection and a threat intel brief.
+
+Let's recap. Today we covered hypothesis-driven hunting, EDR investigation, threat intelligence levels, pyramid of Pain and turning hunts into detections. Remember: hunt from hypotheses, not randomly, aim for TTP-based detections and every hunt leaves a permanent improvement. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 7, Incident Response, Risk Governance and Security Audit Capstone. See you there!

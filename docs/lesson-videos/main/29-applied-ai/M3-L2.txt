@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M3-L2 — Prompting for Images: Style, Composition & Consistency
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 3, Lesson 2: Prompting for Images: Style, Composition and Consistency — write image prompts like an art director. By the end of this lesson, you'll be able to structure image prompts with subject, setting, style, lighting and composition, use photography and design vocabulary to control results, keep characters, products and brand style consistent across images and iterate and edit images conversationally. Let's get started.
+
+Let's look at The Image Prompt Formula. Image models respond to the language of photographers and art directors. The more precisely you describe what a camera would see, the better your results. The table on screen covers Subject, Setting, Style or medium and Lighting.
+
+Next: Visual Vocabulary. The table on screen covers Shot type, Angle, Lighting and Lens or depth. Pro tip: Build your own swipe file: save images you love from Pinterest, Behance and Nigerian brands, then describe them in these terms. Your prompts will improve fast.
+
+Now let's talk about Consistency: Characters, Products and Brand. Key points to remember. One: Reference images. Two: Character reference or consistency features. Three: Fixed description block. Four: Style guide. For example: ' Paste this at the end of every prompt for the brand.
+
+Moving on to Editing and Iteration. Here are the key steps. One: Generate 4+ variations. Two: Pick the closest and describe exact changes. Three: Use inpainting or Generative Fill to fix small areas. Four: Use outpainting or Generative Expand to change aspect ratio without cropping. Be careful: Don't try to get perfect text, logos and prices directly from the image model. Generate the visual, then add real text and your official logo in a design tool.
+
+Let's look at Representation and Cultural Accuracy. Key points to remember. One: Specify Nigerian or African people, skin tones, hairstyles and attire accurately. Two: Check cultural details. Three: Avoid stereotypes. Four: Represent diversity across Nigeria's regions and ethnic groups where relevant. Did you know: Brands that show authentic, modern Nigerian life in their visuals tend to connect better with local audiences than those using generic stock-style imagery.
+
+In class, you'll do a quick activity: Describe the photo. Then it's your turn with the practical: Consistent brand image set. You'll create a brand style block for a real or imagined Nigerian brand, generate a set of 8 consistent images and use reference images and conversational edits to maintain consistency. What you'll submit: 8-image consistent brand set, style block, prompts and editing notes.
+
+Let's recap. Today we covered image prompt formula, visual vocabulary, consistency techniques, editing and iteration and representation and cultural accuracy. Remember: think like a photographer, add real text in a design tool and reuse a brand style block. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI Design Workflows with Canva, Firefly and Photoshop. See you there!

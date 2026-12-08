@@ -1,0 +1,18 @@
+Cyber Security & Ethical Defense: Network Security, Vulnerability Analysis & Incident Response
+M3-L4 — Applied Cryptography: Passwords, Data Protection, Keys & the Quantum Future
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Cyber Security and Ethical Defense. Welcome to Module 3, Lesson 4: Applied Cryptography: Passwords, Data Protection, Keys and the Quantum Future — use cryptography correctly in real systems. By the end of this lesson, you'll be able to store passwords securely with modern password hashing, protect data at rest and in transit across systems, manage keys and secrets with vaults, KMS and HSMs and explain post-quantum cryptography and crypto-agility. Let's get started.
+
+Moving on to Storing Passwords Properly. Databases get breached. Whether attackers can then read users' passwords depends entirely on how they were stored. The table on screen covers Plain text, Encrypted, Fast hash and Salted fast hash. Pro tip: Follow the OWASP Password Storage Cheat Sheet for current recommended settings (for example Argon2id parameters or bcrypt cost).
+
+Let's look at How Passwords Get Cracked. The table on screen covers Dictionary, Rules or mutations, Brute force and Rainbow tables. For example: In your lab, an MD5 hash of 'Lagos2026' is cracked in seconds with a wordlist. Be careful: Password-cracking tools like Hashcat and John the Ripper must only be used on hashes you own or are authorised to test (for example in your lab or a sanctioned audit).
+
+Next: Data Protection at Rest and in Transit. The table on screen covers Laptops and phones, Servers and cloud disks, Databases and Backups. Did you know: Under the NDPA, organisations must implement appropriate technical measures like encryption and pseudonymisation to protect personal data. Encryption can also reduce the impact of a breach.
+
+Now let's talk about Key and Secret Management. Key points to remember. One: Never hard-code secrets in code or commit them to Git. Two: Scan repos for leaked secrets. Three: Rotate keys and secrets on a schedule and after staff changes. Four: Least-privilege access to keys; log every use.
+
+Moving on to The Quantum Future and Crypto-Agility. Large quantum computers could one day break RSA and elliptic-curve cryptography. Attackers may already 'harvest now, decrypt later' — storing encrypted data today to decrypt in the future. Key points to remember. One: In 2024 NIST published the first post-quantum standards. Two: Major browsers and providers already use hybrid key exchange. Three: Symmetric crypto. Four: Organisations should inventory where they use cryptography and plan migration. Pro tip: Crypto-agility means designing systems so algorithms can be swapped without rewriting everything — configuration, not hard-coded choices.
+
+In class, you'll do a quick activity: Storage audit. Then it's your turn with the practical: Applied crypto review. You'll in your lab, hash the same password with MD5 and with Argon2id, run gitleaks on a sample repo and write a key and secret management standard for a small fintech. What you'll submit: lab write-up of the cracking comparison, gitleaks findings, a key management standard and a crypto inventory.
+
+Let's recap. Today we covered secure password storage, password cracking, data protection at rest and in transit, key and secret management and post-quantum cryptography. Remember: argon2id or bcrypt with salts, secrets in vaults, never in Git and inventory crypto for PQC readiness. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: Module 4, Web Application Security (OWASP Top 10) and System Hardening. See you there!

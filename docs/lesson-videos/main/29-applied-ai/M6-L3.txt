@@ -1,0 +1,18 @@
+Applied AI Mastery: Prompt Engineering, AI Design, Video Production & No-Code Automation
+M6-L3 — Webhooks, APIs & Connecting Anything
+
+Hi, I'm [PRESENTER NAME], your DGG Academy tutor for Applied AI Mastery. Welcome to Module 6, Lesson 3: Webhooks, APIs and Connecting Anything — go beyond built-in integrations to connect any app or AI model. By the end of this lesson, you'll be able to explain APIs, webhooks, JSON and authentication, receive webhooks in Zapier, Make or n8n, call AI and business APIs with HTTP modules and secure keys and webhook endpoints. Let's get started.
+
+Now let's talk about APIs versus Webhooks. When an app doesn't have a ready-made integration, APIs and webhooks let you connect it anyway. This skill separates automation hobbyists from professionals. The table on screen covers Direction, Analogy, Example and Timing.
+
+Moving on to Reading API Requests. Follow along with the example on screen. The table on screen covers Method, URL or endpoint, Headers and Body. Pro tip: Payment APIs like Paystack express amounts in the smallest unit (kobo). nairaAlways check the API documentation for units.
+
+Let's look at Receiving Webhooks. Here are the key steps. One: In Make or Zapier or n8n, create a Custom Webhook trigger. Two: Paste the URL into the source app's webhook settings. Three: Send a test event so the tool learns the data structure. Four: Map fields into later steps. For example: success' webhook to verify the transaction via Paystack API to add student to Google Sheet and course platform to AI writes personalised welcome message to send email plus WhatsApp template to notify admin in Slack.
+
+Next: Calling AI APIs Directly. Follow along with the example on screen. Key points to remember. One: Use HTTP modules to call any AI API. Two: Check current model names and pricing in official docs. Three: Set max tokens and monitor usage to control cost. Four: Handle rate limits.
+
+Now let's talk about Security Essentials. Key points to remember. One: Store API keys in the tool's secure connections or credentials. Two: Use separate keys per project and rotate them if exposed. Three: Verify webhook authenticity. Four: Verify payments server-side via API before giving value. Be careful: Anyone who discovers an unprotected webhook URL can send fake events — like fake 'payment successful' messages. Always verify signatures and confirm transactions with the provider's API.
+
+In class, you'll do a quick activity: API documentation hunt. Then it's your turn with the practical: Webhook plus AI API workflow. You'll create a webhook trigger in Make, Zapier or n8n, send test data from a form tool and call an AI API with an HTTP module to process the data. What you'll submit: working webhook to AI API workflow with screenshots, test results and a security note.
+
+Let's recap. Today we covered APIs versus webhooks, reading API requests, receiving webhooks, calling AI APIs and security essentials. Remember: read the docs for units and auth, verify webhook signatures and never expose API keys. Don't forget to watch the recommended video in this lesson, then take the quiz to check your understanding. Up next: AI Agents and n8n: Automations That Think and Act. See you there!
