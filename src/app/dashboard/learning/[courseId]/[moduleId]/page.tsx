@@ -994,71 +994,63 @@ export default function LearningModulePage() {
                 </div>
               </div>
 
-              {/* Sidebar Syllabus Panels */}
+              {/* Sidebar: Learning Path (Lesson 1 → Quiz 1 → Lesson 2 → Quiz 2 ...) */}
               <div className="space-y-4 text-left">
                 <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-3xs">
-                  <h2 className="text-xs font-black text-slate-400 uppercase tracking-widest mb-3 flex items-center gap-1"><BookOpen size={13} /> Unit Directory</h2>
-                  <div className="space-y-1.5 max-h-[220px] overflow-auto pr-1">
-                    {lessons.map((lesson, index) => {
-                      const isCurrent = activeTab === "lesson" && shownLessonIndex === index;
-                      const open = isLessonOpen(index);
-                      const done = index < readCount;
+                  <h2 className="text-xs font-black text-slate-400 uppercase tracking-widest mb-3 flex items-center gap-1"><BookOpen size={13} /> Learning Path</h2>
+                  <div className="space-y-1.5 max-h-[460px] overflow-auto pr-1">
+                    {Array.from({ length: Math.max(lessons.length, assessments.length) }, (_, index) => {
+                      const lesson = lessons[index];
+                      const assessment = assessments[index];
+                      const lessonOpen = isLessonOpen(index);
+                      const lessonDone = index < readCount;
+                      const lessonCurrent = activeTab === "lesson" && shownLessonIndex === index;
+                      const quizOpen = isQuizOpen(index);
+                      const quizPassed = index < passedCount;
+                      const quizCurrent = activeTab === "assessment" && shownQuizIndex === index;
+                      const rowClass = (open: boolean, current: boolean) =>
+                        `w-full text-left px-3 py-2.5 rounded-xl border text-xs font-bold transition flex items-center gap-2 ${
+                          !open
+                            ? "border-slate-100 bg-slate-50 text-slate-400 cursor-not-allowed"
+                            : current
+                              ? "border-[#512d7c] bg-purple-50 text-[#512d7c] font-black cursor-pointer"
+                              : "border-slate-100 bg-slate-50 text-slate-600 hover:border-slate-200 cursor-pointer"
+                        }`;
                       return (
-                        <button
-                          key={lesson.id}
-                          type="button"
-                          disabled={!open}
-                          title={open ? undefined : `Pass Quiz ${index} to open this lesson`}
-                          onClick={() => {
-                            if (!open) return;
-                            setActiveTab("lesson");
-                            setViewLessonIndex(index === readCount ? null : index);
-                          }}
-                          className={`w-full text-left px-3 py-2.5 rounded-xl border text-xs font-bold transition flex items-center gap-2 ${
-                            !open
-                              ? "border-slate-100 bg-slate-50 text-slate-400 cursor-not-allowed"
-                              : isCurrent
-                                ? "border-[#512d7c] bg-purple-50 text-[#512d7c] font-black cursor-pointer"
-                                : "border-slate-100 bg-slate-50 text-slate-600 hover:border-slate-200 cursor-pointer"
-                          }`}
-                        >
-                          {!open ? <Lock size={12} className="shrink-0" /> : done ? <span className="text-emerald-600 shrink-0">✓</span> : null}
-                          <span>Lesson {index + 1}. {lesson.title}</span>
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-
-                <div className="bg-white rounded-2xl border border-slate-200 p-4 shadow-3xs">
-                  <h2 className="text-xs font-black text-slate-400 uppercase tracking-widest mb-3 flex items-center gap-1"><HelpCircle size={13} /> Exam Milestones</h2>
-                  <div className="space-y-1.5 max-h-[220px] overflow-auto pr-1">
-                    {assessments.map((assessment, index) => {
-                      const isCurrent = activeTab === "assessment" && shownQuizIndex === index;
-                      const open = isQuizOpen(index);
-                      const passedQuiz = index < passedCount;
-                      return (
-                        <button
-                          key={assessment.id}
-                          type="button"
-                          disabled={!open}
-                          title={open ? undefined : `Read Lesson ${index + 1} to unlock this quiz`}
-                          onClick={() => {
-                            if (!open) return;
-                            setActiveTab("assessment");
-                            setViewQuizIndex(index === passedCount ? null : index);
-                          }}
-                          className={`w-full text-left px-3 py-2.5 rounded-xl border text-xs font-bold transition flex items-center gap-2 ${
-                            !open
-                              ? "border-slate-100 bg-slate-50 text-slate-400 cursor-not-allowed"
-                              : isCurrent
-                                ? "border-[#512d7c] bg-purple-50 text-[#512d7c] font-black cursor-pointer"
-                                : "border-slate-100 bg-slate-50 text-slate-600 hover:border-slate-200 cursor-pointer"
-                          }`}
-                        >
-                          {!open ? <Lock size={12} className="shrink-0" /> : passedQuiz ? <span className="text-emerald-600 shrink-0">✓</span> : null}
-                          <span>Quiz {index + 1}. {assessment.title}</span>
-                        </button>
+                        <div key={`step-${index}`} className="space-y-1.5">
+                          {lesson && (
+                            <button
+                              type="button"
+                              disabled={!lessonOpen}
+                              title={lessonOpen ? undefined : `Pass Quiz ${index} to open this lesson`}
+                              onClick={() => {
+                                if (!lessonOpen) return;
+                                setActiveTab("lesson");
+                                setViewLessonIndex(index === readCount ? null : index);
+                              }}
+                              className={rowClass(lessonOpen, lessonCurrent)}
+                            >
+                              {!lessonOpen ? <Lock size={12} className="shrink-0" /> : lessonDone ? <span className="text-emerald-600 shrink-0">✓</span> : <BookOpen size={12} className="shrink-0" />}
+                              <span>Lesson {index + 1}. {lesson.title}</span>
+                            </button>
+                          )}
+                          {assessment && (
+                            <button
+                              type="button"
+                              disabled={!quizOpen}
+                              title={quizOpen ? undefined : `Read Lesson ${index + 1} to unlock this quiz`}
+                              onClick={() => {
+                                if (!quizOpen) return;
+                                setActiveTab("assessment");
+                                setViewQuizIndex(index === passedCount ? null : index);
+                              }}
+                              className={`${rowClass(quizOpen, quizCurrent)} ml-4 w-[calc(100%-1rem)]`}
+                            >
+                              {!quizOpen ? <Lock size={12} className="shrink-0" /> : quizPassed ? <span className="text-emerald-600 shrink-0">✓</span> : <HelpCircle size={12} className="shrink-0" />}
+                              <span>Quiz {index + 1}{quizPassed ? " · Passed" : ""}</span>
+                            </button>
+                          )}
+                        </div>
                       );
                     })}
                   </div>
