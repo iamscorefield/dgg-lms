@@ -45,7 +45,7 @@ export default function LoginPage() {
     setSendingReset(true);
     setResetStatus(null);
 
-    const redirectTo = `${window.location.origin}/auth/update-password`;
+    const redirectTo = `${window.location.origin}/update-password`;
 
     const { error } = await supabase.auth.resetPasswordForEmail(resetEmail.trim(), {
       redirectTo,
