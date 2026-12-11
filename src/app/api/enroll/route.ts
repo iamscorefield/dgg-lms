@@ -45,9 +45,13 @@ export async function POST(req: Request) {
     .maybeSingle();
 
   if (mode === "free") {
-    const isFree = course.is_free === true || Number(course.price ?? 0) <= 0;
-    const isMain = String(course.course_type ?? "").toLowerCase() === "main";
-    if (!isFree || isMain) {
+    // Only courses explicitly marked free. Prep and Business have price 0 in the
+    // courses table because they are paid through their own flow, so a price
+    // check alone would unlock them for free.
+    const type = String(course.course_type ?? "").toLowerCase();
+    const isFree = course.is_free === true;
+    const isPaidTrack = type === "main" || type === "prep" || type.includes("business");
+    if (!isFree || isPaidTrack) {
       return NextResponse.json({ error: "This course requires payment" }, { status: 402 });
     }
     if (existing?.payment_status === "paid") {
