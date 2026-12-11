@@ -60,6 +60,28 @@ export async function POST(req: Request) {
     }
   }
 
+  // Block duplicates: one certificate per person per track, whether or not it is
+  // linked to a student account. Compare names/tracks ignoring case and spacing.
+  const norm = (s: string | null | undefined) => (s ?? "").toLowerCase().replace(/\s+/g, " ").trim();
+  const firstWord = norm(c.fullName).split(" ")[0].replace(/[%_\\]/g, "\\$&");
+  const { data: sameName, error: lookupError } = await db
+    .from("admin_ledgers")
+    .select("id, full_name, track_name")
+    .ilike("full_name", `%${firstWord}%`);
+  if (lookupError) {
+    console.error("Certificate duplicate check failed:", lookupError.message);
+    return NextResponse.json({ error: "Could not check for existing certificates. Try again." }, { status: 500 });
+  }
+  const existing = (sameName ?? []).find(
+    (r) => norm(r.full_name) === norm(c.fullName) && norm(r.track_name) === norm(c.trackName)
+  );
+  if (existing) {
+    return NextResponse.json(
+      { error: `${c.fullName.trim()} already has a certificate for this track (ID ${existing.id}).` },
+      { status: 409 }
+    );
+  }
+
   // Map camelCase form fields to the admin_ledgers columns.
   const { error } = await db.from("admin_ledgers").insert({
     id: c.id,
