@@ -11,6 +11,8 @@ type ModuleWithCounts = {
   assessments_count: number;
   is_locked: boolean;
   required_tier_label: string | null;
+  locked_by_order: boolean;
+  is_finished: boolean;
 };
 
 type MainTier = "basic" | "standard" | "advance";
@@ -152,6 +154,20 @@ export default async function LearningPage(
       )
     : { tier: "advance" as MainTier, unlockedCount: rawModulesList.length };
 
+  // Modules open in order: a module needs the previous one fully finished.
+  const { data: progressRows } = rawModulesList.length
+    ? await supabase
+        .from("user_module_progress")
+        .select("module_id, lessons_completed, assessments_completed")
+        .eq("user_id", user.id)
+        .in("module_id", rawModulesList.map((m) => String(m.id)))
+    : { data: [] as { module_id: string; lessons_completed: boolean; assessments_completed: boolean }[] };
+  const finishedModuleIds = new Set(
+    (progressRows || [])
+      .filter((p) => p.lessons_completed && p.assessments_completed)
+      .map((p) => String(p.module_id))
+  );
+
   // 6) Query lesson_slides and assessment_banks using module position index ("1", "2", etc.)
   const modules: ModuleWithCounts[] = await Promise.all(
     rawModulesList.map(async (m, index) => {
@@ -179,8 +195,12 @@ export default async function LearningPage(
       );
 
       const isLocked = isMainTieredCourse && moduleNumOneBased > unlockedCount;
+      const previous = index > 0 ? rawModulesList[index - 1] : null;
+      const lockedByOrder = !isLocked && !!previous && !finishedModuleIds.has(String(previous.id));
 
       return {
+        locked_by_order: lockedByOrder,
+        is_finished: finishedModuleIds.has(String(m.id)),
         id: m.id,
         title: m.title,
         summary: m.summary,
@@ -308,6 +328,35 @@ export default async function LearningPage(
                   );
                 }
 
+                if (m.locked_by_order) {
+                  return (
+                    <div
+                      key={m.id}
+                      className="block rounded-2xl border border-slate-200 bg-slate-50 p-4 opacity-80 cursor-not-allowed"
+                      title={`Finish Module ${modulePosition - 1} to unlock`}
+                    >
+                      <div className="flex items-start gap-3">
+                        <span className="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-white border border-slate-200 text-[11px] font-semibold text-slate-400">
+                          {modulePosition}
+                        </span>
+                        <div className="flex-1">
+                          <h2 className="text-sm font-semibold text-slate-500">
+                            {m.title || `Module ${modulePosition}`}
+                          </h2>
+                          {m.summary && (
+                            <p className="mt-1 text-[11px] text-slate-400">{m.summary}</p>
+                          )}
+                        </div>
+                      </div>
+                      <div className="mt-3 flex justify-end">
+                        <span className="inline-flex items-center gap-1 text-[11px] font-bold text-amber-700">
+                          🔒 Finish Module {modulePosition - 1} to unlock
+                        </span>
+                      </div>
+                    </div>
+                  );
+                }
+
                 return (
                   <a
                     key={m.id}
@@ -341,7 +390,7 @@ export default async function LearningPage(
                     </div>
                     <div className="mt-3 flex justify-end">
                       <span className="inline-flex items-center gap-1 text-[11px] font-medium text-[#512d7c]">
-                        Go to module
+                        {m.is_finished ? "✓ Completed · Review" : "Go to module"}
                         <span aria-hidden="true">→</span>
                       </span>
                     </div>

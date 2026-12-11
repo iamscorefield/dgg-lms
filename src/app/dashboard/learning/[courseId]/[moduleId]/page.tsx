@@ -109,7 +109,7 @@ export default function LearningModulePage() {
   const [assessments, setAssessments] = useState<Assessment[]>([]);
   const [progress, setProgress] = useState<Progress | null>(null);
   const [, setLoading] = useState(true);
-  const [saving, setSaving] = useState(false);
+  const [, setSaving] = useState(false);
   const [, setError] = useState<string | null>(null);
   const [userId, setUserId] = useState<string | null>(null);
   const [, setUserEmail] = useState<string>("");
@@ -120,6 +120,13 @@ export default function LearningModulePage() {
   const [modulePositionNumber, setModulePositionNumber] = useState<number>(1);
 
   const [activeTab, setActiveTab] = useState<"lesson" | "assessment">("lesson");
+  // null = the student's next step; a number = reviewing an earlier lesson/quiz.
+  const [viewLessonIndex, setViewLessonIndex] = useState<number | null>(null);
+  const [viewQuizIndex, setViewQuizIndex] = useState<number | null>(null);
+  const [openLessonIndex, setOpenLessonIndex] = useState(0);
+  const [activeQuizIndex, setActiveQuizIndex] = useState(0);
+  // Previous module not finished yet (modules unlock in order).
+  const [lockedByOrder, setLockedByOrder] = useState(false);
 
   // --- INTERACTIVE LESSON TEXTBOOK ENGINE STATES ---
   const [lessonActive, setLessonActive] = useState(false);
@@ -205,6 +212,7 @@ export default function LearningModulePage() {
 
         // Determine module 1-based position in course_modules
         let positionOneBased = 1;
+        let previousModuleId: string | null = null;
         if (courseId) {
           const { data: siblingModules } = await supabase
             .from("course_modules")
@@ -218,6 +226,7 @@ export default function LearningModulePage() {
             );
             if (foundIdx >= 0) {
               positionOneBased = foundIdx + 1;
+              if (foundIdx > 0) previousModuleId = String(siblingModules[foundIdx - 1].id);
             }
           }
         }
@@ -255,6 +264,23 @@ export default function LearningModulePage() {
 
           if (positionOneBased > unlockedCount) {
             setIsModuleLockedByTier(true);
+            setLoading(false);
+            return;
+          }
+        }
+
+        // Modules open in order: the previous module must be fully finished
+        // (all lessons read and all quizzes passed).
+        setLockedByOrder(false);
+        if (previousModuleId) {
+          const { data: prevProgress } = await supabase
+            .from("user_module_progress")
+            .select("lessons_completed, assessments_completed")
+            .eq("user_id", user.id)
+            .eq("module_id", previousModuleId)
+            .maybeSingle();
+          if (!prevProgress?.lessons_completed || !prevProgress?.assessments_completed) {
+            setLockedByOrder(true);
             setLoading(false);
             return;
           }
@@ -359,17 +385,36 @@ export default function LearningModulePage() {
     return () => clearTimeout(timer);
   }, [quizActive, timeLeft]);
 
+  // ── Step-by-step locks ─────────────────────────────────────────────
+  // Lesson N opens only after Lesson N-1 is read AND its quiz is passed.
+  // Quiz N opens only after Lesson N is read. Finished items can be reviewed
+  // without moving progress backwards.
+  const readCount = progress
+    ? progress.lessons_completed
+      ? lessons.length
+      : Math.min(progress.current_lesson_index, lessons.length)
+    : 0;
+  const passedCount = progress
+    ? progress.assessments_completed
+      ? assessments.length
+      : Math.min(progress.current_assessment_index, assessments.length)
+    : 0;
+  const isLessonOpen = (i: number) =>
+    i < readCount || (i === readCount && passedCount >= Math.min(i, assessments.length));
+  const isQuizOpen = (i: number) => i < passedCount || (i === passedCount && readCount > i);
+
+  const shownLessonIndex = viewLessonIndex ?? Math.min(readCount, Math.max(lessons.length - 1, 0));
+  const shownQuizIndex = viewQuizIndex ?? Math.min(passedCount, Math.max(assessments.length - 1, 0));
+
   const currentLesson = useMemo(() => {
     if (!lessons.length) return null;
-    const index = progress?.current_lesson_index ?? 0;
-    return lessons[Math.min(index, lessons.length - 1)];
-  }, [lessons, progress]);
+    return lessons[Math.min(shownLessonIndex, lessons.length - 1)];
+  }, [lessons, shownLessonIndex]);
 
   const currentAssessment = useMemo(() => {
     if (!assessments.length) return null;
-    const index = progress?.current_assessment_index ?? 0;
-    return assessments[Math.min(index, assessments.length - 1)];
-  }, [assessments, progress]);
+    return assessments[Math.min(shownQuizIndex, assessments.length - 1)];
+  }, [assessments, shownQuizIndex]);
 
   async function syncEnrollmentLedger(isFinished: boolean, lessonId: string) {
     if (!userId || !courseId || isModuleLockedByTier) return;
@@ -410,9 +455,19 @@ export default function LearningModulePage() {
       toast.error("This module is locked on your current tier.");
       return;
     }
+    if (lockedByOrder) {
+      toast.error("Finish the previous module first.");
+      return;
+    }
+    const target = shownLessonIndex;
+    if (!isLessonOpen(target)) {
+      toast.error(`Pass Quiz ${target} before opening Lesson ${target + 1}.`);
+      return;
+    }
     setLoading(true);
     try {
-      const lessonTargetNumber = (progress?.current_lesson_index ?? 0) + 1;
+      setOpenLessonIndex(target);
+      const lessonTargetNumber = target + 1;
       const modNumStr = derivedModuleNumberString;
       
       const response = await supabase
@@ -448,10 +503,20 @@ export default function LearningModulePage() {
       toast.error("This module is locked on your current tier.");
       return;
     }
+    if (lockedByOrder) {
+      toast.error("Finish the previous module first.");
+      return;
+    }
     if (!currentAssessment) return;
+    const target = shownQuizIndex;
+    if (!isQuizOpen(target)) {
+      toast.error(`Read Lesson ${target + 1} before taking Quiz ${target + 1}.`);
+      return;
+    }
     setLoading(true);
     try {
-      const lessonTargetNumber = (progress?.current_assessment_index ?? 0) + 1;
+      setActiveQuizIndex(target);
+      const lessonTargetNumber = target + 1;
       const modNumStr = derivedModuleNumberString;
       
       const response = await supabase
@@ -505,8 +570,10 @@ export default function LearningModulePage() {
       const correct = objectives.filter((q) => studentAnswers[q.id] === q.correct_option_index).length;
       const score = objectives.length > 0 ? Math.round((correct / objectives.length) * 100) : 100;
       const passed = score >= PASS_MARK;
-      const lessonNumber = (progress?.current_assessment_index ?? 0) + 1;
-      const finishedModule = passed && !!progress && progress.current_assessment_index + 1 >= assessments.length;
+      const lessonNumber = activeQuizIndex + 1;
+      // Only passing the student's NEXT quiz moves progress; re-takes are practice.
+      const advances = passed && !!progress && !progress.assessments_completed && activeQuizIndex === passedCount;
+      const finishedModule = advances && activeQuizIndex + 1 >= assessments.length;
 
       // Keep a record of every attempt (students see their history; tutors read written answers).
       const { error: attemptError } = await supabase.from("quiz_attempts").insert({
@@ -526,13 +593,15 @@ export default function LearningModulePage() {
       });
       if (attemptError) console.error("Could not save quiz attempt:", attemptError.message);
 
-      if (passed && progress) {
+      if (advances && progress) {
+        setViewQuizIndex(null);
+        setViewLessonIndex(null);
         if (finishedModule) {
           // Certificates are issued by an admin, never by the browser; this only records completion.
           await updateProgress({ current_assessment_index: assessments.length - 1, assessments_completed: true });
           await syncEnrollmentLedger(true, currentLesson ? String(currentLesson.id) : "final_node");
         } else {
-          await updateProgress({ current_assessment_index: progress.current_assessment_index + 1 });
+          await updateProgress({ current_assessment_index: activeQuizIndex + 1 });
         }
       }
 
@@ -613,27 +682,56 @@ export default function LearningModulePage() {
               </button>
             </div>
           </div>
+        ) : lockedByOrder ? (
+          <div className="w-full max-w-2xl mx-auto bg-white rounded-3xl border border-amber-200 p-6 sm:p-8 shadow-md text-left space-y-4">
+            <div className="inline-flex items-center gap-2 rounded-full bg-amber-100 text-amber-800 px-3 py-1 text-xs font-black uppercase">
+              <Lock size={13} /> Finish the Previous Module First
+            </div>
+            <h1 className="text-xl sm:text-2xl font-black text-[#512d7c]">
+              Module {modulePositionNumber} Is Locked
+            </h1>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Modules open one after another. Read every lesson and pass every quiz in <strong>Module {modulePositionNumber - 1}</strong> to unlock Module {modulePositionNumber}.
+            </p>
+            <div className="flex flex-wrap gap-3 pt-2">
+              <button
+                type="button"
+                onClick={() => router.push(`/dashboard/learning/${courseId}`)}
+                className="px-5 py-2.5 text-xs font-black uppercase rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] cursor-pointer border-0"
+              >
+                Back to Course Modules
+              </button>
+            </div>
+          </div>
         ) : lessonActive && lessonSlides.length > 0 ? (
           <LessonBook
-            key={`${derivedModuleNumberString}-${(progress?.current_lesson_index ?? 0) + 1}`}
+            key={`${derivedModuleNumberString}-${openLessonIndex + 1}`}
             slides={lessonSlides}
             courseTitle={courseInfo?.title || "DGG Academy"}
             moduleTitle={moduleInfo?.title || `Module ${derivedModuleNumberString}`}
             moduleNumber={derivedModuleNumberString}
-            lessonNumber={(progress?.current_lesson_index ?? 0) + 1}
+            lessonNumber={openLessonIndex + 1}
             trackLabel={trackLabel(courseInfo)}
             onClose={() => setLessonActive(false)}
             onFinish={async () => {
               setLessonActive(false);
-              await handleNextLesson();
-              setActiveTab("assessment");
-              toast.success("Lesson complete! Your quiz is unlocked.");
+              if (openLessonIndex === readCount) {
+                // First time finishing this lesson: move on and open its quiz.
+                await handleNextLesson();
+                setViewLessonIndex(null);
+                setViewQuizIndex(null);
+                setActiveTab("assessment");
+                toast.success(`Lesson ${openLessonIndex + 1} complete! Quiz ${openLessonIndex + 1} is unlocked.`);
+              } else {
+                setViewLessonIndex(null);
+                toast.success("Review finished.");
+              }
             }}
           />
         ) : quizResult ? (
           <QuizResults
             result={quizResult}
-            title={`Module ${derivedModuleNumberString} · Quiz ${(progress?.current_assessment_index ?? 0) + (quizResult.passed && !quizResult.finishedModule ? 0 : 1)}`}
+            title={`Module ${derivedModuleNumberString} · Quiz ${activeQuizIndex + 1}`}
             onRetry={() => {
               setQuizResult(null);
               void launchInteractiveSliderQuiz();
@@ -641,6 +739,7 @@ export default function LearningModulePage() {
             onContinue={() => {
               const done = quizResult.finishedModule;
               setQuizResult(null);
+              setViewQuizIndex(null);
               if (done) router.push(`/dashboard/learning/${courseId}`);
               else setActiveTab(quizResult.passed ? "lesson" : "assessment");
             }}
@@ -655,7 +754,7 @@ export default function LearningModulePage() {
                 </p>
                 <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mt-0.5">
                   <h2 className="text-sm sm:text-base font-black text-white tracking-wide uppercase flex items-center gap-1">
-                    <Layers size={13} className="text-[#f2b42c]" /> Module {derivedModuleNumberString} Checkpoint {(progress?.current_assessment_index !== undefined) ? (progress.current_assessment_index + 1) : 1}
+                    <Layers size={13} className="text-[#f2b42c]" /> Module {derivedModuleNumberString} Checkpoint {activeQuizIndex + 1}
                   </h2>
                   <span className="text-[10px] bg-[#f2b42c] text-[#1b102b] px-2 py-0.5 rounded font-black font-mono">
                     Q {activeSlideIndex + 1} / {quizQuestions.length}
@@ -809,19 +908,35 @@ export default function LearningModulePage() {
                     <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-left p-5 bg-slate-50 border border-slate-200/60 rounded-2xl">
                       <div className="min-w-0 space-y-1">
                         <h2 className="text-sm font-black text-slate-900 uppercase tracking-wide">
-                          Unit {progress ? progress.current_lesson_index + 1 : 1}: {currentLesson.title}
+                          Unit {shownLessonIndex + 1}: {currentLesson.title}
                         </h2>
-                        {currentLesson.full_description && (
-                          <p className="text-xs text-slate-400 font-medium leading-relaxed">{currentLesson.full_description}</p>
+                        {isLessonOpen(shownLessonIndex) ? (
+                          currentLesson.full_description && (
+                            <p className="text-xs text-slate-400 font-medium leading-relaxed">{currentLesson.full_description}</p>
+                          )
+                        ) : (
+                          <p className="text-xs text-amber-700 font-bold leading-relaxed flex items-center gap-1">
+                            <Lock size={12} /> Pass Quiz {shownLessonIndex} to open this lesson.
+                          </p>
                         )}
                       </div>
-                      <button
-                        type="button"
-                        onClick={launchInteractiveLessonSlides}
-                        className="shrink-0 px-5 py-3 text-xs font-black uppercase tracking-widest rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] w-full sm:w-auto text-center border-0 cursor-pointer shadow-3xs transition-all"
-                      >
-                        Open the book
-                      </button>
+                      {isLessonOpen(shownLessonIndex) ? (
+                        <button
+                          type="button"
+                          onClick={launchInteractiveLessonSlides}
+                          className="shrink-0 px-5 py-3 text-xs font-black uppercase tracking-widest rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] w-full sm:w-auto text-center border-0 cursor-pointer shadow-3xs transition-all"
+                        >
+                          {shownLessonIndex < readCount ? "Read again" : "Open the book"}
+                        </button>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => { setViewQuizIndex(null); setActiveTab("assessment"); }}
+                          className="shrink-0 px-5 py-3 text-xs font-black uppercase tracking-widest rounded-xl bg-[#f2b42c] text-[#1b102b] hover:bg-[#e0a31c] w-full sm:w-auto text-center border-0 cursor-pointer shadow-3xs transition-all"
+                        >
+                          Go to Quiz {shownLessonIndex}
+                        </button>
+                      )}
                     </div>
                   ) : (
                     <p className="text-xs text-slate-400 font-medium text-left py-4">No units available inside this track block.</p>
@@ -834,16 +949,31 @@ export default function LearningModulePage() {
                           <ShieldCheck size={10} /> Live Grading Active
                         </span>
                         <h2 className="text-sm sm:text-base font-black text-slate-900 mt-1 uppercase tracking-wide">
-                          Checkpoint {progress ? progress.current_assessment_index + 1 : 1}: {currentAssessment.title}
+                          Checkpoint {shownQuizIndex + 1}: {currentAssessment.title}
                         </h2>
+                        {!isQuizOpen(shownQuizIndex) && (
+                          <p className="text-xs text-amber-700 font-bold mt-1 flex items-center gap-1">
+                            <Lock size={12} /> Read Lesson {shownQuizIndex + 1} to unlock this quiz.
+                          </p>
+                        )}
                       </div>
-                      <button
-                        type="button"
-                        onClick={launchInteractiveSliderQuiz}
-                        className="shrink-0 px-5 py-3 text-xs font-black uppercase tracking-widest rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] w-full sm:w-auto text-center border-0 cursor-pointer shadow-sm transition"
-                      >
-                        Start Assessment
-                      </button>
+                      {isQuizOpen(shownQuizIndex) ? (
+                        <button
+                          type="button"
+                          onClick={launchInteractiveSliderQuiz}
+                          className="shrink-0 px-5 py-3 text-xs font-black uppercase tracking-widest rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] w-full sm:w-auto text-center border-0 cursor-pointer shadow-sm transition"
+                        >
+                          {shownQuizIndex < passedCount ? "Practise again" : "Start Assessment"}
+                        </button>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => { setViewLessonIndex(null); setActiveTab("lesson"); }}
+                          className="shrink-0 px-5 py-3 text-xs font-black uppercase tracking-widest rounded-xl bg-[#f2b42c] text-[#1b102b] hover:bg-[#e0a31c] w-full sm:w-auto text-center border-0 cursor-pointer shadow-sm transition"
+                        >
+                          Go to Lesson {shownQuizIndex + 1}
+                        </button>
+                      )}
                     </div>
                     <div className="bg-white border border-slate-200/60 p-4 rounded-xl">
                       <h4 className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5"><BookOpen size={13} /> Evaluation Parameters</h4>
@@ -856,18 +986,11 @@ export default function LearningModulePage() {
                   <p className="text-xs text-slate-400 font-medium text-left py-4">No validation targets ready inside this module container block.</p>
                 )}
 
-                <div className="flex justify-end pt-4 border-t border-slate-100">
-                  {activeTab === "lesson" && lessons.length > 0 && (
-                    <button
-                      type="button"
-                      onClick={handleNextLesson}
-                      disabled={saving}
-                      className="inline-flex items-center px-4 py-2.5 text-xs font-black uppercase rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] disabled:opacity-60 border-0 cursor-pointer transition shadow-3xs"
-                    >
-                      {progress && progress.current_lesson_index + 1 >= lessons.length ? "Mark syllabus done" : "Next lesson"}
-                    </button>
-                  )}
-
+                <div className="flex justify-between items-center gap-3 pt-4 border-t border-slate-100 text-[11px] font-bold text-slate-500">
+                  <span>
+                    {readCount} of {lessons.length} lessons read · {passedCount} of {assessments.length} quizzes passed
+                  </span>
+                  <span className="text-slate-400 hidden sm:inline">Read each lesson, then pass its quiz to unlock the next one.</span>
                 </div>
               </div>
 
@@ -877,20 +1000,30 @@ export default function LearningModulePage() {
                   <h2 className="text-xs font-black text-slate-400 uppercase tracking-widest mb-3 flex items-center gap-1"><BookOpen size={13} /> Unit Directory</h2>
                   <div className="space-y-1.5 max-h-[220px] overflow-auto pr-1">
                     {lessons.map((lesson, index) => {
-                      const isCurrent = activeTab === "lesson" && progress?.current_lesson_index === index;
+                      const isCurrent = activeTab === "lesson" && shownLessonIndex === index;
+                      const open = isLessonOpen(index);
+                      const done = index < readCount;
                       return (
                         <button
                           key={lesson.id}
                           type="button"
+                          disabled={!open}
+                          title={open ? undefined : `Pass Quiz ${index} to open this lesson`}
                           onClick={() => {
+                            if (!open) return;
                             setActiveTab("lesson");
-                            if (progress && progress.current_lesson_index !== index) updateProgress({ current_lesson_index: index });
+                            setViewLessonIndex(index === readCount ? null : index);
                           }}
-                          className={`w-full text-left px-3 py-2.5 rounded-xl border text-xs font-bold transition cursor-pointer ${
-                            isCurrent ? "border-[#512d7c] bg-purple-50 text-[#512d7c] font-black" : "border-slate-100 bg-slate-50 text-slate-600 hover:border-slate-200"
+                          className={`w-full text-left px-3 py-2.5 rounded-xl border text-xs font-bold transition flex items-center gap-2 ${
+                            !open
+                              ? "border-slate-100 bg-slate-50 text-slate-400 cursor-not-allowed"
+                              : isCurrent
+                                ? "border-[#512d7c] bg-purple-50 text-[#512d7c] font-black cursor-pointer"
+                                : "border-slate-100 bg-slate-50 text-slate-600 hover:border-slate-200 cursor-pointer"
                           }`}
                         >
-                          Lesson {index + 1}. {lesson.title}
+                          {!open ? <Lock size={12} className="shrink-0" /> : done ? <span className="text-emerald-600 shrink-0">✓</span> : null}
+                          <span>Lesson {index + 1}. {lesson.title}</span>
                         </button>
                       );
                     })}
@@ -901,20 +1034,30 @@ export default function LearningModulePage() {
                   <h2 className="text-xs font-black text-slate-400 uppercase tracking-widest mb-3 flex items-center gap-1"><HelpCircle size={13} /> Exam Milestones</h2>
                   <div className="space-y-1.5 max-h-[220px] overflow-auto pr-1">
                     {assessments.map((assessment, index) => {
-                      const isCurrent = activeTab === "assessment" && progress?.current_assessment_index === index;
+                      const isCurrent = activeTab === "assessment" && shownQuizIndex === index;
+                      const open = isQuizOpen(index);
+                      const passedQuiz = index < passedCount;
                       return (
                         <button
                           key={assessment.id}
                           type="button"
+                          disabled={!open}
+                          title={open ? undefined : `Read Lesson ${index + 1} to unlock this quiz`}
                           onClick={() => {
+                            if (!open) return;
                             setActiveTab("assessment");
-                            if (progress && index < progress.current_assessment_index) updateProgress({ current_assessment_index: index });
+                            setViewQuizIndex(index === passedCount ? null : index);
                           }}
-                          className={`w-full text-left px-3 py-2.5 rounded-xl border text-xs font-bold transition cursor-pointer ${
-                            isCurrent ? "border-[#512d7c] bg-purple-50 text-[#512d7c] font-black" : "border-slate-100 bg-slate-50 text-slate-600 hover:border-slate-200"
+                          className={`w-full text-left px-3 py-2.5 rounded-xl border text-xs font-bold transition flex items-center gap-2 ${
+                            !open
+                              ? "border-slate-100 bg-slate-50 text-slate-400 cursor-not-allowed"
+                              : isCurrent
+                                ? "border-[#512d7c] bg-purple-50 text-[#512d7c] font-black cursor-pointer"
+                                : "border-slate-100 bg-slate-50 text-slate-600 hover:border-slate-200 cursor-pointer"
                           }`}
                         >
-                          Quiz {index + 1}. {assessment.title}
+                          {!open ? <Lock size={12} className="shrink-0" /> : passedQuiz ? <span className="text-emerald-600 shrink-0">✓</span> : null}
+                          <span>Quiz {index + 1}. {assessment.title}</span>
                         </button>
                       );
                     })}
