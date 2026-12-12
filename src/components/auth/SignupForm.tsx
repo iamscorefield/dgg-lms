@@ -5,6 +5,7 @@ import { createBrowser } from "@/lib/supabase-client";
 import { useRouter } from "next/navigation";
 import toast from "react-hot-toast";
 import type { RoleChoice } from "@/app/(auth)/signup/page";
+import { HEARD_FROM } from "@/lib/onboarding-config";
 
 interface SignupFormProps {
   initialRole?: RoleChoice;
@@ -26,6 +27,8 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
   const [experience, setExperience] = useState("");
   const [qualifications, setQualifications] = useState("");
   const [motivation, setMotivation] = useState("");
+
+  const [heardFrom, setHeardFrom] = useState("");
 
   const [loading, setLoading] = useState(false);
   const router = useRouter();
@@ -52,6 +55,7 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
         data: {
           full_name: fullName,
           role: isTutor ? "pending_tutor" : "student",
+          heard_from: heardFrom,
           ...(isTutor
             ? { experience, qualifications, motivation }
             : {
@@ -266,6 +270,22 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
           </div>
         </>
       )}
+
+      <div>
+        <label className="block text-base font-bold text-[#512d7c] mb-1.5">
+          How did you hear about us?
+        </label>
+        <select
+          value={heardFrom}
+          onChange={(e) => setHeardFrom(e.target.value)}
+          className="w-full px-5 py-3.5 border border-gray-300 rounded-lg text-black text-base bg-white focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
+        >
+          <option value="">Select one (optional)</option>
+          {HEARD_FROM.map((h) => (
+            <option key={h}>{h}</option>
+          ))}
+        </select>
+      </div>
 
       <button
         type="submit"

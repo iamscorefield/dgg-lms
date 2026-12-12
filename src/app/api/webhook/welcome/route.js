@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
+import { notifyNewSignup } from '@/lib/onboarding';
 
 export const dynamic = "force-dynamic";
 
@@ -30,6 +31,10 @@ export async function POST(req) {
     if (!email) {
       return NextResponse.json({ error: 'No target email found in database payload' }, { status: 400 });
     }
+
+    // Alert the onboarding team (3 emails) and add the person to the
+    // Onboarding Tracker. Never blocks or breaks the welcome email.
+    await notifyNewSignup(payload.record);
 
     // Fire the custom HTML onboarding matrix through the verified Resend pipe
     const data = await resend.emails.send({

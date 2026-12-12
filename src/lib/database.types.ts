@@ -23,6 +23,19 @@ export type Database = {
           }
         },"public": {
           Tables: {
+"consultation_requests": {
+ Row: {"id": number,"created_at": string,"updated_at": string,"full_name": string,"email": string,"phone": string,"call_method": string,"preferred_date": string,"preferred_time": string,"discipline": string | null,"education_level": string | null,"institution": string | null,"interested_skill": string,"existing_skills": string | null,"goals": string | null,"heard_from": string | null,"status": string,"assigned_email": string | null,"staff_notes": string | null,"contacted_at": string | null}
+ ComputedFields: never
+ Insert: {"id"?: number,"created_at"?: string,"updated_at"?: string,"full_name": string,"email": string,"phone": string,"call_method": string,"preferred_date": string,"preferred_time": string,"discipline"?: string | null,"education_level"?: string | null,"institution"?: string | null,"interested_skill": string,"existing_skills"?: string | null,"goals"?: string | null,"heard_from"?: string | null,"status"?: string,"assigned_email"?: string | null,"staff_notes"?: string | null,"contacted_at"?: string | null}
+ Update: {"id"?: number,"created_at"?: string,"updated_at"?: string,"full_name"?: string,"email"?: string,"phone"?: string,"call_method"?: string,"preferred_date"?: string,"preferred_time"?: string,"discipline"?: string | null,"education_level"?: string | null,"institution"?: string | null,"interested_skill"?: string,"existing_skills"?: string | null,"goals"?: string | null,"heard_from"?: string | null,"status"?: string,"assigned_email"?: string | null,"staff_notes"?: string | null,"contacted_at"?: string | null}
+ Relationships: []
+},"onboarding_followups": {
+ Row: {"user_id": string,"created_at": string,"updated_at": string,"status": string,"assigned_email": string | null,"heard_from": string | null,"notes": string | null,"contacted_at": string | null}
+ ComputedFields: never
+ Insert: {"user_id": string,"created_at"?: string,"updated_at"?: string,"status"?: string,"assigned_email"?: string | null,"heard_from"?: string | null,"notes"?: string | null,"contacted_at"?: string | null}
+ Update: {"user_id"?: string,"created_at"?: string,"updated_at"?: string,"status"?: string,"assigned_email"?: string | null,"heard_from"?: string | null,"notes"?: string | null,"contacted_at"?: string | null}
+ Relationships: [{ foreignKeyName: "onboarding_followups_user_id_fkey"; columns: ["user_id"]; isOneToOne: true; referencedRelation: "profiles"; referencedColumns: ["id"] }]
+},
             "admin_ledgers": {
                   Row: {
                     "attendance_rate": number | null,"average_score": number,"ceo_comment": string | null,"certificate_type": string | null,"completion_date": string,"course_id": number | null,"course_scope": string,"created_at": string,"discipline_comment": string | null,"full_name": string,"host_comment": string | null,"id": string,"teamwork_comment": string | null,"track_name": string,"user_id": string | null,"verification_status": string,"weekly_breakdown": string | null

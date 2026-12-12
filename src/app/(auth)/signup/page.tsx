@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import SignupForm from "@/components/auth/SignupForm";
+import ConsultationPopup from "@/components/ConsultationPopup";
 import { createBrowser } from "@/lib/supabase-client";
 
 export type RoleChoice = "student" | "tutor";
@@ -173,6 +174,7 @@ export default function SignupPage() {
           </p>
         </div>
       </div>
+      <ConsultationPopup />
     </div>
   );
 }

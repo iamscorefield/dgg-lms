@@ -1,0 +1,259 @@
+"use client";
+
+// "Book a FREE consultation call" pop-up for the sign-up page.
+// Opens once per visitor a few seconds after the page loads, and can be
+// reopened any time from the floating button. Saves to /api/consultation.
+import { useEffect, useState } from "react";
+import { X, Phone, Video, CheckCircle2, PhoneCall } from "lucide-react";
+import {
+  CALL_TIMES,
+  DGG_WHATSAPP,
+  EDUCATION_LEVELS,
+  HEARD_FROM,
+  SKILL_OPTIONS,
+} from "@/lib/onboarding-config";
+
+const SEEN_KEY = "dgg_consultation_popup_seen";
+
+function lagosToday() {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Lagos" }).format(new Date());
+}
+
+const field =
+  "w-full px-4 py-3 border border-gray-300 rounded-xl text-black text-sm bg-white placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#f2b42c] focus:border-[#f2b42c]";
+const label = "block text-xs font-bold text-[#512d7c] mb-1";
+
+export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpenDelayMs?: number }) {
+  const [open, setOpen] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [done, setDone] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [form, setForm] = useState({
+    fullName: "",
+    email: "",
+    phone: "",
+    callMethod: "whatsapp_call",
+    preferredDate: "",
+    preferredTime: "",
+    discipline: "",
+    educationLevel: "",
+    institution: "",
+    interestedSkill: "",
+    existingSkills: "",
+    goals: "",
+    heardFrom: "",
+    website: "",
+  });
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    if (window.localStorage.getItem(SEEN_KEY)) return;
+    const t = window.setTimeout(() => {
+      setOpen(true);
+      window.localStorage.setItem(SEEN_KEY, "1");
+    }, autoOpenDelayMs);
+    return () => window.clearTimeout(t);
+  }, [autoOpenDelayMs]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
+  const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
+    setForm((f) => ({ ...f, [k]: e.target.value }));
+
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError(null);
+    setSending(true);
+    try {
+      const res = await fetch("/api/consultation", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || "Something went wrong. Please try again.");
+      setDone(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Something went wrong. Please try again.");
+    } finally {
+      setSending(false);
+    }
+  };
+
+  return (
+    <>
+      {/* Floating button, always available */}
+      {!open && (
+        <button
+          type="button"
+          onClick={() => setOpen(true)}
+          className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#512d7c] text-white px-5 py-3 text-sm font-bold shadow-xl shadow-[#512d7c]/30 hover:bg-[#3f2160] transition"
+        >
+          <PhoneCall size={16} className="text-[#f2b42c]" /> Free consultation call
+        </button>
+      )}
+
+      {open && (
+        <div
+          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/50 p-0 sm:p-4"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="consult-title"
+          onClick={(e) => e.target === e.currentTarget && setOpen(false)}
+        >
+          <div className="relative w-full sm:max-w-2xl max-h-[92vh] overflow-y-auto bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl">
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              aria-label="Close"
+              className="absolute top-4 right-4 z-10 h-9 w-9 inline-flex items-center justify-center rounded-full bg-white/90 text-gray-600 hover:bg-gray-100"
+            >
+              <X size={18} />
+            </button>
+
+            <div className="bg-gradient-to-br from-[#512d7c] to-[#30164c] text-white px-6 pt-7 pb-6 rounded-t-3xl">
+              <p className="text-[11px] font-black tracking-widest text-[#f2b42c] uppercase">Free · 15–20 minutes</p>
+              <h2 id="consult-title" className="text-2xl font-extrabold mt-1 pr-10">
+                Not sure which course is right for you?
+              </h2>
+              <p className="text-sm text-white/80 mt-2">
+                Book a <strong>free consultation call</strong> with a DGG Academy advisor before you sign up. We&apos;ll
+                understand your background and goals, then recommend the best path for you.
+              </p>
+            </div>
+
+            {done ? (
+              <div className="p-8 text-center space-y-3">
+                <CheckCircle2 size={48} className="mx-auto text-emerald-500" />
+                <h3 className="text-xl font-extrabold text-[#512d7c]">Your call is booked!</h3>
+                <p className="text-sm text-gray-600">
+                  An advisor will call you at your chosen time. We&apos;ve sent a confirmation to <strong>{form.email}</strong>.
+                </p>
+                <p className="text-xs text-gray-500">Need to change the time? WhatsApp us on {DGG_WHATSAPP}.</p>
+                <button
+                  type="button"
+                  onClick={() => setOpen(false)}
+                  className="mt-2 px-6 py-3 rounded-full bg-[#f2b42c] text-black font-bold hover:bg-[#e0a51a]"
+                >
+                  Continue to sign up
+                </button>
+              </div>
+            ) : (
+              <form onSubmit={submit} className="p-6 space-y-5">
+                {/* honeypot */}
+                <input type="text" name="website" value={form.website} onChange={set("website")} className="hidden" tabIndex={-1} autoComplete="off" />
+
+                <div>
+                  <p className={label}>How should we call you? *</p>
+                  <div className="grid grid-cols-2 gap-3">
+                    {[
+                      { v: "whatsapp_call", t: "WhatsApp call", Icon: Phone },
+                      { v: "google_meet", t: "Google Meet", Icon: Video },
+                    ].map(({ v, t, Icon }) => (
+                      <button
+                        key={v}
+                        type="button"
+                        onClick={() => setForm((f) => ({ ...f, callMethod: v }))}
+                        className={`flex items-center justify-center gap-2 rounded-xl border px-3 py-3 text-sm font-bold transition ${
+                          form.callMethod === v ? "border-[#512d7c] bg-purple-50 text-[#512d7c]" : "border-gray-300 text-gray-600"
+                        }`}
+                      >
+                        <Icon size={16} /> {t}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="grid sm:grid-cols-2 gap-4">
+                  <div className="sm:col-span-2">
+                    <label className={label} htmlFor="c-name">Full name *</label>
+                    <input id="c-name" className={field} value={form.fullName} onChange={set("fullName")} required autoComplete="name" />
+                  </div>
+                  <div>
+                    <label className={label} htmlFor="c-email">Email *</label>
+                    <input id="c-email" type="email" className={field} value={form.email} onChange={set("email")} required autoComplete="email" />
+                  </div>
+                  <div>
+                    <label className={label} htmlFor="c-phone">Phone / WhatsApp number *</label>
+                    <input id="c-phone" type="tel" className={field} value={form.phone} onChange={set("phone")} required placeholder="+234 ..." autoComplete="tel" />
+                  </div>
+                  <div>
+                    <label className={label} htmlFor="c-date">Preferred date *</label>
+                    <input id="c-date" type="date" min={lagosToday()} className={field} value={form.preferredDate} onChange={set("preferredDate")} required />
+                  </div>
+                  <div>
+                    <label className={label} htmlFor="c-time">Preferred time (Nigeria time) *</label>
+                    <select id="c-time" className={field} value={form.preferredTime} onChange={set("preferredTime")} required>
+                      <option value="">Choose a time</option>
+                      {CALL_TIMES.map((t) => <option key={t}>{t}</option>)}
+                    </select>
+                  </div>
+                </div>
+
+                <div className="grid sm:grid-cols-2 gap-4">
+                  <div className="sm:col-span-2">
+                    <label className={label} htmlFor="c-skill">Skill or course you&apos;re interested in *</label>
+                    <select id="c-skill" className={field} value={form.interestedSkill} onChange={set("interestedSkill")} required>
+                      <option value="">Choose one</option>
+                      {SKILL_OPTIONS.map((g) => (
+                        <optgroup key={g.group} label={g.group}>
+                          {g.items.map((i) => <option key={i}>{i}</option>)}
+                        </optgroup>
+                      ))}
+                    </select>
+                  </div>
+                  <div>
+                    <label className={label} htmlFor="c-edu">Level of education</label>
+                    <select id="c-edu" className={field} value={form.educationLevel} onChange={set("educationLevel")}>
+                      <option value="">Choose one</option>
+                      {EDUCATION_LEVELS.map((l) => <option key={l}>{l}</option>)}
+                    </select>
+                  </div>
+                  <div>
+                    <label className={label} htmlFor="c-disc">Discipline / course of study</label>
+                    <input id="c-disc" className={field} value={form.discipline} onChange={set("discipline")} placeholder="e.g. Accounting, Biology" />
+                  </div>
+                  <div className="sm:col-span-2">
+                    <label className={label} htmlFor="c-school">School / institution</label>
+                    <input id="c-school" className={field} value={form.institution} onChange={set("institution")} placeholder="e.g. University of Lagos" />
+                  </div>
+                  <div className="sm:col-span-2">
+                    <label className={label} htmlFor="c-skills">Any digital or tech skills you already have?</label>
+                    <textarea id="c-skills" rows={2} className={field} value={form.existingSkills} onChange={set("existingSkills")} placeholder="e.g. Microsoft Word, Canva, basic HTML… or 'none yet'" />
+                  </div>
+                  <div className="sm:col-span-2">
+                    <label className={label} htmlFor="c-goals">What do you want to achieve? Any questions for us?</label>
+                    <textarea id="c-goals" rows={2} className={field} value={form.goals} onChange={set("goals")} placeholder="e.g. I want to get a remote job in 6 months" />
+                  </div>
+                  <div className="sm:col-span-2">
+                    <label className={label} htmlFor="c-heard">How did you hear about us?</label>
+                    <select id="c-heard" className={field} value={form.heardFrom} onChange={set("heardFrom")}>
+                      <option value="">Choose one</option>
+                      {HEARD_FROM.map((h) => <option key={h}>{h}</option>)}
+                    </select>
+                  </div>
+                </div>
+
+                {error && <p className="text-sm font-semibold text-red-600 bg-red-50 border border-red-200 rounded-xl p-3">{error}</p>}
+
+                <div className="flex flex-col-reverse sm:flex-row gap-3 pt-1">
+                  <button type="button" onClick={() => setOpen(false)} className="flex-1 py-3 rounded-full border border-gray-300 text-gray-700 font-semibold hover:bg-gray-50">
+                    No thanks, continue to sign up
+                  </button>
+                  <button type="submit" disabled={sending} className="flex-1 py-3 rounded-full bg-[#f2b42c] text-black font-bold hover:bg-[#e0a51a] disabled:opacity-60">
+                    {sending ? "Booking…" : "Book my free call"}
+                  </button>
+                </div>
+              </form>
+            )}
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
