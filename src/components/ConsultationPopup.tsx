@@ -14,6 +14,7 @@ import {
 } from "@/lib/onboarding-config";
 
 const SEEN_KEY = "dgg_consultation_popup_seen";
+const BOOKED_KEY = "dgg_consultation_booked";
 
 function lagosToday() {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Lagos" }).format(new Date());
@@ -45,12 +46,15 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
     website: "",
   });
 
+  // Auto-opens once per page (home, sign-up) per visitor, and never again
+  // after they have booked a call.
   useEffect(() => {
     if (typeof window === "undefined") return;
-    if (window.localStorage.getItem(SEEN_KEY)) return;
+    const pageKey = `${SEEN_KEY}:${window.location.pathname}`;
+    if (window.localStorage.getItem(BOOKED_KEY) || window.localStorage.getItem(pageKey)) return;
     const t = window.setTimeout(() => {
       setOpen(true);
-      window.localStorage.setItem(SEEN_KEY, "1");
+      window.localStorage.setItem(pageKey, "1");
     }, autoOpenDelayMs);
     return () => window.clearTimeout(t);
   }, [autoOpenDelayMs]);
@@ -78,6 +82,7 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "Something went wrong. Please try again.");
       setDone(true);
+      window.localStorage.setItem(BOOKED_KEY, "1");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong. Please try again.");
     } finally {
@@ -92,7 +97,7 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#512d7c] text-white px-5 py-3 text-sm font-bold shadow-xl shadow-[#512d7c]/30 hover:bg-[#3f2160] transition"
+          className="fixed bottom-5 left-5 z-[9970] inline-flex items-center gap-2 rounded-full bg-[#512d7c] text-white px-5 py-3 text-sm font-bold shadow-xl shadow-[#512d7c]/30 hover:bg-[#3f2160] transition"
         >
           <PhoneCall size={16} className="text-[#f2b42c]" /> Free consultation call
         </button>
@@ -100,7 +105,7 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
 
       {open && (
         <div
-          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/50 p-0 sm:p-4"
+          className="fixed inset-0 z-[10000] flex items-end sm:items-center justify-center bg-black/50 p-0 sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-labelledby="consult-title"

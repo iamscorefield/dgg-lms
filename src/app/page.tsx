@@ -13,6 +13,7 @@ import TutorsSection from '@/components/landing/TutorsSection';
 import TutorCTA from '@/components/landing/TutorCTA';
 import FaqSection from '@/components/landing/FaqSection';
 import ReviewsSocialProofToast from '@/components/ReviewsSocialProofToast';
+import ConsultationPopup from '@/components/ConsultationPopup';
 
 export default function Home() {
   return (
@@ -34,6 +35,9 @@ export default function Home() {
 
       {/* Live LMS & Tech Training Social Proof Toast */}
       <ReviewsSocialProofToast />
+
+      {/* Free consultation call: pop-up after 10s + floating button */}
+      <ConsultationPopup />
     </main>
   );
 }
