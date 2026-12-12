@@ -97,7 +97,7 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="fixed bottom-5 left-5 z-[9970] inline-flex items-center gap-2 rounded-full bg-[#512d7c] text-white px-5 py-3 text-sm font-bold shadow-xl shadow-[#512d7c]/30 hover:bg-[#3f2160] transition"
+          className="fixed bottom-5 left-5 z-[9970] inline-flex items-center gap-2 rounded-full bg-[#512d7c] text-white px-5 py-3 text-sm font-bold shadow-xl shadow-[#512d7c]/30 hover:bg-[#3f2160] transition animate-bounce hover:animate-none ring-4 ring-[#f2b42c]/60"
         >
           <PhoneCall size={16} className="text-[#f2b42c]" /> Free consultation call
         </button>
@@ -213,31 +213,31 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
                     </select>
                   </div>
                   <div>
-                    <label className={label} htmlFor="c-edu">Level of education</label>
-                    <select id="c-edu" className={field} value={form.educationLevel} onChange={set("educationLevel")}>
+                    <label className={label} htmlFor="c-edu">Level of education *</label>
+                    <select id="c-edu" className={field} value={form.educationLevel} onChange={set("educationLevel")} required>
                       <option value="">Choose one</option>
                       {EDUCATION_LEVELS.map((l) => <option key={l}>{l}</option>)}
                     </select>
                   </div>
                   <div>
-                    <label className={label} htmlFor="c-disc">Discipline / course of study</label>
-                    <input id="c-disc" className={field} value={form.discipline} onChange={set("discipline")} placeholder="e.g. Accounting, Biology" />
+                    <label className={label} htmlFor="c-disc">Discipline / course of study *</label>
+                    <input id="c-disc" className={field} value={form.discipline} onChange={set("discipline")} required placeholder="e.g. Accounting, Biology" />
                   </div>
                   <div className="sm:col-span-2">
-                    <label className={label} htmlFor="c-school">School / institution</label>
-                    <input id="c-school" className={field} value={form.institution} onChange={set("institution")} placeholder="e.g. University of Lagos" />
+                    <label className={label} htmlFor="c-school">School / institution *</label>
+                    <input id="c-school" className={field} value={form.institution} onChange={set("institution")} required placeholder="e.g. University of Lagos" />
                   </div>
                   <div className="sm:col-span-2">
-                    <label className={label} htmlFor="c-skills">Any digital or tech skills you already have?</label>
-                    <textarea id="c-skills" rows={2} className={field} value={form.existingSkills} onChange={set("existingSkills")} placeholder="e.g. Microsoft Word, Canva, basic HTML… or 'none yet'" />
+                    <label className={label} htmlFor="c-skills">Any digital or tech skills you already have? *</label>
+                    <textarea id="c-skills" rows={2} className={field} value={form.existingSkills} onChange={set("existingSkills")} required placeholder="e.g. Microsoft Word, Canva, basic HTML… or 'none yet'" />
                   </div>
                   <div className="sm:col-span-2">
-                    <label className={label} htmlFor="c-goals">What do you want to achieve? Any questions for us?</label>
-                    <textarea id="c-goals" rows={2} className={field} value={form.goals} onChange={set("goals")} placeholder="e.g. I want to get a remote job in 6 months" />
+                    <label className={label} htmlFor="c-goals">What do you want to achieve? Any questions for us? *</label>
+                    <textarea id="c-goals" rows={2} className={field} value={form.goals} onChange={set("goals")} required placeholder="e.g. I want to get a remote job in 6 months" />
                   </div>
                   <div className="sm:col-span-2">
-                    <label className={label} htmlFor="c-heard">How did you hear about us?</label>
-                    <select id="c-heard" className={field} value={form.heardFrom} onChange={set("heardFrom")}>
+                    <label className={label} htmlFor="c-heard">How did you hear about us? *</label>
+                    <select id="c-heard" className={field} value={form.heardFrom} onChange={set("heardFrom")} required>
                       <option value="">Choose one</option>
                       {HEARD_FROM.map((h) => <option key={h}>{h}</option>)}
                     </select>

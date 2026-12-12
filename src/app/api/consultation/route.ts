@@ -9,8 +9,6 @@ import { emailLayout, nextAssignee, sendEmail, siteUrl, teamEmails } from "@/lib
 import { DGG_WHATSAPP } from "@/lib/onboarding-config";
 
 const text = (max: number) => z.string().trim().max(max);
-const optional = (max: number) =>
-  z.preprocess((v) => (typeof v === "string" && v.trim() === "" ? undefined : v), text(max).optional());
 
 const Schema = z.object({
   fullName: text(120).min(2, "Please enter your full name"),
@@ -19,13 +17,13 @@ const Schema = z.object({
   callMethod: z.enum(["whatsapp_call", "google_meet"]),
   preferredDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Please pick a date"),
   preferredTime: text(20).min(1, "Please pick a time"),
-  discipline: optional(150),
-  educationLevel: optional(80),
-  institution: optional(150),
+  discipline: text(150).min(1, "Please enter your discipline / course of study"),
+  educationLevel: text(80).min(1, "Please choose your level of education"),
+  institution: text(150).min(1, "Please enter your school / institution"),
   interestedSkill: text(150).min(1, "Please choose a skill or course"),
-  existingSkills: optional(1000),
-  goals: optional(1000),
-  heardFrom: optional(60),
+  existingSkills: text(1000).min(1, "Tell us any digital or tech skills you have (or 'none yet')"),
+  goals: text(1000).min(1, "Tell us what you want to achieve"),
+  heardFrom: text(60).min(1, "Please tell us how you heard about us"),
   website: z.string().optional(), // honeypot: real people leave it empty
 });
 
