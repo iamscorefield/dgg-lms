@@ -10,6 +10,11 @@ export default function Footer() {
           <a href="/sitemap" className="hover:text-[#512d7c]">Sitemap</a>
           <a href="/contact" className="hover:text-[#512d7c]">Contact Us</a>
         </div>
+        <div className="mt-4 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-gray-600">
+          <a href="https://www.dglobalgrowthfield.com" target="_blank" rel="noopener" className="hover:text-[#512d7c]">D-Global Growthfield</a>
+          <a href="https://nexushub.dglobalgrowthfield.com" target="_blank" rel="noopener" className="hover:text-[#512d7c]">NexusHub</a>
+          <a href="https://www.linkedin.com/showcase/dgg-academy" target="_blank" rel="noopener" className="hover:text-[#512d7c]">DGG Academy on LinkedIn</a>
+        </div>
       </div>
     </footer>
   );

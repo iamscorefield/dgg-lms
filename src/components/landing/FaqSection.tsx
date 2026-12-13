@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 
-const FAQS = [
+// answerText: plain-text copy of a JSX answer, word for word, for the FAQPage
+// structured data (keep it in sync if the answer changes).
+export const FAQS: { question: string; answer: React.ReactNode; answerText?: string }[] = [
   {
     question:
       "1. How does DGG Academy structure its courses (Basic, Standard, and Advance)?",
@@ -29,6 +31,8 @@ const FAQS = [
   {
     question:
       "5. How do I earn a certificate, and how can employers verify my credentials?",
+    answerText:
+      "Certificates are earned through verified competence—not mere enrollment. To graduate and receive your official DGG certificate and transcript, you must complete required modules, achieve at least 75% across LMS assessments, maintain 80% attendance (for live cohorts), and pass your capstone project. Every issued certificate carries a unique serial number (e.g., DGG-TN-...) that employers can verify anytime on our Public Credential Verification Ledger.",
     answer: (
       <>
         Certificates are earned through verified competence—not mere enrollment.
@@ -74,6 +78,8 @@ const FAQS = [
   {
     question:
       "10. What are your payment options, installment rules, and refund policy?",
+    answerText:
+      "All tuition and bundle payments are processed securely online via Paystack (supporting cards, bank transfers, and USSD). Because digital enrollment immediately provisions cloud LMS infrastructure, course materials, and mentor capacity, all fees are non-refundable once portal access or live session links are issued—though verified emergencies may qualify for a one-time cohort deferral under our Terms of Service.",
     answer: (
       <>
         All tuition and bundle payments are processed securely online via
@@ -93,6 +99,24 @@ const FAQS = [
     ),
   },
 ];
+
+/** schema.org FAQPage built from the exact questions and answers above. */
+export function faqPageJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQS.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text:
+          item.answerText ??
+          (typeof item.answer === "string" ? item.answer : ""),
+      },
+    })),
+  };
+}
 
 export default function FaqSection() {
   return (

@@ -9,16 +9,38 @@ import LmsPopup from "@/components/LmsPopup";
 import { Toaster } from "react-hot-toast";
 import Script from "next/script";
 
-function LayoutShellInner({ children }: { children: React.ReactNode }) {
-  const pathname = usePathname();
-  const searchParams = useSearchParams();
+// The page itself is rendered exactly once, outside any Suspense boundary, so
+// the server HTML holds a single copy of it (it used to be sent twice: once
+// as a loading fallback and once as the real content).
+//
+// Embedded views (?embed=1 or ?modal=1, e.g. /terms inside the pending page
+// modal) hide the site chrome. A tiny script in the root layout marks <html>
+// with data-embed before first paint, and globals.css hides .site-chrome and
+// the top padding, so there is no flash and no extra render.
 
+function EmbedAwareExtras() {
+  const searchParams = useSearchParams();
   const isEmbedded =
     searchParams.get("embed") === "1" || searchParams.get("modal") === "1";
+  if (isEmbedded) return null;
 
-  // Routes or embedded views where header/nav/footer should be hidden
+  return (
+    <>
+      <LmsPopup isFreeUser={true} />
+      <Toaster position="top-center" />
+      <Script
+        src="https://js.paystack.co/v2/inline.js"
+        strategy="afterInteractive"
+      />
+    </>
+  );
+}
+
+export function LayoutShell({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+
+  // Routes where header/nav/footer should be hidden
   const hideChrome =
-    isEmbedded ||
     pathname.startsWith("/dashboard") ||
     pathname.startsWith("/admin") ||
     pathname.startsWith("/tutor") ||
@@ -27,13 +49,13 @@ function LayoutShellInner({ children }: { children: React.ReactNode }) {
   return (
     <div className="bg-white min-h-screen max-w-full overflow-x-hidden flex flex-col">
       {!hideChrome && (
-        <>
+        <div className="site-chrome">
           {/* Top header bar */}
           <TopHeader />
 
           {/* Main navbar below top header */}
           <NavBar />
-        </>
+        </div>
       )}
 
       {/* Push page content below fixed header + navbar on site pages */}
@@ -41,32 +63,21 @@ function LayoutShellInner({ children }: { children: React.ReactNode }) {
         className={
           hideChrome
             ? "flex-grow max-w-full"
-            : "flex-grow max-w-full pt-8 sm:pt-10"
+            : "site-main flex-grow max-w-full pt-8 sm:pt-10"
         }
       >
         {children}
       </main>
 
-      {!hideChrome && <Footer />}
-
-      {!isEmbedded && (
-        <>
-          <LmsPopup isFreeUser={true} />
-          <Toaster position="top-center" />
-          <Script
-            src="https://js.paystack.co/v2/inline.js"
-            strategy="afterInteractive"
-          />
-        </>
+      {!hideChrome && (
+        <div className="site-chrome">
+          <Footer />
+        </div>
       )}
-    </div>
-  );
-}
 
-export function LayoutShell({ children }: { children: React.ReactNode }) {
-  return (
-    <Suspense fallback={<div className="min-h-screen bg-white">{children}</div>}>
-      <LayoutShellInner>{children}</LayoutShellInner>
-    </Suspense>
+      <Suspense fallback={null}>
+        <EmbedAwareExtras />
+      </Suspense>
+    </div>
   );
 }

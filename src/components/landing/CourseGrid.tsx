@@ -19,6 +19,8 @@ export interface CourseModuleItem {
 
 export interface CourseItem {
   id: string;
+  /** Public info page: /courses/<slug> (set when loaded on the server). */
+  slug?: string;
   title: string;
   track: 'FREE' | 'PREP' | 'BUSINESS' | 'ADVANCE_SKILLS';
   level?: string;
@@ -38,6 +40,13 @@ const TRACK_TABS: { key: TrackKey; label: string }[] = [
   { key: 'PREP', label: 'PREP TRACK' },
   { key: 'BUSINESS', label: 'BUSINESS' },
   { key: 'ADVANCE_SKILLS', label: 'ADVANCE SKILLS' },
+];
+
+const TRACK_PAGE_LINKS = [
+  { href: '/tracks/free-foundation', label: 'Free Foundation' },
+  { href: '/tracks/prep', label: 'Prep Track' },
+  { href: '/tracks/business', label: 'Business Training' },
+  { href: '/tracks/advanced', label: 'Advanced Career Tracks' },
 ];
 
 const REAL_CATALOG_FALLBACK: CourseItem[] = [
@@ -486,13 +495,23 @@ function getMainModuleTierLabel(moduleIdxZeroBased: number): {
   };
 }
 
-export default function CourseGrid() {
+export default function CourseGrid({
+  initialCourses,
+}: {
+  /** Courses loaded on the server, so the cards are in the page HTML. */
+  initialCourses?: CourseItem[];
+} = {}) {
+  const hasInitial = !!initialCourses && initialCourses.length > 0;
   const [activeTab, setActiveTab] = useState<TrackKey>('ALL');
-  const [courses, setCourses] = useState<CourseItem[]>(REAL_CATALOG_FALLBACK);
-  const [loading, setLoading] = useState<boolean>(true);
+  const [courses, setCourses] = useState<CourseItem[]>(
+    hasInitial ? initialCourses : REAL_CATALOG_FALLBACK
+  );
+  const [loading, setLoading] = useState<boolean>(!hasInitial);
   const [selectedCourse, setSelectedCourse] = useState<CourseItem | null>(null);
 
   useEffect(() => {
+    // Already loaded on the server: nothing to fetch.
+    if (hasInitial) return;
     let isMounted = true;
 
     async function loadCoursesFromSupabase() {
@@ -570,7 +589,7 @@ export default function CourseGrid() {
     return () => {
       isMounted = false;
     };
-  }, []);
+  }, [hasInitial]);
 
   const visibleCourses = useMemo(() => {
     if (activeTab === 'ALL') {
@@ -661,7 +680,13 @@ export default function CourseGrid() {
                   </div>
 
                   <h3 className="mt-4 text-lg font-extrabold leading-snug text-[#2f1652] uppercase">
-                    {course.title}
+                    {course.slug ? (
+                      <Link href={`/courses/${course.slug}`} className="hover:text-[#512d7c]">
+                        {course.title}
+                      </Link>
+                    ) : (
+                      course.title
+                    )}
                   </h3>
 
                   <p className="mt-2.5 text-sm leading-relaxed text-slate-600 line-clamp-3">
@@ -682,6 +707,18 @@ export default function CourseGrid() {
             ))}
           </div>
         )}
+
+        <p className="mt-8 text-center text-xs sm:text-sm text-slate-600">
+          Browse every course by track:{' '}
+          {TRACK_PAGE_LINKS.map((t, i) => (
+            <span key={t.href}>
+              {i > 0 && ' · '}
+              <Link href={t.href} className="font-semibold text-[#512d7c] hover:underline">
+                {t.label}
+              </Link>
+            </span>
+          ))}
+        </p>
 
         {selectedCourse && selectedEnrollment && (
           <div

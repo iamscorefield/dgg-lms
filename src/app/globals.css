@@ -53,3 +53,15 @@ body {
 .overflow-x-auto::-webkit-scrollbar-thumb:hover {
   background-color: rgba(81, 45, 124, 0.6);
 }
+/* Site header/footer wrapper: no box of its own, so layout is unchanged.
+   Hidden in embedded views (?embed=1 / ?modal=1), flagged on <html> by the
+   inline script in app/layout.tsx before first paint. */
+.site-chrome {
+  display: contents;
+}
+html[data-embed="1"] .site-chrome {
+  display: none;
+}
+html[data-embed="1"] .site-main {
+  padding-top: 0;
+}

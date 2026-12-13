@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { publicPageMeta } from "@/lib/seo";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = publicPageMeta({
   title: "Terms of Service | D-Global Growthfield Limited",
   description:
     "Comprehensive terms governing D-Global Growthfield, DGG Academy LMS, NexHub Community, Campus Media Streaming, and Enterprise Technology Retainers.",
-};
+  path: "/terms",
+});
 
 const SECTIONS = [
   { id: "scope", title: "01. Ecosystem Scope & Authority" },

@@ -40,6 +40,14 @@ function CountdownStrip({
   timeLeft: TimeLeft | null;
   accent: "purple" | "gold";
 }) {
+  // Date passed (or none set): hide the timer instead of showing 00s.
+  if (
+    !timeLeft ||
+    timeLeft.days + timeLeft.hours + timeLeft.minutes + timeLeft.seconds === 0
+  ) {
+    return null;
+  }
+
   const boxClass =
     accent === "purple"
       ? "bg-[#512d7c] text-white"
@@ -52,13 +60,16 @@ function CountdownStrip({
       </p>
       <div className="grid grid-cols-4 gap-2 text-center">
         {[
-          { unit: "Days", val: timeLeft?.days ?? 0 },
-          { unit: "Hrs", val: timeLeft?.hours ?? 0 },
-          { unit: "Min", val: timeLeft?.minutes ?? 0 },
-          { unit: "Sec", val: timeLeft?.seconds ?? 0 },
+          { unit: "Days", val: timeLeft.days },
+          { unit: "Hrs", val: timeLeft.hours },
+          { unit: "Min", val: timeLeft.minutes },
+          { unit: "Sec", val: timeLeft.seconds },
         ].map((item) => (
           <div key={item.unit} className={`rounded-xl py-2 px-1 ${boxClass}`}>
-            <div className="text-base sm:text-lg font-black leading-none tabular-nums">
+            <div
+              className="text-base sm:text-lg font-black leading-none tabular-nums"
+              suppressHydrationWarning
+            >
               {String(item.val).padStart(2, "0")}
             </div>
             <div className="text-[9px] font-bold uppercase tracking-wider opacity-85 mt-1">
@@ -72,10 +83,15 @@ function CountdownStrip({
 }
 
 export default function TrainingSchedule() {
-  const [internshipCountdown, setInternshipCountdown] =
-    useState<TimeLeft | null>(null);
-  const [volunteerCountdown, setVolunteerCountdown] =
-    useState<TimeLeft | null>(null);
+  // Computed on first render (server too), so the page HTML shows the real
+  // countdown instead of 00s; the interval below keeps it ticking.
+  const [internshipCountdown, setInternshipCountdown] = useState<TimeLeft>(
+    () => calculateTimeLeft(INTERNSHIP_TARGET, new Date())
+  );
+  const [volunteerCountdown, setVolunteerCountdown] = useState<TimeLeft>(() => {
+    const now = new Date();
+    return calculateTimeLeft(getNextEndOfFebruary(now), now);
+  });
 
   useEffect(() => {
     const updateTimers = () => {

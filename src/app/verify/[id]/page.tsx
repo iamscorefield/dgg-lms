@@ -1,6 +1,14 @@
+import type { Metadata } from "next";
 import { createAdminClient } from "@/lib/supabase-admin";
+import { NOINDEX } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
+
+// One person's certificate result: keep it out of search results.
+export const metadata: Metadata = {
+  title: "Certificate Verification Result | DGG Academy",
+  robots: NOINDEX,
+};
 
 interface VerifyPageProps {
   params: Promise<{

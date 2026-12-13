@@ -122,6 +122,7 @@ export default function TutorsSectionClient({
                         <img
                           src={tutor.avatar_url}
                           alt={tutor.full_name}
+                          loading="lazy"
                           className="h-full w-full object-cover"
                         />
                       ) : (
@@ -206,6 +207,7 @@ export default function TutorsSectionClient({
                     <img
                       src={activeTutor.avatar_url}
                       alt={activeTutor.full_name}
+                      loading="lazy"
                       className="h-full w-full object-cover"
                     />
                   ) : (

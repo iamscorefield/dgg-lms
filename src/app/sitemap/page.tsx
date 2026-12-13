@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { publicPageMeta } from "@/lib/seo";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = publicPageMeta({
   title: "Platform Sitemap & Ecosystem Directory | DGG Academy",
   description:
     "Comprehensive architectural sitemap of DGG Academy, LMS course tracks, 4-month internship engine, enterprise services, and campus streaming nodes.",
-};
+  path: "/sitemap",
+});
 
 interface MapItem {
   title: string;

@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { publicPageMeta } from "@/lib/seo";
 import Link from "next/link";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = publicPageMeta({
   title: "Privacy Policy | D-Global Growthfield Limited",
   description:
     "Data privacy and protection framework governing D-Global Growthfield Limited, DGG Academy, Youth Nexus, and our talent deployment pipelines under NDPA & NDPR regulations.",
-};
+  path: "/privacy",
+});
 
 const SECTIONS = [
   { id: "overview", title: "01. Governance & Regulatory Framework" },

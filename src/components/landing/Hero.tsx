@@ -6,21 +6,21 @@ import { useEffect, useState } from "react";
 // --- EXPANDED HIGH-FIDELITY LMS CONTENT BLUEPRINTS ---
 const featureSlides = [
   { 
-    src: "/images/feature-1.jpg", 
+    src: "/images/feature-1.webp", 
     alt: "Self-Paced Portal Video Engine",
     label: "Model 1",
     badge: "👨🏽‍💻 Recorded Lessons & Quizzes",
     metric: "Lifetime Access Archive"
   },
   { 
-    src: "/images/feature-2.jpg", 
+    src: "/images/feature-2.webp", 
     alt: "Interactive Live Cohort Hub",
     label: "Model 2",
     badge: "🧑‍🧑‍🧒‍🧒 Batch Live Zoom Syncs",
     metric: "Mon, Wed, Thu & Saturday Classes"
   },
   { 
-    src: "/images/feature-3.jpg", 
+    src: "/images/feature-3.webp", 
     alt: "One-on-One Dedicated Mentor",
     label: "Model 3",
     badge: "👥 1:1 Private Mentorship Track",
