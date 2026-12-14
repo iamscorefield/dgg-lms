@@ -27,6 +27,12 @@ export const metadata: Metadata = {
 const EMBED_FLAG_SCRIPT =
   "try{if(/[?&](embed|modal)=1(&|$)/.test(location.search))document.documentElement.setAttribute('data-embed','1')}catch(e){}";
 
+// Google Consent Mode v2: everything denied until the visitor accepts on the
+// cookie banner. gtag.js itself is only loaded after consent (src/lib/analytics.ts).
+const CONSENT_DEFAULT_SCRIPT =
+  "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;" +
+  "gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});";
+
 export default function RootLayout({
   children,
 }: {
@@ -36,6 +42,7 @@ export default function RootLayout({
     <html lang="en" className={inter.className} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: EMBED_FLAG_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: CONSENT_DEFAULT_SCRIPT }} />
       </head>
       <body suppressHydrationWarning>
         <LayoutShell>{children}</LayoutShell>

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import { track } from "@/lib/analytics";
 
 type TimeLeft = {
   days: number;
@@ -181,6 +182,7 @@ export default function TrainingSchedule() {
 
               <a
                 href="https://apply.dglobalgrowthfield.com/internship/"
+                onClick={() => track("internship_click")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full block text-center py-3.5 bg-white hover:bg-[#512d7c] border border-slate-200 text-slate-800 hover:text-white font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-2xs cursor-pointer"
@@ -239,6 +241,7 @@ export default function TrainingSchedule() {
 
               <a
                 href="https://apply.dglobalgrowthfield.com/Volunteer/"
+                onClick={() => track("volunteer_click")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full block text-center py-3.5 bg-white hover:bg-[#512d7c] border border-slate-200 text-slate-800 hover:text-white font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-2xs cursor-pointer"

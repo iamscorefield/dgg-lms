@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { createClient } from '@supabase/supabase-js';
+import { track as trackEvent, trackLabel } from '@/lib/analytics';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
 const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
@@ -864,7 +865,14 @@ export default function CourseGrid({
                             href={`/signup?track=advance-skills&tier=${tier.key}&course=${encodeURIComponent(
                               selectedCourse.title
                             )}`}
-                            onClick={() => setSelectedCourse(null)}
+                            onClick={() => {
+                              trackEvent('enrol_click', {
+                                course_name: selectedCourse.title,
+                                track: trackLabel(selectedCourse.track),
+                                tier: tier.key,
+                              });
+                              setSelectedCourse(null);
+                            }}
                             className={`mt-4 inline-flex items-center justify-center rounded-lg px-3 py-2.5 text-[11px] font-bold uppercase tracking-wider transition ${
                               tier.featured
                                 ? 'bg-[#512d7c] hover:bg-[#3f2162] text-white'
@@ -939,7 +947,13 @@ export default function CourseGrid({
 
                 <Link
                   href={selectedEnrollment.href}
-                  onClick={() => setSelectedCourse(null)}
+                  onClick={() => {
+                    trackEvent('enrol_click', {
+                      course_name: selectedCourse.title,
+                      track: trackLabel(selectedCourse.track),
+                    });
+                    setSelectedCourse(null);
+                  }}
                   className="inline-flex items-center justify-center rounded-xl bg-[#512d7c] hover:bg-[#3f2162] text-white font-bold text-xs tracking-wider uppercase px-5 py-3 shadow-sm transition"
                 >
                   {selectedEnrollment.buttonText}

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@/lib/analytics";
 import {
   Search,
   ShieldCheck,
@@ -68,6 +69,11 @@ export default function CertificateVerificationPage() {
         { cache: "no-store" }
       );
       const payload = await res.json();
+
+      // GA4: only whether a record was found, never the certificate number.
+      track("certificate_verify", {
+        result: payload.source === "lms" || payload.source === "admin" ? "found" : "not_found",
+      });
 
       // PATH A: LMS AUTOMATED SYSTEM VERIFICATION
       const lmsData = payload.source === "lms" ? payload.certification : null;

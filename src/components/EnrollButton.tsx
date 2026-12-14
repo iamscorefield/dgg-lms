@@ -4,6 +4,7 @@
 import { useState } from "react";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
+import { track, trackLabel } from "@/lib/analytics";
 
 export type MainTierKey = "basic" | "standard" | "advance";
 
@@ -165,6 +166,22 @@ export function EnrollButton({
           confirmPayment(paidRef).then((confirmed) => {
             toast.dismiss("pay-confirm");
             if (confirmed) {
+              // GA4 purchase: verified payment only, no personal or card data.
+              track("purchase", {
+                transaction_id: paidRef,
+                value: priceToCharge,
+                currency: "NGN",
+                items: [
+                  {
+                    item_id: String(courseId),
+                    item_name: String(course.title ?? `Course ${courseId}`),
+                    item_category: trackLabel(course.course_type),
+                    item_variant: isMainCourse && selectedTier ? selectedTier : undefined,
+                    price: priceToCharge,
+                    quantity: 1,
+                  },
+                ],
+              });
               toast.success(
                 isUpgrade
                   ? `Upgraded to ${selectedTier?.toUpperCase()} tier! Modules unlocked.`

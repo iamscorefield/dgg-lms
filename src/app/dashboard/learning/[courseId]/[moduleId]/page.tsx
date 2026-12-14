@@ -9,6 +9,7 @@ import { Timer, BookOpen, HelpCircle, ShieldCheck, X, Layers, Lock } from "lucid
 import LessonBook, { type BookSlide } from "@/components/lesson-book/LessonBook";
 import QuizResults, { type QuizResult } from "@/components/lesson-book/QuizResults";
 import { errorMessage } from "@/lib/errors";
+import { track as gaTrack, trackLabel as gaTrackLabel } from "@/lib/analytics";
 
 type Lesson = {
   id: number;
@@ -153,6 +154,35 @@ export default function LearningModulePage() {
     const match = moduleInfo.title.match(/Module\s+(\d+)/i);
     return match ? match[1] : "1";
   }, [moduleInfo, modulePositionNumber]);
+
+  // GA4 course_complete: fires when every module of the course is finished
+  // (same rule as the course page: lessons + assessments completed). Analytics
+  // only: it reads progress, never writes, and errors are ignored.
+  async function trackCourseCompleteIfDone() {
+    try {
+      if (!userId || !courseId) return;
+      const { data: mods } = await supabase
+        .from("course_modules")
+        .select("id")
+        .eq("course_id", Number(courseId));
+      const ids = (mods ?? []).map((m) => m.id);
+      if (ids.length === 0) return;
+      const { data: rows } = await supabase
+        .from("user_module_progress")
+        .select("module_id, lessons_completed, assessments_completed")
+        .eq("user_id", userId)
+        .in("module_id", ids);
+      const done = (rows ?? []).filter((r) => r.lessons_completed && r.assessments_completed).length;
+      if (done >= ids.length) {
+        gaTrack("course_complete", {
+          course_name: courseInfo?.title ?? "",
+          track: gaTrackLabel(courseInfo?.course_type),
+        });
+      }
+    } catch {
+      // analytics must never affect learning
+    }
+  }
 
   async function updateProgress(update: Partial<Progress>) {
     if (!progress || !userId || isModuleLockedByTier) return;
@@ -600,6 +630,7 @@ export default function LearningModulePage() {
           // Certificates are issued by an admin, never by the browser; this only records completion.
           await updateProgress({ current_assessment_index: assessments.length - 1, assessments_completed: true });
           await syncEnrollmentLedger(true, currentLesson ? String(currentLesson.id) : "final_node");
+          void trackCourseCompleteIfDone();
         } else {
           await updateProgress({ current_assessment_index: activeQuizIndex + 1 });
         }
@@ -629,10 +660,18 @@ export default function LearningModulePage() {
     const nextIndex = progress.current_lesson_index + 1;
     const currentId = currentLesson ? String(currentLesson.id) : "unknown_node";
 
+    // GA4: lesson finished (no lesson content, no user ID).
+    gaTrack("lesson_complete", {
+      course_name: courseInfo?.title ?? "",
+      module_number: Number(derivedModuleNumberString) || 1,
+      lesson_number: progress.current_lesson_index + 1,
+    });
+
     if (nextIndex >= lessons.length) {
       await updateProgress({ current_lesson_index: lessons.length - 1, lessons_completed: true });
       await syncEnrollmentLedger(true, currentId);
       if (assessments.length > 0) setActiveTab("assessment");
+      else void trackCourseCompleteIfDone();
     } else {
       await updateProgress({ current_lesson_index: nextIndex });
       await syncEnrollmentLedger(false, currentId);

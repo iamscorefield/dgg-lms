@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
+import { track } from "@/lib/analytics";
 
 export default function AuthCallbackPage() {
   const router = useRouter();
@@ -23,6 +24,12 @@ export default function AuthCallbackPage() {
           router.replace("/login");
           return;
         }
+
+        // GA4: a Google account created in the last 2 minutes is a new sign-up.
+        const provider = String(user.app_metadata?.provider ?? "google");
+        const isNewAccount =
+          Date.now() - new Date(user.created_at).getTime() < 2 * 60 * 1000;
+        track(isNewAccount ? "sign_up" : "login", { method: provider });
 
         let signupRole: "student" | "tutor" | null = null;
         if (typeof window !== "undefined") {

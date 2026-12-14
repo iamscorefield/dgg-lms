@@ -4,6 +4,7 @@ import { useState } from "react";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
+import { track } from "@/lib/analytics";
 
 export default function BusinessIntroPage() {
   const [loading, setLoading] = useState(false);
@@ -80,6 +81,15 @@ export default function BusinessIntroPage() {
           })
             .then((res) => {
               toast.dismiss("pay-confirm");
+              if (res.ok) {
+                // GA4 purchase: verified payment only, no personal or card data.
+                track("purchase", {
+                  transaction_id: response?.reference ?? "",
+                  value: amount,
+                  currency: "NGN",
+                  items: [{ item_id: "business", item_name: "Business Training Package", item_category: "business", price: amount, quantity: 1 }],
+                });
+              }
               toast.success(
                 res.ok
                   ? "Payment successful! Your DGG Business Tier enrollment is active."

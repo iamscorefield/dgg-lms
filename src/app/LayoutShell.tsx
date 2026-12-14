@@ -8,6 +8,8 @@ import TopHeader from "@/components/TopHeader";
 import LmsPopup from "@/components/LmsPopup";
 import { Toaster } from "react-hot-toast";
 import Script from "next/script";
+import AnalyticsTracker from "@/components/analytics/AnalyticsTracker";
+import CookieBanner from "@/components/analytics/CookieBanner";
 
 // The page itself is rendered exactly once, outside any Suspense boundary, so
 // the server HTML holds a single copy of it (it used to be sent twice: once
@@ -26,6 +28,9 @@ function EmbedAwareExtras() {
 
   return (
     <>
+      {/* GA4 (only after cookie consent) */}
+      <AnalyticsTracker />
+      <CookieBanner />
       <LmsPopup isFreeUser={true} />
       <Toaster position="top-center" />
       <Script

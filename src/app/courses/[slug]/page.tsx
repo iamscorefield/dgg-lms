@@ -14,6 +14,9 @@ import {
 import { BUNDLE_PRICES_NGN } from "@/lib/payments";
 import { publicPageMeta, SITE_NAME, SITE_URL, PARENT_ORG } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
+import TrackOnView from "@/components/analytics/TrackOnView";
+import TrackedLink from "@/components/analytics/TrackedLink";
+import { trackLabel } from "@/lib/analytics";
 
 export const revalidate = 3600;
 
@@ -106,6 +109,8 @@ export default async function CoursePage({ params }: Props) {
         : "Tiered pricing"
       : track.pricing;
 
+  const gaParams = { course_name: course.title, track: trackLabel(course.type) };
+
   const enrolHref = isMain
     ? `${track.signupHref}&course=${encodeURIComponent(course.title)}`
     : track.signupHref;
@@ -113,6 +118,7 @@ export default async function CoursePage({ params }: Props) {
   return (
     <div className="bg-white">
       <JsonLd data={courseJsonLd(course)} />
+      <TrackOnView event="course_view" params={gaParams} />
 
       {/* HERO */}
       <section className="bg-gradient-to-b from-[#512d7c]/[0.06] to-white px-4 sm:px-6 lg:px-8 pt-16 pb-10">
@@ -138,12 +144,14 @@ export default async function CoursePage({ params }: Props) {
           </p>
 
           <div className="mt-7 flex flex-wrap gap-3">
-            <Link
+            <TrackedLink
+              event="enrol_click"
+              params={gaParams}
               href={enrolHref}
               className="inline-flex items-center justify-center rounded-xl bg-[#512d7c] hover:bg-[#3f2162] text-white font-bold text-sm tracking-wider uppercase px-6 py-3.5 shadow-sm transition"
             >
               {course.type === "free" ? "Start Free →" : "Start / Enrol →"}
-            </Link>
+            </TrackedLink>
             <Link
               href={`/tracks/${track.slug}`}
               className="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white hover:border-[#512d7c] text-[#2f1652] font-bold text-sm tracking-wider uppercase px-6 py-3.5 transition"
@@ -215,12 +223,14 @@ export default async function CoursePage({ params }: Props) {
                           {tier.modules}
                         </p>
                       </div>
-                      <Link
+                      <TrackedLink
+                        event="enrol_click"
+                        params={{ ...gaParams, tier: tier.key }}
                         href={`${track.signupHref}&tier=${tier.key}&course=${encodeURIComponent(course.title)}`}
                         className="mt-4 inline-flex items-center justify-center rounded-lg bg-[#f2b42c] hover:bg-[#e0a51a] text-black px-3 py-2.5 text-[11px] font-bold uppercase tracking-wider transition"
                       >
                         Enrol ({tier.name}) →
-                      </Link>
+                      </TrackedLink>
                     </div>
                   ))}
                 </div>
@@ -268,12 +278,14 @@ export default async function CoursePage({ params }: Props) {
                   <dd className="text-slate-900 font-semibold">{priceLine}</dd>
                 </div>
               </dl>
-              <Link
+              <TrackedLink
+                event="enrol_click"
+                params={gaParams}
                 href={enrolHref}
                 className="block w-full text-center rounded-xl bg-[#512d7c] hover:bg-[#3f2162] text-white font-bold text-xs tracking-wider uppercase px-5 py-3 transition"
               >
                 {course.type === "free" ? "Start Free →" : "Start / Enrol →"}
-              </Link>
+              </TrackedLink>
             </div>
           </aside>
         </div>

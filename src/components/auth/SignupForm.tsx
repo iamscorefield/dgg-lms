@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import toast from "react-hot-toast";
 import type { RoleChoice } from "@/app/(auth)/signup/page";
 import { HEARD_FROM } from "@/lib/onboarding-config";
+import { track } from "@/lib/analytics";
 
 interface SignupFormProps {
   initialRole?: RoleChoice;
@@ -74,6 +75,8 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
       setLoading(false);
       return;
     }
+
+    track("sign_up", { method: "email", account_type: isTutor ? "tutor" : "student" });
 
     toast.success(
       isTutor

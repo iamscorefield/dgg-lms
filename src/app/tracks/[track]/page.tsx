@@ -6,6 +6,9 @@ import type { Metadata } from "next";
 import { TRACKS, trackBySlug, getPublicCourses } from "@/lib/public-courses";
 import { publicPageMeta, SITE_NAME, SITE_URL } from "@/lib/seo";
 import JsonLd from "@/components/seo/JsonLd";
+import TrackOnView from "@/components/analytics/TrackOnView";
+import TrackedLink from "@/components/analytics/TrackedLink";
+import { trackLabel } from "@/lib/analytics";
 
 export const revalidate = 3600;
 export const dynamicParams = false;
@@ -50,6 +53,7 @@ export default async function TrackPage({ params }: Props) {
   return (
     <div className="bg-white">
       <JsonLd data={itemList} />
+      <TrackOnView event="track_view" params={{ track: trackLabel(track.type) }} />
 
       <section className="bg-gradient-to-b from-[#512d7c]/[0.06] to-white px-4 sm:px-6 lg:px-8 pt-16 pb-10">
         <div className="max-w-5xl mx-auto">
@@ -81,12 +85,14 @@ export default async function TrackPage({ params }: Props) {
             </div>
           </dl>
 
-          <Link
+          <TrackedLink
+            event="enrol_click"
+            params={{ course_name: `${track.shortName} (all courses)`, track: trackLabel(track.type) }}
             href={track.signupHref}
             className="mt-7 inline-flex items-center justify-center rounded-xl bg-[#512d7c] hover:bg-[#3f2162] text-white font-bold text-sm tracking-wider uppercase px-6 py-3.5 shadow-sm transition"
           >
             {track.type === "free" ? "Start Free →" : "Start / Enrol →"}
-          </Link>
+          </TrackedLink>
         </div>
       </section>
 

@@ -4,6 +4,7 @@ import { useState } from "react";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
+import { track } from "@/lib/analytics";
 
 export default function PrepIntroPage() {
   const [loading, setLoading] = useState(false);
@@ -81,6 +82,15 @@ export default function PrepIntroPage() {
           })
             .then((res) => {
               toast.dismiss("pay-confirm");
+              if (res.ok) {
+                // GA4 purchase: verified payment only, no personal or card data.
+                track("purchase", {
+                  transaction_id: response?.reference ?? "",
+                  value: amount,
+                  currency: "NGN",
+                  items: [{ item_id: "prep", item_name: "DGG Prep Package", item_category: "prep", price: amount, quantity: 1 }],
+                });
+              }
               toast.success(
                 res.ok
                   ? "Payment successful! Your DGG Prep enrollment is active."

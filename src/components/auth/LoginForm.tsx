@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { createBrowser } from '@/lib/supabase-client';
 import { useRouter } from 'next/navigation';
 import toast from 'react-hot-toast';
+import { track } from '@/lib/analytics';
 
 export default function LoginForm() {
   const [email, setEmail] = useState('');
@@ -27,6 +28,8 @@ export default function LoginForm() {
       setLoading(false);
       return;
     }
+
+    track('login', { method: 'email' });
 
     try {
       // 2. 🛡️ MFA ASSURANCE INTERCEPTOR

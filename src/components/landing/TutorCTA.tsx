@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { track } from "@/lib/analytics";
 
 const instructorPerks = [
   "Monetize your technical experience through highly competitive hourly or cohort instruction tracks",
@@ -81,6 +82,7 @@ export default function TutorCTA() {
                 {/* Refined Target Action Link Button Anchor */}
                 <a
                   href="/signup?role=tutor"
+                  onClick={() => track("tutor_apply_click")}
                   className="w-full block text-center py-4 bg-[#512d7c] hover:bg-[#3d225d] text-white font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-md decoration-none cursor-pointer transform hover:scale-[1.02]"
                 >
                   Apply as Tutor
