@@ -160,7 +160,8 @@ export default function TutorAssignedStudentsPage() {
         access_tier: enr?.access_tier || null,
         unlocked_modules: enr?.unlocked_modules ?? 0,
         student_name: prof?.full_name || `Student #${a.enrollment_id}`,
-        student_email: prof?.email || "",
+        // Teen Programme logins have no real email; show the programme instead.
+        student_email: prof?.email?.endsWith(".invalid") ? "Teen Programme" : prof?.email || "",
         course_title: crs?.title || `Course #${enr?.course_id ?? "—"}`,
       };
     });

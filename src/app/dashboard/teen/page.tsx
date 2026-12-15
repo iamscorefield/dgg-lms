@@ -84,7 +84,8 @@ export default async function TeenDashboard() {
               )}
               <div className="space-y-4">
                 {mine.map((c) => (
-                  <Link key={c.id} href={`/dashboard/learning/${c.id}`} className="block group">
+                  <div key={c.id}>
+                  <Link href={`/dashboard/learning/${c.id}`} className="block group">
                     <div className="flex justify-between text-gray-900 font-semibold group-hover:text-[#512d7c]">
                       <span>{c.title}</span>
                       <span>{c.pct}%</span>
@@ -97,6 +98,10 @@ export default async function TeenDashboard() {
                       {c.pct === 0 ? "Start" : "Continue"} →
                     </p>
                   </Link>
+                  <Link href={`/dashboard/teen/class/${c.id}`} className="text-xs font-bold text-[#512d7c] underline">
+                    {young ? "Talk to my class" : "Class chat"}
+                  </Link>
+                  </div>
                 ))}
               </div>
               {mine.length > 0 && (

@@ -73,7 +73,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
             .select(`
               enrollments(
                 student_id,
-                student:profiles!student_id(full_name),
+                student:profiles!student_id(full_name, role),
                 courses(title)
               )
             `)
@@ -84,6 +84,8 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
               .map((item) => {
                 const enrollment = item.enrollments;
                 if (!enrollment || !enrollment.student_id) return null;
+                // Teen Programme learners: class channel only, never private chat.
+                if (enrollment.student?.role === "teen") return null;
                 return {
                   id: enrollment.student_id,
                   name: enrollment.student?.full_name || "DGG Student",

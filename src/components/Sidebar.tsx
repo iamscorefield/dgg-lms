@@ -258,6 +258,12 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                   >
                     Peer Group Forum
                   </a>
+                  <a
+                    href="/dashboard/tutor/teens"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    Teen Programme
+                  </a>
                   <Link
                     href="/dashboard/tutor/resources"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
