@@ -49,7 +49,8 @@ export function LayoutShell({ children }: { children: React.ReactNode }) {
     pathname.startsWith("/dashboard") ||
     pathname.startsWith("/admin") ||
     pathname.startsWith("/tutor") ||
-    pathname.startsWith("/pending-approval");
+    pathname.startsWith("/pending-approval") ||
+    pathname.startsWith("/family");
 
   return (
     <div className="bg-white min-h-screen max-w-full overflow-x-hidden flex flex-col">

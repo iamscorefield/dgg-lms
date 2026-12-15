@@ -10,7 +10,7 @@ import toast from "react-hot-toast";
 import PolicyAgreement, { PENDING_POLICY_KEY } from "@/components/auth/PolicyAgreement";
 import { acceptedVersions } from "@/lib/policies";
 
-export type RoleChoice = "student" | "tutor";
+export type RoleChoice = "student" | "tutor" | "parent";
 
 export default function SignupPage() {
   const supabase = createBrowser();
@@ -19,6 +19,11 @@ export default function SignupPage() {
   const [roleChoice, setRoleChoice] = useState<RoleChoice>("student");
   // Shared by the Google button and the email form (one choice, two boxes).
   const [agreed, setAgreed] = useState(false);
+  // Parents agree to a different set of policies, so ask again on a change.
+  const chooseRole = (r: RoleChoice) => {
+    setRoleChoice(r);
+    setAgreed(false);
+  };
 
   const handleScrollToForm = () => {
     const el = document.getElementById("signup-form");
@@ -119,7 +124,7 @@ export default function SignupPage() {
               <div className="flex gap-4 justify-center">
                 <button
                   type="button"
-                  onClick={() => setRoleChoice("student")}
+                  onClick={() => chooseRole("student")}
                   className={`px-4 py-2 rounded-full border text-sm font-medium ${
                     roleChoice === "student"
                       ? "bg-[#512d7c] text-white border-[#512d7c]"
@@ -130,7 +135,7 @@ export default function SignupPage() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => setRoleChoice("tutor")}
+                  onClick={() => chooseRole("tutor")}
                   className={`px-4 py-2 rounded-full border text-sm font-medium ${
                     roleChoice === "tutor"
                       ? "bg-[#512d7c] text-white border-[#512d7c]"
@@ -139,11 +144,30 @@ export default function SignupPage() {
                 >
                   Tutor
                 </button>
+                <button
+                  type="button"
+                  onClick={() => chooseRole("parent")}
+                  className={`px-4 py-2 rounded-full border text-sm font-medium ${
+                    roleChoice === "parent"
+                      ? "bg-[#512d7c] text-white border-[#512d7c]"
+                      : "bg-white text-[#512d7c] border-gray-300"
+                  }`}
+                >
+                  Parent
+                </button>
               </div>
+              {roleChoice === "parent" && (
+                <p className="mt-3 text-sm text-gray-600">
+                  For the Teen Programme (ages 7–17). You create the account, then add each child
+                  with their own PIN. Learners aged 18+ sign up as a Student.
+                </p>
+              )}
             </div>
           </div>
 
-          {/* Social / Email options */}
+          {/* Social / Email options (parents sign up by email, with a phone number) */}
+          {roleChoice !== "parent" && (
+          <>
           <div className="space-y-4 mt-4">
             <PolicyAgreement id="agree-oauth" checked={agreed} onChange={setAgreed} />
 
@@ -175,6 +199,8 @@ export default function SignupPage() {
           </div>
 
           <div className="text-center text-black my-4">or</div>
+          </>
+          )}
 
           {/* Email form section */}
           <div id="signup-form">

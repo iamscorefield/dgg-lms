@@ -4,6 +4,8 @@
 //      admin                         -> everywhere
 //      tutor (active + terms)        -> /dashboard/tutor/*
 //      student (active)              -> student pages (everything else)
+//      teen (Teen Programme)         -> /dashboard/teen, course player, certificates
+//      parent                        -> /family (no dashboard pages)
 //      anyone not approved yet       -> /dashboard, which routes them to their
 //                                       pending / approval page
 // Data access is still enforced separately by Row Level Security.
@@ -48,10 +50,14 @@ export async function proxy(req: NextRequest) {
     data: { user },
   } = await supabase.auth.getUser();
 
+  const path = req.nextUrl.pathname;
+
+  // /family pages check the signed family cookie and PINs themselves (the
+  // profile picker also works for a signed-in child); only refresh here.
+  if (path === "/family" || path.startsWith("/family/")) return res;
+
   // Signed-out visitors never reach dashboard pages.
   if (!user) return redirectTo(req, "/login");
-
-  const path = req.nextUrl.pathname;
 
   // /dashboard itself is the router; it sends everyone to the right place.
   if (path === "/dashboard" || path === "/dashboard/") return res;
@@ -76,6 +82,16 @@ export async function proxy(req: NextRequest) {
 
   if (inAdmin) return redirectTo(req, "/dashboard");
 
+  if (role === "parent") return redirectTo(req, "/family");
+
+  if (role === "teen") {
+    const inTeen = path.startsWith("/dashboard/teen");
+    if (!active) return inTeen ? res : redirectTo(req, "/dashboard/teen");
+    const allowed =
+      inTeen || path.startsWith("/dashboard/learning/") || path.startsWith("/dashboard/certificates");
+    return allowed ? res : redirectTo(req, "/dashboard/teen");
+  }
+
   if (role === "tutor") {
     if (!active || !profile?.terms_accepted_at) return redirectTo(req, "/pending-approval");
     return inTutor ? res : redirectTo(req, "/dashboard/tutor");
@@ -94,5 +110,5 @@ export async function proxy(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/dashboard/:path*"],
+  matcher: ["/dashboard/:path*", "/family", "/family/:path*"],
 };

@@ -224,6 +224,12 @@ export default function LoginPage() {
               Get started
             </a>
           </p>
+          <p className="text-center text-black mt-2 text-sm">
+            Teen Programme learner?{" "}
+            <a href="/teen-login" className="text-[#512d7c] font-bold hover:underline">
+              Sign in with your username and PIN
+            </a>
+          </p>
         </div>
       </div>
     </div>

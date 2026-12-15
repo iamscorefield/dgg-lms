@@ -32,6 +32,12 @@ export async function POST(req) {
       return NextResponse.json({ error: 'No target email found in database payload' }, { status: 400 });
     }
 
+    // Teen Programme child accounts use a placeholder address with no inbox;
+    // their parent already got the welcome email. Nothing to send or track.
+    if (payload.record?.role === 'teen' || /\.invalid$/i.test(email)) {
+      return NextResponse.json({ skipped: 'teen account' });
+    }
+
     // Alert the onboarding team (3 emails) and add the person to the
     // Onboarding Tracker. Never blocks or breaks the welcome email.
     await notifyNewSignup(payload.record);

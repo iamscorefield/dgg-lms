@@ -36,6 +36,14 @@ export default async function Dashboard() {
     redirect("/dashboard/admin");
   }
 
+  if (role === "parent") {
+    redirect("/family");
+  }
+
+  if (role === "teen") {
+    redirect("/dashboard/teen");
+  }
+
   if (role === "pending_tutor") {
     redirect("/pending-approval");
   }

@@ -79,7 +79,9 @@ export default function LmsPopup({ isFreeUser = true }: LmsPopupProps) {
   const isInsideDashboard = 
     pathname.startsWith('/dashboard') || 
     pathname.startsWith('/classroom') ||
-    pathname.startsWith('/admin');
+    pathname.startsWith('/admin') ||
+    pathname.startsWith('/family') ||
+    pathname.startsWith('/teen-login');
 
 
   useEffect(() => {

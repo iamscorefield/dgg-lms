@@ -41,6 +41,9 @@ export default function SignupForm({
   const [qualifications, setQualifications] = useState("");
   const [motivation, setMotivation] = useState("");
 
+  // Parent (Teen Programme) field
+  const [parentPhone, setParentPhone] = useState("");
+
   const [heardFrom, setHeardFrom] = useState("");
 
   const [loading, setLoading] = useState(false);
@@ -65,18 +68,28 @@ export default function SignupForm({
     // and the tutor application at account creation. This works even though
     // the user is not logged in until they confirm their email.
     const isTutor = roleChoice === "tutor";
+    const isParent = roleChoice === "parent";
+    if (isParent && !/^\+?[0-9 ()-]{7,20}$/.test(parentPhone.trim())) {
+      toast.error("Please enter a valid phone number.");
+      setLoading(false);
+      return;
+    }
     const { data: authData, error: authError } = await supabase.auth.signUp({
       email,
       password,
       options: {
         data: {
           full_name: fullName,
-          role: isTutor ? "pending_tutor" : "student",
+          role: isTutor ? "pending_tutor" : isParent ? "parent" : "student",
           heard_from: heardFrom,
           // Saved to policy_acceptances by a database trigger.
-          accepted_policies: acceptedVersions(["terms", "privacy"]),
+          accepted_policies: acceptedVersions(
+            isParent ? ["terms", "privacy", "safeguarding"] : ["terms", "privacy"]
+          ),
           ...(isTutor
             ? { experience, qualifications, motivation }
+            : isParent
+            ? { parent_phone: parentPhone.trim(), whatsapp_number: parentPhone.trim() }
             : {
                 whatsapp_number: whatsappNumber,
                 institution_name: institutionName,
@@ -94,7 +107,10 @@ export default function SignupForm({
       return;
     }
 
-    track("sign_up", { method: "email", account_type: isTutor ? "tutor" : "student" });
+    track("sign_up", {
+      method: "email",
+      account_type: isTutor ? "tutor" : isParent ? "parent" : "student",
+    });
 
     toast.success(
       isTutor
@@ -245,6 +261,25 @@ export default function SignupForm({
         </div>
       )}
 
+      {roleChoice === "parent" && (
+        <div>
+          <label className="block text-lg font-bold text-[#512d7c] mb-2">
+            Phone Number
+          </label>
+          <input
+            type="tel"
+            placeholder="e.g., +2348012345678"
+            value={parentPhone}
+            onChange={(e) => setParentPhone(e.target.value)}
+            required
+            className="w-full px-5 py-4 border border-gray-300 rounded-lg text-black text-base placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#f2b42c] focus:border-[#f2b42c]"
+          />
+          <p className="mt-1 text-xs text-gray-500">
+            We use this to reach you about your child&apos;s learning and safety.
+          </p>
+        </div>
+      )}
+
       {/* Extra fields visible only when Tutor is selected */}
       {roleChoice === "tutor" && (
         <>
@@ -308,7 +343,14 @@ export default function SignupForm({
         </select>
       </div>
 
-      <PolicyAgreement id="agree-email" checked={agreed} onChange={setAgreed} />
+      <PolicyAgreement
+        id="agree-email"
+        checked={agreed}
+        onChange={setAgreed}
+        policies={
+          roleChoice === "parent" ? ["terms", "privacy", "safeguarding"] : ["terms", "privacy"]
+        }
+      />
 
       <button
         type="submit"
@@ -319,6 +361,8 @@ export default function SignupForm({
           ? "Creating Account..."
           : roleChoice === "student"
           ? "Sign Up as Student"
+          : roleChoice === "parent"
+          ? "Sign Up as Parent"
           : "Sign Up as Tutor"}
       </button>
     </form>
