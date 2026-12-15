@@ -2,14 +2,32 @@
 "use client";
 import Link from "next/link";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { createBrowser } from "@/lib/supabase-client";
 
-type Role = "student" | "tutor" | "admin";
+type Role = "student" | "tutor" | "admin" | "teen";
 
-export default function Sidebar({ role }: { role: Role }) {
+export default function Sidebar({ role: roleProp }: { role: Role }) {
   const [open, setOpen] = useState(false);
   const supabase = createBrowser();
+  // Shared student pages (course player, certificates) pass role="student";
+  // Teen Programme learners get their own, smaller menu.
+  const [isTeen, setIsTeen] = useState(roleProp === "teen");
+  const role: Role = isTeen ? "teen" : roleProp;
+
+  useEffect(() => {
+    if (roleProp !== "student") return;
+    let cancelled = false;
+    (async () => {
+      const { data: auth } = await supabase.auth.getUser();
+      if (!auth.user) return;
+      const { data } = await supabase.from("profiles").select("role").eq("id", auth.user.id).maybeSingle();
+      if (!cancelled && data?.role === "teen") setIsTeen(true);
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [roleProp, supabase]);
 
   const handleLogout = async () => {
     await supabase.auth.signOut();
@@ -255,6 +273,35 @@ export default function Sidebar({ role }: { role: Role }) {
                 </>
               )}
 
+              {role === "teen" && (
+                <>
+                  <a
+                    href="/dashboard/teen"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    My Learning
+                  </a>
+                  <a
+                    href="/dashboard/certificates"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    My Certificates
+                  </a>
+                  <a
+                    href="/dashboard/teen#report"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    Report a concern
+                  </a>
+                  <a
+                    href="/family"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    Switch profile
+                  </a>
+                </>
+              )}
+
               {role === "admin" && (
                 <>
                   <a
@@ -310,6 +357,12 @@ export default function Sidebar({ role }: { role: Role }) {
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     Certificate Generator
+                  </a>
+                  <a
+                    href="/dashboard/admin/teens"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    Teen Programme
                   </a>
                 </>
               )}
