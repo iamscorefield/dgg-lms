@@ -35,6 +35,12 @@ export type Database = {
  Insert: {"user_id": string,"created_at"?: string,"updated_at"?: string,"status"?: string,"assigned_email"?: string | null,"heard_from"?: string | null,"notes"?: string | null,"contacted_at"?: string | null}
  Update: {"user_id"?: string,"created_at"?: string,"updated_at"?: string,"status"?: string,"assigned_email"?: string | null,"heard_from"?: string | null,"notes"?: string | null,"contacted_at"?: string | null}
  Relationships: [{ foreignKeyName: "onboarding_followups_user_id_fkey"; columns: ["user_id"]; isOneToOne: true; referencedRelation: "profiles"; referencedColumns: ["id"] }]
+},"policy_acceptances": {
+ Row: {"id": number,"user_id": string,"policy": string,"version": string,"accepted_at": string,"source": string}
+ ComputedFields: never
+ Insert: {"id"?: never,"user_id": string,"policy": string,"version": string,"accepted_at"?: string,"source"?: string}
+ Update: {"id"?: never,"user_id"?: string,"policy"?: string,"version"?: string,"accepted_at"?: string,"source"?: string}
+ Relationships: [{ foreignKeyName: "policy_acceptances_user_id_fkey"; columns: ["user_id"]; isOneToOne: false; referencedRelation: "profiles"; referencedColumns: ["id"] }]
 },
             "admin_ledgers": {
                   Row: {

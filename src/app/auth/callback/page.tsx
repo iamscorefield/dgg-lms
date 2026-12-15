@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
 import { track } from "@/lib/analytics";
+import { PENDING_POLICY_KEY } from "@/components/auth/PolicyAgreement";
 
 export default function AuthCallbackPage() {
   const router = useRouter();
@@ -30,6 +31,29 @@ export default function AuthCallbackPage() {
         const isNewAccount =
           Date.now() - new Date(user.created_at).getTime() < 2 * 60 * 1000;
         track(isNewAccount ? "sign_up" : "login", { method: provider });
+
+        // Google sign-up: save the policy versions ticked on the sign-up page.
+        try {
+          const raw = window.localStorage.getItem(PENDING_POLICY_KEY);
+          if (raw) {
+            window.localStorage.removeItem(PENDING_POLICY_KEY);
+            const versions = JSON.parse(raw) as Record<string, string>;
+            const rows = Object.entries(versions)
+              .filter(([policy]) => ["terms", "privacy", "refund", "safeguarding"].includes(policy))
+              .map(([policy, version]) => ({
+                user_id: user.id,
+                policy,
+                version: String(version).slice(0, 20),
+                source: "oauth_signup",
+              }));
+            if (rows.length) {
+              const { error: policyError } = await supabase.from("policy_acceptances").insert(rows);
+              if (policyError) console.error("Could not record policy acceptance:", policyError.message);
+            }
+          }
+        } catch {
+          // never block sign-in
+        }
 
         let signupRole: "student" | "tutor" | null = null;
         if (typeof window !== "undefined") {

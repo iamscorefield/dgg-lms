@@ -16,6 +16,7 @@ import {
   ExternalLink,
 } from "lucide-react";
 import { errorMessage } from "@/lib/errors";
+import { POLICIES } from "@/lib/policies";
 
 type PendingProfile = {
   id: string;
@@ -128,6 +129,19 @@ export default function StudentPendingApprovalPage() {
         .eq("id", profile.id);
 
       if (updateError) throw updateError;
+
+      // Record which version of the Terms was accepted (does not block).
+      void supabase
+        .from("policy_acceptances")
+        .insert({
+          user_id: profile.id,
+          policy: "terms",
+          version: POLICIES.terms.version,
+          source: "pending_page",
+        })
+        .then(({ error }) => {
+          if (error) console.error("Could not record terms acceptance:", error.message);
+        });
 
       setProfile((prev) =>
         prev ? { ...prev, terms_accepted_at: acceptedTimestamp } : prev

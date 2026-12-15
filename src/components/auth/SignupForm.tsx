@@ -7,12 +7,24 @@ import toast from "react-hot-toast";
 import type { RoleChoice } from "@/app/(auth)/signup/page";
 import { HEARD_FROM } from "@/lib/onboarding-config";
 import { track } from "@/lib/analytics";
+import PolicyAgreement from "@/components/auth/PolicyAgreement";
+import { acceptedVersions } from "@/lib/policies";
 
 interface SignupFormProps {
   initialRole?: RoleChoice;
+  /** Policy agreement shared with the page's Google button (optional). */
+  agreed?: boolean;
+  onAgreedChange?: (agreed: boolean) => void;
 }
 
-export default function SignupForm({ initialRole = "student" }: SignupFormProps) {
+export default function SignupForm({
+  initialRole = "student",
+  agreed: agreedProp,
+  onAgreedChange,
+}: SignupFormProps) {
+  const [agreedLocal, setAgreedLocal] = useState(false);
+  const agreed = agreedProp ?? agreedLocal;
+  const setAgreed = onAgreedChange ?? setAgreedLocal;
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [fullName, setFullName] = useState("");
@@ -41,6 +53,10 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
 
   const handleSignup = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (!agreed) {
+      toast.error("Please tick the box to agree to the Terms of Use and Privacy Policy.");
+      return;
+    }
     setLoading(true);
     const supabase = createBrowser();
 
@@ -57,6 +73,8 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
           full_name: fullName,
           role: isTutor ? "pending_tutor" : "student",
           heard_from: heardFrom,
+          // Saved to policy_acceptances by a database trigger.
+          accepted_policies: acceptedVersions(["terms", "privacy"]),
           ...(isTutor
             ? { experience, qualifications, motivation }
             : {
@@ -289,6 +307,8 @@ export default function SignupForm({ initialRole = "student" }: SignupFormProps)
           ))}
         </select>
       </div>
+
+      <PolicyAgreement id="agree-email" checked={agreed} onChange={setAgreed} />
 
       <button
         type="submit"

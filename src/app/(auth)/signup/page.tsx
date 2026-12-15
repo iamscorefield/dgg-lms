@@ -6,6 +6,9 @@ import Image from "next/image";
 import SignupForm from "@/components/auth/SignupForm";
 import ConsultationPopup from "@/components/ConsultationPopup";
 import { createBrowser } from "@/lib/supabase-client";
+import toast from "react-hot-toast";
+import PolicyAgreement, { PENDING_POLICY_KEY } from "@/components/auth/PolicyAgreement";
+import { acceptedVersions } from "@/lib/policies";
 
 export type RoleChoice = "student" | "tutor";
 
@@ -14,6 +17,8 @@ export default function SignupPage() {
   const router = useRouter();
   const [checkingSession, setCheckingSession] = useState(true);
   const [roleChoice, setRoleChoice] = useState<RoleChoice>("student");
+  // Shared by the Google button and the email form (one choice, two boxes).
+  const [agreed, setAgreed] = useState(false);
 
   const handleScrollToForm = () => {
     const el = document.getElementById("signup-form");
@@ -21,9 +26,20 @@ export default function SignupPage() {
   };
 
   const handleOAuthSignup = async () => {
+    if (!agreed) {
+      toast.error("Please tick the box to agree to the Terms of Use and Privacy Policy.");
+      return;
+    }
     if (typeof window !== "undefined") {
       // remember if they chose student or tutor
       window.localStorage.setItem("signup_role", roleChoice);
+      // recorded against the account in /auth/callback
+      try {
+        window.localStorage.setItem(
+          PENDING_POLICY_KEY,
+          JSON.stringify(acceptedVersions(["terms", "privacy"]))
+        );
+      } catch {}
     }
 
     const redirectTo =
@@ -129,6 +145,8 @@ export default function SignupPage() {
 
           {/* Social / Email options */}
           <div className="space-y-4 mt-4">
+            <PolicyAgreement id="agree-oauth" checked={agreed} onChange={setAgreed} />
+
             {/* Google signup uses same roleChoice */}
             <button
               type="button"
@@ -160,7 +178,7 @@ export default function SignupPage() {
 
           {/* Email form section */}
           <div id="signup-form">
-            <SignupForm initialRole={roleChoice} />
+            <SignupForm initialRole={roleChoice} agreed={agreed} onAgreedChange={setAgreed} />
           </div>
 
           <p className="text-center text-black mt-6">
