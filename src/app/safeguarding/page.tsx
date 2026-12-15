@@ -36,7 +36,7 @@ const sections: PolicySection[] = [
         <p>Our Designated Safeguarding Lead (DSL) is responsible for this policy and for handling every concern:</p>
         <ul>
           <li>Name: <Placeholder>DSL NAME</Placeholder></li>
-          <li>Email: <Placeholder>DSL EMAIL</Placeholder></li>
+          <li>Email: <strong>admin@dglobalgrowthfield.com</strong></li>
           <li>Phone: <Placeholder>DSL PHONE</Placeholder></li>
           <li>Deputy: <Placeholder>DEPUTY DSL NAME / CONTACT</Placeholder></li>
         </ul>
@@ -93,7 +93,7 @@ const sections: PolicySection[] = [
         <p>If you are worried about a child&apos;s safety or about how an adult is behaving, tell us straight away:</p>
         <ul>
           <li>Use the <strong>&ldquo;Report a concern&rdquo;</strong> button on the Teen dashboard or parent page.</li>
-          <li>Email the DSL: <Placeholder>DSL EMAIL</Placeholder>, or {COMPANY.email}.</li>
+          <li>Email the DSL: <strong>admin@dglobalgrowthfield.com</strong>, or {COMPANY.email}.</li>
           <li>Call: <Placeholder>DSL PHONE</Placeholder>, or {COMPANY.phone}.</li>
         </ul>
         <p>If a child is in immediate danger, contact the police or emergency services first.</p>

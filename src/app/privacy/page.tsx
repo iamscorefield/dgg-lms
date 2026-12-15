@@ -99,7 +99,7 @@ const sections: PolicySection[] = [
       <>
         <p>We do not sell personal data. We share it only with service providers who process it for us under contract:</p>
         <ul>
-          <li>Payment processing: Paystack <Placeholder>CONFIRM / ADD OTHER PAYMENT PROCESSORS</Placeholder></li>
+          <li>Payment processing: Paystack</li>
           <li>Database and file hosting: Supabase</li>
           <li>Website hosting: Vercel</li>
           <li>Email delivery: Resend</li>
@@ -122,7 +122,8 @@ const sections: PolicySection[] = [
         Some of our providers store or process data outside Nigeria. When this happens we rely on the safeguards allowed
         by NDPA sections 41–43: <Placeholder>SAFEGUARD USED, e.g. standard contractual clauses / adequacy decision</Placeholder>.
         Data is encrypted in transit and access is limited to what each provider needs.
-        <Placeholder>CONFIRM HOSTING REGIONS</Placeholder>
+        Our database and file storage are hosted by Supabase in the European Union (Ireland). The website&apos;s
+        servers run on Vercel in the United States, and pages are delivered through Vercel&apos;s global network.
       </p>
     ),
   },
