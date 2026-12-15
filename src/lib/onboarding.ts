@@ -121,15 +121,18 @@ export async function notifyNewSignup(record: NewProfile) {
       .upsert({ user_id: record.id, assigned_email: assigned, heard_from: heardFrom }, { onConflict: "user_id", ignoreDuplicates: true });
 
     const isTutor = record.role === "pending_tutor" || record.role === "tutor";
-    const kind = isTutor ? "Tutor" : "Student";
+    const isParent = record.role === "parent";
+    const kind = isTutor ? "Tutor" : isParent ? "Parent (Teen Programme)" : "Student";
     const wa = waLink(record.whatsapp_number);
     await sendEmail({
       to: teamEmails(),
       replyTo: record.email,
-      subject: `New ${kind} sign-up (pending): ${record.full_name || record.email}`,
+      subject: `New ${kind} sign-up${isParent ? "" : " (pending)"}: ${record.full_name || record.email}`,
       html: emailLayout({
-        heading: `New ${kind} sign-up waiting for review`,
-        intro: `A new <strong>${kind.toLowerCase()}</strong> just created an account and is <strong>pending approval</strong>. Please reach out for their onboarding consultation and assessment.${wa ? ` <a href="${esc(wa)}">Chat on WhatsApp</a>.` : ""}`,
+        heading: isParent ? "New parent sign-up (Teen Programme)" : `New ${kind} sign-up waiting for review`,
+        intro: isParent
+          ? `A <strong>parent</strong> created a Teen Programme account. Their children appear in Admin → Teen Programme for approval.${wa ? ` <a href="${esc(wa)}">Chat on WhatsApp</a>.` : ""}`
+          : `A new <strong>${kind.toLowerCase()}</strong> just created an account and is <strong>pending approval</strong>. Please reach out for their onboarding consultation and assessment.${wa ? ` <a href="${esc(wa)}">Chat on WhatsApp</a>.` : ""}`,
         rows: [
           ["Name", record.full_name],
           ["Email", record.email],
