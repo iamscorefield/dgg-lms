@@ -26,5 +26,9 @@ export async function sitemapEntries(): Promise<MetadataRoute.Sitemap> {
     page("/resources/seminar-webinar", 0.5, "monthly"),
     page("/resources/radio-program", 0.5, "monthly"),
     page("/contact", 0.4, "monthly"),
+    page("/privacy", 0.3, "monthly"),
+    page("/terms", 0.3, "monthly"),
+    page("/refund-policy", 0.3, "monthly"),
+    page("/safeguarding", 0.3, "monthly"),
   ];
 }

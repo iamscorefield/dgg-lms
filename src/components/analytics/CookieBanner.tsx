@@ -46,7 +46,7 @@ export default function CookieBanner() {
             onClick={() => choose("denied")}
             className="rounded-xl border border-[#55288F] bg-white px-5 py-2.5 text-sm font-bold text-[#55288F] hover:bg-[#55288F]/5 cursor-pointer"
           >
-            Decline
+            Reject non-essential
           </button>
           <button
             type="button"
