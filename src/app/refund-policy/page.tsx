@@ -70,7 +70,7 @@ const sections: PolicySection[] = [
           <li><Placeholder>ANY OTHER EXCEPTION</Placeholder></li>
         </ul>
         <p>
-          Eligibility window: <Placeholder>REFUND WINDOW: X DAYS</Placeholder> from payment. Course completed:{" "}
+          Eligibility window: <strong>7 days</strong> from payment. Course completed:{" "}
           <Placeholder>MAXIMUM % OF COURSE COMPLETED: X%</Placeholder>.
         </p>
       </>

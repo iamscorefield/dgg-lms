@@ -71,7 +71,7 @@ const sections: PolicySection[] = [
         <li>Prep and Business packages give access to all courses in that package after a one-time payment.</li>
         <li>Advanced courses are sold by tier: Basic (modules 1–2), Standard (modules 1–4) or Advance (all 7 modules). You can upgrade to a higher tier later by paying only the difference between your current tier and the new one.</li>
         <li>Modules unlock in order as you complete lessons and quizzes.</li>
-        <li>Access lasts for <Placeholder>ACCESS PERIOD, e.g. 12 months / lifetime</Placeholder>. We may update course content to keep it current.</li>
+        <li>Access is for life: you keep access to the courses and tiers you have paid for. We may update course content to keep it current.</li>
       </ul>
     ),
   },
