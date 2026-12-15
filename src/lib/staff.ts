@@ -13,7 +13,7 @@ export async function isSafeguardingLead(userId: string): Promise<boolean> {
   return !!perm && prof?.role === "admin";
 }
 
-/** Where safeguarding alerts go: the safeguarding leads, else the team inbox. */
+/** Where safeguarding alerts go: the team inbox plus every safeguarding lead. */
 export async function safeguardingAlertEmails(): Promise<string[]> {
   const db = createAdminClient();
   const { data: leads } = await db.from("staff_permissions").select("user_id").eq("permission", "safeguarding_lead");
@@ -21,7 +21,7 @@ export async function safeguardingAlertEmails(): Promise<string[]> {
   if (ids.length) {
     const { data: profs } = await db.from("profiles").select("email, role").in("id", ids);
     const emails = (profs ?? []).filter((p) => p.role === "admin" && p.email).map((p) => p.email as string);
-    if (emails.length) return emails;
+    return Array.from(new Set([...teamEmails(), ...emails]));
   }
   return teamEmails();
 }
