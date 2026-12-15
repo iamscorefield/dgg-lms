@@ -78,7 +78,7 @@ export default async function MyChildrenPage() {
         db.from("one_on_one_sessions").select("scheduled_at, status").eq("student_id", id),
         db
           .from("enrollments")
-          .select("id, course_id, payment_status, payment_reference, enrolled_at, courses(title)")
+          .select("id, course_id, payment_status, payment_reference, access_tier, enrolled_at, courses(title)")
           .eq("student_id", id),
       ]);
 
@@ -139,6 +139,7 @@ export default async function MyChildrenPage() {
         payments: (enrollments.data ?? []).map((e) => ({
           id: e.id,
           courseId: e.course_id,
+          tier: e.access_tier,
           course: (e.courses as { title?: string } | null)?.title ?? `Course ${e.course_id}`,
           status: e.payment_status,
           reference: e.payment_reference,

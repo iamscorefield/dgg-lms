@@ -1,4 +1,5 @@
-// POST /api/family/checkout  { childId, kind: "prep" | "main", courseId?, tier? }
+// POST /api/family/checkout  { childId, kind: "prep" | "main" | "upgrade", courseId?, tier? }
+// "upgrade" moves a paid Main course to a higher level for the price difference.
 // Starts a Paystack payment for one of the parent's children (parent PIN needed).
 // Prices come from the server, never the browser. The child gets access once
 // the payment is confirmed (by /api/paystack/verify or the webhook), through
@@ -6,7 +7,7 @@
 import { NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { jsonError, ownedTeen, requireUnlockedParent } from "@/lib/family";
-import { TEEN_PREP_PACKAGE_NGN, normalizeMainTier } from "@/lib/payments";
+import { TEEN_PREP_PACKAGE_NGN, normalizeMainTier, teenUpgradeFee } from "@/lib/payments";
 
 export const dynamic = "force-dynamic";
 
@@ -80,6 +81,33 @@ export async function POST(req: Request) {
     if (!amountNgn) return jsonError("This level has no price yet.", 409);
     label = `${course.title} (${tier})`;
     Object.assign(metadata, { teen_kind: "main", course_id: course.id, tier });
+  } else if (b.kind === "upgrade") {
+    const courseId = Number(b.courseId);
+    const tier = normalizeMainTier(b.tier);
+    if (!Number.isFinite(courseId) || courseId <= 0 || !tier) return jsonError("Pick a course and a level.");
+    const [{ data: course }, { data: enrol }] = await Promise.all([
+      db
+        .from("courses")
+        .select("id, title, course_type, status, basic_price, standard_price, advance_price")
+        .eq("id", courseId)
+        .maybeSingle(),
+      db
+        .from("enrollments")
+        .select("access_tier")
+        .eq("student_id", childId)
+        .eq("course_id", courseId)
+        .eq("payment_status", "paid")
+        .maybeSingle(),
+    ]);
+    if (!course || course.course_type !== "teen_main" || course.status !== "published") {
+      return jsonError("Course not found.", 404);
+    }
+    const from = normalizeMainTier(enrol?.access_tier);
+    if (!enrol || !from) return jsonError(`${teen.first_name} is not enrolled in this course yet.`, 409);
+    amountNgn = teenUpgradeFee(course, from, tier);
+    if (!amountNgn) return jsonError("Pick a higher level than the current one.", 409);
+    label = `${course.title} upgrade (${from} to ${tier})`;
+    Object.assign(metadata, { teen_kind: "upgrade", course_id: course.id, tier, from_tier: from });
   } else {
     return jsonError("Pick what to pay for.");
   }

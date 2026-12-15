@@ -5,6 +5,7 @@
 import "server-only";
 import { createAdminClient } from "@/lib/supabase-admin";
 import type { TablesInsert } from "@/lib/database.types";
+import { logAudit } from "@/lib/audit";
 
 const PAYSTACK_BASE_URL = "https://api.paystack.co";
 
@@ -35,6 +36,21 @@ export type ApplyResult =
 export function normalizeMainTier(raw: unknown): MainTier | null {
   const val = String(raw ?? "").toLowerCase().trim();
   return val === "basic" || val === "standard" || val === "advance" ? val : null;
+}
+
+const TIER_RANK: Record<MainTier, number> = { basic: 1, standard: 2, advance: 3 };
+export function tierRank(t: MainTier): number {
+  return TIER_RANK[t];
+}
+
+/** Teen Main upgrade fee: the difference between the two level prices (NGN). */
+export function teenUpgradeFee(
+  course: { basic_price: number | null; standard_price: number | null; advance_price: number | null },
+  from: MainTier,
+  to: MainTier
+): number {
+  const p = (t: MainTier) => Number(course[`${t}_price`] ?? 0);
+  return tierRank(to) > tierRank(from) && p(to) > 0 ? p(to) - p(from) : 0;
 }
 
 export function unlockedModulesForTier(tier: MainTier): number {
@@ -256,6 +272,54 @@ async function applyTeenCharge(
       return { ok: false, status: 500, error: "Database update failed" };
     }
     return { ok: true, applied: `teen_main:${courseId}:${tier}` };
+  }
+
+  if (meta.teen_kind === "upgrade") {
+    const courseId = Number(meta.course_id);
+    const to = normalizeMainTier(meta.tier);
+    const from = normalizeMainTier(meta.from_tier);
+    if (!Number.isFinite(courseId) || courseId <= 0 || !to || !from) {
+      return { ok: false, status: 400, error: "Missing upgrade details" };
+    }
+    const [{ data: course }, { data: enrol }] = await Promise.all([
+      db.from("courses").select("id, course_type, basic_price, standard_price, advance_price").eq("id", courseId).maybeSingle(),
+      db
+        .from("enrollments")
+        .select("id, access_tier, payment_reference")
+        .eq("student_id", childId)
+        .eq("course_id", courseId)
+        .eq("payment_status", "paid")
+        .maybeSingle(),
+    ]);
+    if (!course || course.course_type !== "teen_main") return { ok: false, status: 404, error: "Course not found" };
+    if (!enrol) return { ok: false, status: 409, error: "Child is not enrolled in this course" };
+    // Same charge delivered twice (verify + webhook): already applied.
+    if (enrol.access_tier === to && enrol.payment_reference === tx.reference) {
+      return { ok: true, applied: `teen_upgrade:${courseId}:${to}` };
+    }
+    if (enrol.access_tier !== from) return { ok: false, status: 409, error: "Current level has changed" };
+    const fee = teenUpgradeFee(course, from, to);
+    if (!fee || amountKobo !== Math.round(fee * 100)) return { ok: false, status: 400, error: "Amount mismatch" };
+
+    const { error: updError } = await db
+      .from("enrollments")
+      .update({ access_tier: to, payment_reference: tx.reference })
+      .eq("id", enrol.id);
+    if (updError) {
+      console.error("applyTeenCharge: upgrade failed", updError);
+      return { ok: false, status: 500, error: "Database update failed" };
+    }
+    // Keep the earlier receipt reference on record (the enrolment now holds the new one).
+    await logAudit(parentId, "teen_tier_upgrade", { type: "enrollment", id: enrol.id }, {
+      teen_id: childId,
+      course_id: courseId,
+      from_tier: from,
+      to_tier: to,
+      amount_ngn: fee,
+      reference: tx.reference,
+      previous_reference: enrol.payment_reference,
+    });
+    return { ok: true, applied: `teen_upgrade:${courseId}:${to}` };
   }
 
   return { ok: false, status: 400, error: "Unknown teen payment" };

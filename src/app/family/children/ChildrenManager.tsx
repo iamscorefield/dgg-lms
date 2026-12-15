@@ -37,7 +37,7 @@ export type ChildView = {
   certificates: { id: string; track: string; date: string; score: number; status: string | null }[];
   upcoming: string[];
   attendance: { attended: number; total: number };
-  payments: { id: number; courseId: number; course: string; status: string | null; reference: string | null; date: string | null }[];
+  payments: { id: number; courseId: number; tier: string | null; course: string; status: string | null; reference: string | null; date: string | null }[];
   consents: Record<string, boolean>;
   consentLog: { type: string; granted: boolean; version: string; at: string }[];
 };
@@ -324,7 +324,9 @@ function PayForChild({ kid, offer }: { kid: ChildView; offer: TeenOffer }) {
   const [busy, setBusy] = useState(false);
   const [courseId, setCourseId] = useState<number | "">(offer.main[0]?.id ?? "");
   const [tier, setTier] = useState<(typeof TIERS)[number]["key"]>("basic");
-  const paid = new Set(kid.payments.filter((p) => p.status === "paid").map((p) => p.courseId));
+  const paidRows = kid.payments.filter((p) => p.status === "paid");
+  const paid = new Set(paidRows.map((p) => p.courseId));
+  const rank = (t: string | null | undefined) => TIERS.findIndex((x) => x.key === t);
   const prepPaid = offer.prep.length > 0 && offer.prep.every((c) => paid.has(c.id));
   const course = offer.main.find((c) => c.id === courseId);
 
@@ -406,9 +408,38 @@ function PayForChild({ kid, offer }: { kid: ChildView; offer: TeenOffer }) {
             </div>
           )}
           {course && paid.has(course.id) ? (
-            <p className="text-sm font-semibold text-green-700">
-              ✓ {kid.firstName} is enrolled. Message us to change level.
-            </p>
+            (() => {
+              const current = paidRows.find((p) => p.courseId === course.id)?.tier ?? null;
+              const higher = TIERS.filter((t) => rank(t.key) > rank(current));
+              const fee = (t: (typeof TIERS)[number]["key"]) => course[t] - (current && rank(current) >= 0 ? course[current as typeof t] : 0);
+              return (
+                <div className="space-y-2">
+                  <p className="text-sm font-semibold text-green-700">
+                    ✓ {kid.firstName} is enrolled{current ? ` on ${TIERS[rank(current)]?.name ?? current}` : ""}.
+                  </p>
+                  {current && rank(current) >= 0 && higher.length > 0 ? (
+                    <div className="flex flex-wrap gap-2">
+                      {higher.map((t) => (
+                        <button
+                          key={t.key}
+                          type="button"
+                          className={btnLine}
+                          disabled={busy}
+                          onClick={() => pay({ kind: "upgrade", courseId: course.id, tier: t.key })}
+                        >
+                          {busy ? "Opening Paystack…" : `Upgrade to ${t.name}: pay ${naira(fee(t.key))}`}
+                        </button>
+                      ))}
+                    </div>
+                  ) : (
+                    current === "advance" && <p className="text-xs text-gray-500">This is the highest level.</p>
+                  )}
+                  {higher.length > 0 && current && rank(current) >= 0 && (
+                    <p className="text-xs text-gray-500">You only pay the difference between the two levels.</p>
+                  )}
+                </div>
+              );
+            })()
           ) : (
             course && (
               <button
@@ -444,7 +475,10 @@ function PaymentTable({ kid }: { kid: ChildView }) {
         <tbody className="text-gray-800">
           {kid.payments.map((p) => (
             <tr key={p.id} className="border-t border-gray-100">
-              <td className="py-2 pr-4">{p.course}</td>
+              <td className="py-2 pr-4">
+                {p.course}
+                {p.tier ? <span className="text-gray-500 capitalize"> · {p.tier}</span> : null}
+              </td>
               <td className="py-2 pr-4 capitalize">{p.status ?? "—"}</td>
               <td className="py-2 pr-4 font-mono text-xs">{p.reference ?? "—"}</td>
               <td className="py-2">{fmtDate(p.date)}</td>
