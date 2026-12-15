@@ -155,14 +155,37 @@ export async function applySuccessfulCharge(
   const isMain = String(course.course_type ?? "").toLowerCase() === "main";
   const tier = isMain ? normalizeMainTier(meta.main_tier ?? meta.tier) : null;
 
-  let expectedNgn = Number(course.price ?? 0);
-  if (tier === "basic") expectedNgn = Number(course.basic_price ?? course.price ?? 0);
-  if (tier === "standard") expectedNgn = Number(course.standard_price ?? 0);
-  if (tier === "advance") expectedNgn = Number(course.advance_price ?? 0);
+  const tierPrice = (t: MainTier) =>
+    t === "basic" ? Number(course.basic_price ?? course.price ?? 0) : Number(course[`${t}_price`] ?? 0);
+  const expectedNgn = tier ? tierPrice(tier) : Number(course.price ?? 0);
 
-  if (expectedNgn > 0 && amountKobo !== Math.round(expectedNgn * 100)) {
+  // Existing paid enrolment: an upgrade costs only the difference between the tiers.
+  const { data: existing } = tier
+    ? await db
+        .from("enrollments")
+        .select("id, access_tier, payment_reference")
+        .eq("student_id", userId)
+        .eq("course_id", courseId)
+        .eq("payment_status", "paid")
+        .maybeSingle()
+    : { data: null };
+  const currentTier = normalizeMainTier(existing?.access_tier);
+  if (existing && tier && currentTier && existing.payment_reference === tx.reference) {
+    return { ok: true, applied: `course:${courseId}:${currentTier}` }; // same charge seen twice
+  }
+  const isUpgrade = !!(tier && currentTier && tierRank(tier) > tierRank(currentTier));
+  const amountOk = (ngn: number) => amountKobo === Math.round(ngn * 100);
+  if (isUpgrade) {
+    // Accept the difference, or the full new-tier price (older checkout pages charged that).
+    const diff = expectedNgn - tierPrice(currentTier!);
+    if (!(diff > 0 && amountOk(diff)) && !amountOk(expectedNgn)) {
+      return { ok: false, status: 400, error: "Amount mismatch" };
+    }
+  } else if (expectedNgn > 0 && !amountOk(expectedNgn)) {
     return { ok: false, status: 400, error: "Amount mismatch" };
   }
+  // Never move a paid student down a tier (e.g. paying for Basic while on Advance).
+  const keepTier = tier && currentTier && tierRank(currentTier) > tierRank(tier) ? currentTier : null;
 
   const fields: TablesInsert<"enrollments"> = {
     student_id: userId,
@@ -171,9 +194,10 @@ export async function applySuccessfulCharge(
     payment_reference: tx.reference,
     enrolled_at: new Date().toISOString(),
   };
-  if (tier) {
-    fields.access_tier = tier;
-    fields.unlocked_modules = unlockedModulesForTier(tier);
+  const finalTier = keepTier ?? tier;
+  if (finalTier) {
+    fields.access_tier = finalTier;
+    fields.unlocked_modules = unlockedModulesForTier(finalTier);
   }
 
   // Upsert on the (student_id, course_id) unique key, so a missing pending row
@@ -187,7 +211,19 @@ export async function applySuccessfulCharge(
     return { ok: false, status: 500, error: "Database update failed" };
   }
 
-  return { ok: true, applied: `course:${courseId}${tier ? `:${tier}` : ""}` };
+  if (isUpgrade && existing) {
+    // The enrolment now holds the new receipt; keep the earlier one on record.
+    await logAudit(userId, "tier_upgrade", { type: "enrollment", id: existing.id }, {
+      course_id: courseId,
+      from_tier: currentTier,
+      to_tier: tier,
+      amount_ngn: amountKobo / 100,
+      reference: tx.reference,
+      previous_reference: existing.payment_reference,
+    });
+  }
+
+  return { ok: true, applied: `course:${courseId}${finalTier ? `:${finalTier}` : ""}` };
 }
 
 /** Charge made through /api/family/checkout: true when this payment is for a teen. */

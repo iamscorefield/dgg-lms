@@ -130,6 +130,11 @@ export default async function CourseDetailPage(props: {
       ? standardAmount
       : advanceAmount;
 
+  // Upgrades cost only the difference between the current tier and the new one.
+  const amountOf = (t: MainTierKey) => (t === "basic" ? basicAmount : t === "standard" ? standardAmount : advanceAmount);
+  const upgradeFee = (t: MainTierKey) =>
+    isEnrolled && currentEnrolledTier ? Math.max(0, amountOf(t) - amountOf(currentEnrolledTier)) : amountOf(t);
+
   const canUpgradeCurrentEnrollment =
     isEnrolled &&
     hasTieredPricing &&
@@ -264,8 +269,9 @@ export default async function CourseDetailPage(props: {
                       courseId={course.id}
                       isFree={false}
                       selectedTier={activeTier}
-                      tierPrice={activeTierAmount}
+                      tierPrice={upgradeFee(activeTier)}
                       isUpgrade={true}
+                      label={`Upgrade to ${activeTier.charAt(0).toUpperCase() + activeTier.slice(1)}: pay ₦${upgradeFee(activeTier).toLocaleString()}`}
                     />
                     <a
                       href={`/dashboard/learning/${course.id}`}
@@ -342,6 +348,12 @@ export default async function CourseDetailPage(props: {
                               : "Price pending"}
                           </p>
 
+                          {isEnrolled && !isLowerThanCurrent && tier.price > 0 && (
+                            <p className="mt-0.5 text-[11px] font-semibold text-[#512d7c]">
+                              Upgrade: pay ₦{upgradeFee(tier.key).toLocaleString()} (the difference)
+                            </p>
+                          )}
+
                           <p className="mt-1.5 inline-block rounded-md bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[11px] font-semibold text-emerald-800">
                             {tier.modulesLabel}
                           </p>
@@ -372,11 +384,11 @@ export default async function CourseDetailPage(props: {
                               courseId={course.id}
                               isFree={false}
                               selectedTier={tier.key}
-                              tierPrice={tier.price}
+                              tierPrice={upgradeFee(tier.key)}
                               isUpgrade={isEnrolled}
                               label={
                                 isEnrolled
-                                  ? `Pay ₦${tier.price.toLocaleString()} to Upgrade →`
+                                  ? `Pay ₦${upgradeFee(tier.key).toLocaleString()} to Upgrade →`
                                   : `Pay ₦${tier.price.toLocaleString()} (${tier.name.replace(" Tier", "")}) →`
                               }
                             />
