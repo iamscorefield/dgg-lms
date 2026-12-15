@@ -1,0 +1,1783 @@
+{
+  "slug": "teen-hello-computer",
+  "course": {
+    "title": "Hello, Computer!",
+    "course_type": "teen_free",
+    "is_free": true,
+    "price": 0,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Free",
+    "level": "beginner",
+    "duration": "2 weeks",
+    "duration_weeks": 2,
+    "short_description": "Your first steps with a computer: the parts, the mouse, the keyboard and saving your work. For ages 7+.",
+    "full_description": "For kids: meet the clever machine that helps you learn, play and create, and learn to use it like a pro.\n\nFor parents: a gentle first course in computer basics. Your child learns what a computer is, its main parts, how to use the mouse and keyboard, how to start and shut down safely, open apps, save work and keep files tidy in folders. Short lessons, a hands-on activity in every lesson and a quick quiz to check understanding.",
+    "what_you_learn": [
+      "Explain what a computer is and the 4 jobs it does",
+      "Name the main parts of a computer",
+      "Click, double-click and drag with a mouse",
+      "Find the important keys on a keyboard",
+      "Start, sign in and shut down safely",
+      "Open apps, save work and keep it tidy in folders"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Meet Your Computer",
+      "summary": "What a computer is, the parts you can touch, and how to use the mouse and keyboard.",
+      "lessons": [
+        {
+          "title": "What is a computer? (They're everywhere!)",
+          "slides": [
+            {
+              "title": "What is a computer? (They're everywhere!)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Hello, Computer! · Module 1 · Lesson 1",
+                  "title": "What is a computer? (They're everywhere!)",
+                  "subtitle": "Meet the clever machine that helps us learn, play and create.",
+                  "minutes": 10,
+                  "objectives": [
+                    "Say what a computer is in your own words",
+                    "Spot computers you use every day",
+                    "Name the 4 jobs every computer does"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "A computer is a helper machine",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A computer is a machine that **follows instructions** to help us do things."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "It can help you draw a picture, play a game, watch a cartoon, do homework or talk to Grandma on a video call. But it only does what it is told to do. The instructions are called **programs** (or **apps**)."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The first computers were as big as a whole classroom! Today, a phone in your pocket is millions of times more powerful."
+                }
+              ]
+            },
+            {
+              "title": "Computers are everywhere!",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Some computers look like computers. Others are hiding! Here are some you might know:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "📱 A phone or tablet",
+                    "💻 A laptop or desktop computer",
+                    "🎮 A game console",
+                    "📺 A smart TV",
+                    "🏧 The ATM at the bank",
+                    "🛒 The POS machine at the shop"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If a machine takes in information, thinks about it and gives you an answer, it is probably a computer!"
+                }
+              ]
+            },
+            {
+              "title": "The 4 jobs of every computer",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Every computer, big or small, does the same 4 jobs:"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Input**: you give it information (you type, click, touch or talk).",
+                    "**Process**: it thinks about the information.",
+                    "**Output**: it shows or plays the answer (on the screen or speakers).",
+                    "**Storage**: it remembers things for later."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Playing a game",
+                  "text": "You press the jump button (**input**). The computer works out what to do (**process**). Your character jumps on the screen (**output**). Your high score is saved (**storage**)."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Computer hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Computer hunt",
+                  "text": "Let's find the computers hiding in your home!",
+                  "steps": [
+                    "Walk around your home with a grown-up.",
+                    "Find 5 things that are computers (remember, some are hiding!).",
+                    "For each one, say what you give it (input) and what it gives you back (output)."
+                  ],
+                  "deliverable": "A list of 5 computers in your home, with one input and one output for each."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What is a computer?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "o3czEQ2vHYk",
+                  "caption": "What is a Computer? | Full Explanation for Students | Input Process Output | Basic Computer Learning — Abdul Kader Smart Academy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what a computer is in your own words",
+                    "Spot computers you use every day",
+                    "Name the 4 jobs every computer does"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A computer is a machine that follows instructions",
+                    "Computers are everywhere, even hiding in shops and banks",
+                    "Every computer does 4 jobs: input, process, output, storage"
+                  ],
+                  "tips": [
+                    "Next time you use a phone, try to spot the input and the output!"
+                  ],
+                  "next": "Next: The parts you can see and touch",
+                  "closing": "You're on your way to becoming a computer pro! 🎉"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a computer?",
+              "options": [
+                "A machine that follows instructions to help us",
+                "A kind of toy that only plays music",
+                "A TV that can't do anything else",
+                "A book with pictures"
+              ],
+              "answer": 0,
+              "why": "A computer is a machine that follows instructions (programs) to help us do things."
+            },
+            {
+              "q": "Which of these is a computer?",
+              "options": [
+                "A spoon",
+                "A phone",
+                "A chair",
+                "A pencil"
+              ],
+              "answer": 1,
+              "why": "A phone takes in information, thinks about it and gives answers, so it is a computer."
+            },
+            {
+              "q": "When you press a key on the keyboard, which job is that?",
+              "options": [
+                "Output",
+                "Storage",
+                "Input",
+                "Process"
+              ],
+              "answer": 2,
+              "why": "Giving information to the computer, like pressing a key, is input."
+            },
+            {
+              "q": "A picture showing on the screen is…",
+              "options": [
+                "Input",
+                "Output",
+                "Storage",
+                "A program"
+              ],
+              "answer": 1,
+              "why": "What the computer shows or plays for you is output."
+            },
+            {
+              "q": "Your game saves your high score for next time. Which job is that?",
+              "options": [
+                "Storage",
+                "Input",
+                "Output",
+                "Typing"
+              ],
+              "answer": 0,
+              "why": "Remembering things for later is storage."
+            }
+          ]
+        },
+        {
+          "title": "The parts you can see and touch",
+          "slides": [
+            {
+              "title": "The parts you can see and touch",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Hello, Computer! · Module 1 · Lesson 2",
+                  "title": "The parts you can see and touch",
+                  "subtitle": "Every computer is made of parts that work together like a team.",
+                  "minutes": 10,
+                  "objectives": [
+                    "Name the main parts of a computer",
+                    "Say what each part does",
+                    "Know the difference between hardware and software"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hardware: the parts you can touch",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The parts of a computer you can **see and touch** are called **hardware**."
+                },
+                {
+                  "type": "key-terms",
+                  "items": [
+                    {
+                      "term": "Screen (monitor)",
+                      "meaning": "Shows you pictures, words and videos."
+                    },
+                    {
+                      "term": "Keyboard",
+                      "meaning": "Lets you type letters and numbers."
+                    },
+                    {
+                      "term": "Mouse or touchpad",
+                      "meaning": "Moves the pointer and clicks on things."
+                    },
+                    {
+                      "term": "Speakers",
+                      "meaning": "Play sounds and music."
+                    },
+                    {
+                      "term": "Camera and microphone",
+                      "meaning": "Let the computer see and hear you (for video calls)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The brain and the memory",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Some important parts live **inside** the computer, where you can't see them:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🧠 **CPU**: the computer's brain. It does all the thinking.",
+                    "📦 **Storage**: where your files, photos and games are kept, even when the computer is off.",
+                    "🔋 **Battery or power cable**: gives the computer energy."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The CPU can do billions of tiny sums every second. That's faster than you can blink!"
+                }
+              ]
+            },
+            {
+              "title": "Software: the instructions",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Software** is the instructions inside the computer. You can't touch software, but you can see it working on the screen."
+                },
+                {
+                  "type": "table",
+                  "title": "Hardware or software?",
+                  "headers": [
+                    "Hardware (you can touch it)",
+                    "Software (instructions)"
+                  ],
+                  "rows": [
+                    [
+                      "Keyboard",
+                      "A drawing app"
+                    ],
+                    [
+                      "Screen",
+                      "A game"
+                    ],
+                    [
+                      "Mouse",
+                      "A web browser"
+                    ],
+                    [
+                      "Speakers",
+                      "A music app"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Easy way to remember: if you can **drop it on your foot**, it's hardware! 😄"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Label a computer",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Label a computer",
+                  "text": "Draw a computer and show what you've learned.",
+                  "steps": [
+                    "Draw a computer on paper: screen, keyboard and mouse.",
+                    "Label each part with its name.",
+                    "Next to each part, write one thing it does.",
+                    "Add one piece of software you like (for example, a game) and draw it on the screen."
+                  ],
+                  "deliverable": "Your labelled computer drawing. Show it to your parent or tutor!"
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **The parts you can see and touch**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "4d0Vl2L5guo",
+                  "caption": "Hardware and Software for Kids — Magical Rainbow Kids"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name the main parts of a computer",
+                    "Say what each part does",
+                    "Know the difference between hardware and software"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Great job!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Great job!",
+                  "covered": [
+                    "Hardware is the parts you can touch",
+                    "The CPU is the computer's brain",
+                    "Storage keeps your files",
+                    "Software is the instructions (apps and games)"
+                  ],
+                  "tips": [
+                    "Never open up a computer yourself. Ask an adult if something is broken."
+                  ],
+                  "next": "Next: Mouse moves: click, double-click and drag",
+                  "closing": "You now know what's inside the box! 🖥️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which part shows you pictures and words?",
+              "options": [
+                "Keyboard",
+                "Speakers",
+                "Screen",
+                "Mouse"
+              ],
+              "answer": 2,
+              "why": "The screen (monitor) shows pictures, words and videos."
+            },
+            {
+              "q": "What is the CPU?",
+              "options": [
+                "The computer's brain",
+                "A kind of game",
+                "The power cable",
+                "A keyboard key"
+              ],
+              "answer": 0,
+              "why": "The CPU does all the thinking, like a brain."
+            },
+            {
+              "q": "Which of these is software?",
+              "options": [
+                "Mouse",
+                "Drawing app",
+                "Speakers",
+                "Screen"
+              ],
+              "answer": 1,
+              "why": "Software is instructions, like apps and games. You can't touch it."
+            },
+            {
+              "q": "What does storage do?",
+              "options": [
+                "Makes sounds",
+                "Keeps your files, even when the computer is off",
+                "Moves the pointer",
+                "Takes photos"
+              ],
+              "answer": 1,
+              "why": "Storage keeps your files, photos and games safe for later."
+            },
+            {
+              "q": "Your computer is broken. What should you do?",
+              "options": [
+                "Open it up and fix it yourself",
+                "Hit it until it works",
+                "Ask an adult for help",
+                "Pour water on it"
+              ],
+              "answer": 2,
+              "why": "Always ask an adult. Opening a computer can be dangerous and can break it more."
+            }
+          ]
+        },
+        {
+          "title": "Mouse moves: click, double-click and drag",
+          "slides": [
+            {
+              "title": "Mouse moves: click, double-click and drag",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Hello, Computer! · Module 1 · Lesson 3",
+                  "title": "Mouse moves: click, double-click and drag",
+                  "subtitle": "The mouse is your magic pointer. Let's learn its moves!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Hold a mouse the right way",
+                    "Click, double-click and right-click",
+                    "Drag and drop things on the screen"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Holding the mouse",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When you move the mouse on the table, the **pointer** (a little arrow ➜) moves on the screen."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Rest your hand gently on top of the mouse.",
+                    "Put your pointing finger on the **left button**.",
+                    "Put your middle finger on the **right button**.",
+                    "Hold the sides with your thumb and little finger."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Using a laptop? The flat square under the keyboard is a **touchpad**. Slide one finger to move the pointer and tap to click."
+                }
+              ]
+            },
+            {
+              "title": "The three clicks",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Move",
+                    "How",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Click",
+                      "Press the left button once",
+                      "Chooses something"
+                    ],
+                    [
+                      "Double-click",
+                      "Press the left button twice, quickly",
+                      "Opens something"
+                    ],
+                    [
+                      "Right-click",
+                      "Press the right button once",
+                      "Shows a menu of extra choices"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The computer mouse got its name because the first ones had a long cable that looked like a mouse's tail! 🐭"
+                }
+              ]
+            },
+            {
+              "title": "Drag and drop",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Dragging** lets you move things around the screen, like picking up a toy and putting it somewhere else."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Point at the thing you want to move.",
+                    "Press and **hold** the left button.",
+                    "Move the mouse to where you want it to go.",
+                    "Let go of the button. That's called **dropping**!"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Moving a photo",
+                  "text": "You can drag a photo into a folder to keep it tidy, just like putting a picture into a school bag."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Mouse practice",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Mouse practice",
+                  "text": "Practice makes perfect! Ask a grown-up to help you find a mouse game or a drawing app.",
+                  "steps": [
+                    "Open a drawing app (like Paint) with a grown-up.",
+                    "Click to choose a colour.",
+                    "Press and hold, then drag to draw a big smiley face 😊.",
+                    "Right-click on the desktop to see the menu, then click somewhere empty to close it."
+                  ],
+                  "deliverable": "A smiley face drawn with the mouse."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Mouse moves: click, double-click and drag**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "TgZZTuwB7cw",
+                  "caption": "Using Your Computer Mouse (for kids) — Brentwood School Technology Teacher"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Hold a mouse the right way",
+                    "Click, double-click and right-click",
+                    "Drag and drop things on the screen"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "You've got the moves!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "You've got the moves!",
+                  "covered": [
+                    "Click chooses, double-click opens",
+                    "Right-click shows extra choices",
+                    "Drag and drop moves things around"
+                  ],
+                  "tips": [
+                    "If double-click doesn't work, try clicking a little faster and keep the mouse still."
+                  ],
+                  "next": "Next: Keyboard fun: letters, numbers and the big keys",
+                  "closing": "Mouse master unlocked! 🖱️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What do you do to OPEN something, like a folder?",
+              "options": [
+                "Right-click",
+                "Double-click",
+                "Drag",
+                "Turn off the computer"
+              ],
+              "answer": 1,
+              "why": "A double-click (two quick left clicks) opens things."
+            },
+            {
+              "q": "What does a right-click show?",
+              "options": [
+                "A menu of extra choices",
+                "A new game",
+                "The keyboard",
+                "Nothing at all"
+              ],
+              "answer": 0,
+              "why": "Right-clicking shows a menu with extra choices."
+            },
+            {
+              "q": "To drag something, you…",
+              "options": [
+                "Click once and walk away",
+                "Press and hold the left button, move, then let go",
+                "Press the space bar",
+                "Shake the mouse"
+              ],
+              "answer": 1,
+              "why": "Press and hold, move the mouse, then let go to drop it."
+            },
+            {
+              "q": "On a laptop, what can you use instead of a mouse?",
+              "options": [
+                "The screen hinge",
+                "The power button",
+                "The touchpad",
+                "The speakers"
+              ],
+              "answer": 2,
+              "why": "The touchpad under the keyboard works like a mouse."
+            },
+            {
+              "q": "When you move the mouse, what moves on the screen?",
+              "options": [
+                "The pointer",
+                "The keyboard",
+                "The window frame",
+                "The battery"
+              ],
+              "answer": 0,
+              "why": "The pointer (a small arrow) follows your mouse."
+            }
+          ]
+        },
+        {
+          "title": "Keyboard fun: letters, numbers and the big keys",
+          "slides": [
+            {
+              "title": "Keyboard fun: letters, numbers and the big keys",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Hello, Computer! · Module 1 · Lesson 4",
+                  "title": "Keyboard fun: letters, numbers and the big keys",
+                  "subtitle": "Every key has a job. Let's meet the most important ones!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Find the letters and numbers",
+                    "Use the big keys: Space, Enter, Backspace and Shift",
+                    "Type your name"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Meet the keyboard",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A keyboard has lots of keys, but don't worry. You only need a few to start!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🔤 **Letter keys**: A to Z (they're not in ABC order!)",
+                    "🔢 **Number keys**: 1 to 0, along the top",
+                    "⬜ **Big keys**: Space, Enter, Backspace and Shift"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The letters start with Q, W, E, R, T, Y. That's why this keyboard is called a **QWERTY** keyboard!"
+                }
+              ]
+            },
+            {
+              "title": "The big keys and their jobs",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Key",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Space bar (the longest key)",
+                      "Makes a space between words"
+                    ],
+                    [
+                      "Enter",
+                      "Starts a new line, or says 'yes, go!'"
+                    ],
+                    [
+                      "Backspace",
+                      "Rubs out the letter before the cursor"
+                    ],
+                    [
+                      "Shift",
+                      "Hold it to make a CAPITAL letter"
+                    ],
+                    [
+                      "Caps Lock",
+                      "Turns on CAPITALS for every letter (press again to turn off)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Made a mistake? Don't panic. **Backspace** is your rubber! ✏️"
+                }
+              ]
+            },
+            {
+              "title": "Typing your name",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Let's type a name, step by step. Imagine your name is **Ada Obi**."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Hold **Shift** and press **A** to make a capital A.",
+                    "Let go of Shift, then press **d** and **a**.",
+                    "Press the **Space bar** once.",
+                    "Hold **Shift** and press **O**, then type **b** and **i**."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "text": "Now you have: **Ada Obi**. Names start with a capital letter!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Type about you",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Type about you",
+                  "text": "Open a typing app (like Notepad, Word or Google Docs) with a grown-up.",
+                  "steps": [
+                    "Type your first name with a capital letter.",
+                    "Press Enter to start a new line.",
+                    "Type your age using the number keys.",
+                    "Press Enter, then type your favourite food.",
+                    "Find one mistake on purpose and fix it with Backspace."
+                  ],
+                  "deliverable": "Three lines: your name, your age and your favourite food."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Keyboard fun: letters, numbers and the big keys**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "eQK4t62zFQc",
+                  "caption": "The KEYBOARD! ⌨️ Letters, Numbers & Space | Input Devices for Kids | Computer Parts + Quiz — Openvibes by Safeer"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Find the letters and numbers",
+                    "Use the big keys: Space, Enter, Backspace and Shift",
+                    "Type your name"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Keyboard champion!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Keyboard champion!",
+                  "covered": [
+                    "Letters and numbers have their own keys",
+                    "Space, Enter, Backspace and Shift each have a job",
+                    "Names start with a capital letter (use Shift)"
+                  ],
+                  "tips": [
+                    "Type a little every day and you'll get faster and faster!"
+                  ],
+                  "next": "Module 2 next: Turning on, signing in and shutting down safely",
+                  "closing": "You finished Module 1! You're doing amazing! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which key makes a space between words?",
+              "options": [
+                "Enter",
+                "Space bar",
+                "Shift",
+                "Backspace"
+              ],
+              "answer": 1,
+              "why": "The space bar, the longest key, makes a space."
+            },
+            {
+              "q": "You typed a wrong letter. Which key rubs it out?",
+              "options": [
+                "Backspace",
+                "Enter",
+                "Shift",
+                "Caps Lock"
+              ],
+              "answer": 0,
+              "why": "Backspace deletes the letter before the cursor."
+            },
+            {
+              "q": "How do you make ONE capital letter?",
+              "options": [
+                "Press Enter",
+                "Hold Shift and press the letter",
+                "Press Space twice",
+                "Turn the computer off"
+              ],
+              "answer": 1,
+              "why": "Holding Shift while you press a letter makes it a capital."
+            },
+            {
+              "q": "Which key starts a new line?",
+              "options": [
+                "Space bar",
+                "Backspace",
+                "Enter",
+                "A"
+              ],
+              "answer": 2,
+              "why": "Enter moves you to a new line."
+            },
+            {
+              "q": "Why is it called a QWERTY keyboard?",
+              "options": [
+                "It was made by Mr Qwerty",
+                "The first letters on the top row spell QWERTY",
+                "It only types Q, W, E, R, T and Y",
+                "It's a secret code"
+              ],
+              "answer": 1,
+              "why": "The top row of letters starts with Q, W, E, R, T, Y."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Doing Things on a Computer",
+      "summary": "Starting and shutting down safely, opening apps, saving your work and keeping files tidy in folders.",
+      "lessons": [
+        {
+          "title": "Turning on, signing in and shutting down safely",
+          "slides": [
+            {
+              "title": "Turning on, signing in and shutting down safely",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Hello, Computer! · Module 2 · Lesson 1",
+                  "title": "Turning on, signing in and shutting down safely",
+                  "subtitle": "Start your computer the right way, and say goodbye to it properly.",
+                  "minutes": 10,
+                  "objectives": [
+                    "Turn a computer on",
+                    "Sign in with a password",
+                    "Shut down safely (and know why it matters)"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Turning on",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Look for the **power button**. It usually has this symbol: ⏻"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Make sure the computer is plugged in or charged.",
+                    "Press the power button **once**. Don't hold it down.",
+                    "Wait. The computer needs a few moments to wake up (this is called **booting up**)."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Be patient while it starts. Pressing lots of buttons won't make it faster!"
+                }
+              ]
+            },
+            {
+              "title": "Signing in",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Many computers ask **who you are** before you can use them. This is called **signing in** (or logging in)."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Click on your name or picture.",
+                    "Type your **password** or PIN.",
+                    "Press **Enter**."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Your password is a secret, like the key to your house. Only share it with your parent or guardian. Never with friends!"
+                }
+              ]
+            },
+            {
+              "title": "Shutting down safely",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When you're finished, **shut down** the computer properly. Don't just pull out the plug!"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Save your work first (you'll learn how in Lesson 3).",
+                    "Close your apps.",
+                    "Click the **Start** menu (or the Apple menu 🍎).",
+                    "Click the power icon ⏻, then choose **Shut down**."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Shutting down properly gives the computer time to put all your files away safely, like tidying your room before bed."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Start and stop",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Start and stop",
+                  "text": "With a grown-up, practise the right way to start and stop a computer.",
+                  "steps": [
+                    "Find the power button and press it once.",
+                    "Wait for the computer to start, then sign in.",
+                    "Open the Start menu and find the power icon.",
+                    "Choose Shut down and watch the computer turn off safely."
+                  ],
+                  "deliverable": "Tell your grown-up the 3 steps for shutting down safely."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Turning on, signing in and shutting down safely**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "qPxjkjkHwII",
+                  "caption": "Turning On/Off your Computer — Educare Knowledge Channel"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Turn a computer on",
+                    "Sign in with a password",
+                    "Shut down safely (and know why it matters)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Safe and sound!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Safe and sound!",
+                  "covered": [
+                    "Press the power button once and wait",
+                    "Sign in with your secret password",
+                    "Save, close, then Shut down from the menu"
+                  ],
+                  "tips": [
+                    "If the lights go off, unsaved work can disappear. Save often!"
+                  ],
+                  "next": "Next: Opening and closing apps",
+                  "closing": "You know how to start and finish like a pro! ⏻"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does the power button symbol look like?",
+              "options": [
+                "⏻",
+                "★",
+                "♫",
+                "✉"
+              ],
+              "answer": 0,
+              "why": "The power symbol is a circle with a line at the top: ⏻."
+            },
+            {
+              "q": "What is 'booting up'?",
+              "options": [
+                "Putting on your shoes",
+                "The computer waking up and getting ready",
+                "Breaking the computer",
+                "Playing a game"
+              ],
+              "answer": 1,
+              "why": "Booting up is the time the computer takes to start."
+            },
+            {
+              "q": "Who can you share your password with?",
+              "options": [
+                "Your best friend",
+                "Anyone who asks",
+                "Your parent or guardian",
+                "People online"
+              ],
+              "answer": 2,
+              "why": "Your password is secret. Only your parent or guardian should know it."
+            },
+            {
+              "q": "What should you do BEFORE shutting down?",
+              "options": [
+                "Save your work",
+                "Pull out the plug",
+                "Turn off the lights",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Save your work first, so nothing gets lost."
+            },
+            {
+              "q": "What's the safe way to turn off a computer?",
+              "options": [
+                "Pull out the plug",
+                "Choose Shut down from the menu",
+                "Close the lid hard",
+                "Pour water on it"
+              ],
+              "answer": 1,
+              "why": "Shut down from the menu, so the computer can put your files away safely."
+            }
+          ]
+        },
+        {
+          "title": "Opening and closing apps",
+          "slides": [
+            {
+              "title": "Opening and closing apps",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Hello, Computer! · Module 2 · Lesson 2",
+                  "title": "Opening and closing apps",
+                  "subtitle": "Apps are tools for drawing, writing, learning and playing. Let's open them!",
+                  "minutes": 10,
+                  "objectives": [
+                    "Say what an app is",
+                    "Open an app from the desktop or Start menu",
+                    "Close an app and switch between apps"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is an app?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An **app** (short for application) is a program that does one kind of job."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🎨 A drawing app helps you draw",
+                    "📝 A writing app helps you type stories",
+                    "🌐 A web browser helps you visit websites",
+                    "🧮 A calculator helps you do sums"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "There are millions of apps in the world. People like YOU can learn to make them!"
+                }
+              ]
+            },
+            {
+              "title": "Opening an app",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Apps have little pictures called **icons**. There are two easy ways to open one:"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**From the desktop**: find the app's icon and **double-click** it.",
+                    "**From the Start menu**: click Start, find the app in the list, then click it once."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Can't find an app? Click Start and **type its name**. The computer will find it for you!"
+                }
+              ]
+            },
+            {
+              "title": "Closing and switching apps",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Button (top corner of a window)",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "✕ (Close)",
+                      "Closes the app"
+                    ],
+                    [
+                      "— (Minimise)",
+                      "Hides the app at the bottom of the screen"
+                    ],
+                    [
+                      "☐ (Maximise)",
+                      "Makes the app fill the whole screen"
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "To **switch** between apps, click their icons on the **taskbar** (the strip at the bottom of the screen)."
+                }
+              ]
+            },
+            {
+              "title": "Try it! App explorer",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "App explorer",
+                  "text": "Let's open, switch and close apps.",
+                  "steps": [
+                    "Open the Calculator app and work out 5 + 7.",
+                    "Open a drawing app and draw a star ⭐.",
+                    "Click the Calculator on the taskbar to switch back to it.",
+                    "Close both apps with the ✕ button."
+                  ],
+                  "deliverable": "Tell your grown-up the answer to 5 + 7 and show your star!"
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Opening and closing apps**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "xZ2rIggENm4",
+                  "caption": "Windows 10 - Open and Close Applications - How to Find Files & Folders in Apps Search - App Tutorial — Professor Adam Morgan"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what an app is",
+                    "Open an app from the desktop or Start menu",
+                    "Close an app and switch between apps"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "App expert!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "App expert!",
+                  "covered": [
+                    "An app is a program that does one job",
+                    "Double-click an icon or use the Start menu to open apps",
+                    "✕ closes, — hides, ☐ makes it big"
+                  ],
+                  "tips": [
+                    "Only install new apps with a grown-up's permission."
+                  ],
+                  "next": "Next: Saving your work so it doesn't disappear",
+                  "closing": "You can open any app now! 🚀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an app?",
+              "options": [
+                "A type of fruit",
+                "A program that does one kind of job",
+                "A computer cable",
+                "A keyboard key"
+              ],
+              "answer": 1,
+              "why": "An app (application) is a program that does a job, like drawing or writing."
+            },
+            {
+              "q": "How do you open an app from the desktop?",
+              "options": [
+                "Double-click its icon",
+                "Right-click the screen",
+                "Press Backspace",
+                "Shut down the computer"
+              ],
+              "answer": 0,
+              "why": "Double-clicking an icon opens the app."
+            },
+            {
+              "q": "Which button closes an app?",
+              "options": [
+                "—",
+                "☐",
+                "✕",
+                "⏻"
+              ],
+              "answer": 2,
+              "why": "The ✕ in the top corner closes the app."
+            },
+            {
+              "q": "Where can you click to switch between open apps?",
+              "options": [
+                "The taskbar",
+                "The keyboard",
+                "The power button",
+                "The speakers"
+              ],
+              "answer": 0,
+              "why": "The taskbar at the bottom shows your open apps. Click one to switch."
+            },
+            {
+              "q": "You want a new game app. What should you do first?",
+              "options": [
+                "Install it straight away",
+                "Ask a grown-up for permission",
+                "Ask a stranger online",
+                "Delete other apps"
+              ],
+              "answer": 1,
+              "why": "Always ask a grown-up before installing new apps."
+            }
+          ]
+        },
+        {
+          "title": "Saving your work so it doesn't disappear",
+          "slides": [
+            {
+              "title": "Saving your work so it doesn't disappear",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Hello, Computer! · Module 2 · Lesson 3",
+                  "title": "Saving your work so it doesn't disappear",
+                  "subtitle": "Learn the habit that every computer pro has: save, save, save!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Say why saving matters",
+                    "Save a file with a good name",
+                    "Use the Ctrl + S shortcut"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why save?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When you make something on a computer, it isn't kept forever until you **save** it."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If the light goes off, the battery dies or the app closes, **unsaved work can disappear**. Saving puts your work safely into storage."
+                },
+                {
+                  "type": "warning",
+                  "text": "Imagine writing a whole story and losing it! Save early and save often."
+                }
+              ]
+            },
+            {
+              "title": "How to save",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Click **File** at the top of the app.",
+                    "Click **Save** (or **Save as** the first time).",
+                    "Choose **where** to save it (for example, Documents).",
+                    "Type a **name** for your file.",
+                    "Click **Save**."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Shortcut! Hold **Ctrl** and press **S** (on a Mac: **Cmd** + **S**). It saves in one second."
+                }
+              ]
+            },
+            {
+              "title": "Good file names",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A good name helps you **find your work later**."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Not so good",
+                    "✅ Much better"
+                  ],
+                  "rows": [
+                    [
+                      "Document1",
+                      "My-holiday-story"
+                    ],
+                    [
+                      "aaaa",
+                      "Science-project-plants"
+                    ],
+                    [
+                      "new new final",
+                      "Birthday-card-for-Mum"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some apps, like Google Docs, save automatically in the cloud. Still, it's good to know how to save yourself!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Save a story",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Save a story",
+                  "text": "Write a tiny story and save it the right way.",
+                  "steps": [
+                    "Open a typing app.",
+                    "Write 2 sentences about your favourite animal.",
+                    "Save it with a good name, like My-favourite-animal.",
+                    "Close the app, then open your file again to check it saved!"
+                  ],
+                  "deliverable": "Your saved story file, opened again to prove it's safe."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Saving your work so it doesn't disappear**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Evb3wYHa-VU",
+                  "caption": "How to Save and Find Files on a Computer | For Kids, Grades 3-5 — Tech for Everyone"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say why saving matters",
+                    "Save a file with a good name",
+                    "Use the Ctrl + S shortcut"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Saving superstar!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Saving superstar!",
+                  "covered": [
+                    "Unsaved work can disappear",
+                    "File → Save, choose a place, give a good name",
+                    "Ctrl + S saves fast"
+                  ],
+                  "tips": [
+                    "Press Ctrl + S every few minutes, just in case!"
+                  ],
+                  "next": "Next: Folders: your computer's school bag",
+                  "closing": "Your work is safe with you! 💾"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why should you save your work?",
+              "options": [
+                "So it doesn't disappear",
+                "To make the computer louder",
+                "To change the colours",
+                "To turn off the screen"
+              ],
+              "answer": 0,
+              "why": "Saving keeps your work in storage so it isn't lost."
+            },
+            {
+              "q": "What is the shortcut to save on Windows?",
+              "options": [
+                "Ctrl + S",
+                "Ctrl + P",
+                "Shift + Enter",
+                "Space + S"
+              ],
+              "answer": 0,
+              "why": "Ctrl + S saves your work quickly."
+            },
+            {
+              "q": "Which is the best file name?",
+              "options": [
+                "Document1",
+                "aaaa",
+                "Science-project-plants",
+                "new new final"
+              ],
+              "answer": 2,
+              "why": "A clear name tells you what's inside, so it's easy to find."
+            },
+            {
+              "q": "The light goes off before you save. What might happen?",
+              "options": [
+                "Your work might be lost",
+                "Your work gets better",
+                "Nothing ever",
+                "The computer saves a copy online every time"
+              ],
+              "answer": 0,
+              "why": "Unsaved work can disappear when the power goes off."
+            },
+            {
+              "q": "Where do you usually find the Save button?",
+              "options": [
+                "In the File menu",
+                "On the power button",
+                "Under the keyboard",
+                "In the speakers"
+              ],
+              "answer": 0,
+              "why": "Most apps keep Save in the File menu at the top."
+            }
+          ]
+        },
+        {
+          "title": "Folders: your computer's school bag",
+          "slides": [
+            {
+              "title": "Folders: your computer's school bag",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Hello, Computer! · Module 2 · Lesson 4",
+                  "title": "Folders: your computer's school bag",
+                  "subtitle": "Keep your files tidy so you can always find them.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Say what a file and a folder are",
+                    "Make a new folder",
+                    "Move files into folders"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Files and folders",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **file** is one piece of work, like a story, a drawing or a photo."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **folder** holds lots of files together, just like a school bag holds your books. Folders keep things tidy! 🎒"
+                },
+                {
+                  "type": "example",
+                  "title": "A tidy computer",
+                  "text": "A folder called **School** might hold Maths, English and Science folders. Each of those holds your work for that subject."
+                }
+              ]
+            },
+            {
+              "title": "Making a new folder",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Open **File Explorer** (the yellow folder icon 📁) and go to **Documents**.",
+                    "**Right-click** on an empty space.",
+                    "Choose **New**, then **Folder**.",
+                    "Type a name, like **My Drawings**, and press **Enter**."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Name folders by **what goes inside**: Photos, Stories, School, Games."
+                }
+              ]
+            },
+            {
+              "title": "Moving files into folders",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Remember **drag and drop** from Lesson 3 of Module 1? Here's where it's super useful!"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Point at the file you want to move.",
+                    "Press and hold the left mouse button.",
+                    "Drag it on top of the folder.",
+                    "Let go. The file is now inside the folder!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "You can put folders inside folders inside folders. Computer people call this a **folder tree** 🌳."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Tidy up",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Tidy up",
+                  "text": "Make your own tidy space on the computer.",
+                  "steps": [
+                    "Make a folder called **Hello Computer**.",
+                    "Find the story you saved in the last lesson.",
+                    "Drag it into your new folder.",
+                    "Open the folder to check it's inside."
+                  ],
+                  "deliverable": "A Hello Computer folder with your story inside."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Folders: your computer's school bag**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "6lgJGjBEJ1g",
+                  "caption": "Files and Folders Explained for kids | Computer Basics lesson — Tech With bola"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what a file and a folder are",
+                    "Make a new folder",
+                    "Move files into folders"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "You did it! Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "You did it!",
+                  "covered": [
+                    "A file is one piece of work; a folder holds many files",
+                    "Right-click → New → Folder makes a folder",
+                    "Drag and drop moves files into folders",
+                    "You finished Hello, Computer!"
+                  ],
+                  "tips": [
+                    "Tidy your folders once a week, like tidying your room."
+                  ],
+                  "next": "Next course: Be Safe Online",
+                  "closing": "Congratulations, computer pro! You finished the whole course! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a folder?",
+              "options": [
+                "A place that holds lots of files together",
+                "A kind of game",
+                "A keyboard key",
+                "A broken file"
+              ],
+              "answer": 0,
+              "why": "A folder holds files together, like a school bag holds books."
+            },
+            {
+              "q": "Which is ONE piece of work, like a single drawing?",
+              "options": [
+                "A folder",
+                "A file",
+                "A taskbar",
+                "A power button"
+              ],
+              "answer": 1,
+              "why": "A file is one piece of work."
+            },
+            {
+              "q": "How do you start making a new folder?",
+              "options": [
+                "Right-click an empty space, then New → Folder",
+                "Press the power button",
+                "Type in the calculator",
+                "Close the window"
+              ],
+              "answer": 0,
+              "why": "Right-click → New → Folder makes a new folder."
+            },
+            {
+              "q": "How do you move a file into a folder?",
+              "options": [
+                "Shout at it",
+                "Drag and drop it onto the folder",
+                "Turn off the computer",
+                "Press Caps Lock"
+              ],
+              "answer": 1,
+              "why": "Drag the file onto the folder and let go."
+            },
+            {
+              "q": "Which is the best folder name for your drawings?",
+              "options": [
+                "New folder (7)",
+                "xyz",
+                "My Drawings",
+                "Stuff stuff"
+              ],
+              "answer": 2,
+              "why": "A clear name like My Drawings tells you what's inside."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

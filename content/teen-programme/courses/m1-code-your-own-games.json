@@ -1,0 +1,5199 @@
+{
+  "slug": "teen-code-your-own-games",
+  "course": {
+    "title": "Code Your Own Games",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Make your own games in Scratch, then write real Python games, and share them with friends. Ages 7+.",
+    "full_description": "For kids and teens: make your own games and play them with friends! Start in Scratch with characters, controls, scores, levels and sounds, then move on to real Python code and finish with your own game for showcase day.\n\nFor parents: a Main track that builds logic and problem-solving through game making. Your child learns events, collisions, variables, clones and game polish in Scratch, then the basics of Python (variables, input, maths, if/else, loops, lists and functions) by building classic games. It ends with a planned, tested and presented final game. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Make Scratch games with controls, collisions, scores and levels",
+      "Add sounds, clones and start screens",
+      "Write real Python code: variables, input, if/else and loops",
+      "Build Python games with lists and functions",
+      "Plan, build, test and fix your own game",
+      "Present your game on showcase day"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Game Basics in Scratch",
+      "summary": "How games work, characters and backgrounds, arrow-key controls, collisions, and winning and losing.",
+      "lessons": [
+        {
+          "title": "How games work",
+          "slides": [
+            {
+              "title": "How games work",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 1 · Lesson 1",
+                  "title": "How games work",
+                  "subtitle": "Every game has a secret recipe. Let's find it!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Name the parts every game has",
+                    "Explain the game loop",
+                    "Describe a game using its rules and goal"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The game recipe",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Almost every game has the same **ingredients**."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Ingredient",
+                    "Question it answers",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Player",
+                      "Who do I control?",
+                      "A cat, a car, a spaceship"
+                    ],
+                    [
+                      "Goal",
+                      "What am I trying to do?",
+                      "Collect 10 stars"
+                    ],
+                    [
+                      "Rules",
+                      "What can and can't I do?",
+                      "Don't touch the walls"
+                    ],
+                    [
+                      "Challenge",
+                      "What makes it hard?",
+                      "Enemies, a timer"
+                    ],
+                    [
+                      "Feedback",
+                      "How do I know how I'm doing?",
+                      "Score, lives, sounds"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Even simple games like Snake and Pong use all five ingredients!"
+                }
+              ]
+            },
+            {
+              "title": "The game loop",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Games repeat the same steps over and over, many times every second:"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Check** what the player is pressing.",
+                    "**Move** things.",
+                    "**Check** if anything is touching.",
+                    "**Update** the score and screen.",
+                    "**Repeat!**"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "In Scratch, the **forever** block makes the game loop."
+                }
+              ]
+            },
+            {
+              "title": "Who makes games?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🎨 Artists draw characters and worlds",
+                    "💻 Programmers write the code",
+                    "🎵 Sound designers make music and effects",
+                    "🧪 Testers play and find bugs",
+                    "🗺️ Game designers invent the rules"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "You!",
+                  "text": "In this track, you'll do all of these jobs for your own games."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Game detective",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Game detective",
+                  "text": "Break down a game you know.",
+                  "steps": [
+                    "Pick a game you've played (a phone, board or playground game).",
+                    "Write its player, goal, rules, challenge and feedback.",
+                    "Write what happens in its game loop.",
+                    "Invent one new rule that would make it more fun."
+                  ],
+                  "deliverable": "Your game breakdown and your new rule."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **How games work**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "23Lp1-983rs",
+                  "caption": "How Are Video Games Made? 🎮 Step by Step for Curious Kids! — Why Does - Answering Kids Questions With Science"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name the parts every game has",
+                    "Explain the game loop",
+                    "Describe a game using its rules and goal"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Games have a player, goal, rules, challenge and feedback",
+                    "The game loop: check, move, check touching, update, repeat",
+                    "Many jobs work together to make a game"
+                  ],
+                  "tips": [
+                    "Look at every game you play as a game designer would."
+                  ],
+                  "next": "Next: Characters and backgrounds",
+                  "closing": "Game detective! 🕵️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a game's 'goal'?",
+              "options": [
+                "What the player is trying to do",
+                "The background colour",
+                "The name of the game",
+                "The sound"
+              ],
+              "answer": 0,
+              "why": "The goal is what you're trying to achieve."
+            },
+            {
+              "q": "Which is an example of feedback?",
+              "options": [
+                "A score going up",
+                "The player's name",
+                "The computer's brand",
+                "A wall"
+              ],
+              "answer": 0,
+              "why": "Scores and sounds tell you how you're doing."
+            },
+            {
+              "q": "What does the game loop do?",
+              "options": [
+                "Repeats check, move and update steps many times",
+                "Runs once and stops",
+                "Turns the computer off",
+                "Plays music only"
+              ],
+              "answer": 0,
+              "why": "Games loop constantly."
+            },
+            {
+              "q": "Which Scratch block makes a game loop?",
+              "options": [
+                "Forever",
+                "Stop",
+                "Say",
+                "Hide"
+              ],
+              "answer": 0,
+              "why": "Forever repeats the code inside it."
+            },
+            {
+              "q": "Who plays games to find bugs?",
+              "options": [
+                "Testers",
+                "Artists",
+                "Musicians only",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Testers find problems before players do."
+            }
+          ]
+        },
+        {
+          "title": "Characters and backgrounds",
+          "slides": [
+            {
+              "title": "Characters and backgrounds",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 1 · Lesson 2",
+                  "title": "Characters and backgrounds",
+                  "subtitle": "Every game needs a hero and a world.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add and edit sprites",
+                    "Choose and draw backdrops",
+                    "Use costumes to change how a sprite looks"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sprites and backdrops",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Thing",
+                    "What it is",
+                    "Where to find it"
+                  ],
+                  "rows": [
+                    [
+                      "Sprite",
+                      "A character or object",
+                      "'Choose a Sprite' button (bottom right)"
+                    ],
+                    [
+                      "Backdrop",
+                      "The background",
+                      "'Choose a Backdrop' button (far right)"
+                    ],
+                    [
+                      "Costume",
+                      "A different look for a sprite",
+                      "The Costumes tab"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Rename your sprites (e.g. 'Player', 'Star', 'Enemy'). It makes your code easier to understand!"
+                }
+              ]
+            },
+            {
+              "title": "Draw your own",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the paint brush to draw a new sprite",
+                    "Use the shape tools for neat circles and squares",
+                    "Use the fill bucket for colour",
+                    "Make the sprite the right size: small enough to move around"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many famous games started with simple pixel art. You don't need to be a great artist to make a great game!"
+                }
+              ]
+            },
+            {
+              "title": "Costumes bring sprites to life",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Switching between costumes makes sprites look like they're walking, flying or blinking."
+                },
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nforever\n  next costume\n  wait 0.2 seconds"
+                },
+                {
+                  "type": "warning",
+                  "text": "Use the Scratch library or draw your own. Don't copy characters from famous games. Create your own heroes!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Meet my hero",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Meet my hero",
+                  "text": "Create your game's characters and world.",
+                  "steps": [
+                    "Start a new Scratch project and delete the cat (or keep it!).",
+                    "Add or draw a player sprite and give it 2 costumes.",
+                    "Add one object to collect and one enemy.",
+                    "Choose or draw a backdrop.",
+                    "Add the costume code to make your player animate."
+                  ],
+                  "deliverable": "A Scratch project with a hero, an object, an enemy and a backdrop."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Characters and backgrounds**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "VKqa-PoHAdo",
+                  "caption": "Master Scratch Projects: Add Sound, Backgrounds, and Sprites | Complete Guide for Beginners — Junior Coders"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add and edit sprites",
+                    "Choose and draw backdrops",
+                    "Use costumes to change how a sprite looks"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Sprites are characters; backdrops are backgrounds",
+                    "Draw your own with the paint tools",
+                    "Costumes + next costume = animation"
+                  ],
+                  "tips": [
+                    "Name every sprite clearly."
+                  ],
+                  "next": "Next: Moving with the arrow keys",
+                  "closing": "World builder! 🌍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a sprite?",
+              "options": [
+                "A character or object in Scratch",
+                "A drink",
+                "A background",
+                "A sound"
+              ],
+              "answer": 0,
+              "why": "Sprites are the things that act in your game."
+            },
+            {
+              "q": "What is a backdrop?",
+              "options": [
+                "The background of the stage",
+                "A character",
+                "A score",
+                "A button"
+              ],
+              "answer": 0,
+              "why": "Backdrops are backgrounds."
+            },
+            {
+              "q": "What are costumes used for?",
+              "options": [
+                "Changing how a sprite looks",
+                "Changing the sound",
+                "Saving the game",
+                "Deleting sprites"
+              ],
+              "answer": 0,
+              "why": "Costumes are different looks."
+            },
+            {
+              "q": "Which block helps animate a sprite?",
+              "options": [
+                "Next costume",
+                "Stop all",
+                "Hide variable",
+                "Change volume"
+              ],
+              "answer": 0,
+              "why": "Switching costumes animates."
+            },
+            {
+              "q": "Why rename sprites?",
+              "options": [
+                "To make your code easier to understand",
+                "It's required to save",
+                "To make them faster",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Clear names help you and others."
+            }
+          ]
+        },
+        {
+          "title": "Moving with the arrow keys",
+          "slides": [
+            {
+              "title": "Moving with the arrow keys",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 1 · Lesson 3",
+                  "title": "Moving with the arrow keys",
+                  "subtitle": "Put the player in control!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use key-press events",
+                    "Move sprites with x and y",
+                    "Make smooth movement with a forever loop"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "x and y",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The Scratch stage is like a map. **x** is left-right, **y** is up-down."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Change",
+                    "Moves"
+                  ],
+                  "rows": [
+                    [
+                      "x by 10",
+                      "Right ➡️"
+                    ],
+                    [
+                      "x by -10",
+                      "Left ⬅️"
+                    ],
+                    [
+                      "y by 10",
+                      "Up ⬆️"
+                    ],
+                    [
+                      "y by -10",
+                      "Down ⬇️"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The middle of the stage is x: 0, y: 0."
+                }
+              ]
+            },
+            {
+              "title": "Method 1: key events",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when right arrow key pressed\nchange x by 10\n\nwhen left arrow key pressed\nchange x by -10"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This works, but it can feel jumpy."
+                }
+              ]
+            },
+            {
+              "title": "Method 2: smooth movement",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nforever\n  if <key right arrow pressed?> then\n    change x by 5\n  end\n  if <key left arrow pressed?> then\n    change x by -5\n  end\nend"
+                },
+                {
+                  "type": "tip",
+                  "text": "Smaller numbers = slower, smoother movement. Try 3, 5 and 8 to see what feels best."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Add **point in direction** blocks so your sprite faces the way it moves!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Take control",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Take control",
+                  "text": "Make your hero move.",
+                  "steps": [
+                    "Open your project from last lesson.",
+                    "Add smooth movement for all 4 arrow keys.",
+                    "Make the player face left and right (set rotation style to left-right).",
+                    "Add 'go to x: 0 y: 0' at the start so the player begins in the middle."
+                  ],
+                  "deliverable": "Your hero moving smoothly with the arrow keys."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Moving with the arrow keys**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "di001JIZQ9M",
+                  "caption": "Scratch for Kids Ep. 2 — Arrow Key Movement & Events (Beginner Tutorial) — Albina Zakir Academy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use key-press events",
+                    "Move sprites with x and y",
+                    "Make smooth movement with a forever loop"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "x = left/right, y = up/down",
+                    "Key events work; forever + if is smoother",
+                    "Set a start position"
+                  ],
+                  "tips": [
+                    "Test small speed changes until it feels right."
+                  ],
+                  "next": "Next: When things touch (collisions)",
+                  "closing": "You're in control! 🎮"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does changing x by 10 do?",
+              "options": [
+                "Moves the sprite right",
+                "Moves it up",
+                "Moves it down",
+                "Makes it bigger"
+              ],
+              "answer": 0,
+              "why": "Positive x is right."
+            },
+            {
+              "q": "What does changing y by -10 do?",
+              "options": [
+                "Moves the sprite down",
+                "Moves it up",
+                "Moves it left",
+                "Hides it"
+              ],
+              "answer": 0,
+              "why": "Negative y is down."
+            },
+            {
+              "q": "Where is x: 0, y: 0?",
+              "options": [
+                "The middle of the stage",
+                "The top left",
+                "The bottom right",
+                "Off the stage"
+              ],
+              "answer": 0,
+              "why": "Zero, zero is the centre."
+            },
+            {
+              "q": "Which gives smoother movement?",
+              "options": [
+                "Forever + if key pressed",
+                "One key event",
+                "Pressing the green flag again",
+                "Stop all"
+              ],
+              "answer": 0,
+              "why": "Checking keys in a loop is smooth."
+            },
+            {
+              "q": "Why set a start position?",
+              "options": [
+                "So the player always begins in the same place",
+                "To delete the sprite",
+                "To add sound",
+                "It's not useful"
+              ],
+              "answer": 0,
+              "why": "Games should start the same way each time."
+            }
+          ]
+        },
+        {
+          "title": "When things touch (collisions)",
+          "slides": [
+            {
+              "title": "When things touch (collisions)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 1 · Lesson 4",
+                  "title": "When things touch (collisions)",
+                  "subtitle": "Collect stars, avoid enemies!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Detect when sprites touch",
+                    "Detect touching a colour",
+                    "Make things happen on a collision"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a collision?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **collision** is when two things in a game touch. Games react to collisions all the time!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Player touches a coin → collect it",
+                    "Player touches an enemy → lose a life",
+                    "Player touches a wall → stop",
+                    "Ball touches a paddle → bounce"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Touching a sprite",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nforever\n  if <touching Player?> then\n    play sound (Pop)\n    go to (random position)\n  end\nend"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This goes on the **coin**. Every time the player touches it, it pops and moves somewhere new!"
+                },
+                {
+                  "type": "tip",
+                  "text": "The 'touching' block is in the blue **Sensing** section."
+                }
+              ]
+            },
+            {
+              "title": "Touching a colour (mazes!)",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "if <touching color (blue)?> then\n  go to x: -200 y: -150\nend"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Draw walls in one colour. If the player touches that colour, send them back to the start."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many maze games use colour collisions because they're simple and work well."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Collect and avoid",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Collect and avoid",
+                  "text": "Add collisions to your game.",
+                  "steps": [
+                    "Make your collectable jump to a random position when touched.",
+                    "Make your enemy send the player back to the start when touched.",
+                    "Bonus: draw a maze backdrop with walls in one colour and use 'touching color'."
+                  ],
+                  "deliverable": "Your game with working collisions."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **When things touch**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "aWxqXSoQJbU",
+                  "caption": "Scratch Maze Game 🎮 | Arrow Key Controls & Collision Detection — Learn2code.."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Detect when sprites touch",
+                    "Detect touching a colour",
+                    "Make things happen on a collision"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A collision is two things touching",
+                    "Use 'touching sprite?' inside forever + if",
+                    "Use 'touching color?' for walls and mazes"
+                  ],
+                  "tips": [
+                    "Put the collision check on the thing that reacts."
+                  ],
+                  "next": "Next: Winning and losing",
+                  "closing": "Collision coder! 💥"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a collision in a game?",
+              "options": [
+                "When two things touch",
+                "When the game crashes",
+                "When music plays",
+                "When you win"
+              ],
+              "answer": 0,
+              "why": "Collisions are touches."
+            },
+            {
+              "q": "Which section has the 'touching' block?",
+              "options": [
+                "Sensing",
+                "Looks",
+                "Sound",
+                "Pen"
+              ],
+              "answer": 0,
+              "why": "Sensing blocks detect things."
+            },
+            {
+              "q": "Why put 'touching' inside 'forever'?",
+              "options": [
+                "So it keeps checking all the time",
+                "So it runs once",
+                "To stop the game",
+                "It's not needed"
+              ],
+              "answer": 0,
+              "why": "Games must check constantly."
+            },
+            {
+              "q": "How can you make maze walls work easily?",
+              "options": [
+                "Use 'touching color?'",
+                "Delete the walls",
+                "Use a sound block",
+                "Make the player invisible"
+              ],
+              "answer": 0,
+              "why": "Colour collisions are perfect for mazes."
+            },
+            {
+              "q": "The player touches a coin. What usually happens?",
+              "options": [
+                "The coin is collected",
+                "The game deletes itself",
+                "Nothing ever",
+                "The computer turns off"
+              ],
+              "answer": 0,
+              "why": "Collect it!"
+            }
+          ]
+        },
+        {
+          "title": "Winning and losing",
+          "slides": [
+            {
+              "title": "Winning and losing",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 1 · Lesson 5",
+                  "title": "Winning and losing",
+                  "subtitle": "Every game needs an ending!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use a variable for lives",
+                    "Make a 'You win!' ending",
+                    "Make a 'Game over' ending"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Lives",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **variable** is a box that stores a number. Let's make one called **Lives**."
+                },
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nset Lives to 3\n\n(on the enemy)\nif <touching Player?> then\n  change Lives by -1\n  wait 1 seconds\nend"
+                },
+                {
+                  "type": "tip",
+                  "text": "The 'wait 1 seconds' stops the player losing all their lives in one touch!"
+                }
+              ]
+            },
+            {
+              "title": "Game over",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "if <(Lives) = 0> then\n  switch backdrop to (Game Over)\n  stop all\nend"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Draw a 'Game Over' backdrop with big friendly text."
+                }
+              ]
+            },
+            {
+              "title": "You win!",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "if <touching Finish?> then\n  switch backdrop to (You Win)\n  play sound (Cheer)\n  stop all\nend"
+                },
+                {
+                  "type": "example",
+                  "title": "Fair games",
+                  "text": "A good game is hard but fair. Players should feel 'I almost did it, let me try again!'"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Game designers test their games many times to get the difficulty just right."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Finish your first game",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Finish your first game",
+                  "text": "Add winning and losing.",
+                  "steps": [
+                    "Make a Lives variable that starts at 3.",
+                    "Lose a life when touching the enemy.",
+                    "Show a Game Over backdrop when Lives = 0.",
+                    "Add a finish line or target that shows a You Win backdrop.",
+                    "Play it 3 times. Is it fair?"
+                  ],
+                  "deliverable": "Your first complete Scratch game with a win and a lose ending."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Winning and losing**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "8RIJqEqZ_zU",
+                  "caption": "Scratch Tutorial 2: Make a Basic Game — Kevin Briggs"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a variable for lives",
+                    "Make a 'You win!' ending",
+                    "Make a 'Game over' ending"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Variables store numbers like Lives",
+                    "Game over when Lives = 0",
+                    "You win when the goal is reached; make it hard but fair"
+                  ],
+                  "tips": [
+                    "Add a short wait after losing a life."
+                  ],
+                  "next": "Next module: Make It Fun",
+                  "closing": "Module 1 complete! You made a real game! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a variable?",
+              "options": [
+                "A box that stores a value, like a number",
+                "A type of sprite",
+                "A sound",
+                "A backdrop"
+              ],
+              "answer": 0,
+              "why": "Variables store values."
+            },
+            {
+              "q": "What should Lives start at in this lesson?",
+              "options": [
+                "3",
+                "0",
+                "-1",
+                "100"
+              ],
+              "answer": 0,
+              "why": "Start with 3 lives."
+            },
+            {
+              "q": "When is it Game Over?",
+              "options": [
+                "When Lives = 0",
+                "When Lives = 3",
+                "When the music starts",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "No lives left = game over."
+            },
+            {
+              "q": "Why add 'wait 1 seconds' after losing a life?",
+              "options": [
+                "So one touch doesn't take all the lives",
+                "To make the game faster",
+                "To win",
+                "To add music"
+              ],
+              "answer": 0,
+              "why": "It gives the player a moment."
+            },
+            {
+              "q": "What makes a game fun?",
+              "options": [
+                "Hard but fair",
+                "Impossible",
+                "Too easy to lose",
+                "No goal"
+              ],
+              "answer": 0,
+              "why": "Fair challenge is fun."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Make It Fun",
+      "summary": "Scores and timers, levels, sounds and music, clones, and start screens.",
+      "lessons": [
+        {
+          "title": "Scores and timers",
+          "slides": [
+            {
+              "title": "Scores and timers",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 2 · Lesson 1",
+                  "title": "Scores and timers",
+                  "subtitle": "Points and pressure make games exciting!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Make a Score variable",
+                    "Make a countdown timer",
+                    "Combine score and time for a challenge"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Keeping score",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nset Score to 0\n\n(on the coin)\nif <touching Player?> then\n  change Score by 1\n  go to (random position)\nend"
+                },
+                {
+                  "type": "tip",
+                  "text": "Always reset the score to 0 when the green flag is clicked!"
+                }
+              ]
+            },
+            {
+              "title": "A countdown timer",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nset Time to 30\nrepeat until <(Time) = 0>\n  wait 1 seconds\n  change Time by -1\nend\nsay (join [Time's up! Score: ] (Score))\nstop all"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Timers make players hurry, and hurrying makes games exciting!"
+                }
+              ]
+            },
+            {
+              "title": "High score challenge",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Challenge: 'How many coins can you get in 30 seconds?'",
+                    "Write your best score down and try to beat it",
+                    "Make bonus coins worth 5 points"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Bonus idea",
+                  "text": "A golden star appears for 3 seconds. Catch it for +5 points!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Beat the clock",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Beat the clock",
+                  "text": "Add a score and timer.",
+                  "steps": [
+                    "Add a Score variable that goes up when you collect things.",
+                    "Add a 30-second countdown.",
+                    "When time runs out, show the score.",
+                    "Play 3 times and write down your best score."
+                  ],
+                  "deliverable": "Your game with a score and timer, plus your best score."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Scores and timers**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "lMGTPwDJ0cE",
+                  "caption": "Scratch Timers for Kids! Easy Countdown Tutorial ⏰ — The Code Kid"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make a Score variable",
+                    "Make a countdown timer",
+                    "Combine score and time for a challenge"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Score: set to 0 at the start, change by 1 on collect",
+                    "Timer: repeat until 0, wait 1, change by -1",
+                    "Score + timer = a challenge"
+                  ],
+                  "tips": [
+                    "Reset everything when the green flag is clicked."
+                  ],
+                  "next": "Next: Levels",
+                  "closing": "Score keeper! 🔢"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should Score be set to at the start?",
+              "options": [
+                "0",
+                "10",
+                "100",
+                "-5"
+              ],
+              "answer": 0,
+              "why": "Start at zero."
+            },
+            {
+              "q": "Which block makes the timer count down?",
+              "options": [
+                "Change Time by -1",
+                "Change Time by 1",
+                "Set Score to 0",
+                "Next costume"
+              ],
+              "answer": 0,
+              "why": "Minus one each second."
+            },
+            {
+              "q": "How long does each 'wait' last in the timer?",
+              "options": [
+                "1 second",
+                "1 minute",
+                "1 hour",
+                "0 seconds"
+              ],
+              "answer": 0,
+              "why": "Wait 1 second each loop."
+            },
+            {
+              "q": "Why do timers make games exciting?",
+              "options": [
+                "Players have to hurry",
+                "They make games slower",
+                "They remove the goal",
+                "They add sound"
+              ],
+              "answer": 0,
+              "why": "Pressure adds excitement."
+            },
+            {
+              "q": "What does 'join' do in the 'say' block?",
+              "options": [
+                "Puts text and a number together",
+                "Deletes the score",
+                "Stops the game",
+                "Plays a sound"
+              ],
+              "answer": 0,
+              "why": "Join combines pieces of text."
+            }
+          ]
+        },
+        {
+          "title": "Levels",
+          "slides": [
+            {
+              "title": "Levels",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 2 · Lesson 2",
+                  "title": "Levels",
+                  "subtitle": "Make your game grow harder and more exciting.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use a Level variable",
+                    "Change backdrops for new levels",
+                    "Make each level harder"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What are levels?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Levels let players **progress**: each one is a bit harder or different."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Level 1: slow enemy, easy maze",
+                    "Level 2: faster enemy",
+                    "Level 3: two enemies and a timer"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Good games teach you something in each level before testing it in the next."
+                }
+              ]
+            },
+            {
+              "title": "Level code",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nset Level to 1\nswitch backdrop to (Level 1)\n\nif <touching Finish?> then\n  change Level by 1\n  switch backdrop to (next backdrop)\n  go to x: -200 y: -150\nend"
+                },
+                {
+                  "type": "tip",
+                  "text": "Name your backdrops 'Level 1', 'Level 2' and so on to keep things tidy."
+                }
+              ]
+            },
+            {
+              "title": "Make it harder",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "(on the enemy)\nforever\n  move ((Level) * 2) steps\n  if on edge, bounce\nend"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Now the enemy gets faster every level! Level 1 = 2 steps, level 3 = 6 steps."
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't make level 2 impossible. Increase difficulty in small steps."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Level up!",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Level up!",
+                  "text": "Add levels to your game.",
+                  "steps": [
+                    "Add a Level variable.",
+                    "Make 3 backdrops (Level 1, 2, 3).",
+                    "When the player reaches the finish, go to the next level.",
+                    "Make the enemy speed depend on the Level.",
+                    "Show 'You win!' after level 3."
+                  ],
+                  "deliverable": "Your game with 3 levels."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Levels**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "cmvr3eb8IkQ",
+                  "caption": "Add Scoring and Difficulty Levels in Scratch Game — travelazzi"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a Level variable",
+                    "Change backdrops for new levels",
+                    "Make each level harder"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A Level variable tracks progress",
+                    "Switch backdrop for each level",
+                    "Increase difficulty in small steps"
+                  ],
+                  "tips": [
+                    "Each level should teach or test one new thing."
+                  ],
+                  "next": "Next: Sounds and music",
+                  "closing": "Level designer! 🪜"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a Level variable store?",
+              "options": [
+                "Which level the player is on",
+                "The player's name",
+                "The music",
+                "The backdrop colour"
+              ],
+              "answer": 0,
+              "why": "It tracks the level number."
+            },
+            {
+              "q": "How do you show a new level?",
+              "options": [
+                "Switch to the next backdrop",
+                "Delete the sprite",
+                "Stop all",
+                "Turn the sound off"
+              ],
+              "answer": 0,
+              "why": "Each level gets its own backdrop."
+            },
+            {
+              "q": "How can the enemy get faster each level?",
+              "options": [
+                "Move (Level × 2) steps",
+                "Never change it",
+                "Make it hide",
+                "Stop it moving"
+              ],
+              "answer": 0,
+              "why": "Link speed to the level."
+            },
+            {
+              "q": "How should difficulty increase?",
+              "options": [
+                "In small steps",
+                "From easy to impossible",
+                "Randomly",
+                "It shouldn't"
+              ],
+              "answer": 0,
+              "why": "Small steps keep it fair."
+            },
+            {
+              "q": "What should happen after the last level?",
+              "options": [
+                "A 'You win!' message",
+                "Nothing",
+                "The game deletes itself",
+                "Level 1 forever"
+              ],
+              "answer": 0,
+              "why": "Reward the player!"
+            }
+          ]
+        },
+        {
+          "title": "Sounds and music",
+          "slides": [
+            {
+              "title": "Sounds and music",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 2 · Lesson 3",
+                  "title": "Sounds and music",
+                  "subtitle": "Make your game sound amazing!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add sound effects to events",
+                    "Add looping background music",
+                    "Record or edit a sound"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why sound matters",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Sounds are **feedback**. They tell players something happened, even without looking!"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Event",
+                    "Sound idea"
+                  ],
+                  "rows": [
+                    [
+                      "Collect a coin",
+                      "Pop or chime"
+                    ],
+                    [
+                      "Lose a life",
+                      "Oops or buzz"
+                    ],
+                    [
+                      "Level up",
+                      "Fanfare"
+                    ],
+                    [
+                      "Game over",
+                      "Sad trombone"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Background music",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nforever\n  play sound (Dance Around) until done\nend"
+                },
+                {
+                  "type": "tip",
+                  "text": "Use 'play sound until done' for music, so it doesn't start over and over on top of itself."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Scratch has a big library of free sounds and music loops in the Sounds tab."
+                }
+              ]
+            },
+            {
+              "title": "Make your own",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the Record button to record your voice (e.g. 'Yay!')",
+                    "Use the effects: faster, slower, louder, robot, echo",
+                    "Trim the silence at the start and end"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only use sounds from the Scratch library or ones you made. Don't upload copyrighted songs."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Sound designer",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Sound designer",
+                  "text": "Add sound to your game.",
+                  "steps": [
+                    "Add a sound effect for collecting, losing a life and levelling up.",
+                    "Add looping background music.",
+                    "Record one sound with your own voice and add an effect.",
+                    "Ask someone to play with their eyes closed for 10 seconds. Can they tell what happened?"
+                  ],
+                  "deliverable": "Your game with sound effects and music."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Sounds and music**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "pOoFqh-4pXs",
+                  "caption": "How to Add Sound and Music in Scratch (Scratch Tutorial) — Hardik Tutorials"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add sound effects to events",
+                    "Add looping background music",
+                    "Record or edit a sound"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Sounds are feedback",
+                    "Use 'play until done' in a forever loop for music",
+                    "Use library sounds or record your own"
+                  ],
+                  "tips": [
+                    "Don't make sounds too loud or too long."
+                  ],
+                  "next": "Next: Clones: lots of enemies",
+                  "closing": "Sound designer! 🎵"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why are sounds useful in games?",
+              "options": [
+                "They give feedback about what happened",
+                "They slow the game",
+                "They hide the score",
+                "They aren't useful"
+              ],
+              "answer": 0,
+              "why": "Sound is feedback."
+            },
+            {
+              "q": "Which block is best for background music?",
+              "options": [
+                "Play sound until done (in forever)",
+                "Start sound in a fast loop",
+                "Stop all sounds",
+                "Change volume by 10"
+              ],
+              "answer": 0,
+              "why": "It won't overlap itself."
+            },
+            {
+              "q": "Which sounds can you use?",
+              "options": [
+                "Scratch library sounds or ones you made",
+                "Any famous song",
+                "Sounds from other games",
+                "Copyrighted music"
+              ],
+              "answer": 0,
+              "why": "Respect copyright."
+            },
+            {
+              "q": "Which sound fits 'collect a coin'?",
+              "options": [
+                "A pop or chime",
+                "A sad trombone",
+                "Silence",
+                "A loud alarm"
+              ],
+              "answer": 0,
+              "why": "Happy sounds for good things."
+            },
+            {
+              "q": "Where can you record your voice?",
+              "options": [
+                "The Record button in the Sounds tab",
+                "The Costumes tab",
+                "The backdrop library",
+                "The green flag"
+              ],
+              "answer": 0,
+              "why": "Sounds tab → Record."
+            }
+          ]
+        },
+        {
+          "title": "Clones: lots of enemies",
+          "slides": [
+            {
+              "title": "Clones: lots of enemies",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 2 · Lesson 4",
+                  "title": "Clones: lots of enemies",
+                  "subtitle": "One sprite, many copies!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what a clone is",
+                    "Create clones with code",
+                    "Delete clones to keep the game fast"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a clone?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **clone** is a copy of a sprite made while the game runs. One raindrop sprite can make a whole storm!"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Falling objects to catch",
+                    "Lots of enemies",
+                    "Bullets or lasers",
+                    "Snowflakes and stars"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Making clones",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "(on the Raindrop sprite)\nwhen green flag clicked\nhide\nforever\n  create clone of (myself)\n  wait 1 seconds\nend\n\nwhen I start as a clone\ngo to x: (pick random -220 to 220) y: 180\nshow\nrepeat until <(y position) < -170>\n  change y by -5\nend\ndelete this clone"
+                },
+                {
+                  "type": "tip",
+                  "text": "Hide the original sprite. Only the clones are shown!"
+                }
+              ]
+            },
+            {
+              "title": "Delete your clones",
+              "blocks": [
+                {
+                  "type": "warning",
+                  "text": "Scratch allows up to **300 clones**. Always delete clones when they're finished, or your game will slow down and stop making new ones."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional games also remove objects you can't see anymore, to save computer power."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Catch the drops",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Catch the drops",
+                  "text": "Make a catching game with clones.",
+                  "steps": [
+                    "Make a sprite that falls from a random place using clones.",
+                    "Make a bucket or basket the player moves left and right.",
+                    "Add 1 to the score when a clone touches the basket, then delete the clone.",
+                    "Delete clones that reach the bottom."
+                  ],
+                  "deliverable": "A working catch game using clones."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Clones: lots of enemies**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "AHSm6UmH3aw",
+                  "caption": "Make a Game with Scratch Clones — epremo"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what a clone is",
+                    "Create clones with code",
+                    "Delete clones to keep the game fast"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A clone is a copy made while the game runs",
+                    "'Create clone' + 'when I start as a clone'",
+                    "Always delete clones when done"
+                  ],
+                  "tips": [
+                    "Hide the original; show the clones."
+                  ],
+                  "next": "Next: Start screens and polish",
+                  "closing": "Clone commander! 👯"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a clone?",
+              "options": [
+                "A copy of a sprite made during the game",
+                "A new backdrop",
+                "A sound",
+                "A variable"
+              ],
+              "answer": 0,
+              "why": "Clones are copies."
+            },
+            {
+              "q": "Which block runs code for each new clone?",
+              "options": [
+                "When I start as a clone",
+                "When green flag clicked",
+                "When this sprite clicked",
+                "When backdrop switches"
+              ],
+              "answer": 0,
+              "why": "Each clone runs this script."
+            },
+            {
+              "q": "Why delete clones?",
+              "options": [
+                "So the game doesn't slow down",
+                "To win",
+                "To save the score",
+                "It's not needed"
+              ],
+              "answer": 0,
+              "why": "Too many clones slow things down."
+            },
+            {
+              "q": "About how many clones can Scratch have at once?",
+              "options": [
+                "300",
+                "3",
+                "3 million",
+                "1"
+              ],
+              "answer": 0,
+              "why": "Scratch's limit is 300."
+            },
+            {
+              "q": "What should the original sprite do?",
+              "options": [
+                "Hide",
+                "Grow very big",
+                "Play loud music",
+                "Delete itself immediately"
+              ],
+              "answer": 0,
+              "why": "Hide it and show the clones."
+            }
+          ]
+        },
+        {
+          "title": "Start screens and polish",
+          "slides": [
+            {
+              "title": "Start screens and polish",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 2 · Lesson 5",
+                  "title": "Start screens and polish",
+                  "subtitle": "Make your game feel finished and professional.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Make a start screen with a Play button",
+                    "Use broadcasts to start the game",
+                    "Polish your game with small details"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Start screens",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **start screen** shows the game's name, how to play, and a **Play** button."
+                },
+                {
+                  "type": "code",
+                  "text": "(on the Play button)\nwhen green flag clicked\nshow\nswitch backdrop to (Title)\n\nwhen this sprite clicked\nhide\nbroadcast (start game)\n\n(on the Player)\nwhen I receive (start game)\nshow\ngo to x: 0 y: 0"
+                },
+                {
+                  "type": "tip",
+                  "text": "**Broadcast** sends a message to every sprite. It's how sprites talk to each other!"
+                }
+              ]
+            },
+            {
+              "title": "How to play",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Add short instructions on the title screen:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "⬅️➡️ to move",
+                    "Catch the stars ⭐",
+                    "Avoid the bees 🐝",
+                    "30 seconds!"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Polish checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Everything resets when the green flag is clicked",
+                    "Score and timer are easy to read",
+                    "Sounds aren't too loud",
+                    "Game over and win screens",
+                    "Fair difficulty",
+                    "No sprites stuck off the stage"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'Polish' is what game makers call the small finishing touches that make a game feel great."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Polish it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Polish it",
+                  "text": "Give your game a start screen and polish.",
+                  "steps": [
+                    "Make a title backdrop with your game's name and instructions.",
+                    "Make a Play button that broadcasts 'start game'.",
+                    "Make your sprites wait for that broadcast before starting.",
+                    "Go through the polish checklist and fix 3 things."
+                  ],
+                  "deliverable": "Your polished game with a start screen."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Start screens and polish**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "DaVFWzjcq9Y",
+                  "caption": "How to Make a Start Screen in Scratch 3.0 — HopperSpaniel"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make a start screen with a Play button",
+                    "Use broadcasts to start the game",
+                    "Polish your game with small details"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A start screen has a title, instructions and a Play button",
+                    "Broadcast lets sprites send messages",
+                    "Polish = small details that make a big difference"
+                  ],
+                  "tips": [
+                    "Ask a friend to play without any help. Can they understand it?"
+                  ],
+                  "next": "Next module: Meet Python",
+                  "closing": "Module 2 complete! Your game is fun and polished! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a start screen usually have?",
+              "options": [
+                "Title, instructions and a Play button",
+                "Only the score",
+                "Nothing",
+                "The game over message"
+              ],
+              "answer": 0,
+              "why": "Those help players start."
+            },
+            {
+              "q": "What does 'broadcast' do?",
+              "options": [
+                "Sends a message to all sprites",
+                "Deletes sprites",
+                "Plays music",
+                "Changes the costume"
+              ],
+              "answer": 0,
+              "why": "Sprites use broadcasts to talk."
+            },
+            {
+              "q": "Which block starts code when a message arrives?",
+              "options": [
+                "When I receive",
+                "When green flag clicked",
+                "Forever",
+                "Wait"
+              ],
+              "answer": 0,
+              "why": "When I receive listens for broadcasts."
+            },
+            {
+              "q": "What does 'polish' mean in game making?",
+              "options": [
+                "Small finishing touches",
+                "Cleaning the screen",
+                "Deleting the game",
+                "Adding more enemies only"
+              ],
+              "answer": 0,
+              "why": "Polish makes games feel great."
+            },
+            {
+              "q": "How can you test if instructions are clear?",
+              "options": [
+                "Ask a friend to play without help",
+                "Don't test",
+                "Make them longer",
+                "Hide them"
+              ],
+              "answer": 0,
+              "why": "Fresh players show what's confusing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Meet Python",
+      "summary": "Your first real typed code: printing, variables and input, maths, if/else, and loops.",
+      "lessons": [
+        {
+          "title": "Hello, Python!",
+          "slides": [
+            {
+              "title": "Hello, Python!",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 3 · Lesson 1",
+                  "title": "Hello, Python!",
+                  "subtitle": "Time to type real code like professional programmers!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what Python is",
+                    "Open a Python editor",
+                    "Write and run a print() program"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is Python?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Python** is a real programming language used by professionals all over the world, and it's one of the easiest to learn!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Used to make games, websites and apps",
+                    "Used in science, AI and data",
+                    "Reads a bit like English"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Python is named after a comedy show called Monty Python, not the snake! 🐍"
+                }
+              ]
+            },
+            {
+              "title": "Where to code",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Your tutor will show you the Python editor to use: for example **Thonny** on a computer, or a safe online Python editor."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Type code in the editor",
+                    "Press **Run** ▶️",
+                    "See the result in the output area (sometimes called the shell)"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only use the editor your tutor recommends. Don't download programs without your parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Your first program",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "print(\"Hello, world!\")\nprint(\"My name is Ada\")\nprint(\"I am learning Python 🐍\")"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**print()** shows text on the screen",
+                    "Text goes inside **quotes** \" \"",
+                    "Every bracket that opens must close"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Python is fussy! `Print` (capital P) won't work; it must be `print`."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Hello program",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Hello program",
+                  "text": "Write your first Python program.",
+                  "steps": [
+                    "Open the Python editor.",
+                    "Print 'Hello, world!'.",
+                    "Print 3 lines about you (first name, favourite game, dream job).",
+                    "Print a picture with symbols, like a rocket made of /\\ and |."
+                  ],
+                  "deliverable": "Your first Python program and its output."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Hello, Python!**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "2muFvgBlNSY",
+                  "caption": "Coding For Kids, Kids Python 101: Chapter 1 Hello Kids Python — Kids Python"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what Python is",
+                    "Open a Python editor",
+                    "Write and run a print() program"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Python is a real, popular programming language",
+                    "Use the editor your tutor recommends",
+                    "print(\"text\") shows text on the screen"
+                  ],
+                  "tips": [
+                    "Check your quotes and brackets first when there's an error."
+                  ],
+                  "next": "Next: Variables and input",
+                  "closing": "Hello, programmer! 🐍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does print() do?",
+              "options": [
+                "Shows text on the screen",
+                "Prints on paper",
+                "Deletes code",
+                "Saves the file"
+              ],
+              "answer": 0,
+              "why": "print() displays output."
+            },
+            {
+              "q": "Which is correct Python?",
+              "options": [
+                "print(\"Hi\")",
+                "Print(\"Hi\")",
+                "print(Hi",
+                "print \"Hi\")"
+              ],
+              "answer": 0,
+              "why": "Lowercase print, quotes and brackets."
+            },
+            {
+              "q": "What was Python named after?",
+              "options": [
+                "A comedy show",
+                "A snake",
+                "A city",
+                "A game"
+              ],
+              "answer": 0,
+              "why": "Monty Python's Flying Circus."
+            },
+            {
+              "q": "What do you press to make your code work?",
+              "options": [
+                "Run",
+                "Delete",
+                "Escape",
+                "Shut down"
+              ],
+              "answer": 0,
+              "why": "Run executes the code."
+            },
+            {
+              "q": "What goes around text in Python?",
+              "options": [
+                "Quotes",
+                "Nothing",
+                "Square brackets only",
+                "Stars"
+              ],
+              "answer": 0,
+              "why": "Text (strings) needs quotes."
+            }
+          ]
+        },
+        {
+          "title": "Variables and input",
+          "slides": [
+            {
+              "title": "Variables and input",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 3 · Lesson 2",
+                  "title": "Variables and input",
+                  "subtitle": "Make your programs remember things and talk to you.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Create variables",
+                    "Use input() to ask questions",
+                    "Combine text and variables"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Variables",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Remember Scratch variables? Python has them too, and they're even easier to make!"
+                },
+                {
+                  "type": "code",
+                  "text": "name = \"Tobi\"\nage = 11\nprint(name)\nprint(age)"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use `=` to store a value",
+                    "Names can't have spaces: use `best_score`",
+                    "Names are case-sensitive: `Score` and `score` are different"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Asking questions",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "name = input(\"What is your name? \")\nprint(\"Nice to meet you, \" + name + \"!\")"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**input()** waits for the user to type something and press Enter."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Everything typed into input() is stored as **text**, even numbers!"
+                }
+              ]
+            },
+            {
+              "title": "Make it chat",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "food = input(\"Favourite food? \")\ngame = input(\"Favourite game? \")\nprint(\"Eating \" + food + \" while playing \" + game + \"? Great choice!\")"
+                },
+                {
+                  "type": "tip",
+                  "text": "Leave a space at the end of your question so the answer isn't squashed against it."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Chat bot",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Chat bot",
+                  "text": "Make a program that chats with you.",
+                  "steps": [
+                    "Ask for the user's name.",
+                    "Ask 2 more questions (favourite colour, animal, etc.).",
+                    "Print a fun sentence using all the answers.",
+                    "Run it with a family member typing the answers."
+                  ],
+                  "deliverable": "Your chat program and a sample conversation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Variables and input**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "PdQyJ5v_EyM",
+                  "caption": "Coding For Kids | Python Variables in 2 Minutes — Strive Math"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create variables",
+                    "Use input() to ask questions",
+                    "Combine text and variables"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Variables store values with =",
+                    "input() asks the user and returns text",
+                    "Join text with +"
+                  ],
+                  "tips": [
+                    "Choose variable names that explain what they store."
+                  ],
+                  "next": "Next: Numbers and maths",
+                  "closing": "Variable pro! 📦"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which creates a variable?",
+              "options": [
+                "name = \"Ada\"",
+                "name == \"Ada\"",
+                "print name",
+                "input = name"
+              ],
+              "answer": 0,
+              "why": "One = stores a value."
+            },
+            {
+              "q": "What does input() do?",
+              "options": [
+                "Waits for the user to type something",
+                "Prints a picture",
+                "Deletes a variable",
+                "Ends the program"
+              ],
+              "answer": 0,
+              "why": "input() gets typed answers."
+            },
+            {
+              "q": "What type is everything from input()?",
+              "options": [
+                "Text",
+                "Always a number",
+                "A picture",
+                "A list"
+              ],
+              "answer": 0,
+              "why": "input() always gives text."
+            },
+            {
+              "q": "Which is a valid variable name?",
+              "options": [
+                "best_score",
+                "best score",
+                "best-score!",
+                "2score"
+              ],
+              "answer": 0,
+              "why": "Use underscores, no spaces."
+            },
+            {
+              "q": "How do you join two pieces of text?",
+              "options": [
+                "With +",
+                "With -",
+                "With /",
+                "You can't"
+              ],
+              "answer": 0,
+              "why": "+ joins text."
+            }
+          ]
+        },
+        {
+          "title": "Numbers and maths",
+          "slides": [
+            {
+              "title": "Numbers and maths",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 3 · Lesson 3",
+                  "title": "Numbers and maths",
+                  "subtitle": "Python is a super calculator!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use maths operators",
+                    "Turn text into numbers with int()",
+                    "Write a calculator program"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Maths operators",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Symbol",
+                    "Means",
+                    "Example",
+                    "Answer"
+                  ],
+                  "rows": [
+                    [
+                      "+",
+                      "Add",
+                      "5 + 3",
+                      "8"
+                    ],
+                    [
+                      "-",
+                      "Subtract",
+                      "5 - 3",
+                      "2"
+                    ],
+                    [
+                      "*",
+                      "Multiply",
+                      "5 * 3",
+                      "15"
+                    ],
+                    [
+                      "/",
+                      "Divide",
+                      "6 / 3",
+                      "2.0"
+                    ],
+                    [
+                      "//",
+                      "Whole-number divide",
+                      "7 // 2",
+                      "3"
+                    ],
+                    [
+                      "%",
+                      "Remainder",
+                      "7 % 2",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Computers use * for multiply because x is a letter!"
+                }
+              ]
+            },
+            {
+              "title": "Text into numbers",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "input() gives text. To do maths, change it into a number with **int()**:"
+                },
+                {
+                  "type": "code",
+                  "text": "age = int(input(\"How old are you? \"))\nprint(\"Next year you will be\", age + 1)"
+                },
+                {
+                  "type": "warning",
+                  "text": "If you forget int(), \"11\" + 1 gives an error, because you can't add text and a number!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Using commas in print() adds spaces and lets you mix text and numbers."
+                }
+              ]
+            },
+            {
+              "title": "Game maths",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "coins = 0\ncoins = coins + 10\ncoins += 5     # same as coins = coins + 5\nprint(\"Coins:\", coins)"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Lines starting with **#** are **comments**: notes for humans that Python ignores."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Calculator",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Calculator",
+                  "text": "Build a mini calculator.",
+                  "steps": [
+                    "Ask for two numbers (use int()).",
+                    "Print their sum, difference and product.",
+                    "Bonus: ask for your age and print how many days old you are (roughly age × 365).",
+                    "Add a comment explaining each part."
+                  ],
+                  "deliverable": "Your calculator program."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Numbers and maths**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "OMAmgNmJB9c",
+                  "caption": "Coding For Kids, Kids Python 101: Chapter 3 Numbers — Kids Python"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use maths operators",
+                    "Turn text into numbers with int()",
+                    "Write a calculator program"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "+ - * / // %",
+                    "int() turns text into a whole number",
+                    "# starts a comment"
+                  ],
+                  "tips": [
+                    "Wrap input() in int() when you need a number."
+                  ],
+                  "next": "Next: If and else",
+                  "closing": "Maths machine! ➗"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does * mean in Python?",
+              "options": [
+                "Multiply",
+                "Add",
+                "Divide",
+                "Star sign"
+              ],
+              "answer": 0,
+              "why": "* multiplies."
+            },
+            {
+              "q": "What is 7 % 2?",
+              "options": [
+                "1",
+                "3",
+                "3.5",
+                "14"
+              ],
+              "answer": 0,
+              "why": "% gives the remainder."
+            },
+            {
+              "q": "What does int() do?",
+              "options": [
+                "Turns text into a whole number",
+                "Prints text",
+                "Deletes numbers",
+                "Makes text bigger"
+              ],
+              "answer": 0,
+              "why": "int() converts to an integer."
+            },
+            {
+              "q": "What does a line starting with # do?",
+              "options": [
+                "It's a comment Python ignores",
+                "It prints a hashtag",
+                "It stops the program",
+                "It makes a variable"
+              ],
+              "answer": 0,
+              "why": "Comments are notes for humans."
+            },
+            {
+              "q": "coins = 10, then coins += 5. What is coins?",
+              "options": [
+                "15",
+                "5",
+                "10",
+                "105"
+              ],
+              "answer": 0,
+              "why": "+= adds to the variable."
+            }
+          ]
+        },
+        {
+          "title": "If and else",
+          "slides": [
+            {
+              "title": "If and else",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 3 · Lesson 4",
+                  "title": "If and else",
+                  "subtitle": "Teach your program to make decisions.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write if/else statements",
+                    "Use comparison operators",
+                    "Use elif for more choices"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Comparisons",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Symbol",
+                    "Means"
+                  ],
+                  "rows": [
+                    [
+                      "==",
+                      "is equal to"
+                    ],
+                    [
+                      "!=",
+                      "is not equal to"
+                    ],
+                    [
+                      ">",
+                      "greater than"
+                    ],
+                    [
+                      "<",
+                      "less than"
+                    ],
+                    [
+                      ">=",
+                      "greater than or equal to"
+                    ],
+                    [
+                      "<=",
+                      "less than or equal to"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "`=` stores a value. `==` compares two values. Mixing them up is a very common bug!"
+                }
+              ]
+            },
+            {
+              "title": "If and else",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "password = input(\"Password? \")\nif password == \"mango123\":\n    print(\"Access granted! 🔓\")\nelse:\n    print(\"Wrong password! 🔒\")"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "The line ends with a **colon** :",
+                    "The code inside is **indented** (4 spaces)",
+                    "else runs when the if is False"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Indentation matters in Python. It shows which code belongs inside the if."
+                }
+              ]
+            },
+            {
+              "title": "More choices with elif",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "score = int(input(\"Your score? \"))\nif score >= 90:\n    print(\"Gold medal! 🥇\")\nelif score >= 70:\n    print(\"Silver! 🥈\")\nelif score >= 50:\n    print(\"Bronze! 🥉\")\nelse:\n    print(\"Keep practising! 💪\")"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Python checks from the top and stops at the first one that's True."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Decision maker",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Decision maker",
+                  "text": "Write a program that makes choices.",
+                  "steps": [
+                    "Ask the user how they feel today (happy, tired or bored).",
+                    "Use if/elif/else to give a different reply for each.",
+                    "Add a quiz question and say 'Correct!' or 'Try again'.",
+                    "Test every path."
+                  ],
+                  "deliverable": "Your decision program, tested on every answer."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **If and else**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "K9CpWEWYXt4",
+                  "caption": "Coding For Kids, Kids Python 101: Chapter 7 If Statements — Kids Python"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write if/else statements",
+                    "Use comparison operators",
+                    "Use elif for more choices"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Compare with == != > < >= <=",
+                    "if … : then indented code; else for the rest",
+                    "elif adds more choices; Python stops at the first True"
+                  ],
+                  "tips": [
+                    "Test every path through your if statements."
+                  ],
+                  "next": "Next: Loops",
+                  "closing": "Decision maker! 🔀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which symbol checks if two things are equal?",
+              "options": [
+                "==",
+                "=",
+                "!=",
+                "+"
+              ],
+              "answer": 0,
+              "why": "== compares."
+            },
+            {
+              "q": "What must end an if line?",
+              "options": [
+                "A colon :",
+                "A full stop",
+                "A comma",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "if lines end with :"
+            },
+            {
+              "q": "What shows which code is inside the if?",
+              "options": [
+                "Indentation",
+                "Capital letters",
+                "Quotes",
+                "Colours"
+              ],
+              "answer": 0,
+              "why": "Indented code belongs to the if."
+            },
+            {
+              "q": "When does else run?",
+              "options": [
+                "When the if is False",
+                "Always",
+                "Never",
+                "Before the if"
+              ],
+              "answer": 0,
+              "why": "else catches everything else."
+            },
+            {
+              "q": "Score is 75. Which prints: >=90 Gold, >=70 Silver, >=50 Bronze?",
+              "options": [
+                "Silver",
+                "Gold",
+                "Bronze",
+                "All three"
+              ],
+              "answer": 0,
+              "why": "The first True is >= 70."
+            }
+          ]
+        },
+        {
+          "title": "Loops",
+          "slides": [
+            {
+              "title": "Loops",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 3 · Lesson 5",
+                  "title": "Loops",
+                  "subtitle": "Make the computer repeat things for you.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use a for loop with range()",
+                    "Use a while loop",
+                    "Choose the right loop"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "for loops",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "for i in range(5):\n    print(\"I love coding!\")\n\nfor number in range(1, 11):\n    print(number, \"x 7 =\", number * 7)"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "range(5) counts 0, 1, 2, 3, 4",
+                    "range(1, 11) counts 1 to 10",
+                    "Use for when you know **how many times**"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A 7 times table in 2 lines of code. Imagine writing that by hand!"
+                }
+              ]
+            },
+            {
+              "title": "while loops",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "answer = \"\"\nwhile answer != \"yes\":\n    answer = input(\"Are we there yet? \")\nprint(\"Hooray, we're here! 🎉\")"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Use while when you repeat **until something happens**."
+                },
+                {
+                  "type": "warning",
+                  "text": "If the condition never becomes False, the loop runs forever! Press Stop to end it."
+                }
+              ]
+            },
+            {
+              "title": "Which loop?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Loop"
+                  ],
+                  "rows": [
+                    [
+                      "Print 10 stars",
+                      "for"
+                    ],
+                    [
+                      "Keep asking until the password is right",
+                      "while"
+                    ],
+                    [
+                      "Count down from 10",
+                      "for"
+                    ],
+                    [
+                      "Play until lives = 0",
+                      "while"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Countdown trick: `for i in range(10, 0, -1):` counts 10 down to 1."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Loop challenge",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Loop challenge",
+                  "text": "Practise both loops.",
+                  "steps": [
+                    "Print your favourite times table with a for loop.",
+                    "Make a countdown from 10 to 1 that ends with 'Blast off! 🚀'.",
+                    "Make a while loop that keeps asking 'What's 5 + 5?' until the answer is 10."
+                  ],
+                  "deliverable": "Your 3 loop programs."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Loops**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "UJqogFfQsAs",
+                  "caption": "Python Loops - Intro to Python for Kids — CodeWizardsHQ"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a for loop with range()",
+                    "Use a while loop",
+                    "Choose the right loop"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "for + range() repeats a set number of times",
+                    "while repeats until a condition is False",
+                    "Watch out for loops that never end"
+                  ],
+                  "tips": [
+                    "Use for when you know how many; while when you don't."
+                  ],
+                  "next": "Next module: Python Games",
+                  "closing": "Module 3 complete! You can code in Python! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What numbers does range(5) give?",
+              "options": [
+                "0, 1, 2, 3, 4",
+                "1, 2, 3, 4, 5",
+                "5 only",
+                "0 to 5"
+              ],
+              "answer": 0,
+              "why": "range starts at 0 and stops before 5."
+            },
+            {
+              "q": "Which loop repeats until something happens?",
+              "options": [
+                "while",
+                "for",
+                "if",
+                "print"
+              ],
+              "answer": 0,
+              "why": "while repeats while a condition is True."
+            },
+            {
+              "q": "What happens if a while loop's condition never becomes False?",
+              "options": [
+                "It runs forever",
+                "It stops after 1 time",
+                "It deletes itself",
+                "It prints nothing"
+              ],
+              "answer": 0,
+              "why": "That's an infinite loop."
+            },
+            {
+              "q": "Which loop is best to print 10 stars?",
+              "options": [
+                "for",
+                "while",
+                "if",
+                "else"
+              ],
+              "answer": 0,
+              "why": "You know it's 10 times."
+            },
+            {
+              "q": "What does range(10, 0, -1) do?",
+              "options": [
+                "Counts from 10 down to 1",
+                "Counts 0 to 10",
+                "Counts up by 10",
+                "Gives an error"
+              ],
+              "answer": 0,
+              "why": "The -1 counts backwards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Python Games",
+      "summary": "Guess the number, rock paper scissors, lists, functions, and a text adventure.",
+      "lessons": [
+        {
+          "title": "Guess the number",
+          "slides": [
+            {
+              "title": "Guess the number",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 4 · Lesson 1",
+                  "title": "Guess the number",
+                  "subtitle": "Your first Python game!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use the random module",
+                    "Combine a while loop with if/else",
+                    "Count the player's guesses"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Random numbers",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "import random\nsecret = random.randint(1, 20)\nprint(secret)"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**import random** gives Python extra tools. **randint(1, 20)** picks a whole number from 1 to 20."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Random numbers make games different every time you play!"
+                }
+              ]
+            },
+            {
+              "title": "The game",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "import random\nsecret = random.randint(1, 20)\nguesses = 0\nguess = 0\n\nprint(\"I'm thinking of a number from 1 to 20...\")\nwhile guess != secret:\n    guess = int(input(\"Your guess: \"))\n    guesses += 1\n    if guess < secret:\n        print(\"Too low! ⬇️\")\n    elif guess > secret:\n        print(\"Too high! ⬆️\")\n\nprint(\"You got it in\", guesses, \"guesses! 🎉\")"
+                }
+              ]
+            },
+            {
+              "title": "Make it yours",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Change the range to 1–100 for a harder game",
+                    "Give the player only 7 guesses",
+                    "Add a 'Play again?' question",
+                    "Add emojis and fun messages"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Smart strategy: always guess the middle. With 1–100 you can always win in 7 guesses or fewer!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Guessing game",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Guessing game",
+                  "text": "Build and improve the game.",
+                  "steps": [
+                    "Type in the guess-the-number game (don't copy-paste: typing helps you learn!).",
+                    "Play it 3 times.",
+                    "Add one improvement from the list.",
+                    "Challenge a family member to beat your best."
+                  ],
+                  "deliverable": "Your guessing game with one improvement."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Guess the number**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "J9RQcF7hhgA",
+                  "caption": "Random Number Guessing Game - Python (Beginners) — Tech With Tim"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the random module",
+                    "Combine a while loop with if/else",
+                    "Count the player's guesses"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "import random; random.randint(a, b)",
+                    "while loop until the guess is right",
+                    "if/elif gives too high / too low hints"
+                  ],
+                  "tips": [
+                    "Type code yourself instead of copy-pasting."
+                  ],
+                  "next": "Next: Rock, paper, scissors",
+                  "closing": "Game coder! 🎲"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does random.randint(1, 20) do?",
+              "options": [
+                "Picks a random whole number from 1 to 20",
+                "Always gives 20",
+                "Prints 1 to 20",
+                "Deletes numbers"
+              ],
+              "answer": 0,
+              "why": "randint picks randomly in the range."
+            },
+            {
+              "q": "What must you write before using random?",
+              "options": [
+                "import random",
+                "print random",
+                "random = 1",
+                "nothing"
+              ],
+              "answer": 0,
+              "why": "Import the module first."
+            },
+            {
+              "q": "Why is a while loop used here?",
+              "options": [
+                "To keep asking until the guess is right",
+                "To run once",
+                "To stop the game",
+                "To pick the number"
+              ],
+              "answer": 0,
+              "why": "Repeat until correct."
+            },
+            {
+              "q": "What does guesses += 1 do?",
+              "options": [
+                "Adds 1 to the guess count",
+                "Resets guesses",
+                "Picks a number",
+                "Ends the game"
+              ],
+              "answer": 0,
+              "why": "It counts each guess."
+            },
+            {
+              "q": "What's the smart strategy?",
+              "options": [
+                "Guess the middle",
+                "Always guess 1",
+                "Guess randomly",
+                "Never guess"
+              ],
+              "answer": 0,
+              "why": "Halving finds it fast."
+            }
+          ]
+        },
+        {
+          "title": "Rock, paper, scissors",
+          "slides": [
+            {
+              "title": "Rock, paper, scissors",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 4 · Lesson 2",
+                  "title": "Rock, paper, scissors",
+                  "subtitle": "Play against the computer!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use random.choice()",
+                    "Compare choices with if/elif",
+                    "Keep score over several rounds"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The computer chooses",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "import random\noptions = [\"rock\", \"paper\", \"scissors\"]\ncomputer = random.choice(options)"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**random.choice()** picks one item from a list."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Rock paper scissors is played all over the world, with different names in different places."
+                }
+              ]
+            },
+            {
+              "title": "Who wins?",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "player = input(\"rock, paper or scissors? \").lower()\nprint(\"Computer chose\", computer)\n\nif player == computer:\n    print(\"Draw! 🤝\")\nelif (player == \"rock\" and computer == \"scissors\") or \\\n     (player == \"paper\" and computer == \"rock\") or \\\n     (player == \"scissors\" and computer == \"paper\"):\n    print(\"You win! 🎉\")\nelse:\n    print(\"Computer wins! 🤖\")"
+                },
+                {
+                  "type": "tip",
+                  "text": ".lower() turns 'ROCK' into 'rock' so capital letters don't break the game."
+                }
+              ]
+            },
+            {
+              "title": "Best of 5",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "player_score = 0\ncomputer_score = 0\nfor round in range(5):\n    # ...the game code...\n    # add 1 to the winner's score\nprint(\"Final:\", player_score, \"-\", computer_score)"
+                },
+                {
+                  "type": "warning",
+                  "text": "Check for typos! If the player types 'rok', what should happen? Add an else that says 'Please type rock, paper or scissors'."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Best of 5",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Best of 5",
+                  "text": "Build rock, paper, scissors.",
+                  "steps": [
+                    "Build the single-round game.",
+                    "Put it inside a for loop for 5 rounds.",
+                    "Keep both scores and print the final result.",
+                    "Bonus: add 'lizard' and 'Spock' or invent your own new option."
+                  ],
+                  "deliverable": "Your rock, paper, scissors game."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Rock, paper, scissors**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "xRlN8CFJwAM",
+                  "caption": "How to code Rock Paper Scissors (Beginner Python Tutorial) — Kylie Ying"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use random.choice()",
+                    "Compare choices with if/elif",
+                    "Keep score over several rounds"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "random.choice() picks from a list",
+                    "and/or combine conditions",
+                    "Loops + score variables make multi-round games"
+                  ],
+                  "tips": [
+                    "Use .lower() to handle capital letters."
+                  ],
+                  "next": "Next: Lists",
+                  "closing": "Champion coder! ✊✋✌️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does random.choice(options) do?",
+              "options": [
+                "Picks one item from the list",
+                "Picks all items",
+                "Sorts the list",
+                "Deletes the list"
+              ],
+              "answer": 0,
+              "why": "It picks one at random."
+            },
+            {
+              "q": "Rock vs scissors. Who wins?",
+              "options": [
+                "Rock",
+                "Scissors",
+                "Draw",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Rock blunts scissors."
+            },
+            {
+              "q": "What does .lower() do?",
+              "options": [
+                "Makes text lowercase",
+                "Makes text bigger",
+                "Deletes text",
+                "Lowers the volume"
+              ],
+              "answer": 0,
+              "why": "'ROCK' becomes 'rock'."
+            },
+            {
+              "q": "What does 'and' mean in a condition?",
+              "options": [
+                "Both parts must be True",
+                "Only one part needs to be True",
+                "Neither",
+                "It joins text"
+              ],
+              "answer": 0,
+              "why": "and needs both."
+            },
+            {
+              "q": "How do you play 5 rounds?",
+              "options": [
+                "Put the game in a for loop with range(5)",
+                "Copy the code 5 times only",
+                "Press Run once",
+                "Use print 5 times"
+              ],
+              "answer": 0,
+              "why": "A loop repeats it."
+            }
+          ]
+        },
+        {
+          "title": "Lists",
+          "slides": [
+            {
+              "title": "Lists",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 4 · Lesson 3",
+                  "title": "Lists",
+                  "subtitle": "Store lots of things in one variable.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Create and read lists",
+                    "Add and remove items",
+                    "Loop through a list"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a list?",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "fruits = [\"mango\", \"orange\", \"pawpaw\", \"banana\"]\nprint(fruits[0])   # mango\nprint(fruits[2])   # pawpaw\nprint(len(fruits)) # 4"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Lists use square brackets [ ]",
+                    "Items are separated by commas",
+                    "Counting starts at **0**!",
+                    "len() tells you how many items"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Computers start counting at 0. So the first item is item 0!"
+                }
+              ]
+            },
+            {
+              "title": "Changing lists",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "inventory = [\"sword\", \"shield\"]\ninventory.append(\"potion\")   # add\ninventory.remove(\"shield\")   # remove\nprint(inventory)  # ['sword', 'potion']\n\nif \"sword\" in inventory:\n    print(\"You can fight the dragon! ⚔️\")"
+                },
+                {
+                  "type": "tip",
+                  "text": "Games use lists for inventories, high scores, levels and enemies."
+                }
+              ]
+            },
+            {
+              "title": "Looping through lists",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "players = [\"Ada\", \"Tobi\", \"Kemi\"]\nfor player in players:\n    print(\"Welcome,\", player, \"👋\")"
+                },
+                {
+                  "type": "example",
+                  "title": "Random from a list",
+                  "text": "`random.choice(jokes)` can pick a random joke from a list of jokes!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Inventory game",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Inventory game",
+                  "text": "Build a mini inventory.",
+                  "steps": [
+                    "Make an inventory list with 3 items.",
+                    "Ask the player for an item to add, and append it.",
+                    "Ask for an item to drop, and remove it (check it's in the list first!).",
+                    "Print every item with a for loop."
+                  ],
+                  "deliverable": "Your inventory program."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Lists**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "TZUYanphUmU",
+                  "caption": "Coding For Kids, Kids Python 101: Chapter 5 Lists — Kids Python"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create and read lists",
+                    "Add and remove items",
+                    "Loop through a list"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Lists hold many items in [ ]",
+                    "Indexes start at 0; len() counts items",
+                    "append, remove, in, and for loops"
+                  ],
+                  "tips": [
+                    "Check 'if item in list' before removing."
+                  ],
+                  "next": "Next: Functions",
+                  "closing": "List master! 📜"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What brackets do lists use?",
+              "options": [
+                "[ ]",
+                "( )",
+                "{ }",
+                "< >"
+              ],
+              "answer": 0,
+              "why": "Lists use square brackets."
+            },
+            {
+              "q": "fruits = [\"mango\", \"orange\"]. What is fruits[0]?",
+              "options": [
+                "mango",
+                "orange",
+                "0",
+                "Error"
+              ],
+              "answer": 0,
+              "why": "Index 0 is the first item."
+            },
+            {
+              "q": "What does .append() do?",
+              "options": [
+                "Adds an item to the end",
+                "Removes an item",
+                "Sorts the list",
+                "Prints the list"
+              ],
+              "answer": 0,
+              "why": "append adds."
+            },
+            {
+              "q": "What does len(list) give?",
+              "options": [
+                "The number of items",
+                "The first item",
+                "The last item",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "len counts items."
+            },
+            {
+              "q": "How do you check if 'sword' is in inventory?",
+              "options": [
+                "if \"sword\" in inventory:",
+                "if inventory == sword",
+                "print(sword)",
+                "inventory.sword"
+              ],
+              "answer": 0,
+              "why": "Use the in keyword."
+            }
+          ]
+        },
+        {
+          "title": "Functions",
+          "slides": [
+            {
+              "title": "Functions",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 4 · Lesson 4",
+                  "title": "Functions",
+                  "subtitle": "Make your own commands!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Define and call a function",
+                    "Use parameters",
+                    "Return a value"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a function?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **function** is a named set of instructions you can use again and again. You already used some: print(), input(), len()!"
+                },
+                {
+                  "type": "code",
+                  "text": "def greet():\n    print(\"Hello! 👋\")\n    print(\"Welcome to my game!\")\n\ngreet()\ngreet()"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**def** defines it. Writing its name with () **calls** (runs) it."
+                }
+              ]
+            },
+            {
+              "title": "Parameters",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "def greet(name):\n    print(\"Hello,\", name, \"👋\")\n\ngreet(\"Ada\")\ngreet(\"Tobi\")"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **parameter** is information you give the function."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Remember 'My Blocks' in Scratch? They're Scratch's version of functions!"
+                }
+              ]
+            },
+            {
+              "title": "Return",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "def double(number):\n    return number * 2\n\nresult = double(21)\nprint(result)   # 42"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**return** sends an answer back."
+                },
+                {
+                  "type": "tip",
+                  "text": "If you copy and paste the same code 3 times, it should probably be a function!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Function factory",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Function factory",
+                  "text": "Write your own functions.",
+                  "steps": [
+                    "Write a function that prints a banner for your game title.",
+                    "Write a function roll_dice() that returns a random number from 1 to 6.",
+                    "Write area(width, height) that returns width × height.",
+                    "Call each one at least twice."
+                  ],
+                  "deliverable": "Your 3 functions and their output."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Functions**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "QT-MlfIBWnI",
+                  "caption": "Coding For Kids,  Kids Python 101: Chapter 11 Write Functions — Kids Python"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Define and call a function",
+                    "Use parameters",
+                    "Return a value"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "def name(): defines a function; name() calls it",
+                    "Parameters give it information",
+                    "return sends an answer back"
+                  ],
+                  "tips": [
+                    "Give functions verb names like draw_board or roll_dice."
+                  ],
+                  "next": "Next: A text adventure",
+                  "closing": "Function builder! 🧩"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which word defines a function?",
+              "options": [
+                "def",
+                "fun",
+                "make",
+                "function"
+              ],
+              "answer": 0,
+              "why": "Python uses def."
+            },
+            {
+              "q": "How do you call (run) greet?",
+              "options": [
+                "greet()",
+                "def greet",
+                "call greet",
+                "greet:"
+              ],
+              "answer": 0,
+              "why": "Name plus brackets."
+            },
+            {
+              "q": "What is a parameter?",
+              "options": [
+                "Information you give a function",
+                "A type of loop",
+                "An error",
+                "A list"
+              ],
+              "answer": 0,
+              "why": "Parameters are inputs."
+            },
+            {
+              "q": "What does return do?",
+              "options": [
+                "Sends an answer back",
+                "Restarts the computer",
+                "Prints twice",
+                "Deletes the function"
+              ],
+              "answer": 0,
+              "why": "return gives back a value."
+            },
+            {
+              "q": "What is Scratch's version of functions?",
+              "options": [
+                "My Blocks",
+                "Costumes",
+                "Backdrops",
+                "Sounds"
+              ],
+              "answer": 0,
+              "why": "My Blocks are custom blocks."
+            }
+          ]
+        },
+        {
+          "title": "A text adventure",
+          "slides": [
+            {
+              "title": "A text adventure",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 4 · Lesson 5",
+                  "title": "A text adventure",
+                  "subtitle": "Your story, your choices, your code!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a branching story",
+                    "Use functions for each room",
+                    "Combine everything you've learned"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Plan your adventure",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **text adventure** is a story game where the player types choices."
+                },
+                {
+                  "type": "code",
+                  "text": "Start: Jungle path\n├── left → River → swim (lose) / build raft (continue)\n└── right → Cave → light torch (treasure! win) / run (back to start)"
+                },
+                {
+                  "type": "tip",
+                  "text": "Draw your story map on paper first. Keep it to 4–6 rooms."
+                }
+              ]
+            },
+            {
+              "title": "Rooms as functions",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "def start():\n    print(\"You're on a jungle path. 🌴\")\n    choice = input(\"Go left or right? \").lower()\n    if choice == \"left\":\n        river()\n    elif choice == \"right\":\n        cave()\n    else:\n        print(\"Please type left or right.\")\n        start()\n\ndef cave():\n    print(\"A dark cave... 🦇\")\n    choice = input(\"Light a torch or run? \").lower()\n    if choice == \"light a torch\":\n        print(\"You found the treasure! 💎 YOU WIN!\")\n    else:\n        start()"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some of the very first computer games were text adventures, before games had pictures!"
+                }
+              ]
+            },
+            {
+              "title": "Level up your adventure",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add an inventory list (pick up a key, use it later)",
+                    "Add health points",
+                    "Use random for surprise events",
+                    "Give it at least 2 endings"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Keep your story kind and age-appropriate. Your tutor and classmates may play it!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Write an adventure",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Write an adventure",
+                  "text": "Build your own text adventure.",
+                  "steps": [
+                    "Draw a story map with 4–6 rooms and 2+ endings.",
+                    "Write a function for each room.",
+                    "Add an inventory or health.",
+                    "Ask someone to play it and note where they got confused."
+                  ],
+                  "deliverable": "Your text adventure and its story map."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **A text adventure**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "DEcFCn2ubSg",
+                  "caption": "Choose Your Own Adventure Game in Python (Beginners) — Tech With Tim"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a branching story",
+                    "Use functions for each room",
+                    "Combine everything you've learned"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Plan a story map first",
+                    "Each room is a function",
+                    "Combine input, if/else, lists and random"
+                  ],
+                  "tips": [
+                    "Handle unexpected answers with an else."
+                  ],
+                  "next": "Next module: Build and Share Your Game",
+                  "closing": "Module 4 complete! You're a Python game maker! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a text adventure?",
+              "options": [
+                "A story game where the player types choices",
+                "A drawing app",
+                "A video",
+                "A spreadsheet"
+              ],
+              "answer": 0,
+              "why": "Players type choices."
+            },
+            {
+              "q": "What should you do before coding the adventure?",
+              "options": [
+                "Draw a story map",
+                "Nothing",
+                "Write the ending only",
+                "Delete Python"
+              ],
+              "answer": 0,
+              "why": "Plan first."
+            },
+            {
+              "q": "Why use a function for each room?",
+              "options": [
+                "To organise the code and move between rooms",
+                "To make it slower",
+                "It's required",
+                "To hide the story"
+              ],
+              "answer": 0,
+              "why": "Functions keep it organised."
+            },
+            {
+              "q": "How could the player carry a key?",
+              "options": [
+                "Use an inventory list",
+                "Print it once",
+                "Use a backdrop",
+                "You can't"
+              ],
+              "answer": 0,
+              "why": "Lists make great inventories."
+            },
+            {
+              "q": "The player types something unexpected. What should happen?",
+              "options": [
+                "An else gives a helpful message",
+                "The game crashes",
+                "Nothing",
+                "The computer shuts down"
+              ],
+              "answer": 0,
+              "why": "Handle surprises kindly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Build and Share Your Game",
+      "summary": "Plan your own game, build it in two parts, test it with friends, and present it on showcase day.",
+      "lessons": [
+        {
+          "title": "Plan your game",
+          "slides": [
+            {
+              "title": "Plan your game",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 5 · Lesson 1",
+                  "title": "Plan your game",
+                  "subtitle": "Every great game starts with a plan.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose Scratch or Python for your game",
+                    "Write a one-page game design plan",
+                    "Keep the scope small"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Choose your idea",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Scratch: catch, maze, platformer, shooter, quiz",
+                    "Python: guessing, adventure, quiz, dice, card game"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Pick an idea you're **excited** about, and that you can finish in 2 lessons."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Game makers often make a tiny version first, called a prototype, to see if the idea is fun."
+                }
+              ]
+            },
+            {
+              "title": "One-page game plan",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Section",
+                    "Write…"
+                  ],
+                  "rows": [
+                    [
+                      "Title",
+                      "Your game's name"
+                    ],
+                    [
+                      "Goal",
+                      "What the player tries to do"
+                    ],
+                    [
+                      "Controls",
+                      "Keys or inputs"
+                    ],
+                    [
+                      "Rules",
+                      "Win, lose and scoring"
+                    ],
+                    [
+                      "Characters",
+                      "Player, enemies, objects"
+                    ],
+                    [
+                      "Must-haves",
+                      "3 features it needs"
+                    ],
+                    [
+                      "Nice-to-haves",
+                      "Extras if time allows"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Must-haves first, nice-to-haves later!"
+                }
+              ]
+            },
+            {
+              "title": "Small scope",
+              "blocks": [
+                {
+                  "type": "warning",
+                  "text": "The biggest mistake new game makers make is planning a game that's too big. Start small, finish it, then add more."
+                },
+                {
+                  "type": "example",
+                  "title": "Too big vs just right",
+                  "text": "❌ 'An open world with 50 levels and online battles.' ✅ 'A space catcher game with 3 levels, a score and a timer.'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! My game plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My game plan",
+                  "text": "Plan your final game.",
+                  "steps": [
+                    "Choose Scratch or Python.",
+                    "Fill in the one-page game plan.",
+                    "Circle your 3 must-have features.",
+                    "Sketch what the screen will look like (or the story map).",
+                    "Share your plan with your tutor."
+                  ],
+                  "deliverable": "Your one-page game plan and sketch."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Plan your game**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "4qPuJ35AzF0",
+                  "caption": "Programming(coding) for kids. Game development. 8 TIPS for making a fun computer game — ZakUaK"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose Scratch or Python for your game",
+                    "Write a one-page game design plan",
+                    "Keep the scope small"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Pick an exciting idea you can finish",
+                    "Write a one-page plan",
+                    "Must-haves first; keep scope small"
+                  ],
+                  "tips": [
+                    "Finished and small beats huge and unfinished."
+                  ],
+                  "next": "Next: Build it, part 1",
+                  "closing": "Game designer! 📝"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the biggest mistake new game makers make?",
+              "options": [
+                "Planning a game that's too big",
+                "Making it too small",
+                "Testing it",
+                "Using sound"
+              ],
+              "answer": 0,
+              "why": "Start small."
+            },
+            {
+              "q": "What should you build first?",
+              "options": [
+                "Must-have features",
+                "Nice-to-haves",
+                "The credits",
+                "Online battles"
+              ],
+              "answer": 0,
+              "why": "Must-haves first."
+            },
+            {
+              "q": "What is a prototype?",
+              "options": [
+                "A tiny first version to test the idea",
+                "The final game",
+                "A type of sprite",
+                "A Python error"
+              ],
+              "answer": 0,
+              "why": "Prototypes test ideas."
+            },
+            {
+              "q": "Which is a good scope for this project?",
+              "options": [
+                "A catcher game with 3 levels, a score and a timer",
+                "An open world with 50 levels",
+                "A game with 1,000 characters",
+                "A copy of a famous game"
+              ],
+              "answer": 0,
+              "why": "Small and finishable."
+            },
+            {
+              "q": "What does 'Controls' in your plan describe?",
+              "options": [
+                "Which keys or inputs the player uses",
+                "The colour",
+                "The music",
+                "The ending"
+              ],
+              "answer": 0,
+              "why": "How the player plays."
+            }
+          ]
+        },
+        {
+          "title": "Build it, part 1",
+          "slides": [
+            {
+              "title": "Build it, part 1",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 5 · Lesson 2",
+                  "title": "Build it, part 1",
+                  "subtitle": "Bring the core of your game to life.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build the core game loop",
+                    "Work through must-haves one at a time",
+                    "Save versions as you go"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Core first",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Build the **core**: the player, the controls and the main goal. Get that working before anything else."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Player appears and moves (or the first question works)",
+                    "The goal works (collect, reach, guess)",
+                    "Basic win or lose"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Build in small steps",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Add one thing → test it → fix it → save. Repeat!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Save a new version each lesson: 'SpaceCatcher v1', 'SpaceCatcher v2'. If something breaks, you can go back!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional developers save versions of their code many times a day."
+                }
+              ]
+            },
+            {
+              "title": "Stuck?",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Read the error message (Python) or watch the sprites carefully (Scratch)",
+                    "Check spelling, colons, brackets and indentation",
+                    "Use 'Try 3 before me'",
+                    "Ask your tutor with a specific question"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "It's normal to get stuck. Every game maker does, every day!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Core build",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Core build",
+                  "text": "Build the core of your game.",
+                  "steps": [
+                    "Build your player and controls (or the first part of your Python game).",
+                    "Build your main goal.",
+                    "Test after each step.",
+                    "Save as version 1 and write down what works and what's next."
+                  ],
+                  "deliverable": "Version 1 of your game with the core working."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build it, part 1**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "H2ZNvlN6F1M",
+                  "caption": "How To Make A Game: The Beginner's Guide to Game Design — Dragofin "
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build the core game loop",
+                    "Work through must-haves one at a time",
+                    "Save versions as you go"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Build the core first",
+                    "Add, test, fix, save; repeat",
+                    "Getting stuck is normal; use your strategies"
+                  ],
+                  "tips": [
+                    "Test after every small change."
+                  ],
+                  "next": "Next: Build it, part 2",
+                  "closing": "Core complete! ⚙️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you build first?",
+              "options": [
+                "The core: player, controls and goal",
+                "The credits screen",
+                "Extra levels",
+                "Background music"
+              ],
+              "answer": 0,
+              "why": "Core first."
+            },
+            {
+              "q": "What's the build cycle?",
+              "options": [
+                "Add, test, fix, save",
+                "Add everything, then test once",
+                "Save, delete, restart",
+                "Never test"
+              ],
+              "answer": 0,
+              "why": "Small steps catch bugs early."
+            },
+            {
+              "q": "Why save versions like v1, v2?",
+              "options": [
+                "So you can go back if something breaks",
+                "To use more space",
+                "It's required",
+                "To hide your work"
+              ],
+              "answer": 0,
+              "why": "Versions are a safety net."
+            },
+            {
+              "q": "You get stuck. What should you check?",
+              "options": [
+                "Spelling, colons, brackets and indentation",
+                "The weather",
+                "Your password",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Common causes of bugs."
+            },
+            {
+              "q": "Is getting stuck normal?",
+              "options": [
+                "Yes, every game maker does",
+                "No, it means you're bad at coding",
+                "Only for beginners",
+                "Only on Mondays"
+              ],
+              "answer": 0,
+              "why": "It's part of coding."
+            }
+          ]
+        },
+        {
+          "title": "Build it, part 2",
+          "slides": [
+            {
+              "title": "Build it, part 2",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 5 · Lesson 3",
+                  "title": "Build it, part 2",
+                  "subtitle": "Add the features that make it fun.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add the rest of your must-haves",
+                    "Add score, levels or sound",
+                    "Add at least one nice-to-have"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Finish the must-haves",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Look at your plan. Tick off each must-have as you finish it ✅"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Must-have 1",
+                    "Must-have 2",
+                    "Must-have 3",
+                    "Win and lose both work",
+                    "Game resets properly"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Make it fun",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Scratch ideas",
+                    "Python ideas"
+                  ],
+                  "rows": [
+                    [
+                      "Score + timer",
+                      "Score and high score"
+                    ],
+                    [
+                      "Levels",
+                      "Difficulty choice (easy/hard)"
+                    ],
+                    [
+                      "Sounds and music",
+                      "Emojis and ASCII art"
+                    ],
+                    [
+                      "Start screen",
+                      "Instructions at the start"
+                    ],
+                    [
+                      "Clones for enemies",
+                      "Random events"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use what you learned in Modules 1–4. You have all the skills!"
+                }
+              ]
+            },
+            {
+              "title": "Nice-to-haves",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Only once the must-haves work, add a nice-to-have."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many famous games had features cut so the team could finish on time. Finishing is a skill!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Feature complete",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Feature complete",
+                  "text": "Finish your game's features.",
+                  "steps": [
+                    "Finish all 3 must-haves.",
+                    "Add a start screen or instructions.",
+                    "Add at least one nice-to-have.",
+                    "Save as version 2."
+                  ],
+                  "deliverable": "Version 2 of your game with all must-haves done."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build it, part 2**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "tzOojG01B-g",
+                  "caption": "How Video Games Are Made: A Beginner’s Guide — GameLearnFun"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add the rest of your must-haves",
+                    "Add score, levels or sound",
+                    "Add at least one nice-to-have"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Tick off must-haves one by one",
+                    "Use skills from Modules 1–4",
+                    "Nice-to-haves only after must-haves work"
+                  ],
+                  "tips": [
+                    "Finishing is a skill. Cut features if you need to."
+                  ],
+                  "next": "Next: Test with friends and fix bugs",
+                  "closing": "Feature complete! 🧩"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "When should you add nice-to-haves?",
+              "options": [
+                "After the must-haves work",
+                "First",
+                "Never",
+                "Instead of testing"
+              ],
+              "answer": 0,
+              "why": "Must-haves come first."
+            },
+            {
+              "q": "Which is a Python fun idea?",
+              "options": [
+                "A difficulty choice (easy/hard)",
+                "Clones",
+                "Backdrops",
+                "Costumes"
+              ],
+              "answer": 0,
+              "why": "Python games can offer difficulty choices."
+            },
+            {
+              "q": "What should your game always have?",
+              "options": [
+                "Working win and lose endings",
+                "50 levels",
+                "Online chat",
+                "Copyrighted music"
+              ],
+              "answer": 0,
+              "why": "Players need endings."
+            },
+            {
+              "q": "Why do game teams cut features?",
+              "options": [
+                "So they can finish on time",
+                "Because features are bad",
+                "To make games boring",
+                "They never do"
+              ],
+              "answer": 0,
+              "why": "Finishing matters."
+            },
+            {
+              "q": "What should you save after this lesson?",
+              "options": [
+                "Version 2",
+                "Nothing",
+                "Only the plan",
+                "A screenshot only"
+              ],
+              "answer": 0,
+              "why": "Keep saving versions."
+            }
+          ]
+        },
+        {
+          "title": "Test with friends and fix bugs",
+          "slides": [
+            {
+              "title": "Test with friends and fix bugs",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 5 · Lesson 4",
+                  "title": "Test with friends and fix bugs",
+                  "subtitle": "Other players find things you never noticed!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Run a playtest",
+                    "Write a bug list",
+                    "Fix the most important bugs first"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Playtesting",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **playtest** is when someone else plays your game while you watch."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Don't explain how to play: see if they can work it out",
+                    "Watch quietly and take notes",
+                    "Notice where they get confused or stuck",
+                    "Ask afterwards: 'What was fun? What was annoying?'"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Playtest with family, classmates or in your DGG class. Share the project only with your parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "The bug list",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Bug",
+                    "How to make it happen",
+                    "Priority"
+                  ],
+                  "rows": [
+                    [
+                      "Player walks through the wall",
+                      "Hold up + right",
+                      "High"
+                    ],
+                    [
+                      "Score doesn't reset",
+                      "Play twice",
+                      "High"
+                    ],
+                    [
+                      "Music too loud",
+                      "Start the game",
+                      "Low"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Fix **high** priority bugs first: the ones that break the game."
+                }
+              ]
+            },
+            {
+              "title": "Debugging",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Make the bug happen again.",
+                    "Find which code is responsible.",
+                    "Change one thing at a time.",
+                    "Test again.",
+                    "Tick it off ✅"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The word 'bug' became popular after engineers found a real moth stuck in an early computer in 1947!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Playtest day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Playtest day",
+                  "text": "Test your game with real players.",
+                  "steps": [
+                    "Ask 2–3 people to play your game while you watch silently.",
+                    "Write down every bug and confusing moment.",
+                    "Give each bug a priority.",
+                    "Fix at least 3 bugs and save version 3."
+                  ],
+                  "deliverable": "Your bug list and version 3 of your game."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Test with friends and fix bugs**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "M6jokEIj4qQ",
+                  "caption": "Free Coding tutorial for kids | What is Debugging ? | Debugging  for Kids | Debug code to fix bugs — JrDinoCoders"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Run a playtest",
+                    "Write a bug list",
+                    "Fix the most important bugs first"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Watch others play without helping",
+                    "Write a bug list with priorities",
+                    "Fix one thing at a time and test again"
+                  ],
+                  "tips": [
+                    "Thank your testers. Their feedback is a gift!"
+                  ],
+                  "next": "Next: Showcase day",
+                  "closing": "Bug buster! 🐛"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a playtest?",
+              "options": [
+                "Someone else plays your game while you watch",
+                "You play alone once",
+                "Deleting bugs",
+                "Writing the plan"
+              ],
+              "answer": 0,
+              "why": "Real players show real problems."
+            },
+            {
+              "q": "During a playtest, should you explain how to play?",
+              "options": [
+                "No, see if they can work it out",
+                "Yes, every step",
+                "Only shout instructions",
+                "Play it for them"
+              ],
+              "answer": 0,
+              "why": "Watch quietly."
+            },
+            {
+              "q": "Which bugs should you fix first?",
+              "options": [
+                "High priority ones that break the game",
+                "The smallest ones",
+                "None",
+                "Only sound bugs"
+              ],
+              "answer": 0,
+              "why": "Fix game-breakers first."
+            },
+            {
+              "q": "What's the first debugging step?",
+              "options": [
+                "Make the bug happen again",
+                "Delete the game",
+                "Ignore it",
+                "Change everything at once"
+              ],
+              "answer": 0,
+              "why": "Reproduce it first."
+            },
+            {
+              "q": "Who can you share your project with for testing?",
+              "options": [
+                "Family, classmates or your DGG class, with your parent's OK",
+                "Strangers online",
+                "Anyone in a game chat",
+                "Nobody ever"
+              ],
+              "answer": 0,
+              "why": "Share safely."
+            }
+          ]
+        },
+        {
+          "title": "Showcase day",
+          "slides": [
+            {
+              "title": "Showcase day",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Code Your Own Games · Module 5 · Lesson 5",
+                  "title": "Showcase day",
+                  "subtitle": "Show off your game!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Present your game in 2–3 minutes",
+                    "Do a live demo",
+                    "Reflect on your journey"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your showcase",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Hook**: your game's name and one exciting sentence.",
+                    "**Demo**: play it live for 30–60 seconds.",
+                    "**How it works**: show one piece of code you're proud of.",
+                    "**Challenges**: one bug you fixed and how.",
+                    "**What's next**: what you'd add with more time."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use your Speak Up & Shine skills: pace, power, pause!"
+                }
+              ]
+            },
+            {
+              "title": "Demo tips",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Open the game before you start",
+                    "Practise the demo 2–3 times",
+                    "Have a backup (a screenshot or recording)",
+                    "If something goes wrong: smile, explain, keep going"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Even big tech companies have had demos go wrong on stage. Staying calm is the real skill!"
+                }
+              ]
+            },
+            {
+              "title": "Reflect and celebrate",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You started with Scratch sprites and now you write real Python games. That's huge! 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What are you most proud of?",
+                    "What was hardest?",
+                    "What will you make next?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only share your game publicly (e.g. on the Scratch website) with your parent's OK, and use a username without your real name."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Showcase ready",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Showcase ready",
+                  "text": "Prepare and present.",
+                  "steps": [
+                    "Write your 5-part showcase notes.",
+                    "Practise your demo 3 times.",
+                    "Present in your live class.",
+                    "Write your 3-question reflection."
+                  ],
+                  "deliverable": "Your showcase presentation and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Showcase day**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "5ATMBJVxYBQ",
+                  "caption": "David Xu, 7, Singapore | Young Computer Scientists Project Showcase | ICS 2022 — Coding Lab Asia"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Present your game in 2–3 minutes",
+                    "Do a live demo",
+                    "Reflect on your journey"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Hook, demo, code, challenges, what's next",
+                    "Practise and have a backup",
+                    "Reflect and celebrate"
+                  ],
+                  "tips": [
+                    "Keep your game as the first piece of your portfolio."
+                  ],
+                  "next": "Next: your next Main track, or level up with a new project!",
+                  "closing": "You're a game developer! Keep creating! 🎮"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How long should your showcase be?",
+              "options": [
+                "2–3 minutes",
+                "30 minutes",
+                "5 seconds",
+                "1 hour"
+              ],
+              "answer": 0,
+              "why": "Short and focused."
+            },
+            {
+              "q": "What should you show in the 'How it works' part?",
+              "options": [
+                "A piece of code you're proud of",
+                "Your password",
+                "Your address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Show your coding skills."
+            },
+            {
+              "q": "What if the demo goes wrong?",
+              "options": [
+                "Smile, explain and keep going",
+                "Cry and leave",
+                "Blame others",
+                "Stop the class"
+              ],
+              "answer": 0,
+              "why": "Staying calm is the skill."
+            },
+            {
+              "q": "What's a good backup for a demo?",
+              "options": [
+                "A screenshot or recording",
+                "Nothing",
+                "Your friend's game",
+                "A blank screen"
+              ],
+              "answer": 0,
+              "why": "Always have a backup."
+            },
+            {
+              "q": "Before sharing your game publicly, you need…",
+              "options": [
+                "Your parent's OK and a username without your real name",
+                "Nothing",
+                "Your home address",
+                "Your school name"
+              ],
+              "answer": 0,
+              "why": "Safety first."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

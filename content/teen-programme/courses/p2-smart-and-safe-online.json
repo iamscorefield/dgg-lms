@@ -1,0 +1,4189 @@
+{
+  "slug": "teen-smart-and-safe-online",
+  "course": {
+    "title": "Smart & Safe Online",
+    "course_type": "teen_prep",
+    "is_free": false,
+    "price": 55000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Prep",
+    "level": "beginner",
+    "duration": "4 weeks",
+    "duration_weeks": 4,
+    "short_description": "Search like a detective, spot fake news, protect your digital footprint and use AI honestly for homework. Part of the Prep package.",
+    "full_description": "For kids and teens: become a sharp, safe digital thinker. Find good information fast, spot fakes, lock down your accounts and use AI the right way.\n\nFor parents: the second course in the Prep package. Your child learns how search engines work, how to judge whether a website can be trusted, how to credit sources, how to spot fake news, edited photos and deepfakes, how to manage their digital footprint and privacy settings, how 2-step sign-in protects accounts, and how to use AI as a study helper without cheating. Each module ends with a practical Module Check.",
+    "what_you_learn": [
+      "Search smarter and pick trustworthy websites",
+      "Credit sources and avoid plagiarism",
+      "Spot fake news, clickbait, edited photos and deepfakes",
+      "Manage your digital footprint and privacy settings",
+      "Protect accounts with 2-step sign-in",
+      "Use AI to learn, honestly"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Searching Like a Detective",
+      "summary": "How search engines work, smart search tricks, trustworthy websites and crediting sources.",
+      "lessons": [
+        {
+          "title": "How search engines work",
+          "slides": [
+            {
+              "title": "How search engines work",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 1 · Lesson 1",
+                  "title": "How search engines work",
+                  "subtitle": "What really happens when you press Search?",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain crawling, indexing and ranking",
+                    "Know that results are ranked, not 'the truth'",
+                    "Know that some results are adverts"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Three big jobs",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **search engine** (like Google or Bing) finds web pages that match your words."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Job",
+                    "What happens"
+                  ],
+                  "rows": [
+                    [
+                      "1. Crawl",
+                      "Programs called 'crawlers' visit billions of web pages and follow links"
+                    ],
+                    [
+                      "2. Index",
+                      "The search engine stores what each page is about, like a giant library catalogue"
+                    ],
+                    [
+                      "3. Rank",
+                      "When you search, it decides which pages to show first"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Search engines answer billions of searches every single day."
+                }
+              ]
+            },
+            {
+              "title": "How ranking works",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The search engine guesses which pages are most **useful**, using clues like:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Do the page's words match your search?",
+                    "Do lots of good websites link to it?",
+                    "Is the page recent and easy to use?",
+                    "Where are you? (Searching 'weather' shows your city)"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "The top result isn't automatically **true**. It's just what the search engine ranked highest."
+                }
+              ]
+            },
+            {
+              "title": "Spot the adverts",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Some results at the top are **paid adverts**. They're marked 'Sponsored' or 'Ad'."
+                },
+                {
+                  "type": "example",
+                  "title": "Sponsored",
+                  "text": "Search 'best phone' and the first results might be shops that paid to be there, not the best phone."
+                },
+                {
+                  "type": "tip",
+                  "text": "Scroll past 'Sponsored' results when you're researching for school."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Search detective",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Search detective",
+                  "text": "Investigate how results change.",
+                  "steps": [
+                    "Search: 'Lagos weather'. Then search: 'weather'. What's different?",
+                    "Search: 'best football boots'. Count how many 'Sponsored' results you see.",
+                    "Search the same thing on two search engines (e.g. Google and Bing). Are the results the same?"
+                  ],
+                  "deliverable": "Your notes on what changed and why."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **How search engines work**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "LVV_93mBfSU",
+                  "caption": "The Internet: How Search Works — CodeAI"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain crawling, indexing and ranking",
+                    "Know that results are ranked, not 'the truth'",
+                    "Know that some results are adverts"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Search engines crawl, index and rank pages",
+                    "Top results aren't automatically true",
+                    "'Sponsored' means it's an advert"
+                  ],
+                  "tips": [
+                    "Results depend on your words, so choose them carefully."
+                  ],
+                  "next": "Next: Smart search tricks",
+                  "closing": "Search engine secrets unlocked! 🔍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What do 'crawlers' do?",
+              "options": [
+                "Visit web pages and follow links",
+                "Fix broken screens",
+                "Delete fake news",
+                "Type for you"
+              ],
+              "answer": 0,
+              "why": "Crawlers explore the web so pages can be indexed."
+            },
+            {
+              "q": "What is the index?",
+              "options": [
+                "A giant catalogue of what pages are about",
+                "A finger",
+                "A password list",
+                "An advert"
+              ],
+              "answer": 0,
+              "why": "The index is like a library catalogue of the web."
+            },
+            {
+              "q": "Is the top result always true?",
+              "options": [
+                "No, it's just ranked highest",
+                "Yes, always",
+                "Only on Mondays",
+                "Only for news"
+              ],
+              "answer": 0,
+              "why": "Ranking isn't the same as truth."
+            },
+            {
+              "q": "What does 'Sponsored' mean?",
+              "options": [
+                "It's a paid advert",
+                "It's the best answer",
+                "It's a government site",
+                "It's a virus"
+              ],
+              "answer": 0,
+              "why": "Sponsored results are adverts."
+            },
+            {
+              "q": "Why might your search for 'weather' show Lagos?",
+              "options": [
+                "Search engines use your location",
+                "It's random",
+                "Lagos paid for it",
+                "Weather only exists in Lagos"
+              ],
+              "answer": 0,
+              "why": "Location is one ranking clue."
+            }
+          ]
+        },
+        {
+          "title": "Smart search tricks",
+          "slides": [
+            {
+              "title": "Smart search tricks",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 1 · Lesson 2",
+                  "title": "Smart search tricks",
+                  "subtitle": "Find exactly what you need, faster.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose strong keywords",
+                    "Use quotes, minus and site:",
+                    "Use search tools like Images and News"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Keywords, not sentences",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Search engines work best with **keywords**: the most important words."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Long question",
+                    "✅ Keywords"
+                  ],
+                  "rows": [
+                    [
+                      "What is the tallest mountain in the whole of Nigeria please",
+                      "tallest mountain Nigeria"
+                    ],
+                    [
+                      "how do plants make their food from the sun",
+                      "photosynthesis for kids"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Add 'for kids' or 'for students' to get simpler explanations."
+                }
+              ]
+            },
+            {
+              "title": "Power tricks",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Trick",
+                    "Example",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "\"quotes\"",
+                      "\"Chappal Waddi\"",
+                      "Exact phrase only"
+                    ],
+                    [
+                      "minus -",
+                      "jaguar -car",
+                      "Removes a word (the animal, not the car!)"
+                    ],
+                    [
+                      "site:",
+                      "volcanoes site:nationalgeographic.com",
+                      "Searches one website only"
+                    ],
+                    [
+                      "site:.edu / .gov",
+                      "climate change site:.gov",
+                      "Only official or education sites"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Chappal Waddi in Taraba State is Nigeria's highest mountain, at about 2,419 metres."
+                }
+              ]
+            },
+            {
+              "title": "Search tools",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Images**: find pictures (check if you're allowed to use them)",
+                    "**News**: recent news stories",
+                    "**Tools → Time**: results from the last week, month or year",
+                    "**Videos**: tutorials and explainers"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Use SafeSearch (in settings) to filter out unsuitable results, and close anything that makes you uncomfortable."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Treasure hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Treasure hunt",
+                  "text": "Find these facts with smart searches.",
+                  "steps": [
+                    "When did Nigeria become independent? (Use keywords.)",
+                    "Find an exact quote using \"quotes\".",
+                    "Find a page about the moon only on nasa.gov (use site:).",
+                    "Search 'python' but remove snakes (-snake). What do you get?"
+                  ],
+                  "deliverable": "Your 4 answers and the search you used for each."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Smart search tricks**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "MlXqNDE-2pw",
+                  "caption": "10 Google Search Tips for Students and Teachers — Ave Maria Press"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose strong keywords",
+                    "Use quotes, minus and site:",
+                    "Use search tools like Images and News"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Use keywords, not long sentences",
+                    "Quotes, minus and site: are power tricks",
+                    "Use search tools and SafeSearch"
+                  ],
+                  "tips": [
+                    "If results are bad, change your keywords."
+                  ],
+                  "next": "Next: Picking websites you can trust",
+                  "closing": "Power searcher! ⚡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which search is better?",
+              "options": [
+                "tallest mountain Nigeria",
+                "What is the tallest mountain in the whole of Nigeria please",
+                "mountain",
+                "Nigeria"
+              ],
+              "answer": 0,
+              "why": "Short, focused keywords work best."
+            },
+            {
+              "q": "What do quotes \"like this\" do?",
+              "options": [
+                "Search the exact phrase",
+                "Delete words",
+                "Make text bold",
+                "Search images only"
+              ],
+              "answer": 0,
+              "why": "Quotes find the exact phrase."
+            },
+            {
+              "q": "What does jaguar -car do?",
+              "options": [
+                "Removes results about cars",
+                "Only shows cars",
+                "Searches twice",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "The minus removes a word."
+            },
+            {
+              "q": "How do you search only one website?",
+              "options": [
+                "site:websitename.com",
+                "only:website",
+                "#website",
+                "@website"
+              ],
+              "answer": 0,
+              "why": "site: limits results to one site."
+            },
+            {
+              "q": "What does SafeSearch do?",
+              "options": [
+                "Filters out unsuitable results",
+                "Makes searches faster",
+                "Saves your password",
+                "Blocks all videos"
+              ],
+              "answer": 0,
+              "why": "SafeSearch hides explicit results."
+            }
+          ]
+        },
+        {
+          "title": "Picking websites you can trust",
+          "slides": [
+            {
+              "title": "Picking websites you can trust",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 1 · Lesson 3",
+                  "title": "Picking websites you can trust",
+                  "subtitle": "Not every website tells the truth. Here's how to check.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use a checklist to judge a website",
+                    "Know which sites are usually reliable",
+                    "Compare more than one source"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The website checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "**Who** made it? Is there an 'About us' page?",
+                    "**Why** was it made? To teach, to sell, or to trick?",
+                    "**When** was it updated?",
+                    "**Where** do the facts come from? Does it list sources?",
+                    "**How** does it look? Lots of spelling mistakes and pop-ups are warning signs"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Remember the 5 Ws: Who, Why, When, Where and hoW!"
+                }
+              ]
+            },
+            {
+              "title": "Usually reliable vs be careful",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Usually reliable 👍",
+                    "Be careful 🤔"
+                  ],
+                  "rows": [
+                    [
+                      "Government sites (.gov, .gov.ng)",
+                      "Anonymous blogs"
+                    ],
+                    [
+                      "Universities (.edu, .edu.ng)",
+                      "Sites selling something"
+                    ],
+                    [
+                      "Encyclopedias and museums",
+                      "Pages full of pop-ups and ads"
+                    ],
+                    [
+                      "Well-known news organisations",
+                      "Social media posts"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Even good sites can make mistakes, and anyone can create a site that **looks** official."
+                }
+              ]
+            },
+            {
+              "title": "Check more than one",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Professional fact-checkers don't trust just one page. They check **at least 2–3** good sources."
+                },
+                {
+                  "type": "example",
+                  "title": "Two sources",
+                  "text": "One site says the Niger River is about 4,180 km long; an encyclopedia agrees. Two trustworthy sources match, so you can feel confident."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Wikipedia is a good place to **start**, and its references at the bottom lead to original sources."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Website judge",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Website judge",
+                  "text": "Rate two websites.",
+                  "steps": [
+                    "Search a topic for school (e.g. 'Olumo Rock').",
+                    "Pick 2 websites from the results.",
+                    "Score each one out of 5 using the checklist.",
+                    "Which would you use for homework, and why?"
+                  ],
+                  "deliverable": "Your two scores and your choice with a reason."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Picking websites you can trust**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "3y-1cpnIZxs",
+                  "caption": "Evaluating Websites   (for Elementary students) — OSLIS Elementary Videos"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a checklist to judge a website",
+                    "Know which sites are usually reliable",
+                    "Compare more than one source"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Use the 5 Ws: Who, Why, When, Where, hoW",
+                    "Government, university and encyclopedia sites are usually reliable",
+                    "Check 2–3 sources"
+                  ],
+                  "tips": [
+                    "If a site wants to sell you something, be extra careful."
+                  ],
+                  "next": "Next: Saving and crediting your sources",
+                  "closing": "Website judge certified! ⚖️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which question checks WHO made a site?",
+              "options": [
+                "Is there an 'About us' page?",
+                "Is it colourful?",
+                "Is it long?",
+                "Does it load fast?"
+              ],
+              "answer": 0,
+              "why": "Who made it tells you if they're an expert."
+            },
+            {
+              "q": "Which is usually more reliable?",
+              "options": [
+                "A university website",
+                "An anonymous blog",
+                "A pop-up advert",
+                "A random social media post"
+              ],
+              "answer": 0,
+              "why": "Universities usually check their facts."
+            },
+            {
+              "q": "How many sources should you check?",
+              "options": [
+                "At least 2–3",
+                "Just 1",
+                "None",
+                "100"
+              ],
+              "answer": 0,
+              "why": "Matching sources build confidence."
+            },
+            {
+              "q": "Which is a warning sign?",
+              "options": [
+                "Lots of spelling mistakes and pop-ups",
+                "A clear 'About us' page",
+                "Listed sources",
+                "Recent updates"
+              ],
+              "answer": 0,
+              "why": "Sloppy, ad-filled pages are less trustworthy."
+            },
+            {
+              "q": "How is Wikipedia best used?",
+              "options": [
+                "As a starting point, then check its references",
+                "As your only source",
+                "Never at all",
+                "To copy and paste"
+              ],
+              "answer": 0,
+              "why": "Start there and follow the references."
+            }
+          ]
+        },
+        {
+          "title": "Saving and crediting your sources",
+          "slides": [
+            {
+              "title": "Saving and crediting your sources",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 1 · Lesson 4",
+                  "title": "Saving and crediting your sources",
+                  "subtitle": "Keep track of where facts came from, and give credit.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Save useful links",
+                    "Write a simple citation",
+                    "Paraphrase instead of copying"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Save as you go",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "⭐ **Bookmark** useful pages (Ctrl + D)",
+                    "📝 Keep a 'Sources' list in a Google Doc as you research",
+                    "📅 Write the date you visited each page"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Saving links as you go saves you from hunting for them later!"
+                }
+              ]
+            },
+            {
+              "title": "A simple citation",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **citation** tells readers where your information came from."
+                },
+                {
+                  "type": "code",
+                  "text": "Website:  Title of page. Website name. Date you visited. Link.\nExample:  Niger River. Encyclopaedia Britannica. 12 May 2026.\n          britannica.com/place/Niger-River\n\nBook:     Author. Title. Year.\nExample:  Chinua Achebe. Things Fall Apart. 1958."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Scientists, journalists and authors all cite sources. It's how knowledge stays honest."
+                }
+              ]
+            },
+            {
+              "title": "Paraphrase, don't copy",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Paraphrasing** means explaining an idea in **your own words**."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Read the paragraph until you understand it.",
+                    "Close the page or look away.",
+                    "Write it in your own words.",
+                    "Check you didn't change the meaning, and cite the source."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Copying someone's words without credit is **plagiarism**. If you use their exact words, put them in \"quotes\" and cite them."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Paraphrase practice",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Paraphrase practice",
+                  "text": "Turn a source into your own words.",
+                  "steps": [
+                    "Find a short paragraph about a Nigerian landmark.",
+                    "Paraphrase it in 2–3 sentences.",
+                    "Write a citation for it.",
+                    "Add it to a 'Sources' doc in your DGG Academy folder."
+                  ],
+                  "deliverable": "Your paraphrase with its citation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Saving and crediting your sources**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "q4pkfpW0ldk",
+                  "caption": "How to Cite Your Source - Research and Library Skills for Kids — read aloud librarian"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Save useful links",
+                    "Write a simple citation",
+                    "Paraphrase instead of copying"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Bookmark and list sources as you go",
+                    "Citations: title, site, date, link",
+                    "Paraphrase in your own words; quote and cite exact words"
+                  ],
+                  "tips": [
+                    "Close the page before you paraphrase."
+                  ],
+                  "next": "Next: Module Check: Research challenge",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a citation?",
+              "options": [
+                "A note saying where information came from",
+                "A type of virus",
+                "A website advert",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Citations credit your sources."
+            },
+            {
+              "q": "What is paraphrasing?",
+              "options": [
+                "Explaining an idea in your own words",
+                "Copying exactly",
+                "Deleting text",
+                "Translating to emojis"
+              ],
+              "answer": 0,
+              "why": "Paraphrasing uses your own words."
+            },
+            {
+              "q": "What's the shortcut to bookmark a page?",
+              "options": [
+                "Ctrl + D",
+                "Ctrl + B",
+                "Ctrl + Z",
+                "Ctrl + P"
+              ],
+              "answer": 0,
+              "why": "Ctrl + D bookmarks."
+            },
+            {
+              "q": "You use someone's exact words. What must you do?",
+              "options": [
+                "Put them in quotes and cite them",
+                "Pretend they're yours",
+                "Change one word",
+                "Make them bold"
+              ],
+              "answer": 0,
+              "why": "Exact words need quotes and a citation."
+            },
+            {
+              "q": "What is plagiarism?",
+              "options": [
+                "Using others' work without credit",
+                "Citing sources",
+                "Bookmarking",
+                "Paraphrasing properly"
+              ],
+              "answer": 0,
+              "why": "Always give credit."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Research challenge",
+          "slides": [
+            {
+              "title": "Module Check: Research challenge",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 1 · Module check",
+                  "title": "Module Check: Research challenge",
+                  "subtitle": "Use your detective skills to research a real question.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Research a question using smart searches",
+                    "Choose and check trustworthy sources",
+                    "Write a short answer with citations"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your challenge",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Pick ONE question (or agree another with your tutor):"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Why is Lake Chad getting smaller?",
+                    "How do solar panels make electricity?",
+                    "Who was Funmilayo Ransome-Kuti and why is she important?",
+                    "How do bees help farmers?"
+                  ]
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Search using strong keywords and at least one power trick.",
+                    "Score 3 websites with the 5 Ws checklist.",
+                    "Write a 150–200 word answer in your own words.",
+                    "Add at least 2 citations.",
+                    "Share it in Google Docs with your tutor as Commenter."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Smart keywords and at least one power trick used",
+                    "3 websites scored and the best ones chosen",
+                    "Answer written in your own words",
+                    "2+ correct citations",
+                    "Shared safely with the tutor"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "In your live class, tell everyone the most surprising thing you found!"
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "How search engines work",
+                    "Smart search tricks",
+                    "Trustworthy sources and citations"
+                  ],
+                  "tips": [
+                    "Use these skills for every school project."
+                  ],
+                  "next": "Next module: Fake or Fact?",
+                  "closing": "Module 1 complete! Detective level: expert! 🕵️🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What three jobs does a search engine do?",
+              "options": [
+                "Crawl, index, rank",
+                "Draw, paint, print",
+                "Copy, cut, paste",
+                "Save, close, delete"
+              ],
+              "answer": 0,
+              "why": "Crawl, index and rank."
+            },
+            {
+              "q": "What does site:nasa.gov do?",
+              "options": [
+                "Searches only NASA's website",
+                "Blocks NASA",
+                "Opens a NASA game",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "site: limits results to one website."
+            },
+            {
+              "q": "Which result is an advert?",
+              "options": [
+                "One marked 'Sponsored'",
+                "The encyclopedia result",
+                "The .gov result",
+                "Every result"
+              ],
+              "answer": 0,
+              "why": "Sponsored results are paid."
+            },
+            {
+              "q": "Which W asks why the site was made?",
+              "options": [
+                "Why: to teach, sell or trick?",
+                "When",
+                "Where",
+                "Who"
+              ],
+              "answer": 0,
+              "why": "Purpose matters."
+            },
+            {
+              "q": "How many sources should agree before you feel confident?",
+              "options": [
+                "2–3 trustworthy sources",
+                "1 social media post",
+                "None",
+                "Only the first result"
+              ],
+              "answer": 0,
+              "why": "Cross-check with good sources."
+            },
+            {
+              "q": "What goes in a website citation?",
+              "options": [
+                "Title, site name, date visited and link",
+                "Your password",
+                "Your address",
+                "Only the colour of the site"
+              ],
+              "answer": 0,
+              "why": "Those details let others find the source."
+            },
+            {
+              "q": "What should you do before paraphrasing?",
+              "options": [
+                "Understand it, then look away",
+                "Copy it all",
+                "Translate it word by word",
+                "Delete it"
+              ],
+              "answer": 0,
+              "why": "Understand first, then write in your own words."
+            },
+            {
+              "q": "What does SafeSearch help with?",
+              "options": [
+                "Filtering unsuitable results",
+                "Typing faster",
+                "Charging your phone",
+                "Making charts"
+              ],
+              "answer": 0,
+              "why": "SafeSearch filters explicit content."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fake or Fact?",
+      "summary": "Fake news, edited photos and clickbait, checking before you share, and deepfakes.",
+      "lessons": [
+        {
+          "title": "What is fake news?",
+          "slides": [
+            {
+              "title": "What is fake news?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 2 · Lesson 1",
+                  "title": "What is fake news?",
+                  "subtitle": "Not everything that looks like news is true.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Define fake news and misinformation",
+                    "Know why people make fake news",
+                    "Spot common signs"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Fake news, misinformation and disinformation",
+              "blocks": [
+                {
+                  "type": "key-terms",
+                  "items": [
+                    {
+                      "term": "Fake news",
+                      "meaning": "Made-up stories designed to look like real news"
+                    },
+                    {
+                      "term": "Misinformation",
+                      "meaning": "False information shared by mistake"
+                    },
+                    {
+                      "term": "Disinformation",
+                      "meaning": "False information shared on purpose to trick people"
+                    },
+                    {
+                      "term": "Satire",
+                      "meaning": "Jokes that look like news, made to be funny, not to trick"
+                    }
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "False stories often spread faster online than true ones, because they're surprising and make people emotional."
+                }
+              ]
+            },
+            {
+              "title": "Why do people make it?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "💰 **Money**: more clicks = more advert money",
+                    "🗳️ **Power**: to change how people vote or think",
+                    "😂 **Jokes** that get taken seriously",
+                    "😡 **Anger**: to make groups dislike each other"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "A WhatsApp rumour",
+                  "text": "A message says 'Drinking hot water with salt cures every disease! Forward to 10 people!' It uses fear and urgency, and it's false. Always check health claims with a doctor or official health sources."
+                }
+              ]
+            },
+            {
+              "title": "Warning signs",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "SHOCKING headlines in CAPITALS!!!",
+                    "No author, date or source",
+                    "'Forward this to everyone!'",
+                    "Only one website is reporting it",
+                    "It makes you feel very angry or scared"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Strong feelings are a signal to **slow down and check**, not to share."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Fake or real?",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Fake or real?",
+                  "text": "Judge these headlines.",
+                  "steps": [
+                    "'SCIENTISTS SHOCKED: Eating 10 mangoes a day makes you fly!!!'",
+                    "'Nigeria's Super Falcons qualify for the Women's World Cup' (check it!)",
+                    "'Forward this or your phone will explode'",
+                    "For each one: real, fake, or need to check? List your clues."
+                  ],
+                  "deliverable": "Your verdict and clues for each headline."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What is fake news?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "RDOFt1tFYx8",
+                  "caption": "What is fake news - explained l CBC Kids News — CBC Kids News"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Define fake news and misinformation",
+                    "Know why people make fake news",
+                    "Spot common signs"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Fake news looks like news but isn't true",
+                    "Misinformation = mistake; disinformation = on purpose",
+                    "Strong emotions mean slow down and check"
+                  ],
+                  "tips": [
+                    "Never forward health 'cures' without checking."
+                  ],
+                  "next": "Next: Spotting edited photos and clickbait",
+                  "closing": "Fake news radar: ON! 📡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is disinformation?",
+              "options": [
+                "False information shared on purpose",
+                "True news",
+                "A type of computer",
+                "A joke site"
+              ],
+              "answer": 0,
+              "why": "Disinformation is deliberately false."
+            },
+            {
+              "q": "What is misinformation?",
+              "options": [
+                "False information shared by mistake",
+                "A spelling test",
+                "A type of advert",
+                "A citation"
+              ],
+              "answer": 0,
+              "why": "Misinformation is shared without knowing it's false."
+            },
+            {
+              "q": "Why do some people make fake news?",
+              "options": [
+                "For money, power or to cause anger",
+                "Because it's always funny",
+                "To help you learn",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Clicks, influence and division are common reasons."
+            },
+            {
+              "q": "Which is a warning sign?",
+              "options": [
+                "'Forward this to everyone!'",
+                "A named author and date",
+                "Many trusted sites reporting it",
+                "Calm language"
+              ],
+              "answer": 0,
+              "why": "Pressure to forward is a red flag."
+            },
+            {
+              "q": "A post makes you very angry. What should you do?",
+              "options": [
+                "Slow down and check before sharing",
+                "Share it immediately",
+                "Forward it to 10 people",
+                "Comment angrily"
+              ],
+              "answer": 0,
+              "why": "Strong feelings are a signal to check."
+            }
+          ]
+        },
+        {
+          "title": "Spotting edited photos and clickbait",
+          "slides": [
+            {
+              "title": "Spotting edited photos and clickbait",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 2 · Lesson 2",
+                  "title": "Spotting edited photos and clickbait",
+                  "subtitle": "Photos can lie, and headlines can trick you.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know that photos can be edited or taken out of context",
+                    "Use reverse image search",
+                    "Recognise clickbait"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Photos can lie",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A photo can be **edited** (changed with apps) or **real but used in the wrong context** (an old photo shared as if it's new)."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Filters that change faces and bodies",
+                    "Objects added or removed",
+                    "Old flood photos shared as 'today's flood'",
+                    "Photos from another country with a new caption"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many photos of celebrities and adverts are edited to look 'perfect'. Real people have pores, spots and bad hair days!"
+                }
+              ]
+            },
+            {
+              "title": "Reverse image search",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Reverse image search** shows where else a photo appears online, and when it first appeared."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Right-click the image → **Search image with Google** (or use Google Lens).",
+                    "Look at the results: is the photo older? From somewhere else?",
+                    "Compare the original caption with the one you saw."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If a 'breaking news' photo first appeared 5 years ago, it isn't new!"
+                }
+              ]
+            },
+            {
+              "title": "Clickbait",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Clickbait** is a headline made to make you click, often promising more than the story gives."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Clickbait 🎣",
+                    "Honest headline"
+                  ],
+                  "rows": [
+                    [
+                      "'You WON'T BELIEVE what this boy did next!'",
+                      "'Boy, 12, builds solar lamp for his village'"
+                    ],
+                    [
+                      "'Doctors HATE this one trick'",
+                      "'Study finds walking daily improves sleep'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Clickbait often leads to pages full of ads, or even scams."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Photo detective",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Photo detective",
+                  "text": "Investigate a photo (with your parent's OK).",
+                  "steps": [
+                    "Pick a famous photo (e.g. of a landmark).",
+                    "Do a reverse image search with Google Lens.",
+                    "Find where it first appeared and its real caption.",
+                    "Rewrite 2 clickbait headlines into honest ones."
+                  ],
+                  "deliverable": "Your photo findings and 2 honest headlines."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Spotting edited photos and clickbait**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "8IzfzoZsa-Q",
+                  "caption": "This one weird trick will help you spot clickbait - Jeff Leek & Lucy McGowan — TED-Ed"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know that photos can be edited or taken out of context",
+                    "Use reverse image search",
+                    "Recognise clickbait"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Photos can be edited or used out of context",
+                    "Reverse image search finds a photo's history",
+                    "Clickbait promises more than it delivers"
+                  ],
+                  "tips": [
+                    "Old photo + new caption = a common trick."
+                  ],
+                  "next": "Next: Check before you share",
+                  "closing": "Photo detective badge earned! 📷"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does 'out of context' mean for a photo?",
+              "options": [
+                "A real photo used with the wrong story or date",
+                "A blurry photo",
+                "A photo with no colour",
+                "A selfie"
+              ],
+              "answer": 0,
+              "why": "The photo is real, but the story attached to it isn't."
+            },
+            {
+              "q": "What does reverse image search do?",
+              "options": [
+                "Shows where else a photo appears online",
+                "Flips the photo",
+                "Deletes the photo",
+                "Adds a filter"
+              ],
+              "answer": 0,
+              "why": "It finds other places the image was published."
+            },
+            {
+              "q": "Which headline is clickbait?",
+              "options": [
+                "'You WON'T BELIEVE what happened next!'",
+                "'Boy builds solar lamp for village'",
+                "'Rain expected in Lagos'",
+                "'School resumes on Monday'"
+              ],
+              "answer": 0,
+              "why": "It hides the story to make you click."
+            },
+            {
+              "q": "A 'breaking news' photo first appeared 5 years ago. What does that tell you?",
+              "options": [
+                "It isn't new",
+                "It's definitely true",
+                "It's a new photo",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "It's being reused."
+            },
+            {
+              "q": "Why are adverts' photos often unrealistic?",
+              "options": [
+                "They're often edited",
+                "Cameras are perfect",
+                "People never have spots",
+                "They aren't photos"
+              ],
+              "answer": 0,
+              "why": "Many adverts use heavy editing."
+            }
+          ]
+        },
+        {
+          "title": "Check before you share",
+          "slides": [
+            {
+              "title": "Check before you share",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 2 · Lesson 3",
+                  "title": "Check before you share",
+                  "subtitle": "Be part of the solution, not the problem.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use the SIFT steps",
+                    "Use fact-checking websites",
+                    "Know what to do if you shared something false"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SIFT in 4 steps",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Step",
+                    "What to do"
+                  ],
+                  "rows": [
+                    [
+                      "S – Stop",
+                      "Pause. How does this make you feel?"
+                    ],
+                    [
+                      "I – Investigate the source",
+                      "Who posted it? Are they trustworthy?"
+                    ],
+                    [
+                      "F – Find better coverage",
+                      "Do trusted news sites report it too?"
+                    ],
+                    [
+                      "T – Trace the original",
+                      "Find where it really came from"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional fact-checkers open **new tabs** to check a source instead of only reading the page itself. It's called **lateral reading**."
+                }
+              ]
+            },
+            {
+              "title": "Fact-checkers",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Some organisations check viral claims for you. Search the claim plus 'fact check'."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Africa Check",
+                    "Dubawa",
+                    "FactCheckHub",
+                    "AFP Fact Check"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Search: \"claim words\" fact check. Often someone has already checked it!"
+                }
+              ]
+            },
+            {
+              "title": "If you shared something false",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Delete it if you can.",
+                    "Post a correction: 'Sorry, I shared something that wasn't true.'",
+                    "Tell the people you sent it to.",
+                    "Learn from it. Everyone makes mistakes!"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Brave correction",
+                  "text": "Amara forwarded a fake exam timetable to her class group. She checked the school website, found the real one, and posted: 'Sorry, that was fake. Here's the real one.' Her classmates thanked her!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! SIFT it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "SIFT it",
+                  "text": "Practise on a real viral claim (with a grown-up).",
+                  "steps": [
+                    "Ask a parent for a message they received that might be false.",
+                    "Go through S, I, F and T.",
+                    "Search the claim + 'fact check'.",
+                    "Write your verdict: true, false or unclear."
+                  ],
+                  "deliverable": "Your SIFT notes and verdict."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Check before you share**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "GoQG6Tin-1E",
+                  "caption": "Check Yourself with Lateral Reading: Crash Course Navigating Digital Information #3 — CrashCourse"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the SIFT steps",
+                    "Use fact-checking websites",
+                    "Know what to do if you shared something false"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "SIFT: Stop, Investigate, Find, Trace",
+                    "Fact-checkers like Africa Check and Dubawa help",
+                    "If you shared something false, correct it"
+                  ],
+                  "tips": [
+                    "When in doubt, don't share."
+                  ],
+                  "next": "Next: AI-made pictures and videos (deepfakes)",
+                  "closing": "Truth defender! 🛡️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does the S in SIFT stand for?",
+              "options": [
+                "Stop",
+                "Share",
+                "Send",
+                "Search"
+              ],
+              "answer": 0,
+              "why": "Stop and pause first."
+            },
+            {
+              "q": "What is lateral reading?",
+              "options": [
+                "Opening new tabs to check a source",
+                "Reading upside down",
+                "Reading only the headline",
+                "Reading very fast"
+              ],
+              "answer": 0,
+              "why": "Fact-checkers check sources in other tabs."
+            },
+            {
+              "q": "Which is a fact-checking organisation?",
+              "options": [
+                "Africa Check",
+                "A random WhatsApp group",
+                "A clickbait site",
+                "A pop-up advert"
+              ],
+              "answer": 0,
+              "why": "Africa Check checks claims."
+            },
+            {
+              "q": "You shared something false. What should you do?",
+              "options": [
+                "Delete it and post a correction",
+                "Hide and say nothing",
+                "Share it more",
+                "Blame someone else"
+              ],
+              "answer": 0,
+              "why": "Corrections stop the spread."
+            },
+            {
+              "q": "What should you do when you're unsure?",
+              "options": [
+                "Don't share",
+                "Share anyway",
+                "Forward to all",
+                "Add more emojis"
+              ],
+              "answer": 0,
+              "why": "When in doubt, don't share."
+            }
+          ]
+        },
+        {
+          "title": "AI-made pictures and videos (deepfakes)",
+          "slides": [
+            {
+              "title": "AI-made pictures and videos (deepfakes)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 2 · Lesson 4",
+                  "title": "AI-made pictures and videos (deepfakes)",
+                  "subtitle": "Seeing isn't always believing anymore.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what deepfakes are",
+                    "Spot clues in AI images and videos",
+                    "Know how to respond to harmful fakes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a deepfake?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **deepfake** is a fake video, picture or voice made with AI, to look and sound like a real person."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Fake videos of famous people saying things they never said",
+                    "Cloned voices asking for money on the phone",
+                    "AI pictures of events that never happened"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "AI can now copy someone's voice from just a few seconds of recording."
+                }
+              ]
+            },
+            {
+              "title": "Clues to look for",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Strange hands or fingers (too many or too few!)",
+                    "Blurry or melting edges around hair and ears",
+                    "Eyes that don't blink naturally",
+                    "Mouth not quite matching the words",
+                    "Weird text in the background",
+                    "Lighting or shadows that don't match"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "AI is getting better fast, so clues may disappear. The **source** check (SIFT) is your best tool."
+                }
+              ]
+            },
+            {
+              "title": "Stay safe",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Don't believe a video just because it 'looks real'",
+                    "If a call or voice note asks for money urgently, hang up and call the person back on their real number",
+                    "Never make fake images of real people, especially classmates. It can be very hurtful and is often illegal"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "If someone makes or shares a fake image of you or a friend, **don't share it**. Save the evidence and tell a trusted adult or your DGG tutor straight away."
+                },
+                {
+                  "type": "tip",
+                  "text": "A family 'safe word' helps check if a call is really from your parent."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Real or AI?",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Real or AI?",
+                  "text": "Train your eyes.",
+                  "steps": [
+                    "With your parent, look at a 'real or AI' image quiz online.",
+                    "Note which clues helped you.",
+                    "Agree a family safe word for emergencies.",
+                    "Write 3 rules for yourself about AI images."
+                  ],
+                  "deliverable": "Your clue list and 3 personal rules (keep the safe word secret!)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **AI-made pictures and videos**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "kn9jN6XdCxA",
+                  "caption": "Deepfakes for Kids: Seeing Is Not Proof | SteamWorks Academy — SteamWorks Academy Inc"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what deepfakes are",
+                    "Spot clues in AI images and videos",
+                    "Know how to respond to harmful fakes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Deepfakes are AI-made fakes of real people",
+                    "Look for clues, but always check the source",
+                    "Never make fakes of real people; report harmful ones"
+                  ],
+                  "tips": [
+                    "Seeing is not proof. Check it."
+                  ],
+                  "next": "Next: Module Check: Fake-or-fact challenge",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a deepfake?",
+              "options": [
+                "An AI-made fake video, picture or voice of a real person",
+                "A deep swimming pool",
+                "A type of password",
+                "A real news video"
+              ],
+              "answer": 0,
+              "why": "Deepfakes use AI to imitate real people."
+            },
+            {
+              "q": "Which is a common clue in AI images?",
+              "options": [
+                "Strange hands or fingers",
+                "Perfect spelling",
+                "Normal shadows",
+                "Clear source"
+              ],
+              "answer": 0,
+              "why": "AI often gets hands wrong."
+            },
+            {
+              "q": "A voice note from 'your uncle' asks for money urgently. What should you do?",
+              "options": [
+                "Check by calling him on his real number",
+                "Send money immediately",
+                "Share your bank details",
+                "Ignore your parents"
+              ],
+              "answer": 0,
+              "why": "Voices can be cloned. Verify first."
+            },
+            {
+              "q": "Someone shares a fake image of your friend. What should you do?",
+              "options": [
+                "Don't share it; save evidence and tell a trusted adult",
+                "Share it",
+                "Make another one",
+                "Laugh about it"
+              ],
+              "answer": 0,
+              "why": "Report it and support your friend."
+            },
+            {
+              "q": "What is the best tool as AI gets better?",
+              "options": [
+                "Checking the source (SIFT)",
+                "Only looking at hands",
+                "Trusting your first feeling",
+                "Asking strangers"
+              ],
+              "answer": 0,
+              "why": "Source-checking works even when visual clues disappear."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Fake-or-fact challenge",
+          "slides": [
+            {
+              "title": "Module Check: Fake-or-fact challenge",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 2 · Module check",
+                  "title": "Module Check: Fake-or-fact challenge",
+                  "subtitle": "Investigate claims like a professional fact-checker.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Investigate 3 claims with SIFT",
+                    "Use reverse image search and fact-checkers",
+                    "Present your verdicts with evidence"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your challenge",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your tutor will give you 3 claims (a headline, a photo and a message), or you can choose 3 with your parent."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "For each claim, go through S-I-F-T.",
+                    "Use at least one reverse image search.",
+                    "Search at least one fact-checking site.",
+                    "Give each a verdict: TRUE, FALSE or UNCLEAR, with 2 pieces of evidence.",
+                    "Make a 3-slide 'Fact Check Report' in Google Slides."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "All 4 SIFT steps used for each claim",
+                    "Reverse image search used correctly",
+                    "Clear verdict with 2 pieces of evidence each",
+                    "Sources cited",
+                    "Report presented in the live class"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "'Unclear' is an honest answer if you can't find enough evidence!"
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Fake news and why it spreads",
+                    "Edited photos, clickbait and deepfakes",
+                    "SIFT and fact-checkers"
+                  ],
+                  "tips": [
+                    "Teach your family SIFT this week."
+                  ],
+                  "next": "Next module: Your Digital Footprint",
+                  "closing": "Module 2 complete! You're a fact-checking pro! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does T in SIFT stand for?",
+              "options": [
+                "Trace the original",
+                "Type fast",
+                "Tell everyone",
+                "Turn off"
+              ],
+              "answer": 0,
+              "why": "Trace where it really came from."
+            },
+            {
+              "q": "Which tool shows where a photo first appeared?",
+              "options": [
+                "Reverse image search",
+                "Spell check",
+                "A calculator",
+                "Paint"
+              ],
+              "answer": 0,
+              "why": "Reverse image search finds a photo's history."
+            },
+            {
+              "q": "What is satire?",
+              "options": [
+                "Jokes that look like news",
+                "Official news",
+                "A virus",
+                "A citation"
+              ],
+              "answer": 0,
+              "why": "Satire is humour, not meant to trick, but can confuse people."
+            },
+            {
+              "q": "Which headline is most likely clickbait?",
+              "options": [
+                "'Doctors HATE this one trick!'",
+                "'Study finds walking improves sleep'",
+                "'School calendar released'",
+                "'Rain expected Tuesday'"
+              ],
+              "answer": 0,
+              "why": "Exaggerated mystery headlines are clickbait."
+            },
+            {
+              "q": "Why do false stories spread fast?",
+              "options": [
+                "They're surprising and emotional",
+                "They're always true",
+                "They're boring",
+                "They're long"
+              ],
+              "answer": 0,
+              "why": "Emotion drives sharing."
+            },
+            {
+              "q": "What's a family safe word for?",
+              "options": [
+                "Checking a call or message is really from family",
+                "Unlocking phones",
+                "Winning games",
+                "Wi-Fi passwords"
+              ],
+              "answer": 0,
+              "why": "It helps beat voice-cloning tricks."
+            },
+            {
+              "q": "Is 'Unclear' an acceptable verdict?",
+              "options": [
+                "Yes, if there isn't enough evidence",
+                "No, never",
+                "Only for adults",
+                "Only for photos"
+              ],
+              "answer": 0,
+              "why": "Honest uncertainty is better than guessing."
+            },
+            {
+              "q": "What should you do if you shared something false?",
+              "options": [
+                "Post a correction",
+                "Delete your account",
+                "Share it again",
+                "Say nothing"
+              ],
+              "answer": 0,
+              "why": "Corrections help stop the spread."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Your Digital Footprint",
+      "summary": "Digital footprints, privacy settings, thinking before posting and 2-step sign-in.",
+      "lessons": [
+        {
+          "title": "What is a digital footprint?",
+          "slides": [
+            {
+              "title": "What is a digital footprint?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 3 · Lesson 1",
+                  "title": "What is a digital footprint?",
+                  "subtitle": "Everything you do online leaves a trail.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Define a digital footprint",
+                    "Know active vs passive footprints",
+                    "Know who might see your footprint"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your online trail",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your **digital footprint** is the trail of information you leave online: posts, comments, photos, likes, searches and more."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Active footprint",
+                    "Passive footprint"
+                  ],
+                  "rows": [
+                    [
+                      "Things you choose to share: posts, photos, comments",
+                      "Things collected about you: searches, location, what you click"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some apps collect information about where you are and what you tap, even when you're not posting anything."
+                }
+              ]
+            },
+            {
+              "title": "Who might see it?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "👨‍👩‍👧 Family and friends",
+                    "🏫 Teachers and schools",
+                    "🎓 University admissions officers (one day!)",
+                    "💼 Future employers",
+                    "🕵️ Strangers and scammers"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Things online can last a very long time, even if you delete them, because people can screenshot or copy them."
+                }
+              ]
+            },
+            {
+              "title": "A footprint to be proud of",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Your footprint can also show **good** things!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Projects you've built",
+                    "Kind and helpful comments",
+                    "Awards and achievements (shared with your parent's OK)"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Future you",
+                  "text": "Imagine you're 18 and applying for a scholarship. What would you want them to find when they search your name?"
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask: **'Would I be happy for my grandma, my teacher and a future boss to see this?'**"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Footprint map",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Footprint map",
+                  "text": "Map your digital footprint.",
+                  "steps": [
+                    "List every app, game and site you use.",
+                    "For each, write what you share (active) and what it might collect (passive).",
+                    "Circle anything you'd want to change.",
+                    "With your parent, search your first name + surname (in quotes). What comes up?"
+                  ],
+                  "deliverable": "Your footprint map with 2 changes you'll make."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What is a digital footprint?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ixxb4BWCBwY",
+                  "caption": "What Is a Digital Footprint? — Common Sense Education"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Define a digital footprint",
+                    "Know active vs passive footprints",
+                    "Know who might see your footprint"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Your digital footprint is your online trail",
+                    "Active = you share it; passive = it's collected",
+                    "Build a footprint you're proud of"
+                  ],
+                  "tips": [
+                    "Grandma, teacher, future boss: would they be happy to see it?"
+                  ],
+                  "next": "Next: Privacy settings that protect you",
+                  "closing": "Footprint aware! 👣"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a digital footprint?",
+              "options": [
+                "The trail of information you leave online",
+                "A shoe size",
+                "A computer part",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "It's everything you leave behind online."
+            },
+            {
+              "q": "Which is a passive footprint?",
+              "options": [
+                "Your search history collected by a website",
+                "A photo you posted",
+                "A comment you wrote",
+                "A video you uploaded"
+              ],
+              "answer": 0,
+              "why": "Passive data is collected without you actively posting."
+            },
+            {
+              "q": "Can deleted posts still exist?",
+              "options": [
+                "Yes, through screenshots and copies",
+                "No, never",
+                "Only on Sundays",
+                "Only on phones"
+              ],
+              "answer": 0,
+              "why": "Others may have saved them."
+            },
+            {
+              "q": "Who might see your footprint in the future?",
+              "options": [
+                "Universities and employers",
+                "Nobody ever",
+                "Only your pet",
+                "Only robots"
+              ],
+              "answer": 0,
+              "why": "Many people may search for you later."
+            },
+            {
+              "q": "What's a good test before posting?",
+              "options": [
+                "Would I be happy for my grandma, teacher and future boss to see this?",
+                "Will it get many likes?",
+                "Is it funny to strangers?",
+                "Is it long?"
+              ],
+              "answer": 0,
+              "why": "If they'd be uncomfortable, don't post it."
+            }
+          ]
+        },
+        {
+          "title": "Privacy settings that protect you",
+          "slides": [
+            {
+              "title": "Privacy settings that protect you",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 3 · Lesson 2",
+                  "title": "Privacy settings that protect you",
+                  "subtitle": "Take control of who sees what.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Find privacy settings",
+                    "Make accounts private",
+                    "Turn off location sharing"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your privacy toolkit",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Make accounts **private** so only approved people see your posts",
+                    "Turn **off** location sharing and location tags on photos",
+                    "Control who can message you (friends only)",
+                    "Turn off 'find me by phone number'",
+                    "Check app permissions: does a game really need your camera and contacts?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Look for **Settings → Privacy** or **Settings → Security** in most apps."
+                }
+              ]
+            },
+            {
+              "title": "App permissions",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When an app asks for **permissions** (camera, microphone, location, contacts), ask: **does it really need it?**"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "App",
+                    "Needs camera?",
+                    "Needs location?"
+                  ],
+                  "rows": [
+                    [
+                      "Video call app",
+                      "Yes",
+                      "No"
+                    ],
+                    [
+                      "Maps app",
+                      "No",
+                      "Yes"
+                    ],
+                    [
+                      "A puzzle game",
+                      "No",
+                      "No!"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Many social apps require users to be 13 or older. Follow age rules, and set up accounts with your parent."
+                }
+              ]
+            },
+            {
+              "title": "Check-ups",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Apps update and settings can change. Do a **privacy check-up** every few months."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Google and many other services have a built-in 'Privacy Checkup' tool that walks you through your settings."
+                },
+                {
+                  "type": "example",
+                  "title": "Location surprise",
+                  "text": "Kemi posted a photo of her new bike. Her location tag showed her street name. She turned off location tags so it couldn't happen again."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Privacy check-up",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Privacy check-up",
+                  "text": "With your parent, check one device or app.",
+                  "steps": [
+                    "Open the settings of a phone, tablet or app you use.",
+                    "Find Privacy or Security settings.",
+                    "Check location, camera and microphone permissions.",
+                    "Turn off anything that isn't needed."
+                  ],
+                  "deliverable": "A list of 3 settings you checked or changed."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Privacy settings that protect you**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "kHYkWtI7004",
+                  "caption": "Privacy Student Intro Video - The Digital Footprint — Common Sense Education"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Find privacy settings",
+                    "Make accounts private",
+                    "Turn off location sharing"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Make accounts private and turn off location tags",
+                    "Only give apps the permissions they really need",
+                    "Do a privacy check-up every few months"
+                  ],
+                  "tips": [
+                    "Settings → Privacy is your friend."
+                  ],
+                  "next": "Next: Think before you post",
+                  "closing": "Privacy locked down! 🔐"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a private account do?",
+              "options": [
+                "Only approved people see your posts",
+                "Makes your phone faster",
+                "Deletes your posts",
+                "Shows posts to everyone"
+              ],
+              "answer": 0,
+              "why": "Private accounts limit your audience."
+            },
+            {
+              "q": "Does a puzzle game need your location?",
+              "options": [
+                "No",
+                "Yes, always",
+                "Only at night",
+                "Only for high scores"
+              ],
+              "answer": 0,
+              "why": "Puzzle games don't need location."
+            },
+            {
+              "q": "Why turn off location tags on photos?",
+              "options": [
+                "They can show where you live or are",
+                "They make photos blurry",
+                "They use colour",
+                "They're required"
+              ],
+              "answer": 0,
+              "why": "Location can reveal where you are."
+            },
+            {
+              "q": "How often should you check privacy settings?",
+              "options": [
+                "Every few months",
+                "Never",
+                "Once in your life",
+                "Every minute"
+              ],
+              "answer": 0,
+              "why": "Settings and apps change over time."
+            },
+            {
+              "q": "Who should help set up accounts if you're under the age rule?",
+              "options": [
+                "Your parent",
+                "A stranger",
+                "Nobody",
+                "A game chat friend"
+              ],
+              "answer": 0,
+              "why": "Follow age rules with your parent's help."
+            }
+          ]
+        },
+        {
+          "title": "Think before you post",
+          "slides": [
+            {
+              "title": "Think before you post",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 3 · Lesson 3",
+                  "title": "Think before you post",
+                  "subtitle": "Pause, think, then decide.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use the THINK test",
+                    "Know what not to post",
+                    "Respect other people's privacy"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The THINK test",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Letter",
+                    "Ask yourself"
+                  ],
+                  "rows": [
+                    [
+                      "T – True?",
+                      "Is it actually true?"
+                    ],
+                    [
+                      "H – Helpful?",
+                      "Does it help anyone?"
+                    ],
+                    [
+                      "I – Inspiring?",
+                      "Does it make things better?"
+                    ],
+                    [
+                      "N – Necessary?",
+                      "Does it need to be said?"
+                    ],
+                    [
+                      "K – Kind?",
+                      "Is it kind to everyone involved?"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If it fails THINK, don't post it!"
+                }
+              ]
+            },
+            {
+              "title": "Never post",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Your address, school uniform, phone number or daily routine",
+                    "Photos of others without asking them",
+                    "Angry posts when you're upset (wait until you're calm)",
+                    "Anything mean, even as a 'joke'",
+                    "Private conversations shared publicly"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Posting photos of other people, especially children, without permission can hurt them and break rules."
+                }
+              ]
+            },
+            {
+              "title": "Respect others",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Other people have digital footprints too. Ask before you post or tag them."
+                },
+                {
+                  "type": "example",
+                  "title": "Ask first",
+                  "text": "'Can I post the group photo from Saturday?' One person says no because they don't like how they look. A good friend doesn't post it."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many people regret posts they made when they were younger. Thinking first means fewer regrets!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! THINK it through",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "THINK it through",
+                  "text": "Apply THINK to these posts.",
+                  "steps": [
+                    "'Look at Tolu's funny fail at practice 😂' (with a video).",
+                    "'So proud: I finished my first Scratch game!'",
+                    "'I'm home alone till 6pm, bored!'",
+                    "For each, apply THINK and decide: post, change or don't post."
+                  ],
+                  "deliverable": "Your THINK decisions with reasons."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Think before you post**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ottnH427Fr8",
+                  "caption": "Teen Voices: Oversharing and Your Digital Footprint — Common Sense Education"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the THINK test",
+                    "Know what not to post",
+                    "Respect other people's privacy"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "THINK: True, Helpful, Inspiring, Necessary, Kind",
+                    "Never post private details, routines or angry posts",
+                    "Ask before posting or tagging others"
+                  ],
+                  "tips": [
+                    "Upset? Wait until tomorrow before posting."
+                  ],
+                  "next": "Next: Locking your accounts (2-step sign-in)",
+                  "closing": "Thoughtful poster! 💭"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does the K in THINK stand for?",
+              "options": [
+                "Kind",
+                "Keep",
+                "Kick",
+                "Key"
+              ],
+              "answer": 0,
+              "why": "Is it kind?"
+            },
+            {
+              "q": "Which should you never post?",
+              "options": [
+                "That you're home alone until 6pm",
+                "That you finished a project",
+                "A drawing you made",
+                "A kind message"
+              ],
+              "answer": 0,
+              "why": "Your routine and being alone can put you at risk."
+            },
+            {
+              "q": "Before posting a photo of a friend, you should…",
+              "options": [
+                "Ask their permission",
+                "Post it quickly",
+                "Tag them secretly",
+                "Edit their face"
+              ],
+              "answer": 0,
+              "why": "Always ask first."
+            },
+            {
+              "q": "You're angry. When should you post?",
+              "options": [
+                "After you've calmed down (or not at all)",
+                "Immediately",
+                "In capitals",
+                "To everyone"
+              ],
+              "answer": 0,
+              "why": "Anger leads to regret."
+            },
+            {
+              "q": "Which post passes THINK?",
+              "options": [
+                "'So proud: I finished my first Scratch game!'",
+                "A video laughing at a friend's fail",
+                "Sharing a private chat",
+                "A rumour about a classmate"
+              ],
+              "answer": 0,
+              "why": "It's true, positive and kind."
+            }
+          ]
+        },
+        {
+          "title": "Locking your accounts (2-step sign-in)",
+          "slides": [
+            {
+              "title": "Locking your accounts (2-step sign-in)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 3 · Lesson 4",
+                  "title": "Locking your accounts (2-step sign-in)",
+                  "subtitle": "Add a second lock to your online door.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain 2-step sign-in",
+                    "Know the types of second steps",
+                    "Recognise sign-in scams"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Two locks are better than one",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**2-step sign-in** (also called 2-factor authentication or 2FA) means you need **two things** to log in: your password **and** something else."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Second step",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Code by text message",
+                      "A 6-digit code sent to your parent's phone"
+                    ],
+                    [
+                      "Authenticator app",
+                      "An app that shows a new code every 30 seconds"
+                    ],
+                    [
+                      "Phone prompt",
+                      "'Is this you signing in?' Tap Yes"
+                    ],
+                    [
+                      "Fingerprint or face",
+                      "Using your body as the key"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Even if a hacker steals your password, 2-step sign-in can still stop them getting in."
+                }
+              ]
+            },
+            {
+              "title": "Turning it on",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Go to the account's **Settings → Security**.",
+                    "Find **2-Step Verification** or **Two-factor authentication**.",
+                    "Choose a method (an authenticator app or a parent's phone).",
+                    "Save the **backup codes** somewhere safe, with your parent."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Turn on 2-step sign-in for your most important accounts first, like email."
+                }
+              ]
+            },
+            {
+              "title": "Code scams",
+              "blocks": [
+                {
+                  "type": "warning",
+                  "text": "**Never** share a sign-in code with anyone. Real companies and friends will **never** ask for it."
+                },
+                {
+                  "type": "example",
+                  "title": "The code trick",
+                  "text": "A 'friend' messages: 'Oops, I sent my code to your number by mistake, can you send it to me?' It's a scammer trying to take over YOUR account!"
+                },
+                {
+                  "type": "tip",
+                  "text": "If you get a sign-in code you didn't ask for, someone may know your password. Change it, and tell a parent."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Lock it up",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Lock it up",
+                  "text": "With your parent, protect an account.",
+                  "steps": [
+                    "Choose your most important account (e.g. email).",
+                    "Find the 2-step sign-in setting.",
+                    "Turn it on together with your parent.",
+                    "Store backup codes safely (not in your school bag!)."
+                  ],
+                  "deliverable": "A note (no codes!) saying which account you protected and which method you used."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Locking your accounts**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "06_poYWGeGU",
+                  "caption": "What Is Two-Factor Authentication (2FA)? Simple Explanation — Easy Tech Steps"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain 2-step sign-in",
+                    "Know the types of second steps",
+                    "Recognise sign-in scams"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "2-step sign-in = password + a second step",
+                    "Turn it on in Settings → Security",
+                    "Never share sign-in codes with anyone"
+                  ],
+                  "tips": [
+                    "Unexpected code? Change your password and tell a parent."
+                  ],
+                  "next": "Next: Module Check: Privacy check-up",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is 2-step sign-in?",
+              "options": [
+                "Password plus a second check to log in",
+                "Typing your password twice",
+                "Two different usernames",
+                "Logging in on two phones"
+              ],
+              "answer": 0,
+              "why": "It adds a second lock."
+            },
+            {
+              "q": "Which is a second step?",
+              "options": [
+                "A code from an authenticator app",
+                "Your favourite colour",
+                "Your birthday",
+                "A selfie posted online"
+              ],
+              "answer": 0,
+              "why": "Authenticator codes are a common second step."
+            },
+            {
+              "q": "Someone asks you to send them a sign-in code. What do you do?",
+              "options": [
+                "Never share it",
+                "Send it quickly",
+                "Send half of it",
+                "Post it publicly"
+              ],
+              "answer": 0,
+              "why": "Sharing codes lets scammers into your account."
+            },
+            {
+              "q": "You get a code you didn't ask for. What might it mean?",
+              "options": [
+                "Someone may know your password",
+                "You won a prize",
+                "Nothing at all",
+                "Your phone is new"
+              ],
+              "answer": 0,
+              "why": "Change your password and tell a parent."
+            },
+            {
+              "q": "Where do you usually find the 2-step setting?",
+              "options": [
+                "Settings → Security",
+                "The camera app",
+                "The calculator",
+                "Wallpaper settings"
+              ],
+              "answer": 0,
+              "why": "Look in security settings."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Privacy check-up",
+          "slides": [
+            {
+              "title": "Module Check: Privacy check-up",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 3 · Module check",
+                  "title": "Module Check: Privacy check-up",
+                  "subtitle": "Give your digital life a full safety check.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Audit your digital footprint",
+                    "Improve privacy settings on a real device or app",
+                    "Make a personal online safety plan"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your check-up (with your parent)",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Search yourself**: search your name in quotes. Note what you find.",
+                    "**Settings**: on one device and one app, check privacy, location and permissions. Change at least 3 things.",
+                    "**Lock**: confirm 2-step sign-in is on for one important account.",
+                    "**Plan**: write your 'My Online Safety Plan' in a Google Doc (5 personal rules)."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't include passwords, codes or your address in anything you hand in."
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Self-search done and noted",
+                    "At least 3 privacy settings improved",
+                    "2-step sign-in confirmed on one account (no codes shared!)",
+                    "A clear 5-rule safety plan",
+                    "Signed off by your parent"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Share your 5 rules (not your settings!) in your live class."
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Digital footprints",
+                    "Privacy settings and permissions",
+                    "THINK and 2-step sign-in"
+                  ],
+                  "tips": [
+                    "Repeat this check-up every 3 months."
+                  ],
+                  "next": "Next module: AI for Homework, the Right Way",
+                  "closing": "Module 3 complete! Your digital life is locked down! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an active footprint?",
+              "options": [
+                "Things you choose to share",
+                "Data collected without you posting",
+                "Your shoe size",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Active = you post or share it."
+            },
+            {
+              "q": "Which permission does a puzzle game NOT need?",
+              "options": [
+                "Location",
+                "Screen",
+                "Touch input",
+                "Sound"
+              ],
+              "answer": 0,
+              "why": "Games like puzzles don't need your location."
+            },
+            {
+              "q": "What does the T in THINK stand for?",
+              "options": [
+                "True",
+                "Typed",
+                "Tagged",
+                "Trending"
+              ],
+              "answer": 0,
+              "why": "Is it true?"
+            },
+            {
+              "q": "What should you never share?",
+              "options": [
+                "Sign-in codes",
+                "A drawing you made",
+                "Kind comments",
+                "Your favourite fruit"
+              ],
+              "answer": 0,
+              "why": "Codes protect your account."
+            },
+            {
+              "q": "Why turn off location tags?",
+              "options": [
+                "They can reveal where you are",
+                "They make apps slower",
+                "They change colours",
+                "They're illegal"
+              ],
+              "answer": 0,
+              "why": "Location can put you at risk."
+            },
+            {
+              "q": "How often should you do a privacy check-up?",
+              "options": [
+                "Every few months",
+                "Never",
+                "Once",
+                "Every hour"
+              ],
+              "answer": 0,
+              "why": "Regular check-ups keep you safe."
+            },
+            {
+              "q": "What should you do before tagging a friend?",
+              "options": [
+                "Ask them",
+                "Tag them anyway",
+                "Tag everyone",
+                "Post their address"
+              ],
+              "answer": 0,
+              "why": "Respect others' footprints."
+            },
+            {
+              "q": "Can deleted posts still be found?",
+              "options": [
+                "Yes, through screenshots or copies",
+                "No",
+                "Only on Mondays",
+                "Only if they're long"
+              ],
+              "answer": 0,
+              "why": "Others may have saved them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI for Homework, the Right Way",
+      "summary": "AI as a study buddy, asking AI good questions, checking and rewording, and honesty rules.",
+      "lessons": [
+        {
+          "title": "AI as a study buddy",
+          "slides": [
+            {
+              "title": "AI as a study buddy",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 4 · Lesson 1",
+                  "title": "AI as a study buddy",
+                  "subtitle": "AI can explain, quiz and encourage you. The learning is still yours.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know good ways to use AI for studying",
+                    "Know what AI shouldn't do for you",
+                    "Follow age and safety rules"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Study buddy, not answer machine",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Used well, AI can be like a patient tutor available any time."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "✅ Study buddy",
+                    "❌ Answer machine"
+                  ],
+                  "rows": [
+                    [
+                      "Explain a topic in simpler words",
+                      "Write my essay"
+                    ],
+                    [
+                      "Quiz me on my notes",
+                      "Give me all the answers"
+                    ],
+                    [
+                      "Give me a hint, not the answer",
+                      "Do my maths homework"
+                    ],
+                    [
+                      "Help me plan my revision",
+                      "Write my book report"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Great study uses",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🧠 'Explain photosynthesis like I'm 11.'",
+                    "📝 'Make 5 quiz questions from these notes. Don't show answers yet.'",
+                    "🪜 'I'm stuck on this sum. Give me a hint for the first step only.'",
+                    "📅 'Help me plan 30 minutes of revision a day for my exams.'"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Research suggests testing yourself (retrieval practice) is one of the best ways to remember things, and AI can make practice quizzes!"
+                }
+              ]
+            },
+            {
+              "title": "Rules first",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Most AI apps are **13+**. Younger? Use AI only **with a parent**",
+                    "Follow your **school's** AI rules",
+                    "Never share personal details with AI",
+                    "AI can be wrong, so check important facts"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't upload photos of yourself, your friends or your exam papers to AI apps."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Study plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Study plan",
+                  "text": "Plan how AI could help you study (with a parent if under 13).",
+                  "steps": [
+                    "Pick one school topic you find tricky.",
+                    "Write 3 'study buddy' prompts you could use.",
+                    "Try one with a parent, or your tutor in class.",
+                    "Note: did it help you understand?"
+                  ],
+                  "deliverable": "Your 3 study-buddy prompts and what you learned."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **AI as a study buddy**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "LUl7RzC8fzw",
+                  "caption": "Turn AI into a Tutor, Not an Answer Machine — Fortivance Academy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know good ways to use AI for studying",
+                    "Know what AI shouldn't do for you",
+                    "Follow age and safety rules"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Use AI to explain, quiz and hint, not to do the work",
+                    "Self-testing helps you remember",
+                    "Follow age, school and privacy rules"
+                  ],
+                  "tips": [
+                    "Ask for hints, not answers."
+                  ],
+                  "next": "Next: Asking AI good questions for learning",
+                  "closing": "Study buddy unlocked! 🤝"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a study-buddy use of AI?",
+              "options": [
+                "'Quiz me on my notes'",
+                "'Write my essay'",
+                "'Do my homework'",
+                "'Give me all the answers'"
+              ],
+              "answer": 0,
+              "why": "Quizzing helps you learn."
+            },
+            {
+              "q": "Most AI apps are for ages…",
+              "options": [
+                "13+",
+                "3+",
+                "5+",
+                "Any age, alone"
+              ],
+              "answer": 0,
+              "why": "Younger learners should use AI with a parent."
+            },
+            {
+              "q": "What should you never upload to AI apps?",
+              "options": [
+                "Photos of yourself, friends or exam papers",
+                "A general question about plants",
+                "A request for a hint",
+                "A practice quiz request"
+              ],
+              "answer": 0,
+              "why": "Protect privacy and exam rules."
+            },
+            {
+              "q": "What's one of the best ways to remember things?",
+              "options": [
+                "Testing yourself",
+                "Reading once",
+                "Copying answers",
+                "Never revising"
+              ],
+              "answer": 0,
+              "why": "Retrieval practice works."
+            },
+            {
+              "q": "You're stuck on a maths problem. What's a good prompt?",
+              "options": [
+                "'Give me a hint for the first step only'",
+                "'Solve all my homework'",
+                "'Write the answers so I can copy'",
+                "'Do my test'"
+              ],
+              "answer": 0,
+              "why": "Hints keep the thinking yours."
+            }
+          ]
+        },
+        {
+          "title": "Asking AI good questions for learning",
+          "slides": [
+            {
+              "title": "Asking AI good questions for learning",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 4 · Lesson 2",
+                  "title": "Asking AI good questions for learning",
+                  "subtitle": "Better prompts, better learning.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use the prompt recipe for learning",
+                    "Ask AI to explain at your level",
+                    "Follow up to go deeper"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The learning prompt recipe",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Role",
+                      "'You are a patient science tutor.'"
+                    ],
+                    [
+                      "Task",
+                      "'Explain how volcanoes form.'"
+                    ],
+                    [
+                      "Level",
+                      "'For a 12-year-old in JSS1.'"
+                    ],
+                    [
+                      "Format",
+                      "'Use 5 short bullet points and one example from Africa.'"
+                    ],
+                    [
+                      "Check",
+                      "'Then ask me 2 questions to check I understood.'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "You don't need every part every time, but Level and Format help a lot!"
+                }
+              ]
+            },
+            {
+              "title": "Follow-up questions",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The first answer is just the start. Dig deeper:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "'Can you explain that part with a simpler example?'",
+                    "'Why is that true?'",
+                    "'What's a common mistake students make here?'",
+                    "'Give me a harder practice question.'"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Going deeper",
+                  "text": "Zainab asked about fractions, then: 'Show me with pizza slices.' Then: 'Give me 3 practice questions, one at a time, and tell me if I'm right.' She learned it in 15 minutes!"
+                }
+              ]
+            },
+            {
+              "title": "Make AI explain its thinking",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Ask AI to show **steps**, not just answers. Then **you** try a similar question yourself."
+                },
+                {
+                  "type": "code",
+                  "text": "Explain step by step how to solve 3x + 5 = 20.\nThen give me a similar question to try on my own.\nDon't give me the answer until I reply."
+                },
+                {
+                  "type": "warning",
+                  "text": "Even step-by-step answers can contain mistakes. Check each step makes sense."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Prompt lab",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Prompt lab",
+                  "text": "Practise learning prompts (with a parent or in class).",
+                  "steps": [
+                    "Choose a topic from school this week.",
+                    "Write a prompt using Role, Task, Level, Format and Check.",
+                    "Write 2 follow-up questions.",
+                    "Try it, then explain the topic to someone without AI."
+                  ],
+                  "deliverable": "Your prompt, follow-ups, and a 3-sentence explanation in your own words."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Asking AI good questions for learning**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "FbrO5lMrN_4",
+                  "caption": "How to use an AI Tutor — Professor Tarsem Singh Cooner"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the prompt recipe for learning",
+                    "Ask AI to explain at your level",
+                    "Follow up to go deeper"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Role, Task, Level, Format, Check",
+                    "Follow up to go deeper",
+                    "Ask for steps, then practise yourself"
+                  ],
+                  "tips": [
+                    "Say your level: 'for a 12-year-old'."
+                  ],
+                  "next": "Next: Check it, then say it in your own words",
+                  "closing": "Prompt power for learning! 💡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which part tells AI how hard to make the explanation?",
+              "options": [
+                "Level",
+                "Role",
+                "Format",
+                "Check"
+              ],
+              "answer": 0,
+              "why": "Level sets the difficulty."
+            },
+            {
+              "q": "Which prompt part asks AI to test you afterwards?",
+              "options": [
+                "Check",
+                "Role",
+                "Task",
+                "Format"
+              ],
+              "answer": 0,
+              "why": "Check asks for questions to test understanding."
+            },
+            {
+              "q": "Why ask for step-by-step explanations?",
+              "options": [
+                "So you understand the method",
+                "To copy faster",
+                "To make it longer",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Steps help you learn how."
+            },
+            {
+              "q": "Which is a good follow-up?",
+              "options": [
+                "'Can you explain that with a simpler example?'",
+                "'Just give me the answers'",
+                "'Write my test'",
+                "'Stop'"
+              ],
+              "answer": 0,
+              "why": "Follow-ups deepen understanding."
+            },
+            {
+              "q": "After AI explains, what should you do?",
+              "options": [
+                "Try a similar question yourself",
+                "Copy it into homework",
+                "Close everything",
+                "Share it as your own"
+              ],
+              "answer": 0,
+              "why": "Practice proves you learned it."
+            }
+          ]
+        },
+        {
+          "title": "Check it, then say it in your own words",
+          "slides": [
+            {
+              "title": "Check it, then say it in your own words",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 4 · Lesson 3",
+                  "title": "Check it, then say it in your own words",
+                  "subtitle": "AI's words aren't your words.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Fact-check AI answers",
+                    "Rewrite in your own words",
+                    "Show your thinking"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Check it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Compare with your **textbook** or class notes",
+                    "Check facts with **2 trusted websites**",
+                    "Ask your **teacher or tutor** if it still seems odd",
+                    "Watch out for made-up sources: AI sometimes invents books and links!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "AI sometimes 'hallucinates', which means confidently making up facts, quotes or references."
+                }
+              ]
+            },
+            {
+              "title": "Own words method",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Read the explanation until you understand it.",
+                    "Close the AI window.",
+                    "Write from memory in your own words.",
+                    "Compare and fix anything wrong, but keep your own wording."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Copy vs own words",
+                  "text": "AI: 'Photosynthesis is the process by which green plants synthesise nutrients using sunlight.' Your words: 'Plants use sunlight, water and air to make their own food in their leaves.'"
+                }
+              ]
+            },
+            {
+              "title": "Show your thinking",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Teachers want to see **how** you think. Include your working, notes and drafts."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Keep your rough notes",
+                    "Show maths working step by step",
+                    "Write what you found hard and how you figured it out"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If you can teach it to a friend, you truly understand it."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Rewrite challenge",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Rewrite challenge",
+                  "text": "Turn an explanation into your words.",
+                  "steps": [
+                    "Ask a parent or tutor for an AI explanation of a topic (or use a textbook paragraph).",
+                    "Check 2 facts from it with trusted sources.",
+                    "Close it and write your own 4–5 sentence explanation.",
+                    "Teach it to a family member in 1 minute."
+                  ],
+                  "deliverable": "Your fact-checks and your own-words explanation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Check it, then say it in your own words**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "OnInTp4-JI8",
+                  "caption": "Plagiarism - Digital Citizenship and Library Skills for Kids — read aloud librarian"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Fact-check AI answers",
+                    "Rewrite in your own words",
+                    "Show your thinking"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Check AI answers with textbooks and trusted sites",
+                    "Close the AI and write from memory",
+                    "Show your thinking and working"
+                  ],
+                  "tips": [
+                    "AI can invent sources. Check every link."
+                  ],
+                  "next": "Next: Honesty, school rules and AI",
+                  "closing": "Your words, your learning! ✍️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does it mean when AI 'hallucinates'?",
+              "options": [
+                "It confidently makes up facts",
+                "It sees ghosts",
+                "It goes to sleep",
+                "It gets faster"
+              ],
+              "answer": 0,
+              "why": "AI can invent facts and sources."
+            },
+            {
+              "q": "What's the first step of the own-words method?",
+              "options": [
+                "Read until you understand",
+                "Copy it",
+                "Change one word",
+                "Print it"
+              ],
+              "answer": 0,
+              "why": "Understanding comes first."
+            },
+            {
+              "q": "Why close the AI window before writing?",
+              "options": [
+                "So you use your own words",
+                "To save battery",
+                "Because AI is rude",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Writing from memory keeps it yours."
+            },
+            {
+              "q": "What do teachers want to see?",
+              "options": [
+                "How you think: notes, working and drafts",
+                "Only the final answer",
+                "AI's wording",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Your process shows your learning."
+            },
+            {
+              "q": "How do you know you truly understand?",
+              "options": [
+                "You can teach it to a friend",
+                "You copied it",
+                "AI said so",
+                "It looks long"
+              ],
+              "answer": 0,
+              "why": "Teaching is a great test."
+            }
+          ]
+        },
+        {
+          "title": "Honesty, school rules and AI",
+          "slides": [
+            {
+              "title": "Honesty, school rules and AI",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 4 · Lesson 4",
+                  "title": "Honesty, school rules and AI",
+                  "subtitle": "Be someone people can trust.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know when AI use is allowed",
+                    "Say clearly how you used AI",
+                    "Know the consequences of cheating"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Different rules, different places",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Every school, teacher and exam has its own AI rules. **Always check.**"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Usually…"
+                  ],
+                  "rows": [
+                    [
+                      "Exams and tests",
+                      "No AI at all"
+                    ],
+                    [
+                      "Homework",
+                      "Depends on your teacher's rules"
+                    ],
+                    [
+                      "Revision on your own",
+                      "Usually fine to use AI to quiz yourself"
+                    ],
+                    [
+                      "DGG Academy projects",
+                      "Allowed for ideas and help, if you say how you used it"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Say how you used it",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If you use AI, add a short note:"
+                },
+                {
+                  "type": "code",
+                  "text": "AI use: I used an AI tool to explain fractions and\nmake 5 practice questions. All the writing is my own."
+                },
+                {
+                  "type": "tip",
+                  "text": "Being open about AI use builds **trust**. Hiding it destroys trust."
+                }
+              ]
+            },
+            {
+              "title": "Why honesty matters",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Cheating can mean failing, or being suspended",
+                    "Teachers notice when writing doesn't sound like you",
+                    "You miss the learning, and the exam won't have AI",
+                    "A reputation for honesty lasts a lifetime"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Trust",
+                  "text": "Ifeoma always added an 'AI use' note. When her teacher wanted a student to help run the school's tech club, she picked Ifeoma because she was trusted."
+                }
+              ]
+            },
+            {
+              "title": "Try it! My AI rules",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My AI rules",
+                  "text": "Write your personal AI honesty rules.",
+                  "steps": [
+                    "Ask your parent about your school's AI rules (or check the school handbook).",
+                    "Write 5 personal rules for using AI honestly.",
+                    "Write an example 'AI use' note.",
+                    "Sign it, and get your parent to sign it too."
+                  ],
+                  "deliverable": "Your signed 5 AI honesty rules."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Honesty, school rules and AI**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "EXeYM2tURhM",
+                  "caption": "Is ChatGPT helping students cheat? Common Sense Explains — Common Sense Media"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know when AI use is allowed",
+                    "Say clearly how you used AI",
+                    "Know the consequences of cheating"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Check the AI rules for every school task",
+                    "Add an 'AI use' note",
+                    "Honesty builds trust; cheating costs your learning"
+                  ],
+                  "tips": [
+                    "Unsure if it's allowed? Ask your teacher first."
+                  ],
+                  "next": "Next: Module Check: Study with AI, honestly",
+                  "closing": "Lessons complete! Next: your final Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Can you usually use AI in exams?",
+              "options": [
+                "No",
+                "Yes, always",
+                "Only for maths",
+                "Only if no one sees"
+              ],
+              "answer": 0,
+              "why": "Exams usually ban AI completely."
+            },
+            {
+              "q": "What should an 'AI use' note say?",
+              "options": [
+                "How you used AI and that the writing is yours",
+                "Nothing",
+                "Your password",
+                "That AI did everything"
+              ],
+              "answer": 0,
+              "why": "Be clear and honest."
+            },
+            {
+              "q": "You're unsure if AI is allowed for homework. What do you do?",
+              "options": [
+                "Ask your teacher first",
+                "Use it secretly",
+                "Copy a friend",
+                "Skip the homework"
+              ],
+              "answer": 0,
+              "why": "Always check the rules."
+            },
+            {
+              "q": "What can happen if you cheat with AI?",
+              "options": [
+                "You could fail and miss the learning",
+                "Nothing ever",
+                "You get a prize",
+                "You get smarter"
+              ],
+              "answer": 0,
+              "why": "Cheating has real consequences."
+            },
+            {
+              "q": "Why does honesty about AI matter?",
+              "options": [
+                "It builds trust",
+                "It's slower",
+                "It makes AI angry",
+                "It doesn't matter"
+              ],
+              "answer": 0,
+              "why": "Trust opens doors."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Study with AI, honestly",
+          "slides": [
+            {
+              "title": "Module Check: Study with AI, honestly",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Smart & Safe Online · Module 4 · Module check",
+                  "title": "Module Check: Study with AI, honestly",
+                  "subtitle": "Show how to learn something new with AI, the right way.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Use AI as a study buddy on a real topic",
+                    "Check facts and write in your own words",
+                    "Write an honest AI-use note"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your task (with a parent if under 13, or in your live class)",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Choose a school topic you want to understand better.",
+                    "Use the prompt recipe (Role, Task, Level, Format, Check) to learn it.",
+                    "Ask at least 2 follow-up questions.",
+                    "Check 2 facts with trusted sources.",
+                    "Write a 150-word explanation in your own words.",
+                    "Add an 'AI use' note at the end.",
+                    "Share your prompts, checks and explanation with your tutor."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Good learning prompts with follow-ups",
+                    "Facts checked with 2 trusted sources",
+                    "Explanation clearly in your own words",
+                    "Honest 'AI use' note",
+                    "No personal information shared with the AI"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "In your live class, explain your topic in 1 minute WITHOUT notes!"
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "AI as a study buddy",
+                    "Prompting for learning",
+                    "Checking, own words and honesty"
+                  ],
+                  "tips": [
+                    "Use this method for every exam you revise for."
+                  ],
+                  "next": "Next: Think Like a Creator",
+                  "closing": "Congratulations! You finished Smart & Safe Online! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does 'Level' do in a prompt?",
+              "options": [
+                "Sets how simple or advanced the explanation is",
+                "Changes the font",
+                "Picks the app",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Level matches the explanation to you."
+            },
+            {
+              "q": "What should you do with an AI answer before using it?",
+              "options": [
+                "Check it with trusted sources",
+                "Copy it",
+                "Share it",
+                "Print it"
+              ],
+              "answer": 0,
+              "why": "Always check."
+            },
+            {
+              "q": "What is the AI-use note for?",
+              "options": [
+                "Being honest about how you used AI",
+                "Hiding AI use",
+                "Making it longer",
+                "Getting extra marks"
+              ],
+              "answer": 0,
+              "why": "It builds trust."
+            },
+            {
+              "q": "Which is NOT okay to give an AI app?",
+              "options": [
+                "Your home address",
+                "A question about volcanoes",
+                "Your class level",
+                "A request for a quiz"
+              ],
+              "answer": 0,
+              "why": "Never share personal details."
+            },
+            {
+              "q": "What is SIFT for?",
+              "options": [
+                "Checking if information is true",
+                "Typing",
+                "Making slides",
+                "Saving files"
+              ],
+              "answer": 0,
+              "why": "SIFT helps fact-check."
+            },
+            {
+              "q": "Which shows you really learned something?",
+              "options": [
+                "You can explain it without notes",
+                "AI wrote it",
+                "It's long",
+                "It has pictures"
+              ],
+              "answer": 0,
+              "why": "Explaining from memory proves learning."
+            },
+            {
+              "q": "What should you do if you get an unexpected sign-in code?",
+              "options": [
+                "Change your password and tell a parent",
+                "Share the code",
+                "Ignore everything",
+                "Post it online"
+              ],
+              "answer": 0,
+              "why": "Someone may know your password."
+            },
+            {
+              "q": "What makes a source trustworthy?",
+              "options": [
+                "Known author, purpose to inform, sources listed",
+                "Lots of pop-ups",
+                "No author",
+                "Shouting headlines"
+              ],
+              "answer": 0,
+              "why": "Use the 5 Ws."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

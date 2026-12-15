@@ -1,0 +1,4188 @@
+{
+  "slug": "teen-speak-up-and-shine",
+  "course": {
+    "title": "Speak Up & Shine",
+    "course_type": "teen_prep",
+    "is_free": false,
+    "price": 55000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Prep",
+    "level": "beginner",
+    "duration": "4 weeks",
+    "duration_weeks": 4,
+    "short_description": "Speak clearly, listen well, present with confidence, work in teams, set goals, and finish with your Dream Job project. Part of the Prep package.",
+    "full_description": "For kids and teens: tech skills are powerful, but people skills make you shine! Learn to communicate, present, work in a team and reach your goals, then show off everything in your Dream Job project.\n\nFor parents: the fourth course in the Prep package. Your child builds communication skills (speaking, listening, polite messages, asking for help), presenting skills (planning, slides, body language, practice), teamwork, goal-setting, time management and a growth mindset. It ends with a 'My Dream Job' project presentation. Completing Prep earns the Prep certificate and opens the Main tracks.",
+    "what_you_learn": [
+      "Speak clearly and listen well",
+      "Write polite messages and ask for help",
+      "Plan and deliver a confident presentation",
+      "Work well in a team, online and offline",
+      "Set reachable goals and manage your time",
+      "Present your Dream Job project"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Confident Communication",
+      "summary": "Speaking clearly, listening well, writing polite messages and asking for help.",
+      "lessons": [
+        {
+          "title": "Speaking clearly",
+          "slides": [
+            {
+              "title": "Speaking clearly",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 1 · Lesson 1",
+                  "title": "Speaking clearly",
+                  "subtitle": "Your ideas matter. Let's help people hear them!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Speak at a good pace and volume",
+                    "Use pauses instead of 'umm'",
+                    "Make your point clearly"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The 3 Ps of clear speaking",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "P",
+                    "What it means",
+                    "Tip"
+                  ],
+                  "rows": [
+                    [
+                      "Pace",
+                      "Not too fast, not too slow",
+                      "Imagine talking to someone who's hearing it for the first time"
+                    ],
+                    [
+                      "Power",
+                      "Loud enough to hear easily",
+                      "Speak to the person furthest away"
+                    ],
+                    [
+                      "Pause",
+                      "Short silences between ideas",
+                      "A pause sounds confident; 'umm' sounds unsure"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many great speakers pause on purpose. It gives listeners time to think about what was just said."
+                }
+              ]
+            },
+            {
+              "title": "Make your point",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Start with your **main point**, then give a reason or example."
+                },
+                {
+                  "type": "example",
+                  "title": "Point + reason",
+                  "text": "'I think our class should start a coding club, because many of us want to make games, and we can help each other learn.'"
+                },
+                {
+                  "type": "tip",
+                  "text": "If you can't say your main point in one sentence, plan it a bit more first."
+                }
+              ]
+            },
+            {
+              "title": "Online speaking",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Unmute only when it's your turn",
+                    "Look at the camera, not just the screen",
+                    "Sit in a quiet place with light on your face",
+                    "Use the 'raise hand' button in live classes"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "In DGG live classes, keep your camera background simple. No address, school badges or personal details showing."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Record yourself",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Record yourself",
+                  "text": "Practise the 3 Ps.",
+                  "steps": [
+                    "Record a 30-second voice note introducing yourself (first name, a hobby, your tech goal).",
+                    "Listen back. Check pace, power and pauses.",
+                    "Count your 'umms'.",
+                    "Record again with fewer 'umms' and better pauses."
+                  ],
+                  "deliverable": "Your 2 recordings (keep them private) and what you improved."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Speaking clearly**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "JaTU4DMVTu4",
+                  "caption": "3 Public Speaking Tips for Kids — MasterTalk"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Speak at a good pace and volume",
+                    "Use pauses instead of 'umm'",
+                    "Make your point clearly"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Pace, Power, Pause",
+                    "Main point first, then a reason or example",
+                    "Online: unmute on your turn, look at the camera"
+                  ],
+                  "tips": [
+                    "Swap 'umm' for a short pause."
+                  ],
+                  "next": "Next: Listening well",
+                  "closing": "Clear speaker! 🗣️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What are the 3 Ps of clear speaking?",
+              "options": [
+                "Pace, Power, Pause",
+                "Paper, Pen, Pencil",
+                "Play, Pause, Plan",
+                "Phone, PC, Printer"
+              ],
+              "answer": 0,
+              "why": "Pace, power and pause."
+            },
+            {
+              "q": "What sounds more confident than 'umm'?",
+              "options": [
+                "A short pause",
+                "Talking faster",
+                "Whispering",
+                "Laughing"
+              ],
+              "answer": 0,
+              "why": "Pauses sound calm and confident."
+            },
+            {
+              "q": "What should you say first?",
+              "options": [
+                "Your main point",
+                "A long story",
+                "Nothing",
+                "Your address"
+              ],
+              "answer": 0,
+              "why": "Main point first, then reasons."
+            },
+            {
+              "q": "In an online class, where should you look?",
+              "options": [
+                "At the camera",
+                "At the ceiling",
+                "Away from the screen",
+                "At your phone"
+              ],
+              "answer": 0,
+              "why": "Looking at the camera feels like eye contact."
+            },
+            {
+              "q": "What should your camera background avoid?",
+              "options": [
+                "Personal details like your address or school badge",
+                "A plain wall",
+                "Good lighting",
+                "A tidy room"
+              ],
+              "answer": 0,
+              "why": "Keep personal details private."
+            }
+          ]
+        },
+        {
+          "title": "Listening well",
+          "slides": [
+            {
+              "title": "Listening well",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 1 · Lesson 2",
+                  "title": "Listening well",
+                  "subtitle": "Great communicators are great listeners.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Show you're listening",
+                    "Ask questions to understand",
+                    "Summarise what you heard"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Active listening",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Active listening** means really paying attention and showing it."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Look at the speaker (or the camera online)",
+                    "Don't interrupt; wait for them to finish",
+                    "Nod or say 'mm-hmm'",
+                    "Put your phone away",
+                    "Think about what they mean, not just what to say next"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Studies suggest people often remember only part of what they hear, so active listening really helps!"
+                }
+              ]
+            },
+            {
+              "title": "Ask and check",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Ask**: 'Can you tell me more about…?'",
+                    "**Check**: 'So you mean… is that right?'",
+                    "**Summarise**: 'So the main idea is…'"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "In a team",
+                  "text": "Kemi explains her game idea. Chidi says: 'So the player collects mangoes and avoids goats, and the score goes up each time? I love it!' Kemi feels heard, and they understand each other."
+                }
+              ]
+            },
+            {
+              "title": "Listening online",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Close other tabs and games during live classes",
+                    "Take short notes",
+                    "Use the chat for questions without interrupting",
+                    "Turn off notifications"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write down 3 key points from every live class. You'll remember much more."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Listen and summarise",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Listen and summarise",
+                  "text": "Practise active listening.",
+                  "steps": [
+                    "Ask a family member to tell you about their favourite childhood memory (2 minutes).",
+                    "Don't interrupt; nod and listen.",
+                    "Ask 2 questions.",
+                    "Summarise their story back to them. Did you get it right?"
+                  ],
+                  "deliverable": "Your 2 questions and your summary."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Listening well**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "1yMQJCCnbfY",
+                  "caption": "Active Listening for Kids | Social Skills Mini-Lesson — Mini Lesson Media"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Show you're listening",
+                    "Ask questions to understand",
+                    "Summarise what you heard"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Active listening: attention you can see",
+                    "Ask, check and summarise",
+                    "Online: close distractions and take notes"
+                  ],
+                  "tips": [
+                    "Listen to understand, not just to reply."
+                  ],
+                  "next": "Next: Writing a polite message or email",
+                  "closing": "Super listener! 👂"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is active listening?",
+              "options": [
+                "Paying attention and showing it",
+                "Talking a lot",
+                "Looking at your phone",
+                "Interrupting often"
+              ],
+              "answer": 0,
+              "why": "Active listeners focus and show it."
+            },
+            {
+              "q": "Which is a 'check' question?",
+              "options": [
+                "'So you mean… is that right?'",
+                "'Whatever'",
+                "'I'm bored'",
+                "'Can I go?'"
+              ],
+              "answer": 0,
+              "why": "Checking confirms you understood."
+            },
+            {
+              "q": "When should you speak?",
+              "options": [
+                "When the speaker has finished",
+                "In the middle of their sentence",
+                "All the time",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Don't interrupt."
+            },
+            {
+              "q": "In a live class, how can you ask a question without interrupting?",
+              "options": [
+                "Use the chat or raise hand",
+                "Shout",
+                "Unmute and talk over the tutor",
+                "Leave the class"
+              ],
+              "answer": 0,
+              "why": "Chat and raise hand are polite."
+            },
+            {
+              "q": "What helps you remember a live class?",
+              "options": [
+                "Writing 3 key points",
+                "Playing a game at the same time",
+                "Muting the tutor",
+                "Closing your eyes"
+              ],
+              "answer": 0,
+              "why": "Notes boost memory."
+            }
+          ]
+        },
+        {
+          "title": "Writing a polite message or email",
+          "slides": [
+            {
+              "title": "Writing a polite message or email",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 1 · Lesson 3",
+                  "title": "Writing a polite message or email",
+                  "subtitle": "How you write is how people see you.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Structure a polite message",
+                    "Use the right tone for teachers and tutors",
+                    "Check before you send"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Message structure",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Subject: Question about my Scratch homework\n\nGood afternoon Mr Okafor,\n\nI hope you are well. I am stuck on the score part of\nmy Scratch game: my score keeps going back to 0.\nCould you please give me a hint?\n\nThank you for your help.\n\nKind regards,\nTobi (JSS1, Tuesday class)"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Subject**: short and clear",
+                    "**Greeting**: 'Good morning / Dear …'",
+                    "**Message**: what you need, politely",
+                    "**Thank you**",
+                    "**Sign-off**: 'Kind regards' + first name"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tone",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Too casual for a tutor",
+                    "✅ Polite"
+                  ],
+                  "rows": [
+                    [
+                      "'hey wats the homework'",
+                      "'Good evening, could you please remind me what the homework is?'"
+                    ],
+                    [
+                      "'ur game didnt work'",
+                      "'I tried the game, but it didn't start. Could you help?'"
+                    ],
+                    [
+                      "'ANSWER ME!!!'",
+                      "'Thank you. I'll wait for your reply.'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Capitals feel like SHOUTING. Avoid them in messages."
+                }
+              ]
+            },
+            {
+              "title": "Check before you send",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Right person?",
+                    "Clear subject?",
+                    "Polite greeting and thank you?",
+                    "Spelling checked?",
+                    "No personal information that isn't needed?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only message tutors through DGG Academy's official channels. Never share your phone number or social media with people you met online."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Polite message",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Polite message",
+                  "text": "Write a message to your tutor.",
+                  "steps": [
+                    "Write a message asking your tutor one real question about this course.",
+                    "Use Subject, Greeting, Message, Thank you and Sign-off.",
+                    "Check it with the checklist.",
+                    "Send it through the DGG class channel."
+                  ],
+                  "deliverable": "Your polite message (sent through the class channel)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Writing a polite message or email**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "zV7D7Q70UzU",
+                  "caption": "How to Email a Teacher: Communication Skills for Middle School Students — Everyday Speech"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Structure a polite message",
+                    "Use the right tone for teachers and tutors",
+                    "Check before you send"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Subject, greeting, message, thank you, sign-off",
+                    "Polite tone; no shouting capitals",
+                    "Check before you send, and use official channels"
+                  ],
+                  "tips": [
+                    "Read your message out loud before sending."
+                  ],
+                  "next": "Next: Asking for help",
+                  "closing": "Professional writer! ✉️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a polite greeting for a tutor?",
+              "options": [
+                "'Good afternoon Mr Okafor,'",
+                "'yo'",
+                "'HEY!!!'",
+                "No greeting"
+              ],
+              "answer": 0,
+              "why": "A polite greeting shows respect."
+            },
+            {
+              "q": "What do capital letters in messages often feel like?",
+              "options": [
+                "Shouting",
+                "Whispering",
+                "Singing",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "ALL CAPS reads as shouting."
+            },
+            {
+              "q": "Which is the best subject line?",
+              "options": [
+                "'Question about my Scratch homework'",
+                "'hi'",
+                "'!!!!!'",
+                "No subject"
+              ],
+              "answer": 0,
+              "why": "Clear subjects help the reader."
+            },
+            {
+              "q": "Where should you message DGG tutors?",
+              "options": [
+                "Through DGG Academy's official channels",
+                "On your personal WhatsApp",
+                "On random social media",
+                "By sharing your phone number"
+              ],
+              "answer": 0,
+              "why": "Use official channels only."
+            },
+            {
+              "q": "What should you check before sending?",
+              "options": [
+                "The right person, spelling and polite tone",
+                "Nothing",
+                "Only the emoji",
+                "How long it is"
+              ],
+              "answer": 0,
+              "why": "A quick check prevents mistakes."
+            }
+          ]
+        },
+        {
+          "title": "Asking for help",
+          "slides": [
+            {
+              "title": "Asking for help",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 1 · Lesson 4",
+                  "title": "Asking for help",
+                  "subtitle": "Asking for help is a superpower, not a weakness.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know when to ask for help",
+                    "Ask a clear, specific question",
+                    "Know who to ask"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "When to ask",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Try first, then ask. A good rule: **'Try 3 before me'**: try 3 things yourself before asking a teacher."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "1. Re-read the instructions",
+                    "2. Check your notes or the lesson",
+                    "3. Search or ask a classmate"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "But if you're stuck for a long time, upset, or something feels **wrong or unsafe**: ask straight away!"
+                }
+              ]
+            },
+            {
+              "title": "Ask a great question",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Vague",
+                    "✅ Specific"
+                  ],
+                  "rows": [
+                    [
+                      "'It doesn't work.'",
+                      "'My sprite doesn't move when I press the right arrow. I've checked the event block. What should I check next?'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Good questions say: **what you tried**, **what happened**, and **what you expected**."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional programmers ask for help every day, and they're taught to write specific questions just like this!"
+                }
+              ]
+            },
+            {
+              "title": "Who to ask",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "📚 **Learning**: your DGG tutor, teachers, classmates",
+                    "💛 **Feelings**: parents, guardians, a trusted adult",
+                    "🛡️ **Safety**: always a trusted adult or your DGG tutor. Use 'Report a concern' if something online worries you"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Saying 'I don't understand yet' is brave and smart."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Help request",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Help request",
+                  "text": "Practise asking great questions.",
+                  "steps": [
+                    "Think of something you got stuck on this week (any subject).",
+                    "Write what you tried, what happened, and what you expected.",
+                    "Turn it into one clear question.",
+                    "Ask your tutor or a family member, and write down the answer."
+                  ],
+                  "deliverable": "Your specific question and the answer you got."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Asking for help**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "RXDuGNVjtWE",
+                  "caption": "🙋‍♂️ ASKING FOR HELP is BRAVE 💪 SELF-REGULATION for Kids — Smile and Learn - English"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know when to ask for help",
+                    "Ask a clear, specific question",
+                    "Know who to ask"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Try 3 before me, but ask straight away if unsafe or upset",
+                    "Say what you tried, what happened and what you expected",
+                    "Know who to ask for learning, feelings and safety"
+                  ],
+                  "tips": [
+                    "'I don't understand yet' is a great sentence."
+                  ],
+                  "next": "Next: Module Check: Write and send a polite message",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does 'Try 3 before me' mean?",
+              "options": [
+                "Try 3 things yourself before asking a teacher",
+                "Ask 3 teachers",
+                "Wait 3 days",
+                "Give up after 3 seconds"
+              ],
+              "answer": 0,
+              "why": "Try to solve it yourself first."
+            },
+            {
+              "q": "When should you ask for help straight away?",
+              "options": [
+                "When something feels unsafe or upsetting",
+                "Never",
+                "Only on Fridays",
+                "When the class is over"
+              ],
+              "answer": 0,
+              "why": "Safety comes first."
+            },
+            {
+              "q": "Which is a specific question?",
+              "options": [
+                "'My sprite doesn't move when I press the right arrow. I've checked the event block. What next?'",
+                "'It doesn't work'",
+                "'Help'",
+                "'???'"
+              ],
+              "answer": 0,
+              "why": "Specific questions get better help."
+            },
+            {
+              "q": "Is asking for help a weakness?",
+              "options": [
+                "No, it's brave and smart",
+                "Yes",
+                "Only for adults",
+                "Only in maths"
+              ],
+              "answer": 0,
+              "why": "Asking for help is a strength."
+            },
+            {
+              "q": "Something online worries you. Who should you tell?",
+              "options": [
+                "A trusted adult or your DGG tutor",
+                "Nobody",
+                "A stranger",
+                "The person who worried you"
+              ],
+              "answer": 0,
+              "why": "Always tell a trusted adult."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Write and send a polite message",
+          "slides": [
+            {
+              "title": "Module Check: Write and send a polite message",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 1 · Module check",
+                  "title": "Module Check: Write and send a polite message",
+                  "subtitle": "Show your communication skills in a real message.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Write a polite, well-structured message",
+                    "Ask a specific question",
+                    "Reply to feedback politely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your task",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Write a message to your tutor through the DGG class channel.",
+                    "Include: a subject, polite greeting, a short update on what you've learned in Prep, ONE specific question, a thank you and a sign-off.",
+                    "Check it with the checklist before sending.",
+                    "When your tutor replies, write a polite response (thank them and say what you'll do next)."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Use only your first name and class. No phone numbers, addresses or social media."
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clear subject",
+                    "Polite greeting and sign-off",
+                    "Short, clear update",
+                    "Specific question (what you tried, what happened, what you expected)",
+                    "No shouting capitals; spelling checked",
+                    "Polite reply to the tutor's answer"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Great communicators also reply politely. Don't forget the follow-up!"
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Clear speaking and active listening",
+                    "Polite messages",
+                    "Asking for help"
+                  ],
+                  "tips": [
+                    "Use this message structure for every email you write."
+                  ],
+                  "next": "Next module: Presenting Like a Pro",
+                  "closing": "Module 1 complete! You communicate like a pro! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What are the 3 Ps of clear speaking?",
+              "options": [
+                "Pace, Power, Pause",
+                "Plan, Print, Post",
+                "Pen, Paper, Phone",
+                "Play, Pause, Push"
+              ],
+              "answer": 0,
+              "why": "Pace, power and pause."
+            },
+            {
+              "q": "What does active listening include?",
+              "options": [
+                "Not interrupting and summarising",
+                "Checking your phone",
+                "Talking over others",
+                "Looking away"
+              ],
+              "answer": 0,
+              "why": "Focus, don't interrupt, summarise."
+            },
+            {
+              "q": "Which sign-off is polite?",
+              "options": [
+                "'Kind regards, Tobi'",
+                "'bye'",
+                "'K.'",
+                "No sign-off"
+              ],
+              "answer": 0,
+              "why": "Polite sign-offs end messages well."
+            },
+            {
+              "q": "What makes a question specific?",
+              "options": [
+                "What you tried, what happened, what you expected",
+                "Lots of emojis",
+                "Capital letters",
+                "Being short"
+              ],
+              "answer": 0,
+              "why": "Details help others help you."
+            },
+            {
+              "q": "What should you never include in messages to people online?",
+              "options": [
+                "Your phone number or address",
+                "A thank you",
+                "A greeting",
+                "A clear subject"
+              ],
+              "answer": 0,
+              "why": "Protect personal information."
+            },
+            {
+              "q": "What does 'Try 3 before me' mean?",
+              "options": [
+                "Try 3 things yourself before asking a teacher",
+                "Ask 3 people at once",
+                "Wait 3 hours",
+                "Skip 3 questions"
+              ],
+              "answer": 0,
+              "why": "Try independently first."
+            },
+            {
+              "q": "Which is a 'check' phrase in listening?",
+              "options": [
+                "'So you mean…?'",
+                "'Whatever'",
+                "'Stop talking'",
+                "'I don't care'"
+              ],
+              "answer": 0,
+              "why": "It confirms understanding."
+            },
+            {
+              "q": "Where should you message your DGG tutor?",
+              "options": [
+                "Through official DGG channels",
+                "On personal social media",
+                "By phone number",
+                "Through a game chat"
+              ],
+              "answer": 0,
+              "why": "Official channels keep everyone safe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Presenting Like a Pro",
+      "summary": "Planning a talk, slides that help, body language and voice, practice and feedback.",
+      "lessons": [
+        {
+          "title": "Planning your talk",
+          "slides": [
+            {
+              "title": "Planning your talk",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 2 · Lesson 1",
+                  "title": "Planning your talk",
+                  "subtitle": "Great talks are built, not made up on the spot.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know your audience and purpose",
+                    "Structure a talk: hook, middle, end",
+                    "Write simple speaker notes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Audience and purpose",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Before planning, ask:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Who** is listening? (classmates, parents, judges)",
+                    "**Why** am I talking? (to inform, persuade or entertain)",
+                    "**What** one thing should they remember?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write your 'one thing' on a sticky note. Every part of your talk should support it."
+                }
+              ]
+            },
+            {
+              "title": "Hook, middle, end",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "What to do",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Hook",
+                      "Grab attention",
+                      "A question: 'Who here has lost homework in a power cut?'"
+                    ],
+                    [
+                      "Middle",
+                      "2–3 main points with examples",
+                      "Problem → my solution → how it works"
+                    ],
+                    [
+                      "End",
+                      "Repeat your one thing + a strong finish",
+                      "'Tidy files, happy life. Thank you!'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "People tend to remember the beginning and end of a talk best, so make them strong!"
+                }
+              ]
+            },
+            {
+              "title": "Speaker notes, not scripts",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Don't write every word. Write **keywords** to remind you."
+                },
+                {
+                  "type": "code",
+                  "text": "HOOK: Power cut question\n1. Problem: lost work (story about Tobi)\n2. Solution: Google Drive auto-save\n3. Demo: show folder\nEND: 'Tidy files, happy life'"
+                },
+                {
+                  "type": "warning",
+                  "text": "Reading a script word-for-word sounds flat and stops you looking at your audience."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Plan a 1-minute talk",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Plan a 1-minute talk",
+                  "text": "Plan a talk on 'A skill I learned in Prep'.",
+                  "steps": [
+                    "Write your audience, purpose and one thing.",
+                    "Write a hook.",
+                    "Plan 2 main points with an example each.",
+                    "Write a strong ending.",
+                    "Turn it into keyword notes."
+                  ],
+                  "deliverable": "Your 1-minute talk plan in keyword notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Planning your talk**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "EsReABs41rc",
+                  "caption": "How to Organize a Presentation — Lighthouse Communications"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know your audience and purpose",
+                    "Structure a talk: hook, middle, end",
+                    "Write simple speaker notes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Know your audience, purpose and one thing",
+                    "Hook → 2–3 points → strong end",
+                    "Keyword notes, not a full script"
+                  ],
+                  "tips": [
+                    "Start with a question or a short story."
+                  ],
+                  "next": "Next: Slides that help, not distract",
+                  "closing": "Talk planner! 📋"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What's a 'hook'?",
+              "options": [
+                "An opening that grabs attention",
+                "The last slide",
+                "A fishing tool only",
+                "A type of font"
+              ],
+              "answer": 0,
+              "why": "Hooks grab attention."
+            },
+            {
+              "q": "What should every part of your talk support?",
+              "options": [
+                "Your 'one thing'",
+                "Random facts",
+                "Your password",
+                "Jokes only"
+              ],
+              "answer": 0,
+              "why": "Focus on one key message."
+            },
+            {
+              "q": "Which parts do people remember best?",
+              "options": [
+                "The beginning and end",
+                "Only the middle",
+                "None",
+                "The slide colours"
+              ],
+              "answer": 0,
+              "why": "Make the start and end strong."
+            },
+            {
+              "q": "What should speaker notes contain?",
+              "options": [
+                "Keywords",
+                "Every single word",
+                "Nothing",
+                "Your address"
+              ],
+              "answer": 0,
+              "why": "Keywords keep you natural."
+            },
+            {
+              "q": "Why avoid reading a script word for word?",
+              "options": [
+                "It sounds flat and you can't look at the audience",
+                "It's too short",
+                "Scripts are illegal",
+                "It's faster"
+              ],
+              "answer": 0,
+              "why": "Natural speaking connects with people."
+            }
+          ]
+        },
+        {
+          "title": "Slides that help, not distract",
+          "slides": [
+            {
+              "title": "Slides that help, not distract",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 2 · Lesson 2",
+                  "title": "Slides that help, not distract",
+                  "subtitle": "Your slides support you. You're the star!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Design simple, visual slides",
+                    "Use the 'one idea per slide' rule",
+                    "Avoid common slide mistakes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "You're the star",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "People came to hear **you**. Slides should **help** them understand, not replace you."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "One idea per slide",
+                    "Big pictures, few words",
+                    "Text size 24+",
+                    "Strong contrast",
+                    "Maximum ~6 short lines"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "When slides are full of text, people read instead of listening. They can't do both well!"
+                }
+              ]
+            },
+            {
+              "title": "Common mistakes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Mistake",
+                    "Fix"
+                  ],
+                  "rows": [
+                    [
+                      "Walls of text",
+                      "Keywords + a picture"
+                    ],
+                    [
+                      "Tiny text",
+                      "Make it 24+"
+                    ],
+                    [
+                      "Spinning animations everywhere",
+                      "Use simple transitions or none"
+                    ],
+                    [
+                      "Reading the slides aloud",
+                      "Talk about the idea; let the slide show it"
+                    ],
+                    [
+                      "Too many slides",
+                      "About 1 slide per minute"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Make data visual",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Numbers are easier to understand as **charts** or **big numbers**."
+                },
+                {
+                  "type": "example",
+                  "title": "Big number",
+                  "text": "Instead of a paragraph, show one huge number: '7 out of 10 of my classmates want a coding club!' with a simple icon."
+                },
+                {
+                  "type": "tip",
+                  "text": "You learned charts in My Computer Superpowers. Use them!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Slide makeover",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Slide makeover",
+                  "text": "Fix a messy slide.",
+                  "steps": [
+                    "Make a slide with a long paragraph about your favourite animal (the 'before').",
+                    "Duplicate it and redesign it: a title, 3 keywords and a big picture (the 'after').",
+                    "Ask someone which is easier to understand."
+                  ],
+                  "deliverable": "Your before and after slides."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Slides that help, not distract**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "tEF2vNP3S9A",
+                  "caption": "The Do's and Don'ts of Effective Presentation Slides — Carl Kwan"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Design simple, visual slides",
+                    "Use the 'one idea per slide' rule",
+                    "Avoid common slide mistakes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "You're the star; slides support you",
+                    "One idea, few words, big pictures",
+                    "Make data visual"
+                  ],
+                  "tips": [
+                    "About 1 slide per minute of talking."
+                  ],
+                  "next": "Next: Body language and voice",
+                  "closing": "Slide designer level up! 🖼️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What's the main job of slides?",
+              "options": [
+                "To help the audience understand your talk",
+                "To replace the speaker",
+                "To show every word you say",
+                "To look busy"
+              ],
+              "answer": 0,
+              "why": "Slides support the speaker."
+            },
+            {
+              "q": "How many ideas per slide?",
+              "options": [
+                "One",
+                "Five",
+                "Ten",
+                "As many as fit"
+              ],
+              "answer": 0,
+              "why": "One idea per slide."
+            },
+            {
+              "q": "What happens when slides are full of text?",
+              "options": [
+                "People read instead of listening",
+                "People listen better",
+                "Nothing",
+                "The talk gets shorter"
+              ],
+              "answer": 0,
+              "why": "Text-heavy slides compete with you."
+            },
+            {
+              "q": "How many slides for a 5-minute talk?",
+              "options": [
+                "About 5",
+                "50",
+                "1",
+                "100"
+              ],
+              "answer": 0,
+              "why": "Roughly one per minute."
+            },
+            {
+              "q": "What's a great way to show an important number?",
+              "options": [
+                "One big number with an icon",
+                "A long paragraph",
+                "Tiny text",
+                "Hide it"
+              ],
+              "answer": 0,
+              "why": "Big numbers are memorable."
+            }
+          ]
+        },
+        {
+          "title": "Body language and voice",
+          "slides": [
+            {
+              "title": "Body language and voice",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 2 · Lesson 3",
+                  "title": "Body language and voice",
+                  "subtitle": "How you say it matters as much as what you say.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use confident posture and eye contact",
+                    "Use gestures naturally",
+                    "Vary your voice to keep interest"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Confident body",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Stand (or sit) tall, shoulders back",
+                    "Feet steady, not swaying",
+                    "Eye contact: look at different people (or the camera)",
+                    "Smile when it fits",
+                    "Hands relaxed, using natural gestures"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Your body language can change how confident you feel, not just how confident you look!"
+                }
+              ]
+            },
+            {
+              "title": "Your voice is an instrument",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "Use it to…"
+                  ],
+                  "rows": [
+                    [
+                      "Volume",
+                      "Get louder for important points"
+                    ],
+                    [
+                      "Speed",
+                      "Slow down for key ideas"
+                    ],
+                    [
+                      "Pitch",
+                      "Go up and down. A flat voice is boring!"
+                    ],
+                    [
+                      "Pause",
+                      "Let big ideas sink in"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Mark your notes: **bold** = emphasise, / = pause."
+                }
+              ]
+            },
+            {
+              "title": "Avoid distractions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Fidgeting with pens, hair or clothes",
+                    "Turning your back to read the slides",
+                    "Saying 'like' and 'umm' a lot",
+                    "Hands in pockets the whole time"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Online too",
+                  "text": "In video presentations, sit up straight, look at the camera, light your face from the front, and use hand gestures in the frame."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Mirror practice",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Mirror practice",
+                  "text": "Practise body language and voice.",
+                  "steps": [
+                    "Say your 1-minute talk in front of a mirror (or record a video for yourself).",
+                    "Check: posture, eye contact, gestures.",
+                    "Say it again, changing your voice: louder for key points, pause after big ideas.",
+                    "Ask a family member for one compliment and one tip."
+                  ],
+                  "deliverable": "Your notes on what you improved, plus the compliment and tip."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Body language and voice**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "4wiJpm43pGs",
+                  "caption": "Present With Confidence: Use Your Body Language & Voice To Make A Big Impact — Derek Callan - English for Professionals"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use confident posture and eye contact",
+                    "Use gestures naturally",
+                    "Vary your voice to keep interest"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Tall posture, eye contact, natural gestures",
+                    "Use volume, speed, pitch and pauses",
+                    "Avoid fidgeting and reading slides"
+                  ],
+                  "tips": [
+                    "Look at the camera when presenting online."
+                  ],
+                  "next": "Next: Practice and feedback",
+                  "closing": "Stage presence unlocked! 🌟"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which shows confident body language?",
+              "options": [
+                "Standing tall with eye contact",
+                "Looking at the floor",
+                "Hiding behind the laptop",
+                "Turning your back"
+              ],
+              "answer": 0,
+              "why": "Posture and eye contact show confidence."
+            },
+            {
+              "q": "Why vary your pitch?",
+              "options": [
+                "A flat voice is boring",
+                "To confuse people",
+                "It's required",
+                "To finish faster"
+              ],
+              "answer": 0,
+              "why": "Variety keeps listeners interested."
+            },
+            {
+              "q": "When should you slow down?",
+              "options": [
+                "For key ideas",
+                "Never",
+                "Always at the start only",
+                "When you're bored"
+              ],
+              "answer": 0,
+              "why": "Slowing down highlights importance."
+            },
+            {
+              "q": "Which is distracting?",
+              "options": [
+                "Fidgeting with a pen",
+                "Natural gestures",
+                "A pause",
+                "Smiling"
+              ],
+              "answer": 0,
+              "why": "Fidgeting pulls attention away."
+            },
+            {
+              "q": "In an online presentation, where should you look?",
+              "options": [
+                "At the camera",
+                "At your keyboard",
+                "Out of the window",
+                "At your phone"
+              ],
+              "answer": 0,
+              "why": "Camera = eye contact online."
+            }
+          ]
+        },
+        {
+          "title": "Practice and feedback",
+          "slides": [
+            {
+              "title": "Practice and feedback",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 2 · Lesson 4",
+                  "title": "Practice and feedback",
+                  "subtitle": "Practice turns nerves into confidence.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Practise in smart ways",
+                    "Turn nerves into energy",
+                    "Give and use feedback"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Smart practice",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Practise out loud (not just in your head).",
+                    "Time yourself.",
+                    "Practise with your slides.",
+                    "Practise in front of 1 person, then a few people.",
+                    "Do a full run-through the day before."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Practise at least **3 times**. Each time gets easier!"
+                }
+              ]
+            },
+            {
+              "title": "Nerves are normal",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Almost everyone feels nervous before presenting, even famous speakers. Nerves mean you **care**!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🌬️ **Breathe**: in for 4, hold for 4, out for 4",
+                    "💪 **Power pose**: stand tall for 1 minute before",
+                    "💭 **Reframe**: 'I'm excited!' instead of 'I'm scared'",
+                    "👀 **Friendly faces**: look at people who smile and nod"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The feeling of nerves and excitement is almost the same in your body. Calling it 'excitement' can actually help!"
+                }
+              ]
+            },
+            {
+              "title": "Feedback sandwich",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When giving feedback, use the **sandwich**:"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Layer",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "🍞 Something good",
+                      "'Your hook was really funny!'"
+                    ],
+                    [
+                      "🥬 Something to improve",
+                      "'You spoke a bit fast in the middle.'"
+                    ],
+                    [
+                      "🍞 Encouragement",
+                      "'I can't wait to see your next talk!'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "When you receive feedback, say 'thank you', even if it's hard to hear. Then choose what to improve."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Practice round",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Practice round",
+                  "text": "Present and get feedback.",
+                  "steps": [
+                    "Practise your 1-minute talk 3 times out loud, timing each one.",
+                    "Present it to 2 people.",
+                    "Ask each for a feedback sandwich.",
+                    "Pick 1 thing to improve and do it again."
+                  ],
+                  "deliverable": "Your times, the feedback you got, and what you improved."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Practice and feedback**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "u-QbpeSf9Qk",
+                  "caption": "Conquering Presentation Anxiety: Tips for Shy Students — 1st Class University"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Practise in smart ways",
+                    "Turn nerves into energy",
+                    "Give and use feedback"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Practise out loud at least 3 times",
+                    "Nerves are normal: breathe, power pose, reframe",
+                    "Give feedback as a sandwich; receive it with 'thank you'"
+                  ],
+                  "tips": [
+                    "Breathe in for 4, hold for 4, out for 4."
+                  ],
+                  "next": "Next: Module Check: A 2-minute talk",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How many times should you practise at least?",
+              "options": [
+                "3",
+                "0",
+                "1 in your head",
+                "100"
+              ],
+              "answer": 0,
+              "why": "Practise out loud at least 3 times."
+            },
+            {
+              "q": "What does feeling nervous mean?",
+              "options": [
+                "You care",
+                "You'll fail",
+                "You're unprepared",
+                "You should quit"
+              ],
+              "answer": 0,
+              "why": "Nerves are normal and show you care."
+            },
+            {
+              "q": "What is the box breathing pattern?",
+              "options": [
+                "In 4, hold 4, out 4",
+                "In 1, out 1 fast",
+                "Hold breath for a minute",
+                "Breathe only through your mouth"
+              ],
+              "answer": 0,
+              "why": "Slow breathing calms nerves."
+            },
+            {
+              "q": "What's in the middle of a feedback sandwich?",
+              "options": [
+                "Something to improve",
+                "Something good",
+                "Encouragement",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "The improvement goes in the middle."
+            },
+            {
+              "q": "How should you respond to feedback?",
+              "options": [
+                "Say 'thank you' and choose what to improve",
+                "Argue",
+                "Ignore it",
+                "Get upset"
+              ],
+              "answer": 0,
+              "why": "Thank people and use what helps."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: A 2-minute talk",
+          "slides": [
+            {
+              "title": "Module Check: A 2-minute talk",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 2 · Module check",
+                  "title": "Module Check: A 2-minute talk",
+                  "subtitle": "Present a confident 2-minute talk in your live class.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Plan a 2-minute talk with a hook, points and strong end",
+                    "Use 2–3 helpful slides",
+                    "Present confidently and give feedback to others"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your talk",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Topic: **'A problem in my community and how tech could help'** (or another topic agreed with your tutor)."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Plan: audience, purpose, one thing, hook, 2 points, strong end.",
+                    "Make 2–3 simple, visual slides.",
+                    "Practise 3+ times and time yourself (aim for 2 minutes).",
+                    "Present in your live class.",
+                    "Give one classmate a feedback sandwich."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clear hook, 2 main points and a strong end",
+                    "Simple, visual slides",
+                    "About 2 minutes long",
+                    "Good voice: pace, volume and pauses",
+                    "Eye contact (camera) and confident posture",
+                    "Kind, useful feedback given to a classmate"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Your first talk doesn't need to be perfect. It needs to be done, and then improved!"
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Planning talks",
+                    "Slides that help",
+                    "Body language, voice, practice and feedback"
+                  ],
+                  "tips": [
+                    "Volunteer to present whenever you can."
+                  ],
+                  "next": "Next module: Teamwork and Goals",
+                  "closing": "Module 2 complete! You present like a pro! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What are the 3 parts of a talk?",
+              "options": [
+                "Hook, middle, end",
+                "Start, stop, go",
+                "Slides, notes, chairs",
+                "Hello, bye, thanks"
+              ],
+              "answer": 0,
+              "why": "Hook, main points and strong end."
+            },
+            {
+              "q": "How much text should a slide have?",
+              "options": [
+                "A few keywords",
+                "A full page",
+                "Every word you say",
+                "None ever"
+              ],
+              "answer": 0,
+              "why": "Keywords plus pictures."
+            },
+            {
+              "q": "What's a good way to calm nerves?",
+              "options": [
+                "Slow breathing",
+                "Drinking lots of fizzy drinks",
+                "Skipping practice",
+                "Speaking faster"
+              ],
+              "answer": 0,
+              "why": "Breathing calms your body."
+            },
+            {
+              "q": "What text size is good for slides?",
+              "options": [
+                "24+",
+                "8",
+                "10",
+                "12"
+              ],
+              "answer": 0,
+              "why": "Big enough to read easily."
+            },
+            {
+              "q": "What's in a feedback sandwich?",
+              "options": [
+                "Good point, improvement, encouragement",
+                "Only criticism",
+                "Only praise",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Positive, improvement, positive."
+            },
+            {
+              "q": "What should your speaker notes contain?",
+              "options": [
+                "Keywords",
+                "Every word",
+                "Your address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Keywords keep you natural."
+            },
+            {
+              "q": "Which shows confidence?",
+              "options": [
+                "Standing tall and making eye contact",
+                "Looking at the floor",
+                "Hiding your face",
+                "Mumbling"
+              ],
+              "answer": 0,
+              "why": "Posture and eye contact."
+            },
+            {
+              "q": "What should you do after receiving feedback?",
+              "options": [
+                "Say thank you and improve one thing",
+                "Argue",
+                "Ignore it",
+                "Quit"
+              ],
+              "answer": 0,
+              "why": "Use feedback to grow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Teamwork and Goals",
+      "summary": "Working in a team online, reachable goals, time and focus, and learning from mistakes.",
+      "lessons": [
+        {
+          "title": "Working in a team online",
+          "slides": [
+            {
+              "title": "Working in a team online",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 3 · Lesson 1",
+                  "title": "Working in a team online",
+                  "subtitle": "Together, we build bigger things.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know what makes a good team member",
+                    "Share roles and tasks",
+                    "Work together online safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Great team members",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Listen to everyone's ideas",
+                    "Do your part, on time",
+                    "Share credit",
+                    "Disagree kindly",
+                    "Help teammates who are stuck"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Almost every app, game and film is made by a team. Even solo creators get feedback from others!"
+                }
+              ]
+            },
+            {
+              "title": "Roles and tasks",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Job"
+                  ],
+                  "rows": [
+                    [
+                      "Leader / organiser",
+                      "Keeps the plan and checks progress"
+                    ],
+                    [
+                      "Researcher",
+                      "Finds information"
+                    ],
+                    [
+                      "Designer",
+                      "Makes slides or graphics"
+                    ],
+                    [
+                      "Presenter",
+                      "Practises and presents"
+                    ],
+                    [
+                      "Checker",
+                      "Checks spelling, facts and links"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write a simple task list in a shared Google Doc: Task · Who · By when · Done ✅"
+                }
+              ]
+            },
+            {
+              "title": "Online teamwork",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use shared Google Docs/Slides (with your tutor's link)",
+                    "Use comments to suggest, not to criticise",
+                    "Meet only in DGG live classes or official spaces",
+                    "Disagree kindly: 'I see your point. What if we also…?'"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only work with teammates through DGG Academy's official spaces. Don't move to private chats with people you met online."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Team plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Team plan",
+                  "text": "Plan a mini team project (with family or your class).",
+                  "steps": [
+                    "Choose a mini project: a 3-slide presentation on 'Our favourite Nigerian food'.",
+                    "Assign roles to each person.",
+                    "Make a task list: Task · Who · By when.",
+                    "Complete it together and reflect: what went well?"
+                  ],
+                  "deliverable": "Your team task list and your reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Working in a team online**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "xTmbUn6Kcxk",
+                  "caption": "Why Is Teamwork Important in School   Learning to Work Together for Kids 🏫 | Every Kid Should Know — Graphic Compiler"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know what makes a good team member",
+                    "Share roles and tasks",
+                    "Work together online safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Great team members listen, deliver and share credit",
+                    "Clear roles and a task list keep teams on track",
+                    "Work online only in official spaces"
+                  ],
+                  "tips": [
+                    "Disagree with the idea, never the person."
+                  ],
+                  "next": "Next: Goals you can actually reach",
+                  "closing": "Team player! 🤝"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a good team member habit?",
+              "options": [
+                "Doing your part on time",
+                "Taking all the credit",
+                "Ignoring others' ideas",
+                "Leaving work to others"
+              ],
+              "answer": 0,
+              "why": "Reliable teammates are valued."
+            },
+            {
+              "q": "What does a 'checker' do?",
+              "options": [
+                "Checks spelling, facts and links",
+                "Presents the talk",
+                "Leads the team",
+                "Draws pictures"
+              ],
+              "answer": 0,
+              "why": "Checkers make sure everything's correct."
+            },
+            {
+              "q": "How should you disagree?",
+              "options": [
+                "Kindly: 'I see your point. What if we also…?'",
+                "Shout",
+                "Ignore them",
+                "Quit the team"
+              ],
+              "answer": 0,
+              "why": "Kind disagreement keeps teams strong."
+            },
+            {
+              "q": "What should a task list include?",
+              "options": [
+                "Task, who, by when, done",
+                "Only names",
+                "Passwords",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Clear tasks and deadlines."
+            },
+            {
+              "q": "Where should you work with online teammates?",
+              "options": [
+                "In DGG's official spaces",
+                "In private chats with strangers",
+                "On personal social media",
+                "Anywhere"
+              ],
+              "answer": 0,
+              "why": "Official spaces keep everyone safe."
+            }
+          ]
+        },
+        {
+          "title": "Goals you can actually reach",
+          "slides": [
+            {
+              "title": "Goals you can actually reach",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 3 · Lesson 2",
+                  "title": "Goals you can actually reach",
+                  "subtitle": "Turn dreams into plans.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write SMART goals",
+                    "Break goals into steps",
+                    "Track your progress"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SMART goals",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Letter",
+                    "Means",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "S",
+                      "Specific",
+                      "'Type faster' → 'Reach 25 WPM'"
+                    ],
+                    [
+                      "M",
+                      "Measurable",
+                      "I can test my WPM"
+                    ],
+                    [
+                      "A",
+                      "Achievable",
+                      "I'm at 18 now, so 25 is realistic"
+                    ],
+                    [
+                      "R",
+                      "Relevant",
+                      "Fast typing helps me code"
+                    ],
+                    [
+                      "T",
+                      "Time-bound",
+                      "By the end of next month"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "SMART goal: **'I will reach 25 WPM with 95% accuracy by 30 June by practising 10 minutes a day.'**"
+                }
+              ]
+            },
+            {
+              "title": "Big goals, small steps",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Remember decomposition? Use it on goals!"
+                },
+                {
+                  "type": "code",
+                  "text": "Big goal: Make my own game app by age 15\n├── Finish Prep (this term)\n├── Finish Code Your Own Games (next term)\n├── Make 3 Scratch games\n└── Learn Python basics"
+                },
+                {
+                  "type": "tip",
+                  "text": "Your next step should be small enough to do **this week**."
+                }
+              ]
+            },
+            {
+              "title": "Track it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a simple tracker: a calendar with ticks ✅",
+                    "Check progress every week",
+                    "Celebrate small wins 🎉",
+                    "If you're off track, adjust the plan, not the dream"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "People who write their goals down and track them are more likely to achieve them."
+                }
+              ]
+            },
+            {
+              "title": "Try it! My SMART goal",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My SMART goal",
+                  "text": "Set a real goal.",
+                  "steps": [
+                    "Choose one tech goal for the next month.",
+                    "Make it SMART (check each letter).",
+                    "Break it into 4 weekly steps.",
+                    "Make a tracker and start this week!"
+                  ],
+                  "deliverable": "Your SMART goal, 4 weekly steps and your tracker."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Goals you can actually reach**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "vauAX21cgcA",
+                  "caption": "Goal Setting for Students | Social & Emotional Rap Education — Flocabulary"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write SMART goals",
+                    "Break goals into steps",
+                    "Track your progress"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "SMART: Specific, Measurable, Achievable, Relevant, Time-bound",
+                    "Break big goals into small steps",
+                    "Track weekly and celebrate wins"
+                  ],
+                  "tips": [
+                    "Adjust the plan, not the dream."
+                  ],
+                  "next": "Next: Managing your time and focus",
+                  "closing": "Goal getter! 🎯"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does the T in SMART stand for?",
+              "options": [
+                "Time-bound",
+                "Tiny",
+                "Typed",
+                "Tough"
+              ],
+              "answer": 0,
+              "why": "Goals need a deadline."
+            },
+            {
+              "q": "Which goal is SMART?",
+              "options": [
+                "'Reach 25 WPM by 30 June, practising 10 minutes a day'",
+                "'Get better at stuff'",
+                "'Be famous'",
+                "'Type'"
+              ],
+              "answer": 0,
+              "why": "It's specific, measurable and has a deadline."
+            },
+            {
+              "q": "What does 'measurable' mean?",
+              "options": [
+                "You can check your progress with numbers or evidence",
+                "It's very big",
+                "It's secret",
+                "It's easy"
+              ],
+              "answer": 0,
+              "why": "You can see whether you've reached it."
+            },
+            {
+              "q": "How small should your next step be?",
+              "options": [
+                "Small enough to do this week",
+                "As big as the whole goal",
+                "Impossible",
+                "Not needed"
+              ],
+              "answer": 0,
+              "why": "Small steps keep you moving."
+            },
+            {
+              "q": "You're off track. What should you do?",
+              "options": [
+                "Adjust the plan",
+                "Give up the dream",
+                "Hide it",
+                "Blame others"
+              ],
+              "answer": 0,
+              "why": "Change the plan, keep the goal."
+            }
+          ]
+        },
+        {
+          "title": "Managing your time and focus",
+          "slides": [
+            {
+              "title": "Managing your time and focus",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 3 · Lesson 3",
+                  "title": "Managing your time and focus",
+                  "subtitle": "Do the important things, without the stress.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use the Pomodoro technique",
+                    "Beat distractions",
+                    "Plan your week"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The Pomodoro technique",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Work for **25 minutes**, then take a **5-minute break**. After 4 rounds, take a longer break."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Choose one task.",
+                    "Set a timer for 25 minutes (younger learners: 15 minutes).",
+                    "Work with no distractions until it rings.",
+                    "Take a 5-minute break: stretch, drink water.",
+                    "Repeat!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'Pomodoro' is Italian for tomato. The inventor used a tomato-shaped kitchen timer! 🍅"
+                }
+              ]
+            },
+            {
+              "title": "Beat distractions",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Phone in another room (or face down on silent)",
+                    "Close extra tabs and games",
+                    "Tell your family 'I'm focusing for 25 minutes'",
+                    "Have water and everything you need ready",
+                    "Turn off notifications"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Multitasking makes you slower and causes more mistakes. Do one thing at a time."
+                }
+              ]
+            },
+            {
+              "title": "Plan your week",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Day",
+                    "Plan"
+                  ],
+                  "rows": [
+                    [
+                      "Mon",
+                      "School homework → 25 min DGG lesson"
+                    ],
+                    [
+                      "Tue",
+                      "Typing practice 10 min → play"
+                    ],
+                    [
+                      "Wed",
+                      "DGG live class"
+                    ],
+                    [
+                      "Thu",
+                      "Homework → Scratch project 25 min"
+                    ],
+                    [
+                      "Fri",
+                      "Free time! 🎉"
+                    ],
+                    [
+                      "Sat",
+                      "Family + 1 hour project"
+                    ],
+                    [
+                      "Sun",
+                      "Rest and plan next week"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Put the hardest task first, when your brain is fresh."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Focus challenge",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Focus challenge",
+                  "text": "Try the Pomodoro technique.",
+                  "steps": [
+                    "Choose a task (homework or a DGG activity).",
+                    "Set up a distraction-free space.",
+                    "Do 2 Pomodoros (25 + 5, 25 + 5).",
+                    "Write down how much you got done compared to usual."
+                  ],
+                  "deliverable": "Your Pomodoro reflection and a weekly plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Managing your time and focus**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "xSqdsMME7Jo",
+                  "caption": "Pomodoro Technique for Kids: Homework Game Changer 🏫 — Freedom Sprout"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the Pomodoro technique",
+                    "Beat distractions",
+                    "Plan your week"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Pomodoro: 25 minutes focus, 5 minutes break",
+                    "Remove distractions; do one thing at a time",
+                    "Plan your week, hardest task first"
+                  ],
+                  "tips": [
+                    "Phone in another room during focus time."
+                  ],
+                  "next": "Next: Learning from mistakes (growth mindset)",
+                  "closing": "Focus master! ⏱️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the Pomodoro technique?",
+              "options": [
+                "Work 25 minutes, break 5 minutes",
+                "Work all night",
+                "Break for 2 hours",
+                "Multitask"
+              ],
+              "answer": 0,
+              "why": "Short focused bursts with breaks."
+            },
+            {
+              "q": "What does 'Pomodoro' mean?",
+              "options": [
+                "Tomato",
+                "Clock",
+                "Work",
+                "Break"
+              ],
+              "answer": 0,
+              "why": "It's Italian for tomato!"
+            },
+            {
+              "q": "Is multitasking a good idea?",
+              "options": [
+                "No, it causes more mistakes",
+                "Yes, always",
+                "Only during exams",
+                "Only on phones"
+              ],
+              "answer": 0,
+              "why": "One thing at a time is faster."
+            },
+            {
+              "q": "Where should your phone be during focus time?",
+              "options": [
+                "In another room or face down on silent",
+                "In your hand",
+                "Playing music videos",
+                "On loud"
+              ],
+              "answer": 0,
+              "why": "Remove the distraction."
+            },
+            {
+              "q": "When should you do the hardest task?",
+              "options": [
+                "First, when your brain is fresh",
+                "Last, when tired",
+                "Never",
+                "At midnight"
+              ],
+              "answer": 0,
+              "why": "Fresh brain, hard task."
+            }
+          ]
+        },
+        {
+          "title": "Learning from mistakes (growth mindset)",
+          "slides": [
+            {
+              "title": "Learning from mistakes (growth mindset)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 3 · Lesson 4",
+                  "title": "Learning from mistakes (growth mindset)",
+                  "subtitle": "Mistakes are proof you're trying.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain growth vs fixed mindset",
+                    "Use the power of 'yet'",
+                    "Learn from a mistake step by step"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Growth vs fixed mindset",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Fixed mindset 🧱",
+                    "Growth mindset 🌱"
+                  ],
+                  "rows": [
+                    [
+                      "'I'm not a coding person.'",
+                      "'I'm learning to code.'"
+                    ],
+                    [
+                      "'I can't do this.'",
+                      "'I can't do this… yet.'"
+                    ],
+                    [
+                      "'Mistakes mean I'm bad at it.'",
+                      "'Mistakes help me learn.'"
+                    ],
+                    [
+                      "'It's too hard. I give up.'",
+                      "'I'll try a different way.'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Your brain grows new connections when you practise hard things, like a muscle getting stronger!"
+                }
+              ]
+            },
+            {
+              "title": "The power of yet",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Add **'yet'** to the end of 'I can't…' and everything changes."
+                },
+                {
+                  "type": "example",
+                  "title": "Famous mistakes",
+                  "text": "Inventors and scientists often fail many times before succeeding. Thomas Edison tested thousands of materials while developing a practical light bulb. Every 'failure' taught him something."
+                },
+                {
+                  "type": "tip",
+                  "text": "Coders say: 'Fail fast, learn fast.' Every bug teaches you something!"
+                }
+              ]
+            },
+            {
+              "title": "Learning from a mistake",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Notice** it without panic.",
+                    "**Ask**: what went wrong, and why?",
+                    "**Learn**: what will I do differently?",
+                    "**Try again**, with the new idea.",
+                    "**Celebrate** the learning, not just the result."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Be kind to yourself. Talk to yourself like you would talk to a friend who made a mistake."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Mistake to lesson",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Mistake to lesson",
+                  "text": "Turn a mistake into learning.",
+                  "steps": [
+                    "Think of a mistake you made recently (in Prep, school or a game).",
+                    "Use the 5 steps to write what happened and what you learned.",
+                    "Rewrite 3 fixed-mindset sentences you've said into growth-mindset ones.",
+                    "Share one with your family."
+                  ],
+                  "deliverable": "Your mistake reflection and 3 rewritten sentences."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Learning from mistakes**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "v5t-RKm0VFg",
+                  "caption": "Growth Mindset (3 of 5) | Social Emotional Learning for kids — ClassDojo"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain growth vs fixed mindset",
+                    "Use the power of 'yet'",
+                    "Learn from a mistake step by step"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Growth mindset: abilities grow with effort",
+                    "Use the power of 'yet'",
+                    "Notice, ask, learn, try again, celebrate"
+                  ],
+                  "tips": [
+                    "'I can't do it… yet!'"
+                  ],
+                  "next": "Next: Module Check: Your goal plan",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a growth-mindset sentence?",
+              "options": [
+                "'I can't do this… yet.'",
+                "'I'm not a coding person.'",
+                "'I give up.'",
+                "'Mistakes mean I'm bad.'"
+              ],
+              "answer": 0,
+              "why": "'Yet' shows you're still growing."
+            },
+            {
+              "q": "What happens to your brain when you practise hard things?",
+              "options": [
+                "It grows new connections",
+                "Nothing",
+                "It shrinks",
+                "It stops working"
+              ],
+              "answer": 0,
+              "why": "Practice strengthens your brain."
+            },
+            {
+              "q": "What do coders say about failure?",
+              "options": [
+                "'Fail fast, learn fast'",
+                "'Never fail'",
+                "'Failing is the end'",
+                "'Hide failures'"
+              ],
+              "answer": 0,
+              "why": "Bugs and failures teach you."
+            },
+            {
+              "q": "What's the first step after a mistake?",
+              "options": [
+                "Notice it without panic",
+                "Blame someone",
+                "Give up",
+                "Hide it"
+              ],
+              "answer": 0,
+              "why": "Calm noticing comes first."
+            },
+            {
+              "q": "How should you talk to yourself after a mistake?",
+              "options": [
+                "Kindly, like you'd talk to a friend",
+                "Very harshly",
+                "Not at all",
+                "With insults"
+              ],
+              "answer": 0,
+              "why": "Self-kindness helps you try again."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Your goal plan",
+          "slides": [
+            {
+              "title": "Module Check: Your goal plan",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 3 · Module check",
+                  "title": "Module Check: Your goal plan",
+                  "subtitle": "Make a real plan for your next term of learning.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Write a SMART goal for your next term",
+                    "Make a weekly plan and tracker",
+                    "Reflect on teamwork and growth"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your plan",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Create a one-page 'My Next Term' plan in Google Docs."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "A SMART goal for next term (e.g. linked to your Main track).",
+                    "4–6 smaller steps with dates.",
+                    "A weekly timetable including focus time (Pomodoro) and live classes.",
+                    "One team skill you'll work on.",
+                    "One growth-mindset sentence for hard days.",
+                    "Ask your parent to read and sign it."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "A goal that meets all 5 SMART letters",
+                    "Steps with dates",
+                    "A realistic weekly timetable",
+                    "A team skill and a growth-mindset sentence",
+                    "Parent signature (no personal details shared online)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Stick your plan on your wall and check it every Sunday!"
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Teamwork online",
+                    "SMART goals and tracking",
+                    "Time management and growth mindset"
+                  ],
+                  "tips": [
+                    "Review your plan every week."
+                  ],
+                  "next": "Next module: My Dream Job Project",
+                  "closing": "Module 3 complete! You've got a plan to shine! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does the S in SMART stand for?",
+              "options": [
+                "Specific",
+                "Simple",
+                "Small",
+                "Super"
+              ],
+              "answer": 0,
+              "why": "Specific goals are clear."
+            },
+            {
+              "q": "How long is a standard Pomodoro?",
+              "options": [
+                "25 minutes",
+                "2 minutes",
+                "3 hours",
+                "10 seconds"
+              ],
+              "answer": 0,
+              "why": "25 minutes of focus."
+            },
+            {
+              "q": "Which is a good team habit?",
+              "options": [
+                "Sharing credit",
+                "Taking all the credit",
+                "Missing deadlines",
+                "Ignoring others"
+              ],
+              "answer": 0,
+              "why": "Share credit."
+            },
+            {
+              "q": "Which is a growth-mindset sentence?",
+              "options": [
+                "'I'll try a different way.'",
+                "'I'm just bad at this.'",
+                "'I quit.'",
+                "'It's impossible.'"
+              ],
+              "answer": 0,
+              "why": "Growth mindset tries new strategies."
+            },
+            {
+              "q": "What should you do if you're off track with a goal?",
+              "options": [
+                "Adjust the plan",
+                "Give up",
+                "Blame others",
+                "Delete the goal"
+              ],
+              "answer": 0,
+              "why": "Adjust the plan."
+            },
+            {
+              "q": "Where should you work with online teammates?",
+              "options": [
+                "Official DGG spaces",
+                "Private chats with strangers",
+                "Anywhere",
+                "Personal social media"
+              ],
+              "answer": 0,
+              "why": "Safety first."
+            },
+            {
+              "q": "What's the best place for your phone during focus time?",
+              "options": [
+                "Another room",
+                "Your hand",
+                "Next to your book with sound on",
+                "On your face"
+              ],
+              "answer": 0,
+              "why": "Out of sight, out of mind."
+            },
+            {
+              "q": "What does 'measurable' mean in SMART?",
+              "options": [
+                "You can check your progress",
+                "It's secret",
+                "It's huge",
+                "It's easy"
+              ],
+              "answer": 0,
+              "why": "Evidence of progress."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "My Dream Job Project",
+      "summary": "Explore your dream job, plan a project, build it and present it.",
+      "lessons": [
+        {
+          "title": "Explore your dream job",
+          "slides": [
+            {
+              "title": "Explore your dream job",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 4 · Lesson 1",
+                  "title": "Explore your dream job",
+                  "subtitle": "What could you be? Let's investigate!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Research a tech job",
+                    "Find out the skills it needs",
+                    "Connect it to your Main track"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pick a job to explore",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Choose a tech job that excites you. Not sure? Use your superpowers and track match from 'What Can I Be in Tech?'."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🎮 Game developer",
+                    "🌐 Web developer",
+                    "📱 App developer",
+                    "🎨 Graphic designer",
+                    "🧭 UX/UI designer",
+                    "🎬 Animator / 3D artist",
+                    "🤖 AI engineer",
+                    "📊 Data analyst",
+                    "🛡️ Cyber security analyst",
+                    "🎥 Content creator / video editor"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Research questions",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "What does a person in this job do every day?",
+                    "What skills and tools do they use?",
+                    "What problems do they solve?",
+                    "Where do they work? (Nigeria? Remote for global companies?)",
+                    "What could I start learning now?",
+                    "Which DGG Main track matches it?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use your detective search skills from Smart & Safe Online, and cite your sources!"
+                }
+              ]
+            },
+            {
+              "title": "Talk to real people",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If possible, (with your parent) ask someone who works in tech 3 questions about their job."
+                },
+                {
+                  "type": "example",
+                  "title": "Interview questions",
+                  "text": "'What do you love about your job?' 'What was hard when you started?' 'What should I learn first?'"
+                },
+                {
+                  "type": "warning",
+                  "text": "Only interview people your parent knows and approves, or people your tutor arranges in class."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Job research",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Job research",
+                  "text": "Research your dream job.",
+                  "steps": [
+                    "Choose your dream tech job.",
+                    "Answer all 6 research questions in a Google Doc.",
+                    "Add 2+ sources.",
+                    "If possible, interview one person (with your parent's OK)."
+                  ],
+                  "deliverable": "Your dream job research doc."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Explore your dream job**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Kiukh4w_3Jg",
+                  "caption": "How Do I Figure Out What I Want to Do? | Talking Jobs — ThinkTV PBS"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Research a tech job",
+                    "Find out the skills it needs",
+                    "Connect it to your Main track"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Choose a tech job that excites you",
+                    "Research what they do, skills, tools and the matching track",
+                    "Talk to real people with your parent's OK"
+                  ],
+                  "tips": [
+                    "There's no wrong choice. You can always change!"
+                  ],
+                  "next": "Next: Plan your project",
+                  "closing": "Dream job explorer! 🔭"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you find out about a dream job?",
+              "options": [
+                "What they do, skills, tools and problems solved",
+                "Only the salary",
+                "Only the office colour",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Understand the whole job."
+            },
+            {
+              "q": "Which job designs how apps look and feel?",
+              "options": [
+                "UX/UI designer",
+                "Data analyst",
+                "Cyber security analyst",
+                "Video editor"
+              ],
+              "answer": 0,
+              "why": "UX/UI designers shape app experiences."
+            },
+            {
+              "q": "Who can you interview about their job?",
+              "options": [
+                "People your parent knows and approves",
+                "Strangers online",
+                "Anyone in a game chat",
+                "Nobody ever"
+              ],
+              "answer": 0,
+              "why": "Safety first."
+            },
+            {
+              "q": "What should you add to your research?",
+              "options": [
+                "Sources",
+                "Your password",
+                "Your address",
+                "Random emojis"
+              ],
+              "answer": 0,
+              "why": "Cite your sources."
+            },
+            {
+              "q": "Can you change your dream job later?",
+              "options": [
+                "Yes, of course",
+                "No, never",
+                "Only once",
+                "Only adults can"
+              ],
+              "answer": 0,
+              "why": "Your interests can grow and change."
+            }
+          ]
+        },
+        {
+          "title": "Plan your project",
+          "slides": [
+            {
+              "title": "Plan your project",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 4 · Lesson 2",
+                  "title": "Plan your project",
+                  "subtitle": "Choose your format and make a plan.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose a project format",
+                    "Plan with decomposition",
+                    "Make a timeline"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Choose your format",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Format",
+                    "Good if you love…"
+                  ],
+                  "rows": [
+                    [
+                      "📊 Presentation (Google Slides)",
+                      "Speaking and design"
+                    ],
+                    [
+                      "🌐 Mini website (Google Sites)",
+                      "Building and organising"
+                    ],
+                    [
+                      "🎮 Scratch game or animation",
+                      "Coding and creativity"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Your project should answer: **'What is my dream job, and how will I get there?'**"
+                }
+              ]
+            },
+            {
+              "title": "Plan it",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "My Dream Job Project\n├── Intro: who I am (first name) + my dream job\n├── What the job is: daily tasks, tools, problems solved\n├── Why I want it: my superpowers and interests\n├── My road map: Prep → Main track → future steps\n└── A mini demo: something I made in Prep"
+                },
+                {
+                  "type": "tip",
+                  "text": "Include something you've made in Prep (a Scratch game, a chart, a report) as proof of your skills!"
+                }
+              ]
+            },
+            {
+              "title": "Make a timeline",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Week",
+                    "Task"
+                  ],
+                  "rows": [
+                    [
+                      "Week 1",
+                      "Research and plan (done!)"
+                    ],
+                    [
+                      "Week 2",
+                      "Build the first version"
+                    ],
+                    [
+                      "Week 3",
+                      "Improve with feedback, then practise"
+                    ],
+                    [
+                      "Week 4",
+                      "Present and celebrate!"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't leave everything to the last day! Use your Pomodoro and planning skills."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Project plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Project plan",
+                  "text": "Write your project plan.",
+                  "steps": [
+                    "Choose your format.",
+                    "Write your project outline (5 parts).",
+                    "Choose a Prep project to include as a demo.",
+                    "Make a 4-week timeline with tasks."
+                  ],
+                  "deliverable": "Your project plan with outline and timeline."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Plan your project**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "2ezOjp5iC-Q",
+                  "caption": "Kids Project Skills: Planning the Work — Qace Academy Kids"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose a project format",
+                    "Plan with decomposition",
+                    "Make a timeline"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Choose a format: presentation, mini website or Scratch",
+                    "Plan the 5 parts",
+                    "Follow a 4-week timeline"
+                  ],
+                  "tips": [
+                    "Include something you made in Prep."
+                  ],
+                  "next": "Next: Build your presentation (or mini website or game)",
+                  "closing": "Project planner! 🗺️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What question should your project answer?",
+              "options": [
+                "'What is my dream job, and how will I get there?'",
+                "'What's my favourite food?'",
+                "'How do I win games?'",
+                "'What's my password?'"
+              ],
+              "answer": 0,
+              "why": "That's the project's purpose."
+            },
+            {
+              "q": "Which is a project format option?",
+              "options": [
+                "A Scratch game or animation",
+                "A bank transfer",
+                "A phone call",
+                "A text message"
+              ],
+              "answer": 0,
+              "why": "Presentations, sites or Scratch."
+            },
+            {
+              "q": "Why include a Prep project?",
+              "options": [
+                "As proof of your skills",
+                "To make it longer",
+                "It's not allowed",
+                "To hide your work"
+              ],
+              "answer": 0,
+              "why": "Show what you can do."
+            },
+            {
+              "q": "Which skill helps you plan the project parts?",
+              "options": [
+                "Decomposition",
+                "Clickbait",
+                "Forgetting",
+                "Guessing"
+              ],
+              "answer": 0,
+              "why": "Break it into parts."
+            },
+            {
+              "q": "When should you build the first version?",
+              "options": [
+                "Week 2, following the timeline",
+                "The night before",
+                "Never",
+                "After presenting"
+              ],
+              "answer": 0,
+              "why": "Follow your timeline."
+            }
+          ]
+        },
+        {
+          "title": "Build your presentation (or mini website or game)",
+          "slides": [
+            {
+              "title": "Build your presentation (or mini website or game)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 4 · Lesson 3",
+                  "title": "Build your presentation (or mini website or game)",
+                  "subtitle": "Time to create!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build your project",
+                    "Use skills from all 4 Prep courses",
+                    "Get feedback and improve"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Build it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use your outline: one slide/page/scene per part",
+                    "Keep it visual: pictures, icons and charts",
+                    "Add your demo (screenshot, link or video of your Prep work)",
+                    "Cite your sources at the end"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Presentation? Remember: one idea per slide. Website? Clear menu and headings. Game? Make the message part of the game!"
+                }
+              ]
+            },
+            {
+              "title": "Use all your Prep skills",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Course",
+                    "Skill to use"
+                  ],
+                  "rows": [
+                    [
+                      "My Computer Superpowers",
+                      "Docs, Slides, Sheets charts, typing"
+                    ],
+                    [
+                      "Smart & Safe Online",
+                      "Research, sources, privacy"
+                    ],
+                    [
+                      "Think Like a Creator",
+                      "Decomposition, design thinking, Scratch"
+                    ],
+                    [
+                      "Speak Up & Shine",
+                      "Presenting, goals, growth mindset"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Showing a real project is one of the best ways to show what you can do, in school applications and future jobs!"
+                }
+              ]
+            },
+            {
+              "title": "Feedback round",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Share your draft with your tutor (and your parent)",
+                    "Ask for a feedback sandwich",
+                    "Choose 2–3 improvements",
+                    "Check spelling, links and that no personal information is showing"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Before sharing, check your project for your surname, address, school name or phone number. Remove them!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Build and improve",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Build and improve",
+                  "text": "Create version 1, then version 2.",
+                  "steps": [
+                    "Build your project following your plan.",
+                    "Share version 1 with your tutor for feedback.",
+                    "Make 2–3 improvements.",
+                    "Do a privacy check before finishing."
+                  ],
+                  "deliverable": "Version 2 of your project, shared with your tutor."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build your presentation**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "7CeG5v6LRII",
+                  "caption": "How to Structure a Presentation — First Class Comms"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build your project",
+                    "Use skills from all 4 Prep courses",
+                    "Get feedback and improve"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Build one part at a time from your outline",
+                    "Use skills from all 4 Prep courses",
+                    "Get feedback, improve, and do a privacy check"
+                  ],
+                  "tips": [
+                    "Done is better than perfect. Then improve it!"
+                  ],
+                  "next": "Next: Present and celebrate",
+                  "closing": "Creator mode: ON! 🛠️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How should you build your project?",
+              "options": [
+                "One part at a time from your outline",
+                "All at once with no plan",
+                "Copy someone else's",
+                "Skip it"
+              ],
+              "answer": 0,
+              "why": "Follow your outline."
+            },
+            {
+              "q": "What should you check before sharing?",
+              "options": [
+                "No surname, address, school name or phone number",
+                "The weather",
+                "Your password is included",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Privacy check first."
+            },
+            {
+              "q": "How many improvements should you choose after feedback?",
+              "options": [
+                "2–3",
+                "0",
+                "50",
+                "All of them at once"
+              ],
+              "answer": 0,
+              "why": "Focus on a few key improvements."
+            },
+            {
+              "q": "Where do sources go?",
+              "options": [
+                "At the end",
+                "Nowhere",
+                "In secret",
+                "On the first slide only"
+              ],
+              "answer": 0,
+              "why": "Cite sources at the end."
+            },
+            {
+              "q": "Why include a demo of your Prep work?",
+              "options": [
+                "To show real proof of your skills",
+                "To fill space",
+                "It's not useful",
+                "To hide mistakes"
+              ],
+              "answer": 0,
+              "why": "Real work is powerful proof."
+            }
+          ]
+        },
+        {
+          "title": "Present and celebrate",
+          "slides": [
+            {
+              "title": "Present and celebrate",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 4 · Lesson 4",
+                  "title": "Present and celebrate",
+                  "subtitle": "Show the world (and your family) what you can do!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Deliver your final presentation confidently",
+                    "Answer questions",
+                    "Reflect on your Prep journey"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Presentation day",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Practised 3+ times and timed (3–4 minutes)",
+                    "Slides/site/game ready and tested",
+                    "Water nearby, quiet space, good lighting",
+                    "Notes with keywords",
+                    "Breathing exercise before you start"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Smile, breathe, and remember: everyone in the room wants you to do well!"
+                }
+              ]
+            },
+            {
+              "title": "Answering questions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Listen to the whole question",
+                    "It's OK to pause and think",
+                    "If you don't know: 'Great question! I don't know yet, but I'll find out.'",
+                    "Thank the person for asking"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Even experts say 'I don't know' sometimes. Being honest makes people trust you more."
+                }
+              ]
+            },
+            {
+              "title": "Celebrate and reflect",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You've completed the Prep stage! That's a huge achievement. 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What are you most proud of?",
+                    "What was hardest, and how did you get through it?",
+                    "Which Main track will you choose?"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Next step",
+                  "text": "Talk with your parent and tutor about your Main track. Your Prep certificate shows you're ready!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Final rehearsal",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Final rehearsal",
+                  "text": "Get ready for the big day.",
+                  "steps": [
+                    "Do a full rehearsal in front of your family.",
+                    "Ask them 2 questions to practise answering.",
+                    "Write your Prep reflection (3 questions above).",
+                    "Choose your Main track with your parent."
+                  ],
+                  "deliverable": "Your reflection and your chosen Main track."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Present and celebrate**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "G17qayfxEoo",
+                  "caption": "8 Ways to Overcome Stage Fright-How to Get Over Stage Fright and Performance Anxiety — Michael Unks"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Deliver your final presentation confidently",
+                    "Answer questions",
+                    "Reflect on your Prep journey"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Prepare, breathe and smile",
+                    "Answer honestly: 'I don't know yet, but I'll find out'",
+                    "Reflect and choose your Main track"
+                  ],
+                  "tips": [
+                    "Everyone wants you to do well!"
+                  ],
+                  "next": "Next: Module Check: Final project presentation",
+                  "closing": "Lessons complete! Next: your final project presentation! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How long should your final presentation be?",
+              "options": [
+                "About 3–4 minutes",
+                "30 minutes",
+                "10 seconds",
+                "2 hours"
+              ],
+              "answer": 0,
+              "why": "3–4 minutes is the target."
+            },
+            {
+              "q": "You don't know the answer to a question. What do you say?",
+              "options": [
+                "'Great question! I don't know yet, but I'll find out.'",
+                "Make something up",
+                "Ignore it",
+                "Leave"
+              ],
+              "answer": 0,
+              "why": "Honesty builds trust."
+            },
+            {
+              "q": "What should you do before you start presenting?",
+              "options": [
+                "A breathing exercise",
+                "Drink lots of fizzy drinks",
+                "Skip practice",
+                "Run around"
+              ],
+              "answer": 0,
+              "why": "Breathing calms nerves."
+            },
+            {
+              "q": "What does finishing Prep unlock?",
+              "options": [
+                "The Main tracks",
+                "Nothing",
+                "A holiday",
+                "A free phone"
+              ],
+              "answer": 0,
+              "why": "Prep leads to Main."
+            },
+            {
+              "q": "Who wants you to do well when you present?",
+              "options": [
+                "Everyone in the room",
+                "Nobody",
+                "Only you",
+                "Only robots"
+              ],
+              "answer": 0,
+              "why": "Your audience is on your side."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Final project presentation",
+          "slides": [
+            {
+              "title": "Module Check: Final project presentation",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Speak Up & Shine · Module 4 · Module check",
+                  "title": "Module Check: Final project presentation",
+                  "subtitle": "Present your Dream Job project and earn your Prep certificate!",
+                  "minutes": 30,
+                  "objectives": [
+                    "Present your Dream Job project (3–4 minutes)",
+                    "Show work from Prep as proof of your skills",
+                    "Answer questions and reflect"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your final presentation",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Present your project in your live class (parents are welcome to watch if your tutor allows!)."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Introduce yourself (first name) and your dream job.",
+                    "Explain the job: daily tasks, tools and problems solved.",
+                    "Share why it fits your superpowers.",
+                    "Show your demo from Prep.",
+                    "Share your road map: Prep → Main track → future.",
+                    "Answer 1–2 questions."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clear structure: hook, middle, strong ending",
+                    "Good research with sources",
+                    "A demo of Prep work",
+                    "Confident voice and body language",
+                    "Honest, polite answers to questions",
+                    "No personal information shown"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "When you finish, take a bow. You've earned it! 🎓"
+                }
+              ]
+            },
+            {
+              "title": "Prep complete! 🎓",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Prep complete! 🎓",
+                  "covered": [
+                    "Communication",
+                    "Presenting",
+                    "Teamwork, goals and growth",
+                    "Your Dream Job project"
+                  ],
+                  "tips": [
+                    "Keep your project. It's the first piece of your portfolio!"
+                  ],
+                  "next": "Next: your Main track!",
+                  "closing": "Congratulations! You finished Speak Up & Shine and the whole Prep stage! Your Main track awaits! 🚀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should your final presentation include?",
+              "options": [
+                "Your dream job, why it fits you, a demo and your road map",
+                "Only your favourite food",
+                "Your home address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Those are the key parts."
+            },
+            {
+              "q": "What's a strong ending?",
+              "options": [
+                "Repeat your main message and finish confidently",
+                "Just stop talking",
+                "Say 'that's it, I guess'",
+                "Walk away"
+              ],
+              "answer": 0,
+              "why": "End strong."
+            },
+            {
+              "q": "Which proves your skills best?",
+              "options": [
+                "A demo of real work you made",
+                "Saying 'trust me'",
+                "A long list of words",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Real work is proof."
+            },
+            {
+              "q": "What does SMART stand for?",
+              "options": [
+                "Specific, Measurable, Achievable, Relevant, Time-bound",
+                "Small, Medium, Average, Real, Tall",
+                "Simple, Modern, Artistic, Rare, Tiny",
+                "None of these"
+              ],
+              "answer": 0,
+              "why": "The five parts of a good goal."
+            },
+            {
+              "q": "What's a good way to handle nerves?",
+              "options": [
+                "Breathe slowly and practise beforehand",
+                "Avoid practising",
+                "Speak very fast",
+                "Look at the floor"
+              ],
+              "answer": 0,
+              "why": "Preparation and breathing help."
+            },
+            {
+              "q": "What should never appear in your project?",
+              "options": [
+                "Your address or phone number",
+                "Your first name",
+                "Your dream job",
+                "Your sources"
+              ],
+              "answer": 0,
+              "why": "Protect personal information."
+            },
+            {
+              "q": "Which Prep course taught Scratch?",
+              "options": [
+                "Think Like a Creator",
+                "Speak Up & Shine",
+                "Smart & Safe Online",
+                "My Computer Superpowers"
+              ],
+              "answer": 0,
+              "why": "Think Like a Creator."
+            },
+            {
+              "q": "What comes after Prep?",
+              "options": [
+                "Your Main track",
+                "Free courses again",
+                "Nothing",
+                "A test only"
+              ],
+              "answer": 0,
+              "why": "Prep leads to Main."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

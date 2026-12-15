@@ -1,0 +1,5270 @@
+{
+  "slug": "teen-make-your-own-app",
+  "course": {
+    "title": "Make Your Own App",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Turn your idea into a real app on a phone, using MIT App Inventor, a free beginner app builder. Ages 12+.",
+    "full_description": "For kids and teens: turn your idea into an app on your phone! Find a problem worth solving, sketch your screens, build with blocks in MIT App Inventor, and test your app with real people.\n\nFor parents: a Main track in app design and logic. Your child learns to find app ideas that solve real problems, understand users, sketch screens and plan a first version, then builds apps in MIT App Inventor (a free, education-focused tool from MIT): screens, buttons, images, sounds, text input, events, variables, if/else, lists, saving data, phone sensors and live data. It ends with a tested app and a demo day. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Find app ideas that solve real problems",
+      "Understand users and sketch app screens",
+      "Build apps with screens, buttons, images and sounds",
+      "Use events, variables, if/else and lists",
+      "Save data and use phone features like the camera and sensors",
+      "Test your app with real users and present it on demo day"
+    ]
+  },
+  "modules": [
+    {
+      "title": "App Ideas",
+      "summary": "What makes a great app, apps that solve problems, understanding users, sketching screens, and starting small.",
+      "lessons": [
+        {
+          "title": "What makes a great app",
+          "slides": [
+            {
+              "title": "What makes a great app",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 1 · Lesson 1",
+                  "title": "What makes a great app",
+                  "subtitle": "Why do some apps get used every day, and others get deleted?",
+                  "minutes": 12,
+                  "objectives": [
+                    "Name the qualities of great apps",
+                    "Review apps you use",
+                    "Explain how apps are made, step by step"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Great apps…",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Solve a real problem or bring real joy",
+                    "Are easy to use the first time",
+                    "Do one main thing really well",
+                    "Are fast and don't crash",
+                    "Respect your privacy and time"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many popular apps started as one simple feature and grew over time."
+                }
+              ]
+            },
+            {
+              "title": "The app-making journey",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Idea**: a problem worth solving.",
+                    "**Research**: who needs it and why?",
+                    "**Design**: sketch the screens.",
+                    "**Build**: make it work.",
+                    "**Test**: try it with real people.",
+                    "**Improve**: fix and add features."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Notice that building is only one step of six! Thinking and testing matter just as much."
+                }
+              ]
+            },
+            {
+              "title": "App review",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Question",
+                    "Example: a calculator app"
+                  ],
+                  "rows": [
+                    [
+                      "What problem does it solve?",
+                      "Quick sums"
+                    ],
+                    [
+                      "Who uses it?",
+                      "Everyone"
+                    ],
+                    [
+                      "What's easy?",
+                      "Big buttons"
+                    ],
+                    [
+                      "What's annoying?",
+                      "Too many ads"
+                    ],
+                    [
+                      "What would you change?",
+                      "Add a history list"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only download apps with your parent's OK, and check the age rating first."
+                }
+              ]
+            },
+            {
+              "title": "Try it! App critic",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "App critic",
+                  "text": "Review 2 apps you know.",
+                  "steps": [
+                    "Choose 2 apps you or your family use.",
+                    "Answer the 5 review questions for each.",
+                    "Rate each app out of 5 for ease of use.",
+                    "Write one improvement for each."
+                  ],
+                  "deliverable": "Your 2 app reviews."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What makes a great app**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "HMXJqI6xNJo",
+                  "caption": "How to make an app: 7 steps from idea to App Store and Google Play — GoodBarber"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name the qualities of great apps",
+                    "Review apps you use",
+                    "Explain how apps are made, step by step"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Great apps solve a problem, are easy, and do one thing well",
+                    "Idea → research → design → build → test → improve",
+                    "Review apps like a designer"
+                  ],
+                  "tips": [
+                    "Every app you use was designed by someone. Notice the choices they made."
+                  ],
+                  "next": "Next: Apps that solve problems",
+                  "closing": "App critic! 📱"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What do great apps usually do?",
+              "options": [
+                "Solve a real problem and are easy to use",
+                "Have as many buttons as possible",
+                "Crash often",
+                "Show lots of ads"
+              ],
+              "answer": 0,
+              "why": "Simple and useful wins."
+            },
+            {
+              "q": "Which step comes right after 'Idea'?",
+              "options": [
+                "Research",
+                "Build",
+                "Test",
+                "Improve"
+              ],
+              "answer": 0,
+              "why": "Understand the need first."
+            },
+            {
+              "q": "What does 'do one thing well' mean?",
+              "options": [
+                "Focus on one main job",
+                "Have one screen only",
+                "Use one colour",
+                "Work once"
+              ],
+              "answer": 0,
+              "why": "Focus makes apps clear."
+            },
+            {
+              "q": "Before downloading an app you should…",
+              "options": [
+                "Get your parent's OK and check the age rating",
+                "Download everything",
+                "Share your password",
+                "Ignore ratings"
+              ],
+              "answer": 0,
+              "why": "Safety first."
+            },
+            {
+              "q": "Which is part of reviewing an app?",
+              "options": [
+                "Asking what problem it solves",
+                "Deleting it",
+                "Copying its code",
+                "Buying it"
+              ],
+              "answer": 0,
+              "why": "Think like a designer."
+            }
+          ]
+        },
+        {
+          "title": "Apps that solve problems",
+          "slides": [
+            {
+              "title": "Apps that solve problems",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 1 · Lesson 2",
+                  "title": "Apps that solve problems",
+                  "subtitle": "The best ideas come from real problems.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Spot problems around you",
+                    "Turn a problem into an app idea",
+                    "Choose ideas that are realistic"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Problem spotting",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Look around: at home, at school, in your community. What's annoying, slow or confusing?"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Forgetting homework deadlines",
+                    "Not knowing which bus to take",
+                    "Wasting water at home",
+                    "Practising times tables",
+                    "Finding a lost item"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many successful apps started because the creator had a problem themselves."
+                }
+              ]
+            },
+            {
+              "title": "Problem → app idea",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "App idea"
+                  ],
+                  "rows": [
+                    [
+                      "I forget homework",
+                      "A homework reminder app"
+                    ],
+                    [
+                      "My little brother hates spelling",
+                      "A spelling game app"
+                    ],
+                    [
+                      "We waste food at home",
+                      "A 'use it before it expires' list app"
+                    ],
+                    [
+                      "New students get lost",
+                      "A school map app"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write your idea as: 'An app that helps [WHO] to [DO WHAT] so they [BENEFIT].'"
+                }
+              ]
+            },
+            {
+              "title": "Is it realistic?",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Can I build a first version in a few lessons?",
+                    "Does it need only simple features?",
+                    "Does it avoid collecting private information?",
+                    "Would at least 3 people I know use it?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Avoid ideas that need lots of personal data, chatting with strangers, or payments. Keep it simple and safe."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Idea bank",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Idea bank",
+                  "text": "Generate app ideas.",
+                  "steps": [
+                    "List 10 problems you notice at home, school or in your community.",
+                    "Turn 3 of them into app ideas using the sentence formula.",
+                    "Check each against the 'realistic' checklist.",
+                    "Circle your favourite."
+                  ],
+                  "deliverable": "Your 10 problems, 3 app ideas and your favourite."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Apps that solve problems**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "T-4aqSPhXRE",
+                  "caption": "Coming Up with the Best App Ideas for Beginners — Darren Alderman"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Spot problems around you",
+                    "Turn a problem into an app idea",
+                    "Choose ideas that are realistic"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Great ideas start with real problems",
+                    "'An app that helps WHO do WHAT so they BENEFIT'",
+                    "Keep ideas simple, safe and buildable"
+                  ],
+                  "tips": [
+                    "Carry a notebook and write down annoying problems you notice."
+                  ],
+                  "next": "Next: Who will use it and what they need",
+                  "closing": "Problem solver! 💡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where do great app ideas often come from?",
+              "options": [
+                "Real problems people have",
+                "Copying famous apps exactly",
+                "Random words",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Problems spark ideas."
+            },
+            {
+              "q": "Which is a well-written app idea?",
+              "options": [
+                "'An app that helps students remember homework so they don't miss deadlines'",
+                "'An app'",
+                "'A cool thing'",
+                "'Something with buttons'"
+              ],
+              "answer": 0,
+              "why": "Who, what and benefit."
+            },
+            {
+              "q": "Which idea should you avoid for this course?",
+              "options": [
+                "One that chats with strangers or collects lots of personal data",
+                "A spelling game",
+                "A homework reminder",
+                "A times-table quiz"
+              ],
+              "answer": 0,
+              "why": "Keep it safe."
+            },
+            {
+              "q": "How many people should want to use your idea?",
+              "options": [
+                "At least a few people you know",
+                "Nobody",
+                "Only you, secretly",
+                "A million before you start"
+              ],
+              "answer": 0,
+              "why": "Check it's useful."
+            },
+            {
+              "q": "Is 'a school map for new students' an app idea based on a problem?",
+              "options": [
+                "Yes, new students get lost",
+                "No",
+                "Only for teachers",
+                "Only on Mondays"
+              ],
+              "answer": 0,
+              "why": "It solves a real problem."
+            }
+          ]
+        },
+        {
+          "title": "Who will use it and what they need",
+          "slides": [
+            {
+              "title": "Who will use it and what they need",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 1 · Lesson 3",
+                  "title": "Who will use it and what they need",
+                  "subtitle": "Design for real people, not just yourself.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Identify your app's users",
+                    "Ask good research questions",
+                    "Turn answers into needs"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Know your users",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Users** are the people who will use your app. You need to understand them!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "How old are they?",
+                    "What do they do every day?",
+                    "What frustrates them?",
+                    "What phone or device do they use?"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers say 'You are not your user'. What's easy for you might be hard for someone else."
+                }
+              ]
+            },
+            {
+              "title": "Research questions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Leading question",
+                    "✅ Open question"
+                  ],
+                  "rows": [
+                    [
+                      "'Wouldn't a homework app be great?'",
+                      "'How do you remember your homework now?'"
+                    ],
+                    [
+                      "'Do you like my idea?'",
+                      "'What's hardest about keeping track of homework?'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask about what people **do**, not what they **think** they'd do."
+                }
+              ]
+            },
+            {
+              "title": "Needs, not wants",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Listen for **needs** behind what people say."
+                },
+                {
+                  "type": "example",
+                  "title": "From answers to needs",
+                  "text": "Kemi says: 'I write homework on my hand and it washes off.' Need: a reliable place to record homework quickly."
+                },
+                {
+                  "type": "warning",
+                  "text": "Only interview family, friends or classmates, with permission. Don't collect anyone's personal details."
+                }
+              ]
+            },
+            {
+              "title": "Try it! User interviews",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "User interviews",
+                  "text": "Talk to real potential users.",
+                  "steps": [
+                    "Write 5 open questions about the problem your app solves.",
+                    "Interview 3 people (family, friends or classmates).",
+                    "Write down what they say, word for word if you can.",
+                    "List 3 needs you discovered."
+                  ],
+                  "deliverable": "Your interview notes and 3 user needs."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Who will use it and what they need**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "0MLwuhpwRiE",
+                  "caption": "What Is User Research? — NNgroup"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Identify your app's users",
+                    "Ask good research questions",
+                    "Turn answers into needs"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "You are not your user",
+                    "Ask open questions about what people do",
+                    "Find the needs behind the answers"
+                  ],
+                  "tips": [
+                    "Listen more than you talk in interviews."
+                  ],
+                  "next": "Next: Sketching your screens",
+                  "closing": "User researcher! 🔍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does 'You are not your user' mean?",
+              "options": [
+                "Other people may find different things easy or hard",
+                "You can't use your own app",
+                "Users are robots",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Design for others."
+            },
+            {
+              "q": "Which is an open question?",
+              "options": [
+                "'How do you remember your homework now?'",
+                "'Wouldn't my app be great?'",
+                "'Do you like it?'",
+                "'Yes or no?'"
+              ],
+              "answer": 0,
+              "why": "Open questions get real answers."
+            },
+            {
+              "q": "What is a 'need'?",
+              "options": [
+                "The real problem behind what someone says",
+                "A colour",
+                "A button",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Needs drive design."
+            },
+            {
+              "q": "Who can you interview for this course?",
+              "options": [
+                "Family, friends or classmates, with permission",
+                "Strangers online",
+                "Anyone in a game chat",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Keep it safe."
+            },
+            {
+              "q": "During interviews you should…",
+              "options": [
+                "Listen more than you talk",
+                "Talk the whole time",
+                "Argue",
+                "Sell your app"
+              ],
+              "answer": 0,
+              "why": "Listening reveals needs."
+            }
+          ]
+        },
+        {
+          "title": "Sketching your screens",
+          "slides": [
+            {
+              "title": "Sketching your screens",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 1 · Lesson 4",
+                  "title": "Sketching your screens",
+                  "subtitle": "Draw your app before you build it.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Sketch app screens on paper",
+                    "Show how screens connect",
+                    "Test a paper prototype"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why sketch?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Sketching is the fastest way to try ideas. Changing a drawing takes seconds; changing code takes much longer!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Draw phone-shaped rectangles",
+                    "Boxes for images, lines for text",
+                    "Label buttons clearly",
+                    "Draw 3–5 screens"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Screen flow",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "[Home] --tap 'Add'--> [Add homework] --tap 'Save'--> [Home]\n   |\n   └--tap 'All'--> [Homework list]"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Arrows show what happens when you tap something."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional designers test paper prototypes with real people before any code is written."
+                }
+              ]
+            },
+            {
+              "title": "Paper prototype test",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Give a tester your paper screens.",
+                    "Give them a task: 'Add a maths homework due Friday.'",
+                    "They 'tap' with their finger; you swap the paper screens.",
+                    "Watch where they get confused.",
+                    "Fix your sketches."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Don't help or explain during the test. Confusion shows you what to fix!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Paper app",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Paper app",
+                  "text": "Sketch and test your app.",
+                  "steps": [
+                    "Sketch 3–5 screens for your app idea.",
+                    "Draw arrows showing how they connect.",
+                    "Do a paper prototype test with 1–2 people.",
+                    "Redraw any confusing screens."
+                  ],
+                  "deliverable": "Your sketches (before and after) and test notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Sketching your screens**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "BgVff4zt1W4",
+                  "caption": "📄 Paper Prototype: Essential UX Tool Explained #UXDesign #PaperPrototyping #UXTips #LangaraCollege — Web & Mobile Langara College"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Sketch app screens on paper",
+                    "Show how screens connect",
+                    "Test a paper prototype"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Sketch screens on paper first",
+                    "Arrows show the screen flow",
+                    "Test paper prototypes and fix confusion"
+                  ],
+                  "tips": [
+                    "Use a pencil. Rubbing out is part of designing!"
+                  ],
+                  "next": "Next: Start small: your first version",
+                  "closing": "Screen sketcher! ✏️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why sketch before building?",
+              "options": [
+                "It's the fastest way to try and change ideas",
+                "Computers can't make apps",
+                "It's required by phones",
+                "To avoid testing"
+              ],
+              "answer": 0,
+              "why": "Sketches are quick to change."
+            },
+            {
+              "q": "What do arrows show in a screen flow?",
+              "options": [
+                "What happens when you tap something",
+                "Where to draw",
+                "The app's colour",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Arrows show navigation."
+            },
+            {
+              "q": "What is a paper prototype?",
+              "options": [
+                "Paper screens people can 'tap' through to test",
+                "A paper phone case",
+                "A printed manual",
+                "A drawing for decoration"
+              ],
+              "answer": 0,
+              "why": "A testable paper version."
+            },
+            {
+              "q": "During a prototype test you should…",
+              "options": [
+                "Watch without helping",
+                "Explain every step",
+                "Do the task for them",
+                "Leave the room"
+              ],
+              "answer": 0,
+              "why": "Confusion shows problems."
+            },
+            {
+              "q": "How many screens should you sketch?",
+              "options": [
+                "3–5",
+                "50",
+                "None",
+                "1 tiny one"
+              ],
+              "answer": 0,
+              "why": "Enough to show the main flow."
+            }
+          ]
+        },
+        {
+          "title": "Start small: your first version",
+          "slides": [
+            {
+              "title": "Start small: your first version",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 1 · Lesson 5",
+                  "title": "Start small: your first version",
+                  "subtitle": "Build the smallest version that's useful.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain an MVP",
+                    "Choose must-have features",
+                    "Write a simple version 1 plan"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "MVP",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An **MVP (Minimum Viable Product)** is the simplest version of your app that is still useful."
+                },
+                {
+                  "type": "example",
+                  "title": "Homework app",
+                  "text": "Version 1: add homework, see the list. That's it! Reminders, colours and subjects can come in version 2."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many big apps launched with only a few features, then grew based on what users wanted."
+                }
+              ]
+            },
+            {
+              "title": "Must-have vs nice-to-have",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Must-have (v1)",
+                    "Nice-to-have (later)"
+                  ],
+                  "rows": [
+                    [
+                      "Add a homework item",
+                      "Colour per subject"
+                    ],
+                    [
+                      "See all items",
+                      "Reminder notifications"
+                    ],
+                    [
+                      "Delete done items",
+                      "Themes and dark mode"
+                    ],
+                    [
+                      "Data stays after closing",
+                      "Share with friends"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If the app is useless without it, it's a must-have."
+                }
+              ]
+            },
+            {
+              "title": "Version 1 plan",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "App name",
+                    "One-sentence purpose",
+                    "3–4 must-have features",
+                    "Screens needed",
+                    "How you'll know it works"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Planning too many features is the number one reason beginner apps never get finished."
+                }
+              ]
+            },
+            {
+              "title": "Try it! V1 plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "V1 plan",
+                  "text": "Plan your MVP.",
+                  "steps": [
+                    "List every feature you can imagine for your app.",
+                    "Sort them into must-have and nice-to-have.",
+                    "Write your version 1 plan with 3–4 must-haves.",
+                    "Share it with your tutor."
+                  ],
+                  "deliverable": "Your version 1 plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Start small: your first version**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "GemK3Hfkajk",
+                  "caption": "What is an MVP? (Minimum Viable Product Explained in 3 Minutes) — BuildMyMVP"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain an MVP",
+                    "Choose must-have features",
+                    "Write a simple version 1 plan"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "An MVP is the simplest useful version",
+                    "Must-haves first, nice-to-haves later",
+                    "A one-page v1 plan keeps you focused"
+                  ],
+                  "tips": [
+                    "Finish small, then grow."
+                  ],
+                  "next": "Next module: Build Without Code",
+                  "closing": "Module 1 complete! You think like an app designer! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an MVP?",
+              "options": [
+                "The simplest useful version of an app",
+                "The most valuable player",
+                "The final version",
+                "A type of phone"
+              ],
+              "answer": 0,
+              "why": "Minimum Viable Product."
+            },
+            {
+              "q": "Which is a must-have for a homework app?",
+              "options": [
+                "Adding a homework item",
+                "Dark mode",
+                "Themes",
+                "Sharing with friends"
+              ],
+              "answer": 0,
+              "why": "Without it, the app is useless."
+            },
+            {
+              "q": "Why do many beginner apps never get finished?",
+              "options": [
+                "Too many features were planned",
+                "They were too simple",
+                "Phones are too small",
+                "They used blocks"
+              ],
+              "answer": 0,
+              "why": "Keep scope small."
+            },
+            {
+              "q": "When should nice-to-haves be added?",
+              "options": [
+                "After version 1 works",
+                "First",
+                "Never",
+                "Before planning"
+              ],
+              "answer": 0,
+              "why": "Later versions."
+            },
+            {
+              "q": "What should a v1 plan include?",
+              "options": [
+                "Purpose, 3–4 must-haves and screens",
+                "100 features",
+                "Your password",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Focused and clear."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Build Without Code",
+      "summary": "Meet MIT App Inventor: screens and buttons, pictures and sounds, text boxes, and testing on a phone.",
+      "lessons": [
+        {
+          "title": "Meet the app builder",
+          "slides": [
+            {
+              "title": "Meet the app builder",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 2 · Lesson 1",
+                  "title": "Meet the app builder",
+                  "subtitle": "Say hello to MIT App Inventor!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Open MIT App Inventor and start a project",
+                    "Know the Designer and Blocks editors",
+                    "Add your first components"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "MIT App Inventor",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**MIT App Inventor** is a free tool from MIT for building real phone apps with blocks, a bit like Scratch!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Works in your web browser",
+                    "Apps run on Android phones and tablets (and iPhones with the companion app)",
+                    "Your tutor will show you how to sign in safely; a parent may need to help"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Millions of learners around the world have built apps with App Inventor."
+                }
+              ]
+            },
+            {
+              "title": "Two editors",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Editor",
+                    "What you do there"
+                  ],
+                  "rows": [
+                    [
+                      "Designer",
+                      "Choose how the app looks: buttons, labels, images"
+                    ],
+                    [
+                      "Blocks",
+                      "Program what the app does with blocks"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Switch between them using the buttons at the top right."
+                }
+              ]
+            },
+            {
+              "title": "Components",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Component",
+                    "What it is"
+                  ],
+                  "rows": [
+                    [
+                      "Button",
+                      "Something to tap"
+                    ],
+                    [
+                      "Label",
+                      "Text that shows on screen"
+                    ],
+                    [
+                      "TextBox",
+                      "A box to type in"
+                    ],
+                    [
+                      "Image",
+                      "A picture"
+                    ],
+                    [
+                      "Sound / Player",
+                      "Plays audio"
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Drag components from the **Palette** onto the **Viewer**. Change them in **Properties**."
+                }
+              ]
+            },
+            {
+              "title": "Try it! First project",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "First project",
+                  "text": "Explore App Inventor.",
+                  "steps": [
+                    "Start a new project called 'HelloApp'.",
+                    "Add a Label with your app's name.",
+                    "Add a Button and change its text, colour and font size.",
+                    "Change the Screen's background colour.",
+                    "Switch to the Blocks editor and explore the drawers."
+                  ],
+                  "deliverable": "Your HelloApp project with a styled label and button."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Meet the app builder**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "WxbEhuZ92pQ",
+                  "caption": "Getting Started With AppInventor Part 1: The UI Screen — hundredvisionsguy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Open MIT App Inventor and start a project",
+                    "Know the Designer and Blocks editors",
+                    "Add your first components"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "App Inventor builds phone apps with blocks",
+                    "Designer = looks; Blocks = behaviour",
+                    "Components: Button, Label, TextBox, Image, Sound"
+                  ],
+                  "tips": [
+                    "Rename components clearly, e.g. btnSave, lblTitle."
+                  ],
+                  "next": "Next: Screens and buttons",
+                  "closing": "App builder unlocked! 🛠️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is MIT App Inventor?",
+              "options": [
+                "A free tool for building phone apps with blocks",
+                "A phone brand",
+                "A game console",
+                "A website builder only"
+              ],
+              "answer": 0,
+              "why": "Blocks-based app builder."
+            },
+            {
+              "q": "Where do you choose how your app looks?",
+              "options": [
+                "The Designer editor",
+                "The Blocks editor",
+                "The phone's settings",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Designer for looks."
+            },
+            {
+              "q": "Where do you program what the app does?",
+              "options": [
+                "The Blocks editor",
+                "The Designer",
+                "The Palette",
+                "The Properties panel only"
+              ],
+              "answer": 0,
+              "why": "Blocks for behaviour."
+            },
+            {
+              "q": "Which component shows text?",
+              "options": [
+                "Label",
+                "Button",
+                "Sound",
+                "TextBox"
+              ],
+              "answer": 0,
+              "why": "Labels display text."
+            },
+            {
+              "q": "Which is a clear component name?",
+              "options": [
+                "btnSave",
+                "Button1",
+                "thing",
+                "x"
+              ],
+              "answer": 0,
+              "why": "Clear names help."
+            }
+          ]
+        },
+        {
+          "title": "Screens and buttons",
+          "slides": [
+            {
+              "title": "Screens and buttons",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 2 · Lesson 2",
+                  "title": "Screens and buttons",
+                  "subtitle": "Build the structure of your app.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use arrangements to lay out components",
+                    "Make a button do something",
+                    "Add and switch between screens"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Layout with arrangements",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Arrangement",
+                    "Lines things up…"
+                  ],
+                  "rows": [
+                    [
+                      "HorizontalArrangement",
+                      "Side by side"
+                    ],
+                    [
+                      "VerticalArrangement",
+                      "Top to bottom"
+                    ],
+                    [
+                      "TableArrangement",
+                      "In a grid"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Set Width to 'Fill parent' to stretch components across the screen."
+                }
+              ]
+            },
+            {
+              "title": "Make a button work",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnHello.Click\n  set lblMessage.Text to \"Hello! 👋\""
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'when … Click' blocks are event blocks, just like 'when this sprite clicked' in Scratch."
+                }
+              ]
+            },
+            {
+              "title": "Multiple screens",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Click **Add Screen** at the top",
+                    "Give it a clear name, like 'AddHomework'",
+                    "Use the **open another screen** block to switch",
+                    "Use **close screen** to go back"
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "when btnAdd.Click\n  open another screen  screenName \"AddHomework\"\n\n(on AddHomework)\nwhen btnBack.Click\n  close screen"
+                },
+                {
+                  "type": "warning",
+                  "text": "Keep apps to a few screens. Each screen adds work!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Menu app",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Menu app",
+                  "text": "Build an app with 2 screens.",
+                  "steps": [
+                    "On Screen1, add a title label and 2 buttons in a VerticalArrangement.",
+                    "Make button 1 change the label's text.",
+                    "Add a second screen and make button 2 open it.",
+                    "Add a Back button on Screen2 that closes it."
+                  ],
+                  "deliverable": "A 2-screen app with working buttons."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Screens and buttons**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "0mGfD-mgNkA",
+                  "caption": "App Inventor #1 - a menu with buttons, linking screens — CS Exam Walkthroughs"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use arrangements to lay out components",
+                    "Make a button do something",
+                    "Add and switch between screens"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Arrangements lay out components",
+                    "'when Button.Click' runs blocks on tap",
+                    "open another screen / close screen to navigate"
+                  ],
+                  "tips": [
+                    "Test each button right after you program it."
+                  ],
+                  "next": "Next: Pictures and sounds",
+                  "closing": "Screen master! 🔘"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which arrangement puts things side by side?",
+              "options": [
+                "HorizontalArrangement",
+                "VerticalArrangement",
+                "TableArrangement",
+                "Screen"
+              ],
+              "answer": 0,
+              "why": "Horizontal = side by side."
+            },
+            {
+              "q": "What does 'when btnHello.Click' do?",
+              "options": [
+                "Runs blocks when the button is tapped",
+                "Deletes the button",
+                "Changes screens automatically",
+                "Plays music"
+              ],
+              "answer": 0,
+              "why": "It's an event block."
+            },
+            {
+              "q": "Which block switches to another screen?",
+              "options": [
+                "open another screen",
+                "close application",
+                "set Text",
+                "when Click"
+              ],
+              "answer": 0,
+              "why": "open another screen."
+            },
+            {
+              "q": "How do you go back from a second screen?",
+              "options": [
+                "close screen",
+                "delete screen",
+                "restart the phone",
+                "open Screen99"
+              ],
+              "answer": 0,
+              "why": "close screen returns."
+            },
+            {
+              "q": "What does 'Fill parent' do for width?",
+              "options": [
+                "Stretches it across the available space",
+                "Makes it invisible",
+                "Makes it tiny",
+                "Deletes it"
+              ],
+              "answer": 0,
+              "why": "Fill the space."
+            }
+          ]
+        },
+        {
+          "title": "Pictures and sounds",
+          "slides": [
+            {
+              "title": "Pictures and sounds",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 2 · Lesson 3",
+                  "title": "Pictures and sounds",
+                  "subtitle": "Make your app look and sound great.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Upload and show images",
+                    "Play sounds on events",
+                    "Change images with blocks"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Media",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Upload pictures and sounds in the **Media** panel, then use them in components."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Image component → Picture property",
+                    "Button → Image property (picture buttons!)",
+                    "Screen → BackgroundImage",
+                    "Sound component → Source property"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Use pictures and sounds you made yourself or free-to-use ones. Don't use copyrighted characters or songs."
+                }
+              ]
+            },
+            {
+              "title": "Play a sound",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnDrum.Click\n  call sndDrum.Play"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Use the **Sound** component for short effects and **Player** for longer music."
+                }
+              ]
+            },
+            {
+              "title": "Change a picture",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnHappy.Click\n  set imgFace.Picture to \"happy.png\"\n\nwhen btnSad.Click\n  set imgFace.Picture to \"sad.png\""
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep image files small (under 1 MB) so your app loads quickly."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Soundboard",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Soundboard",
+                  "text": "Build a soundboard app.",
+                  "steps": [
+                    "Record or create 4 short sounds (your voice, claps, instruments).",
+                    "Add 4 picture buttons.",
+                    "Make each button play its sound.",
+                    "Add an image that changes when a button is tapped."
+                  ],
+                  "deliverable": "Your soundboard app with 4 sounds."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Pictures and sounds**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "l8XdFkCXZ5s",
+                  "caption": "How to Play Sound in MIT App Inventor | Add Sound Effects Easily! — The Coding Bus"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Upload and show images",
+                    "Play sounds on events",
+                    "Change images with blocks"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Upload media, then set it in Properties",
+                    "Sound.Play on events",
+                    "Change Image.Picture with blocks"
+                  ],
+                  "tips": [
+                    "Keep files small."
+                  ],
+                  "next": "Next: Typing and text boxes",
+                  "closing": "Media master! 🔊"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where do you upload pictures and sounds?",
+              "options": [
+                "The Media panel",
+                "The Blocks drawer",
+                "The phone's camera only",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Media panel."
+            },
+            {
+              "q": "Which component is best for short sound effects?",
+              "options": [
+                "Sound",
+                "Player",
+                "Label",
+                "TextBox"
+              ],
+              "answer": 0,
+              "why": "Sound for short effects."
+            },
+            {
+              "q": "Which block plays a sound?",
+              "options": [
+                "call sndDrum.Play",
+                "set Text",
+                "open another screen",
+                "close screen"
+              ],
+              "answer": 0,
+              "why": "Play method."
+            },
+            {
+              "q": "How do you change an image with blocks?",
+              "options": [
+                "set Image.Picture to a file",
+                "call Image.Play",
+                "close screen",
+                "set Button.Text"
+              ],
+              "answer": 0,
+              "why": "Set the Picture property."
+            },
+            {
+              "q": "Which media can you use?",
+              "options": [
+                "Your own or free-to-use media",
+                "Any famous song",
+                "Cartoon characters from TV",
+                "Anything you find"
+              ],
+              "answer": 0,
+              "why": "Respect copyright."
+            }
+          ]
+        },
+        {
+          "title": "Typing and text boxes",
+          "slides": [
+            {
+              "title": "Typing and text boxes",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 2 · Lesson 4",
+                  "title": "Typing and text boxes",
+                  "subtitle": "Let users type into your app.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Read text from a TextBox",
+                    "Join text together",
+                    "Use text-to-speech"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "TextBox",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnGreet.Click\n  set lblGreeting.Text to\n    join \"Hello, \" txtName.Text \"! 🎉\""
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**TextBox.Text** gives what the user typed",
+                    "**join** combines pieces of text",
+                    "Set **Hint** to show a grey example inside the box"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Set NumbersOnly to true in Properties to show a number keyboard."
+                }
+              ]
+            },
+            {
+              "title": "Clearing and checking",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnGreet.Click\n  if is empty txtName.Text\n    then set lblGreeting.Text to \"Please type your name\"\n    else set lblGreeting.Text to join \"Hi, \" txtName.Text\n  set txtName.Text to \"\""
+                },
+                {
+                  "type": "tip",
+                  "text": "Always check for empty boxes. Users press buttons before typing all the time!"
+                }
+              ]
+            },
+            {
+              "title": "Make it talk",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnSpeak.Click\n  call TextToSpeech1.Speak  message txtWords.Text"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The **TextToSpeech** component reads text aloud."
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't ask users to type personal details like addresses or phone numbers into your apps."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Talking app",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Talking app",
+                  "text": "Build a text app.",
+                  "steps": [
+                    "Add a TextBox, a button and a label.",
+                    "Greet the user by name using join.",
+                    "Show a message if the box is empty.",
+                    "Add a TextToSpeech component that reads what they type."
+                  ],
+                  "deliverable": "Your talking text app."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Typing and text boxes**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "39XdXI6TgYo",
+                  "caption": "Lesson 1a - The Voice Maker: Labels, Textboxes, Buttons and Text-to-Speech — Brain Hackers Association"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Read text from a TextBox",
+                    "Join text together",
+                    "Use text-to-speech"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "TextBox.Text reads typed text",
+                    "join combines text; check for empty",
+                    "TextToSpeech reads text aloud"
+                  ],
+                  "tips": [
+                    "Use Hint text to show users what to type."
+                  ],
+                  "next": "Next: Testing on a phone",
+                  "closing": "Text tamer! ⌨️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How do you get what the user typed?",
+              "options": [
+                "TextBox.Text",
+                "Button.Click",
+                "Sound.Play",
+                "Screen.Title"
+              ],
+              "answer": 0,
+              "why": "TextBox.Text holds it."
+            },
+            {
+              "q": "What does join do?",
+              "options": [
+                "Combines pieces of text",
+                "Deletes text",
+                "Plays a sound",
+                "Opens a screen"
+              ],
+              "answer": 0,
+              "why": "Join glues text together."
+            },
+            {
+              "q": "Why check if a box is empty?",
+              "options": [
+                "Users often tap before typing",
+                "It makes the app slower",
+                "It's not needed",
+                "To delete the app"
+              ],
+              "answer": 0,
+              "why": "Handle empty input."
+            },
+            {
+              "q": "Which component reads text aloud?",
+              "options": [
+                "TextToSpeech",
+                "Label",
+                "Image",
+                "TinyDB"
+              ],
+              "answer": 0,
+              "why": "Text-to-speech."
+            },
+            {
+              "q": "What does the Hint property do?",
+              "options": [
+                "Shows grey example text in the box",
+                "Hides the box",
+                "Plays a tune",
+                "Locks the app"
+              ],
+              "answer": 0,
+              "why": "Hints guide users."
+            }
+          ]
+        },
+        {
+          "title": "Testing on a phone",
+          "slides": [
+            {
+              "title": "Testing on a phone",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 2 · Lesson 5",
+                  "title": "Testing on a phone",
+                  "subtitle": "See your app running on a real device!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Connect with the companion app",
+                    "Test live as you build",
+                    "Use the emulator if you don't have a phone"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The companion app",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The **MIT AI2 Companion** app shows your app live on a phone or tablet while you build it."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "With your parent's OK, install MIT AI2 Companion on a phone or tablet.",
+                    "In App Inventor, choose **Connect → AI Companion**.",
+                    "Scan the QR code or type the code.",
+                    "Your app appears! Changes show up live."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "The computer and phone usually need to be on the same Wi-Fi network. Ask a parent to help."
+                }
+              ]
+            },
+            {
+              "title": "No phone?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the **Emulator** (a pretend phone on the computer), if your tutor sets it up",
+                    "Test with a family member's phone, with permission",
+                    "Pair up with a classmate in your live class"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional app developers test on lots of different phones because screens and systems differ."
+                }
+              ]
+            },
+            {
+              "title": "Test like a pro",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Tap every button",
+                    "Try typing nothing, then something very long",
+                    "Rotate the phone",
+                    "Close and reopen the app",
+                    "Write down every problem"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Test early and often. It's easier to fix one bug than ten."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Live test",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Live test",
+                  "text": "Test your apps on a device.",
+                  "steps": [
+                    "Connect your soundboard or talking app with AI Companion (or the emulator).",
+                    "Run the test checklist.",
+                    "Write down 3 problems.",
+                    "Fix them and test again."
+                  ],
+                  "deliverable": "Your test notes and fixed app."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Testing on a phone**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "jmHEk_PhThQ",
+                  "caption": "Test your App on your phone using MIT App Inventor mobile App — MITAppInventor"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Connect with the companion app",
+                    "Test live as you build",
+                    "Use the emulator if you don't have a phone"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "AI Companion shows your app live",
+                    "Use the emulator or a shared device if needed",
+                    "Test every button and strange inputs"
+                  ],
+                  "tips": [
+                    "Test after every few changes."
+                  ],
+                  "next": "Next module: App Logic",
+                  "closing": "Module 2 complete! Your app runs on a phone! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does the AI2 Companion app do?",
+              "options": [
+                "Shows your app live on a phone while you build",
+                "Deletes apps",
+                "Is a game",
+                "Charges the phone"
+              ],
+              "answer": 0,
+              "why": "Live testing."
+            },
+            {
+              "q": "What do the computer and phone often need?",
+              "options": [
+                "The same Wi-Fi network",
+                "The same colour",
+                "Nothing",
+                "A cable to the TV"
+              ],
+              "answer": 0,
+              "why": "Same network to connect."
+            },
+            {
+              "q": "No phone? What can you use?",
+              "options": [
+                "The emulator or a shared device with permission",
+                "Nothing, give up",
+                "A stranger's phone",
+                "A calculator"
+              ],
+              "answer": 0,
+              "why": "There are options."
+            },
+            {
+              "q": "Which is a good test?",
+              "options": [
+                "Tapping a button with an empty text box",
+                "Only testing once",
+                "Not testing",
+                "Testing only the title"
+              ],
+              "answer": 0,
+              "why": "Test edge cases."
+            },
+            {
+              "q": "Why test early and often?",
+              "options": [
+                "It's easier to fix one bug than ten",
+                "It's required by law",
+                "It slows you down",
+                "To use more battery"
+              ],
+              "answer": 0,
+              "why": "Catch bugs early."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "App Logic",
+      "summary": "Events, variables, if and else, lists, and saving data.",
+      "lessons": [
+        {
+          "title": "Events: when this happens…",
+          "slides": [
+            {
+              "title": "Events: when this happens…",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 3 · Lesson 1",
+                  "title": "Events: when this happens…",
+                  "subtitle": "Apps wait for things to happen, then react.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain event-driven apps",
+                    "Use different event blocks",
+                    "Plan events for your app"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Apps are event handlers",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An app is a set of **event handlers**: 'When THIS happens, do THAT.'"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Event",
+                    "Example reaction"
+                  ],
+                  "rows": [
+                    [
+                      "Button.Click",
+                      "Show a message"
+                    ],
+                    [
+                      "Screen.Initialize",
+                      "Load saved data when the app opens"
+                    ],
+                    [
+                      "TextBox.LostFocus",
+                      "Check what was typed"
+                    ],
+                    [
+                      "Clock.Timer",
+                      "Count down every second"
+                    ],
+                    [
+                      "AccelerometerSensor.Shaking",
+                      "Roll a dice"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Your phone is handling events all the time: taps, swipes, calls, notifications!"
+                }
+              ]
+            },
+            {
+              "title": "Screen.Initialize",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when Screen1.Initialize\n  set lblWelcome.Text to \"Welcome back! 👋\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This runs **once** when the screen opens. Perfect for setting things up."
+                }
+              ]
+            },
+            {
+              "title": "The Clock",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "(Clock1: TimerInterval = 1000 ms)\nwhen Clock1.Timer\n  set lblTime.Text to (lblTime.Text - 1)"
+                },
+                {
+                  "type": "tip",
+                  "text": "1000 milliseconds = 1 second."
+                },
+                {
+                  "type": "example",
+                  "title": "Plan your events",
+                  "text": "Write a table for your app: Event → What should happen. It's your app's script!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Event explorer",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Event explorer",
+                  "text": "Use 3 kinds of events.",
+                  "steps": [
+                    "Make a label say 'Welcome!' when the screen opens.",
+                    "Make a button change the background colour.",
+                    "Add a Clock that counts up every second.",
+                    "Write an event table for your own app idea."
+                  ],
+                  "deliverable": "Your app using 3 events, plus your event table."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Events: when this happens…**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Y-mJ2lRh7t4",
+                  "caption": "An App is a set of Event Handlers — Drag and Drop Code"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain event-driven apps",
+                    "Use different event blocks",
+                    "Plan events for your app"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Apps are sets of event handlers",
+                    "Screen.Initialize runs once at the start",
+                    "Clock.Timer repeats on an interval"
+                  ],
+                  "tips": [
+                    "Plan events in a table before building."
+                  ],
+                  "next": "Next: Variables",
+                  "closing": "Event expert! ⚡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an event handler?",
+              "options": [
+                "Blocks that run when something happens",
+                "A type of image",
+                "A phone charger",
+                "A sound"
+              ],
+              "answer": 0,
+              "why": "When X happens, do Y."
+            },
+            {
+              "q": "When does Screen.Initialize run?",
+              "options": [
+                "Once, when the screen opens",
+                "Every second",
+                "When a button is tapped",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "It's a start-up event."
+            },
+            {
+              "q": "How many milliseconds are in 1 second?",
+              "options": [
+                "1000",
+                "100",
+                "60",
+                "10"
+              ],
+              "answer": 0,
+              "why": "1000 ms = 1 s."
+            },
+            {
+              "q": "Which component repeats an event on a timer?",
+              "options": [
+                "Clock",
+                "Label",
+                "Image",
+                "TextBox"
+              ],
+              "answer": 0,
+              "why": "Clock.Timer."
+            },
+            {
+              "q": "Which event fits 'roll a dice when shaken'?",
+              "options": [
+                "AccelerometerSensor.Shaking",
+                "Button.Click",
+                "Screen.Initialize",
+                "TextBox.GotFocus"
+              ],
+              "answer": 0,
+              "why": "Shaking event."
+            }
+          ]
+        },
+        {
+          "title": "Variables",
+          "slides": [
+            {
+              "title": "Variables",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 3 · Lesson 2",
+                  "title": "Variables",
+                  "subtitle": "Help your app remember things while it runs.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Create global variables",
+                    "Change variables with blocks",
+                    "Show variable values on screen"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Global variables",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "initialize global score to 0\n\nwhen btnTap.Click\n  set global score to (get global score + 1)\n  set lblScore.Text to join \"Score: \" get global score"
+                },
+                {
+                  "type": "lead",
+                  "text": "A **variable** stores a value your app needs to remember, like a score or a name."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "You used variables in Scratch and Python too. Same idea, different blocks!"
+                }
+              ]
+            },
+            {
+              "title": "Local variables",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **local** variable only exists inside one event. Use it for short calculations."
+                },
+                {
+                  "type": "code",
+                  "text": "when btnCalc.Click\n  initialize local total to (txtA.Text + txtB.Text)\n    in: set lblAnswer.Text to get total"
+                },
+                {
+                  "type": "tip",
+                  "text": "Use global for things the whole app needs; local for quick, one-time values."
+                }
+              ]
+            },
+            {
+              "title": "Tap game",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Variable: score",
+                    "Button: tap to add 1",
+                    "Clock: 10-second countdown",
+                    "When time is 0: disable the button and show the final score"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Remember to reset variables when a new game starts!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Tap challenge",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Tap challenge",
+                  "text": "Build a 10-second tapping game.",
+                  "steps": [
+                    "Create global variables for score and time.",
+                    "Add 1 to score on every tap.",
+                    "Count time down with a Clock.",
+                    "At 0, disable the button and show the final score.",
+                    "Add a Restart button that resets both variables."
+                  ],
+                  "deliverable": "Your tap challenge game."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Variables**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "-qgdkSU_cSY",
+                  "caption": "MIT App Inventor 2 :  Variables , IF Statement and Delay — MentorNations Tunisia"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create global variables",
+                    "Change variables with blocks",
+                    "Show variable values on screen"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Global variables last for the whole app",
+                    "Local variables live inside one event",
+                    "Reset variables when restarting"
+                  ],
+                  "tips": [
+                    "Name variables clearly: score, timeLeft."
+                  ],
+                  "next": "Next: If and else",
+                  "closing": "Variable pro! 📦"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a variable do?",
+              "options": [
+                "Stores a value the app needs to remember",
+                "Takes photos",
+                "Plays music",
+                "Opens screens"
+              ],
+              "answer": 0,
+              "why": "Variables remember values."
+            },
+            {
+              "q": "Where can a global variable be used?",
+              "options": [
+                "Anywhere in the app's blocks on that screen",
+                "Only in one event",
+                "Nowhere",
+                "Only in the Designer"
+              ],
+              "answer": 0,
+              "why": "Global = everywhere on the screen."
+            },
+            {
+              "q": "Where does a local variable exist?",
+              "options": [
+                "Only inside its block",
+                "Everywhere",
+                "On every phone",
+                "In the Media panel"
+              ],
+              "answer": 0,
+              "why": "Local = limited scope."
+            },
+            {
+              "q": "How do you add 1 to score?",
+              "options": [
+                "set global score to (get global score + 1)",
+                "delete score",
+                "call score.Play",
+                "open another screen"
+              ],
+              "answer": 0,
+              "why": "Get, add, set."
+            },
+            {
+              "q": "What should a Restart button do?",
+              "options": [
+                "Reset the variables",
+                "Delete the app",
+                "Add 100 points",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Start fresh."
+            }
+          ]
+        },
+        {
+          "title": "If and else",
+          "slides": [
+            {
+              "title": "If and else",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 3 · Lesson 3",
+                  "title": "If and else",
+                  "subtitle": "Teach your app to make decisions.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use if/then/else blocks",
+                    "Compare values",
+                    "Build a simple decision app"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "If, then, else",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnCheck.Click\n  if txtAnswer.Text = \"12\"\n    then set lblResult.Text to \"Correct! ✅\"\n    else set lblResult.Text to \"Try again ❌\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Click the blue gear on the **if** block to add **else** or **else if**."
+                }
+              ]
+            },
+            {
+              "title": "Comparisons",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Block",
+                    "Checks"
+                  ],
+                  "rows": [
+                    [
+                      "=",
+                      "Equal"
+                    ],
+                    [
+                      "≠",
+                      "Not equal"
+                    ],
+                    [
+                      "< / >",
+                      "Less / greater than"
+                    ],
+                    [
+                      "and",
+                      "Both are true"
+                    ],
+                    [
+                      "or",
+                      "At least one is true"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use the Math compare block for numbers and the Text compare block for words."
+                }
+              ]
+            },
+            {
+              "title": "Dice game",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnRoll.Click\n  set global roll to random integer from 1 to 6\n  set lblDice.Text to get global roll\n  if get global roll = 6\n    then set lblResult.Text to \"Six! You win! 🎉\"\n  else if get global roll = 1\n    then set lblResult.Text to \"Oh no, a one! 😅\"\n  else\n    set lblResult.Text to \"Roll again!\""
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'random integer' is App Inventor's version of Python's randint!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Decision app",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Decision app",
+                  "text": "Build apps that decide.",
+                  "steps": [
+                    "Build the dice game with if / else if / else.",
+                    "Add dice images for each number (1–6).",
+                    "Build a maths question that says correct or try again.",
+                    "Bonus: count how many sixes have been rolled."
+                  ],
+                  "deliverable": "Your dice game and maths checker."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **If and else**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "uqMZjjiI0nQ",
+                  "caption": "Learn App Inventor: Conditions If,else  and Else if | making a simple Dice — Tutorials Azaotl"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use if/then/else blocks",
+                    "Compare values",
+                    "Build a simple decision app"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "if/then/else makes decisions; use the gear for else if",
+                    "Compare with =, ≠, <, >, and, or",
+                    "random integer gives surprise values"
+                  ],
+                  "tips": [
+                    "Test every branch of your if blocks."
+                  ],
+                  "next": "Next: Lists",
+                  "closing": "Decision maker! 🎲"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How do you add 'else' to an if block?",
+              "options": [
+                "Click the blue gear and drag in else",
+                "Delete the if",
+                "Use a Clock",
+                "You can't"
+              ],
+              "answer": 0,
+              "why": "The mutator gear adds branches."
+            },
+            {
+              "q": "What does 'and' check?",
+              "options": [
+                "Both conditions are true",
+                "Only one is true",
+                "Neither is true",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "and = both."
+            },
+            {
+              "q": "Which gives a random number from 1 to 6?",
+              "options": [
+                "random integer from 1 to 6",
+                "set Text to 6",
+                "join 1 6",
+                "Clock.Timer"
+              ],
+              "answer": 0,
+              "why": "random integer block."
+            },
+            {
+              "q": "When does 'else' run?",
+              "options": [
+                "When the if condition is false",
+                "Always",
+                "Never",
+                "Before if"
+              ],
+              "answer": 0,
+              "why": "else catches the rest."
+            },
+            {
+              "q": "Why test every branch?",
+              "options": [
+                "To make sure every outcome works",
+                "To waste time",
+                "It's not needed",
+                "To delete code"
+              ],
+              "answer": 0,
+              "why": "Each path can have bugs."
+            }
+          ]
+        },
+        {
+          "title": "Lists",
+          "slides": [
+            {
+              "title": "Lists",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 3 · Lesson 4",
+                  "title": "Lists",
+                  "subtitle": "Store lots of items in your app.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Create and use lists",
+                    "Add, select and remove items",
+                    "Show a list in a ListView"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Making lists",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "initialize global fruits to\n  make a list \"mango\" \"orange\" \"pawpaw\"\n\nset lblFirst.Text to select list item  list get global fruits  index 1"
+                },
+                {
+                  "type": "warning",
+                  "text": "In App Inventor, lists start at **index 1**, not 0 like Python and JavaScript!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Lists power almost every app: contacts, playlists, messages, shopping carts."
+                }
+              ]
+            },
+            {
+              "title": "Changing lists",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Block",
+                    "Does"
+                  ],
+                  "rows": [
+                    [
+                      "add items to list",
+                      "Adds to the end"
+                    ],
+                    [
+                      "remove list item",
+                      "Removes by index"
+                    ],
+                    [
+                      "length of list",
+                      "Counts items"
+                    ],
+                    [
+                      "is in list?",
+                      "Checks if an item exists"
+                    ],
+                    [
+                      "pick a random item",
+                      "Chooses one at random"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "ListView",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnAdd.Click\n  add items to list  list get global tasks  item txtTask.Text\n  set ListView1.Elements to get global tasks\n  set txtTask.Text to \"\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **ListView** shows a list on screen, and users can tap items."
+                },
+                {
+                  "type": "tip",
+                  "text": "Use ListView.AfterPicking and SelectionIndex to know which item was tapped."
+                }
+              ]
+            },
+            {
+              "title": "Try it! List app",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "List app",
+                  "text": "Build a list app.",
+                  "steps": [
+                    "Make a global list of 5 favourite things.",
+                    "Show it in a ListView.",
+                    "Add a TextBox and button to add new items.",
+                    "When an item is tapped, show it in a label.",
+                    "Bonus: a 'Random pick' button."
+                  ],
+                  "deliverable": "Your list app."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Lists**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Apb7cw_G7a0",
+                  "caption": "App Inventor #8: Store a list of data — CS Exam Walkthroughs"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create and use lists",
+                    "Add, select and remove items",
+                    "Show a list in a ListView"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "make a list, add, remove, length, is in list?",
+                    "App Inventor lists start at index 1",
+                    "ListView shows lists on screen"
+                  ],
+                  "tips": [
+                    "Update the ListView after every change."
+                  ],
+                  "next": "Next: Saving data",
+                  "closing": "List legend! 📋"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where do App Inventor list indexes start?",
+              "options": [
+                "1",
+                "0",
+                "-1",
+                "10"
+              ],
+              "answer": 0,
+              "why": "App Inventor starts at 1."
+            },
+            {
+              "q": "Which block adds to the end of a list?",
+              "options": [
+                "add items to list",
+                "remove list item",
+                "length of list",
+                "select list item"
+              ],
+              "answer": 0,
+              "why": "add items to list."
+            },
+            {
+              "q": "Which component shows a list on screen?",
+              "options": [
+                "ListView",
+                "Clock",
+                "Sound",
+                "Camera"
+              ],
+              "answer": 0,
+              "why": "ListView displays lists."
+            },
+            {
+              "q": "What does 'length of list' give?",
+              "options": [
+                "The number of items",
+                "The first item",
+                "The longest word",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "It counts items."
+            },
+            {
+              "q": "Which apps use lists?",
+              "options": [
+                "Contacts, playlists and shopping carts",
+                "None",
+                "Only games",
+                "Only calculators"
+              ],
+              "answer": 0,
+              "why": "Lists are everywhere."
+            }
+          ]
+        },
+        {
+          "title": "Saving data",
+          "slides": [
+            {
+              "title": "Saving data",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 3 · Lesson 5",
+                  "title": "Saving data",
+                  "subtitle": "Make your app remember things after it closes.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Store values with TinyDB",
+                    "Load data when the app opens",
+                    "Know what not to store"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The problem",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Variables are forgotten when the app closes. To remember things, save them in a **database**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**TinyDB** is a simple database that stores data on the phone."
+                }
+              ]
+            },
+            {
+              "title": "Store and get",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnAdd.Click\n  add items to list  get global tasks  txtTask.Text\n  call TinyDB1.StoreValue  tag \"tasks\"  valueToStore get global tasks\n\nwhen Screen1.Initialize\n  set global tasks to\n    call TinyDB1.GetValue  tag \"tasks\"  valueIfTagNotThere (create empty list)\n  set ListView1.Elements to get global tasks"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**tag**: the name of the saved data",
+                    "**valueIfTagNotThere**: what to use the first time"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Save every time the data changes, and load once in Screen.Initialize."
+                }
+              ]
+            },
+            {
+              "title": "Safe storage",
+              "blocks": [
+                {
+                  "type": "warning",
+                  "text": "Never store passwords or other people's personal information in your apps."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "TinyDB data stays on that one device. Big apps use online databases to share data across phones."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Remember me",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Remember me",
+                  "text": "Make your list app remember.",
+                  "steps": [
+                    "Add TinyDB to your list app.",
+                    "Save the list every time an item is added or removed.",
+                    "Load it in Screen1.Initialize.",
+                    "Close the app completely and reopen it. Is your list still there?"
+                  ],
+                  "deliverable": "Your list app that remembers data."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Saving data**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "U5BM2Of_8FE",
+                  "caption": "Tiny DB Tutorial — Maya Heissenbuttel"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Store values with TinyDB",
+                    "Load data when the app opens",
+                    "Know what not to store"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Variables forget; TinyDB remembers",
+                    "StoreValue with a tag; GetValue on start",
+                    "Don't store passwords or personal info"
+                  ],
+                  "tips": [
+                    "Use the same tag name for storing and getting."
+                  ],
+                  "next": "Next module: Make It Smarter",
+                  "closing": "Module 3 complete! Your apps have real logic! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What happens to variables when the app closes?",
+              "options": [
+                "They are forgotten",
+                "They are saved forever",
+                "They are emailed",
+                "They double"
+              ],
+              "answer": 0,
+              "why": "Variables don't persist."
+            },
+            {
+              "q": "What is TinyDB?",
+              "options": [
+                "A simple database that stores data on the phone",
+                "A tiny phone",
+                "A sound file",
+                "A screen"
+              ],
+              "answer": 0,
+              "why": "Persistent local storage."
+            },
+            {
+              "q": "What is a tag in TinyDB?",
+              "options": [
+                "The name of the saved data",
+                "A price tag",
+                "A picture",
+                "A colour"
+              ],
+              "answer": 0,
+              "why": "Tags label the data."
+            },
+            {
+              "q": "When should you load saved data?",
+              "options": [
+                "In Screen.Initialize",
+                "Never",
+                "Every second",
+                "Only when deleting"
+              ],
+              "answer": 0,
+              "why": "Load when the app opens."
+            },
+            {
+              "q": "What should you never store?",
+              "options": [
+                "Passwords or other people's personal info",
+                "A to-do list",
+                "A high score",
+                "A theme choice"
+              ],
+              "answer": 0,
+              "why": "Protect privacy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Make It Smarter",
+      "summary": "Phone features, a quiz app, a to-do app, live data from the internet, and making apps easy to use.",
+      "lessons": [
+        {
+          "title": "Using phone features (camera, sensors)",
+          "slides": [
+            {
+              "title": "Using phone features (camera, sensors)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 4 · Lesson 1",
+                  "title": "Using phone features (camera, sensors)",
+                  "subtitle": "Phones are packed with sensors. Use them!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use the accelerometer",
+                    "Use the camera component",
+                    "Respect privacy when using sensors"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Phone sensors",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Sensor",
+                    "Detects",
+                    "App idea"
+                  ],
+                  "rows": [
+                    [
+                      "Accelerometer",
+                      "Movement and shaking",
+                      "Shake to roll a dice"
+                    ],
+                    [
+                      "Orientation",
+                      "Tilt",
+                      "Tilt maze game"
+                    ],
+                    [
+                      "Location",
+                      "Where the phone is",
+                      "Map apps"
+                    ],
+                    [
+                      "Camera",
+                      "Pictures",
+                      "Photo apps"
+                    ],
+                    [
+                      "Microphone",
+                      "Sound",
+                      "Voice notes"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A modern phone has more sensors than early spacecraft!"
+                }
+              ]
+            },
+            {
+              "title": "Shake it",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when AccelerometerSensor1.Shaking\n  set global roll to random integer from 1 to 6\n  set imgDice.Picture to join \"dice\" get global roll \".png\"\n  call sndRoll.Play"
+                }
+              ]
+            },
+            {
+              "title": "Camera",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnPhoto.Click\n  call Camera1.TakePicture\n\nwhen Camera1.AfterPicture  image\n  set imgPreview.Picture to get image"
+                },
+                {
+                  "type": "warning",
+                  "text": "Always ask before photographing people. Never use location or camera features to track or film someone without permission."
+                },
+                {
+                  "type": "tip",
+                  "text": "Your phone will ask for permission to use the camera. That's a good thing!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Sensor app",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Sensor app",
+                  "text": "Use phone features.",
+                  "steps": [
+                    "Build shake-to-roll dice with images and a sound.",
+                    "Add a camera button that shows the photo in your app (photograph objects, not people).",
+                    "Test on a real device with the Companion."
+                  ],
+                  "deliverable": "Your sensor and camera app."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Using phone features**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Y5gmfdAyVoA",
+                  "caption": "How to change image on mobile shaking in MIT App Inventor [ Accelerometer Sensor ] — The Coding Bus"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the accelerometer",
+                    "Use the camera component",
+                    "Respect privacy when using sensors"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Phones have many sensors",
+                    "AccelerometerSensor.Shaking and Camera.TakePicture",
+                    "Ask permission and respect privacy"
+                  ],
+                  "tips": [
+                    "Sensors only work on a real device, not always in the emulator."
+                  ],
+                  "next": "Next: A quiz app",
+                  "closing": "Sensor scientist! 📡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which sensor detects shaking?",
+              "options": [
+                "Accelerometer",
+                "Camera",
+                "Microphone",
+                "Label"
+              ],
+              "answer": 0,
+              "why": "Accelerometer detects movement."
+            },
+            {
+              "q": "Which event runs after a photo is taken?",
+              "options": [
+                "Camera.AfterPicture",
+                "Button.Click",
+                "Clock.Timer",
+                "Screen.Initialize"
+              ],
+              "answer": 0,
+              "why": "AfterPicture gives you the image."
+            },
+            {
+              "q": "What should you do before photographing people?",
+              "options": [
+                "Ask their permission",
+                "Nothing",
+                "Hide",
+                "Post it straight away"
+              ],
+              "answer": 0,
+              "why": "Respect privacy."
+            },
+            {
+              "q": "Why does the phone ask permission for the camera?",
+              "options": [
+                "To protect your privacy",
+                "To slow you down",
+                "It's a bug",
+                "To delete photos"
+              ],
+              "answer": 0,
+              "why": "Permissions protect users."
+            },
+            {
+              "q": "Which app idea uses tilt?",
+              "options": [
+                "A tilt maze game",
+                "A calculator",
+                "A text editor",
+                "A clock"
+              ],
+              "answer": 0,
+              "why": "Orientation sensor."
+            }
+          ]
+        },
+        {
+          "title": "A quiz app",
+          "slides": [
+            {
+              "title": "A quiz app",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 4 · Lesson 2",
+                  "title": "A quiz app",
+                  "subtitle": "Build a quiz to help people learn.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Store questions and answers in lists",
+                    "Move through questions with an index",
+                    "Show a final score"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Data in lists",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "initialize global questions to make a list\n  \"Capital of Nigeria?\" \"5 x 6 = ?\" \"Largest planet?\"\ninitialize global answers to make a list\n  \"Abuja\" \"30\" \"Jupiter\"\ninitialize global index to 1\ninitialize global score to 0"
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep questions and answers in the same order so index 2 matches index 2!"
+                }
+              ]
+            },
+            {
+              "title": "Show and check",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "to showQuestion\n  set lblQuestion.Text to select list item  get global questions  get global index\n\nwhen btnSubmit.Click\n  if upcase txtAnswer.Text = upcase (select list item get global answers get global index)\n    then set global score to get global score + 1\n  set global index to get global index + 1\n  if get global index > length of list get global questions\n    then set lblQuestion.Text to join \"Done! Score: \" get global score\n    else call showQuestion"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'to showQuestion' is a **procedure**: App Inventor's version of a function."
+                }
+              ]
+            },
+            {
+              "title": "Make it better",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use buttons for multiple choice instead of typing",
+                    "Add a sound for right and wrong",
+                    "Shuffle the questions",
+                    "Save the best score with TinyDB"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Study buddy",
+                  "text": "Make a quiz on a school subject you're learning. Your app can help you revise!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Quiz app",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Quiz app",
+                  "text": "Build a quiz app.",
+                  "steps": [
+                    "Make lists of 5 questions and answers on a topic you know.",
+                    "Show one question at a time.",
+                    "Check answers and count the score.",
+                    "Show the final score at the end.",
+                    "Add one improvement."
+                  ],
+                  "deliverable": "Your working quiz app."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **A quiz app**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "7Sy6BQP4wTw",
+                  "caption": "Create Quiz Mobile App || MIT App Inventor || Lists || By Krishna Raghavendran — Krishna Raghavendran"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Store questions and answers in lists",
+                    "Move through questions with an index",
+                    "Show a final score"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Matching lists for questions and answers",
+                    "An index moves through the questions",
+                    "Procedures organise repeated blocks"
+                  ],
+                  "tips": [
+                    "Use upcase on both sides so capital letters don't matter."
+                  ],
+                  "next": "Next: A to-do app",
+                  "closing": "Quiz builder! ❓"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why keep questions and answers in the same order?",
+              "options": [
+                "So the same index matches them",
+                "To make it harder",
+                "It doesn't matter",
+                "To save battery"
+              ],
+              "answer": 0,
+              "why": "Matching indexes."
+            },
+            {
+              "q": "What is a procedure in App Inventor?",
+              "options": [
+                "A named set of blocks you can call (like a function)",
+                "A screen",
+                "A sound",
+                "A sensor"
+              ],
+              "answer": 0,
+              "why": "Procedures = functions."
+            },
+            {
+              "q": "What does upcase do?",
+              "options": [
+                "Turns text into capitals",
+                "Deletes text",
+                "Adds a question",
+                "Plays music"
+              ],
+              "answer": 0,
+              "why": "Makes comparisons ignore case."
+            },
+            {
+              "q": "When is the quiz finished?",
+              "options": [
+                "When the index is bigger than the number of questions",
+                "After 1 question",
+                "Never",
+                "When the phone is shaken"
+              ],
+              "answer": 0,
+              "why": "Index past the end."
+            },
+            {
+              "q": "Which is an improvement idea?",
+              "options": [
+                "Save the best score with TinyDB",
+                "Remove all questions",
+                "Hide the answers button",
+                "Make text tiny"
+              ],
+              "answer": 0,
+              "why": "Make it better!"
+            }
+          ]
+        },
+        {
+          "title": "A to-do app",
+          "slides": [
+            {
+              "title": "A to-do app",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 4 · Lesson 3",
+                  "title": "A to-do app",
+                  "subtitle": "Build an app people actually use every day.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add, show and delete tasks",
+                    "Save tasks with TinyDB",
+                    "Confirm before deleting"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "To-do features",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Type a task and tap Add",
+                    "See all tasks in a ListView",
+                    "Tap a task to delete it",
+                    "Tasks stay after closing the app"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "To-do apps are one of the most common first projects for app developers. Simple, but really useful!"
+                }
+              ]
+            },
+            {
+              "title": "Delete with a confirmation",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when ListView1.AfterPicking\n  call Notifier1.ShowChooseDialog\n    message \"Mark this task as done?\"\n    title \"Done?\"  button1 \"Yes\"  button2 \"No\"\n\nwhen Notifier1.AfterChoosing  choice\n  if get choice = \"Yes\"\n    then remove list item  get global tasks  ListView1.SelectionIndex\n         call TinyDB1.StoreValue \"tasks\" get global tasks\n         set ListView1.Elements to get global tasks"
+                },
+                {
+                  "type": "tip",
+                  "text": "A **Notifier** shows pop-up messages and questions."
+                }
+              ]
+            },
+            {
+              "title": "Don't allow empty tasks",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnAdd.Click\n  if not (is empty txtTask.Text)\n    then add items to list ...\n    else call Notifier1.ShowAlert \"Type a task first!\""
+                },
+                {
+                  "type": "warning",
+                  "text": "Always confirm before deleting. Users tap things by accident!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! To-do app",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "To-do app",
+                  "text": "Build a complete to-do app.",
+                  "steps": [
+                    "Add tasks from a TextBox.",
+                    "Show them in a ListView.",
+                    "Tap to delete, with a confirmation dialog.",
+                    "Save and load with TinyDB.",
+                    "Block empty tasks."
+                  ],
+                  "deliverable": "Your to-do app."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **A to-do app**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "iDN3R_gtIG8",
+                  "caption": "To do List App MIT App Inventor | ListView in MIT App Inventor | tinyDB | Add Update Delete Load — Obsidian Soft"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add, show and delete tasks",
+                    "Save tasks with TinyDB",
+                    "Confirm before deleting"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Add, show, delete and save",
+                    "Notifier for alerts and confirmations",
+                    "Block empty input; confirm deletes"
+                  ],
+                  "tips": [
+                    "Use the app yourself for a week and note what's missing."
+                  ],
+                  "next": "Next: Getting live data from the internet",
+                  "closing": "Productivity pro! ✅"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which component shows pop-up messages?",
+              "options": [
+                "Notifier",
+                "Label",
+                "Clock",
+                "Image"
+              ],
+              "answer": 0,
+              "why": "Notifier shows dialogs."
+            },
+            {
+              "q": "Why confirm before deleting?",
+              "options": [
+                "Users tap things by accident",
+                "To slow users down",
+                "It's required by law",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Prevent mistakes."
+            },
+            {
+              "q": "Which tells you which ListView item was tapped?",
+              "options": [
+                "SelectionIndex",
+                "Text",
+                "Picture",
+                "Width"
+              ],
+              "answer": 0,
+              "why": "SelectionIndex is the position."
+            },
+            {
+              "q": "What keeps tasks after the app closes?",
+              "options": [
+                "TinyDB",
+                "A global variable",
+                "A Label",
+                "A Clock"
+              ],
+              "answer": 0,
+              "why": "TinyDB persists data."
+            },
+            {
+              "q": "What should happen if the task box is empty?",
+              "options": [
+                "Show an alert asking for a task",
+                "Add an empty task",
+                "Crash",
+                "Delete all tasks"
+              ],
+              "answer": 0,
+              "why": "Validate input."
+            }
+          ]
+        },
+        {
+          "title": "Getting live data from the internet",
+          "slides": [
+            {
+              "title": "Getting live data from the internet",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 4 · Lesson 4",
+                  "title": "Getting live data from the internet",
+                  "subtitle": "Make your app show real, live information.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what an API is",
+                    "Use the Web component",
+                    "Handle data and errors safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is an API?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An **API** lets your app ask another computer for data, like weather, facts or exchange rates."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Your app sends a request to a web address (URL).",
+                    "The server sends back data, often as **JSON**.",
+                    "Your app picks out what it needs and shows it."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Weather apps, maps and sports scores all use APIs to get live data."
+                }
+              ]
+            },
+            {
+              "title": "The Web component",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when btnFetch.Click\n  set Web1.Url to \"(the API address your tutor gives you)\"\n  call Web1.Get\n\nwhen Web1.GotText  url responseCode responseType responseContent\n  if get responseCode = 200\n    then set lblResult.Text to get responseContent\n    else set lblResult.Text to \"Couldn't load data. Try again.\""
+                },
+                {
+                  "type": "tip",
+                  "text": "Code 200 means 'OK'. Anything else means something went wrong."
+                }
+              ]
+            },
+            {
+              "title": "JSON and safety",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "{ \"city\": \"Lagos\", \"temp\": 31, \"sky\": \"sunny\" }"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Use **Web1.JsonTextDecode** to turn JSON into lists you can read."
+                },
+                {
+                  "type": "warning",
+                  "text": "Some APIs need a secret 'key'. Never share API keys or put them in apps you share publicly. Use only the free, safe APIs your tutor provides."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Live data",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Live data",
+                  "text": "Fetch live data.",
+                  "steps": [
+                    "Use the API your tutor provides (e.g. weather or fun facts).",
+                    "Fetch data when a button is tapped.",
+                    "Show the result in a label.",
+                    "Show a friendly message if it fails (turn off Wi-Fi to test!)."
+                  ],
+                  "deliverable": "Your app showing live data, with error handling."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Getting live data from the internet**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "zQoXPhAr1bA",
+                  "caption": "MIT App Inventor Weather App | No Extension | Weather API #appinventor #mitappinventor #appinventor2 — Obsidian Soft"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what an API is",
+                    "Use the Web component",
+                    "Handle data and errors safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "APIs let apps request data from servers",
+                    "Web.Get then Web.GotText; check code 200",
+                    "Never share API keys; handle errors"
+                  ],
+                  "tips": [
+                    "Test what happens with no internet."
+                  ],
+                  "next": "Next: Making it easy to use",
+                  "closing": "Data fetcher! 🌦️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an API?",
+              "options": [
+                "A way for apps to ask another computer for data",
+                "A type of screen",
+                "A phone sensor",
+                "A game"
+              ],
+              "answer": 0,
+              "why": "Apps talk to servers through APIs."
+            },
+            {
+              "q": "What does response code 200 mean?",
+              "options": [
+                "OK, it worked",
+                "Error",
+                "Not found",
+                "Too slow"
+              ],
+              "answer": 0,
+              "why": "200 = success."
+            },
+            {
+              "q": "What format is API data often in?",
+              "options": [
+                "JSON",
+                "MP3",
+                "PNG",
+                "DOCX"
+              ],
+              "answer": 0,
+              "why": "JSON is common."
+            },
+            {
+              "q": "What should you never share publicly?",
+              "options": [
+                "API keys",
+                "Your app's name",
+                "A screenshot",
+                "Your favourite colour"
+              ],
+              "answer": 0,
+              "why": "Keys are secrets."
+            },
+            {
+              "q": "How can you test error handling?",
+              "options": [
+                "Turn off Wi-Fi and try",
+                "Never test it",
+                "Delete the app",
+                "Shake the phone"
+              ],
+              "answer": 0,
+              "why": "Simulate a failure."
+            }
+          ]
+        },
+        {
+          "title": "Making it easy to use",
+          "slides": [
+            {
+              "title": "Making it easy to use",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 4 · Lesson 5",
+                  "title": "Making it easy to use",
+                  "subtitle": "If it's hard to use, people won't use it.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Apply UX tips to app screens",
+                    "Design for small screens and thumbs",
+                    "Give users clear feedback"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Easy-to-use checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "One main action per screen",
+                    "Big buttons (easy to tap with a thumb)",
+                    "Clear labels ('Save task', not 'Go')",
+                    "Readable text (16+)",
+                    "Consistent colours and layout",
+                    "Feedback after every action"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers say good design is invisible: you only notice design when it's bad!"
+                }
+              ]
+            },
+            {
+              "title": "Feedback",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Action",
+                    "Feedback"
+                  ],
+                  "rows": [
+                    [
+                      "Saved",
+                      "'Task saved ✅' (Notifier.ShowAlert)"
+                    ],
+                    [
+                      "Loading",
+                      "'Loading…' label"
+                    ],
+                    [
+                      "Error",
+                      "Friendly message explaining what to do"
+                    ],
+                    [
+                      "Deleted",
+                      "Confirmation first"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Users should never wonder 'Did that work?'"
+                }
+              ]
+            },
+            {
+              "title": "Thumb zone",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "On phones, the bottom middle is easiest to reach with a thumb. Put important buttons there!"
+                },
+                {
+                  "type": "example",
+                  "title": "Before and after",
+                  "text": "Before: tiny 'OK' button at the top corner. After: a big 'Save task' button at the bottom, in your accent colour."
+                },
+                {
+                  "type": "warning",
+                  "text": "Make sure colours have strong contrast, and don't rely on colour alone to show meaning."
+                }
+              ]
+            },
+            {
+              "title": "Try it! UX makeover",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "UX makeover",
+                  "text": "Improve one of your apps.",
+                  "steps": [
+                    "Choose your quiz or to-do app.",
+                    "Check it against the easy-to-use checklist.",
+                    "Make 5 improvements (bigger buttons, clearer labels, feedback messages…).",
+                    "Ask someone to try it and compare with the old version."
+                  ],
+                  "deliverable": "Your before/after screenshots and 5 improvements."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Making it easy to use**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "gyxys58yTZU",
+                  "caption": "10 Tips To Improve Your Mobile App UX Design — GAIN Experience"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Apply UX tips to app screens",
+                    "Design for small screens and thumbs",
+                    "Give users clear feedback"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "One main action, big buttons, clear labels",
+                    "Always give feedback",
+                    "Important buttons in the thumb zone"
+                  ],
+                  "tips": [
+                    "Watch someone use your app without helping."
+                  ],
+                  "next": "Next module: Your App Project",
+                  "closing": "Module 4 complete! Your apps are smart and easy to use! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which button label is clearer?",
+              "options": [
+                "'Save task'",
+                "'Go'",
+                "'OK?'",
+                "'X'"
+              ],
+              "answer": 0,
+              "why": "Say exactly what happens."
+            },
+            {
+              "q": "Where is easiest to reach with your thumb?",
+              "options": [
+                "The bottom middle of the screen",
+                "The top corners",
+                "Off the screen",
+                "Behind the phone"
+              ],
+              "answer": 0,
+              "why": "The thumb zone."
+            },
+            {
+              "q": "Why give feedback after actions?",
+              "options": [
+                "So users know it worked",
+                "To slow users down",
+                "It's decoration",
+                "To add ads"
+              ],
+              "answer": 0,
+              "why": "Never leave users guessing."
+            },
+            {
+              "q": "What does 'good design is invisible' mean?",
+              "options": [
+                "You only notice design when it's bad",
+                "Designs should be see-through",
+                "Don't use colours",
+                "Hide all buttons"
+              ],
+              "answer": 0,
+              "why": "Good design feels natural."
+            },
+            {
+              "q": "How many main actions per screen?",
+              "options": [
+                "One",
+                "Ten",
+                "None",
+                "As many as fit"
+              ],
+              "answer": 0,
+              "why": "Focus each screen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Your App Project",
+      "summary": "Plan, build, test with real users, improve, and present your own app on demo day.",
+      "lessons": [
+        {
+          "title": "Plan",
+          "slides": [
+            {
+              "title": "Plan",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 5 · Lesson 1",
+                  "title": "Plan",
+                  "subtitle": "Your app, your idea. Let's plan it properly.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose your final app idea",
+                    "Write a one-page app plan",
+                    "Sketch your screens and events"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Choose your idea",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Use your idea from Module 1, or a new one. It should solve a real problem for real people."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Solves a real problem",
+                    "Can be built in 2 lessons",
+                    "Uses at least 2 skills from Modules 2–4 (lists, TinyDB, sensors, API…)",
+                    "Safe: no chatting, payments or personal data"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "One-page app plan",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Section",
+                    "Write…"
+                  ],
+                  "rows": [
+                    [
+                      "Name",
+                      "Your app's name"
+                    ],
+                    [
+                      "Purpose",
+                      "'Helps WHO do WHAT so they BENEFIT'"
+                    ],
+                    [
+                      "Users",
+                      "Who it's for"
+                    ],
+                    [
+                      "Must-haves",
+                      "3–4 features"
+                    ],
+                    [
+                      "Screens",
+                      "Sketches with arrows"
+                    ],
+                    [
+                      "Events",
+                      "Event → reaction table"
+                    ],
+                    [
+                      "Data",
+                      "What it saves (TinyDB tags)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Your plan is your map. Check it every lesson!"
+                }
+              ]
+            },
+            {
+              "title": "Plan the data",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Decide what your app remembers and how:"
+                },
+                {
+                  "type": "code",
+                  "text": "TinyDB tags:\n  \"tasks\"     → list of homework items\n  \"bestScore\" → number"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real app teams spend lots of time planning before writing any code."
+                }
+              ]
+            },
+            {
+              "title": "Try it! App plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "App plan",
+                  "text": "Plan your final app.",
+                  "steps": [
+                    "Choose your idea and check it against the checklist.",
+                    "Fill in the one-page app plan.",
+                    "Sketch screens with arrows.",
+                    "Write your event table and data plan.",
+                    "Get your tutor's OK."
+                  ],
+                  "deliverable": "Your approved one-page app plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Plan**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "x6iJ7fHfQY0",
+                  "caption": "Day 1: How to come up with a strong app idea in 15 mins! — Tara Reed"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose your final app idea",
+                    "Write a one-page app plan",
+                    "Sketch your screens and events"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Pick a safe, real, buildable idea",
+                    "Plan purpose, users, features, screens, events and data",
+                    "Get your tutor's OK"
+                  ],
+                  "tips": [
+                    "Keep it small enough to finish."
+                  ],
+                  "next": "Next: Build",
+                  "closing": "App planner! 🗒️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should your final app do?",
+              "options": [
+                "Solve a real problem for real people",
+                "Copy a famous app",
+                "Collect personal data",
+                "Chat with strangers"
+              ],
+              "answer": 0,
+              "why": "Real problems, safely."
+            },
+            {
+              "q": "What does an event table show?",
+              "options": [
+                "Which event causes which reaction",
+                "Your score",
+                "Your password",
+                "Screen colours only"
+              ],
+              "answer": 0,
+              "why": "Event → reaction."
+            },
+            {
+              "q": "Why plan TinyDB tags?",
+              "options": [
+                "To know what your app saves and how",
+                "It's decoration",
+                "Tags are illegal",
+                "To slow the app"
+              ],
+              "answer": 0,
+              "why": "Plan your data."
+            },
+            {
+              "q": "How many must-have features?",
+              "options": [
+                "3–4",
+                "30",
+                "0",
+                "100"
+              ],
+              "answer": 0,
+              "why": "Keep it focused."
+            },
+            {
+              "q": "Who should approve your plan?",
+              "options": [
+                "Your tutor",
+                "A stranger online",
+                "Nobody",
+                "An app store"
+              ],
+              "answer": 0,
+              "why": "Check with your tutor."
+            }
+          ]
+        },
+        {
+          "title": "Build",
+          "slides": [
+            {
+              "title": "Build",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 5 · Lesson 2",
+                  "title": "Build",
+                  "subtitle": "Turn your plan into a working app.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build screens in the Designer",
+                    "Program must-haves one at a time",
+                    "Test live as you build"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Build order",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Designer: lay out all screens.",
+                    "Rename every component clearly.",
+                    "Blocks: the first must-have.",
+                    "Test it live with the Companion.",
+                    "Next must-have… repeat!",
+                    "Save data (TinyDB) last."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use File → Save project as… to keep versions (MyApp_v1, MyApp_v2)."
+                }
+              ]
+            },
+            {
+              "title": "Stay organised",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Right-click blocks → Collapse to tidy up",
+                    "Right-click → Add comment to explain tricky parts",
+                    "Use procedures for repeated blocks",
+                    "Line blocks up neatly"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Programmers spend more time reading code than writing it. Tidy blocks save you time!"
+                }
+              ]
+            },
+            {
+              "title": "Stuck?",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Is the event block the right one?",
+                    "Is the component name correct?",
+                    "Is a block disabled or loose (not attached)?",
+                    "Look for warning and error triangles on blocks",
+                    "Use 'Try 3 before me', then ask with a specific question"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "If a block has a red error triangle, hover over it to see what's wrong."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Build day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Build day",
+                  "text": "Build your app's core.",
+                  "steps": [
+                    "Build all screens in the Designer.",
+                    "Program your must-haves one at a time, testing each.",
+                    "Save a version.",
+                    "Note what's working and what's next."
+                  ],
+                  "deliverable": "Version 1 of your app with must-haves working."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "WxcTz28yEfU",
+                  "caption": "Build a Mobile App in 10 Minutes : MIT App Inventor Button Click Tutorial — Flourish Field"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build screens in the Designer",
+                    "Program must-haves one at a time",
+                    "Test live as you build"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Designer first, then blocks, one feature at a time",
+                    "Test live after every feature",
+                    "Keep blocks tidy and save versions"
+                  ],
+                  "tips": [
+                    "Save as a new version at the end of every lesson."
+                  ],
+                  "next": "Next: Test with real users",
+                  "closing": "Builder mode! 🏗️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you do after programming each feature?",
+              "options": [
+                "Test it live",
+                "Delete it",
+                "Start a new app",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Test as you go."
+            },
+            {
+              "q": "How can you keep versions?",
+              "options": [
+                "Save project as… MyApp_v2",
+                "Never save",
+                "Delete old ones",
+                "Email it to strangers"
+              ],
+              "answer": 0,
+              "why": "Versions are a safety net."
+            },
+            {
+              "q": "What does a red triangle on a block mean?",
+              "options": [
+                "There's an error",
+                "It's finished",
+                "It's a comment",
+                "It's a sound"
+              ],
+              "answer": 0,
+              "why": "Hover to see the problem."
+            },
+            {
+              "q": "Why add comments to blocks?",
+              "options": [
+                "To explain tricky parts",
+                "To make the app slower",
+                "To hide blocks",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Comments help understanding."
+            },
+            {
+              "q": "What should you build first?",
+              "options": [
+                "The must-have features",
+                "Decorations",
+                "Nice-to-haves",
+                "An app store page"
+              ],
+              "answer": 0,
+              "why": "Must-haves first."
+            }
+          ]
+        },
+        {
+          "title": "Test with real users",
+          "slides": [
+            {
+              "title": "Test with real users",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 5 · Lesson 3",
+                  "title": "Test with real users",
+                  "subtitle": "Real people will find what you missed.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Run a usability test",
+                    "Write tasks for testers",
+                    "Record problems clearly"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Usability testing",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **usability test** is watching real people try to do tasks with your app."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Give the tester a task: 'Add a homework item for Friday.'",
+                    "Ask them to think out loud.",
+                    "Watch quietly; don't help!",
+                    "Write down where they hesitate or get confused.",
+                    "Ask: 'What was easy? What was hard?'"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Testing with just a handful of people usually finds many of the biggest problems."
+                }
+              ]
+            },
+            {
+              "title": "Recording problems",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Where",
+                    "How bad?"
+                  ],
+                  "rows": [
+                    [
+                      "Didn't see the Add button",
+                      "Home screen",
+                      "High"
+                    ],
+                    [
+                      "Didn't know task was saved",
+                      "After Add",
+                      "Medium"
+                    ],
+                    [
+                      "Text a bit small",
+                      "List",
+                      "Low"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write what people **did**, not just what they said."
+                }
+              ]
+            },
+            {
+              "title": "Who to test with",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Family members",
+                    "Friends and classmates",
+                    "Your DGG class (in live sessions)"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Test with people you know, with their permission. Your test app shouldn't collect anyone's personal information."
+                }
+              ]
+            },
+            {
+              "title": "Try it! User test",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "User test",
+                  "text": "Test your app with real people.",
+                  "steps": [
+                    "Write 3 tasks for testers.",
+                    "Test with 2–3 people, watching quietly.",
+                    "Record every problem with where and how bad.",
+                    "Ask what was easy and hard."
+                  ],
+                  "deliverable": "Your test tasks and problem table."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Test with real users**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "OlbdIXLunt4",
+                  "caption": "Paper Prototyping: How to Create & Usability-Test Simple UI Prototypes (40 min tutorial) — NNgroup"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Run a usability test",
+                    "Write tasks for testers",
+                    "Record problems clearly"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Watch real people do real tasks",
+                    "Think out loud; don't help",
+                    "Record problems with location and severity"
+                  ],
+                  "tips": [
+                    "Thank your testers!"
+                  ],
+                  "next": "Next: Improve",
+                  "closing": "User tester! 🧪"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a usability test?",
+              "options": [
+                "Watching real people try tasks with your app",
+                "Testing the battery",
+                "Deleting bugs automatically",
+                "A spelling test"
+              ],
+              "answer": 0,
+              "why": "Watch real use."
+            },
+            {
+              "q": "Should you help testers during the test?",
+              "options": [
+                "No, watch quietly",
+                "Yes, every step",
+                "Do the task for them",
+                "Leave"
+              ],
+              "answer": 0,
+              "why": "Confusion shows problems."
+            },
+            {
+              "q": "What does 'think out loud' mean?",
+              "options": [
+                "Testers say what they're thinking as they use the app",
+                "Shout at the app",
+                "Sing",
+                "Stay silent"
+              ],
+              "answer": 0,
+              "why": "It reveals their thinking."
+            },
+            {
+              "q": "What should you record for each problem?",
+              "options": [
+                "What it is, where, and how bad",
+                "Only the tester's name",
+                "Nothing",
+                "Their phone number"
+              ],
+              "answer": 0,
+              "why": "Clear problem notes."
+            },
+            {
+              "q": "Who should you test with?",
+              "options": [
+                "People you know, with permission",
+                "Strangers online",
+                "Nobody",
+                "Only yourself"
+              ],
+              "answer": 0,
+              "why": "Keep it safe."
+            }
+          ]
+        },
+        {
+          "title": "Improve",
+          "slides": [
+            {
+              "title": "Improve",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 5 · Lesson 4",
+                  "title": "Improve",
+                  "subtitle": "Turn feedback into a better app.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Prioritise problems",
+                    "Fix the most important issues",
+                    "Add a nice-to-have if time allows"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Prioritise",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Priority",
+                    "Fix…"
+                  ],
+                  "rows": [
+                    [
+                      "High",
+                      "Stops people finishing tasks: fix first!"
+                    ],
+                    [
+                      "Medium",
+                      "Confusing or annoying: fix next"
+                    ],
+                    [
+                      "Low",
+                      "Small polish: fix if time allows"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Fixing one big problem is worth more than ten tiny ones."
+                }
+              ]
+            },
+            {
+              "title": "The improve loop",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Pick the top problem.",
+                    "Decide on a fix.",
+                    "Make the change.",
+                    "Test it again.",
+                    "Tick it off ✅"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Apps on your phone get updated often. Teams keep improving them based on feedback!"
+                }
+              ]
+            },
+            {
+              "title": "Nice-to-haves",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Only once high and medium problems are fixed, add a nice-to-have from your plan."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Sounds and feedback messages",
+                    "An app icon",
+                    "A settings screen",
+                    "Dark colours option"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Version notes",
+                  "text": "Write 'What's new in v2': 'Bigger Add button, saved messages, new app icon.'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Version 2",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Version 2",
+                  "text": "Improve your app.",
+                  "steps": [
+                    "Sort your problems into high, medium and low.",
+                    "Fix all high problems and at least 2 medium.",
+                    "Add one nice-to-have.",
+                    "Retest with one person.",
+                    "Write 'What's new in v2'."
+                  ],
+                  "deliverable": "Version 2 of your app and your 'What's new' notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Improve**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "YY7fAbepxfg",
+                  "caption": "My Top 10 UX Quick Tips to Instantly Improve the User-Friendliness of Your Mobile App — Philipp Lackner"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Prioritise problems",
+                    "Fix the most important issues",
+                    "Add a nice-to-have if time allows"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "High → medium → low priority",
+                    "Fix, test, tick off",
+                    "Nice-to-haves only after big fixes"
+                  ],
+                  "tips": [
+                    "Retest after fixing."
+                  ],
+                  "next": "Next: Demo day",
+                  "closing": "Improver! 🔧"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which problems should you fix first?",
+              "options": [
+                "High priority ones that stop people finishing tasks",
+                "Tiny polish",
+                "None",
+                "Random ones"
+              ],
+              "answer": 0,
+              "why": "Biggest impact first."
+            },
+            {
+              "q": "What comes after making a fix?",
+              "options": [
+                "Test it again",
+                "Delete the app",
+                "Skip testing",
+                "Start a new app"
+              ],
+              "answer": 0,
+              "why": "Always retest."
+            },
+            {
+              "q": "When should you add nice-to-haves?",
+              "options": [
+                "After the big problems are fixed",
+                "First",
+                "Never",
+                "Instead of fixing"
+              ],
+              "answer": 0,
+              "why": "Fix first, then add."
+            },
+            {
+              "q": "Why do apps get updated?",
+              "options": [
+                "Teams improve them based on feedback",
+                "To annoy users",
+                "By accident",
+                "They don't"
+              ],
+              "answer": 0,
+              "why": "Continuous improvement."
+            },
+            {
+              "q": "What are version notes?",
+              "options": [
+                "A short list of what's new or fixed",
+                "Your password",
+                "A sound file",
+                "A bug"
+              ],
+              "answer": 0,
+              "why": "They explain changes."
+            }
+          ]
+        },
+        {
+          "title": "Demo day",
+          "slides": [
+            {
+              "title": "Demo day",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Make Your Own App · Module 5 · Lesson 5",
+                  "title": "Demo day",
+                  "subtitle": "Show the world what you built!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Present your app in 2–3 minutes",
+                    "Do a live demo",
+                    "Reflect on your journey"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your demo",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Problem**: who has it and why it matters.",
+                    "**Solution**: your app in one sentence.",
+                    "**Live demo**: show the main task.",
+                    "**Behind the scenes**: one block section you're proud of.",
+                    "**Testing**: what users taught you and what you changed.",
+                    "**Next**: version 3 ideas."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Start with the problem. People care about problems before solutions!"
+                }
+              ]
+            },
+            {
+              "title": "Demo tips",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "App open on the device before you start",
+                    "Screen sharing or emulator ready",
+                    "Practised 3 times",
+                    "Backup screenshots or a recording",
+                    "If it breaks: smile, show the backup, keep going"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Startup founders do 'demo days' to show their apps to investors, just like this!"
+                }
+              ]
+            },
+            {
+              "title": "Reflect",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You went from an idea to a real, tested app. That's what app developers do! 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What are you most proud of?",
+                    "What was hardest?",
+                    "What will you build next?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Publishing apps to app stores needs an adult account and has its own rules. Keep your app for family and class unless a parent decides otherwise."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Demo day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Demo day",
+                  "text": "Present your app.",
+                  "steps": [
+                    "Write your 6-part demo notes.",
+                    "Practise 3 times with a timer.",
+                    "Present in your live class.",
+                    "Write your reflection."
+                  ],
+                  "deliverable": "Your demo presentation and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Demo day**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "UPMC3nSZLpE",
+                  "caption": "CS SmartKids Coding Showcase - AI, Python Project Demos by the Kids for the Kids — CellStrat"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Present your app in 2–3 minutes",
+                    "Do a live demo",
+                    "Reflect on your journey"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Problem, solution, demo, behind the scenes, testing, next",
+                    "Prepare backups",
+                    "Reflect and celebrate"
+                  ],
+                  "tips": [
+                    "Keep your app. It's part of your portfolio!"
+                  ],
+                  "next": "Next: your next Main track, or keep improving your app!",
+                  "closing": "You're an app maker! Keep building! 📱"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you start your demo with?",
+              "options": [
+                "The problem your app solves",
+                "Your password",
+                "The last screen",
+                "A random fact"
+              ],
+              "answer": 0,
+              "why": "Problems hook people."
+            },
+            {
+              "q": "What's a good demo backup?",
+              "options": [
+                "Screenshots or a recording",
+                "Nothing",
+                "Someone else's app",
+                "A blank screen"
+              ],
+              "answer": 0,
+              "why": "Always have a backup."
+            },
+            {
+              "q": "What should the 'testing' part include?",
+              "options": [
+                "What users taught you and what you changed",
+                "Nothing",
+                "Testers' phone numbers",
+                "Only praise"
+              ],
+              "answer": 0,
+              "why": "Show you listened."
+            },
+            {
+              "q": "Who are demo days common for?",
+              "options": [
+                "Startups showing apps to investors",
+                "Nobody",
+                "Only teachers",
+                "Only gamers"
+              ],
+              "answer": 0,
+              "why": "Real-world practice!"
+            },
+            {
+              "q": "What does publishing to an app store need?",
+              "options": [
+                "An adult account and following store rules",
+                "Nothing",
+                "Just a button press by anyone",
+                "A Scratch account"
+              ],
+              "answer": 0,
+              "why": "It's a parent's decision."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

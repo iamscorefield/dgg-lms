@@ -1,0 +1,5316 @@
+{
+  "slug": "teen-cyber-heroes",
+  "course": {
+    "title": "Cyber Heroes",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Learn how hackers are stopped, and protect yourself and others online. Ethics first. Ages 12+.",
+    "full_description": "For kids and teens: become a Cyber Hero! Learn how cyber attacks work and how they're stopped, lock down your own accounts, spot scams and fake websites, crack secret codes, solve safe practice puzzles, and make a safety guide for your family.\n\nFor parents: a Main track in cyber security basics, taught ethics first. Your child learns strong passwords, 2-step sign-in, safe Wi-Fi, updates and backups; how to spot phishing, fake websites and social engineering; what to do if an account is hacked; and the basics of codes, encryption and hashing, including a simple code program in Python. Every lesson stresses one rule: never test or access any system without permission, because it is illegal. Practice puzzles use safe, legal training sites only, with your OK. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Explain the main cyber threats and how they're stopped",
+      "Protect accounts with strong passwords, 2-step sign-in and backups",
+      "Spot phishing, fake websites and scams",
+      "Know what to do if an account is hacked",
+      "Understand codes, encryption and hashing, and build a code program",
+      "Act ethically and legally: never without permission"
+    ]
+  },
+  "modules": [
+    {
+      "title": "The Cyber World",
+      "summary": "What cyber security is, good hackers vs bad hackers, the main threats, real cyber stories, and cyber careers.",
+      "lessons": [
+        {
+          "title": "What is cyber security?",
+          "slides": [
+            {
+              "title": "What is cyber security?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 1 · Lesson 1",
+                  "title": "What is cyber security?",
+                  "subtitle": "Protecting people, devices and data from online harm.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain cyber security",
+                    "Name what we protect",
+                    "Know the Cyber Hero promise"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cyber security",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Cyber security** means protecting computers, phones, networks and data from attacks, damage and theft."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "We protect…",
+                    "Examples"
+                  ],
+                  "rows": [
+                    [
+                      "Devices",
+                      "Phones, laptops, tablets"
+                    ],
+                    [
+                      "Accounts",
+                      "Email, games, school apps"
+                    ],
+                    [
+                      "Data",
+                      "Photos, messages, passwords"
+                    ],
+                    [
+                      "People",
+                      "You, your family, your friends"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The CIA triad",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Letter",
+                    "Means",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "C: Confidentiality",
+                      "Only the right people can see it",
+                      "Your private messages"
+                    ],
+                    [
+                      "I: Integrity",
+                      "Nobody changes it secretly",
+                      "Your exam results"
+                    ],
+                    [
+                      "A: Availability",
+                      "It works when you need it",
+                      "Your school website"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Security experts use the 'CIA triad' to think about protecting everything, from your phone to a bank!"
+                }
+              ]
+            },
+            {
+              "title": "The Cyber Hero promise",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "I protect myself and others",
+                    "I never access anything without permission",
+                    "I report problems to a trusted adult",
+                    "I use my skills to help, never to harm"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Breaking into accounts, devices or networks without permission is a crime in Nigeria and most countries, even 'just for fun'."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Cyber check-up",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Cyber check-up",
+                  "text": "Map what you protect.",
+                  "steps": [
+                    "List the devices and accounts you use (no passwords!).",
+                    "For each, write what data it holds.",
+                    "Mark which matters most to keep private.",
+                    "Write the Cyber Hero promise and sign it."
+                  ],
+                  "deliverable": "Your list and your signed promise."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What is cyber security?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "jUFvvwPaipQ",
+                  "caption": "Cybersecurity Explained for Kids! — Network Zeal with Rajeev"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain cyber security",
+                    "Name what we protect",
+                    "Know the Cyber Hero promise"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Cyber security protects devices, accounts, data and people",
+                    "Confidentiality, integrity, availability",
+                    "Never without permission"
+                  ],
+                  "tips": [
+                    "Never write real passwords in your notes."
+                  ],
+                  "next": "Next: Good hackers vs bad hackers",
+                  "closing": "Cyber Hero recruit! 🛡️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is cyber security?",
+              "options": [
+                "Protecting devices, networks and data from harm",
+                "A video game",
+                "A type of phone",
+                "Breaking into computers"
+              ],
+              "answer": 0,
+              "why": "Protection."
+            },
+            {
+              "q": "What does the C in the CIA triad stand for?",
+              "options": [
+                "Confidentiality",
+                "Computer",
+                "Code",
+                "Camera"
+              ],
+              "answer": 0,
+              "why": "Only the right people see it."
+            },
+            {
+              "q": "What does Integrity mean?",
+              "options": [
+                "Nobody changes data secretly",
+                "Data is pretty",
+                "Data is fast",
+                "Data is deleted"
+              ],
+              "answer": 0,
+              "why": "Unchanged data."
+            },
+            {
+              "q": "Is accessing someone's account without permission OK if it's 'just for fun'?",
+              "options": [
+                "No, it's a crime",
+                "Yes",
+                "Only friends' accounts",
+                "Only on weekends"
+              ],
+              "answer": 0,
+              "why": "Never without permission."
+            },
+            {
+              "q": "Who should you report problems to?",
+              "options": [
+                "A trusted adult",
+                "Nobody",
+                "A stranger online",
+                "The attacker"
+              ],
+              "answer": 0,
+              "why": "Tell a trusted adult."
+            }
+          ]
+        },
+        {
+          "title": "Good hackers vs bad hackers",
+          "slides": [
+            {
+              "title": "Good hackers vs bad hackers",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 1 · Lesson 2",
+                  "title": "Good hackers vs bad hackers",
+                  "subtitle": "The difference is permission and purpose.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain white, black and grey hat hackers",
+                    "Explain why permission matters",
+                    "Describe ethical hacking"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hat colours",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Permission?",
+                    "Purpose"
+                  ],
+                  "rows": [
+                    [
+                      "White hat",
+                      "Yes, always",
+                      "Find and fix weaknesses to protect people"
+                    ],
+                    [
+                      "Black hat",
+                      "No",
+                      "Steal, damage or cheat: a crime"
+                    ],
+                    [
+                      "Grey hat",
+                      "No",
+                      "May not mean harm, but it's still illegal"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "The difference isn't the skills. It's **permission** and **purpose**."
+                }
+              ]
+            },
+            {
+              "title": "Ethical hacking",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Companies hire security testers to find weaknesses before criminals do",
+                    "They sign agreements that say exactly what they're allowed to test",
+                    "They report what they find so it gets fixed",
+                    "Some companies run 'bug bounties' that reward people for reporting problems responsibly"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some big tech companies pay rewards to people who responsibly report security bugs!"
+                }
+              ]
+            },
+            {
+              "title": "Grey is not OK",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Not OK",
+                  "text": "'I logged into my school's system to show them it was weak.' Even with good intentions, that's unauthorised access, and it's illegal."
+                },
+                {
+                  "type": "warning",
+                  "text": "If you find a problem by accident, stop, don't explore further, and tell a trusted adult or the owner straight away."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Hat sorter",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Hat sorter",
+                  "text": "Sort the hackers.",
+                  "steps": [
+                    "Your tutor gives 6 short scenarios (or write your own).",
+                    "Label each white, black or grey hat.",
+                    "For each grey or black hat, write what they should have done instead.",
+                    "Discuss in class."
+                  ],
+                  "deliverable": "Your labelled scenarios with better choices."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Good hackers vs bad hackers**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Hd21jfignWE",
+                  "caption": "Black Hat, White Hat, Grey Hat Hackers Explained | Cybersecurity 101 👨‍💻 — CSE Society"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain white, black and grey hat hackers",
+                    "Explain why permission matters",
+                    "Describe ethical hacking"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "White hat: permission + protect",
+                    "Black hat: crime",
+                    "Grey hat: still illegal; found a problem? Stop and tell"
+                  ],
+                  "tips": [
+                    "Permission + purpose."
+                  ],
+                  "next": "Next: The main threats",
+                  "closing": "Ethics expert! 🎩"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes a hacker a 'white hat'?",
+              "options": [
+                "Permission and a protective purpose",
+                "Wearing a white hat",
+                "Being very fast",
+                "Using a laptop"
+              ],
+              "answer": 0,
+              "why": "Permission + purpose."
+            },
+            {
+              "q": "Is grey hat hacking legal?",
+              "options": [
+                "No, it's still unauthorised",
+                "Yes",
+                "Only at school",
+                "Only on Sundays"
+              ],
+              "answer": 0,
+              "why": "No permission = illegal."
+            },
+            {
+              "q": "What is a bug bounty?",
+              "options": [
+                "A reward for responsibly reporting security bugs",
+                "A pest-control service",
+                "A video game prize",
+                "A virus"
+              ],
+              "answer": 0,
+              "why": "Rewards for reporting."
+            },
+            {
+              "q": "You find a security problem by accident. What should you do?",
+              "options": [
+                "Stop and tell a trusted adult or the owner",
+                "Explore further",
+                "Tell everyone online",
+                "Use it"
+              ],
+              "answer": 0,
+              "why": "Stop and report."
+            },
+            {
+              "q": "What do ethical hackers do with what they find?",
+              "options": [
+                "Report it so it gets fixed",
+                "Sell it",
+                "Keep it secret",
+                "Use it to cheat"
+              ],
+              "answer": 0,
+              "why": "Report and fix."
+            }
+          ]
+        },
+        {
+          "title": "The main threats",
+          "slides": [
+            {
+              "title": "The main threats",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 1 · Lesson 3",
+                  "title": "The main threats",
+                  "subtitle": "Scams, phishing and malware: know your enemy.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Name the main cyber threats",
+                    "Explain how each one works",
+                    "Match threats to defences"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Threat guide",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Threat",
+                    "What it is"
+                  ],
+                  "rows": [
+                    [
+                      "Phishing",
+                      "Fake messages that trick you into clicking or sharing info"
+                    ],
+                    [
+                      "Scams",
+                      "Tricks to get your money or details (fake prizes, fake sellers)"
+                    ],
+                    [
+                      "Malware",
+                      "Harmful software: viruses, spyware"
+                    ],
+                    [
+                      "Ransomware",
+                      "Malware that locks files and demands payment"
+                    ],
+                    [
+                      "Account takeover",
+                      "Someone gets into your account"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How they get in",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Clicking bad links",
+                    "Downloading from untrusted places",
+                    "Weak or reused passwords",
+                    "Old software with holes (no updates)",
+                    "Being tricked into sharing codes or passwords"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many attacks start with a person being tricked, not with clever computer skills!"
+                }
+              ]
+            },
+            {
+              "title": "Matching defences",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Threat",
+                    "Defence"
+                  ],
+                  "rows": [
+                    [
+                      "Phishing",
+                      "Stop, check, don't click"
+                    ],
+                    [
+                      "Weak passwords",
+                      "Long, unique passwords + 2-step sign-in"
+                    ],
+                    [
+                      "Malware",
+                      "Updates and trusted downloads only"
+                    ],
+                    [
+                      "Ransomware",
+                      "Backups"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Most attacks are stopped by simple habits!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Threat cards",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Threat cards",
+                  "text": "Make threat-and-defence cards.",
+                  "steps": [
+                    "Make 5 cards, one per threat.",
+                    "On the front: the threat and how it works.",
+                    "On the back: the best defences.",
+                    "Quiz a family member with your cards."
+                  ],
+                  "deliverable": "Your 5 threat cards."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **The main threats**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "KDezOlyN1pk",
+                  "caption": "Cybersecurity Basics for Kids | A Beginner’s Guide to Online Safety — InfosecTrain"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name the main cyber threats",
+                    "Explain how each one works",
+                    "Match threats to defences"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Phishing, scams, malware, ransomware, account takeover",
+                    "Many attacks start by tricking people",
+                    "Simple habits stop most attacks"
+                  ],
+                  "tips": [
+                    "Stop, check, don't click."
+                  ],
+                  "next": "Next: Real cyber stories",
+                  "closing": "Threat spotter! 👀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is phishing?",
+              "options": [
+                "Fake messages that trick you",
+                "Catching fish",
+                "A type of password",
+                "A firewall"
+              ],
+              "answer": 0,
+              "why": "Trick messages."
+            },
+            {
+              "q": "What does ransomware do?",
+              "options": [
+                "Locks files and demands payment",
+                "Speeds up your computer",
+                "Cleans viruses",
+                "Backs up files"
+              ],
+              "answer": 0,
+              "why": "Locks and demands."
+            },
+            {
+              "q": "What is malware?",
+              "options": [
+                "Harmful software",
+                "A type of mail",
+                "A safe app",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Bad software."
+            },
+            {
+              "q": "What's a great defence against ransomware?",
+              "options": [
+                "Backups",
+                "Sharing passwords",
+                "Never updating",
+                "Clicking all links"
+              ],
+              "answer": 0,
+              "why": "Backups save the day."
+            },
+            {
+              "q": "How do many attacks start?",
+              "options": [
+                "By tricking a person",
+                "With magic",
+                "By accident only",
+                "With good passwords"
+              ],
+              "answer": 0,
+              "why": "People are targeted."
+            }
+          ]
+        },
+        {
+          "title": "Real cyber stories",
+          "slides": [
+            {
+              "title": "Real cyber stories",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 1 · Lesson 4",
+                  "title": "Real cyber stories",
+                  "subtitle": "Learn from real attacks and the heroes who stopped them.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Describe a real cyber attack",
+                    "Explain what went wrong",
+                    "Explain how it was stopped"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "WannaCry (2017)",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "In May 2017, ransomware called **WannaCry** spread around the world, locking hundreds of thousands of computers, including some in hospitals."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "It used a weakness in old, un-updated versions of Windows",
+                    "A fix (update) had been released weeks before",
+                    "Computers that had updated were safe",
+                    "A security researcher found a way to slow it down"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "One of the biggest lessons from WannaCry: install updates!"
+                }
+              ]
+            },
+            {
+              "title": "Lessons learned",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "What went wrong",
+                    "Lesson"
+                  ],
+                  "rows": [
+                    [
+                      "Computers weren't updated",
+                      "Install updates quickly"
+                    ],
+                    [
+                      "Some had no backups",
+                      "Keep backups"
+                    ],
+                    [
+                      "Fast spread inside networks",
+                      "Protect networks with layers"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cyber heroes",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Security researchers who analyse attacks",
+                    "Teams that release fixes",
+                    "IT staff who update and back up",
+                    "Ordinary people who report suspicious messages"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "You can be a hero too",
+                  "text": "Reporting a phishing message to a teacher or parent can stop it tricking others!"
+                },
+                {
+                  "type": "warning",
+                  "text": "We study attacks to defend against them, never to copy them."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Case study",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Case study",
+                  "text": "Write a cyber case study.",
+                  "steps": [
+                    "Watch the lesson video.",
+                    "Write: what happened, why it worked, how it was stopped.",
+                    "List 3 habits that would have prevented it.",
+                    "Present it in 1 minute."
+                  ],
+                  "deliverable": "Your case study."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Real cyber stories**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "etPizFNPupk",
+                  "caption": "Why Was the WannaCry Attack Such a Big Deal? — SciShow"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Describe a real cyber attack",
+                    "Explain what went wrong",
+                    "Explain how it was stopped"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "WannaCry spread through un-updated computers",
+                    "Updates and backups are key lessons",
+                    "Everyone can help by reporting"
+                  ],
+                  "tips": [
+                    "Update quickly!"
+                  ],
+                  "next": "Next: Cyber careers",
+                  "closing": "Cyber historian! 📜"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What was WannaCry?",
+              "options": [
+                "Ransomware that spread worldwide in 2017",
+                "A video game",
+                "A sad song",
+                "An antivirus"
+              ],
+              "answer": 0,
+              "why": "Ransomware outbreak."
+            },
+            {
+              "q": "Which computers were safe from WannaCry?",
+              "options": [
+                "Ones that had installed updates",
+                "Ones with stickers",
+                "Ones that were old",
+                "Ones with games"
+              ],
+              "answer": 0,
+              "why": "Updates protected them."
+            },
+            {
+              "q": "What's a key lesson from WannaCry?",
+              "options": [
+                "Install updates and keep backups",
+                "Never use computers",
+                "Share passwords",
+                "Turn off antivirus"
+              ],
+              "answer": 0,
+              "why": "Update + backup."
+            },
+            {
+              "q": "How can ordinary people help?",
+              "options": [
+                "Report suspicious messages",
+                "Ignore everything",
+                "Forward scams",
+                "Click links"
+              ],
+              "answer": 0,
+              "why": "Reporting helps."
+            },
+            {
+              "q": "Why do we study attacks?",
+              "options": [
+                "To defend against them",
+                "To copy them",
+                "For fun only",
+                "To cause harm"
+              ],
+              "answer": 0,
+              "why": "Defence."
+            }
+          ]
+        },
+        {
+          "title": "Cyber careers",
+          "slides": [
+            {
+              "title": "Cyber careers",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 1 · Lesson 5",
+                  "title": "Cyber careers",
+                  "subtitle": "Protecting the world is a real job!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Name cyber security careers",
+                    "Describe skills they need",
+                    "Plan next learning steps"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Careers",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Job",
+                    "What they do"
+                  ],
+                  "rows": [
+                    [
+                      "Security analyst",
+                      "Watch for attacks and respond"
+                    ],
+                    [
+                      "Penetration tester",
+                      "Test systems (with permission!) to find weaknesses"
+                    ],
+                    [
+                      "Incident responder",
+                      "Help when an attack happens"
+                    ],
+                    [
+                      "Security engineer",
+                      "Build secure systems"
+                    ],
+                    [
+                      "Digital forensics",
+                      "Investigate cyber crimes"
+                    ],
+                    [
+                      "Security awareness trainer",
+                      "Teach people to stay safe"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Skills",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Curiosity and problem-solving",
+                    "Honesty and responsibility",
+                    "Computers and networks",
+                    "Coding (Python is popular)",
+                    "Communication: explaining risks clearly",
+                    "Teamwork"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many reports say there are not enough trained cyber security workers in the world. Skilled people are needed!"
+                }
+              ]
+            },
+            {
+              "title": "Your path",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Keep learning coding and networks",
+                    "Practise on safe, legal training sites (with an adult's OK)",
+                    "Join school or club competitions",
+                    "Always act ethically"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Your reputation for honesty is your most important cyber skill!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Career explorer",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Career explorer",
+                  "text": "Explore a cyber career.",
+                  "steps": [
+                    "Choose one career from the table.",
+                    "Research it with an adult (what they do, skills, how to start).",
+                    "Make a one-page profile.",
+                    "Write one skill you'll start building now."
+                  ],
+                  "deliverable": "Your career profile."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Cyber careers**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "-AkuKKJ8dN0",
+                  "caption": "An Introduction to Cybersecurity Careers — Infosec Institute"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name cyber security careers",
+                    "Describe skills they need",
+                    "Plan next learning steps"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Analyst, tester, responder, engineer, forensics, trainer",
+                    "Curiosity, honesty, coding, communication",
+                    "Practise legally and ethically"
+                  ],
+                  "tips": [
+                    "Honesty is your top skill."
+                  ],
+                  "next": "Next module: Protect Yourself",
+                  "closing": "Module 1 complete! You understand the cyber world! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a penetration tester do?",
+              "options": [
+                "Tests systems with permission to find weaknesses",
+                "Breaks in without permission",
+                "Sells pens",
+                "Writes stories"
+              ],
+              "answer": 0,
+              "why": "With permission!"
+            },
+            {
+              "q": "What does an incident responder do?",
+              "options": [
+                "Helps when an attack happens",
+                "Plans parties",
+                "Fixes cars",
+                "Makes games"
+              ],
+              "answer": 0,
+              "why": "Responds to attacks."
+            },
+            {
+              "q": "Which skill matters most in cyber security?",
+              "options": [
+                "Honesty and responsibility",
+                "Being sneaky",
+                "Breaking rules",
+                "Keeping secrets from adults"
+              ],
+              "answer": 0,
+              "why": "Trust is everything."
+            },
+            {
+              "q": "Where should you practise cyber skills?",
+              "options": [
+                "Safe, legal training sites with an adult's OK",
+                "Real websites without permission",
+                "Your school's systems",
+                "Friends' accounts"
+              ],
+              "answer": 0,
+              "why": "Legal practice only."
+            },
+            {
+              "q": "Which coding language is popular in security?",
+              "options": [
+                "Python",
+                "Latin",
+                "Morse only",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Python is popular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Protect Yourself",
+      "summary": "Strong passwords and password managers, 2-step sign-in, safe Wi-Fi, updates, and backups.",
+      "lessons": [
+        {
+          "title": "Strong passwords and password managers",
+          "slides": [
+            {
+              "title": "Strong passwords and password managers",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 2 · Lesson 1",
+                  "title": "Strong passwords and password managers",
+                  "subtitle": "Your first line of defence.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Make strong, memorable passwords",
+                    "Explain why reusing passwords is dangerous",
+                    "Explain password managers"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Strong passwords",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Weak",
+                    "Strong"
+                  ],
+                  "rows": [
+                    [
+                      "123456",
+                      "Three random words: PurpleMangoRocket!7"
+                    ],
+                    [
+                      "password",
+                      "Long passphrase: MyCatSleepsOnTheRoof2day"
+                    ],
+                    [
+                      "Your name or birthday",
+                      "Something no one could guess"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "**Longer is stronger.** Three random words plus a number or symbol is easy to remember and hard to crack."
+                }
+              ]
+            },
+            {
+              "title": "Never reuse",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If one website leaks your password and you used it everywhere, criminals can get into **all** your accounts."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Billions of leaked passwords have been found online. Criminals try them on other websites automatically!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Use a different password for every important account."
+                }
+              ]
+            },
+            {
+              "title": "Password managers",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "A password manager is an app that stores your passwords safely",
+                    "You only remember ONE strong main password",
+                    "It can create strong passwords for you",
+                    "Talk to your parent about using one as a family"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never share your passwords with friends, not even best friends. Only a parent or guardian should help you manage them."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Password lab",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Password lab",
+                  "text": "Practise making strong passwords.",
+                  "steps": [
+                    "Make 3 practice passphrases using the three-random-words method (don't use them for real accounts!).",
+                    "Rate them: long? random? memorable?",
+                    "With a parent, check if your real passwords are strong and unique.",
+                    "Discuss a family password manager."
+                  ],
+                  "deliverable": "Your practice passphrases and rating (no real passwords)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Strong passwords and password managers**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "g07pjmJoeX8",
+                  "caption": "I Created a STRONG Password, but did it Help? | Password Manager 2FA. — G-MAN : SEC"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make strong, memorable passwords",
+                    "Explain why reusing passwords is dangerous",
+                    "Explain password managers"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Longer is stronger: three random words",
+                    "Never reuse passwords",
+                    "Password managers help; never share passwords"
+                  ],
+                  "tips": [
+                    "Three random words + number/symbol."
+                  ],
+                  "next": "Next: 2-step sign-in",
+                  "closing": "Password pro! 🔑"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which password is strongest?",
+              "options": [
+                "PurpleMangoRocket!7",
+                "123456",
+                "password",
+                "Your birthday"
+              ],
+              "answer": 0,
+              "why": "Long and random."
+            },
+            {
+              "q": "Why is reusing passwords dangerous?",
+              "options": [
+                "One leak can unlock all your accounts",
+                "It's not dangerous",
+                "It's slower",
+                "It uses more memory"
+              ],
+              "answer": 0,
+              "why": "One leak, many accounts."
+            },
+            {
+              "q": "What does a password manager do?",
+              "options": [
+                "Stores passwords safely",
+                "Shares passwords",
+                "Deletes accounts",
+                "Hacks websites"
+              ],
+              "answer": 0,
+              "why": "Safe storage."
+            },
+            {
+              "q": "Who can you share passwords with?",
+              "options": [
+                "Only a parent or guardian helping you",
+                "Best friends",
+                "Anyone who asks",
+                "Online gamers"
+              ],
+              "answer": 0,
+              "why": "Keep them private."
+            },
+            {
+              "q": "What makes passwords stronger?",
+              "options": [
+                "Length",
+                "Using your name",
+                "Using 1234",
+                "Being short"
+              ],
+              "answer": 0,
+              "why": "Longer is stronger."
+            }
+          ]
+        },
+        {
+          "title": "2-step sign-in",
+          "slides": [
+            {
+              "title": "2-step sign-in",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 2 · Lesson 2",
+                  "title": "2-step sign-in",
+                  "subtitle": "A second lock on your account door.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain 2-step verification",
+                    "Name types of second steps",
+                    "Never share sign-in codes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Two locks",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**2-step sign-in** (also called 2FA) means you need your password **plus** something else to log in."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Second step",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Code by text",
+                      "A 6-digit code sent to a phone"
+                    ],
+                    [
+                      "Authenticator app",
+                      "A code that changes every 30 seconds"
+                    ],
+                    [
+                      "Approval prompt",
+                      "Tap 'Yes, it's me' on your phone"
+                    ],
+                    [
+                      "Security key",
+                      "A small device you plug in"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why it works",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Even if a criminal steals your password, they still can't get in without the second step."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Security experts say 2-step sign-in blocks most automated account attacks!"
+                }
+              ]
+            },
+            {
+              "title": "Code safety",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Never share a sign-in code with anyone",
+                    "Real companies NEVER ask for your code",
+                    "Got a code you didn't request? Someone may have your password: tell a parent and change it",
+                    "Don't approve sign-in prompts you didn't start"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "'Hi, I sent you a code by mistake, can you send it to me?' is a common scam. Never send codes!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Turn it on",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Turn it on",
+                  "text": "Set up 2-step sign-in with a parent.",
+                  "steps": [
+                    "With a parent, pick one important account (e.g. email).",
+                    "Turn on 2-step sign-in together.",
+                    "Save the backup codes somewhere safe (with your parent).",
+                    "Write the 4 code-safety rules."
+                  ],
+                  "deliverable": "A note confirming 2-step is on (no codes!) and your rules."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **2-step sign-in**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "wPtiMIanaLE",
+                  "caption": "How Two-Factor Authentication Works (in 3 Minutes) | Tech in 3 #34 — Tech in 3"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain 2-step verification",
+                    "Name types of second steps",
+                    "Never share sign-in codes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Password + second step",
+                    "Stops most attacks even if a password leaks",
+                    "Never share codes or approve prompts you didn't start"
+                  ],
+                  "tips": [
+                    "Real companies never ask for your code."
+                  ],
+                  "next": "Next: Safe Wi-Fi",
+                  "closing": "Double-locked! 🔐"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is 2-step sign-in?",
+              "options": [
+                "Password plus a second step",
+                "Two passwords written down",
+                "Logging in twice",
+                "A dance"
+              ],
+              "answer": 0,
+              "why": "Two locks."
+            },
+            {
+              "q": "Should you share a sign-in code?",
+              "options": [
+                "Never",
+                "With friends",
+                "If they ask nicely",
+                "With online gamers"
+              ],
+              "answer": 0,
+              "why": "Never share."
+            },
+            {
+              "q": "You get a code you didn't request. What does it mean?",
+              "options": [
+                "Someone may have your password",
+                "Nothing",
+                "You won a prize",
+                "Your phone is new"
+              ],
+              "answer": 0,
+              "why": "Change it and tell a parent."
+            },
+            {
+              "q": "Do real companies ask for your sign-in code?",
+              "options": [
+                "No, never",
+                "Yes, always",
+                "Sometimes by text",
+                "Only banks"
+              ],
+              "answer": 0,
+              "why": "Never."
+            },
+            {
+              "q": "Why does 2-step help?",
+              "options": [
+                "A stolen password isn't enough",
+                "It makes passwords shorter",
+                "It deletes viruses",
+                "It speeds up the internet"
+              ],
+              "answer": 0,
+              "why": "Second lock."
+            }
+          ]
+        },
+        {
+          "title": "Safe Wi-Fi",
+          "slides": [
+            {
+              "title": "Safe Wi-Fi",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 2 · Lesson 3",
+                  "title": "Safe Wi-Fi",
+                  "subtitle": "Not all Wi-Fi is your friend.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain risks of public Wi-Fi",
+                    "Spot fake hotspots",
+                    "Use Wi-Fi safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Public Wi-Fi risks",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Free Wi-Fi in cafés, malls and airports may not be private",
+                    "Criminals can set up **fake hotspots** with names like 'Free_Airport_WiFi'",
+                    "On unsafe networks, others might see what you send"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Treat public Wi-Fi like a crowded room: don't share secrets there."
+                }
+              ]
+            },
+            {
+              "title": "Safe habits",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Ask an adult before joining public Wi-Fi",
+                    "Check the exact network name with staff",
+                    "Only use websites with the padlock (https)",
+                    "Avoid logging in to important accounts or paying on public Wi-Fi",
+                    "Use mobile data or home Wi-Fi for important things",
+                    "Turn off auto-join for unknown networks"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'https' means the connection to the website is encrypted, but it doesn't prove the website itself is honest!"
+                }
+              ]
+            },
+            {
+              "title": "Home Wi-Fi",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Home Wi-Fi should have a strong password",
+                    "The router's default admin password should be changed (a parent's job)",
+                    "Only share the Wi-Fi password with trusted guests"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask your parent: 'Is our router password changed from the default?'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Wi-Fi safety card",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Wi-Fi safety card",
+                  "text": "Make a Wi-Fi safety card.",
+                  "steps": [
+                    "Write 5 public Wi-Fi rules on a small card.",
+                    "Check your phone or tablet: is auto-join off for unknown networks? (with a parent)",
+                    "Ask your parent about your home router password.",
+                    "Keep the card in your bag."
+                  ],
+                  "deliverable": "Your Wi-Fi safety card and checklist."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Safe Wi-Fi**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "IGG4tg8CRb4",
+                  "caption": "NetSafe Episode 17: Public Wi-Fi Network Safety Explained in a Nutshell — Planet Nutshell"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain risks of public Wi-Fi",
+                    "Spot fake hotspots",
+                    "Use Wi-Fi safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Public Wi-Fi may not be private; fake hotspots exist",
+                    "Check names, use https, avoid logins and payments",
+                    "Home Wi-Fi needs strong passwords"
+                  ],
+                  "tips": [
+                    "Crowded room: no secrets."
+                  ],
+                  "next": "Next: Updates matter",
+                  "closing": "Wi-Fi wise! 📶"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a fake hotspot?",
+              "options": [
+                "A Wi-Fi network set up by criminals",
+                "A hot laptop",
+                "A safe network",
+                "A phone charger"
+              ],
+              "answer": 0,
+              "why": "Fake networks."
+            },
+            {
+              "q": "What should you avoid on public Wi-Fi?",
+              "options": [
+                "Logging in to important accounts and paying",
+                "Reading a news site",
+                "Checking the time",
+                "Looking at a map"
+              ],
+              "answer": 0,
+              "why": "No secrets."
+            },
+            {
+              "q": "What does https show?",
+              "options": [
+                "The connection is encrypted",
+                "The website is definitely honest",
+                "The site is free",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Encrypted, not trusted."
+            },
+            {
+              "q": "Who should change the router admin password?",
+              "options": [
+                "A parent",
+                "A stranger",
+                "Nobody",
+                "A neighbour"
+              ],
+              "answer": 0,
+              "why": "Parent's job."
+            },
+            {
+              "q": "How can you check a café's Wi-Fi name?",
+              "options": [
+                "Ask the staff",
+                "Pick the strongest signal",
+                "Guess",
+                "Ask a stranger"
+              ],
+              "answer": 0,
+              "why": "Confirm it."
+            }
+          ]
+        },
+        {
+          "title": "Updates matter",
+          "slides": [
+            {
+              "title": "Updates matter",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 2 · Lesson 4",
+                  "title": "Updates matter",
+                  "subtitle": "Updates close the holes attackers use.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain why updates matter",
+                    "Turn on automatic updates",
+                    "Download apps safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why update?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Software sometimes has **weaknesses** (bugs). Updates include **patches** that fix them before criminals can use them."
+                },
+                {
+                  "type": "example",
+                  "title": "Remember WannaCry?",
+                  "text": "Computers with the update were safe. The ones without it got locked!"
+                }
+              ]
+            },
+            {
+              "title": "Update everything",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Phone or tablet system",
+                    "Apps",
+                    "Computer system (Windows, macOS, ChromeOS)",
+                    "Web browser",
+                    "Games and game consoles"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Turn on **automatic updates** so you never forget (ask a parent first)."
+                }
+              ]
+            },
+            {
+              "title": "Safe downloads",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Only download from official app stores or official websites",
+                    "Never download 'free' paid games or apps from random sites",
+                    "Check app permissions: why does a torch app need your contacts?",
+                    "Ask a parent before installing anything"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Fake 'free' versions of popular games are a common way to spread malware!"
+                },
+                {
+                  "type": "warning",
+                  "text": "Pop-ups saying 'Your phone has a virus! Download this cleaner!' are usually scams. Close them and tell an adult."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Update hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Update hunt",
+                  "text": "Check your updates.",
+                  "steps": [
+                    "With a parent, check for updates on one device.",
+                    "Turn on automatic updates if they're off.",
+                    "Check 3 apps' permissions. Anything strange?",
+                    "Write what you found."
+                  ],
+                  "deliverable": "Your update and permission check notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Updates matter**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ll0c0ndUTVA",
+                  "caption": "Keeping It Current: Why Software Updates Matter — StaySafeOnline.org"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain why updates matter",
+                    "Turn on automatic updates",
+                    "Download apps safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Updates patch weaknesses",
+                    "Turn on automatic updates",
+                    "Official stores only; check permissions"
+                  ],
+                  "tips": [
+                    "Auto-updates on!"
+                  ],
+                  "next": "Next: Backups",
+                  "closing": "Update champion! 🔄"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why do updates matter?",
+              "options": [
+                "They fix weaknesses attackers use",
+                "They make devices slower",
+                "They delete photos",
+                "They're not important"
+              ],
+              "answer": 0,
+              "why": "Patches close holes."
+            },
+            {
+              "q": "What's a patch?",
+              "options": [
+                "A fix for a software weakness",
+                "A piece of cloth",
+                "A virus",
+                "A game level"
+              ],
+              "answer": 0,
+              "why": "A fix."
+            },
+            {
+              "q": "Where should you download apps?",
+              "options": [
+                "Official app stores or websites",
+                "Random sites",
+                "Links from strangers",
+                "Pop-ups"
+              ],
+              "answer": 0,
+              "why": "Official only."
+            },
+            {
+              "q": "A pop-up says your phone has a virus. What do you do?",
+              "options": [
+                "Close it and tell an adult",
+                "Download the cleaner",
+                "Enter your details",
+                "Share it"
+              ],
+              "answer": 0,
+              "why": "Usually a scam."
+            },
+            {
+              "q": "Why might a torch app asking for contacts be a problem?",
+              "options": [
+                "It doesn't need them",
+                "Torches need contacts",
+                "It's normal",
+                "It's faster"
+              ],
+              "answer": 0,
+              "why": "Suspicious permissions."
+            }
+          ]
+        },
+        {
+          "title": "Backups",
+          "slides": [
+            {
+              "title": "Backups",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 2 · Lesson 5",
+                  "title": "Backups",
+                  "subtitle": "Never lose what matters.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain why backups matter",
+                    "Use the 3-2-1 rule",
+                    "Set up a simple backup plan"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why back up?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Phones get lost or broken",
+                    "Computers crash",
+                    "Ransomware can lock files",
+                    "Accidents happen: deleted by mistake!"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "A **backup** is an extra copy of your important files, kept somewhere else."
+                }
+              ]
+            },
+            {
+              "title": "The 3-2-1 rule",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Number",
+                    "Means"
+                  ],
+                  "rows": [
+                    [
+                      "3",
+                      "Keep 3 copies of important files"
+                    ],
+                    [
+                      "2",
+                      "On 2 different types of storage (e.g. computer + external drive)"
+                    ],
+                    [
+                      "1",
+                      "1 copy somewhere else (e.g. cloud storage or another place)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Companies and hospitals use the 3-2-1 rule. Ransomware is much less scary when you have backups!"
+                }
+              ]
+            },
+            {
+              "title": "Your backup plan",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose what matters: schoolwork, projects, photos",
+                    "With a parent, turn on cloud backup for your device",
+                    "Copy big projects to a USB drive too",
+                    "Check now and then that backups work"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A backup you've never tested might not work. Try restoring one file!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Backup plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Backup plan",
+                  "text": "Make a backup plan.",
+                  "steps": [
+                    "List your 5 most important files or folders.",
+                    "With a parent, check if your device backs up automatically.",
+                    "Make one extra copy of a project (USB or cloud).",
+                    "Test restoring one file."
+                  ],
+                  "deliverable": "Your backup plan and test result."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Backups**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "rFO6NyLIP7M",
+                  "caption": "Data Backup: The 3-2-1 Rule — ExplainingComputers"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain why backups matter",
+                    "Use the 3-2-1 rule",
+                    "Set up a simple backup plan"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Backups protect against loss, crashes and ransomware",
+                    "3 copies, 2 types, 1 elsewhere",
+                    "Test your backups"
+                  ],
+                  "tips": [
+                    "Test-restore one file."
+                  ],
+                  "next": "Next module: Spot the Attack",
+                  "closing": "Module 2 complete! You're protected! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a backup?",
+              "options": [
+                "An extra copy of important files",
+                "A reverse gear",
+                "A virus",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Extra copy."
+            },
+            {
+              "q": "In 3-2-1, what does the 1 mean?",
+              "options": [
+                "1 copy somewhere else",
+                "1 password",
+                "1 computer",
+                "1 file"
+              ],
+              "answer": 0,
+              "why": "Off-site copy."
+            },
+            {
+              "q": "How many copies does 3-2-1 suggest?",
+              "options": [
+                "3",
+                "1",
+                "10",
+                "0"
+              ],
+              "answer": 0,
+              "why": "Three copies."
+            },
+            {
+              "q": "Why test a backup?",
+              "options": [
+                "To make sure it works",
+                "To delete it",
+                "It's not needed",
+                "To slow down"
+              ],
+              "answer": 0,
+              "why": "Untested might fail."
+            },
+            {
+              "q": "How do backups help with ransomware?",
+              "options": [
+                "You can restore your files",
+                "They pay the ransom",
+                "They spread it",
+                "They don't help"
+              ],
+              "answer": 0,
+              "why": "Restore, don't pay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spot the Attack",
+      "summary": "Phishing messages, fake websites, tricks that fool people, signs of a virus, and what to do if you're hacked.",
+      "lessons": [
+        {
+          "title": "Phishing messages",
+          "slides": [
+            {
+              "title": "Phishing messages",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 3 · Lesson 1",
+                  "title": "Phishing messages",
+                  "subtitle": "Don't take the bait!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Spot phishing red flags",
+                    "Check links safely",
+                    "Report phishing"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Red flags",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Urgent or scary: 'Your account will be closed TODAY!'",
+                    "Too good to be true: 'You won a free phone!'",
+                    "Asks for passwords, codes or personal info",
+                    "Strange sender address (e.g. support@g00gle-help.com)",
+                    "Spelling mistakes or odd greetings: 'Dear user'",
+                    "Unexpected attachments or links"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Phishing comes by email, text (smishing), calls (vishing), game chats and social media!"
+                }
+              ]
+            },
+            {
+              "title": "Check before you click",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Hover over (or long-press) a link to see where it really goes",
+                    "Look carefully at the web address spelling",
+                    "Don't use the link: go to the official app or website yourself",
+                    "When unsure, ask an adult"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Sneaky address",
+                  "text": "'paypa1.com' (number 1) or 'amazon-security-check.net' are NOT the real sites!"
+                }
+              ]
+            },
+            {
+              "title": "Report it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Don't reply or click",
+                    "Show a parent or teacher",
+                    "Use the 'Report phishing' or 'Report spam' button",
+                    "Delete it after reporting"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never practise by sending fake phishing messages to friends or family. Make examples on paper only."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Phish finder",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Phish finder",
+                  "text": "Find the phishing red flags.",
+                  "steps": [
+                    "Your tutor shares 5 example messages (or make paper examples).",
+                    "Circle every red flag.",
+                    "Mark each message: phishing or safe?",
+                    "Write what you'd do for each."
+                  ],
+                  "deliverable": "Your marked-up examples."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Phishing messages**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "mrkhuFTBMqQ",
+                  "caption": "The 7 Red Flags of Phishing - How to Spot a Phish! — CyberSecurity 101"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Spot phishing red flags",
+                    "Check links safely",
+                    "Report phishing"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Urgency, prizes, requests for info, strange senders",
+                    "Check links; go to the official site yourself",
+                    "Don't click; report it"
+                  ],
+                  "tips": [
+                    "When in doubt, don't click."
+                  ],
+                  "next": "Next: Fake websites",
+                  "closing": "Phish finder! 🎣"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a phishing red flag?",
+              "options": [
+                "'Your account will be closed TODAY!'",
+                "A message from your teacher about homework you expected",
+                "A normal newsletter",
+                "A friend's birthday message in person"
+              ],
+              "answer": 0,
+              "why": "Urgency."
+            },
+            {
+              "q": "What should you do instead of clicking a link?",
+              "options": [
+                "Go to the official site or app yourself",
+                "Click it quickly",
+                "Forward it",
+                "Reply with your password"
+              ],
+              "answer": 0,
+              "why": "Go direct."
+            },
+            {
+              "q": "What is smishing?",
+              "options": [
+                "Phishing by text message",
+                "A type of fish",
+                "A game",
+                "A backup"
+              ],
+              "answer": 0,
+              "why": "SMS phishing."
+            },
+            {
+              "q": "Is 'paypa1.com' the real PayPal?",
+              "options": [
+                "No",
+                "Yes",
+                "Maybe",
+                "Only on phones"
+              ],
+              "answer": 0,
+              "why": "Number 1, not letter l."
+            },
+            {
+              "q": "Can you send fake phishing messages to friends to practise?",
+              "options": [
+                "No, use paper examples only",
+                "Yes",
+                "Only best friends",
+                "Only family"
+              ],
+              "answer": 0,
+              "why": "Practise safely."
+            }
+          ]
+        },
+        {
+          "title": "Fake websites",
+          "slides": [
+            {
+              "title": "Fake websites",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 3 · Lesson 2",
+                  "title": "Fake websites",
+                  "subtitle": "Not every website is what it seems.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Spot signs of fake websites",
+                    "Check web addresses",
+                    "Shop safely with a parent"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Warning signs",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Sign",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Address looks off",
+                      "faceb00k-login.com"
+                    ],
+                    [
+                      "Prices too good",
+                      "New phone for ₦5,000!"
+                    ],
+                    [
+                      "Pressure",
+                      "'Only 2 minutes left!'"
+                    ],
+                    [
+                      "No contact details",
+                      "No real address or phone"
+                    ],
+                    [
+                      "Asks for too much",
+                      "Your password on a 'prize' page"
+                    ],
+                    [
+                      "Poor design or spelling",
+                      "Blurry logos, typos"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The padlock",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The **padlock / https** means the connection is encrypted. Criminals can get padlocks too!"
+                },
+                {
+                  "type": "lead",
+                  "text": "Padlock = private connection. It does NOT mean the site is honest."
+                },
+                {
+                  "type": "tip",
+                  "text": "Type addresses yourself or use bookmarks for important sites."
+                }
+              ]
+            },
+            {
+              "title": "Check it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Search for reviews of the site",
+                    "Ask: did I get here from a strange link?",
+                    "Check the exact spelling of the address",
+                    "Never buy anything without a parent"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Fake shopping sites often pop up before big sales and holidays!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Real or fake?",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Real or fake?",
+                  "text": "Investigate websites.",
+                  "steps": [
+                    "Your tutor shares 4 screenshots of websites (real and fake).",
+                    "Check each against the warning signs.",
+                    "Decide: real or fake? Write why.",
+                    "Make a 5-point 'website check' list."
+                  ],
+                  "deliverable": "Your verdicts and checklist."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Fake websites**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "3h8HrpulfYw",
+                  "caption": "7 ways to spot a scam website — CHOICE Australia"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Spot signs of fake websites",
+                    "Check web addresses",
+                    "Shop safely with a parent"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Check address spelling, prices, pressure, contact details",
+                    "Padlock ≠ honest",
+                    "Type addresses yourself; buy only with a parent"
+                  ],
+                  "tips": [
+                    "Use bookmarks for important sites."
+                  ],
+                  "next": "Next: Tricks that fool people",
+                  "closing": "Website detective! 🕵️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does the padlock mean?",
+              "options": [
+                "The connection is encrypted",
+                "The site is definitely honest",
+                "The site is free",
+                "The site is fast"
+              ],
+              "answer": 0,
+              "why": "Private connection only."
+            },
+            {
+              "q": "Which address is suspicious?",
+              "options": [
+                "faceb00k-login.com",
+                "The address you typed yourself",
+                "A bookmarked site",
+                "Your school's address from your teacher"
+              ],
+              "answer": 0,
+              "why": "Zeros instead of Os."
+            },
+            {
+              "q": "A new phone for ₦5,000 is probably…",
+              "options": [
+                "A scam",
+                "A great deal",
+                "Normal",
+                "Real"
+              ],
+              "answer": 0,
+              "why": "Too good to be true."
+            },
+            {
+              "q": "Who should be with you when buying online?",
+              "options": [
+                "A parent",
+                "Nobody",
+                "A stranger",
+                "An online friend"
+              ],
+              "answer": 0,
+              "why": "Parent first."
+            },
+            {
+              "q": "What's a safe way to visit important sites?",
+              "options": [
+                "Type the address or use a bookmark",
+                "Click links in random messages",
+                "Search pop-ups",
+                "Ask strangers"
+              ],
+              "answer": 0,
+              "why": "Go direct."
+            }
+          ]
+        },
+        {
+          "title": "Tricks that fool people",
+          "slides": [
+            {
+              "title": "Tricks that fool people",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 3 · Lesson 3",
+                  "title": "Tricks that fool people",
+                  "subtitle": "Social engineering: hacking people, not computers.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain social engineering",
+                    "Recognise common tricks",
+                    "Use 'stop, check, ask'"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Social engineering",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Social engineering** means tricking people into giving information or doing something unsafe. It targets feelings: fear, excitement, kindness, curiosity."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Trick",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Pretending to be someone",
+                      "'Hi, it's your cousin on a new number'"
+                    ],
+                    [
+                      "Fake urgency",
+                      "'Send it NOW or you'll be banned'"
+                    ],
+                    [
+                      "Free stuff",
+                      "'Get free game coins, just log in here'"
+                    ],
+                    [
+                      "Asking for help",
+                      "'I'm locked out, can you send me the code?'"
+                    ],
+                    [
+                      "Fake authority",
+                      "'This is the game admin. Verify your password.'"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Stop, check, ask",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Stop**: pause, even if it feels urgent",
+                    "**Check**: contact the person another way (call them, ask in person)",
+                    "**Ask**: talk to a trusted adult"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Even big companies have been tricked by a single phone call or message!"
+                }
+              ]
+            },
+            {
+              "title": "Game and chat safety",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Game admins never ask for your password",
+                    "Free coin generators are always scams",
+                    "Don't trade accounts or share logins",
+                    "Block and report people who pressure you"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "If anyone online makes you feel uncomfortable, scared or pressured, stop and tell a trusted adult. It's never your fault."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Trick or treat?",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Trick or treat?",
+                  "text": "Practise spotting tricks.",
+                  "steps": [
+                    "Read 5 short scenario cards from your tutor.",
+                    "Name the trick used in each.",
+                    "Write the 'stop, check, ask' response.",
+                    "Role-play one with a family member (offline)."
+                  ],
+                  "deliverable": "Your scenario answers."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Tricks that fool people**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "hvuUWzZM-lQ",
+                  "caption": "Don’t Fall for It: Social Engineering and How Scammers Hack Your Brain — Ask Leo!"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain social engineering",
+                    "Recognise common tricks",
+                    "Use 'stop, check, ask'"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Social engineering targets feelings",
+                    "Pretending, urgency, free stuff, fake authority",
+                    "Stop, check, ask"
+                  ],
+                  "tips": [
+                    "Urgency is a warning sign."
+                  ],
+                  "next": "Next: Signs of a virus",
+                  "closing": "Trick spotter! 🧠"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is social engineering?",
+              "options": [
+                "Tricking people into unsafe actions",
+                "Building bridges",
+                "Making friends",
+                "Coding"
+              ],
+              "answer": 0,
+              "why": "Hacking people."
+            },
+            {
+              "q": "Do real game admins ask for your password?",
+              "options": [
+                "Never",
+                "Always",
+                "Sometimes",
+                "On weekends"
+              ],
+              "answer": 0,
+              "why": "Never."
+            },
+            {
+              "q": "What are 'free coin generators'?",
+              "options": [
+                "Scams",
+                "Real gifts",
+                "Safe tools",
+                "Game updates"
+              ],
+              "answer": 0,
+              "why": "Always scams."
+            },
+            {
+              "q": "What does 'check' mean in stop, check, ask?",
+              "options": [
+                "Contact the person another way",
+                "Click the link",
+                "Reply quickly",
+                "Share it"
+              ],
+              "answer": 0,
+              "why": "Verify separately."
+            },
+            {
+              "q": "Someone online pressures you. What do you do?",
+              "options": [
+                "Stop and tell a trusted adult",
+                "Do what they say",
+                "Keep it secret",
+                "Send them a code"
+              ],
+              "answer": 0,
+              "why": "Tell an adult."
+            }
+          ]
+        },
+        {
+          "title": "Signs of a virus",
+          "slides": [
+            {
+              "title": "Signs of a virus",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 3 · Lesson 4",
+                  "title": "Signs of a virus",
+                  "subtitle": "Is your device acting strangely?",
+                  "minutes": 12,
+                  "objectives": [
+                    "Recognise signs of malware",
+                    "Respond safely",
+                    "Prevent infections"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Warning signs",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Very slow or crashing a lot",
+                    "Lots of pop-ups",
+                    "Apps or toolbars you didn't install",
+                    "Battery or data used up fast",
+                    "Friends get strange messages from you",
+                    "Security settings turned off by themselves"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "One sign alone might be normal. Several together? Time to check!"
+                }
+              ]
+            },
+            {
+              "title": "What to do",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Don't panic, and don't click pop-up 'cleaners'.",
+                    "Tell a parent or guardian.",
+                    "Disconnect from Wi-Fi if things look really bad.",
+                    "Run the built-in security scan (with an adult).",
+                    "Change passwords from a different, safe device."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Fake virus warnings that tell you to call a number or download something are scams."
+                }
+              ]
+            },
+            {
+              "title": "Prevention",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Updates on",
+                    "Official downloads only",
+                    "Don't open unexpected attachments",
+                    "Built-in security tools on (e.g. Windows Security)"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Most modern devices have free built-in protection. Keep it switched on!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Device health check",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Device health check",
+                  "text": "Check a device with a parent.",
+                  "steps": [
+                    "With a parent, open your device's security settings.",
+                    "Check that protection is on.",
+                    "Look at installed apps. Anything you don't recognise?",
+                    "Write a 5-step 'if I think I have a virus' plan."
+                  ],
+                  "deliverable": "Your health check notes and plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Signs of a virus**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "kFju13Uqts0",
+                  "caption": "Malware:  Warning Signs That Your Device May Be Infected - Lesson 5 — Experts Academy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Recognise signs of malware",
+                    "Respond safely",
+                    "Prevent infections"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Slow, pop-ups, unknown apps, strange messages",
+                    "Tell an adult; no pop-up cleaners",
+                    "Prevent with updates and official downloads"
+                  ],
+                  "tips": [
+                    "Several signs together = check."
+                  ],
+                  "next": "Next: What to do if you're hacked",
+                  "closing": "Virus vigilante! 🦠"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a sign of malware?",
+              "options": [
+                "Apps you didn't install appear",
+                "Your device works normally",
+                "Your battery lasts long",
+                "No pop-ups"
+              ],
+              "answer": 0,
+              "why": "Unknown apps."
+            },
+            {
+              "q": "A pop-up offers a virus cleaner. What do you do?",
+              "options": [
+                "Don't click; tell an adult",
+                "Download it",
+                "Call the number",
+                "Pay for it"
+              ],
+              "answer": 0,
+              "why": "Probably a scam."
+            },
+            {
+              "q": "Where should you change passwords if infected?",
+              "options": [
+                "From a different, safe device",
+                "On the infected device",
+                "Never",
+                "In a public chat"
+              ],
+              "answer": 0,
+              "why": "Use a safe device."
+            },
+            {
+              "q": "What helps prevent infections?",
+              "options": [
+                "Updates and official downloads",
+                "Free cracked games",
+                "Turning off security",
+                "Opening all attachments"
+              ],
+              "answer": 0,
+              "why": "Good habits."
+            },
+            {
+              "q": "What's the first step if you suspect a virus?",
+              "options": [
+                "Don't panic and tell a parent",
+                "Delete everything",
+                "Hide it",
+                "Post about it"
+              ],
+              "answer": 0,
+              "why": "Tell an adult."
+            }
+          ]
+        },
+        {
+          "title": "What to do if you're hacked",
+          "slides": [
+            {
+              "title": "What to do if you're hacked",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 3 · Lesson 5",
+                  "title": "What to do if you're hacked",
+                  "subtitle": "Quick, calm action makes all the difference.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Recognise signs of a hacked account",
+                    "Follow recovery steps",
+                    "Learn from it"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Signs",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "You can't log in",
+                    "Posts or messages you didn't send",
+                    "Password-reset emails you didn't ask for",
+                    "New devices in your sign-in list",
+                    "Friends say you're sending strange links"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recovery steps",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Tell a parent or guardian straight away.",
+                    "Use the official 'forgot password' or account recovery page.",
+                    "Set a new, strong, unique password.",
+                    "Turn on 2-step sign-in.",
+                    "Sign out of other devices and remove unknown ones.",
+                    "Warn friends not to click strange messages from you.",
+                    "Change any other accounts that used the same password."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use the app's official help pages, never 'recovery services' that contact you."
+                }
+              ]
+            },
+            {
+              "title": "It's not your fault",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Anyone can be hacked, even experts. What matters is acting quickly and learning from it."
+                },
+                {
+                  "type": "warning",
+                  "text": "Never pay anyone who claims they'll 'get your account back' or threatens you. Tell an adult and report it."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many platforms have official recovery forms that can return your account if you act fast!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Emergency plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Emergency plan",
+                  "text": "Write your hacked-account plan.",
+                  "steps": [
+                    "Write the 7 recovery steps in your own words.",
+                    "With a parent, find the official account recovery page for one app you use.",
+                    "Check which devices are signed in to that account.",
+                    "Keep your plan somewhere safe."
+                  ],
+                  "deliverable": "Your emergency plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What to do if you're hacked**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "z09Fm4UpDLQ",
+                  "caption": "What to Do When Your Account is Hacked — Ask Leo!"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Recognise signs of a hacked account",
+                    "Follow recovery steps",
+                    "Learn from it"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Signs: can't log in, strange posts, unknown devices",
+                    "Tell an adult, recover officially, new password, 2-step",
+                    "Warn friends; never pay 'recovery' people"
+                  ],
+                  "tips": [
+                    "Act fast, stay calm."
+                  ],
+                  "next": "Next module: Secret Codes",
+                  "closing": "Module 3 complete! You can spot attacks and recover! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What's the first thing to do if you're hacked?",
+              "options": [
+                "Tell a parent or guardian",
+                "Hide it",
+                "Delete the app",
+                "Pay someone"
+              ],
+              "answer": 0,
+              "why": "Get help."
+            },
+            {
+              "q": "Where should you recover your account?",
+              "options": [
+                "The official recovery page",
+                "A stranger who messages you",
+                "A random website",
+                "A game chat"
+              ],
+              "answer": 0,
+              "why": "Official only."
+            },
+            {
+              "q": "Why warn your friends?",
+              "options": [
+                "So they don't click strange messages from you",
+                "To brag",
+                "No reason",
+                "To get likes"
+              ],
+              "answer": 0,
+              "why": "Protect them."
+            },
+            {
+              "q": "Should you pay someone to 'get your account back'?",
+              "options": [
+                "No",
+                "Yes",
+                "If they seem nice",
+                "Only a little"
+              ],
+              "answer": 0,
+              "why": "Never pay."
+            },
+            {
+              "q": "After recovery, what should you turn on?",
+              "options": [
+                "2-step sign-in",
+                "Nothing",
+                "Public profile",
+                "Auto-share password"
+              ],
+              "answer": 0,
+              "why": "Extra lock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Secret Codes",
+      "summary": "Codes through history, the Caesar cipher, encryption today, hashing made simple, and building a secret code program.",
+      "lessons": [
+        {
+          "title": "Codes through history",
+          "slides": [
+            {
+              "title": "Codes through history",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 4 · Lesson 1",
+                  "title": "Codes through history",
+                  "subtitle": "Secret messages have changed history!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what cryptography is",
+                    "Describe famous codes from history",
+                    "Explain why codes matter"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cryptography",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Cryptography** is the science of keeping messages secret. **Encryption** scrambles a message; **decryption** unscrambles it."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Word",
+                    "Means"
+                  ],
+                  "rows": [
+                    [
+                      "Plaintext",
+                      "The normal message"
+                    ],
+                    [
+                      "Ciphertext",
+                      "The scrambled message"
+                    ],
+                    [
+                      "Key",
+                      "The secret that locks and unlocks it"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Famous codes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "When",
+                    "Code"
+                  ],
+                  "rows": [
+                    [
+                      "Ancient Rome",
+                      "Caesar cipher: shift letters"
+                    ],
+                    [
+                      "1800s",
+                      "Morse code (not secret, but a code for sending messages)"
+                    ],
+                    [
+                      "World War II",
+                      "Enigma machine: cracked by codebreakers including Polish mathematicians and Alan Turing's team"
+                    ],
+                    [
+                      "Today",
+                      "Modern encryption protects messages, banking and websites"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Breaking the Enigma code is thought to have helped shorten World War II!"
+                }
+              ]
+            },
+            {
+              "title": "Why it matters",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Private messages stay private",
+                    "Online banking and shopping are safe",
+                    "Passwords are protected",
+                    "Governments and hospitals protect data"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Every day",
+                  "text": "When you see the padlock in your browser, encryption is protecting your connection!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Code timeline",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Code timeline",
+                  "text": "Make a code timeline.",
+                  "steps": [
+                    "Draw a timeline with 4 famous codes.",
+                    "Add one fact for each.",
+                    "Encode your name in Morse code.",
+                    "Share your timeline."
+                  ],
+                  "deliverable": "Your timeline and Morse name."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Codes through history**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "WcYY-sulyW4",
+                  "caption": "How the Allies Cracked the Enigma Code | Bletchley Park with Dan Snow — History Hit"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what cryptography is",
+                    "Describe famous codes from history",
+                    "Explain why codes matter"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Cryptography keeps messages secret",
+                    "Plaintext, ciphertext, key",
+                    "From Caesar to Enigma to today"
+                  ],
+                  "tips": [
+                    "The key is the secret!"
+                  ],
+                  "next": "Next: The Caesar cipher",
+                  "closing": "Code historian! 📜"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is cryptography?",
+              "options": [
+                "The science of keeping messages secret",
+                "Drawing crypts",
+                "A type of virus",
+                "A game"
+              ],
+              "answer": 0,
+              "why": "Secret messages."
+            },
+            {
+              "q": "What is ciphertext?",
+              "options": [
+                "The scrambled message",
+                "The normal message",
+                "The key",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Scrambled."
+            },
+            {
+              "q": "What was Enigma?",
+              "options": [
+                "A WWII code machine",
+                "A video game",
+                "A phone",
+                "A cipher from Rome"
+              ],
+              "answer": 0,
+              "why": "WWII machine."
+            },
+            {
+              "q": "What does the key do?",
+              "options": [
+                "Locks and unlocks the message",
+                "Opens doors only",
+                "Deletes the message",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "The secret."
+            },
+            {
+              "q": "Where do you see encryption today?",
+              "options": [
+                "The padlock in your browser",
+                "Nowhere",
+                "Only in films",
+                "Only in museums"
+              ],
+              "answer": 0,
+              "why": "Everyday protection."
+            }
+          ]
+        },
+        {
+          "title": "The Caesar cipher",
+          "slides": [
+            {
+              "title": "The Caesar cipher",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 4 · Lesson 2",
+                  "title": "The Caesar cipher",
+                  "subtitle": "Shift the alphabet to hide your message.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Encrypt with the Caesar cipher",
+                    "Decrypt with a key",
+                    "Explain why it's easy to crack"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How it works",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The **Caesar cipher** shifts every letter by the same number. That number is the **key**."
+                },
+                {
+                  "type": "code",
+                  "text": "Key = 3\nA B C D E F G H ...\n↓ ↓ ↓ ↓ ↓ ↓ ↓ ↓\nD E F G H I J K ...\n\nHELLO → KHOOR"
+                },
+                {
+                  "type": "tip",
+                  "text": "When you reach Z, wrap around to A: X → A, Y → B, Z → C (with key 3)."
+                }
+              ]
+            },
+            {
+              "title": "Decrypt",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "To decrypt, shift **backwards** by the key."
+                },
+                {
+                  "type": "example",
+                  "title": "Decode it",
+                  "text": "'FBEHU KHURHV' with key 3 → 'CYBER HEROES'!"
+                }
+              ]
+            },
+            {
+              "title": "Easy to crack",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "There are only 25 possible keys",
+                    "You can try them all quickly (called 'brute force')",
+                    "Common letters like E show up a lot (frequency analysis)"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Julius Caesar reportedly used this cipher over 2,000 years ago. Today a computer can crack it instantly!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Cipher wheel",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Cipher wheel",
+                  "text": "Make and use a cipher wheel.",
+                  "steps": [
+                    "Make a cipher wheel from 2 paper circles (or write two alphabets).",
+                    "Encrypt a message with your chosen key.",
+                    "Swap with a family member and decrypt theirs.",
+                    "Try cracking a message without the key by testing keys."
+                  ],
+                  "deliverable": "Your cipher wheel and decoded messages."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **The Caesar cipher**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "VKd4BxW7YkU",
+                  "caption": "What is the Caesar Cipher? — Occam's Answers"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Encrypt with the Caesar cipher",
+                    "Decrypt with a key",
+                    "Explain why it's easy to crack"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Shift letters by the key",
+                    "Decrypt by shifting back",
+                    "Only 25 keys: easy to crack"
+                  ],
+                  "tips": [
+                    "Wrap around after Z."
+                  ],
+                  "next": "Next: Encryption today",
+                  "closing": "Cipher master! 🔤"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "With key 3, what does A become?",
+              "options": [
+                "D",
+                "C",
+                "B",
+                "Z"
+              ],
+              "answer": 0,
+              "why": "A + 3 = D."
+            },
+            {
+              "q": "How do you decrypt a Caesar cipher?",
+              "options": [
+                "Shift backwards by the key",
+                "Shift forwards twice",
+                "Delete it",
+                "Read it backwards"
+              ],
+              "answer": 0,
+              "why": "Undo the shift."
+            },
+            {
+              "q": "How many possible Caesar keys are there?",
+              "options": [
+                "25",
+                "1,000",
+                "2",
+                "Infinite"
+              ],
+              "answer": 0,
+              "why": "Only 25."
+            },
+            {
+              "q": "What is 'brute force'?",
+              "options": [
+                "Trying every possible key",
+                "Hitting the computer",
+                "A strong password",
+                "A firewall"
+              ],
+              "answer": 0,
+              "why": "Try them all."
+            },
+            {
+              "q": "With key 3, what does Z become?",
+              "options": [
+                "C",
+                "A",
+                "Z",
+                "D"
+              ],
+              "answer": 0,
+              "why": "Wrap around."
+            }
+          ]
+        },
+        {
+          "title": "Encryption today",
+          "slides": [
+            {
+              "title": "Encryption today",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 4 · Lesson 3",
+                  "title": "Encryption today",
+                  "subtitle": "How your messages stay private.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain modern encryption simply",
+                    "Explain public and private keys",
+                    "Explain end-to-end encryption"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Modern encryption",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Modern encryption uses huge numbers and maths so the number of possible keys is **astronomically** large. Trying them all would take longer than the age of the universe!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A Caesar cipher has 25 keys. Modern encryption keys can have more possibilities than there are atoms in the universe!"
+                }
+              ]
+            },
+            {
+              "title": "Public and private keys",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Key",
+                    "Like",
+                    "Who has it"
+                  ],
+                  "rows": [
+                    [
+                      "Public key",
+                      "An open padlock anyone can snap shut",
+                      "Shared with everyone"
+                    ],
+                    [
+                      "Private key",
+                      "The only key that opens that padlock",
+                      "Kept secret by the owner"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Padlock post",
+                  "text": "Zara sends Tunde open padlocks (public key). Tunde locks a box with one and sends it. Only Zara's private key can open it!"
+                }
+              ]
+            },
+            {
+              "title": "End-to-end encryption",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Some messaging apps use end-to-end encryption",
+                    "Only the sender and receiver can read the messages",
+                    "Not even the app company can read them"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Encryption protects messages in transit, but a screenshot can still be shared. Think before you send!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Padlock game",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Padlock game",
+                  "text": "Act out public-key encryption.",
+                  "steps": [
+                    "With a family member, use a box and a real (or paper) padlock.",
+                    "Act out sending a secret note using the padlock story.",
+                    "Explain public vs private keys in your own words.",
+                    "Draw a comic of it."
+                  ],
+                  "deliverable": "Your explanation and comic."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Encryption today**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "AQDCe585Lnc",
+                  "caption": "Asymmetric Encryption - Simply explained — Simply Explained"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain modern encryption simply",
+                    "Explain public and private keys",
+                    "Explain end-to-end encryption"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Modern keys are astronomically large",
+                    "Public key locks; private key unlocks",
+                    "End-to-end: only sender and receiver can read"
+                  ],
+                  "tips": [
+                    "Encrypted ≠ screenshot-proof."
+                  ],
+                  "next": "Next: Hashing made simple",
+                  "closing": "Encryption explainer! 🔏"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why is modern encryption hard to crack?",
+              "options": [
+                "There are astronomically many keys",
+                "It uses only 25 keys",
+                "It's in Latin",
+                "It's hidden"
+              ],
+              "answer": 0,
+              "why": "Huge key space."
+            },
+            {
+              "q": "What does a public key do?",
+              "options": [
+                "Locks messages; anyone can have it",
+                "Unlocks everything",
+                "Deletes messages",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Like an open padlock."
+            },
+            {
+              "q": "Who keeps the private key?",
+              "options": [
+                "Only the owner",
+                "Everyone",
+                "The app company",
+                "Strangers"
+              ],
+              "answer": 0,
+              "why": "Kept secret."
+            },
+            {
+              "q": "With end-to-end encryption, who can read messages?",
+              "options": [
+                "Only the sender and receiver",
+                "Everyone",
+                "The app company",
+                "Hackers"
+              ],
+              "answer": 0,
+              "why": "End to end."
+            },
+            {
+              "q": "Can an encrypted message still be screenshotted?",
+              "options": [
+                "Yes, so think before you send",
+                "No, never",
+                "Only on Tuesdays",
+                "Only by teachers"
+              ],
+              "answer": 0,
+              "why": "Screenshots happen."
+            }
+          ]
+        },
+        {
+          "title": "Hashing made simple",
+          "slides": [
+            {
+              "title": "Hashing made simple",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 4 · Lesson 4",
+                  "title": "Hashing made simple",
+                  "subtitle": "A one-way fingerprint for data.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what a hash is",
+                    "Explain how websites store passwords",
+                    "Explain why strong passwords still matter"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a hash?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **hash** turns any data into a fixed-length 'fingerprint'. It's **one-way**: you can't turn the fingerprint back into the data."
+                },
+                {
+                  "type": "code",
+                  "text": "\"hello\"  → 2cf24dba5fb0a30e...\n\"Hello\"  → 185f8db32271fe25...\n(tiny change = totally different hash!)"
+                }
+              ]
+            },
+            {
+              "title": "Passwords and hashing",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Good websites don't store your actual password",
+                    "They store its hash",
+                    "When you log in, they hash what you typed and compare",
+                    "If the hashes match, you're in!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Good systems also add a random 'salt' to each password before hashing, so identical passwords get different hashes!"
+                }
+              ]
+            },
+            {
+              "title": "Why strong passwords still matter",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Attackers who steal hashes may try **guessing** common passwords and comparing hashes. Weak passwords like '123456' are guessed instantly."
+                },
+                {
+                  "type": "tip",
+                  "text": "A long, unique passphrase stays safe even if a website's hashes are stolen."
+                },
+                {
+                  "type": "example",
+                  "title": "File checks",
+                  "text": "Hashes also check that a downloaded file hasn't been changed: same hash = same file!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Fingerprint fun",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Fingerprint fun",
+                  "text": "Explore hashing.",
+                  "steps": [
+                    "With your tutor, use a safe online hash demo or the Python code they share.",
+                    "Hash your first name, then change one letter. Compare.",
+                    "Explain in 3 sentences why websites store hashes.",
+                    "Explain why '123456' is still unsafe."
+                  ],
+                  "deliverable": "Your hash comparison and explanations."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Hashing made simple**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "2BldESGZKB8",
+                  "caption": "What is Hashing? Hash Functions Explained Simply — Lisk"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what a hash is",
+                    "Explain how websites store passwords",
+                    "Explain why strong passwords still matter"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Hash = one-way fingerprint",
+                    "Websites store password hashes, with salt",
+                    "Weak passwords can still be guessed"
+                  ],
+                  "tips": [
+                    "One tiny change = a new hash."
+                  ],
+                  "next": "Next: Build a secret code program",
+                  "closing": "Hash hero! #️⃣"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a hash?",
+              "options": [
+                "A one-way fingerprint of data",
+                "A type of food only",
+                "A password manager",
+                "A firewall"
+              ],
+              "answer": 0,
+              "why": "One-way fingerprint."
+            },
+            {
+              "q": "Can you turn a hash back into the original?",
+              "options": [
+                "No, it's one-way",
+                "Yes, easily",
+                "Only on phones",
+                "With a key"
+              ],
+              "answer": 0,
+              "why": "One-way."
+            },
+            {
+              "q": "What do good websites store?",
+              "options": [
+                "Password hashes",
+                "Your actual password",
+                "Nothing",
+                "Your passwords in a public list"
+              ],
+              "answer": 0,
+              "why": "Hashes."
+            },
+            {
+              "q": "What does a tiny change to data do to its hash?",
+              "options": [
+                "Makes it totally different",
+                "Nothing",
+                "Makes it shorter",
+                "Deletes it"
+              ],
+              "answer": 0,
+              "why": "Totally different."
+            },
+            {
+              "q": "Why are weak passwords risky even with hashing?",
+              "options": [
+                "They can be guessed",
+                "They aren't hashed",
+                "They are too long",
+                "They're safe"
+              ],
+              "answer": 0,
+              "why": "Guessable."
+            }
+          ]
+        },
+        {
+          "title": "Build a secret code program",
+          "slides": [
+            {
+              "title": "Build a secret code program",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 4 · Lesson 5",
+                  "title": "Build a secret code program",
+                  "subtitle": "Code your own Caesar cipher in Python!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use loops and strings in Python",
+                    "Build a Caesar cipher program",
+                    "Add decryption"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The plan",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask for a message and a key",
+                    "For each letter, shift it by the key",
+                    "Wrap around after Z",
+                    "Keep spaces and punctuation the same",
+                    "Print the result"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use an online Python editor your tutor shares."
+                }
+              ]
+            },
+            {
+              "title": "The code",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "alphabet = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\"\n\ndef caesar(text, key):\n    result = \"\"\n    for ch in text.upper():\n        if ch in alphabet:\n            i = (alphabet.index(ch) + key) % 26\n            result += alphabet[i]\n        else:\n            result += ch\n    return result\n\nmsg = input(\"Message: \")\nkey = int(input(\"Key (1-25): \"))\nsecret = caesar(msg, key)\nprint(\"Encrypted:\", secret)\nprint(\"Decrypted:\", caesar(secret, -key))"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The % (modulo) gives the remainder, which makes the alphabet wrap around!"
+                }
+              ]
+            },
+            {
+              "title": "Level up",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add a menu: encrypt or decrypt",
+                    "Add a 'crack it' option that tries all 25 keys",
+                    "Keep lowercase letters lowercase"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Use your program for fun messages with friends and family only. Real secrets need real, modern encryption!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Code machine",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Code machine",
+                  "text": "Build your cipher program.",
+                  "steps": [
+                    "Type and run the Caesar program.",
+                    "Encrypt and decrypt 3 messages.",
+                    "Add a 'crack it' option that prints all 25 shifts.",
+                    "Send a coded message to a family member to decode."
+                  ],
+                  "deliverable": "Your working cipher program."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build a secret code program**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "x71kJyNvB5o",
+                  "caption": "Python Beginner Project: Build a Caesar Cipher Encryption App — pixegami"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use loops and strings in Python",
+                    "Build a Caesar cipher program",
+                    "Add decryption"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Loop through each letter and shift it",
+                    "% 26 wraps around",
+                    "Decrypt with the negative key"
+                  ],
+                  "tips": [
+                    "Test with a short word first."
+                  ],
+                  "next": "Next module: Cyber Hero Mission",
+                  "closing": "Module 4 complete! You build secret code programs! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does % 26 do in the program?",
+              "options": [
+                "Wraps the alphabet around",
+                "Deletes letters",
+                "Adds spaces",
+                "Prints the key"
+              ],
+              "answer": 0,
+              "why": "Modulo wraps."
+            },
+            {
+              "q": "How do you decrypt in the program?",
+              "options": [
+                "Use the negative key",
+                "Use key 0",
+                "Delete the message",
+                "Use key 100"
+              ],
+              "answer": 0,
+              "why": "caesar(secret, -key)."
+            },
+            {
+              "q": "What happens to spaces?",
+              "options": [
+                "They stay the same",
+                "They become letters",
+                "They're deleted",
+                "They become numbers"
+              ],
+              "answer": 0,
+              "why": "Unchanged."
+            },
+            {
+              "q": "What does a 'crack it' option do?",
+              "options": [
+                "Tries all 25 keys",
+                "Deletes the program",
+                "Encrypts twice",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Brute force on your own message."
+            },
+            {
+              "q": "Should you use a Caesar cipher for real secrets?",
+              "options": [
+                "No, use modern encryption",
+                "Yes",
+                "Only for passwords",
+                "Only for banks"
+              ],
+              "answer": 0,
+              "why": "Too easy to crack."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cyber Hero Mission",
+      "summary": "Safe practice puzzles (capture the flag), defending a pretend network, the law and ethics, a family safety guide, and mission complete.",
+      "lessons": [
+        {
+          "title": "Safe practice puzzles (capture the flag)",
+          "slides": [
+            {
+              "title": "Safe practice puzzles (capture the flag)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 5 · Lesson 1",
+                  "title": "Safe practice puzzles (capture the flag)",
+                  "subtitle": "Solve legal puzzles to build real skills.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain capture the flag (CTF) puzzles",
+                    "Solve beginner puzzles safely",
+                    "Know legal practice rules"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is CTF?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Capture the flag (CTF)** puzzles are legal challenges made for learning. You solve a puzzle to find a hidden 'flag', a secret word that proves you solved it."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "picoCTF, a free beginner-friendly practice site, was made by a university team to teach students cyber security!"
+                }
+              ]
+            },
+            {
+              "title": "Puzzle types",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Cryptography",
+                      "Decode a Caesar cipher"
+                    ],
+                    [
+                      "Forensics",
+                      "Find a hidden message in a file"
+                    ],
+                    [
+                      "Web basics",
+                      "Find a clue in a web page's source code"
+                    ],
+                    [
+                      "General skills",
+                      "Use basic commands or logic"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Read the hint. Most beginner puzzles use skills you already have!"
+                }
+              ]
+            },
+            {
+              "title": "Rules for legal practice",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Only use puzzles made for practice",
+                    "Only on sites your tutor and parent approve",
+                    "Never try puzzle skills on real websites or apps",
+                    "Follow the site's rules and age requirements",
+                    "Don't share flags or answers with others"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Using these skills on systems you don't own or have permission for is illegal."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Flag hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Flag hunt",
+                  "text": "Solve practice puzzles.",
+                  "steps": [
+                    "Your tutor shares 5 beginner puzzles (made in class or from an approved practice site).",
+                    "Solve them and record each flag.",
+                    "Write how you solved one.",
+                    "Write the legal practice rules from memory."
+                  ],
+                  "deliverable": "Your flags, one solution write-up and the rules."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Safe practice puzzles**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "QqGQMmfYCoY",
+                  "caption": "Brief overview of PicoCTF — Garrett Staker"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain capture the flag (CTF) puzzles",
+                    "Solve beginner puzzles safely",
+                    "Know legal practice rules"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "CTF = legal puzzles with hidden flags",
+                    "Crypto, forensics, web, general skills",
+                    "Approved practice sites only"
+                  ],
+                  "tips": [
+                    "Read the hints!"
+                  ],
+                  "next": "Next: Defend a pretend network",
+                  "closing": "Flag finder! 🚩"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a 'flag' in a CTF?",
+              "options": [
+                "A secret word that proves you solved a puzzle",
+                "A real flag",
+                "A virus",
+                "A password to steal"
+              ],
+              "answer": 0,
+              "why": "Proof of solving."
+            },
+            {
+              "q": "Where can you practise CTF skills?",
+              "options": [
+                "Approved practice puzzles and sites",
+                "Real websites",
+                "School systems",
+                "Friends' accounts"
+              ],
+              "answer": 0,
+              "why": "Legal practice only."
+            },
+            {
+              "q": "Is it OK to try puzzle skills on a real website?",
+              "options": [
+                "No, it's illegal without permission",
+                "Yes",
+                "If it's small",
+                "Only at night"
+              ],
+              "answer": 0,
+              "why": "Never."
+            },
+            {
+              "q": "Which is a cryptography puzzle?",
+              "options": [
+                "Decode a Caesar cipher",
+                "Draw a picture",
+                "Run a mile",
+                "Bake a cake"
+              ],
+              "answer": 0,
+              "why": "Codes!"
+            },
+            {
+              "q": "Who should approve practice sites?",
+              "options": [
+                "Your tutor and parent",
+                "Nobody",
+                "Online strangers",
+                "Only you"
+              ],
+              "answer": 0,
+              "why": "Get approval."
+            }
+          ]
+        },
+        {
+          "title": "Defend a pretend network",
+          "slides": [
+            {
+              "title": "Defend a pretend network",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 5 · Lesson 2",
+                  "title": "Defend a pretend network",
+                  "subtitle": "Think like a defender: layers of protection.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain defence in depth",
+                    "Explain firewalls simply",
+                    "Plan defences for a pretend network"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Defence in depth",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Defence in depth** means using many layers of protection, so if one fails, others still protect you. Like a castle with walls, a moat, gates and guards!"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Layer",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "People",
+                      "Training to spot phishing"
+                    ],
+                    [
+                      "Accounts",
+                      "Strong passwords + 2-step"
+                    ],
+                    [
+                      "Devices",
+                      "Updates + security tools"
+                    ],
+                    [
+                      "Network",
+                      "Firewall + strong Wi-Fi password"
+                    ],
+                    [
+                      "Data",
+                      "Backups + encryption"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Firewalls",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **firewall** checks traffic coming in and out of a network or device, and blocks things that break its rules. It's like a security guard at the gate."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Your home router and your computer probably both have a firewall built in!"
+                }
+              ]
+            },
+            {
+              "title": "Tabletop exercise",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Pretend school 'Brightstar Academy'",
+                  "text": "It has 30 laptops, Wi-Fi, a website and student records. What layers would you add? What would you do if a phishing email arrived?"
+                },
+                {
+                  "type": "tip",
+                  "text": "This is a 'tabletop exercise': planning on paper. Real security teams do these too!"
+                },
+                {
+                  "type": "warning",
+                  "text": "This is a planning exercise on paper. Never test a real network."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Castle defence",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Castle defence",
+                  "text": "Defend Brightstar Academy (on paper).",
+                  "steps": [
+                    "Draw the pretend school's network: devices, Wi-Fi, website, records.",
+                    "Add at least 5 layers of defence.",
+                    "Write a plan for one attack (e.g. a phishing email).",
+                    "Present your castle plan."
+                  ],
+                  "deliverable": "Your network drawing and defence plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Defend a pretend network**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "kDEX1HXybrU",
+                  "caption": "What is a Firewall? — PowerCert Animated Videos"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain defence in depth",
+                    "Explain firewalls simply",
+                    "Plan defences for a pretend network"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Defence in depth: many layers",
+                    "Firewalls guard the gate",
+                    "Plan with tabletop exercises"
+                  ],
+                  "tips": [
+                    "If one layer fails, another protects."
+                  ],
+                  "next": "Next: The law and ethics: never without permission",
+                  "closing": "Network defender! 🏰"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is defence in depth?",
+              "options": [
+                "Many layers of protection",
+                "One strong password",
+                "Deep water",
+                "A single firewall"
+              ],
+              "answer": 0,
+              "why": "Layers."
+            },
+            {
+              "q": "What does a firewall do?",
+              "options": [
+                "Checks and blocks traffic that breaks its rules",
+                "Starts fires",
+                "Speeds up the internet",
+                "Stores passwords"
+              ],
+              "answer": 0,
+              "why": "Gatekeeper."
+            },
+            {
+              "q": "Which is a 'people' layer?",
+              "options": [
+                "Training to spot phishing",
+                "A router",
+                "A backup drive",
+                "A cable"
+              ],
+              "answer": 0,
+              "why": "People matter."
+            },
+            {
+              "q": "What is a tabletop exercise?",
+              "options": [
+                "Planning on paper",
+                "Breaking into a network",
+                "Playing table tennis",
+                "Building tables"
+              ],
+              "answer": 0,
+              "why": "Paper planning."
+            },
+            {
+              "q": "Should you test a real network for practice?",
+              "options": [
+                "No, never",
+                "Yes",
+                "If it's your school",
+                "If it's small"
+              ],
+              "answer": 0,
+              "why": "Paper only."
+            }
+          ]
+        },
+        {
+          "title": "The law and ethics: never without permission",
+          "slides": [
+            {
+              "title": "The law and ethics: never without permission",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 5 · Lesson 3",
+                  "title": "The law and ethics: never without permission",
+                  "subtitle": "With great power comes great responsibility.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain cyber crime laws simply",
+                    "Explain the consequences of misuse",
+                    "Make ethical choices"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The law",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Accessing computers, accounts or data **without permission** is a crime in Nigeria (under the Cybercrimes Act) and in most countries, including the UK (Computer Misuse Act) and the US."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Illegal",
+                    "Examples"
+                  ],
+                  "rows": [
+                    [
+                      "Unauthorised access",
+                      "Logging into someone else's account"
+                    ],
+                    [
+                      "Damaging systems",
+                      "Spreading malware, disrupting websites"
+                    ],
+                    [
+                      "Fraud",
+                      "Scams, stealing money or details"
+                    ],
+                    [
+                      "Cyberbullying",
+                      "Using tech to harass or threaten"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Consequences",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Criminal records can affect school, travel and jobs",
+                    "Bans from platforms and devices",
+                    "Real harm to real people",
+                    "Loss of trust from family and friends"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some police programmes help young people who are drifting towards cyber crime use their skills for good instead!"
+                }
+              ]
+            },
+            {
+              "title": "Ethical choices",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Situation",
+                    "Hero choice"
+                  ],
+                  "rows": [
+                    [
+                      "A friend shares their password",
+                      "Don't use it; tell them to change it"
+                    ],
+                    [
+                      "You find a school system bug",
+                      "Stop and tell a teacher"
+                    ],
+                    [
+                      "Someone dares you to hack a game",
+                      "Say no"
+                    ],
+                    [
+                      "You see cyberbullying",
+                      "Support the person; tell an adult"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "'I was just curious' is not a defence. Permission first, always."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Ethics court",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Ethics court",
+                  "text": "Decide the right choice.",
+                  "steps": [
+                    "Your tutor gives 6 ethics scenarios.",
+                    "For each: legal or illegal? Ethical or not?",
+                    "Write the hero choice.",
+                    "Debate one in class."
+                  ],
+                  "deliverable": "Your scenario decisions."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **The law and ethics: never without permission**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "R7Ua0UOYYiU",
+                  "caption": "The Computer Misuse Act 1990 Explained - West Midlands RCCU — WM Regional Cyber Crime Unit"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain cyber crime laws simply",
+                    "Explain the consequences of misuse",
+                    "Make ethical choices"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Unauthorised access is a crime in Nigeria and most countries",
+                    "Consequences are serious and real",
+                    "Permission first, always"
+                  ],
+                  "tips": [
+                    "Curiosity is no excuse."
+                  ],
+                  "next": "Next: Make a safety guide for your family",
+                  "closing": "Ethical hero! ⚖️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Is logging into someone else's account without permission legal?",
+              "options": [
+                "No, it's a crime",
+                "Yes",
+                "If you're curious",
+                "If it's a friend"
+              ],
+              "answer": 0,
+              "why": "Unauthorised access."
+            },
+            {
+              "q": "A friend shares their password with you. What do you do?",
+              "options": [
+                "Don't use it; tell them to change it",
+                "Use it",
+                "Share it",
+                "Keep it secret and use later"
+              ],
+              "answer": 0,
+              "why": "Hero choice."
+            },
+            {
+              "q": "Is 'I was just curious' a defence?",
+              "options": [
+                "No",
+                "Yes",
+                "Sometimes",
+                "Always"
+              ],
+              "answer": 0,
+              "why": "Permission first."
+            },
+            {
+              "q": "What could a criminal record affect?",
+              "options": [
+                "School, travel and jobs",
+                "Nothing",
+                "Only games",
+                "Only weekends"
+              ],
+              "answer": 0,
+              "why": "Serious consequences."
+            },
+            {
+              "q": "Someone dares you to hack a game. You…",
+              "options": [
+                "Say no",
+                "Try it",
+                "Ask for help hacking",
+                "Do it secretly"
+              ],
+              "answer": 0,
+              "why": "Heroes say no."
+            }
+          ]
+        },
+        {
+          "title": "Make a safety guide for your family",
+          "slides": [
+            {
+              "title": "Make a safety guide for your family",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 5 · Lesson 4",
+                  "title": "Make a safety guide for your family",
+                  "subtitle": "Share your Cyber Hero skills with the people you love.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose the most important safety tips",
+                    "Explain them simply",
+                    "Create a family cyber safety guide"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Know your audience",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Younger siblings: simple rules and pictures",
+                    "Parents: passwords, 2-step, updates, scams",
+                    "Grandparents: phishing calls and texts, fake websites"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "The best guides are **short, clear and friendly**."
+                }
+              ]
+            },
+            {
+              "title": "Top tips to include",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Long, unique passwords (three random words)",
+                    "Turn on 2-step sign-in",
+                    "Install updates",
+                    "Back up photos and files",
+                    "Stop, check, ask before clicking",
+                    "Never share codes",
+                    "What to do if hacked"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Teaching someone else is one of the best ways to remember what you've learned!"
+                }
+              ]
+            },
+            {
+              "title": "Make it great",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "One page or a short slideshow",
+                    "Icons and big headings",
+                    "A family 'safety promise' at the end",
+                    "Present it at home and answer questions"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Make a version for the fridge!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Family guide",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Family guide",
+                  "text": "Create your family cyber safety guide.",
+                  "steps": [
+                    "Choose 7 tips for your family.",
+                    "Make a one-page guide or 5-slide deck (Canva or Google Slides with a parent's OK).",
+                    "Present it to your family.",
+                    "Help one family member turn on 2-step sign-in or updates."
+                  ],
+                  "deliverable": "Your family safety guide and a note on what you helped with."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Make a safety guide for your family**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "nVEyG3C-Mqw",
+                  "caption": "Cyber Security for kids | Internet Safety Tips for Kids | Internet safety for Kids | Internet safety — Neel Nation"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose the most important safety tips",
+                    "Explain them simply",
+                    "Create a family cyber safety guide"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Know your audience",
+                    "Short, clear, friendly tips",
+                    "Present it and help your family"
+                  ],
+                  "tips": [
+                    "Put a copy on the fridge!"
+                  ],
+                  "next": "Next: Mission complete",
+                  "closing": "Family protector! 🏠"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes a good safety guide?",
+              "options": [
+                "Short, clear and friendly",
+                "Long and confusing",
+                "Full of jargon",
+                "Secret"
+              ],
+              "answer": 0,
+              "why": "Easy to follow."
+            },
+            {
+              "q": "Which tip should be in your guide?",
+              "options": [
+                "Turn on 2-step sign-in",
+                "Share passwords",
+                "Click all links",
+                "Never update"
+              ],
+              "answer": 0,
+              "why": "Key habit."
+            },
+            {
+              "q": "Why teach your family?",
+              "options": [
+                "It protects them and helps you remember",
+                "It's boring",
+                "No reason",
+                "To show off"
+              ],
+              "answer": 0,
+              "why": "Win-win."
+            },
+            {
+              "q": "What might grandparents need most?",
+              "options": [
+                "Help spotting phishing calls and texts",
+                "Coding lessons",
+                "Game cheats",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Know your audience."
+            },
+            {
+              "q": "What's a nice ending for your guide?",
+              "options": [
+                "A family safety promise",
+                "A password list",
+                "Nothing",
+                "A scam link"
+              ],
+              "answer": 0,
+              "why": "A shared promise."
+            }
+          ]
+        },
+        {
+          "title": "Mission complete",
+          "slides": [
+            {
+              "title": "Mission complete",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Cyber Heroes · Module 5 · Lesson 5",
+                  "title": "Mission complete",
+                  "subtitle": "You're a Cyber Hero!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Present your Cyber Hero portfolio",
+                    "Reflect on your skills",
+                    "Plan your next steps"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your portfolio",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Signed Cyber Hero promise",
+                    "Threat cards",
+                    "Backup and hacked-account plans",
+                    "Cipher program",
+                    "CTF flags and write-up",
+                    "Castle defence plan",
+                    "Family safety guide"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Choose your 3 favourite pieces to present."
+                }
+              ]
+            },
+            {
+              "title": "Presentation",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Your favourite thing you learned.",
+                    "Demo your cipher program.",
+                    "Show your family safety guide.",
+                    "One ethical choice you'll always make.",
+                    "What you'll learn next."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many cyber security professionals started out as curious young people who chose to use their skills for good!"
+                }
+              ]
+            },
+            {
+              "title": "Keep going",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You protect yourself, your family and others, and you always ask permission first. That's what makes a Cyber Hero! 🦸"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Keep learning Python and networks",
+                    "Try more approved practice puzzles",
+                    "Teach a friend one safety tip a week"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Share your work with family and class. Only share publicly with a parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Mission report",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Mission report",
+                  "text": "Complete your mission.",
+                  "steps": [
+                    "Gather your portfolio.",
+                    "Prepare your 5-part presentation.",
+                    "Present in class (and to your family).",
+                    "Write your reflection: proudest moment, hardest part, next steps."
+                  ],
+                  "deliverable": "Your portfolio presentation and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Mission complete**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "w8Fp-J_5-_U",
+                  "caption": "Every Cybersecurity Career Explained: (Which One Fits You?) — Droid Hacker"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Present your Cyber Hero portfolio",
+                    "Reflect on your skills",
+                    "Plan your next steps"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Your portfolio shows your skills",
+                    "Present, reflect and plan",
+                    "Protect others; permission first"
+                  ],
+                  "tips": [
+                    "Teach one safety tip a week."
+                  ],
+                  "next": "Next: Content Creator Studio, or another Main track!",
+                  "closing": "Mission complete! You're a Cyber Hero! 🦸"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What's the Cyber Hero golden rule?",
+              "options": [
+                "Always ask permission first",
+                "Hack for fun",
+                "Keep secrets from adults",
+                "Share passwords"
+              ],
+              "answer": 0,
+              "why": "Permission first."
+            },
+            {
+              "q": "What could you demo in your presentation?",
+              "options": [
+                "Your cipher program",
+                "A real hack",
+                "Someone's password",
+                "A scam"
+              ],
+              "answer": 0,
+              "why": "Show your skills."
+            },
+            {
+              "q": "How can you keep learning safely?",
+              "options": [
+                "Approved practice puzzles and Python",
+                "Testing real websites",
+                "Joining hacking forums alone",
+                "Guessing passwords"
+              ],
+              "answer": 0,
+              "why": "Legal learning."
+            },
+            {
+              "q": "Who can you share your work with?",
+              "options": [
+                "Family and class; publicly only with a parent's OK",
+                "Strangers",
+                "Anyone online",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Share safely."
+            },
+            {
+              "q": "What makes a Cyber Hero?",
+              "options": [
+                "Protecting others and acting ethically",
+                "Breaking in",
+                "Being sneaky",
+                "Avoiding adults"
+              ],
+              "answer": 0,
+              "why": "Good and ethical."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

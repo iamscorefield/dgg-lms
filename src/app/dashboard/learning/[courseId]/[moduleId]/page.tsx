@@ -217,13 +217,19 @@ export default function LearningModulePage() {
         setUserId(user.id);
         setUserEmail(user.email || "unknown@student.dglobalgrowthfield.com");
 
+        const { data: me } = await supabase.from("profiles").select("role").eq("id", user.id).maybeSingle();
+        const isAdmin = me?.role === "admin";
+
         let loadedCourse: CourseInfo | null = null;
         if (courseId) {
           const { data: courseData } = await supabase
             .from("courses")
-            .select("id, title, course_type, is_free")
+            .select("id, title, course_type, is_free, status")
             .eq("id", Number(courseId))
             .maybeSingle();
+          if (courseData && courseData.status !== "published" && !isAdmin) {
+            throw new Error("This course isn't available yet.");
+          }
           if (courseData) {
             loadedCourse = courseData;
             setCourseInfo(loadedCourse);
@@ -268,7 +274,10 @@ export default function LearningModulePage() {
 
         // Check Main-course tier access for this module position
         const cType = String(loadedCourse?.course_type || "").toLowerCase();
+        // Teen Programme courses give every paid level all modules; admins preview everything.
         const isMainTiered =
+          !isAdmin &&
+          !cType.startsWith("teen_") &&
           !loadedCourse?.is_free &&
           cType !== "free" &&
           cType !== "prep" &&
@@ -302,7 +311,7 @@ export default function LearningModulePage() {
         // Modules open in order: the previous module must be fully finished
         // (all lessons read and all quizzes passed).
         setLockedByOrder(false);
-        if (previousModuleId) {
+        if (previousModuleId && !isAdmin) {
           const { data: prevProgress } = await supabase
             .from("user_module_progress")
             .select("lessons_completed, assessments_completed")

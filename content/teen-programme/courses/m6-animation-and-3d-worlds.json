@@ -1,0 +1,5368 @@
+{
+  "slug": "teen-animation-and-3d-worlds",
+  "course": {
+    "title": "Animation & 3D Worlds",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Make cartoons, characters and 3D models, from flipbooks to Tinkercad and Blender. Ages 9+.",
+    "full_description": "For kids and teens: make cartoons, characters and 3D models! Start with flipbooks and stop-motion, animate your own 2D characters, build 3D worlds in Tinkercad, step into Blender, and finish with your own animated short film.\n\nFor parents: a Main track in animation and 3D design. Your child learns the principles of animation (frames, timing, squash and stretch, easing), 2D animation in Pencil2D (free software), 3D modelling in Tinkercad (with a class code from the tutor or a parent's help for under-13s) and a starter in Blender (free software), then plans, animates and renders a short film for a family premiere. Downloads are installed only with your OK. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Explain how animation works: frames and timing",
+      "Make flipbooks and stop-motion videos",
+      "Use squash and stretch and smooth movement",
+      "Animate 2D characters walking and talking",
+      "Build 3D models in Tinkercad and Blender",
+      "Plan, animate and render your own short film"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Animation Basics",
+      "summary": "How animation works, frames and timing, stop-motion with toys, squash and stretch, and smooth movement.",
+      "lessons": [
+        {
+          "title": "How animation works (flipbooks)",
+          "slides": [
+            {
+              "title": "How animation works (flipbooks)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 1 · Lesson 1",
+                  "title": "How animation works (flipbooks)",
+                  "subtitle": "Still pictures that seem to move. It's magic… almost!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain how animation creates movement",
+                    "Make a flipbook",
+                    "Use small changes between drawings"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The trick",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Animation** is lots of still pictures shown quickly, one after another. Each picture is a little bit different, so our brain sees movement!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Our eyes and brain blend fast pictures together. That's why cartoons, films and games look like they move."
+                }
+              ]
+            },
+            {
+              "title": "Flipbooks",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Take a small notepad or sticky notes.",
+                    "Draw on the LAST page first.",
+                    "On the page before, trace it with a tiny change.",
+                    "Keep going for 15–30 pages.",
+                    "Flip from back to front. It moves!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Small changes = smooth movement. Big changes = jumpy movement."
+                }
+              ]
+            },
+            {
+              "title": "Easy flipbook ideas",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "A ball bouncing ⚽",
+                    "A flower growing 🌱",
+                    "A stick figure jumping",
+                    "A sun rising 🌅",
+                    "A face blinking 😉"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Keep it simple",
+                  "text": "Your first flipbook can be a dot that grows into a big circle and then pops!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Flipbook",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Flipbook",
+                  "text": "Make your first flipbook.",
+                  "steps": [
+                    "Get a small notepad or 20 sticky notes.",
+                    "Choose a simple idea from the list.",
+                    "Draw 20 pictures, changing each a little.",
+                    "Flip it and show your family!"
+                  ],
+                  "deliverable": "Your flipbook (and a short phone video of it, with an adult's help)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **How animation works**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "bZQvlo4Dft8",
+                  "caption": "Make a simple animation flipbook — I Love Science"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain how animation creates movement",
+                    "Make a flipbook",
+                    "Use small changes between drawings"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Animation = many still pictures shown fast",
+                    "Each picture changes a little",
+                    "Small changes look smooth"
+                  ],
+                  "tips": [
+                    "Draw the last page first, then trace backwards."
+                  ],
+                  "next": "Next: Frames and timing",
+                  "closing": "Flipbook artist! 📒"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is animation made from?",
+              "options": [
+                "Lots of still pictures shown quickly",
+                "One picture",
+                "Only sounds",
+                "Words"
+              ],
+              "answer": 0,
+              "why": "Many pictures, fast."
+            },
+            {
+              "q": "Why do pictures seem to move?",
+              "options": [
+                "Our brain blends fast pictures together",
+                "They are alive",
+                "Magic only",
+                "The paper moves"
+              ],
+              "answer": 0,
+              "why": "Our brain fills the gaps."
+            },
+            {
+              "q": "What makes movement smooth?",
+              "options": [
+                "Small changes between pictures",
+                "Huge changes",
+                "No changes",
+                "Different colours only"
+              ],
+              "answer": 0,
+              "why": "Small steps look smooth."
+            },
+            {
+              "q": "How many pages could a first flipbook have?",
+              "options": [
+                "15–30",
+                "1",
+                "1,000",
+                "0"
+              ],
+              "answer": 0,
+              "why": "Enough to see movement."
+            },
+            {
+              "q": "Which is a good first flipbook idea?",
+              "options": [
+                "A ball bouncing",
+                "A whole film",
+                "A 3D city",
+                "A 100-character battle"
+              ],
+              "answer": 0,
+              "why": "Simple first!"
+            }
+          ]
+        },
+        {
+          "title": "Frames and timing",
+          "slides": [
+            {
+              "title": "Frames and timing",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 1 · Lesson 2",
+                  "title": "Frames and timing",
+                  "subtitle": "How fast should things move?",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain frames and frames per second",
+                    "Use timing to change speed",
+                    "Plan a simple action"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Frames",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Each picture in an animation is called a **frame**."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Where",
+                    "Frames per second (fps)"
+                  ],
+                  "rows": [
+                    [
+                      "Films",
+                      "24"
+                    ],
+                    [
+                      "Many cartoons",
+                      "12 (each drawing shown twice)"
+                    ],
+                    [
+                      "Many video games",
+                      "30–60"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A 1-minute cartoon at 12 drawings per second needs 720 drawings!"
+                }
+              ]
+            },
+            {
+              "title": "Timing",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Timing** is how many frames an action takes."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Frames",
+                    "Feels"
+                  ],
+                  "rows": [
+                    [
+                      "Few frames",
+                      "Fast, snappy"
+                    ],
+                    [
+                      "Many frames",
+                      "Slow, heavy"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Heavy vs light",
+                  "text": "A balloon floating down takes many frames. A rock dropping takes few frames!"
+                }
+              ]
+            },
+            {
+              "title": "Plan the action",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Act it out yourself first",
+                    "Count how long it takes ('one Mississippi…')",
+                    "Multiply seconds by your fps",
+                    "That's how many frames you need!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Animators often film themselves acting out a move to study the timing!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Timing test",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Timing test",
+                  "text": "Experiment with timing.",
+                  "steps": [
+                    "Make 2 short flipbooks of a ball falling: one with 6 pages, one with 18.",
+                    "Flip both. Which looks faster? Which looks heavier?",
+                    "Act out a jump and count how long it takes.",
+                    "Work out how many frames it needs at 12 fps."
+                  ],
+                  "deliverable": "Your 2 flipbooks and your frame calculation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Frames and timing**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "9bY10ztSO3A",
+                  "caption": "🏀 Mastering Animation Basics: Frame-by-Frame Bouncing Ball with Squash & Stretch! 🏀 — Dina Abd El-samie"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain frames and frames per second",
+                    "Use timing to change speed",
+                    "Plan a simple action"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A frame is one picture",
+                    "fps = frames per second (12 or 24 are common)",
+                    "Fewer frames = faster; more frames = slower"
+                  ],
+                  "tips": [
+                    "Act it out to find the timing."
+                  ],
+                  "next": "Next: Stop-motion with toys",
+                  "closing": "Timing master! ⏱️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a frame?",
+              "options": [
+                "One picture in an animation",
+                "A picture frame on a wall",
+                "A sound",
+                "A colour"
+              ],
+              "answer": 0,
+              "why": "Each picture is a frame."
+            },
+            {
+              "q": "What does fps stand for?",
+              "options": [
+                "Frames per second",
+                "Fast picture speed",
+                "Fun pictures shown",
+                "File per screen"
+              ],
+              "answer": 0,
+              "why": "Frames per second."
+            },
+            {
+              "q": "How many fps do films usually use?",
+              "options": [
+                "24",
+                "1",
+                "1,000",
+                "3"
+              ],
+              "answer": 0,
+              "why": "Films are usually 24 fps."
+            },
+            {
+              "q": "Fewer frames for an action makes it feel…",
+              "options": [
+                "Fast",
+                "Slow",
+                "Heavy",
+                "Invisible"
+              ],
+              "answer": 0,
+              "why": "Fewer frames = quicker."
+            },
+            {
+              "q": "How can you work out an action's timing?",
+              "options": [
+                "Act it out and count",
+                "Guess wildly",
+                "Skip it",
+                "Ask a stranger"
+              ],
+              "answer": 0,
+              "why": "Acting helps."
+            }
+          ]
+        },
+        {
+          "title": "Stop-motion with toys",
+          "slides": [
+            {
+              "title": "Stop-motion with toys",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 1 · Lesson 3",
+                  "title": "Stop-motion with toys",
+                  "subtitle": "Bring your toys to life!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain stop-motion",
+                    "Set up a steady shot",
+                    "Animate a toy with small moves"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is stop-motion?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Stop-motion** is taking a photo, moving an object a tiny bit, taking another photo, and repeating. Play the photos fast and it moves!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some famous films were made with stop-motion, using clay or puppet characters moved by hand, frame by frame!"
+                }
+              ]
+            },
+            {
+              "title": "Set up",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "A phone or tablet on a stand (keep it still!)",
+                    "A stop-motion app your parent approves",
+                    "Good light that doesn't change (no sunny window that flickers with clouds)",
+                    "A simple background",
+                    "Toys, clay or LEGO"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Tape your phone stand and background down so nothing moves by accident."
+                }
+              ]
+            },
+            {
+              "title": "Animate",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Move the toy a tiny bit (about the width of a fingernail)",
+                    "Take a photo",
+                    "Repeat 24–60 times",
+                    "Keep your hands out of the shot!",
+                    "Play it back at 8–12 fps"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Ask an adult before downloading any app, and don't post your video publicly without their OK."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Toy movie",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Toy movie",
+                  "text": "Make a stop-motion clip.",
+                  "steps": [
+                    "Set up your phone or tablet on a stand with an adult's help.",
+                    "Choose a toy and a simple action (walking, jumping, a car driving).",
+                    "Take 30+ photos with tiny moves.",
+                    "Play it back and show your family."
+                  ],
+                  "deliverable": "Your stop-motion clip (shared with family or class only)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Stop-motion with toys**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "2jSwm8KysjE",
+                  "caption": "Stop-motion tutorial for kids 🎥✨ | Trop Jr | Make your own movie! | Beginner guide — Australian Children's Television Foundation"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain stop-motion",
+                    "Set up a steady shot",
+                    "Animate a toy with small moves"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Stop-motion: photo, tiny move, photo, repeat",
+                    "Keep the camera and lights steady",
+                    "Tiny moves = smooth animation"
+                  ],
+                  "tips": [
+                    "Keep your hands out of the shot!"
+                  ],
+                  "next": "Next: Squash and stretch",
+                  "closing": "Stop-motion director! 🎬"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is stop-motion?",
+              "options": [
+                "Photos of an object moved a tiny bit each time",
+                "A video game",
+                "A drawing app",
+                "Stopping a film"
+              ],
+              "answer": 0,
+              "why": "Photo, move, photo."
+            },
+            {
+              "q": "Why must the camera stay still?",
+              "options": [
+                "So only the toy seems to move",
+                "It's heavy",
+                "To save battery",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "A wobbly camera ruins the effect."
+            },
+            {
+              "q": "How far should you move the toy each time?",
+              "options": [
+                "A tiny bit",
+                "Across the room",
+                "Not at all",
+                "Off the table"
+              ],
+              "answer": 0,
+              "why": "Tiny moves look smooth."
+            },
+            {
+              "q": "What should you ask before downloading an app?",
+              "options": [
+                "An adult's OK",
+                "Nothing",
+                "A stranger's OK",
+                "Your friend's password"
+              ],
+              "answer": 0,
+              "why": "Ask first."
+            },
+            {
+              "q": "What speed is good to play stop-motion back?",
+              "options": [
+                "8–12 fps",
+                "1 fps",
+                "500 fps",
+                "0 fps"
+              ],
+              "answer": 0,
+              "why": "8–12 fps works well."
+            }
+          ]
+        },
+        {
+          "title": "Squash and stretch",
+          "slides": [
+            {
+              "title": "Squash and stretch",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 1 · Lesson 4",
+                  "title": "Squash and stretch",
+                  "subtitle": "The secret that makes cartoons feel alive!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain squash and stretch",
+                    "Animate a bouncing ball",
+                    "Keep the same amount of 'stuff'"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is it?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Squash and stretch** makes things look soft and bouncy. A ball **squashes** when it hits the ground and **stretches** when it moves fast."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Squash and stretch is one of the famous '12 principles of animation' that animators have used for decades!"
+                }
+              ]
+            },
+            {
+              "title": "The bouncing ball",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "  ●        (top: round, slow)\n   ●\n    ⬮      (falling fast: stretched tall)\n     ▬     (hits ground: squashed flat)\n    ⬮      (bouncing up: stretched)\n   ●\n  ●        (top again: round)"
+                },
+                {
+                  "type": "tip",
+                  "text": "Draw the ball closer together at the top (slow) and further apart near the ground (fast)."
+                }
+              ]
+            },
+            {
+              "title": "Keep the volume",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When a ball squashes, it gets **wider** as it gets **shorter**. It shouldn't shrink or grow!"
+                },
+                {
+                  "type": "example",
+                  "title": "Water balloon",
+                  "text": "Squash a water balloon: it gets flatter AND wider. The water inside stays the same!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Bouncing ball",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Bouncing ball",
+                  "text": "Animate a bouncing ball.",
+                  "steps": [
+                    "Draw a bouncing ball in a flipbook (or in Pencil2D if you've installed it) with 15–20 frames.",
+                    "Squash the ball when it hits the ground.",
+                    "Stretch it when it's moving fast.",
+                    "Make the drawings closer at the top of the bounce."
+                  ],
+                  "deliverable": "Your bouncing ball animation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Squash and stretch**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "m1bEhDAnqIg",
+                  "caption": "Bouncing Ball Animation 🎾 | Animation Basics for Beginners | #shorts — Animate with Irfan"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain squash and stretch",
+                    "Animate a bouncing ball",
+                    "Keep the same amount of 'stuff'"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Squash on impact, stretch when fast",
+                    "Closer drawings at the top = slower",
+                    "Keep the same volume"
+                  ],
+                  "tips": [
+                    "Watch a real ball bounce in slow motion."
+                  ],
+                  "next": "Next: Smooth movement",
+                  "closing": "Bounce boss! 🏀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "When does a ball squash?",
+              "options": [
+                "When it hits the ground",
+                "At the top",
+                "When it stops forever",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Impact = squash."
+            },
+            {
+              "q": "When does a ball stretch?",
+              "options": [
+                "When it's moving fast",
+                "When it's still",
+                "When it's at the top",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Speed = stretch."
+            },
+            {
+              "q": "Where should drawings be closer together?",
+              "options": [
+                "At the top of the bounce",
+                "Near the ground",
+                "Everywhere the same",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "The ball slows at the top."
+            },
+            {
+              "q": "When a ball squashes, it gets…",
+              "options": [
+                "Shorter and wider",
+                "Smaller everywhere",
+                "Bigger everywhere",
+                "Invisible"
+              ],
+              "answer": 0,
+              "why": "Keep the volume."
+            },
+            {
+              "q": "Squash and stretch is one of the…",
+              "options": [
+                "12 principles of animation",
+                "3 laws of maths",
+                "7 wonders",
+                "5 senses"
+              ],
+              "answer": 0,
+              "why": "A classic principle."
+            }
+          ]
+        },
+        {
+          "title": "Smooth movement",
+          "slides": [
+            {
+              "title": "Smooth movement",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 1 · Lesson 5",
+                  "title": "Smooth movement",
+                  "subtitle": "Make movement feel natural with easing.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain ease in and ease out",
+                    "Use arcs for natural movement",
+                    "Use keyframes and in-betweens"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ease in, ease out",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Real things don't start or stop instantly. They **speed up** (ease out) and **slow down** (ease in)."
+                },
+                {
+                  "type": "code",
+                  "text": "No easing:  ● ● ● ● ● ● ●   (robotic)\nEasing:     ●●● ●  ●   ● ●●●  (natural!)"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Animators call these 'slow in and slow out'. It's another of the 12 principles!"
+                }
+              ]
+            },
+            {
+              "title": "Arcs",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Most natural movements follow curved paths called **arcs**",
+                    "Arms swing in arcs",
+                    "Heads turn in arcs",
+                    "Thrown balls fly in arcs"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If a movement looks stiff, check: is it moving in a straight line when it should curve?"
+                }
+              ]
+            },
+            {
+              "title": "Keyframes and in-betweens",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Word",
+                    "Means"
+                  ],
+                  "rows": [
+                    [
+                      "Keyframe",
+                      "The most important poses (start, end, extremes)"
+                    ],
+                    [
+                      "In-between",
+                      "The frames that go between keyframes"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "A wave",
+                  "text": "Keyframes: hand left, hand right. In-betweens: the frames in between, closer together near each end (easing)."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Smooth swing",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Smooth swing",
+                  "text": "Animate smooth movement.",
+                  "steps": [
+                    "Draw a pendulum or swing in 12–16 frames.",
+                    "Draw the 2 keyframes (far left and far right) first.",
+                    "Add in-betweens, closer together near the ends.",
+                    "Make sure it moves in an arc."
+                  ],
+                  "deliverable": "Your smooth swinging animation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Smooth movement**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "dWh_Kpvb1Hw",
+                  "caption": "How to Animate Bouncing Balls in Flash with Easing and Squash and Stretch — Josh Polk"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain ease in and ease out",
+                    "Use arcs for natural movement",
+                    "Use keyframes and in-betweens"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Ease in and out for natural speed changes",
+                    "Natural movement follows arcs",
+                    "Draw keyframes first, then in-betweens"
+                  ],
+                  "tips": [
+                    "Draw keyframes first!"
+                  ],
+                  "next": "Next module: 2D Animation",
+                  "closing": "Module 1 complete! You know the secrets of animation! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does 'ease in' mean?",
+              "options": [
+                "Slowing down before stopping",
+                "Starting instantly",
+                "Moving at one speed",
+                "Disappearing"
+              ],
+              "answer": 0,
+              "why": "Slow down gently."
+            },
+            {
+              "q": "What path do natural movements follow?",
+              "options": [
+                "Arcs (curves)",
+                "Perfect straight lines",
+                "Zigzags only",
+                "Squares"
+              ],
+              "answer": 0,
+              "why": "Curved paths look natural."
+            },
+            {
+              "q": "What is a keyframe?",
+              "options": [
+                "An important pose",
+                "A key on the keyboard",
+                "A sound",
+                "The last frame only"
+              ],
+              "answer": 0,
+              "why": "Key poses come first."
+            },
+            {
+              "q": "What are in-betweens?",
+              "options": [
+                "Frames between keyframes",
+                "Extra keyframes",
+                "Sounds",
+                "Backgrounds"
+              ],
+              "answer": 0,
+              "why": "They fill the gaps."
+            },
+            {
+              "q": "Movement with no easing looks…",
+              "options": [
+                "Robotic",
+                "Natural",
+                "Bouncy",
+                "Smooth"
+              ],
+              "answer": 0,
+              "why": "Easing makes it natural."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2D Animation",
+      "summary": "A tool tour, drawing a character, a walk cycle, making characters talk, and your first short scene.",
+      "lessons": [
+        {
+          "title": "Tool tour",
+          "slides": [
+            {
+              "title": "Tool tour",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 2 · Lesson 1",
+                  "title": "Tool tour",
+                  "subtitle": "Meet Pencil2D, your free animation studio!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Open Pencil2D and find the main tools",
+                    "Use layers and the timeline",
+                    "Use onion skin"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pencil2D",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Pencil2D** is a free, simple 2D animation program for computers."
+                },
+                {
+                  "type": "warning",
+                  "text": "Ask a parent before downloading and installing it. Get it only from the official Pencil2D website."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Pencil2D is open-source: made by volunteers and free for everyone!"
+                }
+              ]
+            },
+            {
+              "title": "The main parts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Tools",
+                      "Pencil, brush, eraser, bucket, move"
+                    ],
+                    [
+                      "Canvas",
+                      "Where you draw"
+                    ],
+                    [
+                      "Timeline",
+                      "Your frames, left to right"
+                    ],
+                    [
+                      "Layers",
+                      "Separate levels: background, character"
+                    ],
+                    [
+                      "Play ▶️",
+                      "Watch your animation"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Onion skin",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Onion skin** shows faint copies of the frames before and after, so you can see where to draw next."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Turn onion skin on (the onion icon)",
+                    "Draw frame 1",
+                    "Add a new frame and draw a small change",
+                    "Play to see it move!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep your background on its own layer so you only draw it once!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! First digital animation",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "First digital animation",
+                  "text": "Animate in Pencil2D.",
+                  "steps": [
+                    "With a parent's OK, install Pencil2D (or use the tool your tutor gives you).",
+                    "Make a background layer and a drawing layer.",
+                    "Animate a ball moving across the screen in 10 frames using onion skin.",
+                    "Set the fps to 12 and play it."
+                  ],
+                  "deliverable": "Your first Pencil2D animation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Tool tour**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ZEuVjFua7nQ",
+                  "caption": "Intro to Animation using Pencil2D — PSTV Philadelphia"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Open Pencil2D and find the main tools",
+                    "Use layers and the timeline",
+                    "Use onion skin"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Pencil2D is free 2D animation software",
+                    "Timeline, layers and tools",
+                    "Onion skin shows nearby frames"
+                  ],
+                  "tips": [
+                    "Background on its own layer."
+                  ],
+                  "next": "Next: Drawing a character",
+                  "closing": "Digital animator! 💻"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is Pencil2D?",
+              "options": [
+                "Free 2D animation software",
+                "A real pencil",
+                "A 3D game",
+                "A website for videos"
+              ],
+              "answer": 0,
+              "why": "Free animation tool."
+            },
+            {
+              "q": "What should you do before installing software?",
+              "options": [
+                "Ask a parent",
+                "Nothing",
+                "Download from anywhere",
+                "Ask a stranger"
+              ],
+              "answer": 0,
+              "why": "Ask first."
+            },
+            {
+              "q": "What does onion skin do?",
+              "options": [
+                "Shows faint copies of nearby frames",
+                "Peels onions",
+                "Deletes frames",
+                "Changes colours"
+              ],
+              "answer": 0,
+              "why": "It helps you draw the next frame."
+            },
+            {
+              "q": "Why put the background on its own layer?",
+              "options": [
+                "So you only draw it once",
+                "To delete it",
+                "To make it move",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Layers save work."
+            },
+            {
+              "q": "Where are your frames shown?",
+              "options": [
+                "The timeline",
+                "The canvas only",
+                "The tools",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Frames line up in the timeline."
+            }
+          ]
+        },
+        {
+          "title": "Drawing a character",
+          "slides": [
+            {
+              "title": "Drawing a character",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 2 · Lesson 2",
+                  "title": "Drawing a character",
+                  "subtitle": "Create a character that's all yours!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build a character from simple shapes",
+                    "Show personality through shapes",
+                    "Make a character sheet"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Shapes = personality",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shape",
+                    "Feels",
+                    "Good for"
+                  ],
+                  "rows": [
+                    [
+                      "Circles",
+                      "Friendly, cute",
+                      "Heroes, pets"
+                    ],
+                    [
+                      "Squares",
+                      "Strong, steady",
+                      "Strong friends, robots"
+                    ],
+                    [
+                      "Triangles",
+                      "Sharp, sneaky",
+                      "Villains, speedy characters"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many famous cartoon characters are built from simple shapes!"
+                }
+              ]
+            },
+            {
+              "title": "Build it",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Start with a big shape for the body.",
+                    "Add a head shape.",
+                    "Add simple arms and legs (lines or tubes).",
+                    "Add big, clear eyes. They show feelings!",
+                    "Add one special detail (a hat, a scarf, a tail)."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep your character simple. You'll need to draw it many, many times!"
+                }
+              ]
+            },
+            {
+              "title": "Character sheet",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Front view and side view",
+                    "3 facial expressions: happy, sad, surprised",
+                    "Colours you'll use",
+                    "Name and one sentence about them"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Create your own characters. Don't copy famous cartoon characters for your projects."
+                }
+              ]
+            },
+            {
+              "title": "Try it! My character",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My character",
+                  "text": "Design your own character.",
+                  "steps": [
+                    "Sketch 3 characters using different main shapes.",
+                    "Choose your favourite.",
+                    "Draw a character sheet: front, side, 3 expressions.",
+                    "Give them a name and a personality."
+                  ],
+                  "deliverable": "Your character sheet."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Drawing a character**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "1Nb_ZDvoWEg",
+                  "caption": "Kids Make Comics#1: Simple Shapes make Super Characters! — Dave McDonald Pictures"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build a character from simple shapes",
+                    "Show personality through shapes",
+                    "Make a character sheet"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Shapes show personality",
+                    "Big body, head, simple limbs, clear eyes, one detail",
+                    "A character sheet keeps them consistent"
+                  ],
+                  "tips": [
+                    "Simple characters are easier to animate."
+                  ],
+                  "next": "Next: A walk cycle",
+                  "closing": "Character creator! 🧸"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which shape often feels friendly?",
+              "options": [
+                "Circle",
+                "Triangle",
+                "Spike",
+                "Zigzag"
+              ],
+              "answer": 0,
+              "why": "Circles feel soft."
+            },
+            {
+              "q": "Which shape often suits a sneaky villain?",
+              "options": [
+                "Triangle",
+                "Circle",
+                "Heart",
+                "Oval"
+              ],
+              "answer": 0,
+              "why": "Sharp shapes feel sneaky."
+            },
+            {
+              "q": "Why keep characters simple?",
+              "options": [
+                "You'll draw them many times",
+                "Simple is boring",
+                "It's required",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Animation means lots of drawing."
+            },
+            {
+              "q": "What does a character sheet show?",
+              "options": [
+                "Views, expressions and colours",
+                "Your address",
+                "A shopping list",
+                "Only the name"
+              ],
+              "answer": 0,
+              "why": "Keeps the character consistent."
+            },
+            {
+              "q": "What shows feelings best?",
+              "options": [
+                "Eyes and face",
+                "Shoes",
+                "The background",
+                "The floor"
+              ],
+              "answer": 0,
+              "why": "Expressions are key."
+            }
+          ]
+        },
+        {
+          "title": "A walk cycle",
+          "slides": [
+            {
+              "title": "A walk cycle",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 2 · Lesson 3",
+                  "title": "A walk cycle",
+                  "subtitle": "Make your character walk!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Name the key poses of a walk",
+                    "Animate a looping walk cycle",
+                    "Add up-and-down movement"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key poses",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Pose",
+                    "What happens"
+                  ],
+                  "rows": [
+                    [
+                      "Contact",
+                      "Front heel touches the ground; legs wide"
+                    ],
+                    [
+                      "Down",
+                      "Body lowest; weight on front leg"
+                    ],
+                    [
+                      "Passing",
+                      "Back leg passes the front; body high"
+                    ],
+                    [
+                      "Up",
+                      "Pushing off; body highest"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A walk is really a controlled fall: you fall forward and catch yourself with each step!"
+                }
+              ]
+            },
+            {
+              "title": "The cycle",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **walk cycle** is a loop: when it ends, it starts again, so the character can walk forever!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Draw contact → down → passing → up for one step",
+                    "Repeat with the other leg",
+                    "About 8–12 frames per step",
+                    "Arms swing opposite to legs"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use onion skin to keep the feet and body lined up."
+                }
+              ]
+            },
+            {
+              "title": "Bounce",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The head and body go **up and down** during a walk. Without that bounce, it looks like sliding!"
+                },
+                {
+                  "type": "example",
+                  "title": "Personality walks",
+                  "text": "A happy character bounces a lot. A tired character drags their feet. A sneaky character tiptoes!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Walk cycle",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Walk cycle",
+                  "text": "Animate a walk.",
+                  "steps": [
+                    "Act out a slow walk and notice your legs and arms.",
+                    "Draw the 4 key poses for your character (or a stick figure).",
+                    "Add in-betweens to make one full cycle.",
+                    "Loop it and check the bounce."
+                  ],
+                  "deliverable": "Your looping walk cycle."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **A walk cycle**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "GKe4jc25Dj8",
+                  "caption": "How to Animate a Basic Walk Cycle 🚶 — Dan Root - Animation Tips"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name the key poses of a walk",
+                    "Animate a looping walk cycle",
+                    "Add up-and-down movement"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Contact, down, passing, up",
+                    "A loop that repeats; arms opposite legs",
+                    "Bounce makes it believable"
+                  ],
+                  "tips": [
+                    "Start with a stick figure walk."
+                  ],
+                  "next": "Next: Making characters talk",
+                  "closing": "Walk wizard! 🚶"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a walk cycle?",
+              "options": [
+                "A looping walk animation",
+                "A bicycle",
+                "A single drawing",
+                "A sound effect"
+              ],
+              "answer": 0,
+              "why": "It repeats forever."
+            },
+            {
+              "q": "Which pose has the front heel touching the ground?",
+              "options": [
+                "Contact",
+                "Passing",
+                "Up",
+                "Down"
+              ],
+              "answer": 0,
+              "why": "Contact pose."
+            },
+            {
+              "q": "How do arms move when walking?",
+              "options": [
+                "Opposite to the legs",
+                "The same as the legs",
+                "They don't move",
+                "Above the head"
+              ],
+              "answer": 0,
+              "why": "Opposite swing."
+            },
+            {
+              "q": "What happens without up-and-down bounce?",
+              "options": [
+                "It looks like sliding",
+                "It looks perfect",
+                "It speeds up",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Bounce adds weight."
+            },
+            {
+              "q": "How could a tired character walk?",
+              "options": [
+                "Dragging their feet",
+                "Bouncing high",
+                "Running",
+                "Flying"
+              ],
+              "answer": 0,
+              "why": "Walks show personality."
+            }
+          ]
+        },
+        {
+          "title": "Making characters talk",
+          "slides": [
+            {
+              "title": "Making characters talk",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 2 · Lesson 4",
+                  "title": "Making characters talk",
+                  "subtitle": "Lip sync: matching mouths to words!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Name basic mouth shapes",
+                    "Match mouth shapes to sounds",
+                    "Add expressions to speech"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mouth shapes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Sound",
+                    "Mouth shape"
+                  ],
+                  "rows": [
+                    [
+                      "A, I",
+                      "Wide open"
+                    ],
+                    [
+                      "E",
+                      "Wide, teeth showing"
+                    ],
+                    [
+                      "O",
+                      "Round"
+                    ],
+                    [
+                      "U, W",
+                      "Small round, lips forward"
+                    ],
+                    [
+                      "M, B, P",
+                      "Closed lips"
+                    ],
+                    [
+                      "F, V",
+                      "Top teeth on bottom lip"
+                    ],
+                    [
+                      "Rest",
+                      "Relaxed, closed"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Animators often use just 6–9 mouth shapes to cover all the sounds in speech!"
+                }
+              ]
+            },
+            {
+              "title": "Lip sync steps",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Record a short line (with an adult's OK), e.g. 'Hello! My name is Zara!'",
+                    "Listen and write which sound happens on which frame.",
+                    "Draw the matching mouth on each frame.",
+                    "Play it with the sound."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Don't animate every letter. Focus on the big, clear sounds."
+                }
+              ]
+            },
+            {
+              "title": "Acting matters",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Eyebrows show feelings",
+                    "Blinks make characters feel alive",
+                    "Head tilts and nods add life",
+                    "Hands can move when they talk"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Use your own voice or a family member's (with permission). Don't use clips from films or TV."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Talking character",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Talking character",
+                  "text": "Make your character talk.",
+                  "steps": [
+                    "Record a short line (3–6 words) with permission.",
+                    "Draw your character's head with each mouth shape.",
+                    "Match the shapes to the sounds.",
+                    "Add a blink and an eyebrow move."
+                  ],
+                  "deliverable": "Your lip sync clip."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Making characters talk**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "w6kTBY4dn10",
+                  "caption": "learn basic 2d animation lip sync in less than 10 minutes — Andy animates"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name basic mouth shapes",
+                    "Match mouth shapes to sounds",
+                    "Add expressions to speech"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "6–9 mouth shapes cover most sounds",
+                    "Match shapes to the big sounds",
+                    "Eyes, brows and head make it come alive"
+                  ],
+                  "tips": [
+                    "Say the line in a mirror to see your mouth shapes."
+                  ],
+                  "next": "Next: Your first short scene",
+                  "closing": "Lip sync legend! 👄"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which mouth shape is for M, B and P?",
+              "options": [
+                "Closed lips",
+                "Wide open",
+                "Round",
+                "Teeth on lip"
+              ],
+              "answer": 0,
+              "why": "Lips close for M, B, P."
+            },
+            {
+              "q": "Which mouth shape is for O?",
+              "options": [
+                "Round",
+                "Closed",
+                "Wide with teeth",
+                "Flat"
+              ],
+              "answer": 0,
+              "why": "O is round."
+            },
+            {
+              "q": "How many mouth shapes do animators often use?",
+              "options": [
+                "6–9",
+                "1",
+                "100",
+                "1,000"
+              ],
+              "answer": 0,
+              "why": "A small set covers most sounds."
+            },
+            {
+              "q": "Should you animate every single letter?",
+              "options": [
+                "No, focus on big clear sounds",
+                "Yes, always",
+                "Only vowels in capitals",
+                "Never animate mouths"
+              ],
+              "answer": 0,
+              "why": "Focus on clear sounds."
+            },
+            {
+              "q": "Whose voice can you use?",
+              "options": [
+                "Your own or a family member's, with permission",
+                "Clips from films",
+                "Famous songs",
+                "Strangers' voices"
+              ],
+              "answer": 0,
+              "why": "Use your own recordings."
+            }
+          ]
+        },
+        {
+          "title": "Your first short scene",
+          "slides": [
+            {
+              "title": "Your first short scene",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 2 · Lesson 5",
+                  "title": "Your first short scene",
+                  "subtitle": "Put it all together into a mini story!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a 5–10 second scene",
+                    "Combine walking, talking and backgrounds",
+                    "Export your animation"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Plan a tiny story",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A great short scene has a **beginning, middle and end**, even if it's only 10 seconds long!"
+                },
+                {
+                  "type": "example",
+                  "title": "Tiny story",
+                  "text": "Zara walks in → sees a cake → her eyes go wide → she says 'Yum!' → she jumps with joy."
+                }
+              ]
+            },
+            {
+              "title": "Build it",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Background layer",
+                    "Character layer",
+                    "A walk or movement",
+                    "One expression change",
+                    "A short line or sound (optional)",
+                    "12 fps"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use your walk cycle from earlier. Reusing work is smart!"
+                }
+              ]
+            },
+            {
+              "title": "Export",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "File → Export → Movie (or image sequence)",
+                    "Choose MP4 if available",
+                    "Name it clearly: 'Zara-Cake-Scene.mp4'",
+                    "Watch the exported file to check it"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Share your animation with family and class only, unless a parent says otherwise."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Short scene",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Short scene",
+                  "text": "Animate a 5–10 second scene.",
+                  "steps": [
+                    "Plan a tiny story with a beginning, middle and end.",
+                    "Animate it with a background and your character.",
+                    "Include at least one movement and one expression.",
+                    "Export it and watch it."
+                  ],
+                  "deliverable": "Your exported short scene."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Your first short scene**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "VUW_va2UxXI",
+                  "caption": "Pencil2D: Saving and Exporting a Project — MB"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a 5–10 second scene",
+                    "Combine walking, talking and backgrounds",
+                    "Export your animation"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Tiny stories need a beginning, middle and end",
+                    "Combine layers, movement and expression",
+                    "Export and check your file"
+                  ],
+                  "tips": [
+                    "Reuse your walk cycle."
+                  ],
+                  "next": "Next module: 3D with Tinkercad",
+                  "closing": "Module 2 complete! You made a 2D animated scene! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a short scene need?",
+              "options": [
+                "A beginning, middle and end",
+                "Only a background",
+                "100 characters",
+                "No movement"
+              ],
+              "answer": 0,
+              "why": "Even tiny stories need structure."
+            },
+            {
+              "q": "Why reuse your walk cycle?",
+              "options": [
+                "It saves time and work",
+                "It's required",
+                "To make it shorter",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Reuse is smart."
+            },
+            {
+              "q": "Which file type is good for sharing animations?",
+              "options": [
+                "MP4",
+                "TXT",
+                "DOC",
+                "ZIP only"
+              ],
+              "answer": 0,
+              "why": "MP4 plays almost anywhere."
+            },
+            {
+              "q": "Who should you share your animation with?",
+              "options": [
+                "Family and class, unless a parent says otherwise",
+                "Everyone online",
+                "Strangers",
+                "Nobody ever"
+              ],
+              "answer": 0,
+              "why": "Share safely."
+            },
+            {
+              "q": "What should you do after exporting?",
+              "options": [
+                "Watch the file to check it",
+                "Delete it",
+                "Nothing",
+                "Rename it 'video1'"
+              ],
+              "answer": 0,
+              "why": "Always check exports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "3D with Tinkercad",
+      "summary": "What 3D is, shapes in 3D, building a house, building a character, and exporting and sharing.",
+      "lessons": [
+        {
+          "title": "What is 3D?",
+          "slides": [
+            {
+              "title": "What is 3D?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 3 · Lesson 1",
+                  "title": "What is 3D?",
+                  "subtitle": "Step into the third dimension!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain 2D vs 3D",
+                    "Name the x, y and z axes",
+                    "Spot 3D models around you"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2D vs 3D",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "2D",
+                    "3D"
+                  ],
+                  "rows": [
+                    [
+                      "Directions",
+                      "Width and height",
+                      "Width, height AND depth"
+                    ],
+                    [
+                      "Example",
+                      "A drawing on paper",
+                      "A toy you can turn around"
+                    ],
+                    [
+                      "Axes",
+                      "x and y",
+                      "x, y and z"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Animated films, video games, and even new buildings and cars are designed with 3D models!"
+                }
+              ]
+            },
+            {
+              "title": "The 3 axes",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**x**: left and right ↔",
+                    "**y**: forward and back (in Tinkercad)",
+                    "**z**: up and down ↕"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "In Tinkercad, the z-axis is up. In Blender, it's up too!"
+                }
+              ]
+            },
+            {
+              "title": "3D models everywhere",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Video game characters 🎮",
+                    "Animated movies 🎬",
+                    "3D-printed toys 🧸",
+                    "Architects' building plans 🏠",
+                    "Car designs 🚗"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "3D printing",
+                  "text": "A 3D printer builds a real object layer by layer from a 3D model. You might print your Tinkercad model one day!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! 3D spotter",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "3D spotter",
+                  "text": "Explore 3D around you.",
+                  "steps": [
+                    "Find 5 objects at home and describe their width, height and depth.",
+                    "Find 3 things that were probably designed in 3D (a toy, a game, a phone case).",
+                    "Draw a cube in 2D, then label the x, y and z directions."
+                  ],
+                  "deliverable": "Your 3D spotter list and labelled cube."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What is 3D?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "_tFZEgkJ0SM",
+                  "caption": "Hatch Kids Tutorial #1.1 : Basics of 3D Space — HatchXR"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain 2D vs 3D",
+                    "Name the x, y and z axes",
+                    "Spot 3D models around you"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "2D = width and height; 3D adds depth",
+                    "x, y and z axes",
+                    "3D models are used in games, films and design"
+                  ],
+                  "tips": [
+                    "z is up!"
+                  ],
+                  "next": "Next: Shapes in 3D",
+                  "closing": "3D explorer! 🧊"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does 3D add to 2D?",
+              "options": [
+                "Depth",
+                "Colour",
+                "Sound",
+                "Speed"
+              ],
+              "answer": 0,
+              "why": "Width, height and depth."
+            },
+            {
+              "q": "Which axis is up and down in Tinkercad?",
+              "options": [
+                "z",
+                "x",
+                "y",
+                "w"
+              ],
+              "answer": 0,
+              "why": "z is up."
+            },
+            {
+              "q": "Which is a 3D object?",
+              "options": [
+                "A toy you can turn around",
+                "A drawing on paper",
+                "A shadow",
+                "A photo"
+              ],
+              "answer": 0,
+              "why": "It has depth."
+            },
+            {
+              "q": "Where are 3D models used?",
+              "options": [
+                "Games, films and product design",
+                "Nowhere",
+                "Only in school",
+                "Only on paper"
+              ],
+              "answer": 0,
+              "why": "Everywhere!"
+            },
+            {
+              "q": "What does a 3D printer do?",
+              "options": [
+                "Builds real objects layer by layer from a model",
+                "Prints flat paper",
+                "Takes photos",
+                "Plays music"
+              ],
+              "answer": 0,
+              "why": "Model → real object."
+            }
+          ]
+        },
+        {
+          "title": "Shapes in 3D",
+          "slides": [
+            {
+              "title": "Shapes in 3D",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 3 · Lesson 2",
+                  "title": "Shapes in 3D",
+                  "subtitle": "Build anything from basic shapes!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Sign in to Tinkercad safely",
+                    "Add, move, rotate and resize shapes",
+                    "Use holes to cut shapes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Getting in safely",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Tinkercad** is a free, browser-based 3D design tool."
+                },
+                {
+                  "type": "warning",
+                  "text": "Under 13? Join with the **class code** your tutor gives you, or a parent helps you sign up. Never share your login."
+                }
+              ]
+            },
+            {
+              "title": "Basic moves",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Action",
+                    "How"
+                  ],
+                  "rows": [
+                    [
+                      "Add a shape",
+                      "Drag from the right panel to the workplane"
+                    ],
+                    [
+                      "Move",
+                      "Drag it, or use arrow keys"
+                    ],
+                    [
+                      "Lift up",
+                      "Drag the black cone on top"
+                    ],
+                    [
+                      "Resize",
+                      "Drag the white corner squares"
+                    ],
+                    [
+                      "Rotate",
+                      "Drag the curved arrows"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Hold Shift while resizing to keep the shape's proportions."
+                }
+              ]
+            },
+            {
+              "title": "Solids and holes",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "A **solid** is a normal shape",
+                    "A **hole** cuts space out of solids",
+                    "Put a hole where you want a cut, select both, then **Group**",
+                    "Example: a cube + a cylinder hole = a cube with a tunnel!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Engineers build complex parts by adding and subtracting simple shapes, just like this!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Shape play",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Shape play",
+                  "text": "Practise 3D shape skills.",
+                  "steps": [
+                    "Join Tinkercad safely (class code or parent).",
+                    "Build a snowman from spheres and a cone.",
+                    "Make a cup: a cylinder with a smaller cylinder hole.",
+                    "Rotate and lift shapes to make a tower."
+                  ],
+                  "deliverable": "Your snowman, cup and tower."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Shapes in 3D**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "yERQuNn2Lf0",
+                  "caption": "Tinkercad Tutorial for beginners | Part-7 | How to design a house in Tinkercad — Tech Online"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Sign in to Tinkercad safely",
+                    "Add, move, rotate and resize shapes",
+                    "Use holes to cut shapes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Tinkercad: class code or parent sign-up",
+                    "Drag, lift, resize and rotate shapes",
+                    "Holes + Group cut shapes"
+                  ],
+                  "tips": [
+                    "Use Shift to keep proportions."
+                  ],
+                  "next": "Next: Build a house",
+                  "closing": "Shape engineer! 🔷"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How should under-13s join Tinkercad?",
+              "options": [
+                "With a class code or a parent's help",
+                "Alone with a fake age",
+                "Using a stranger's account",
+                "They can't ever"
+              ],
+              "answer": 0,
+              "why": "Stay safe and honest."
+            },
+            {
+              "q": "How do you lift a shape up?",
+              "options": [
+                "Drag the black cone on top",
+                "Delete it",
+                "Press Escape",
+                "Shake the mouse"
+              ],
+              "answer": 0,
+              "why": "The cone lifts it."
+            },
+            {
+              "q": "What does a 'hole' do?",
+              "options": [
+                "Cuts space out of solids when grouped",
+                "Adds colour",
+                "Makes it bigger",
+                "Deletes the file"
+              ],
+              "answer": 0,
+              "why": "Holes subtract."
+            },
+            {
+              "q": "How do you combine a hole and a solid?",
+              "options": [
+                "Select both and Group",
+                "Rotate them",
+                "Copy them",
+                "Colour them"
+              ],
+              "answer": 0,
+              "why": "Group applies the cut."
+            },
+            {
+              "q": "What does Shift do while resizing?",
+              "options": [
+                "Keeps proportions",
+                "Deletes the shape",
+                "Changes colour",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Proportional resize."
+            }
+          ]
+        },
+        {
+          "title": "Build a house",
+          "slides": [
+            {
+              "title": "Build a house",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 3 · Lesson 3",
+                  "title": "Build a house",
+                  "subtitle": "Design your dream house in 3D!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a model before building",
+                    "Use alignment and grouping",
+                    "Build a house with doors and windows"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Plan it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Sketch your house from the front and side",
+                    "List the shapes: box walls, roof, door, windows",
+                    "Decide the size of each part"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use the **Align** tool (L) to line up shapes perfectly."
+                }
+              ]
+            },
+            {
+              "title": "Build it",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "A box for the walls.",
+                    "A roof shape on top (lift it to sit on the walls).",
+                    "A hole box for the door.",
+                    "Hole boxes for windows.",
+                    "Group the walls with the holes."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Architects use 3D models to show clients a building before it's built!"
+                }
+              ]
+            },
+            {
+              "title": "Add details",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "A chimney",
+                    "A path or garden",
+                    "A fence",
+                    "A tree (cylinder + sphere)",
+                    "Colours for each part"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Dream house",
+                  "text": "A house with a round tower, a slide from the top floor, and a rooftop garden. Why not? It's your design!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Dream house",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Dream house",
+                  "text": "Build a 3D house.",
+                  "steps": [
+                    "Sketch your house first.",
+                    "Build walls, a roof, a door and windows.",
+                    "Use Align and Group.",
+                    "Add 3 extra details.",
+                    "Take a screenshot from 2 angles."
+                  ],
+                  "deliverable": "Your 3D house screenshots."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build a house**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "fcHRIhJnIEo",
+                  "caption": "How To Make A Tinkercad House Absolute Beginners & Classroom Ready — HL ModTech"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a model before building",
+                    "Use alignment and grouping",
+                    "Build a house with doors and windows"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Sketch and plan first",
+                    "Holes for doors and windows; Group to cut",
+                    "Align for neat models"
+                  ],
+                  "tips": [
+                    "Use the view cube to look from different sides."
+                  ],
+                  "next": "Next: Build a character",
+                  "closing": "3D architect! 🏠"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you do before building?",
+              "options": [
+                "Sketch and plan",
+                "Nothing",
+                "Delete shapes",
+                "Export"
+              ],
+              "answer": 0,
+              "why": "Plan first."
+            },
+            {
+              "q": "How do you make a window?",
+              "options": [
+                "A hole box grouped with the wall",
+                "A sphere on top",
+                "Delete the wall",
+                "Change the colour"
+              ],
+              "answer": 0,
+              "why": "Holes cut windows."
+            },
+            {
+              "q": "What does the Align tool do?",
+              "options": [
+                "Lines up shapes neatly",
+                "Deletes shapes",
+                "Exports files",
+                "Changes colour"
+              ],
+              "answer": 0,
+              "why": "Perfect alignment."
+            },
+            {
+              "q": "How do architects use 3D models?",
+              "options": [
+                "To show buildings before they're built",
+                "To play games",
+                "To make music",
+                "They don't"
+              ],
+              "answer": 0,
+              "why": "Preview the design."
+            },
+            {
+              "q": "How could you make a simple tree?",
+              "options": [
+                "Cylinder + sphere",
+                "Only a cube",
+                "A hole",
+                "Text"
+              ],
+              "answer": 0,
+              "why": "Simple shapes combine."
+            }
+          ]
+        },
+        {
+          "title": "Build a character",
+          "slides": [
+            {
+              "title": "Build a character",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 3 · Lesson 4",
+                  "title": "Build a character",
+                  "subtitle": "Bring a character into 3D!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build a character from 3D shapes",
+                    "Use mirror and duplicate",
+                    "Give your character personality"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Shapes for characters",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Shape idea"
+                  ],
+                  "rows": [
+                    [
+                      "Head",
+                      "Sphere or rounded box"
+                    ],
+                    [
+                      "Body",
+                      "Cylinder or box"
+                    ],
+                    [
+                      "Arms and legs",
+                      "Thin cylinders"
+                    ],
+                    [
+                      "Eyes",
+                      "Small spheres"
+                    ],
+                    [
+                      "Ears or antennae",
+                      "Cones or cylinders"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Your 2D character from Module 2 can become 3D!"
+                }
+              ]
+            },
+            {
+              "title": "Duplicate and mirror",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Ctrl + D** duplicates a shape (great for 2 eyes, 2 arms)",
+                    "**Mirror** (M) flips a shape",
+                    "Build one arm, duplicate it, mirror it, move it to the other side"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Most characters are symmetrical: one side matches the other. Duplicate and mirror save lots of time!"
+                }
+              ]
+            },
+            {
+              "title": "Personality",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Big eyes = cute and friendly",
+                    "Tilted head = curious",
+                    "Colours that match their mood",
+                    "A special item: a hat, a backpack, a cape"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Design your own characters. Don't copy famous characters."
+                }
+              ]
+            },
+            {
+              "title": "Try it! 3D character",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "3D character",
+                  "text": "Build your character in 3D.",
+                  "steps": [
+                    "Choose your 2D character or design a robot.",
+                    "Build head, body, arms and legs from shapes.",
+                    "Use duplicate and mirror for matching parts.",
+                    "Add colours and one special item.",
+                    "Group it all."
+                  ],
+                  "deliverable": "Your 3D character screenshots."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build a character**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "YryaywZvg2w",
+                  "caption": "Tinkercad 3D modelling - An android robot figure (for beginners) #tinkercad #3dmodeling #robot — Evripos Robotics"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build a character from 3D shapes",
+                    "Use mirror and duplicate",
+                    "Give your character personality"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Characters from spheres, boxes, cylinders and cones",
+                    "Duplicate (Ctrl + D) and mirror (M)",
+                    "Show personality with eyes, pose and items"
+                  ],
+                  "tips": [
+                    "Build one side, then duplicate and mirror."
+                  ],
+                  "next": "Next: Export and share",
+                  "closing": "3D character maker! 🤖"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which shortcut duplicates a shape?",
+              "options": [
+                "Ctrl + D",
+                "Ctrl + Z",
+                "Ctrl + P",
+                "Ctrl + Q"
+              ],
+              "answer": 0,
+              "why": "D for duplicate."
+            },
+            {
+              "q": "What does mirror do?",
+              "options": [
+                "Flips a shape",
+                "Deletes it",
+                "Makes it shiny",
+                "Exports it"
+              ],
+              "answer": 0,
+              "why": "Mirror flips."
+            },
+            {
+              "q": "Why use duplicate and mirror?",
+              "options": [
+                "Characters are often symmetrical",
+                "It's slower",
+                "It's required",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Saves time."
+            },
+            {
+              "q": "What do big eyes usually suggest?",
+              "options": [
+                "Cute and friendly",
+                "Scary",
+                "Angry",
+                "Sleepy"
+              ],
+              "answer": 0,
+              "why": "Big eyes feel friendly."
+            },
+            {
+              "q": "Should you copy famous characters?",
+              "options": [
+                "No, design your own",
+                "Yes",
+                "Only cartoons",
+                "Only robots"
+              ],
+              "answer": 0,
+              "why": "Be original."
+            }
+          ]
+        },
+        {
+          "title": "Export and share",
+          "slides": [
+            {
+              "title": "Export and share",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 3 · Lesson 5",
+                  "title": "Export and share",
+                  "subtitle": "Get your 3D models out into the world.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Export a model as STL or OBJ",
+                    "Take good screenshots",
+                    "Share safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Export",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "File",
+                    "Used for"
+                  ],
+                  "rows": [
+                    [
+                      "STL",
+                      "3D printing"
+                    ],
+                    [
+                      "OBJ",
+                      "Other 3D programs (like Blender!)"
+                    ],
+                    [
+                      "PNG screenshot",
+                      "Showing your model"
+                    ]
+                  ]
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Click **Export** (top right)",
+                    "Choose 'Everything in the design' or selected shapes",
+                    "Choose STL or OBJ"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "You can import an OBJ into Blender in the next module!"
+                }
+              ]
+            },
+            {
+              "title": "Great screenshots",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the view cube for a nice angle",
+                    "Zoom so the model fills the screen",
+                    "Take front, side and 3/4 views",
+                    "A 3/4 view (from a corner, a bit above) looks most 3D"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Share safely",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Share with your family and class",
+                    "Keep your Tinkercad designs private unless a parent says otherwise",
+                    "Don't put your real name in public design titles",
+                    "Ask an adult before 3D printing anything"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "If you ever use a 3D printer, an adult must supervise. Printers get very hot!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Model gallery",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Model gallery",
+                  "text": "Export and present your models.",
+                  "steps": [
+                    "Export your character as OBJ (keep it for Blender!).",
+                    "Export your house as STL.",
+                    "Take 3 screenshots of each from different angles.",
+                    "Make a one-page gallery in Google Slides or Docs."
+                  ],
+                  "deliverable": "Your exported files and screenshot gallery."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Export and share**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "FR-tU3KEKJU",
+                  "caption": "Exporting Files from Tinkercad — sottilescience"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Export a model as STL or OBJ",
+                    "Take good screenshots",
+                    "Share safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "STL for printing, OBJ for other 3D programs",
+                    "3/4 view screenshots look best",
+                    "Share privately; adults supervise printing"
+                  ],
+                  "tips": [
+                    "Save your OBJ for Blender!"
+                  ],
+                  "next": "Next module: Blender Starter",
+                  "closing": "Module 3 complete! You build in 3D! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which file type is used for 3D printing?",
+              "options": [
+                "STL",
+                "MP3",
+                "DOC",
+                "GIF"
+              ],
+              "answer": 0,
+              "why": "STL for printing."
+            },
+            {
+              "q": "Which file can you open in Blender?",
+              "options": [
+                "OBJ",
+                "TXT",
+                "MP4",
+                "PDF"
+              ],
+              "answer": 0,
+              "why": "OBJ moves between 3D programs."
+            },
+            {
+              "q": "Which view looks most 3D?",
+              "options": [
+                "A 3/4 view from a corner",
+                "Straight from the top only",
+                "From underneath",
+                "No view"
+              ],
+              "answer": 0,
+              "why": "3/4 shows depth."
+            },
+            {
+              "q": "Who must supervise 3D printing?",
+              "options": [
+                "An adult",
+                "Nobody",
+                "A friend",
+                "A pet"
+              ],
+              "answer": 0,
+              "why": "Printers get hot."
+            },
+            {
+              "q": "Should your public design titles include your real name?",
+              "options": [
+                "No",
+                "Yes",
+                "Only your surname",
+                "With your address"
+              ],
+              "answer": 0,
+              "why": "Protect privacy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Blender Starter",
+      "summary": "A Blender tour, move, rotate and scale, modelling basics, colours and materials, and lights and camera.",
+      "lessons": [
+        {
+          "title": "Blender tour",
+          "slides": [
+            {
+              "title": "Blender tour",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 4 · Lesson 1",
+                  "title": "Blender tour",
+                  "subtitle": "Meet the free tool used to make real films and games!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Install Blender safely",
+                    "Find the main parts of the screen",
+                    "Move around the 3D view"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is Blender?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Blender** is free, professional 3D software for modelling, animation and rendering."
+                },
+                {
+                  "type": "warning",
+                  "text": "Ask a parent before downloading. Get it only from the official Blender website (blender.org). Blender needs a fairly good computer; your tutor will help if yours is slow."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Blender has been used to make real animated films, games and visual effects!"
+                }
+              ]
+            },
+            {
+              "title": "The screen",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Area",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "3D Viewport",
+                      "See and edit your scene"
+                    ],
+                    [
+                      "Outliner (top right)",
+                      "List of everything in the scene"
+                    ],
+                    [
+                      "Properties (bottom right)",
+                      "Settings: materials, render, etc."
+                    ],
+                    [
+                      "Timeline (bottom)",
+                      "Frames for animation"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Moving around",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Action",
+                    "Mouse/keys"
+                  ],
+                  "rows": [
+                    [
+                      "Orbit (turn around)",
+                      "Middle mouse drag"
+                    ],
+                    [
+                      "Pan (slide)",
+                      "Shift + middle mouse"
+                    ],
+                    [
+                      "Zoom",
+                      "Scroll wheel"
+                    ],
+                    [
+                      "Focus on object",
+                      "Numpad . (or View → Frame Selected)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "No middle mouse button? Turn on 'Emulate 3 Button Mouse' in Preferences, or use the navigation gizmo at the top right."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Blender explorer",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Blender explorer",
+                  "text": "Explore Blender.",
+                  "steps": [
+                    "With a parent's OK, install Blender from blender.org.",
+                    "Open it and find the 4 main areas.",
+                    "Orbit, pan and zoom around the default cube.",
+                    "Click objects in the Outliner to select them."
+                  ],
+                  "deliverable": "A screenshot of your Blender screen with the areas labelled."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Blender tour**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "LCtVAemG4_M",
+                  "caption": "Blender Quick Start Guide for Absolute Beginners (Tutorial) — Ryan King Art"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Install Blender safely",
+                    "Find the main parts of the screen",
+                    "Move around the 3D view"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Blender is free professional 3D software",
+                    "Viewport, Outliner, Properties, Timeline",
+                    "Orbit, pan and zoom"
+                  ],
+                  "tips": [
+                    "Blender has a lot of buttons. That's OK! You only need a few to start."
+                  ],
+                  "next": "Next: Move, rotate and scale",
+                  "closing": "Blender explorer! 🌀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is Blender?",
+              "options": [
+                "Free professional 3D software",
+                "A kitchen machine only",
+                "A video website",
+                "A drawing app for kids only"
+              ],
+              "answer": 0,
+              "why": "Free 3D software."
+            },
+            {
+              "q": "Where should you download Blender from?",
+              "options": [
+                "blender.org, with a parent's OK",
+                "Any website",
+                "A stranger's link",
+                "A game chat"
+              ],
+              "answer": 0,
+              "why": "Official site only."
+            },
+            {
+              "q": "How do you zoom in the 3D view?",
+              "options": [
+                "Scroll wheel",
+                "Press Delete",
+                "Close the window",
+                "Type 'zoom'"
+              ],
+              "answer": 0,
+              "why": "Scroll to zoom."
+            },
+            {
+              "q": "What does the Outliner show?",
+              "options": [
+                "Everything in the scene",
+                "Your files",
+                "Your email",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Scene list."
+            },
+            {
+              "q": "Has Blender been used for real films?",
+              "options": [
+                "Yes",
+                "No",
+                "Only for school",
+                "Only for music"
+              ],
+              "answer": 0,
+              "why": "Real productions use it."
+            }
+          ]
+        },
+        {
+          "title": "Move, rotate and scale",
+          "slides": [
+            {
+              "title": "Move, rotate and scale",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 4 · Lesson 2",
+                  "title": "Move, rotate and scale",
+                  "subtitle": "The three most important 3D skills!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use G, R and S shortcuts",
+                    "Lock movement to an axis",
+                    "Type exact values"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "G, R, S",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Key",
+                    "Does",
+                    "Remember it as…"
+                  ],
+                  "rows": [
+                    [
+                      "G",
+                      "Move (grab)",
+                      "G for Grab"
+                    ],
+                    [
+                      "R",
+                      "Rotate",
+                      "R for Rotate"
+                    ],
+                    [
+                      "S",
+                      "Scale (resize)",
+                      "S for Size"
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Select an object (left-click), press the key, move the mouse, then click to confirm."
+                },
+                {
+                  "type": "tip",
+                  "text": "Right-click or Esc cancels if you change your mind."
+                }
+              ]
+            },
+            {
+              "title": "Lock to an axis",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Press **G** then **Z** to move only up and down",
+                    "Press **R** then **X** to rotate only around x",
+                    "Press **S** then **Y** to stretch only along y"
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "G Z 2  → move up 2 units\nR Z 90 → rotate 90° around z\nS 0.5  → half size"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Typing exact numbers is how professionals make precise models!"
+                }
+              ]
+            },
+            {
+              "title": "Add and delete",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Shift + A** adds a new object (mesh → cube, sphere, cylinder…)",
+                    "**X** or **Delete** removes the selected object",
+                    "**Ctrl + Z** undoes"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Quick scene",
+                  "text": "Add a plane (the ground), a cube (a box), a UV sphere (a ball) and a cylinder (a pillar). Arrange them with G, R and S!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Transform practice",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Transform practice",
+                  "text": "Build a simple scene with G, R and S.",
+                  "steps": [
+                    "Add a plane and scale it big (S 5) for the ground.",
+                    "Add 3 different shapes.",
+                    "Move, rotate and scale them into a little sculpture.",
+                    "Use at least 2 exact typed values."
+                  ],
+                  "deliverable": "A screenshot of your sculpture scene."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Move, rotate and scale**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ya_rBrPwAY0",
+                  "caption": "Absolute Blender Beginner #1 Getting Started — Sean O'Skea"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use G, R and S shortcuts",
+                    "Lock movement to an axis",
+                    "Type exact values"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "G move, R rotate, S scale",
+                    "Add an axis letter to lock; type numbers for exact values",
+                    "Shift + A adds; X deletes; Ctrl + Z undoes"
+                  ],
+                  "tips": [
+                    "Keep your mouse pointer over the 3D view when using shortcuts."
+                  ],
+                  "next": "Next: Modelling basics",
+                  "closing": "Transform pro! 🔄"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which key moves an object?",
+              "options": [
+                "G",
+                "R",
+                "S",
+                "X"
+              ],
+              "answer": 0,
+              "why": "G for grab."
+            },
+            {
+              "q": "Which key rotates?",
+              "options": [
+                "R",
+                "G",
+                "S",
+                "A"
+              ],
+              "answer": 0,
+              "why": "R for rotate."
+            },
+            {
+              "q": "What does G then Z do?",
+              "options": [
+                "Moves only up and down",
+                "Deletes the object",
+                "Rotates it",
+                "Scales it"
+              ],
+              "answer": 0,
+              "why": "Locked to z."
+            },
+            {
+              "q": "How do you add a new object?",
+              "options": [
+                "Shift + A",
+                "Ctrl + Z",
+                "X",
+                "G"
+              ],
+              "answer": 0,
+              "why": "Shift + A opens the Add menu."
+            },
+            {
+              "q": "What does S 0.5 do?",
+              "options": [
+                "Makes it half size",
+                "Doubles it",
+                "Moves it 0.5",
+                "Rotates 0.5°"
+              ],
+              "answer": 0,
+              "why": "Scale by 0.5."
+            }
+          ]
+        },
+        {
+          "title": "Modelling basics",
+          "slides": [
+            {
+              "title": "Modelling basics",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 4 · Lesson 3",
+                  "title": "Modelling basics",
+                  "subtitle": "Shape objects like digital clay!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Switch between Object and Edit mode",
+                    "Select vertices, edges and faces",
+                    "Use extrude to build shapes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Edit mode",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Press **Tab** to switch between **Object mode** (move whole objects) and **Edit mode** (change the shape)."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Key",
+                    "What it is"
+                  ],
+                  "rows": [
+                    [
+                      "Vertex",
+                      "1",
+                      "A point"
+                    ],
+                    [
+                      "Edge",
+                      "2",
+                      "A line between points"
+                    ],
+                    [
+                      "Face",
+                      "3",
+                      "A flat surface"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Every 3D model, from game heroes to film dragons, is made of vertices, edges and faces!"
+                }
+              ]
+            },
+            {
+              "title": "Extrude",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Extrude (E)** pulls out a new section from a face, like squeezing toothpaste."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Select a face (press 3, click a face)",
+                    "Press **E** and move the mouse",
+                    "Click to confirm"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Simple house",
+                  "text": "Start with a cube → select the top face → extrude up → scale the top to a point (S 0) for a roof!"
+                }
+              ]
+            },
+            {
+              "title": "Helpful tools",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "Key",
+                    "Does"
+                  ],
+                  "rows": [
+                    [
+                      "Inset",
+                      "I",
+                      "Makes a smaller face inside a face"
+                    ],
+                    [
+                      "Loop cut",
+                      "Ctrl + R",
+                      "Adds a ring of edges"
+                    ],
+                    [
+                      "Smooth shading",
+                      "Right-click → Shade Smooth",
+                      "Makes surfaces look smooth"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Inset + extrude inwards makes windows and holes!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Model it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Model it",
+                  "text": "Model a simple object.",
+                  "steps": [
+                    "Model a simple object from a cube: a chair, a table, a mug or a little house.",
+                    "Use extrude at least 3 times.",
+                    "Use inset at least once.",
+                    "Take a screenshot from a nice angle."
+                  ],
+                  "deliverable": "Your modelled object screenshot."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Modelling basics**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "98qKfdJRzr0",
+                  "caption": "Blender Beginner Tutorial - Part 1 — CG Fast Track"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Switch between Object and Edit mode",
+                    "Select vertices, edges and faces",
+                    "Use extrude to build shapes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Tab switches Object and Edit mode",
+                    "Vertices (1), edges (2), faces (3)",
+                    "Extrude (E), inset (I), loop cut (Ctrl + R)"
+                  ],
+                  "tips": [
+                    "Model the big shape first, details last."
+                  ],
+                  "next": "Next: Colours and materials",
+                  "closing": "3D modeller! 🛠️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which key switches to Edit mode?",
+              "options": [
+                "Tab",
+                "G",
+                "Shift",
+                "Enter"
+              ],
+              "answer": 0,
+              "why": "Tab toggles modes."
+            },
+            {
+              "q": "What is a vertex?",
+              "options": [
+                "A point",
+                "A flat surface",
+                "A line",
+                "A colour"
+              ],
+              "answer": 0,
+              "why": "Vertices are points."
+            },
+            {
+              "q": "What does extrude (E) do?",
+              "options": [
+                "Pulls out a new section from a face",
+                "Deletes faces",
+                "Adds colour",
+                "Renders the scene"
+              ],
+              "answer": 0,
+              "why": "Like squeezing toothpaste."
+            },
+            {
+              "q": "What does inset (I) do?",
+              "options": [
+                "Makes a smaller face inside a face",
+                "Makes it bigger",
+                "Deletes edges",
+                "Rotates"
+              ],
+              "answer": 0,
+              "why": "Great for windows."
+            },
+            {
+              "q": "What makes surfaces look smooth?",
+              "options": [
+                "Shade Smooth",
+                "Extrude",
+                "Delete",
+                "Inset"
+              ],
+              "answer": 0,
+              "why": "Smooth shading."
+            }
+          ]
+        },
+        {
+          "title": "Colours and materials",
+          "slides": [
+            {
+              "title": "Colours and materials",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 4 · Lesson 4",
+                  "title": "Colours and materials",
+                  "subtitle": "Make your models colourful and shiny!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add a material to an object",
+                    "Change base colour, roughness and metallic",
+                    "Preview materials in the viewport"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Materials",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **material** decides how a surface looks: its colour, shininess and more."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Select an object",
+                    "Go to the **Material Properties** tab (red sphere icon)",
+                    "Click **New**",
+                    "Change **Base Color**"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Material settings",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Setting",
+                    "Low value",
+                    "High value"
+                  ],
+                  "rows": [
+                    [
+                      "Roughness",
+                      "Shiny like glass",
+                      "Matte like chalk"
+                    ],
+                    [
+                      "Metallic",
+                      "Plastic, wood",
+                      "Metal"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real films use thousands of materials to make things look like wood, skin, water and metal!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Press **Z** and choose **Material Preview** to see colours in the viewport."
+                }
+              ]
+            },
+            {
+              "title": "Material ideas",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Shiny red apple: red, low roughness",
+                    "Gold coin: yellow, metallic high",
+                    "Rubber ball: bright colour, high roughness",
+                    "Glowing crystal: try the Emission colour"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Different parts",
+                  "text": "In Edit mode, select some faces, add a second material slot, and click Assign. Now one object has two colours!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Colour your world",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Colour your world",
+                  "text": "Add materials to your models.",
+                  "steps": [
+                    "Add materials to your modelled object from last lesson.",
+                    "Make one thing shiny, one matte, and one metallic.",
+                    "Use 2 materials on one object.",
+                    "Look at it in Material Preview."
+                  ],
+                  "deliverable": "A screenshot of your coloured models."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Colours and materials**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "k8efA5zreo4",
+                  "caption": "How To Add Materials and RENDER in Blender | Blender Basics Part 05 — Bhagath Goud"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add a material to an object",
+                    "Change base colour, roughness and metallic",
+                    "Preview materials in the viewport"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Materials control colour and surface",
+                    "Roughness (shiny ↔ matte) and metallic",
+                    "Material Preview shows colours"
+                  ],
+                  "tips": [
+                    "Small roughness changes make a big difference."
+                  ],
+                  "next": "Next: Lights and camera",
+                  "closing": "Material master! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a material decide?",
+              "options": [
+                "How a surface looks",
+                "How big it is",
+                "Where it is",
+                "Its name"
+              ],
+              "answer": 0,
+              "why": "Colour, shine and more."
+            },
+            {
+              "q": "Low roughness looks…",
+              "options": [
+                "Shiny",
+                "Matte",
+                "Invisible",
+                "Fuzzy"
+              ],
+              "answer": 0,
+              "why": "Low roughness = shiny."
+            },
+            {
+              "q": "What does metallic high make?",
+              "options": [
+                "A metal look",
+                "A wood look",
+                "A glass look",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Metal surfaces."
+            },
+            {
+              "q": "How do you see colours in the viewport?",
+              "options": [
+                "Material Preview (Z menu)",
+                "Close Blender",
+                "Tab",
+                "Ctrl + Z"
+              ],
+              "answer": 0,
+              "why": "Material Preview."
+            },
+            {
+              "q": "Can one object have two materials?",
+              "options": [
+                "Yes, using material slots and Assign",
+                "No, never",
+                "Only spheres",
+                "Only in 2D"
+              ],
+              "answer": 0,
+              "why": "Assign materials to faces."
+            }
+          ]
+        },
+        {
+          "title": "Lights and camera",
+          "slides": [
+            {
+              "title": "Lights and camera",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 4 · Lesson 5",
+                  "title": "Lights and camera",
+                  "subtitle": "Light your scene and take a picture!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add and adjust lights",
+                    "Position the camera",
+                    "Render an image"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Lights",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Light",
+                    "Like"
+                  ],
+                  "rows": [
+                    [
+                      "Point",
+                      "A light bulb"
+                    ],
+                    [
+                      "Sun",
+                      "Sunlight (same everywhere)"
+                    ],
+                    [
+                      "Spot",
+                      "A torch beam"
+                    ],
+                    [
+                      "Area",
+                      "A soft window light"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A classic setup is **3-point lighting**: a main light, a softer fill light, and a back light."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Film lighting artists spend a lot of time just on lights. Light creates mood!"
+                }
+              ]
+            },
+            {
+              "title": "Camera",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "The camera decides what the final picture shows",
+                    "Press **Numpad 0** to look through the camera",
+                    "Move it with G and R like any object",
+                    "Tip: View → Lock Camera to View, then navigate to frame your shot"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Good shots",
+                  "text": "Low angle = the subject looks big and powerful. High angle = small and cute."
+                }
+              ]
+            },
+            {
+              "title": "Render",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Press **F12** to render an image",
+                    "In the render window: Image → Save As",
+                    "Eevee renders fast; Cycles is slower but more realistic"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Rendering can make computers hot and slow. Save your work first and keep renders small while practising."
+                }
+              ]
+            },
+            {
+              "title": "Try it! First render",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "First render",
+                  "text": "Light and render a scene.",
+                  "steps": [
+                    "Use your models from earlier lessons in a scene.",
+                    "Add 2–3 lights and try different colours.",
+                    "Position the camera for a great angle.",
+                    "Render with F12 and save the image."
+                  ],
+                  "deliverable": "Your first rendered image."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Lights and camera**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "gh0qWuQ5y-c",
+                  "caption": "Master Camera and Light in Blender | Easy Step-by-Step Tutorial for Beginners🔥 — My 3D Class"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add and adjust lights",
+                    "Position the camera",
+                    "Render an image"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Point, sun, spot and area lights; 3-point lighting",
+                    "Numpad 0 to look through the camera",
+                    "F12 renders; save the image"
+                  ],
+                  "tips": [
+                    "Save before rendering!"
+                  ],
+                  "next": "Next module: Your Animated Short",
+                  "closing": "Module 4 complete! You make 3D scenes in Blender! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which light is like a torch beam?",
+              "options": [
+                "Spot",
+                "Sun",
+                "Point",
+                "Area"
+              ],
+              "answer": 0,
+              "why": "Spot lights are cone-shaped."
+            },
+            {
+              "q": "Which key renders an image?",
+              "options": [
+                "F12",
+                "F1",
+                "Tab",
+                "G"
+              ],
+              "answer": 0,
+              "why": "F12 renders."
+            },
+            {
+              "q": "What does Numpad 0 do?",
+              "options": [
+                "Looks through the camera",
+                "Deletes the camera",
+                "Adds a light",
+                "Saves"
+              ],
+              "answer": 0,
+              "why": "Camera view."
+            },
+            {
+              "q": "A low camera angle makes the subject look…",
+              "options": [
+                "Big and powerful",
+                "Small and cute",
+                "Invisible",
+                "Blurry"
+              ],
+              "answer": 0,
+              "why": "Low angle = powerful."
+            },
+            {
+              "q": "What is 3-point lighting?",
+              "options": [
+                "Main, fill and back lights",
+                "Three cameras",
+                "Three colours",
+                "Three renders"
+              ],
+              "answer": 0,
+              "why": "A classic setup."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Your Animated Short",
+      "summary": "Story and storyboard, characters and sets, animate, render, and premiere night.",
+      "lessons": [
+        {
+          "title": "Story and storyboard",
+          "slides": [
+            {
+              "title": "Story and storyboard",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 5 · Lesson 1",
+                  "title": "Story and storyboard",
+                  "subtitle": "Every great film starts on paper.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write a short story idea",
+                    "Draw a storyboard",
+                    "Choose 2D or 3D for your film"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your film idea",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your short film will be **10–30 seconds** long. Keep the story simple!"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "One main character",
+                    "One place (setting)",
+                    "One problem or surprise",
+                    "An ending that makes people smile or think"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Mini story",
+                  "text": "A robot tries to catch a falling star, misses, then the star lands on its head and lights it up! ⭐"
+                }
+              ]
+            },
+            {
+              "title": "Storyboard",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **storyboard** is a comic-strip plan of your film, one box per shot."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Draw 6–10 boxes",
+                    "Sketch what happens in each shot",
+                    "Write the action and any sound under each box",
+                    "Add arrows to show movement"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Big animation studios storyboard every film before animating!"
+                }
+              ]
+            },
+            {
+              "title": "2D or 3D?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "2D (Pencil2D)",
+                    "3D (Tinkercad/Blender)"
+                  ],
+                  "rows": [
+                    [
+                      "Good if you love…",
+                      "Drawing",
+                      "Building models"
+                    ],
+                    [
+                      "Tricky part",
+                      "Drawing every frame",
+                      "Learning the tools"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Choose the one you enjoyed most. Either can make a great film!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Storyboard",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Storyboard",
+                  "text": "Plan your film.",
+                  "steps": [
+                    "Write your story in 3 sentences (beginning, middle, end).",
+                    "Draw a 6–10 box storyboard.",
+                    "Choose 2D or 3D.",
+                    "Share it with your tutor for feedback."
+                  ],
+                  "deliverable": "Your story and storyboard."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Story and storyboard**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "GHjgwqcj62E",
+                  "caption": "The Basics of Storyboarding in Under 5 Minutes - Film Camp for Kids & Youth Free Class Tutorials — Film Camp for Kids & Youth"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write a short story idea",
+                    "Draw a storyboard",
+                    "Choose 2D or 3D for your film"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "10–30 seconds, one character, one place, one surprise",
+                    "Storyboard each shot",
+                    "Choose 2D or 3D"
+                  ],
+                  "tips": [
+                    "Simple stories make the best short films."
+                  ],
+                  "next": "Next: Characters and sets",
+                  "closing": "Director mode! 🎬"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How long should your short film be?",
+              "options": [
+                "10–30 seconds",
+                "2 hours",
+                "1 second",
+                "1 day"
+              ],
+              "answer": 0,
+              "why": "Short and achievable."
+            },
+            {
+              "q": "What is a storyboard?",
+              "options": [
+                "A comic-strip plan of your film",
+                "A wooden board",
+                "A script only",
+                "A poster"
+              ],
+              "answer": 0,
+              "why": "Shot-by-shot plan."
+            },
+            {
+              "q": "How many main characters should you have?",
+              "options": [
+                "One",
+                "Twenty",
+                "None",
+                "A hundred"
+              ],
+              "answer": 0,
+              "why": "Keep it simple."
+            },
+            {
+              "q": "Do big studios storyboard films?",
+              "options": [
+                "Yes",
+                "No",
+                "Only short ones",
+                "Only live-action"
+              ],
+              "answer": 0,
+              "why": "Always!"
+            },
+            {
+              "q": "How should you choose 2D or 3D?",
+              "options": [
+                "Pick the one you enjoyed most",
+                "Flip a coin only",
+                "Always 3D",
+                "Always 2D"
+              ],
+              "answer": 0,
+              "why": "Go with your strength."
+            }
+          ]
+        },
+        {
+          "title": "Characters and sets",
+          "slides": [
+            {
+              "title": "Characters and sets",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 5 · Lesson 2",
+                  "title": "Characters and sets",
+                  "subtitle": "Build the actors and the stage.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Prepare your character",
+                    "Build or draw your set",
+                    "Keep everything ready to animate"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your character",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "2D: a clean character sheet and a few key poses",
+                    "3D: a grouped model with separate parts that can move (head, arms)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "In 3D, keep moving parts as separate objects so you can rotate them later."
+                }
+              ]
+            },
+            {
+              "title": "Your set",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Background or environment",
+                    "Props (things in the scene)",
+                    "Colours that match the mood",
+                    "Space for the character to move"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "In films, the 'set' is the place where the action happens. Animators design sets just like stage designers!"
+                }
+              ]
+            },
+            {
+              "title": "Get organised",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name every layer or object clearly",
+                    "Save versions: 'film-v1', 'film-v2'",
+                    "Keep a checklist of shots from your storyboard"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Save often! Animation software can crash, and losing work is no fun."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Prep day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Prep day",
+                  "text": "Prepare your film's assets.",
+                  "steps": [
+                    "Prepare your character (sheet or model).",
+                    "Build or draw your set.",
+                    "Name everything clearly.",
+                    "Save a version and tick off your shot checklist."
+                  ],
+                  "deliverable": "Your character and set, ready to animate."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Characters and sets**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "s4RW25aCVmw",
+                  "caption": "Cartooning Tutorial for Beginners (Using Simple Shapes) — The Nerd Herd"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Prepare your character",
+                    "Build or draw your set",
+                    "Keep everything ready to animate"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Character ready with movable parts",
+                    "Set with background, props and space",
+                    "Name, save versions, use a shot checklist"
+                  ],
+                  "tips": [
+                    "Save often!"
+                  ],
+                  "next": "Next: Animate",
+                  "closing": "Set designer! 🎭"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "In 3D, why keep moving parts separate?",
+              "options": [
+                "So you can rotate them later",
+                "To delete them",
+                "To make it heavier",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Separate parts can move."
+            },
+            {
+              "q": "What is a 'set' in animation?",
+              "options": [
+                "The place where the action happens",
+                "A tennis score",
+                "A group of fonts",
+                "A camera"
+              ],
+              "answer": 0,
+              "why": "The stage for your story."
+            },
+            {
+              "q": "Why save versions?",
+              "options": [
+                "So you don't lose work",
+                "To fill space",
+                "It's required",
+                "To slow down"
+              ],
+              "answer": 0,
+              "why": "Safety net."
+            },
+            {
+              "q": "What should set colours do?",
+              "options": [
+                "Match the mood",
+                "Clash with everything",
+                "Be random",
+                "Be invisible"
+              ],
+              "answer": 0,
+              "why": "Colour sets the mood."
+            },
+            {
+              "q": "What helps you track progress?",
+              "options": [
+                "A shot checklist",
+                "Guessing",
+                "Nothing",
+                "Deleting files"
+              ],
+              "answer": 0,
+              "why": "Checklists keep you on track."
+            }
+          ]
+        },
+        {
+          "title": "Animate",
+          "slides": [
+            {
+              "title": "Animate",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 5 · Lesson 3",
+                  "title": "Animate",
+                  "subtitle": "Bring your film to life, shot by shot.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Animate each storyboard shot",
+                    "Use keyframes (3D) or frames (2D)",
+                    "Apply animation principles"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "2D or 3D keyframes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "2D (Pencil2D)",
+                    "3D (Blender)"
+                  ],
+                  "rows": [
+                    [
+                      "Draw keyframes, then in-betweens",
+                      "Pose, press I to insert a keyframe, move the timeline, pose again"
+                    ],
+                    [
+                      "Onion skin helps",
+                      "Blender fills in-betweens automatically!"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "In 3D, the computer creates the in-betweens for you. That's called interpolation!"
+                }
+              ]
+            },
+            {
+              "title": "Use the principles",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Timing: fast or slow?",
+                    "Ease in and out",
+                    "Squash and stretch for bouncy things",
+                    "Arcs for natural paths",
+                    "Expressions for feelings"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Shot by shot",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Animate one shot at a time",
+                    "Play it back often",
+                    "Fix the big problems first",
+                    "Tick it off your checklist"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep each shot short (1–5 seconds). Short shots are easier and more exciting!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Animation days",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Animation days",
+                  "text": "Animate your film.",
+                  "steps": [
+                    "Animate each shot from your storyboard.",
+                    "Play back each shot and fix problems.",
+                    "Check the principles checklist.",
+                    "Save versions as you go."
+                  ],
+                  "deliverable": "Your animated shots."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Animate**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "AO2rHyEiHLY",
+                  "caption": "Basic Keyframe Animation in Blender (Total Beginner Friendly) — 3D Tutorials by Alan Balodi"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Animate each storyboard shot",
+                    "Use keyframes (3D) or frames (2D)",
+                    "Apply animation principles"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "2D: keyframes + in-betweens; 3D: keyframes with I",
+                    "Use timing, easing, squash, arcs and expressions",
+                    "One shot at a time; play back often"
+                  ],
+                  "tips": [
+                    "Play it back often!"
+                  ],
+                  "next": "Next: Render",
+                  "closing": "Animator at work! 🎞️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "In Blender, which key inserts a keyframe?",
+              "options": [
+                "I",
+                "G",
+                "Tab",
+                "F12"
+              ],
+              "answer": 0,
+              "why": "I for insert."
+            },
+            {
+              "q": "What is interpolation?",
+              "options": [
+                "The computer creating in-betweens",
+                "A type of light",
+                "A drawing tool",
+                "An error"
+              ],
+              "answer": 0,
+              "why": "Blender fills the gaps."
+            },
+            {
+              "q": "How should you animate your film?",
+              "options": [
+                "One shot at a time",
+                "All at once",
+                "Backwards only",
+                "Without playing back"
+              ],
+              "answer": 0,
+              "why": "Shot by shot."
+            },
+            {
+              "q": "How long should each shot be?",
+              "options": [
+                "Short, about 1–5 seconds",
+                "10 minutes",
+                "1 hour",
+                "0 seconds"
+              ],
+              "answer": 0,
+              "why": "Short shots work well."
+            },
+            {
+              "q": "Which principle helps bouncy things?",
+              "options": [
+                "Squash and stretch",
+                "Rendering",
+                "Exporting",
+                "Saving"
+              ],
+              "answer": 0,
+              "why": "Squash and stretch!"
+            }
+          ]
+        },
+        {
+          "title": "Render",
+          "slides": [
+            {
+              "title": "Render",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 5 · Lesson 4",
+                  "title": "Render",
+                  "subtitle": "Turn your animation into a real video file.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Set up render settings",
+                    "Render to a video file",
+                    "Add simple titles and sound"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Render settings",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Setting",
+                    "Suggested"
+                  ],
+                  "rows": [
+                    [
+                      "Resolution",
+                      "1280 × 720 (or 50% while testing)"
+                    ],
+                    [
+                      "Frame rate",
+                      "24 fps (3D) or 12 fps (2D)"
+                    ],
+                    [
+                      "Output",
+                      "MP4 (FFmpeg video in Blender)"
+                    ],
+                    [
+                      "Engine",
+                      "Eevee (fast)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Rendering takes time and makes computers work hard. Plug in the charger and save first!"
+                }
+              ]
+            },
+            {
+              "title": "Render it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Blender**: Render → Render Animation (Ctrl + F12)",
+                    "**Pencil2D**: File → Export → Movie",
+                    "Watch the finished file all the way through"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Big studios use 'render farms': rooms full of computers that render films for days!"
+                }
+              ]
+            },
+            {
+              "title": "Titles and sound",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add a title card: your film's name and 'by [first name]'",
+                    "Add an end card: 'The End'",
+                    "Add free sound effects or your own voice",
+                    "Keep music copyright-safe: use free music your tutor recommends or make your own"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A simple video editor can join your clips, titles and sound. Your tutor will show you one."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Render day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Render day",
+                  "text": "Render your film.",
+                  "steps": [
+                    "Set render settings.",
+                    "Render a short test, then the full film.",
+                    "Add a title card, end card and sound.",
+                    "Watch it all the way through."
+                  ],
+                  "deliverable": "Your finished film file."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Render**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "QK_kvmtHyXU",
+                  "caption": "How to Export a Blender Animation as an MP4 Video — What Make Art"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Set up render settings",
+                    "Render to a video file",
+                    "Add simple titles and sound"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Set resolution, fps and MP4 output",
+                    "Render Animation (Ctrl + F12) or Export Movie",
+                    "Add titles and copyright-safe sound"
+                  ],
+                  "tips": [
+                    "Render a short test first."
+                  ],
+                  "next": "Next: Premiere night",
+                  "closing": "Film rendered! 📽️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which shortcut renders an animation in Blender?",
+              "options": [
+                "Ctrl + F12",
+                "F1",
+                "Tab",
+                "G"
+              ],
+              "answer": 0,
+              "why": "Ctrl + F12 renders animation."
+            },
+            {
+              "q": "Which output is good for sharing?",
+              "options": [
+                "MP4",
+                "TXT",
+                "STL",
+                "DOC"
+              ],
+              "answer": 0,
+              "why": "MP4 video."
+            },
+            {
+              "q": "What should you do before a long render?",
+              "options": [
+                "Save and plug in the charger",
+                "Nothing",
+                "Close everything without saving",
+                "Unplug the computer"
+              ],
+              "answer": 0,
+              "why": "Be prepared."
+            },
+            {
+              "q": "What is a render farm?",
+              "options": [
+                "Many computers rendering together",
+                "A farm with animals",
+                "A type of light",
+                "A storyboard"
+              ],
+              "answer": 0,
+              "why": "Big studios use them."
+            },
+            {
+              "q": "Which music can you use?",
+              "options": [
+                "Free music your tutor recommends or your own",
+                "Any famous song",
+                "Music from films",
+                "Copyrighted songs"
+              ],
+              "answer": 0,
+              "why": "Copyright-safe only."
+            }
+          ]
+        },
+        {
+          "title": "Premiere night",
+          "slides": [
+            {
+              "title": "Premiere night",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Animation & 3D Worlds · Module 5 · Lesson 5",
+                  "title": "Premiere night",
+                  "subtitle": "Lights, camera, popcorn!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Present your film",
+                    "Explain how you made it",
+                    "Reflect on your animation journey"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your premiere",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Introduce your film: title and one sentence about it.",
+                    "Play your film!",
+                    "Show one 'behind the scenes' thing: a storyboard, character sheet or model.",
+                    "Share one problem you solved.",
+                    "Thank your audience!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Invite your family to watch with you at home, or present in your live class."
+                }
+              ]
+            },
+            {
+              "title": "Behind the scenes",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Your storyboard",
+                    "Character sheet or 3D model",
+                    "A frame from the middle of animating",
+                    "Your favourite shot and why"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Film 'making-of' videos are hugely popular. People love seeing how films are made!"
+                }
+              ]
+            },
+            {
+              "title": "Reflect",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You went from flipbooks to a real animated film. That's the journey every animator takes! 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What are you most proud of?",
+                    "What was hardest?",
+                    "What will you animate next?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Share your film with family and class. Only share publicly with a parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Premiere",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Premiere",
+                  "text": "Hold your premiere.",
+                  "steps": [
+                    "Prepare your 5-part premiere notes.",
+                    "Present your film in class (and/or to family).",
+                    "Show one behind-the-scenes item.",
+                    "Write your reflection."
+                  ],
+                  "deliverable": "Your premiere and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Premiere night**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "5ATMBJVxYBQ",
+                  "caption": "David Xu, 7, Singapore | Young Computer Scientists Project Showcase | ICS 2022 — Coding Lab Asia"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Present your film",
+                    "Explain how you made it",
+                    "Reflect on your animation journey"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Introduce, play, behind the scenes, problem solved, thanks",
+                    "Show your process",
+                    "Reflect and celebrate"
+                  ],
+                  "tips": [
+                    "Keep your film. It's the start of your showreel!"
+                  ],
+                  "next": "Next: your next Main track, or keep animating!",
+                  "closing": "You're an animator! Keep creating worlds! 🌍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you show besides the film?",
+              "options": [
+                "A behind-the-scenes item like a storyboard",
+                "Your password",
+                "Your address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Show your process."
+            },
+            {
+              "q": "What is a 'making-of'?",
+              "options": [
+                "A look at how a film was made",
+                "A cooking show",
+                "A type of render",
+                "A camera"
+              ],
+              "answer": 0,
+              "why": "Behind the scenes."
+            },
+            {
+              "q": "Who can you share your film with?",
+              "options": [
+                "Family and class; publicly only with a parent's OK",
+                "Strangers",
+                "Anyone online",
+                "Nobody ever"
+              ],
+              "answer": 0,
+              "why": "Share safely."
+            },
+            {
+              "q": "What did you start this course with?",
+              "options": [
+                "Flipbooks",
+                "Blender films",
+                "Video games",
+                "Websites"
+              ],
+              "answer": 0,
+              "why": "From flipbooks to films!"
+            },
+            {
+              "q": "What's a showreel?",
+              "options": [
+                "A collection of your best animation",
+                "A fishing reel",
+                "A song",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Your animation portfolio."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5155 @@
+{
+  "slug": "teen-build-your-own-website",
+  "course": {
+    "title": "Build Your Own Website",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Make your own website with HTML, CSS and JavaScript, the languages of the web, and put it online with a parent's OK. Ages 11+.",
+    "full_description": "For kids and teens: make your own website and put it online! Learn how the web works, build pages with HTML, style them with CSS, make them interactive with JavaScript, and finish with your own portfolio site.\n\nFor parents: a Main track teaching the three languages of the web. Your child learns HTML structure, CSS styling and layout (including phone-friendly design), beginner JavaScript (events, changing the page, a quiz, saving in the browser), plus real habits: planning, forms, accessibility, debugging and saving versions. Publishing online happens only with your permission. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Explain how websites reach your screen",
+      "Build pages with HTML: headings, links, images and lists",
+      "Style pages with CSS colours, fonts, spacing and layouts",
+      "Make sites work on phones",
+      "Add interactivity with JavaScript",
+      "Plan, build and publish your own portfolio website"
+    ]
+  },
+  "modules": [
+    {
+      "title": "How Websites Work",
+      "summary": "What happens when you open a website, HTML building blocks, headings, links, pictures, lists, and your first page.",
+      "lessons": [
+        {
+          "title": "What happens when you open a website",
+          "slides": [
+            {
+              "title": "What happens when you open a website",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 1 · Lesson 1",
+                  "title": "What happens when you open a website",
+                  "subtitle": "The secret journey behind every click.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain browsers, servers and URLs",
+                    "Describe the request-and-response journey",
+                    "Name the three languages of the web"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The journey",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "You type a web address (URL) into your **browser**.",
+                    "The browser finds which **server** (a computer that stores websites) has that site.",
+                    "It sends a **request**: 'Please send me this page!'",
+                    "The server sends back files: HTML, CSS, JavaScript and pictures.",
+                    "Your browser builds the page on your screen."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "This whole journey usually takes less than a second!"
+                }
+              ]
+            },
+            {
+              "title": "Parts of a URL",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "https://www.example.com/games/index.html\n└─┬──┘   └──────┬──────┘└────────┬───────┘\nprotocol     domain           path"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**https**: the 's' means secure (encrypted)",
+                    "**domain**: the website's name",
+                    "**path**: which page on the site"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Look for https and the padlock before typing anything into a website."
+                }
+              ]
+            },
+            {
+              "title": "The three languages",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Language",
+                    "Job",
+                    "Like a house…"
+                  ],
+                  "rows": [
+                    [
+                      "HTML",
+                      "Structure and content",
+                      "The walls and rooms"
+                    ],
+                    [
+                      "CSS",
+                      "Style and layout",
+                      "The paint and furniture"
+                    ],
+                    [
+                      "JavaScript",
+                      "Behaviour and interaction",
+                      "The lights and doorbell"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "You'll learn all three",
+                  "text": "Module 1: HTML. Module 2: CSS. Module 3: JavaScript."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Web detective",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Web detective",
+                  "text": "Explore how a site is built.",
+                  "steps": [
+                    "Open a website you use (with your parent's OK).",
+                    "Find its domain and a path in the URL.",
+                    "Right-click the page and choose 'View page source'. Find one HTML tag.",
+                    "Write down which parts you think are HTML, CSS and JavaScript."
+                  ],
+                  "deliverable": "Your notes on the site's URL and the three languages."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What happens when you open a website**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "LKk61wTM6fA",
+                  "caption": "How the Web Works – A Beginner’s Guide — ITAI Web Solutions"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain browsers, servers and URLs",
+                    "Describe the request-and-response journey",
+                    "Name the three languages of the web"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Browser asks, server sends, browser builds",
+                    "URL = protocol + domain + path",
+                    "HTML structure, CSS style, JavaScript behaviour"
+                  ],
+                  "tips": [
+                    "Look for https before typing anything into a site."
+                  ],
+                  "next": "Next: HTML building blocks",
+                  "closing": "Web explorer! 🌐"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a server?",
+              "options": [
+                "A computer that stores websites and sends them out",
+                "A web browser",
+                "A keyboard",
+                "A type of cable"
+              ],
+              "answer": 0,
+              "why": "Servers serve web pages."
+            },
+            {
+              "q": "What does the 's' in https mean?",
+              "options": [
+                "Secure",
+                "Super",
+                "Slow",
+                "Simple"
+              ],
+              "answer": 0,
+              "why": "Secure, encrypted connection."
+            },
+            {
+              "q": "Which language gives a page its structure?",
+              "options": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "Python"
+              ],
+              "answer": 0,
+              "why": "HTML is the structure."
+            },
+            {
+              "q": "Which language makes things interactive?",
+              "options": [
+                "JavaScript",
+                "HTML",
+                "CSS",
+                "English"
+              ],
+              "answer": 0,
+              "why": "JavaScript adds behaviour."
+            },
+            {
+              "q": "In 'example.com/games', what is 'example.com'?",
+              "options": [
+                "The domain",
+                "The path",
+                "The protocol",
+                "The browser"
+              ],
+              "answer": 0,
+              "why": "The domain is the site's name."
+            }
+          ]
+        },
+        {
+          "title": "HTML building blocks",
+          "slides": [
+            {
+              "title": "HTML building blocks",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 1 · Lesson 2",
+                  "title": "HTML building blocks",
+                  "subtitle": "Tags are the LEGO bricks of the web.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write opening and closing tags",
+                    "Know the basic page structure",
+                    "Set up a code editor"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tags and elements",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<p>This is a paragraph.</p>\n ↑ opening tag        ↑ closing tag (with /)"
+                },
+                {
+                  "type": "lead",
+                  "text": "Most HTML **elements** have an opening tag, content and a closing tag."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "HTML stands for HyperText Markup Language. It was invented by Tim Berners-Lee in 1990–91, when he created the web."
+                }
+              ]
+            },
+            {
+              "title": "Every page's skeleton",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>My First Page</title>\n  </head>\n  <body>\n    <h1>Hello, web!</h1>\n    <p>I made this page myself.</p>\n  </body>\n</html>"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**head**: information about the page (like the tab title)",
+                    "**body**: everything you see on the page"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Where to code",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Your tutor will show you the editor to use, such as **VS Code** on a computer or a beginner-friendly online editor."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Save your file as **index.html**",
+                    "Open it in your browser to see it",
+                    "Change, save, refresh 🔄"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Indent your code (use Tab) so you can see which tags are inside which. Your future self will thank you!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Page skeleton",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Page skeleton",
+                  "text": "Make your first HTML file.",
+                  "steps": [
+                    "Create a folder called 'my-website'.",
+                    "Create index.html and type the skeleton (don't copy-paste!).",
+                    "Change the title and heading to your own.",
+                    "Open it in your browser."
+                  ],
+                  "deliverable": "Your index.html file open in the browser."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **HTML building blocks**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "PxIx6ydNq-k",
+                  "caption": "EP-1 HTML for Beginners | Basic Introduction to HTML (Easy Explanation) — Craft Code"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write opening and closing tags",
+                    "Know the basic page structure",
+                    "Set up a code editor"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Elements = opening tag + content + closing tag",
+                    "head holds info; body holds what you see",
+                    "Save → refresh to see changes"
+                  ],
+                  "tips": [
+                    "Close every tag you open."
+                  ],
+                  "next": "Next: Headings, paragraphs and links",
+                  "closing": "HTML builder! 🧱"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a closing tag have?",
+              "options": [
+                "A slash /",
+                "A star *",
+                "A dot .",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Closing tags look like </p>."
+            },
+            {
+              "q": "What does HTML stand for?",
+              "options": [
+                "HyperText Markup Language",
+                "High Tech Modern Language",
+                "Home Tool Markup Links",
+                "Hyper Transfer Machine Language"
+              ],
+              "answer": 0,
+              "why": "HyperText Markup Language."
+            },
+            {
+              "q": "Where does visible content go?",
+              "options": [
+                "Inside <body>",
+                "Inside <head>",
+                "Inside <title>",
+                "Outside <html>"
+              ],
+              "answer": 0,
+              "why": "The body is what you see."
+            },
+            {
+              "q": "What should the main page file be called?",
+              "options": [
+                "index.html",
+                "page.txt",
+                "home.doc",
+                "site.exe"
+              ],
+              "answer": 0,
+              "why": "index.html is the standard home page."
+            },
+            {
+              "q": "You changed your code. What do you do to see it?",
+              "options": [
+                "Save, then refresh the browser",
+                "Restart the computer",
+                "Nothing",
+                "Delete the file"
+              ],
+              "answer": 0,
+              "why": "Save and refresh."
+            }
+          ]
+        },
+        {
+          "title": "Headings, paragraphs and links",
+          "slides": [
+            {
+              "title": "Headings, paragraphs and links",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 1 · Lesson 3",
+                  "title": "Headings, paragraphs and links",
+                  "subtitle": "Organise your words and connect pages.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use h1 to h6 headings correctly",
+                    "Write paragraphs and line breaks",
+                    "Create links to pages and sites"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Headings",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<h1>My Website</h1>       (biggest, once per page)\n<h2>About Me</h2>\n<h3>My Hobbies</h3>\n...down to <h6>"
+                },
+                {
+                  "type": "tip",
+                  "text": "Use headings in order, like a book: one h1 title, then h2 chapters, then h3 sections."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Search engines and screen readers use your headings to understand your page."
+                }
+              ]
+            },
+            {
+              "title": "Paragraphs and text",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<p>I love <strong>coding</strong> and <em>football</em>.</p>\n<p>First line<br>Second line</p>"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tag",
+                    "Does"
+                  ],
+                  "rows": [
+                    [
+                      "<p>",
+                      "Paragraph"
+                    ],
+                    [
+                      "<strong>",
+                      "Important (bold)"
+                    ],
+                    [
+                      "<em>",
+                      "Emphasis (italic)"
+                    ],
+                    [
+                      "<br>",
+                      "Line break (no closing tag)"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Links",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<a href=\"https://scratch.mit.edu\">Visit Scratch</a>\n<a href=\"about.html\">About me</a>\n<a href=\"https://example.com\" target=\"_blank\">Opens in a new tab</a>"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**href** is where the link goes. The words between the tags are what people click."
+                },
+                {
+                  "type": "warning",
+                  "text": "Link text should say where it goes. 'Visit Scratch' ✅. 'Click here' ❌."
+                }
+              ]
+            },
+            {
+              "title": "Try it! About page",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "About page",
+                  "text": "Write a page with headings and links.",
+                  "steps": [
+                    "Give your page an h1 title.",
+                    "Add 2 h2 sections (e.g. 'My Hobbies', 'My Goals') with paragraphs.",
+                    "Use strong and em at least once.",
+                    "Add 2 links: one to a safe learning site and one to a second page (about.html) that you create."
+                  ],
+                  "deliverable": "Two linked HTML pages."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Headings, paragraphs and links**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "2qagUhWC0g4",
+                  "caption": "LEARN HTML HEADINGS AND PARAGRAPH FOR KIDS USING CODEPEN — Easy Codes for Kids"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use h1 to h6 headings correctly",
+                    "Write paragraphs and line breaks",
+                    "Create links to pages and sites"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "One h1, then h2 and h3 in order",
+                    "p, strong, em and br for text",
+                    "<a href=\"…\"> for links with clear link text"
+                  ],
+                  "tips": [
+                    "Write link text that makes sense on its own."
+                  ],
+                  "next": "Next: Pictures and lists",
+                  "closing": "Link master! 🔗"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How many h1 headings should a page usually have?",
+              "options": [
+                "One",
+                "Ten",
+                "None",
+                "As many as possible"
+              ],
+              "answer": 0,
+              "why": "One main title."
+            },
+            {
+              "q": "Which tag makes a paragraph?",
+              "options": [
+                "<p>",
+                "<a>",
+                "<h1>",
+                "<br>"
+              ],
+              "answer": 0,
+              "why": "p is for paragraph."
+            },
+            {
+              "q": "What does href do in a link?",
+              "options": [
+                "Says where the link goes",
+                "Makes text bold",
+                "Adds a picture",
+                "Closes the page"
+              ],
+              "answer": 0,
+              "why": "href is the destination."
+            },
+            {
+              "q": "Which is better link text?",
+              "options": [
+                "'Visit Scratch'",
+                "'Click here'",
+                "'Link'",
+                "'Here'"
+              ],
+              "answer": 0,
+              "why": "Describe the destination."
+            },
+            {
+              "q": "Which tag marks important text?",
+              "options": [
+                "<strong>",
+                "<em>",
+                "<br>",
+                "<title>"
+              ],
+              "answer": 0,
+              "why": "strong = important."
+            }
+          ]
+        },
+        {
+          "title": "Pictures and lists",
+          "slides": [
+            {
+              "title": "Pictures and lists",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 1 · Lesson 4",
+                  "title": "Pictures and lists",
+                  "subtitle": "Make your pages visual and organised.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add images with alt text",
+                    "Make ordered and unordered lists",
+                    "Use images safely and legally"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Images",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<img src=\"images/robot.png\" alt=\"A friendly blue robot waving\" width=\"300\">"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**src**: where the image file is",
+                    "**alt**: words that describe the image",
+                    "No closing tag needed"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Alt text is read aloud by screen readers for blind and visually impaired people, and shows if the picture doesn't load."
+                }
+              ]
+            },
+            {
+              "title": "Lists",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<ul>\n  <li>Mango</li>\n  <li>Pineapple</li>\n</ul>\n\n<ol>\n  <li>Wake up</li>\n  <li>Brush teeth</li>\n  <li>Code!</li>\n</ol>"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tag",
+                    "List type"
+                  ],
+                  "rows": [
+                    [
+                      "<ul>",
+                      "Unordered: bullet points"
+                    ],
+                    [
+                      "<ol>",
+                      "Ordered: numbered"
+                    ],
+                    [
+                      "<li>",
+                      "Each list item"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Safe and legal pictures",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Use pictures you made or photographed yourself",
+                    "Use free-to-use image sites your tutor recommends",
+                    "Keep images in an 'images' folder",
+                    "No photos of your face, house, school or uniform on public sites"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Not every picture online is free to use. Copying someone's image without permission can break copyright rules."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Favourites page",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Favourites page",
+                  "text": "Make a page with pictures and lists.",
+                  "steps": [
+                    "Create an 'images' folder and add 2 pictures you made (drawings, screenshots of your Scratch games, etc.).",
+                    "Add them with good alt text.",
+                    "Add an unordered list of 5 favourite things.",
+                    "Add an ordered list of steps (e.g. a recipe or how to play a game)."
+                  ],
+                  "deliverable": "Your page with 2 images and 2 lists."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Pictures and lists**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "l2lxiqTw90A",
+                  "caption": "Learn Web Development for Kids: HTML Tags — SPAC Junior Developer"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add images with alt text",
+                    "Make ordered and unordered lists",
+                    "Use images safely and legally"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "<img src alt> for pictures; always write alt text",
+                    "ul = bullets, ol = numbers, li = items",
+                    "Use your own or free-to-use images"
+                  ],
+                  "tips": [
+                    "Describe the picture in alt text as if to someone who can't see it."
+                  ],
+                  "next": "Next: Your first web page",
+                  "closing": "Visual builder! 🖼️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is alt text for?",
+              "options": [
+                "Describing the image for people who can't see it",
+                "Making the image bigger",
+                "Changing colours",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Alt text helps accessibility."
+            },
+            {
+              "q": "Which tag makes a bullet-point list?",
+              "options": [
+                "<ul>",
+                "<ol>",
+                "<li>",
+                "<p>"
+              ],
+              "answer": 0,
+              "why": "ul = unordered."
+            },
+            {
+              "q": "Which tag is each list item?",
+              "options": [
+                "<li>",
+                "<ul>",
+                "<item>",
+                "<l>"
+              ],
+              "answer": 0,
+              "why": "li = list item."
+            },
+            {
+              "q": "Which images are safe to use?",
+              "options": [
+                "Ones you made or free-to-use ones",
+                "Any image from search results",
+                "Famous cartoon characters",
+                "Photos of your school"
+              ],
+              "answer": 0,
+              "why": "Respect copyright and privacy."
+            },
+            {
+              "q": "Does <img> need a closing tag?",
+              "options": [
+                "No",
+                "Yes, </img>",
+                "Yes, two",
+                "Only on Fridays"
+              ],
+              "answer": 0,
+              "why": "img is self-closing."
+            }
+          ]
+        },
+        {
+          "title": "Your first web page",
+          "slides": [
+            {
+              "title": "Your first web page",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 1 · Lesson 5",
+                  "title": "Your first web page",
+                  "subtitle": "Put it all together!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build a complete one-page site",
+                    "Use semantic layout tags",
+                    "Check your HTML for mistakes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Page sections",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<body>\n  <header>\n    <h1>Ada's Corner</h1>\n    <nav>\n      <a href=\"index.html\">Home</a>\n      <a href=\"about.html\">About</a>\n    </nav>\n  </header>\n  <main>\n    ...your content...\n  </main>\n  <footer>\n    <p>Made by Ada, 2026</p>\n  </footer>\n</body>"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "These are called **semantic** tags: their names describe what they're for."
+                }
+              ]
+            },
+            {
+              "title": "Content ideas",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "About me (first name only, hobbies, goals)",
+                    "My projects (Scratch games, designs)",
+                    "Top 5 list (books, games, foods)",
+                    "A fun fact section"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never put your full name, address, school, phone number or photos of yourself on a website."
+                }
+              ]
+            },
+            {
+              "title": "Check your work",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Every tag closed",
+                    "One h1",
+                    "All images have alt text",
+                    "All links work",
+                    "Page looks right after refreshing"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If something looks wrong, check the line just above where it breaks. A missing > or </ is the usual culprit."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Homepage",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Homepage",
+                  "text": "Build your complete first page.",
+                  "steps": [
+                    "Use header, nav, main and footer.",
+                    "Include headings, paragraphs, a list, an image and links.",
+                    "Run the checklist.",
+                    "Show a family member and explain one tag."
+                  ],
+                  "deliverable": "Your complete first homepage."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Your first web page**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "lXeG1iPBCHI",
+                  "caption": "10 Minute HTML Tutorial — WPbasics"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build a complete one-page site",
+                    "Use semantic layout tags",
+                    "Check your HTML for mistakes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "header, nav, main and footer organise a page",
+                    "Mix headings, text, lists, images and links",
+                    "Check before you share; keep personal info off"
+                  ],
+                  "tips": [
+                    "Build a little, refresh, check. Repeat."
+                  ],
+                  "next": "Next module: Style with CSS",
+                  "closing": "Module 1 complete! You built a web page! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which tag holds the main navigation links?",
+              "options": [
+                "<nav>",
+                "<footer>",
+                "<img>",
+                "<li>"
+              ],
+              "answer": 0,
+              "why": "nav = navigation."
+            },
+            {
+              "q": "What are semantic tags?",
+              "options": [
+                "Tags whose names describe their purpose",
+                "Tags that make text blue",
+                "Broken tags",
+                "JavaScript tags"
+              ],
+              "answer": 0,
+              "why": "header, main and footer describe their content."
+            },
+            {
+              "q": "What should never go on your website?",
+              "options": [
+                "Your address or phone number",
+                "Your hobbies",
+                "Your projects",
+                "A fun fact"
+              ],
+              "answer": 0,
+              "why": "Protect personal information."
+            },
+            {
+              "q": "Where does the copyright line usually go?",
+              "options": [
+                "In the footer",
+                "In the h1",
+                "In the nav",
+                "In the alt text"
+              ],
+              "answer": 0,
+              "why": "Footers hold small print."
+            },
+            {
+              "q": "Something breaks. Where should you check first?",
+              "options": [
+                "Just above where it breaks, for a missing > or closing tag",
+                "The computer's settings",
+                "The internet cable",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Missing characters are common."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Style with CSS",
+      "summary": "Colours and fonts, boxes and spacing, layouts that line up, phone-friendly design, and a site theme.",
+      "lessons": [
+        {
+          "title": "Colours and fonts",
+          "slides": [
+            {
+              "title": "Colours and fonts",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 2 · Lesson 1",
+                  "title": "Colours and fonts",
+                  "subtitle": "Give your site personality!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Link a CSS file to your page",
+                    "Write CSS rules",
+                    "Style colours and fonts"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How CSS works",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "/* style.css */\nh1 {\n  color: purple;\n  font-size: 40px;\n}"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**selector** (h1): what to style",
+                    "**property** (color): what to change",
+                    "**value** (purple): how to change it"
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "<!-- in index.html, inside <head> -->\n<link rel=\"stylesheet\" href=\"style.css\">"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "CSS stands for Cascading Style Sheets."
+                }
+              ]
+            },
+            {
+              "title": "Colours",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Way",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Name",
+                      "color: tomato;"
+                    ],
+                    [
+                      "Hex",
+                      "color: #512d7c;"
+                    ],
+                    [
+                      "RGB",
+                      "color: rgb(81, 45, 124);"
+                    ]
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "body {\n  background-color: #fdf8ef;\n  color: #222222;\n}"
+                },
+                {
+                  "type": "tip",
+                  "text": "Dark text on a light background (or the opposite) is easiest to read."
+                }
+              ]
+            },
+            {
+              "title": "Fonts",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "body {\n  font-family: Arial, sans-serif;\n  font-size: 18px;\n  line-height: 1.6;\n}\nh1 {\n  font-family: Georgia, serif;\n}"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Use at most **2 fonts**: one for headings, one for text."
+                },
+                {
+                  "type": "example",
+                  "title": "Google Fonts",
+                  "text": "Free web fonts you can add with one link tag. Your tutor will show you how."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Colour it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Colour it",
+                  "text": "Style your homepage.",
+                  "steps": [
+                    "Create style.css and link it in your head.",
+                    "Choose a background colour and a text colour.",
+                    "Pick a heading font and a body font.",
+                    "Style your links with a colour."
+                  ],
+                  "deliverable": "Your homepage with its own colours and fonts."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Colours and fonts**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Ddc-IIrIot0",
+                  "caption": "CSS Colors Tutorial for Beginners — Dave Gray"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Link a CSS file to your page",
+                    "Write CSS rules",
+                    "Style colours and fonts"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "selector { property: value; }",
+                    "Colours by name, hex or rgb",
+                    "Max 2 fonts; good contrast"
+                  ],
+                  "tips": [
+                    "Every CSS line ends with a semicolon ;"
+                  ],
+                  "next": "Next: Boxes, spacing and borders",
+                  "closing": "Style starter! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does CSS do?",
+              "options": [
+                "Styles how a page looks",
+                "Stores the page on a server",
+                "Writes the content",
+                "Sends emails"
+              ],
+              "answer": 0,
+              "why": "CSS is for style."
+            },
+            {
+              "q": "In 'h1 { color: red; }', what is h1?",
+              "options": [
+                "The selector",
+                "The value",
+                "The property",
+                "A comment"
+              ],
+              "answer": 0,
+              "why": "The selector picks what to style."
+            },
+            {
+              "q": "Which is a hex colour?",
+              "options": [
+                "#512d7c",
+                "rgb(1,2,3)",
+                "red",
+                "colour-5"
+              ],
+              "answer": 0,
+              "why": "Hex starts with #."
+            },
+            {
+              "q": "Where does the CSS link tag go?",
+              "options": [
+                "Inside <head>",
+                "Inside <footer>",
+                "After </html>",
+                "Inside <img>"
+              ],
+              "answer": 0,
+              "why": "Link stylesheets in the head."
+            },
+            {
+              "q": "How many fonts should you usually use?",
+              "options": [
+                "Up to 2",
+                "At least 6",
+                "One per word",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Fewer fonts look more professional."
+            }
+          ]
+        },
+        {
+          "title": "Boxes, spacing and borders",
+          "slides": [
+            {
+              "title": "Boxes, spacing and borders",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 2 · Lesson 2",
+                  "title": "Boxes, spacing and borders",
+                  "subtitle": "Everything on a web page is a box!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain the box model",
+                    "Use padding, margin and border",
+                    "Use classes to style specific elements"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The box model",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "┌──────────── margin ────────────┐\n│ ┌────────── border ──────────┐ │\n│ │ ┌──────── padding ───────┐ │ │\n│ │ │        content         │ │ │\n│ │ └────────────────────────┘ │ │\n│ └────────────────────────────┘ │\n└────────────────────────────────┘"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**padding**: space inside the border",
+                    "**border**: the line around the box",
+                    "**margin**: space outside, between boxes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Box styles",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": ".card {\n  background: white;\n  padding: 20px;\n  border: 2px solid #f2b42c;\n  border-radius: 12px;\n  margin: 16px;\n  max-width: 400px;\n}"
+                },
+                {
+                  "type": "tip",
+                  "text": "border-radius rounds the corners. Try 50% on a square image to make a circle!"
+                }
+              ]
+            },
+            {
+              "title": "Classes",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<div class=\"card\">\n  <h2>My Scratch Game</h2>\n  <p>Catch the falling stars!</p>\n</div>"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **class** lets you style some elements, not all of them. In CSS, classes start with a dot: **.card**"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Turn on 'Inspect' in your browser (right-click → Inspect) to see every box's margin and padding in colour!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Project cards",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Project cards",
+                  "text": "Make styled cards for your projects.",
+                  "steps": [
+                    "Make 3 divs with class=\"card\", each describing a project or hobby.",
+                    "Style .card with padding, border, rounded corners and margin.",
+                    "Use Inspect to look at the box model of one card.",
+                    "Experiment: change padding to 40px. What happens?"
+                  ],
+                  "deliverable": "Your page with 3 styled cards."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Boxes, spacing and borders**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "VVKurfdFAkk",
+                  "caption": "Learn CSS Box Model for Absolute Beginners | Padding, Margin, Border, Width, Height & More — Shem Ogweno"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain the box model",
+                    "Use padding, margin and border",
+                    "Use classes to style specific elements"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Content → padding → border → margin",
+                    "border-radius for round corners",
+                    "Classes (.name) style chosen elements"
+                  ],
+                  "tips": [
+                    "Use Inspect to see your boxes."
+                  ],
+                  "next": "Next: Layouts that line up",
+                  "closing": "Box boss! 📦"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is padding?",
+              "options": [
+                "Space inside the border",
+                "Space outside the border",
+                "The border line",
+                "The text colour"
+              ],
+              "answer": 0,
+              "why": "Padding is inside."
+            },
+            {
+              "q": "What is margin?",
+              "options": [
+                "Space outside the border, between boxes",
+                "Space inside",
+                "A colour",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Margin is outside."
+            },
+            {
+              "q": "How do you select class 'card' in CSS?",
+              "options": [
+                ".card",
+                "#card",
+                "card()",
+                "<card>"
+              ],
+              "answer": 0,
+              "why": "Classes use a dot."
+            },
+            {
+              "q": "What does border-radius do?",
+              "options": [
+                "Rounds the corners",
+                "Makes the border thicker",
+                "Changes the font",
+                "Adds a shadow"
+              ],
+              "answer": 0,
+              "why": "Rounded corners."
+            },
+            {
+              "q": "How can you see boxes in the browser?",
+              "options": [
+                "Right-click → Inspect",
+                "Print the page",
+                "Turn off the screen",
+                "Zoom out only"
+              ],
+              "answer": 0,
+              "why": "DevTools show the box model."
+            }
+          ]
+        },
+        {
+          "title": "Layouts that line up",
+          "slides": [
+            {
+              "title": "Layouts that line up",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 2 · Lesson 3",
+                  "title": "Layouts that line up",
+                  "subtitle": "Put things side by side with Flexbox.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use display: flex",
+                    "Align and space items",
+                    "Build a navigation bar and card row"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Flexbox",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Flexbox** lines up boxes in a row (or column) and spaces them nicely."
+                },
+                {
+                  "type": "code",
+                  "text": ".cards {\n  display: flex;\n  gap: 16px;\n}"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Every direct child of .cards now sits side by side!"
+                }
+              ]
+            },
+            {
+              "title": "Spacing and aligning",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Property",
+                    "Does",
+                    "Common values"
+                  ],
+                  "rows": [
+                    [
+                      "justify-content",
+                      "Spacing along the row",
+                      "center, space-between"
+                    ],
+                    [
+                      "align-items",
+                      "Up/down alignment",
+                      "center, flex-start"
+                    ],
+                    [
+                      "flex-direction",
+                      "Row or column",
+                      "row, column"
+                    ],
+                    [
+                      "flex-wrap",
+                      "Move to a new line if there's no room",
+                      "wrap"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Flexbox made layouts much easier. Before it, developers used lots of tricky workarounds!"
+                }
+              ]
+            },
+            {
+              "title": "A nav bar",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "nav {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 12px 24px;\n  background: #512d7c;\n}\nnav a {\n  color: white;\n  text-decoration: none;\n}"
+                },
+                {
+                  "type": "tip",
+                  "text": "Wrap your cards in a div with class=\"cards\" so Flexbox can line them up."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Line it up",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Line it up",
+                  "text": "Use Flexbox on your site.",
+                  "steps": [
+                    "Make your nav links sit in a row with a coloured background.",
+                    "Wrap your 3 cards in a .cards div and make them a row with a gap.",
+                    "Add flex-wrap: wrap.",
+                    "Make your browser window narrow. What happens?"
+                  ],
+                  "deliverable": "Your site with a Flexbox nav bar and card row."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Layouts that line up**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "jWk6mR-WILU",
+                  "caption": "CSS Flexbox in 10 Minutes 🚀 | Complete Tutorial for Beginners | Master CSS Layouts — VisualDev"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use display: flex",
+                    "Align and space items",
+                    "Build a navigation bar and card row"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "display: flex puts children in a row",
+                    "justify-content and align-items for spacing",
+                    "gap and flex-wrap for neat rows"
+                  ],
+                  "tips": [
+                    "Put display: flex on the parent, not the children."
+                  ],
+                  "next": "Next: Looking good on phones",
+                  "closing": "Layout legend! 📐"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does display: flex do?",
+              "options": [
+                "Lines up children in a row or column",
+                "Hides elements",
+                "Changes the font",
+                "Adds a border"
+              ],
+              "answer": 0,
+              "why": "Flexbox arranges children."
+            },
+            {
+              "q": "Where do you put display: flex?",
+              "options": [
+                "On the parent container",
+                "On every child",
+                "On the html tag only",
+                "In the alt text"
+              ],
+              "answer": 0,
+              "why": "The container controls layout."
+            },
+            {
+              "q": "Which property adds space between flex items?",
+              "options": [
+                "gap",
+                "color",
+                "font-size",
+                "border"
+              ],
+              "answer": 0,
+              "why": "gap spaces items."
+            },
+            {
+              "q": "What does justify-content: center do?",
+              "options": [
+                "Centres items along the row",
+                "Makes text bold",
+                "Deletes items",
+                "Adds images"
+              ],
+              "answer": 0,
+              "why": "It centres along the main direction."
+            },
+            {
+              "q": "What does flex-wrap: wrap do?",
+              "options": [
+                "Moves items to a new line when there's no room",
+                "Wraps text in quotes",
+                "Adds a border",
+                "Hides items"
+              ],
+              "answer": 0,
+              "why": "Items flow onto new lines."
+            }
+          ]
+        },
+        {
+          "title": "Looking good on phones",
+          "slides": [
+            {
+              "title": "Looking good on phones",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 2 · Lesson 4",
+                  "title": "Looking good on phones",
+                  "subtitle": "Most people visit websites on phones!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add the viewport tag",
+                    "Write media queries",
+                    "Test with device mode"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Responsive design",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **responsive** website changes its layout to fit any screen: phone, tablet or computer."
+                },
+                {
+                  "type": "code",
+                  "text": "<!-- in <head> -->\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "In Nigeria and many other countries, most people go online using their phones."
+                }
+              ]
+            },
+            {
+              "title": "Media queries",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "/* phones first */\n.cards {\n  display: flex;\n  flex-direction: column;\n}\n\n/* screens 700px and wider */\n@media (min-width: 700px) {\n  .cards {\n    flex-direction: row;\n  }\n}"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "On phones the cards stack; on bigger screens they sit in a row."
+                }
+              ]
+            },
+            {
+              "title": "Phone-friendly checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Text at least 16px",
+                    "Buttons big enough to tap",
+                    "Images use max-width: 100%",
+                    "No sideways scrolling",
+                    "Test in DevTools device mode"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "In DevTools, click the phone/tablet icon to preview your site as a phone."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Phone test",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Phone test",
+                  "text": "Make your site responsive.",
+                  "steps": [
+                    "Add the viewport meta tag.",
+                    "Add img { max-width: 100%; }.",
+                    "Make cards stack on phones and sit in a row on wide screens.",
+                    "Test in device mode with 2 different phone sizes."
+                  ],
+                  "deliverable": "Your responsive site, tested on phone sizes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Looking good on phones**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "69IbzTWg5PM",
+                  "caption": "CSS Media Queries & Responsive Web Design tutorial for Beginners — Dave Gray"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add the viewport tag",
+                    "Write media queries",
+                    "Test with device mode"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Viewport tag first",
+                    "@media (min-width: …) changes styles for bigger screens",
+                    "Test with device mode"
+                  ],
+                  "tips": [
+                    "Design for phones first, then bigger screens."
+                  ],
+                  "next": "Next: Give your site a theme",
+                  "closing": "Responsive pro! 📱"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a responsive website?",
+              "options": [
+                "One that fits any screen size",
+                "One that answers questions",
+                "One with no CSS",
+                "One that loads slowly"
+              ],
+              "answer": 0,
+              "why": "It adapts to the screen."
+            },
+            {
+              "q": "What does @media (min-width: 700px) mean?",
+              "options": [
+                "Use these styles on screens 700px and wider",
+                "Only on phones",
+                "Never",
+                "Make text 700px"
+              ],
+              "answer": 0,
+              "why": "It applies at 700px and up."
+            },
+            {
+              "q": "Which tag helps phones show your site properly?",
+              "options": [
+                "The viewport meta tag",
+                "<footer>",
+                "<strong>",
+                "<ol>"
+              ],
+              "answer": 0,
+              "why": "Viewport sets the width correctly."
+            },
+            {
+              "q": "Which CSS stops images being too wide?",
+              "options": [
+                "max-width: 100%",
+                "color: red",
+                "font-size: 2px",
+                "display: none"
+              ],
+              "answer": 0,
+              "why": "Images shrink to fit."
+            },
+            {
+              "q": "How can you preview a phone layout on a computer?",
+              "options": [
+                "DevTools device mode",
+                "Print the page",
+                "Close the browser",
+                "Turn the monitor sideways"
+              ],
+              "answer": 0,
+              "why": "Device mode simulates phones."
+            }
+          ]
+        },
+        {
+          "title": "Give your site a theme",
+          "slides": [
+            {
+              "title": "Give your site a theme",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 2 · Lesson 5",
+                  "title": "Give your site a theme",
+                  "subtitle": "Consistent colours and styles make sites look pro.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use CSS variables",
+                    "Create a colour palette",
+                    "Add hover effects"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "CSS variables",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": ":root {\n  --main: #512d7c;\n  --accent: #f2b42c;\n  --bg: #fdf8ef;\n  --text: #222;\n}\nbody { background: var(--bg); color: var(--text); }\nh1 { color: var(--main); }\nbutton { background: var(--accent); }"
+                },
+                {
+                  "type": "tip",
+                  "text": "Change one variable and your whole site updates!"
+                }
+              ]
+            },
+            {
+              "title": "Choose a palette",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "How many",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Main colour",
+                      "1",
+                      "Purple"
+                    ],
+                    [
+                      "Accent colour",
+                      "1",
+                      "Gold"
+                    ],
+                    [
+                      "Background",
+                      "1",
+                      "Cream"
+                    ],
+                    [
+                      "Text",
+                      "1",
+                      "Near-black"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Big brands use a small set of colours everywhere. That's why you recognise them instantly!"
+                }
+              ]
+            },
+            {
+              "title": "Hover and polish",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "button {\n  padding: 10px 20px;\n  border: none;\n  border-radius: 8px;\n  cursor: pointer;\n  transition: transform 0.2s;\n}\nbutton:hover {\n  transform: scale(1.05);\n}"
+                },
+                {
+                  "type": "example",
+                  "title": "Dark mode",
+                  "text": "Make a second set of variables for dark mode. Your tutor can show you how to switch between them."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Theme it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Theme it",
+                  "text": "Give your site a consistent theme.",
+                  "steps": [
+                    "Choose 4 colours: main, accent, background, text.",
+                    "Put them in :root as variables.",
+                    "Replace colours in your CSS with var(--name).",
+                    "Add a hover effect to buttons or cards."
+                  ],
+                  "deliverable": "Your themed site using CSS variables."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Give your site a theme**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "K_M7D0PfOFM",
+                  "caption": "CSS Custom Variables & Dark Mode | CSS Tutorial for Beginners — Dave Gray"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use CSS variables",
+                    "Create a colour palette",
+                    "Add hover effects"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "CSS variables: --name and var(--name)",
+                    "A palette of about 4 colours",
+                    "Hover effects and transitions add polish"
+                  ],
+                  "tips": [
+                    "Keep the same colours everywhere for a pro look."
+                  ],
+                  "next": "Next module: Make It Interactive (JavaScript)",
+                  "closing": "Module 2 complete! Your site looks amazing! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How do you use a CSS variable called --main?",
+              "options": [
+                "var(--main)",
+                "--main()",
+                "$main",
+                "#main"
+              ],
+              "answer": 0,
+              "why": "var() reads a variable."
+            },
+            {
+              "q": "Where are site-wide variables usually written?",
+              "options": [
+                ":root",
+                "<footer>",
+                "In the alt text",
+                "In the URL"
+              ],
+              "answer": 0,
+              "why": ":root makes them available everywhere."
+            },
+            {
+              "q": "Why use a small colour palette?",
+              "options": [
+                "It looks consistent and professional",
+                "It's required by law",
+                "It loads slower",
+                "It hides content"
+              ],
+              "answer": 0,
+              "why": "Consistency looks pro."
+            },
+            {
+              "q": "What does :hover do?",
+              "options": [
+                "Styles an element when the mouse is over it",
+                "Deletes it",
+                "Makes it a link",
+                "Plays a sound"
+              ],
+              "answer": 0,
+              "why": "Hover reacts to the mouse."
+            },
+            {
+              "q": "What does 'transition' add?",
+              "options": [
+                "Smooth animation between styles",
+                "A new page",
+                "A border",
+                "Text"
+              ],
+              "answer": 0,
+              "why": "Transitions smooth changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Make It Interactive (JavaScript)",
+      "summary": "What JavaScript does, buttons and clicks, changing the page, a quiz, and remembering things in the browser.",
+      "lessons": [
+        {
+          "title": "What JavaScript does",
+          "slides": [
+            {
+              "title": "What JavaScript does",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 3 · Lesson 1",
+                  "title": "What JavaScript does",
+                  "subtitle": "Bring your website to life!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what JavaScript is for",
+                    "Add a script to your page",
+                    "Use the console, variables and alert"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "JavaScript everywhere",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Menus that open and close",
+                    "Image sliders",
+                    "Games in the browser",
+                    "Forms that check your answers",
+                    "Dark mode buttons"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "JavaScript runs in every web browser. It's one of the most-used programming languages in the world!"
+                },
+                {
+                  "type": "warning",
+                  "text": "JavaScript and Java are completely different languages, despite the similar names."
+                }
+              ]
+            },
+            {
+              "title": "Adding a script",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<!-- just before </body> -->\n<script src=\"script.js\"></script>"
+                },
+                {
+                  "type": "code",
+                  "text": "// script.js\nconsole.log(\"Hello from JavaScript!\");\nlet name = \"Ada\";\nlet age = 12;\nconsole.log(name + \" is \" + age);"
+                },
+                {
+                  "type": "tip",
+                  "text": "Open DevTools (F12) and click **Console** to see console.log messages and errors."
+                }
+              ]
+            },
+            {
+              "title": "Python vs JavaScript",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Python",
+                    "JavaScript"
+                  ],
+                  "rows": [
+                    [
+                      "print(\"Hi\")",
+                      "console.log(\"Hi\");"
+                    ],
+                    [
+                      "name = \"Ada\"",
+                      "let name = \"Ada\";"
+                    ],
+                    [
+                      "if x > 5:",
+                      "if (x > 5) { … }"
+                    ],
+                    [
+                      "Indentation groups code",
+                      "Curly braces { } group code"
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If you did Code Your Own Games, you'll spot lots of similar ideas!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! First script",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "First script",
+                  "text": "Add JavaScript to your site.",
+                  "steps": [
+                    "Create script.js and link it before </body>.",
+                    "Use console.log to print 3 messages.",
+                    "Create variables for your name and favourite number and print them.",
+                    "Make a deliberate mistake, find the error in the Console, then fix it."
+                  ],
+                  "deliverable": "Your script.js with console messages and a fixed error."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What JavaScript does**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "VcZcXwfofik",
+                  "caption": "What Is JavaScript? A Simple Explanation for Beginners — Codefinity"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what JavaScript is for",
+                    "Add a script to your page",
+                    "Use the console, variables and alert"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "JavaScript makes pages interactive",
+                    "<script src> before </body>",
+                    "console.log, let, and the Console in DevTools"
+                  ],
+                  "tips": [
+                    "Keep the Console open while you code."
+                  ],
+                  "next": "Next: Buttons and clicks",
+                  "closing": "JavaScript starter! ⚡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does JavaScript add to websites?",
+              "options": [
+                "Interactivity and behaviour",
+                "Only colours",
+                "Only text",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "JS adds behaviour."
+            },
+            {
+              "q": "Are Java and JavaScript the same?",
+              "options": [
+                "No, they're different languages",
+                "Yes",
+                "Only on phones",
+                "Only on Fridays"
+              ],
+              "answer": 0,
+              "why": "Different languages."
+            },
+            {
+              "q": "How do you print to the console?",
+              "options": [
+                "console.log(\"Hi\");",
+                "print(\"Hi\")",
+                "echo Hi",
+                "say Hi"
+              ],
+              "answer": 0,
+              "why": "console.log in JS."
+            },
+            {
+              "q": "Which creates a variable in JavaScript?",
+              "options": [
+                "let score = 0;",
+                "score := 0",
+                "var: score",
+                "make score"
+              ],
+              "answer": 0,
+              "why": "let declares a variable."
+            },
+            {
+              "q": "Where do you see JavaScript errors?",
+              "options": [
+                "The Console in DevTools",
+                "The footer",
+                "The page title",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "The Console shows errors."
+            }
+          ]
+        },
+        {
+          "title": "Buttons and clicks",
+          "slides": [
+            {
+              "title": "Buttons and clicks",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 3 · Lesson 2",
+                  "title": "Buttons and clicks",
+                  "subtitle": "Make things happen when people click.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Select an element with JavaScript",
+                    "Listen for a click event",
+                    "Write a function that runs on click"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Find the element",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<button id=\"helloBtn\">Say hello</button>"
+                },
+                {
+                  "type": "code",
+                  "text": "const btn = document.getElementById(\"helloBtn\");"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "An **id** is a unique name for one element. JavaScript uses it to find that element."
+                }
+              ]
+            },
+            {
+              "title": "Listen for clicks",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "btn.addEventListener(\"click\", function () {\n  alert(\"Hello! 👋\");\n});"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Remember 'when this sprite clicked' in Scratch? addEventListener is the JavaScript version!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Other events: \"mouseover\", \"keydown\", \"input\"."
+                }
+              ]
+            },
+            {
+              "title": "A click counter",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "let count = 0;\nconst likeBtn = document.getElementById(\"likeBtn\");\nlikeBtn.addEventListener(\"click\", function () {\n  count = count + 1;\n  console.log(\"Likes:\", count);\n});"
+                },
+                {
+                  "type": "warning",
+                  "text": "An id must be unique on the page. Use classes for groups of elements."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Click it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Click it",
+                  "text": "Add buttons that do things.",
+                  "steps": [
+                    "Add a button that shows an alert.",
+                    "Add a like button that counts clicks in the console.",
+                    "Add a 'mouseover' event to something that logs a message.",
+                    "Check the Console for errors."
+                  ],
+                  "deliverable": "Your page with working buttons."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Buttons and clicks**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Me-deJ3xFXA",
+                  "caption": "Make It Do Something! First JavaScript for Kids with Bit — Kids.JoinDev"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Select an element with JavaScript",
+                    "Listen for a click event",
+                    "Write a function that runs on click"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "getElementById finds an element",
+                    "addEventListener(\"click\", function) reacts to clicks",
+                    "Events are like Scratch hat blocks"
+                  ],
+                  "tips": [
+                    "Check spelling: getElementById has capital E, B and I."
+                  ],
+                  "next": "Next: Changing the page",
+                  "closing": "Click master! 🖱️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does getElementById do?",
+              "options": [
+                "Finds an element by its id",
+                "Deletes an element",
+                "Changes the font",
+                "Saves the page"
+              ],
+              "answer": 0,
+              "why": "It selects one element."
+            },
+            {
+              "q": "What does addEventListener do?",
+              "options": [
+                "Runs code when an event happens",
+                "Adds a new page",
+                "Adds CSS",
+                "Plays music"
+              ],
+              "answer": 0,
+              "why": "It listens for events."
+            },
+            {
+              "q": "Which is a click event name?",
+              "options": [
+                "\"click\"",
+                "\"press\"",
+                "\"tap-tap\"",
+                "\"go\""
+              ],
+              "answer": 0,
+              "why": "\"click\" is the event."
+            },
+            {
+              "q": "What's the Scratch version of a click listener?",
+              "options": [
+                "When this sprite clicked",
+                "Forever",
+                "Next costume",
+                "Say Hello"
+              ],
+              "answer": 0,
+              "why": "Same idea!"
+            },
+            {
+              "q": "Can two elements share the same id?",
+              "options": [
+                "No, ids must be unique",
+                "Yes, always",
+                "Only buttons",
+                "Only images"
+              ],
+              "answer": 0,
+              "why": "Use classes for groups."
+            }
+          ]
+        },
+        {
+          "title": "Changing the page",
+          "slides": [
+            {
+              "title": "Changing the page",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 3 · Lesson 3",
+                  "title": "Changing the page",
+                  "subtitle": "Update text, styles and more, live!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Change text with textContent",
+                    "Change styles and classes",
+                    "Read what a user types"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Change text",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<p id=\"likes\">Likes: 0</p>\n<button id=\"likeBtn\">👍</button>"
+                },
+                {
+                  "type": "code",
+                  "text": "let count = 0;\nconst likes = document.getElementById(\"likes\");\ndocument.getElementById(\"likeBtn\").addEventListener(\"click\", function () {\n  count++;\n  likes.textContent = \"Likes: \" + count;\n});"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The page structure JavaScript changes is called the **DOM** (Document Object Model)."
+                }
+              ]
+            },
+            {
+              "title": "Change styles",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "const box = document.getElementById(\"box\");\nbox.style.backgroundColor = \"gold\";\n\n// even better: toggle a class\ndocument.body.classList.toggle(\"dark\");"
+                },
+                {
+                  "type": "tip",
+                  "text": "classList.toggle adds a class if it's missing and removes it if it's there: perfect for a dark mode button!"
+                }
+              ]
+            },
+            {
+              "title": "Read input",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<input id=\"nameBox\" placeholder=\"Your first name\">\n<button id=\"greetBtn\">Greet me</button>\n<p id=\"greeting\"></p>"
+                },
+                {
+                  "type": "code",
+                  "text": "document.getElementById(\"greetBtn\").addEventListener(\"click\", function () {\n  const name = document.getElementById(\"nameBox\").value;\n  document.getElementById(\"greeting\").textContent = \"Welcome, \" + name + \"! 🎉\";\n});"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Live changes",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Live changes",
+                  "text": "Make your page change.",
+                  "steps": [
+                    "Make the like button update the text on the page.",
+                    "Add a dark mode button using classList.toggle and a .dark class in CSS.",
+                    "Add a name box and greet button.",
+                    "Bonus: change an image when a button is clicked."
+                  ],
+                  "deliverable": "Your page with live text, dark mode and a greeting."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Changing the page**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "MC4mND4A08M",
+                  "caption": "JavaScript for Beginners: Adding action to a button — PamTech Coding"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Change text with textContent",
+                    "Change styles and classes",
+                    "Read what a user types"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "textContent changes text",
+                    "style and classList change looks",
+                    ".value reads what someone typed"
+                  ],
+                  "tips": [
+                    "Prefer toggling classes over lots of style lines."
+                  ],
+                  "next": "Next: A quiz on your site",
+                  "closing": "DOM changer! 🔄"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does textContent change?",
+              "options": [
+                "The text inside an element",
+                "The page title only",
+                "The colour",
+                "The URL"
+              ],
+              "answer": 0,
+              "why": "It sets the text."
+            },
+            {
+              "q": "What is the DOM?",
+              "options": [
+                "The page structure JavaScript can change",
+                "A type of font",
+                "A server",
+                "A picture"
+              ],
+              "answer": 0,
+              "why": "Document Object Model."
+            },
+            {
+              "q": "What does classList.toggle(\"dark\") do?",
+              "options": [
+                "Adds or removes the 'dark' class",
+                "Deletes the page",
+                "Makes text bold",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Toggle switches it on and off."
+            },
+            {
+              "q": "How do you read what's typed in an input?",
+              "options": [
+                ".value",
+                ".text",
+                ".typed",
+                ".read"
+              ],
+              "answer": 0,
+              "why": "input.value gives the text."
+            },
+            {
+              "q": "What does count++ do?",
+              "options": [
+                "Adds 1 to count",
+                "Doubles count",
+                "Resets count",
+                "Deletes count"
+              ],
+              "answer": 0,
+              "why": "++ adds one."
+            }
+          ]
+        },
+        {
+          "title": "A quiz on your site",
+          "slides": [
+            {
+              "title": "A quiz on your site",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 3 · Lesson 4",
+                  "title": "A quiz on your site",
+                  "subtitle": "Build a real interactive feature!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Store questions in an array of objects",
+                    "Check answers with if/else",
+                    "Show a score at the end"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Questions as data",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "const questions = [\n  { q: \"Capital of Nigeria?\", options: [\"Lagos\", \"Abuja\", \"Kano\"], answer: 1 },\n  { q: \"2 + 2 = ?\", options: [\"3\", \"4\", \"5\"], answer: 1 },\n];"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "An **array** (like a Python list) holds **objects**, each with a question, options and the answer's position."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real quiz apps store questions just like this, often in a database."
+                }
+              ]
+            },
+            {
+              "title": "Showing a question",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "let current = 0;\nlet score = 0;\n\nfunction showQuestion() {\n  const item = questions[current];\n  document.getElementById(\"question\").textContent = item.q;\n  const box = document.getElementById(\"options\");\n  box.innerHTML = \"\";\n  item.options.forEach(function (opt, i) {\n    const b = document.createElement(\"button\");\n    b.textContent = opt;\n    b.addEventListener(\"click\", function () { choose(i); });\n    box.appendChild(b);\n  });\n}"
+                }
+              ]
+            },
+            {
+              "title": "Checking answers",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "function choose(i) {\n  if (i === questions[current].answer) score++;\n  current++;\n  if (current < questions.length) {\n    showQuestion();\n  } else {\n    document.getElementById(\"question\").textContent =\n      \"You scored \" + score + \" / \" + questions.length + \" 🎉\";\n    document.getElementById(\"options\").innerHTML = \"\";\n  }\n}\nshowQuestion();"
+                },
+                {
+                  "type": "tip",
+                  "text": "=== checks if two things are exactly equal in JavaScript."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Quiz builder",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Quiz builder",
+                  "text": "Add a quiz to your site.",
+                  "steps": [
+                    "Create a quiz page with a #question heading and #options div.",
+                    "Write 5 questions about a topic you love.",
+                    "Add the showQuestion and choose functions.",
+                    "Style the option buttons with CSS.",
+                    "Ask a family member to take it."
+                  ],
+                  "deliverable": "A working 5-question quiz on your site."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **A quiz on your site**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "f4fB9Xg2JEY",
+                  "caption": "How to Make a Quiz App using HTML CSS Javascript - Vanilla Javascript Project for Beginners Tutorial — Brian Design"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Store questions in an array of objects",
+                    "Check answers with if/else",
+                    "Show a score at the end"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Arrays of objects store quiz data",
+                    "Functions show questions and check answers",
+                    "=== checks equality; show the score at the end"
+                  ],
+                  "tips": [
+                    "Build one question first, then add more."
+                  ],
+                  "next": "Next: Remembering things in the browser",
+                  "closing": "Quiz creator! ❓"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an array in JavaScript?",
+              "options": [
+                "A list of items",
+                "A single number",
+                "A CSS rule",
+                "A web server"
+              ],
+              "answer": 0,
+              "why": "Arrays are like Python lists."
+            },
+            {
+              "q": "What does === check?",
+              "options": [
+                "If two values are exactly equal",
+                "If one is bigger",
+                "If text is bold",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Strict equality."
+            },
+            {
+              "q": "What does createElement do?",
+              "options": [
+                "Makes a new HTML element",
+                "Deletes an element",
+                "Changes the font",
+                "Saves the file"
+              ],
+              "answer": 0,
+              "why": "It creates elements with JS."
+            },
+            {
+              "q": "What does questions.length give?",
+              "options": [
+                "The number of questions",
+                "The first question",
+                "The score",
+                "The longest question"
+              ],
+              "answer": 0,
+              "why": "length counts items."
+            },
+            {
+              "q": "What should happen after the last question?",
+              "options": [
+                "Show the score",
+                "Crash",
+                "Start a new website",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Show the result."
+            }
+          ]
+        },
+        {
+          "title": "Remembering things in the browser",
+          "slides": [
+            {
+              "title": "Remembering things in the browser",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 3 · Lesson 5",
+                  "title": "Remembering things in the browser",
+                  "subtitle": "Make your site remember settings and scores.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Save data with localStorage",
+                    "Load saved data when the page opens",
+                    "Know what NOT to store"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "localStorage",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "localStorage.setItem(\"theme\", \"dark\");\nconst theme = localStorage.getItem(\"theme\");\nlocalStorage.removeItem(\"theme\");"
+                },
+                {
+                  "type": "lead",
+                  "text": "**localStorage** saves small pieces of text in the browser, even after you close it."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Data in localStorage stays on that one browser and device. It doesn't go to a server."
+                }
+              ]
+            },
+            {
+              "title": "Remember dark mode",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "const btn = document.getElementById(\"themeBtn\");\nif (localStorage.getItem(\"theme\") === \"dark\") {\n  document.body.classList.add(\"dark\");\n}\nbtn.addEventListener(\"click\", function () {\n  document.body.classList.toggle(\"dark\");\n  const isDark = document.body.classList.contains(\"dark\");\n  localStorage.setItem(\"theme\", isDark ? \"dark\" : \"light\");\n});"
+                }
+              ]
+            },
+            {
+              "title": "High scores",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "const best = Number(localStorage.getItem(\"best\")) || 0;\nif (score > best) {\n  localStorage.setItem(\"best\", score);\n}"
+                },
+                {
+                  "type": "warning",
+                  "text": "Never store passwords or personal information in localStorage. Anyone using that browser can read it."
+                },
+                {
+                  "type": "tip",
+                  "text": "localStorage stores text. Use Number() to turn it back into a number."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Remember me",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Remember me",
+                  "text": "Make your site remember things.",
+                  "steps": [
+                    "Make your dark mode choice survive a page refresh.",
+                    "Save the quiz's best score and show it.",
+                    "Open DevTools → Application → Local Storage to see your saved data.",
+                    "Clear it and test again."
+                  ],
+                  "deliverable": "Your site remembering theme and best score."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Remembering things in the browser**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "T9GWHFDcELQ",
+                  "caption": "An Introduction to Local Storage with JavaScript — Zac Gordon"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Save data with localStorage",
+                    "Load saved data when the page opens",
+                    "Know what NOT to store"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "setItem saves, getItem loads, removeItem deletes",
+                    "Load saved settings when the page opens",
+                    "Never store passwords or personal info"
+                  ],
+                  "tips": [
+                    "localStorage stores text only."
+                  ],
+                  "next": "Next module: Real Web Skills",
+                  "closing": "Module 3 complete! Your site is interactive! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does localStorage.setItem do?",
+              "options": [
+                "Saves data in the browser",
+                "Deletes the page",
+                "Sends an email",
+                "Changes CSS"
+              ],
+              "answer": 0,
+              "why": "setItem saves."
+            },
+            {
+              "q": "Does localStorage data survive closing the browser?",
+              "options": [
+                "Yes",
+                "No",
+                "Only for 1 second",
+                "Only on phones"
+              ],
+              "answer": 0,
+              "why": "It stays until removed."
+            },
+            {
+              "q": "What should you never store in localStorage?",
+              "options": [
+                "Passwords or personal information",
+                "A theme choice",
+                "A high score",
+                "A favourite colour"
+              ],
+              "answer": 0,
+              "why": "It's not secure."
+            },
+            {
+              "q": "What type of data does localStorage store?",
+              "options": [
+                "Text",
+                "Pictures only",
+                "Videos",
+                "Sounds"
+              ],
+              "answer": 0,
+              "why": "Convert numbers with Number()."
+            },
+            {
+              "q": "Where can you see saved data?",
+              "options": [
+                "DevTools → Application → Local Storage",
+                "The footer",
+                "The page title",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "DevTools shows it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Real Web Skills",
+      "summary": "Planning pages, forms, accessibility, finding and fixing errors, and saving work with GitHub.",
+      "lessons": [
+        {
+          "title": "Planning your pages",
+          "slides": [
+            {
+              "title": "Planning your pages",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 4 · Lesson 1",
+                  "title": "Planning your pages",
+                  "subtitle": "Professionals plan before they code.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Draw a sitemap",
+                    "Sketch wireframes",
+                    "Plan content before building"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sitemaps",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Home\n├── About me\n├── Projects\n│   ├── Games\n│   └── Designs\n└── Contact (form)"
+                },
+                {
+                  "type": "lead",
+                  "text": "A **sitemap** shows all your pages and how they connect."
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep your site to 3–5 pages. Small and finished beats big and broken."
+                }
+              ]
+            },
+            {
+              "title": "Wireframes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **wireframe** is a simple sketch of a page layout using boxes, with no colours yet."
+                },
+                {
+                  "type": "code",
+                  "text": "┌─────────────────────────┐\n│ LOGO        Home About  │  ← header + nav\n├─────────────────────────┤\n│      BIG HEADING        │\n│   short intro text      │\n├────────┬────────┬───────┤\n│ card   │ card   │ card  │  ← projects\n├────────┴────────┴───────┤\n│ footer                  │\n└─────────────────────────┘"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers sketch on paper first because it's the fastest way to try ideas."
+                }
+              ]
+            },
+            {
+              "title": "Content first",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "What's the goal of each page?",
+                    "Who will visit?",
+                    "What text and pictures go on each page?",
+                    "Phone version sketched too?"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! Site blueprint",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Site blueprint",
+                  "text": "Plan a multi-page site.",
+                  "steps": [
+                    "Draw a sitemap with 3–5 pages.",
+                    "Sketch a wireframe for your home page (desktop and phone).",
+                    "Write the main heading and intro text for each page.",
+                    "Show your plan to your tutor."
+                  ],
+                  "deliverable": "Your sitemap, wireframes and content plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Planning your pages**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ylBOPwH1G40",
+                  "caption": "How to WIREFRAME a WEBSITE for BEGINNERS | Free Web Design Tutorial 2021 | Lesson 6 — Brad Hussey"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Draw a sitemap",
+                    "Sketch wireframes",
+                    "Plan content before building"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Sitemaps show pages and links",
+                    "Wireframes sketch layouts with boxes",
+                    "Plan content and phone layout first"
+                  ],
+                  "tips": [
+                    "Sketch on paper first. It's fast!"
+                  ],
+                  "next": "Next: Forms",
+                  "closing": "Site planner! 🗺️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a sitemap?",
+              "options": [
+                "A diagram of all pages and how they connect",
+                "A map of your town",
+                "A CSS file",
+                "A type of image"
+              ],
+              "answer": 0,
+              "why": "It shows site structure."
+            },
+            {
+              "q": "What is a wireframe?",
+              "options": [
+                "A simple box sketch of a page layout",
+                "A metal fence",
+                "A finished design",
+                "A JavaScript error"
+              ],
+              "answer": 0,
+              "why": "Wireframes are layout sketches."
+            },
+            {
+              "q": "Why sketch on paper first?",
+              "options": [
+                "It's the fastest way to try ideas",
+                "Computers can't do it",
+                "It's required",
+                "To waste time"
+              ],
+              "answer": 0,
+              "why": "Paper is quick."
+            },
+            {
+              "q": "How many pages is a good size for this project?",
+              "options": [
+                "3–5",
+                "100",
+                "0",
+                "50"
+              ],
+              "answer": 0,
+              "why": "Small and finished."
+            },
+            {
+              "q": "What should you plan besides the desktop layout?",
+              "options": [
+                "The phone layout",
+                "Nothing",
+                "The printer settings",
+                "The server"
+              ],
+              "answer": 0,
+              "why": "Plan for phones too."
+            }
+          ]
+        },
+        {
+          "title": "Forms",
+          "slides": [
+            {
+              "title": "Forms",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 4 · Lesson 2",
+                  "title": "Forms",
+                  "subtitle": "Let visitors type, choose and send.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build a form with labels and inputs",
+                    "Use different input types",
+                    "Handle a form with JavaScript"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Form building blocks",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<form id=\"feedback\">\n  <label for=\"fname\">First name</label>\n  <input id=\"fname\" type=\"text\" required>\n\n  <label for=\"rating\">Rating (1-5)</label>\n  <input id=\"rating\" type=\"number\" min=\"1\" max=\"5\">\n\n  <label for=\"msg\">Message</label>\n  <textarea id=\"msg\"></textarea>\n\n  <button type=\"submit\">Send</button>\n</form>"
+                },
+                {
+                  "type": "tip",
+                  "text": "Always connect a **label** to its input with for=\"id\". Clicking the label then focuses the box!"
+                }
+              ]
+            },
+            {
+              "title": "Input types",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "For"
+                  ],
+                  "rows": [
+                    [
+                      "text",
+                      "Short text"
+                    ],
+                    [
+                      "email",
+                      "Email addresses (checks the format)"
+                    ],
+                    [
+                      "number",
+                      "Numbers"
+                    ],
+                    [
+                      "checkbox",
+                      "Yes/no choices"
+                    ],
+                    [
+                      "radio",
+                      "Pick one option"
+                    ],
+                    [
+                      "date",
+                      "Dates"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The 'required' attribute stops the form sending until the box is filled in."
+                }
+              ]
+            },
+            {
+              "title": "Handling it with JavaScript",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "document.getElementById(\"feedback\").addEventListener(\"submit\", function (e) {\n  e.preventDefault();  // stop the page reloading\n  const name = document.getElementById(\"fname\").value;\n  alert(\"Thanks, \" + name + \"! 🙏\");\n});"
+                },
+                {
+                  "type": "warning",
+                  "text": "Your practice forms don't send data anywhere. On real sites, only collect information you truly need, and never ask visitors for passwords, addresses or phone numbers."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Feedback form",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Feedback form",
+                  "text": "Build a feedback form.",
+                  "steps": [
+                    "Make a form with name, rating, a choice (radio buttons) and a message.",
+                    "Connect every label to its input.",
+                    "Make the name required.",
+                    "Use JavaScript to show a thank-you message instead of reloading."
+                  ],
+                  "deliverable": "Your working feedback form."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Forms**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "TRv51LVeExQ",
+                  "caption": "HTML Forms Tutorial for Beginners: Create Interactive Web Forms — CodeLucky"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build a form with labels and inputs",
+                    "Use different input types",
+                    "Handle a form with JavaScript"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "form, label, input, textarea, button",
+                    "Choose the right input type",
+                    "preventDefault + read values with JS"
+                  ],
+                  "tips": [
+                    "Every input needs a label."
+                  ],
+                  "next": "Next: Websites for everyone (accessibility)",
+                  "closing": "Form builder! 📝"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why connect a label to its input?",
+              "options": [
+                "So clicking the label focuses the input and it's accessible",
+                "To change colours",
+                "To send email",
+                "It does nothing"
+              ],
+              "answer": 0,
+              "why": "Labels help everyone."
+            },
+            {
+              "q": "Which input type checks email format?",
+              "options": [
+                "email",
+                "text",
+                "date",
+                "color"
+              ],
+              "answer": 0,
+              "why": "type=\"email\" validates format."
+            },
+            {
+              "q": "What does 'required' do?",
+              "options": [
+                "Stops the form sending until the box is filled",
+                "Deletes the form",
+                "Hides the input",
+                "Makes it bold"
+              ],
+              "answer": 0,
+              "why": "It makes a field mandatory."
+            },
+            {
+              "q": "What does e.preventDefault() do in a submit handler?",
+              "options": [
+                "Stops the page reloading",
+                "Sends the form twice",
+                "Deletes data",
+                "Closes the browser"
+              ],
+              "answer": 0,
+              "why": "It stops the default submit."
+            },
+            {
+              "q": "What should forms NOT ask visitors for?",
+              "options": [
+                "Passwords, addresses or phone numbers",
+                "A first name for a greeting",
+                "A rating",
+                "A message"
+              ],
+              "answer": 0,
+              "why": "Collect only what you need."
+            }
+          ]
+        },
+        {
+          "title": "Websites for everyone (accessibility)",
+          "slides": [
+            {
+              "title": "Websites for everyone (accessibility)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 4 · Lesson 3",
+                  "title": "Websites for everyone (accessibility)",
+                  "subtitle": "Great websites work for all people.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain web accessibility",
+                    "Use contrast, alt text and headings well",
+                    "Test with the keyboard"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is accessibility?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Accessibility** means everyone can use your website, including people who are blind, deaf, colour-blind, or can't use a mouse."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Screen readers read pages aloud",
+                    "Some people only use a keyboard",
+                    "Some people zoom text to 200%",
+                    "Some people can't tell red from green"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The World Health Organization estimates over a billion people live with some form of disability."
+                }
+              ]
+            },
+            {
+              "title": "Accessibility checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Alt text on every meaningful image",
+                    "Headings in order (h1 → h2 → h3)",
+                    "Strong colour contrast",
+                    "Labels on every form input",
+                    "Link text that makes sense alone",
+                    "Don't use colour alone to show meaning"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use buttons for actions and links for going places. Screen readers treat them differently."
+                }
+              ]
+            },
+            {
+              "title": "Keyboard test",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Press **Tab** to move through links, buttons and inputs",
+                    "Can you see where you are (the focus outline)?",
+                    "Can you press Enter to use buttons?",
+                    "Can you reach everything?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never remove the focus outline (outline: none) without adding a clear replacement!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Accessibility audit",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Accessibility audit",
+                  "text": "Check your site for everyone.",
+                  "steps": [
+                    "Run the 6-point checklist on your site.",
+                    "Do the keyboard test on every page.",
+                    "Zoom to 200%. Does it still work?",
+                    "Fix at least 3 problems."
+                  ],
+                  "deliverable": "Your audit notes and 3 fixes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Websites for everyone**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "bsIG4ovRLzE",
+                  "caption": "What Is Web Accessibility and Why Is It Important? (WCAG Explained) — Correlation One"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain web accessibility",
+                    "Use contrast, alt text and headings well",
+                    "Test with the keyboard"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Accessibility = everyone can use your site",
+                    "Alt text, headings, contrast, labels, clear links",
+                    "Test with Tab and zoom"
+                  ],
+                  "tips": [
+                    "Try using your site with only the keyboard."
+                  ],
+                  "next": "Next: Finding and fixing errors",
+                  "closing": "Web for everyone! ♿"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is web accessibility?",
+              "options": [
+                "Making sites usable by everyone",
+                "Making sites load faster",
+                "Adding more colours",
+                "Using bigger servers"
+              ],
+              "answer": 0,
+              "why": "Access for all."
+            },
+            {
+              "q": "What reads pages aloud for blind users?",
+              "options": [
+                "A screen reader",
+                "A printer",
+                "A webcam",
+                "A router"
+              ],
+              "answer": 0,
+              "why": "Screen readers speak the page."
+            },
+            {
+              "q": "Which key moves through links and buttons?",
+              "options": [
+                "Tab",
+                "Shift",
+                "Caps Lock",
+                "F1"
+              ],
+              "answer": 0,
+              "why": "Tab moves focus."
+            },
+            {
+              "q": "Why not use colour alone to show meaning?",
+              "options": [
+                "Some people can't tell certain colours apart",
+                "Colours are illegal",
+                "It's slower",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Colour-blind users would miss it."
+            },
+            {
+              "q": "What should you never remove without a replacement?",
+              "options": [
+                "The focus outline",
+                "The footer",
+                "The title",
+                "The favicon"
+              ],
+              "answer": 0,
+              "why": "Keyboard users need it."
+            }
+          ]
+        },
+        {
+          "title": "Finding and fixing errors",
+          "slides": [
+            {
+              "title": "Finding and fixing errors",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 4 · Lesson 4",
+                  "title": "Finding and fixing errors",
+                  "subtitle": "Every web developer debugs. Every day.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use DevTools Elements and Console",
+                    "Recognise common HTML, CSS and JS mistakes",
+                    "Debug step by step"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "DevTools superpowers",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tab",
+                    "Use it to…"
+                  ],
+                  "rows": [
+                    [
+                      "Elements",
+                      "See the HTML and edit CSS live"
+                    ],
+                    [
+                      "Console",
+                      "See JavaScript errors and messages"
+                    ],
+                    [
+                      "Device mode",
+                      "Test phone sizes"
+                    ],
+                    [
+                      "Application",
+                      "See localStorage"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Changes in DevTools are temporary. Copy the fix into your real file!"
+                }
+              ]
+            },
+            {
+              "title": "Common mistakes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Language",
+                    "Mistake",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "HTML",
+                      "Unclosed tag",
+                      "<p>Hello"
+                    ],
+                    [
+                      "HTML",
+                      "Wrong file path",
+                      "src=\"Image.png\" vs \"image.png\""
+                    ],
+                    [
+                      "CSS",
+                      "Missing ; or }",
+                      "color: red"
+                    ],
+                    [
+                      "CSS",
+                      "Class without the dot",
+                      "card { } instead of .card { }"
+                    ],
+                    [
+                      "JS",
+                      "Typo in a name",
+                      "getElementByID"
+                    ],
+                    [
+                      "JS",
+                      "Script runs before the element exists",
+                      "<script> in the head"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "File names on web servers are often case-sensitive: Photo.png and photo.png can be different files!"
+                }
+              ]
+            },
+            {
+              "title": "Debug step by step",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Read the error message and line number.",
+                    "Check the Elements tab: is the element there?",
+                    "Add console.log() to see values.",
+                    "Change one thing, then refresh.",
+                    "Still stuck? Ask a specific question."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! Bug hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Bug hunt",
+                  "text": "Find and fix planted bugs.",
+                  "steps": [
+                    "Your tutor will share a page with 5 hidden bugs (or swap with a classmate who adds bugs to a copy of your page).",
+                    "Use DevTools to find each one.",
+                    "Write down the bug and the fix.",
+                    "Fix them all."
+                  ],
+                  "deliverable": "Your bug list with fixes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Finding and fixing errors**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "25R1Jl5P7Mw",
+                  "caption": "HTML & CSS Crash Course Tutorial #7 - Chrome Dev Tools — Net Ninja"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use DevTools Elements and Console",
+                    "Recognise common HTML, CSS and JS mistakes",
+                    "Debug step by step"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Elements, Console, Device mode, Application",
+                    "Watch for unclosed tags, missing ; and typos",
+                    "Read errors, log values, change one thing at a time"
+                  ],
+                  "tips": [
+                    "console.log is your best friend."
+                  ],
+                  "next": "Next: Saving your work with GitHub",
+                  "closing": "Bug buster! 🐞"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which DevTools tab shows JavaScript errors?",
+              "options": [
+                "Console",
+                "Elements",
+                "Device mode",
+                "Fonts"
+              ],
+              "answer": 0,
+              "why": "Console shows JS errors."
+            },
+            {
+              "q": "Are DevTools changes saved to your file?",
+              "options": [
+                "No, copy the fix into your file",
+                "Yes, always",
+                "Only CSS",
+                "Only on Mondays"
+              ],
+              "answer": 0,
+              "why": "DevTools changes are temporary."
+            },
+            {
+              "q": "What's wrong with 'card { color: red; }' for a class?",
+              "options": [
+                "It's missing the dot: .card",
+                "Nothing",
+                "Wrong colour",
+                "Too short"
+              ],
+              "answer": 0,
+              "why": "Classes need a dot."
+            },
+            {
+              "q": "Why might an image not show?",
+              "options": [
+                "The file path or capital letters are wrong",
+                "The sun is too bright",
+                "Images aren't allowed",
+                "CSS is missing"
+              ],
+              "answer": 0,
+              "why": "Paths must match exactly."
+            },
+            {
+              "q": "How can you see a variable's value while debugging?",
+              "options": [
+                "console.log() it",
+                "Guess",
+                "Delete it",
+                "Print the page"
+              ],
+              "answer": 0,
+              "why": "Log it to the console."
+            }
+          ]
+        },
+        {
+          "title": "Saving your work with GitHub",
+          "slides": [
+            {
+              "title": "Saving your work with GitHub",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 4 · Lesson 5",
+                  "title": "Saving your work with GitHub",
+                  "subtitle": "Save versions like a professional developer.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain version control",
+                    "Know what Git and GitHub are",
+                    "Save versions safely at your age"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Version control",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Version control** saves snapshots of your project, so you can go back in time if something breaks."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Git**: the tool that saves versions (called **commits**)",
+                    "**GitHub**: a website that stores your projects online",
+                    "**Repository (repo)**: a project folder that Git tracks"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Millions of developers use GitHub, including teams at big tech companies."
+                }
+              ]
+            },
+            {
+              "title": "How developers work",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Make a change.",
+                    "**Commit** it with a message: 'Add dark mode button'.",
+                    "**Push** it to GitHub.",
+                    "Repeat!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Good commit messages say what changed: 'Fix nav on phones' ✅, 'stuff' ❌."
+                }
+              ]
+            },
+            {
+              "title": "At your age",
+              "blocks": [
+                {
+                  "type": "warning",
+                  "text": "GitHub accounts are only for people aged **13 and over**. If you're under 13, your tutor will demo GitHub in class, and you'll save versions in folders instead (my-website-v1, my-website-v2)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If you're 13+, create an account only with your parent's OK, use a username without your real name, and keep repositories with personal information private."
+                },
+                {
+                  "type": "example",
+                  "title": "Folder versions",
+                  "text": "Copy your folder at the end of each lesson: 'my-website-week3'. Simple, and it works!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Save your versions",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Save your versions",
+                  "text": "Start saving versions properly.",
+                  "steps": [
+                    "Under 13: make a 'versions' folder and save a dated copy of your site.",
+                    "13+ with your parent's OK: your tutor will help you create a repository and make your first commit.",
+                    "Write 3 good commit messages (or version notes) for changes you made this week."
+                  ],
+                  "deliverable": "Your saved versions and 3 commit messages."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Saving your work with GitHub**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "cIeibA0r7vs",
+                  "caption": "What Is GitHub? | GitHub Explained in 10 Minutes (For Beginners) — Gus Whiskers Animated Shorts"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain version control",
+                    "Know what Git and GitHub are",
+                    "Save versions safely at your age"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Version control saves snapshots",
+                    "Git commits; GitHub stores online",
+                    "GitHub is 13+; younger learners use folder versions"
+                  ],
+                  "tips": [
+                    "Commit or save a version after every working change."
+                  ],
+                  "next": "Next module: Publish Your Website",
+                  "closing": "Module 4 complete! You work like a real developer! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is version control?",
+              "options": [
+                "Saving snapshots of a project to go back in time",
+                "Controlling the volume",
+                "A type of CSS",
+                "A JavaScript error"
+              ],
+              "answer": 0,
+              "why": "It saves versions."
+            },
+            {
+              "q": "What is a commit?",
+              "options": [
+                "A saved version with a message",
+                "A deleted file",
+                "A web page",
+                "A colour"
+              ],
+              "answer": 0,
+              "why": "Commits are snapshots."
+            },
+            {
+              "q": "What is the minimum age for a GitHub account?",
+              "options": [
+                "13",
+                "5",
+                "18",
+                "There isn't one"
+              ],
+              "answer": 0,
+              "why": "GitHub requires users to be 13+."
+            },
+            {
+              "q": "Which is a good commit message?",
+              "options": [
+                "'Fix nav on phones'",
+                "'stuff'",
+                "'asdf'",
+                "'...'"
+              ],
+              "answer": 0,
+              "why": "Say what changed."
+            },
+            {
+              "q": "How can under-13s save versions?",
+              "options": [
+                "Dated copies of their project folder",
+                "They can't",
+                "By emailing strangers",
+                "By deleting old work"
+              ],
+              "answer": 0,
+              "why": "Folder versions work well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Publish Your Website",
+      "summary": "Plan, build and polish your portfolio site, put it online with a parent's OK, and present it on showcase day.",
+      "lessons": [
+        {
+          "title": "Plan your portfolio site",
+          "slides": [
+            {
+              "title": "Plan your portfolio site",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 5 · Lesson 1",
+                  "title": "Plan your portfolio site",
+                  "subtitle": "A website that shows off what YOU can do.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what a portfolio is",
+                    "Plan pages and content",
+                    "Keep your portfolio safe and private"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What's a portfolio?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **portfolio** is a collection of your best work. Designers, developers and artists all have one!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Home: who you are (first name) and what you love making",
+                    "Projects: 3–6 of your best works",
+                    "About: your skills and goals",
+                    "Contact: a form that shows a thank-you message (no real data collected)"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Plan it",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Sitemap (3–5 pages)",
+                    "Wireframes for desktop and phone",
+                    "Colour palette and fonts",
+                    "Project list with a short description each",
+                    "One JavaScript feature (dark mode, quiz, gallery)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Reuse what you built in Modules 1–4!"
+                }
+              ]
+            },
+            {
+              "title": "Safety first",
+              "blocks": [
+                {
+                  "type": "warning",
+                  "text": "Your portfolio may be public. Use your **first name or a nickname** only. No photos of yourself, school name, address, phone, or social media handles."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many professionals were first noticed because of a portfolio they built when they were young!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Portfolio plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Portfolio plan",
+                  "text": "Plan your final site.",
+                  "steps": [
+                    "Draw your sitemap and wireframes.",
+                    "Choose your palette and fonts.",
+                    "List 3–6 projects with descriptions.",
+                    "Choose your JavaScript feature.",
+                    "Get your plan approved by your tutor."
+                  ],
+                  "deliverable": "Your approved portfolio plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Plan your portfolio site**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Lnjri3kwA6A",
+                  "caption": "Web Design Tutorial Series (Episode 1) - Sitemaps and Wireframes — Franz Escolastico"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what a portfolio is",
+                    "Plan pages and content",
+                    "Keep your portfolio safe and private"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A portfolio shows your best work",
+                    "Plan pages, design and features",
+                    "First name or nickname only; no personal details"
+                  ],
+                  "tips": [
+                    "Quality over quantity: pick your best work."
+                  ],
+                  "next": "Next: Build it",
+                  "closing": "Portfolio planner! 🗂️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a portfolio?",
+              "options": [
+                "A collection of your best work",
+                "A type of bag only",
+                "A CSS rule",
+                "A server"
+              ],
+              "answer": 0,
+              "why": "It showcases your work."
+            },
+            {
+              "q": "What name should you use on your portfolio?",
+              "options": [
+                "First name or a nickname",
+                "Full name and surname",
+                "Your school's name",
+                "Your parent's name"
+              ],
+              "answer": 0,
+              "why": "Protect your privacy."
+            },
+            {
+              "q": "How many projects should you show?",
+              "options": [
+                "3–6 of your best",
+                "Every file you ever made",
+                "None",
+                "100"
+              ],
+              "answer": 0,
+              "why": "Quality over quantity."
+            },
+            {
+              "q": "What should the contact form do in this project?",
+              "options": [
+                "Show a thank-you message without collecting real data",
+                "Collect home addresses",
+                "Ask for passwords",
+                "Email strangers"
+              ],
+              "answer": 0,
+              "why": "Keep it safe."
+            },
+            {
+              "q": "What should you do before building?",
+              "options": [
+                "Get your plan approved by your tutor",
+                "Publish immediately",
+                "Skip planning",
+                "Copy someone else's site"
+              ],
+              "answer": 0,
+              "why": "Plan and check first."
+            }
+          ]
+        },
+        {
+          "title": "Build it",
+          "slides": [
+            {
+              "title": "Build it",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 5 · Lesson 2",
+                  "title": "Build it",
+                  "subtitle": "Turn your plan into a real website.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build the HTML for each page",
+                    "Apply your theme with CSS",
+                    "Reuse code across pages"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Build order",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "HTML for all pages (content first).",
+                    "Shared CSS file for all pages.",
+                    "Nav that links every page.",
+                    "Phone layout.",
+                    "JavaScript feature last."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Build the home page fully first, then copy its header, nav and footer to the other pages."
+                }
+              ]
+            },
+            {
+              "title": "One style.css",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "All your pages link to the **same** style.css, so they look consistent."
+                },
+                {
+                  "type": "code",
+                  "text": "<!-- on every page -->\n<link rel=\"stylesheet\" href=\"style.css\">\n<script src=\"script.js\"></script>"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Big websites with thousands of pages often share just a few CSS files."
+                }
+              ]
+            },
+            {
+              "title": "Project cards",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "<div class=\"cards\">\n  <article class=\"card\">\n    <img src=\"images/catch-game.png\" alt=\"Screenshot of my star-catching game\">\n    <h3>Star Catcher</h3>\n    <p>A Scratch game with levels and a timer.</p>\n  </article>\n</div>"
+                },
+                {
+                  "type": "warning",
+                  "text": "Save a version at the end of the lesson!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Build day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Build day",
+                  "text": "Build your portfolio.",
+                  "steps": [
+                    "Build all pages' HTML.",
+                    "Link one shared style.css and apply your theme.",
+                    "Add project cards.",
+                    "Make the nav work on every page.",
+                    "Save a version."
+                  ],
+                  "deliverable": "Your portfolio site with all pages built."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build it**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Dtb3DdSvYRY",
+                  "caption": "Create Simple Personal Portfolio Website with HTML & CSS | Step by Step Tutorial — How to Web Dev"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build the HTML for each page",
+                    "Apply your theme with CSS",
+                    "Reuse code across pages"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Content first, then style, then JavaScript",
+                    "One shared style.css",
+                    "Copy header/nav/footer to every page"
+                  ],
+                  "tips": [
+                    "Save a version after every lesson."
+                  ],
+                  "next": "Next: Polish it",
+                  "closing": "Builder mode! 🏗️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you build first?",
+              "options": [
+                "The HTML content",
+                "The JavaScript feature",
+                "The animations",
+                "The favicon"
+              ],
+              "answer": 0,
+              "why": "Content first."
+            },
+            {
+              "q": "Why share one style.css?",
+              "options": [
+                "All pages look consistent",
+                "It's slower",
+                "It's required by browsers",
+                "To hide pages"
+              ],
+              "answer": 0,
+              "why": "Consistency across pages."
+            },
+            {
+              "q": "What should be the same on every page?",
+              "options": [
+                "The header, nav and footer",
+                "The main content",
+                "The page title text only",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Consistent navigation."
+            },
+            {
+              "q": "What does a project card need for its image?",
+              "options": [
+                "Alt text",
+                "A password",
+                "A phone number",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Always alt text."
+            },
+            {
+              "q": "When should you add the JavaScript feature?",
+              "options": [
+                "Last",
+                "First",
+                "Never",
+                "Before planning"
+              ],
+              "answer": 0,
+              "why": "Structure and style first."
+            }
+          ]
+        },
+        {
+          "title": "Polish it",
+          "slides": [
+            {
+              "title": "Polish it",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 5 · Lesson 3",
+                  "title": "Polish it",
+                  "subtitle": "The small details make it shine.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Test on different screen sizes",
+                    "Run quality and accessibility checks",
+                    "Improve based on feedback"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Quality checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "All links work",
+                    "All images load and have alt text",
+                    "Looks good on phone and desktop",
+                    "Keyboard test passes",
+                    "No Console errors",
+                    "Spelling checked",
+                    "Same fonts and colours everywhere"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Feedback round",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask 2 people to use your site",
+                    "Give them a task: 'Find my favourite project'",
+                    "Watch where they get stuck",
+                    "Ask for a feedback sandwich"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Developers call this 'usability testing'. Watching real people use your site is super valuable!"
+                }
+              ]
+            },
+            {
+              "title": "Finishing touches",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "A favicon (the little tab icon)",
+                    "Smooth hover effects",
+                    "A clear page title on every page",
+                    "Consistent spacing"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Fix the biggest problems first. Small polish comes last."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Polish pass",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Polish pass",
+                  "text": "Make your site shine.",
+                  "steps": [
+                    "Run the full quality checklist.",
+                    "Do a feedback round with 2 people.",
+                    "Fix the top 5 issues.",
+                    "Add one finishing touch.",
+                    "Save a version."
+                  ],
+                  "deliverable": "Your polished site and your fix list."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Polish it**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "1aq194FFfs0",
+                  "caption": "Build Your Own Portfolio Website with HTML & CSS (No JavaScript Needed) — Dan Aleko"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Test on different screen sizes",
+                    "Run quality and accessibility checks",
+                    "Improve based on feedback"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Run the quality checklist",
+                    "Watch real people use the site",
+                    "Fix big problems first, then polish"
+                  ],
+                  "tips": [
+                    "Watch, don't explain, when people test your site."
+                  ],
+                  "next": "Next: Put it online (with a parent's OK)",
+                  "closing": "Polished pro! ✨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is usability testing?",
+              "options": [
+                "Watching real people use your site",
+                "Deleting your site",
+                "Changing the server",
+                "Writing CSS"
+              ],
+              "answer": 0,
+              "why": "Real users reveal problems."
+            },
+            {
+              "q": "What is a favicon?",
+              "options": [
+                "The small icon in the browser tab",
+                "A type of font",
+                "An error",
+                "A form"
+              ],
+              "answer": 0,
+              "why": "The tab icon."
+            },
+            {
+              "q": "Which should you fix first?",
+              "options": [
+                "The biggest problems",
+                "Tiny spacing details",
+                "Nothing",
+                "The favicon"
+              ],
+              "answer": 0,
+              "why": "Big problems first."
+            },
+            {
+              "q": "What should the Console show on a finished site?",
+              "options": [
+                "No errors",
+                "Lots of red errors",
+                "Your password",
+                "Nothing matters"
+              ],
+              "answer": 0,
+              "why": "Clean Console."
+            },
+            {
+              "q": "What task could you give a tester?",
+              "options": [
+                "'Find my favourite project'",
+                "'Delete my site'",
+                "'Guess my password'",
+                "'Read the code'"
+              ],
+              "answer": 0,
+              "why": "Realistic tasks."
+            }
+          ]
+        },
+        {
+          "title": "Put it online (with a parent's OK)",
+          "slides": [
+            {
+              "title": "Put it online (with a parent's OK)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 5 · Lesson 4",
+                  "title": "Put it online (with a parent's OK)",
+                  "subtitle": "Share your website with the world, safely.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain hosting",
+                    "Do a final safety check",
+                    "Publish with your parent's OK and tutor's help"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is hosting?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Hosting** means putting your files on a server so anyone with the link can visit."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Free options exist for simple sites, like **GitHub Pages** (13+)",
+                    "Your tutor will show the option that fits your age",
+                    "You'll get a web address to share"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A simple HTML, CSS and JavaScript site is called a 'static site', and it's cheap or free to host."
+                }
+              ]
+            },
+            {
+              "title": "Final safety check",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Only first name or nickname",
+                    "No photos of you, your home or school",
+                    "No address, phone, email or social media",
+                    "No images you don't have permission to use",
+                    "Parent has looked at every page",
+                    "Parent has said yes to publishing"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "If you're not ready or your parent says no, that's completely fine. You can show your site from your computer on showcase day instead."
+                }
+              ]
+            },
+            {
+              "title": "Sharing safely",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Share the link with family and your class",
+                    "Don't post it in public comment sections or with strangers",
+                    "If anyone sends you strange messages about your site, tell a trusted adult"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "You can keep updating your site after it's online: change, check, publish again."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Launch day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Launch day",
+                  "text": "Get ready to publish.",
+                  "steps": [
+                    "Do the final safety check with your parent.",
+                    "If your parent agrees and you're 13+, publish with your tutor's help (e.g. GitHub Pages).",
+                    "If you're under 13 or not publishing, prepare to show it from your computer.",
+                    "Open the live site (or local site) on a phone and test it."
+                  ],
+                  "deliverable": "Your published site link (or a local version ready for showcase), plus your parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Put it online**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ukPI1zlxKqg",
+                  "caption": "Publishing Your First GitHub Pages Website — Aquent Gymnasium"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain hosting",
+                    "Do a final safety check",
+                    "Publish with your parent's OK and tutor's help"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Hosting puts your files on a server",
+                    "Final safety check with your parent",
+                    "Publishing is optional; showing locally is fine"
+                  ],
+                  "tips": [
+                    "Your parent sees every page before it goes online."
+                  ],
+                  "next": "Next: Showcase day",
+                  "closing": "Launch ready! 🚀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is hosting?",
+              "options": [
+                "Putting your site's files on a server so others can visit",
+                "Inviting friends over",
+                "Writing CSS",
+                "Drawing a wireframe"
+              ],
+              "answer": 0,
+              "why": "Hosting serves your files."
+            },
+            {
+              "q": "Who must agree before you publish?",
+              "options": [
+                "Your parent",
+                "A stranger",
+                "Nobody",
+                "Your favourite YouTuber"
+              ],
+              "answer": 0,
+              "why": "Parent's OK is required."
+            },
+            {
+              "q": "Which should NOT be on your public site?",
+              "options": [
+                "Your phone number",
+                "Your projects",
+                "Your skills",
+                "Your nickname"
+              ],
+              "answer": 0,
+              "why": "No personal details."
+            },
+            {
+              "q": "What if your parent says no to publishing?",
+              "options": [
+                "That's fine; show it from your computer",
+                "Publish anyway",
+                "Delete the site",
+                "Hide it from them"
+              ],
+              "answer": 0,
+              "why": "Respect the decision."
+            },
+            {
+              "q": "Someone sends strange messages about your site. What do you do?",
+              "options": [
+                "Tell a trusted adult",
+                "Reply with your address",
+                "Ignore everyone forever",
+                "Meet them"
+              ],
+              "answer": 0,
+              "why": "Always tell a trusted adult."
+            }
+          ]
+        },
+        {
+          "title": "Showcase day",
+          "slides": [
+            {
+              "title": "Showcase day",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Build Your Own Website · Module 5 · Lesson 5",
+                  "title": "Showcase day",
+                  "subtitle": "Show off your website!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Present your website in 2–3 minutes",
+                    "Explain one piece of code",
+                    "Reflect on your web journey"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your showcase",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Hook**: your site's purpose in one sentence.",
+                    "**Tour**: walk through the pages.",
+                    "**Phone view**: show it's responsive.",
+                    "**Code**: explain one piece of HTML, CSS or JavaScript you're proud of.",
+                    "**Challenge**: a bug you fixed.",
+                    "**Next**: what you'd add next."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Zoom your browser to 125% so everyone can see clearly."
+                }
+              ]
+            },
+            {
+              "title": "Be ready",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Site open in a tab before you start",
+                    "Phone view ready in DevTools",
+                    "Code file open at the right spot",
+                    "Practised 3 times",
+                    "Backup screenshots"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Web developers often show their work in 'demo days' just like this!"
+                }
+              ]
+            },
+            {
+              "title": "Reflect",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You learned HTML, CSS, JavaScript and real developer habits. That's the foundation of every website! 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What are you most proud of?",
+                    "What was hardest?",
+                    "What will you build next?"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! Showcase",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Showcase",
+                  "text": "Present your site.",
+                  "steps": [
+                    "Write your 6-part showcase notes.",
+                    "Practise 3 times with a timer.",
+                    "Present in your live class.",
+                    "Write your reflection."
+                  ],
+                  "deliverable": "Your showcase presentation and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Showcase day**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "38nQbxkxmLA",
+                  "caption": "Project Presentation Skills | Codevidhya | Coding for kids — Codevidhya"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Present your website in 2–3 minutes",
+                    "Explain one piece of code",
+                    "Reflect on your web journey"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Hook, tour, phone view, code, challenge, next",
+                    "Prepare tabs and backups",
+                    "Reflect and celebrate"
+                  ],
+                  "tips": [
+                    "Keep improving your site. It grows with you!"
+                  ],
+                  "next": "Next: your next Main track, or keep building your site!",
+                  "closing": "You're a web developer! Keep building! 🌐"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should your showcase include?",
+              "options": [
+                "A tour, phone view and a piece of code you're proud of",
+                "Your password",
+                "Only the footer",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Show what you built and how."
+            },
+            {
+              "q": "Why show the phone view?",
+              "options": [
+                "To prove it's responsive",
+                "To make it slower",
+                "It's not useful",
+                "To hide bugs"
+              ],
+              "answer": 0,
+              "why": "Responsive design matters."
+            },
+            {
+              "q": "What helps people see your screen?",
+              "options": [
+                "Zooming the browser to 125%",
+                "Making text tiny",
+                "Turning the screen off",
+                "Speaking faster"
+              ],
+              "answer": 0,
+              "why": "Make it readable."
+            },
+            {
+              "q": "What's a good backup?",
+              "options": [
+                "Screenshots",
+                "Nothing",
+                "Someone else's site",
+                "A blank page"
+              ],
+              "answer": 0,
+              "why": "Always have a backup."
+            },
+            {
+              "q": "Which three languages did you learn?",
+              "options": [
+                "HTML, CSS, JavaScript",
+                "French, Spanish, Yoruba",
+                "Python only",
+                "Scratch only"
+              ],
+              "answer": 0,
+              "why": "The languages of the web!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

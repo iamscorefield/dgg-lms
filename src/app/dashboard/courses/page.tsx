@@ -63,6 +63,8 @@ export default async function StudentCoursesPage(
         "id, title, short_description, full_description, category, level, course_type, price, basic_price, standard_price, advance_price, is_free, status"
       )
       .eq("status", "published")
+      // Teen Programme courses are only shown inside the teen area.
+      .or("course_type.is.null,course_type.not.like.teen_%")
       .eq("is_free", false)
       .order("created_at", { ascending: false });
 

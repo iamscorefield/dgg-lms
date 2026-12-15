@@ -61,6 +61,8 @@ export default async function CourseDetailPage(props: {
     )
     .eq("id", id)
     .eq("status", "published")
+    // Teen Programme courses are only shown inside the teen area.
+    .or("course_type.is.null,course_type.not.like.teen_%")
     .single();
 
   if (courseError || !course) {

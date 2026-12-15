@@ -1,0 +1,5237 @@
+{
+  "slug": "teen-ai-creators",
+  "course": {
+    "title": "AI Creators",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Use AI to make art, stories and smart projects, safely and honestly. Ages 9+.",
+    "full_description": "For kids and teens: use AI to make art, stories and smart projects! Train your own AI, learn to write great prompts, create with AI tools, build smart projects in Scratch, and finish with your own AI project.\n\nFor parents: a Main track in AI literacy. Your child learns how AI learns from examples, why AI can be unfair (bias), how to write clear prompts, how to fact-check AI, and how to use AI honestly and give credit. Projects use child-friendly tools such as Teachable Machine and Machine Learning for Kids with Scratch. Many AI chatbots and image tools are for ages 13+ only; younger learners use them only with a parent or tutor, through tools the tutor sets up. We never ask learners to share personal information with AI tools. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Explain how AI learns from examples",
+      "Train your own AI model with Teachable Machine",
+      "Spot bias and use AI safely",
+      "Write clear prompts and fact-check AI answers",
+      "Create stories, pictures and sounds with AI, and give credit",
+      "Build and present your own smart AI project"
+    ]
+  },
+  "modules": [
+    {
+      "title": "How AI Thinks",
+      "summary": "AI in the apps you use, teaching with examples, training your own AI, when AI is unfair, and AI safety rules.",
+      "lessons": [
+        {
+          "title": "AI in apps you use",
+          "slides": [
+            {
+              "title": "AI in apps you use",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 1 · Lesson 1",
+                  "title": "AI in apps you use",
+                  "subtitle": "AI is already all around you!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what AI is in simple words",
+                    "Spot AI in everyday apps",
+                    "Tell AI apart from normal programs"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is AI?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Artificial intelligence (AI)** is when computers do things that usually need human thinking: recognising pictures, understanding speech, or making suggestions."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The word 'artificial' means made by people. AI is a kind of 'thinking' made by people, for computers."
+                }
+              ]
+            },
+            {
+              "title": "AI you might meet",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Where",
+                    "What the AI does"
+                  ],
+                  "rows": [
+                    [
+                      "Video apps",
+                      "Suggests what to watch next"
+                    ],
+                    [
+                      "Maps",
+                      "Predicts traffic and the fastest route"
+                    ],
+                    [
+                      "Phone camera",
+                      "Finds faces and makes photos look better"
+                    ],
+                    [
+                      "Voice assistants",
+                      "Understands what you say"
+                    ],
+                    [
+                      "Email",
+                      "Spots spam messages"
+                    ],
+                    [
+                      "Games",
+                      "Controls characters that react to you"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AI vs normal programs",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Normal program",
+                    "AI"
+                  ],
+                  "rows": [
+                    [
+                      "Follows exact rules a person wrote",
+                      "Learns patterns from lots of examples"
+                    ],
+                    [
+                      "A calculator: 2 + 2 is always 4",
+                      "A photo app learning what a cat looks like"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask yourself: 'Did someone write exact rules, or did the computer learn from examples?'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! AI hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "AI hunt",
+                  "text": "Find AI in your life.",
+                  "steps": [
+                    "With a parent, look at 5 apps or devices at home.",
+                    "For each, write: does it use AI? What does the AI do?",
+                    "Find one thing that is NOT AI (like a calculator).",
+                    "Share your list in class."
+                  ],
+                  "deliverable": "Your AI hunt list."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **AI in apps you use**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "G6de8L7cVvM",
+                  "caption": "ARTIFICIAL INTELLIGENCE FOR KIDS 🧠🤖 What is Artificial Intelligence? 💻 AI — Smile and Learn - English"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what AI is in simple words",
+                    "Spot AI in everyday apps",
+                    "Tell AI apart from normal programs"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "AI does tasks that usually need human thinking",
+                    "AI is in apps, maps, cameras and games",
+                    "AI learns from examples; normal programs follow exact rules"
+                  ],
+                  "tips": [
+                    "Recommendations are often AI at work."
+                  ],
+                  "next": "Next: Teaching with examples",
+                  "closing": "AI spotter! 🔍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is AI?",
+              "options": [
+                "Computers doing tasks that usually need human thinking",
+                "A type of battery",
+                "A video game only",
+                "A robot that is alive"
+              ],
+              "answer": 0,
+              "why": "AI = computer 'thinking'."
+            },
+            {
+              "q": "Which is an example of AI?",
+              "options": [
+                "A video app suggesting what to watch",
+                "A light switch",
+                "A paper book",
+                "A pencil"
+              ],
+              "answer": 0,
+              "why": "Recommendations use AI."
+            },
+            {
+              "q": "How does AI usually learn?",
+              "options": [
+                "From lots of examples",
+                "It already knows everything",
+                "By sleeping",
+                "It never learns"
+              ],
+              "answer": 0,
+              "why": "Examples teach patterns."
+            },
+            {
+              "q": "What does 'artificial' mean?",
+              "options": [
+                "Made by people",
+                "Natural",
+                "Alive",
+                "Magic"
+              ],
+              "answer": 0,
+              "why": "Made by people."
+            },
+            {
+              "q": "Which is NOT AI?",
+              "options": [
+                "A basic calculator",
+                "A spam filter",
+                "Face detection in a camera",
+                "A voice assistant"
+              ],
+              "answer": 0,
+              "why": "Calculators follow fixed rules."
+            }
+          ]
+        },
+        {
+          "title": "Teaching with examples",
+          "slides": [
+            {
+              "title": "Teaching with examples",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 1 · Lesson 2",
+                  "title": "Teaching with examples",
+                  "subtitle": "How do computers learn? Just like you, from examples!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain machine learning",
+                    "Describe training data",
+                    "Explain why more and better examples help"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Machine learning",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Machine learning** means a computer learns patterns from **examples** instead of being given exact rules."
+                },
+                {
+                  "type": "example",
+                  "title": "Learning 'dog'",
+                  "text": "A toddler sees many dogs (big, small, fluffy) and learns what a dog is. A computer does the same with thousands of dog photos!"
+                }
+              ]
+            },
+            {
+              "title": "Training data",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Word",
+                    "Means"
+                  ],
+                  "rows": [
+                    [
+                      "Training data",
+                      "The examples the AI learns from"
+                    ],
+                    [
+                      "Label",
+                      "The correct answer for each example ('cat', 'dog')"
+                    ],
+                    [
+                      "Model",
+                      "What the AI builds after learning"
+                    ],
+                    [
+                      "Prediction",
+                      "The AI's guess about something new"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some AI models learn from millions or even billions of examples!"
+                }
+              ]
+            },
+            {
+              "title": "Good examples matter",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "More examples usually = better learning",
+                    "Different examples (many types of dogs) = smarter AI",
+                    "Wrong labels confuse the AI",
+                    "If all your dog photos are in a park, the AI might think grass means 'dog'!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Think: 'What would the computer need to see to learn this?'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Human machine",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Human machine",
+                  "text": "Play the learning game.",
+                  "steps": [
+                    "Ask a family member to draw 5 'zorps' and 5 'not-zorps' (made-up creatures with a secret rule).",
+                    "Look at the examples and guess the rule.",
+                    "Test your 'model' on a new drawing.",
+                    "Talk about it: how is this like machine learning?"
+                  ],
+                  "deliverable": "Your guessed rule and how well your 'model' did."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Teaching with examples**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "KHbwOetbmbs",
+                  "caption": "What is Machine Learning? — CodeAI"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain machine learning",
+                    "Describe training data",
+                    "Explain why more and better examples help"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Machine learning = learning patterns from examples",
+                    "Training data, labels, model, prediction",
+                    "More, varied and correct examples help"
+                  ],
+                  "tips": [
+                    "Varied examples make smarter AI."
+                  ],
+                  "next": "Next: Train your own AI",
+                  "closing": "Machine learning mind! 🧠"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is machine learning?",
+              "options": [
+                "A computer learning patterns from examples",
+                "A computer learning to walk",
+                "A robot going to school",
+                "Typing very fast"
+              ],
+              "answer": 0,
+              "why": "Learning from examples."
+            },
+            {
+              "q": "What is training data?",
+              "options": [
+                "The examples the AI learns from",
+                "A gym timetable",
+                "A password",
+                "The computer's screen"
+              ],
+              "answer": 0,
+              "why": "Examples to learn from."
+            },
+            {
+              "q": "What is a label?",
+              "options": [
+                "The correct answer for an example",
+                "A sticker on a laptop",
+                "A wrong guess",
+                "A file name"
+              ],
+              "answer": 0,
+              "why": "Labels say what each example is."
+            },
+            {
+              "q": "What is a prediction?",
+              "options": [
+                "The AI's guess about something new",
+                "A weather report only",
+                "A mistake",
+                "Training data"
+              ],
+              "answer": 0,
+              "why": "Guessing on new data."
+            },
+            {
+              "q": "Why use many different examples?",
+              "options": [
+                "So the AI learns better",
+                "To confuse it",
+                "It doesn't matter",
+                "To make it slower"
+              ],
+              "answer": 0,
+              "why": "Variety improves learning."
+            }
+          ]
+        },
+        {
+          "title": "Train your own AI",
+          "slides": [
+            {
+              "title": "Train your own AI",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 1 · Lesson 3",
+                  "title": "Train your own AI",
+                  "subtitle": "Use Teachable Machine to build a real AI model!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Train an image model in Teachable Machine",
+                    "Test it with new examples",
+                    "Improve it with better data"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Teachable Machine",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Teachable Machine** is a free Google website where you can train an AI model in your browser, using your webcam."
+                },
+                {
+                  "type": "warning",
+                  "text": "Ask a parent before using the webcam. Use objects (toys, cups, hand signs), not other people's faces, and don't upload or share pictures of others."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "You don't need to write any code to train your model!"
+                }
+              ]
+            },
+            {
+              "title": "The 3 steps",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Gather**: make classes (e.g. 'thumbs up', 'thumbs down') and record example pictures for each.",
+                    "**Train**: click Train Model and wait.",
+                    "**Preview**: show the webcam new examples and watch the predictions."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Record at least 50 pictures per class, from different angles and distances."
+                }
+              ]
+            },
+            {
+              "title": "Make it better",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add a 'nothing' class (just the background)",
+                    "Add more varied examples",
+                    "Keep the lighting the same",
+                    "Test with things it hasn't seen"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Pet food helper",
+                  "text": "Classes: 'cat food', 'dog food', 'nothing'. Hold each box up to train it. Then test: does it know which is which?"
+                }
+              ]
+            },
+            {
+              "title": "Try it! My first model",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My first model",
+                  "text": "Train an AI model.",
+                  "steps": [
+                    "With a parent's OK, open Teachable Machine (Image Project).",
+                    "Make 3 classes: 2 objects or hand signs, plus 'nothing'.",
+                    "Record 50+ examples for each and train.",
+                    "Test it 10 times and count how many it gets right."
+                  ],
+                  "deliverable": "A screenshot of your model and your test score out of 10."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Train your own AI**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "UgNqt_8Gnmc",
+                  "caption": "Teachable Machine Tutorial - Train AI in 5 Minutes (Cat vs Rose vs Me) — The Code Ark-Data Science-AI-Coding-for everyone "
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Train an image model in Teachable Machine",
+                    "Test it with new examples",
+                    "Improve it with better data"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Gather, train, preview",
+                    "Use varied examples and a 'nothing' class",
+                    "Test with new examples"
+                  ],
+                  "tips": [
+                    "Use objects, not other people's faces."
+                  ],
+                  "next": "Next: When AI is unfair",
+                  "closing": "AI trainer! 🤖"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is Teachable Machine?",
+              "options": [
+                "A free website to train AI models",
+                "A teacher robot",
+                "A video game",
+                "A school app for homework"
+              ],
+              "answer": 0,
+              "why": "Train AI in your browser."
+            },
+            {
+              "q": "What are the 3 steps?",
+              "options": [
+                "Gather, train, preview",
+                "Draw, paint, print",
+                "Type, send, delete",
+                "Buy, open, play"
+              ],
+              "answer": 0,
+              "why": "Gather → train → preview."
+            },
+            {
+              "q": "Why add a 'nothing' class?",
+              "options": [
+                "So the AI knows when nothing is shown",
+                "To delete the model",
+                "It's required",
+                "To make it slower"
+              ],
+              "answer": 0,
+              "why": "It handles empty scenes."
+            },
+            {
+              "q": "What should you train on?",
+              "options": [
+                "Objects or hand signs, with a parent's OK",
+                "Strangers' faces",
+                "Friends' photos without asking",
+                "Anything online"
+              ],
+              "answer": 0,
+              "why": "Respect privacy."
+            },
+            {
+              "q": "How can you improve your model?",
+              "options": [
+                "Add more varied examples",
+                "Use only 1 picture",
+                "Turn the lights off",
+                "Never test it"
+              ],
+              "answer": 0,
+              "why": "Better data = better AI."
+            }
+          ]
+        },
+        {
+          "title": "When AI is unfair",
+          "slides": [
+            {
+              "title": "When AI is unfair",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 1 · Lesson 4",
+                  "title": "When AI is unfair",
+                  "subtitle": "AI can make mistakes that hurt people. Let's find out why.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain AI bias",
+                    "Find bias in training data",
+                    "Suggest ways to make AI fairer"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is bias?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Bias** is when AI treats some people or things unfairly, often because its training data was missing examples or was one-sided."
+                },
+                {
+                  "type": "example",
+                  "title": "Unfair data",
+                  "text": "If an AI that recognises shoes only learns from photos of trainers, it might not recognise sandals or school shoes at all."
+                }
+              ]
+            },
+            {
+              "title": "Where bias comes from",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Cause",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Missing examples",
+                      "Few photos of darker skin tones → face tools work worse for some people"
+                    ],
+                    [
+                      "One-sided data",
+                      "Old data where only boys got a prize → AI 'learns' boys win"
+                    ],
+                    [
+                      "Wrong labels",
+                      "People labelled data carelessly"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Researchers have found real AI tools that worked less well for some groups of people because of their training data."
+                }
+              ]
+            },
+            {
+              "title": "Making AI fairer",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use data that includes everyone",
+                    "Test the AI with many kinds of examples",
+                    "Ask: who could this hurt?",
+                    "Let people check and fix AI decisions"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Always ask: 'Who is missing from the data?'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Bias detective",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Bias detective",
+                  "text": "Test your model for bias.",
+                  "steps": [
+                    "Open your Teachable Machine model from last lesson.",
+                    "Test it in different lighting, with different backgrounds and colours.",
+                    "Find where it fails. Why do you think it fails?",
+                    "Add examples to fix it, and test again."
+                  ],
+                  "deliverable": "Your before-and-after notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **When AI is unfair**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "x2mRoFNm22g",
+                  "caption": "AI: Training Data & Bias — CodeAI"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain AI bias",
+                    "Find bias in training data",
+                    "Suggest ways to make AI fairer"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Bias = AI treating people or things unfairly",
+                    "It often comes from missing or one-sided data",
+                    "Fairer AI needs data that includes everyone"
+                  ],
+                  "tips": [
+                    "Ask who is missing from the data."
+                  ],
+                  "next": "Next: AI safety rules",
+                  "closing": "Fairness champion! ⚖️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is AI bias?",
+              "options": [
+                "AI treating some people or things unfairly",
+                "AI being too fast",
+                "AI running out of battery",
+                "A type of robot"
+              ],
+              "answer": 0,
+              "why": "Bias = unfairness."
+            },
+            {
+              "q": "What often causes bias?",
+              "options": [
+                "Missing or one-sided training data",
+                "Too much colour",
+                "Fast internet",
+                "A big screen"
+              ],
+              "answer": 0,
+              "why": "Data shapes the AI."
+            },
+            {
+              "q": "A shoe AI trained only on trainers might…",
+              "options": [
+                "Fail to recognise sandals",
+                "Recognise every shoe perfectly",
+                "Recognise cars",
+                "Never make mistakes"
+              ],
+              "answer": 0,
+              "why": "Missing examples."
+            },
+            {
+              "q": "How can we make AI fairer?",
+              "options": [
+                "Use data that includes everyone",
+                "Use less data",
+                "Never test it",
+                "Hide its mistakes"
+              ],
+              "answer": 0,
+              "why": "Include everyone."
+            },
+            {
+              "q": "What's a good question to ask?",
+              "options": [
+                "Who is missing from the data?",
+                "How fast is it?",
+                "What colour is it?",
+                "Is it expensive?"
+              ],
+              "answer": 0,
+              "why": "Find the gaps."
+            }
+          ]
+        },
+        {
+          "title": "AI safety rules",
+          "slides": [
+            {
+              "title": "AI safety rules",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 1 · Lesson 5",
+                  "title": "AI safety rules",
+                  "subtitle": "Smart creators use AI safely.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Follow AI safety rules",
+                    "Protect your personal information",
+                    "Know when to ask an adult"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Age rules",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Many AI chatbots and image tools are for **ages 13+**. Under 13? Only use AI tools with a parent or your tutor, using the tools they set up."
+                },
+                {
+                  "type": "warning",
+                  "text": "Never lie about your age to sign up for anything."
+                }
+              ]
+            },
+            {
+              "title": "Golden rules",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Never share your full name, address, school, phone number or passwords with AI",
+                    "Never upload photos of yourself or others",
+                    "AI is not a friend or a doctor; talk to a trusted adult about feelings and worries",
+                    "If AI says something strange, scary or unkind, stop and tell an adult",
+                    "AI can be wrong. Check important facts."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "What you type into some AI tools may be saved and used to improve them. That's why we keep personal info out!"
+                }
+              ]
+            },
+            {
+              "title": "Be kind and honest",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Don't use AI to make fake pictures of real people",
+                    "Don't use AI to bully or trick anyone",
+                    "Tell your teacher when you've used AI for schoolwork"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A good test: 'Would I be happy if my parent saw what I typed?'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Safety poster",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Safety poster",
+                  "text": "Make an AI safety poster.",
+                  "steps": [
+                    "Choose your 5 most important AI safety rules.",
+                    "Make a poster (paper or Canva with a parent's OK).",
+                    "Add a picture or icon for each rule.",
+                    "Explain your poster to your family."
+                  ],
+                  "deliverable": "Your AI safety poster."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **AI safety rules**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "2Dffr6OjToI",
+                  "caption": "ARTIFICIAL INTELLIGENCE for Kids 🤖 What is AI and How to Use It Safely 🔎 — Smile and Learn - English"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Follow AI safety rules",
+                    "Protect your personal information",
+                    "Know when to ask an adult"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Many AI tools are 13+; under 13 only with a parent or tutor",
+                    "Never share personal info or photos",
+                    "Tell an adult if anything feels wrong"
+                  ],
+                  "tips": [
+                    "Would you be happy for your parent to see it?"
+                  ],
+                  "next": "Next module: Prompt Power",
+                  "closing": "Module 1 complete! You know how AI thinks! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you never share with AI?",
+              "options": [
+                "Your address, school and passwords",
+                "Your favourite colour for a story",
+                "A made-up character name",
+                "A maths question"
+              ],
+              "answer": 0,
+              "why": "Keep personal info private."
+            },
+            {
+              "q": "Under 13, how should you use AI chatbots?",
+              "options": [
+                "Only with a parent or tutor",
+                "Alone, by lying about your age",
+                "Never ask anyone",
+                "Using a stranger's account"
+              ],
+              "answer": 0,
+              "why": "With a trusted adult."
+            },
+            {
+              "q": "If AI says something scary, what should you do?",
+              "options": [
+                "Stop and tell an adult",
+                "Keep chatting",
+                "Share it online",
+                "Hide it"
+              ],
+              "answer": 0,
+              "why": "Tell an adult."
+            },
+            {
+              "q": "Is AI a good replacement for a doctor or friend?",
+              "options": [
+                "No, talk to trusted people",
+                "Yes",
+                "Only on weekends",
+                "Only for big problems"
+              ],
+              "answer": 0,
+              "why": "Talk to real people."
+            },
+            {
+              "q": "Is it OK to make fake AI pictures of real people?",
+              "options": [
+                "No",
+                "Yes",
+                "Only friends",
+                "Only teachers"
+              ],
+              "answer": 0,
+              "why": "That can hurt people."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Prompt Power",
+      "summary": "What a prompt is, clear prompts, giving AI a role and examples, improving answers step by step, and fact-checking AI.",
+      "lessons": [
+        {
+          "title": "What is a prompt?",
+          "slides": [
+            {
+              "title": "What is a prompt?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 2 · Lesson 1",
+                  "title": "What is a prompt?",
+                  "subtitle": "The words you give AI decide what you get back.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what a prompt is",
+                    "Explain how chatbots create answers",
+                    "Write a first simple prompt"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Prompts",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **prompt** is the instruction or question you give an AI tool."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Prompt",
+                    "AI gives"
+                  ],
+                  "rows": [
+                    [
+                      "'Write a poem about rain'",
+                      "A poem"
+                    ],
+                    [
+                      "'Draw a cat astronaut'",
+                      "A picture"
+                    ],
+                    [
+                      "'Explain volcanoes simply'",
+                      "An explanation"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How chatbots answer",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Chatbots learned from huge amounts of text. They create answers by predicting which words are likely to come next."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Chatbots don't 'know' things like people do. They predict words, which is why they can sound confident and still be wrong!"
+                }
+              ]
+            },
+            {
+              "title": "Prompt practice",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use clear words",
+                    "Say what you want (a poem, a list, a story)",
+                    "Say who it's for (a 9-year-old, your class)"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only use AI chatbots your parent or tutor has set up for you. Keep personal info out of prompts."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Prompt starter",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Prompt starter",
+                  "text": "Write your first prompts.",
+                  "steps": [
+                    "Write 3 prompts on paper: one for a story, one for a list, one for an explanation.",
+                    "With your tutor or parent, try them in an approved AI tool.",
+                    "Did you get what you wanted?",
+                    "Write one thing you'd change."
+                  ],
+                  "deliverable": "Your 3 prompts and notes on the results."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What is a prompt?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Jcj0Zy0G2B8",
+                  "caption": "What Is an AI Prompt? A Simple Explanation for Kids — Jack Builds AI"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what a prompt is",
+                    "Explain how chatbots create answers",
+                    "Write a first simple prompt"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A prompt is your instruction to AI",
+                    "Chatbots predict likely next words",
+                    "Say what you want and who it's for"
+                  ],
+                  "tips": [
+                    "Write prompts on paper first."
+                  ],
+                  "next": "Next: Clear prompts get better answers",
+                  "closing": "Prompt starter! ✍️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a prompt?",
+              "options": [
+                "The instruction you give an AI tool",
+                "A type of computer",
+                "A video",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Your instruction."
+            },
+            {
+              "q": "How do chatbots create answers?",
+              "options": [
+                "By predicting likely next words",
+                "By reading your mind",
+                "By calling a person",
+                "By magic"
+              ],
+              "answer": 0,
+              "why": "Word prediction."
+            },
+            {
+              "q": "Can chatbots sound confident and be wrong?",
+              "options": [
+                "Yes",
+                "No, never",
+                "Only on Mondays",
+                "Only with maths"
+              ],
+              "answer": 0,
+              "why": "Always check."
+            },
+            {
+              "q": "What should a prompt say?",
+              "options": [
+                "What you want and who it's for",
+                "Your address",
+                "Nothing",
+                "Random words"
+              ],
+              "answer": 0,
+              "why": "Be clear."
+            },
+            {
+              "q": "What should you keep out of prompts?",
+              "options": [
+                "Personal information",
+                "Story ideas",
+                "Questions",
+                "Topics"
+              ],
+              "answer": 0,
+              "why": "Stay private."
+            }
+          ]
+        },
+        {
+          "title": "Clear prompts get better answers",
+          "slides": [
+            {
+              "title": "Clear prompts get better answers",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 2 · Lesson 2",
+                  "title": "Clear prompts get better answers",
+                  "subtitle": "Be specific, get something great.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Make vague prompts clearer",
+                    "Add details: topic, length, style, audience",
+                    "Compare results"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Vague vs clear",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Vague",
+                    "Clear"
+                  ],
+                  "rows": [
+                    [
+                      "'Write a story'",
+                      "'Write a 100-word funny story about a cat who wants to be a footballer, for 9-year-olds'"
+                    ],
+                    [
+                      "'Tell me about space'",
+                      "'Give me 5 fun facts about Mars for a school poster'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "The more clearly you say what you want, the better the answer."
+                }
+              ]
+            },
+            {
+              "title": "The TLSA checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "**T**opic: what is it about?",
+                    "**L**ength: how long?",
+                    "**S**tyle: funny, serious, rhyming?",
+                    "**A**udience: who is it for?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Add the format too: a list, a table, a poem, 3 bullet points."
+                }
+              ]
+            },
+            {
+              "title": "Compare",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Two prompts",
+                  "text": "'Write a poem' → a random poem. 'Write a 4-line rhyming poem about Lagos traffic, funny, for kids' → just what you wanted!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professionals who write prompts for work test and compare many versions!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Upgrade challenge",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Upgrade challenge",
+                  "text": "Turn vague prompts into clear ones.",
+                  "steps": [
+                    "Take 3 vague prompts: 'write a story', 'tell me about animals', 'make a quiz'.",
+                    "Upgrade each using TLSA.",
+                    "With your tutor or parent, try the vague and clear versions.",
+                    "Write which answers were better and why."
+                  ],
+                  "deliverable": "Your before-and-after prompts and comparison."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Clear prompts get better answers**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "YDhnf8erdz8",
+                  "caption": "What is a prompt and how do I write one? — Microsoft Copilot"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make vague prompts clearer",
+                    "Add details: topic, length, style, audience",
+                    "Compare results"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Clear prompts beat vague prompts",
+                    "Topic, length, style, audience (TLSA)",
+                    "Add a format: list, table, poem"
+                  ],
+                  "tips": [
+                    "Use TLSA every time."
+                  ],
+                  "next": "Next: Giving AI a role and examples",
+                  "closing": "Clarity king/queen! 👑"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which prompt is clearer?",
+              "options": [
+                "'Give me 5 fun facts about Mars for kids'",
+                "'Space'",
+                "'Tell me stuff'",
+                "'Hi'"
+              ],
+              "answer": 0,
+              "why": "Specific and clear."
+            },
+            {
+              "q": "What does the A in TLSA stand for?",
+              "options": [
+                "Audience",
+                "Animal",
+                "Answer",
+                "Apple"
+              ],
+              "answer": 0,
+              "why": "Who it's for."
+            },
+            {
+              "q": "What does the L in TLSA stand for?",
+              "options": [
+                "Length",
+                "Language",
+                "Lesson",
+                "Letter"
+              ],
+              "answer": 0,
+              "why": "How long."
+            },
+            {
+              "q": "Why add a format like 'a table'?",
+              "options": [
+                "So the answer comes the way you want",
+                "To slow it down",
+                "No reason",
+                "To confuse the AI"
+              ],
+              "answer": 0,
+              "why": "Format shapes output."
+            },
+            {
+              "q": "Clear prompts usually give…",
+              "options": [
+                "Better answers",
+                "Worse answers",
+                "No answers",
+                "Random answers"
+              ],
+              "answer": 0,
+              "why": "Clear in, good out."
+            }
+          ]
+        },
+        {
+          "title": "Giving AI a role and examples",
+          "slides": [
+            {
+              "title": "Giving AI a role and examples",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 2 · Lesson 3",
+                  "title": "Giving AI a role and examples",
+                  "subtitle": "Tell AI who to be and show it what you want.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Give AI a role",
+                    "Use examples in prompts",
+                    "Combine role, task and examples"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Give it a role",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You can tell AI to act as someone: 'You are a friendly science teacher' or 'You are a quiz host'."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Answer style"
+                  ],
+                  "rows": [
+                    [
+                      "'A friendly science teacher'",
+                      "Simple, helpful explanations"
+                    ],
+                    [
+                      "'A sports commentator'",
+                      "Exciting, fast descriptions"
+                    ],
+                    [
+                      "'A poet'",
+                      "Creative, rhyming words"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Show examples",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Giving 1–3 examples helps AI copy your style."
+                },
+                {
+                  "type": "code",
+                  "text": "Make 3 more riddles like these:\n1. What has keys but can't open locks? A piano.\n2. What has hands but can't clap? A clock."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Giving examples in a prompt is called 'few-shot prompting'. It's a real technique professionals use!"
+                }
+              ]
+            },
+            {
+              "title": "Put it together",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Role**: 'You are a friendly quiz host.'",
+                    "**Task**: 'Make 5 quiz questions about the solar system.'",
+                    "**Details**: 'For 10-year-olds, multiple choice, with answers.'",
+                    "**Example**: 'Like this: Which planet is red? a) Mars b) Venus…'"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Role + task + details + example = a super prompt!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Super prompt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Super prompt",
+                  "text": "Build a super prompt.",
+                  "steps": [
+                    "Choose a task: a quiz, riddles or a short story.",
+                    "Write a prompt with role, task, details and an example.",
+                    "With your tutor or parent, try it in an approved AI tool.",
+                    "Compare it to a prompt with no role or example."
+                  ],
+                  "deliverable": "Your super prompt and comparison."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Giving AI a role and examples**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "VwmWGuDurcc",
+                  "caption": "What Is an AI Prompt? Simple examples of inputs to LLMs — Cribl"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Give AI a role",
+                    "Use examples in prompts",
+                    "Combine role, task and examples"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Give AI a role to shape the style",
+                    "Examples help AI copy what you want",
+                    "Role + task + details + example"
+                  ],
+                  "tips": [
+                    "One good example is worth a lot."
+                  ],
+                  "next": "Next: Improving answers step by step",
+                  "closing": "Super prompter! 🦸"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does giving AI a role do?",
+              "options": [
+                "Shapes the style of the answer",
+                "Changes your computer",
+                "Deletes the chat",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Roles shape style."
+            },
+            {
+              "q": "What is 'few-shot prompting'?",
+              "options": [
+                "Giving examples in your prompt",
+                "Taking photos",
+                "A game",
+                "Typing fast"
+              ],
+              "answer": 0,
+              "why": "Examples in prompts."
+            },
+            {
+              "q": "Which is a role?",
+              "options": [
+                "'You are a friendly science teacher'",
+                "'5 questions'",
+                "'For kids'",
+                "'Make it short'"
+              ],
+              "answer": 0,
+              "why": "Who the AI acts as."
+            },
+            {
+              "q": "What makes a super prompt?",
+              "options": [
+                "Role + task + details + example",
+                "Just one word",
+                "Only emojis",
+                "Your password"
+              ],
+              "answer": 0,
+              "why": "All four parts."
+            },
+            {
+              "q": "How many examples are often enough?",
+              "options": [
+                "1–3",
+                "100",
+                "0 always",
+                "1,000"
+              ],
+              "answer": 0,
+              "why": "A few is plenty."
+            }
+          ]
+        },
+        {
+          "title": "Improving answers step by step",
+          "slides": [
+            {
+              "title": "Improving answers step by step",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 2 · Lesson 4",
+                  "title": "Improving answers step by step",
+                  "subtitle": "Your first answer is just the start!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Ask follow-up questions",
+                    "Give feedback to improve answers",
+                    "Break big tasks into steps"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Follow up",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "If the first answer isn't perfect, **keep going**. Tell the AI what to change."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Feedback",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "'Make it shorter'",
+                      "Cuts it down"
+                    ],
+                    [
+                      "'Make it funnier'",
+                      "Changes the style"
+                    ],
+                    [
+                      "'Explain step 2 more simply'",
+                      "Clears up confusion"
+                    ],
+                    [
+                      "'Give 3 different options'",
+                      "More choices"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Step by step",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Big task? Break it up!",
+                    "Step 1: 'Give me 5 ideas for a story'",
+                    "Step 2: 'Write a plan for idea 3'",
+                    "Step 3: 'Write the opening paragraph'",
+                    "Step 4: you write the rest, using your own ideas!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Asking AI to 'think step by step' often helps it give better answers to tricky questions."
+                }
+              ]
+            },
+            {
+              "title": "You're the boss",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Your ideas first",
+                  "text": "Use AI to brainstorm or check, but make the final choices yourself. Your ideas and voice make your work special!"
+                },
+                {
+                  "type": "tip",
+                  "text": "If you keep getting bad answers, start a new chat with a clearer prompt."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Improve it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Improve it",
+                  "text": "Improve an answer in steps.",
+                  "steps": [
+                    "With your tutor or parent, ask an approved AI for a short story idea.",
+                    "Give at least 3 pieces of feedback to improve it.",
+                    "Write down each change.",
+                    "Then write your own ending, without AI!"
+                  ],
+                  "deliverable": "Your prompt chain and your own ending."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Improving answers step by step**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ItXBD0yK0nU",
+                  "caption": "Creating Effective Prompts — UDC Library"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask follow-up questions",
+                    "Give feedback to improve answers",
+                    "Break big tasks into steps"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Give feedback to improve answers",
+                    "Break big tasks into steps",
+                    "You make the final choices"
+                  ],
+                  "tips": [
+                    "Start fresh if a chat goes wrong."
+                  ],
+                  "next": "Next: Fact-checking AI",
+                  "closing": "Prompt improver! 🔧"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you do if the first answer isn't great?",
+              "options": [
+                "Give feedback and ask again",
+                "Give up",
+                "Shout at the computer",
+                "Copy it anyway"
+              ],
+              "answer": 0,
+              "why": "Keep improving."
+            },
+            {
+              "q": "What does 'make it shorter' do?",
+              "options": [
+                "Cuts the answer down",
+                "Deletes it",
+                "Makes it longer",
+                "Changes language"
+              ],
+              "answer": 0,
+              "why": "Simple feedback."
+            },
+            {
+              "q": "Why break big tasks into steps?",
+              "options": [
+                "It gives better results",
+                "It's slower for no reason",
+                "AI requires it",
+                "To confuse AI"
+              ],
+              "answer": 0,
+              "why": "Steps help."
+            },
+            {
+              "q": "Who should make final choices in your work?",
+              "options": [
+                "You",
+                "The AI",
+                "A stranger",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "You're the boss."
+            },
+            {
+              "q": "What can help AI with tricky questions?",
+              "options": [
+                "Asking it to think step by step",
+                "Typing in capitals",
+                "Using no words",
+                "Closing the app"
+              ],
+              "answer": 0,
+              "why": "Step by step."
+            }
+          ]
+        },
+        {
+          "title": "Fact-checking AI",
+          "slides": [
+            {
+              "title": "Fact-checking AI",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 2 · Lesson 5",
+                  "title": "Fact-checking AI",
+                  "subtitle": "AI can make things up. Be a fact detective!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain AI 'hallucinations'",
+                    "Check AI facts with trusted sources",
+                    "Decide when to trust AI"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AI makes mistakes",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Sometimes AI gives answers that sound true but are **false**. This is called a **hallucination**."
+                },
+                {
+                  "type": "example",
+                  "title": "Made-up facts",
+                  "text": "AI might invent a book that doesn't exist, a wrong date, or a fake quote, and sound totally sure!"
+                }
+              ]
+            },
+            {
+              "title": "Check it",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Spot the facts: names, numbers, dates, quotes.",
+                    "Check them in 2 trusted sources (encyclopaedias, official websites, your textbook).",
+                    "Ask a teacher or parent if unsure.",
+                    "If you can't confirm it, don't use it."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Trusted sources include official sites (often ending in .gov or .edu), well-known encyclopaedias and your school books."
+                }
+              ]
+            },
+            {
+              "title": "When to trust AI",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Good for",
+                    "Be careful with"
+                  ],
+                  "rows": [
+                    [
+                      "Brainstorming ideas",
+                      "Facts, dates and numbers"
+                    ],
+                    [
+                      "Explaining things simply",
+                      "Health or safety advice"
+                    ],
+                    [
+                      "Practice questions",
+                      "News and current events"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Even expert AI tools are wrong sometimes. Checking is what smart people do!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Fact detective",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Fact detective",
+                  "text": "Check AI facts.",
+                  "steps": [
+                    "With your tutor or parent, ask an approved AI for 5 facts about an animal.",
+                    "Check each fact in 2 trusted sources.",
+                    "Mark each: ✅ true, ❌ false, ❓ can't confirm.",
+                    "Share your results."
+                  ],
+                  "deliverable": "Your fact-check table."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Fact-checking AI**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "_An5yjX_Bb4",
+                  "caption": "Why AI Chatbots Make Things Up: Hallucinations Explained (Lesson 6) — The Knowledge Jar"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain AI 'hallucinations'",
+                    "Check AI facts with trusted sources",
+                    "Decide when to trust AI"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "AI can 'hallucinate' false answers",
+                    "Check facts in 2 trusted sources",
+                    "Great for ideas; careful with facts"
+                  ],
+                  "tips": [
+                    "Can't confirm it? Don't use it."
+                  ],
+                  "next": "Next module: Create with AI",
+                  "closing": "Module 2 complete! You're a prompt pro and fact detective! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an AI 'hallucination'?",
+              "options": [
+                "A false answer that sounds true",
+                "A dream",
+                "A picture",
+                "A virus"
+              ],
+              "answer": 0,
+              "why": "Confident but wrong."
+            },
+            {
+              "q": "How many trusted sources should you check?",
+              "options": [
+                "At least 2",
+                "0",
+                "Only the AI",
+                "1 random website"
+              ],
+              "answer": 0,
+              "why": "Double-check."
+            },
+            {
+              "q": "What is AI good for?",
+              "options": [
+                "Brainstorming ideas",
+                "Medical advice alone",
+                "Guaranteed facts",
+                "Replacing teachers"
+              ],
+              "answer": 0,
+              "why": "Ideas and explanations."
+            },
+            {
+              "q": "What if you can't confirm a fact?",
+              "options": [
+                "Don't use it",
+                "Use it anyway",
+                "Make it bold",
+                "Share it everywhere"
+              ],
+              "answer": 0,
+              "why": "Unconfirmed = don't use."
+            },
+            {
+              "q": "Which is a trusted source?",
+              "options": [
+                "A well-known encyclopaedia",
+                "A random comment",
+                "A rumour",
+                "A meme"
+              ],
+              "answer": 0,
+              "why": "Use reliable sources."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Create with AI",
+      "summary": "Stories and comics, pictures, music and sound, video, and giving credit and being honest.",
+      "lessons": [
+        {
+          "title": "Stories and comics",
+          "slides": [
+            {
+              "title": "Stories and comics",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 3 · Lesson 1",
+                  "title": "Stories and comics",
+                  "subtitle": "Team up with AI to tell amazing stories.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use AI to brainstorm story ideas",
+                    "Keep your own voice",
+                    "Plan a comic with AI's help"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AI as a helper",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "AI can help you **brainstorm**, but the best stories have **your** ideas and voice."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Use AI for…",
+                    "Do it yourself…"
+                  ],
+                  "rows": [
+                    [
+                      "Story ideas and names",
+                      "Choosing your favourite"
+                    ],
+                    [
+                      "Ideas when you're stuck",
+                      "Writing the main story"
+                    ],
+                    [
+                      "Checking spelling",
+                      "Your jokes and feelings"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Comic planning",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask AI: 'Give me 5 ideas for a comic about a robot chef'",
+                    "Pick one and plan 4–6 panels yourself",
+                    "Write the speech bubbles yourself",
+                    "Draw it (or build it in Canva)"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Comics tell stories with pictures and few words. Every panel should move the story forward!"
+                }
+              ]
+            },
+            {
+              "title": "Your voice",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Make it yours",
+                  "text": "AI suggests 'a robot chef'. You make him a jollof-loving robot who burns everything except rice. That's YOUR story!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Read your story aloud. Does it sound like you?"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Comic creator",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Comic creator",
+                  "text": "Make a 4–6 panel comic.",
+                  "steps": [
+                    "With your tutor or parent, ask an approved AI for 5 comic ideas.",
+                    "Pick one and change it to make it your own.",
+                    "Plan and draw your comic, writing the words yourself.",
+                    "Write one line saying how you used AI."
+                  ],
+                  "deliverable": "Your comic and your AI-use note."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Stories and comics**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Tj_omAfubRE",
+                  "caption": "How ChatGPT Works | How AI Works #4 — SimplyDrawn"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use AI to brainstorm story ideas",
+                    "Keep your own voice",
+                    "Plan a comic with AI's help"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "AI helps brainstorm; you write the story",
+                    "Plan panels and speech bubbles yourself",
+                    "Make it sound like you"
+                  ],
+                  "tips": [
+                    "Read it aloud."
+                  ],
+                  "next": "Next: Pictures",
+                  "closing": "Story creator! 📚"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is AI good for in stories?",
+              "options": [
+                "Brainstorming ideas",
+                "Writing everything for you",
+                "Copying famous books",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "A helper, not the author."
+            },
+            {
+              "q": "Who should write the main story?",
+              "options": [
+                "You",
+                "The AI only",
+                "A stranger",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Your voice matters."
+            },
+            {
+              "q": "What makes a comic panel good?",
+              "options": [
+                "It moves the story forward",
+                "It has no picture",
+                "It repeats the last panel",
+                "It's empty"
+              ],
+              "answer": 0,
+              "why": "Every panel counts."
+            },
+            {
+              "q": "How can you make an AI idea your own?",
+              "options": [
+                "Change it with your own details",
+                "Copy it exactly",
+                "Delete it",
+                "Ignore it"
+              ],
+              "answer": 0,
+              "why": "Add your twist."
+            },
+            {
+              "q": "What should you note at the end?",
+              "options": [
+                "How you used AI",
+                "Your password",
+                "Your address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Be honest."
+            }
+          ]
+        },
+        {
+          "title": "Pictures",
+          "slides": [
+            {
+              "title": "Pictures",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 3 · Lesson 2",
+                  "title": "Pictures",
+                  "subtitle": "Turn words into pictures with AI.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain how AI image tools work",
+                    "Write a good image prompt",
+                    "Use image tools safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Text to image",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**AI image tools** turn a description (prompt) into a picture. They learned from huge numbers of images and their descriptions."
+                },
+                {
+                  "type": "warning",
+                  "text": "Image tools are often 13+. Under 13? Use them only with a parent or tutor, in tools they approve (some school versions of design apps have this)."
+                }
+              ]
+            },
+            {
+              "title": "Image prompts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Subject",
+                      "'A cat astronaut'"
+                    ],
+                    [
+                      "Action",
+                      "'floating and eating pizza'"
+                    ],
+                    [
+                      "Place",
+                      "'inside a space station'"
+                    ],
+                    [
+                      "Style",
+                      "'cartoon, bright colours'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Full prompt",
+                  "text": "'A cat astronaut floating and eating pizza inside a space station, cartoon style, bright colours.'"
+                }
+              ]
+            },
+            {
+              "title": "Rules for AI pictures",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Never make pictures of real people (friends, celebrities, teachers)",
+                    "Don't make anything scary, violent or unkind",
+                    "AI pictures can have mistakes (extra fingers, weird text)",
+                    "Always say a picture was made with AI"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some artists worry that AI learned from their art without asking. That's why being honest and giving credit matters!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Picture prompts",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Picture prompts",
+                  "text": "Write image prompts.",
+                  "steps": [
+                    "Write 3 image prompts using subject, action, place and style.",
+                    "With your tutor or parent, try them in an approved tool.",
+                    "Spot any mistakes in the pictures.",
+                    "Label each picture 'Made with AI'."
+                  ],
+                  "deliverable": "Your prompts and labelled pictures."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Pictures**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "X994dDnmRmY",
+                  "caption": "Does AI Have Creativity and Imagination? — CodeAI"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain how AI image tools work",
+                    "Write a good image prompt",
+                    "Use image tools safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Image tools turn prompts into pictures",
+                    "Subject + action + place + style",
+                    "No real people; always label AI pictures"
+                  ],
+                  "tips": [
+                    "Add a style for better results."
+                  ],
+                  "next": "Next: Music and sound",
+                  "closing": "AI artist! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What do AI image tools do?",
+              "options": [
+                "Turn text prompts into pictures",
+                "Print photos",
+                "Fix computers",
+                "Play music"
+              ],
+              "answer": 0,
+              "why": "Text to image."
+            },
+            {
+              "q": "Which is part of a good image prompt?",
+              "options": [
+                "Style (e.g. cartoon)",
+                "Your password",
+                "Your address",
+                "Your age"
+              ],
+              "answer": 0,
+              "why": "Style helps."
+            },
+            {
+              "q": "Can you make AI pictures of real people?",
+              "options": [
+                "No",
+                "Yes",
+                "Only friends",
+                "Only famous people"
+              ],
+              "answer": 0,
+              "why": "Never make fakes of real people."
+            },
+            {
+              "q": "What mistakes can AI pictures have?",
+              "options": [
+                "Extra fingers or weird text",
+                "None ever",
+                "Only too much colour",
+                "They are always perfect"
+              ],
+              "answer": 0,
+              "why": "Check for errors."
+            },
+            {
+              "q": "What should you always say about AI pictures?",
+              "options": [
+                "That they were made with AI",
+                "That you drew them by hand",
+                "Nothing",
+                "That they are photos"
+              ],
+              "answer": 0,
+              "why": "Be honest."
+            }
+          ]
+        },
+        {
+          "title": "Music and sound",
+          "slides": [
+            {
+              "title": "Music and sound",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 3 · Lesson 3",
+                  "title": "Music and sound",
+                  "subtitle": "Make beats and sounds with a little AI help.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain how AI can make sound and music",
+                    "Mix AI ideas with your own creativity",
+                    "Respect music copyright"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AI and sound",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Generative AI** can create new things: text, pictures, and also **music and sounds**, by learning patterns from lots of examples."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "AI can…",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Suggest melodies",
+                      "A tune to hum"
+                    ],
+                    [
+                      "Make sound effects",
+                      "Rain, footsteps, beeps"
+                    ],
+                    [
+                      "Read text aloud",
+                      "A voice for a story"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "You + AI",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write your own lyrics or rhythm",
+                    "Use AI to suggest ideas or sounds",
+                    "Change and arrange them your way",
+                    "Record your own voice (with permission) for the best results"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Many AI music tools are 13+ or need accounts. Under 13, use only tools your parent or tutor sets up. Never copy famous songs or voices."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some AI tools can copy voices. That's why using someone's voice without permission is wrong."
+                }
+              ]
+            },
+            {
+              "title": "Copyright",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Respect creators",
+                  "text": "Songs belong to the people who made them. Use free, copyright-safe music, your own sounds, or tools your tutor recommends."
+                },
+                {
+                  "type": "tip",
+                  "text": "Make your own beat with claps, taps and table drums. It's 100% yours!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Sound studio",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Sound studio",
+                  "text": "Make a 30-second soundtrack.",
+                  "steps": [
+                    "Write a 4-line chorus about your favourite thing.",
+                    "Make a beat yourself (claps, taps, or a free beat-making tool your tutor approves).",
+                    "Optionally add an AI sound effect, with your tutor's help.",
+                    "Record it with a parent's OK."
+                  ],
+                  "deliverable": "Your 30-second soundtrack and lyrics."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Music and sound**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "7FONj91TBao",
+                  "caption": "What is Generative AI? How does it work? — Common Craft Explainer Videos"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain how AI can make sound and music",
+                    "Mix AI ideas with your own creativity",
+                    "Respect music copyright"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Generative AI can create sounds and music",
+                    "Mix AI ideas with your own creativity",
+                    "Respect copyright; never copy voices"
+                  ],
+                  "tips": [
+                    "Your own claps and taps make great beats."
+                  ],
+                  "next": "Next: Video",
+                  "closing": "Sound creator! 🎵"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What can generative AI create?",
+              "options": [
+                "Text, pictures and sounds",
+                "Only text",
+                "Only numbers",
+                "Nothing new"
+              ],
+              "answer": 0,
+              "why": "Many kinds of content."
+            },
+            {
+              "q": "Is it OK to copy someone's voice without permission?",
+              "options": [
+                "No",
+                "Yes",
+                "Only celebrities",
+                "Only friends"
+              ],
+              "answer": 0,
+              "why": "Always ask."
+            },
+            {
+              "q": "Who do songs belong to?",
+              "options": [
+                "The people who made them",
+                "Anyone online",
+                "Nobody",
+                "The AI"
+              ],
+              "answer": 0,
+              "why": "Respect creators."
+            },
+            {
+              "q": "Which music is safe to use?",
+              "options": [
+                "Your own or copyright-safe music",
+                "Any famous song",
+                "Film music",
+                "Songs from the radio"
+              ],
+              "answer": 0,
+              "why": "Copyright-safe only."
+            },
+            {
+              "q": "Under 13, which AI music tools can you use?",
+              "options": [
+                "Only ones your parent or tutor sets up",
+                "Any tool online",
+                "Tools that ask your age, by lying",
+                "Tools from strangers"
+              ],
+              "answer": 0,
+              "why": "With adult help."
+            }
+          ]
+        },
+        {
+          "title": "Video",
+          "slides": [
+            {
+              "title": "Video",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 3 · Lesson 4",
+                  "title": "Video",
+                  "subtitle": "AI can make video. Learn to make it and spot it.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain AI video and deepfakes",
+                    "Spot signs of AI-made video",
+                    "Use AI video ideas responsibly"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AI video",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "AI can now make videos from text, and even change faces and voices in videos. Fake videos of real people are called **deepfakes**."
+                },
+                {
+                  "type": "warning",
+                  "text": "Never make deepfakes of real people. It can hurt them and may even be against the law."
+                }
+              ]
+            },
+            {
+              "title": "Spot the fake",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Strange hands, eyes or teeth",
+                    "Mouths that don't match the words",
+                    "Weird blurry edges",
+                    "Things that melt or change shape",
+                    "Is it from a trusted source?",
+                    "Does it seem too shocking to be true?"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "AI videos are getting better fast, so checking the source matters more than looking for glitches!"
+                }
+              ]
+            },
+            {
+              "title": "Responsible use",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use AI for ideas: a storyboard, a script, a title",
+                    "Film your own footage",
+                    "Label anything AI-made",
+                    "Before sharing something shocking, check it first"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Stop, think, check. Then decide whether to share."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Real or AI?",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Real or AI?",
+                  "text": "Practise spotting AI video.",
+                  "steps": [
+                    "Watch the lesson video and note the warning signs.",
+                    "With a parent, look at 3 images or clips your tutor shares.",
+                    "Decide: real or AI? Write why.",
+                    "Check the answers with your tutor."
+                  ],
+                  "deliverable": "Your real-or-AI notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Video**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "J3gxHZGb0n8",
+                  "caption": "Real or AI? How to Spot Deepfakes and Fake Posts | Internet Safety for Middle School — Click Smart Kids"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain AI video and deepfakes",
+                    "Spot signs of AI-made video",
+                    "Use AI video ideas responsibly"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Deepfakes are fake videos of real people",
+                    "Check for glitches AND the source",
+                    "Never make deepfakes; label AI content"
+                  ],
+                  "tips": [
+                    "Stop, think, check."
+                  ],
+                  "next": "Next: Giving credit and being honest",
+                  "closing": "Fake spotter! 🕵️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a deepfake?",
+              "options": [
+                "A fake AI video of a real person",
+                "A deep swimming pool",
+                "A video game",
+                "A camera"
+              ],
+              "answer": 0,
+              "why": "Fake but realistic."
+            },
+            {
+              "q": "Is it OK to make deepfakes of real people?",
+              "options": [
+                "No",
+                "Yes",
+                "Only for jokes",
+                "Only teachers"
+              ],
+              "answer": 0,
+              "why": "It can hurt people."
+            },
+            {
+              "q": "Which is a sign of AI video?",
+              "options": [
+                "Mouths that don't match the words",
+                "Good lighting",
+                "A clear title",
+                "A long video"
+              ],
+              "answer": 0,
+              "why": "Lip-sync glitches."
+            },
+            {
+              "q": "What matters even more than glitches?",
+              "options": [
+                "Checking the source",
+                "The colour",
+                "The length",
+                "The music"
+              ],
+              "answer": 0,
+              "why": "Source matters."
+            },
+            {
+              "q": "Before sharing something shocking, you should…",
+              "options": [
+                "Check it first",
+                "Share it fast",
+                "Add more drama",
+                "Forward it to everyone"
+              ],
+              "answer": 0,
+              "why": "Stop, think, check."
+            }
+          ]
+        },
+        {
+          "title": "Giving credit and being honest",
+          "slides": [
+            {
+              "title": "Giving credit and being honest",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 3 · Lesson 5",
+                  "title": "Giving credit and being honest",
+                  "subtitle": "Great creators are honest creators.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain why honesty about AI matters",
+                    "Write an AI-use note",
+                    "Know your school's AI rules"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why honesty matters",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "If you use AI and pretend you did it all yourself, that's not fair to your teacher, your classmates, or you!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Learning happens when YOU do the thinking. If AI does it all, your brain misses out!"
+                }
+              ]
+            },
+            {
+              "title": "AI-use note",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Add a short note to any work where you used AI:"
+                },
+                {
+                  "type": "code",
+                  "text": "AI note: I used an AI chatbot to brainstorm 5 story ideas.\nI chose idea 3 and wrote the story myself."
+                },
+                {
+                  "type": "tip",
+                  "text": "Be specific: which tool, what you used it for, and what you did yourself."
+                }
+              ]
+            },
+            {
+              "title": "Rules to follow",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Follow your school's and teacher's AI rules",
+                    "Never hand in AI work as your own",
+                    "Give credit to artists, writers and musicians",
+                    "When unsure, ask your teacher"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Good vs not OK",
+                  "text": "Good: 'AI helped me check my spelling.' Not OK: AI wrote my essay and I put my name on it."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Honesty showcase",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Honesty showcase",
+                  "text": "Prepare your creations with AI notes.",
+                  "steps": [
+                    "Gather your comic, pictures and soundtrack from this module.",
+                    "Write an AI-use note for each one.",
+                    "Write 3 rules for honest AI use in your class.",
+                    "Share them with your tutor."
+                  ],
+                  "deliverable": "Your creations with AI-use notes and your 3 rules."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Giving credit and being honest**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "RskBarIH6wk",
+                  "caption": "Exploring the Ethics of AI with Students — ASCD"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain why honesty about AI matters",
+                    "Write an AI-use note",
+                    "Know your school's AI rules"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Be honest about using AI",
+                    "Write AI-use notes",
+                    "Follow your school's rules"
+                  ],
+                  "tips": [
+                    "When unsure, ask your teacher."
+                  ],
+                  "next": "Next module: Build Smart Projects",
+                  "closing": "Module 3 complete! You're an honest AI creator! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why be honest about using AI?",
+              "options": [
+                "It's fair, and learning happens when you think",
+                "It isn't important",
+                "To get in trouble",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Honesty and learning."
+            },
+            {
+              "q": "What goes in an AI-use note?",
+              "options": [
+                "The tool, what you used it for, and what you did",
+                "Your password",
+                "Nothing",
+                "Your address"
+              ],
+              "answer": 0,
+              "why": "Be specific."
+            },
+            {
+              "q": "Is it OK to hand in AI work as your own?",
+              "options": [
+                "No",
+                "Yes",
+                "Only homework",
+                "Only on Fridays"
+              ],
+              "answer": 0,
+              "why": "Never."
+            },
+            {
+              "q": "Which is an OK use of AI?",
+              "options": [
+                "Checking your spelling",
+                "Writing your whole essay",
+                "Copying art and saying you drew it",
+                "Cheating on a test"
+              ],
+              "answer": 0,
+              "why": "Helpers, not replacements."
+            },
+            {
+              "q": "What should you do if you're unsure about AI rules?",
+              "options": [
+                "Ask your teacher",
+                "Guess",
+                "Ignore the rules",
+                "Ask a stranger"
+              ],
+              "answer": 0,
+              "why": "Ask!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Build Smart Projects",
+      "summary": "A picture-sorting AI, AI inside Scratch, a helper bot for your school, an AI study buddy, and a class debate on what AI should do.",
+      "lessons": [
+        {
+          "title": "A picture-sorting AI",
+          "slides": [
+            {
+              "title": "A picture-sorting AI",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 4 · Lesson 1",
+                  "title": "A picture-sorting AI",
+                  "subtitle": "Build an AI that sorts things into groups.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a classification project",
+                    "Train and test a picture-sorter",
+                    "Measure how accurate it is"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sorting = classification",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When AI sorts things into groups, it's called **classification**."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Project idea",
+                    "Classes"
+                  ],
+                  "rows": [
+                    [
+                      "Recycling helper",
+                      "Plastic, paper, metal"
+                    ],
+                    [
+                      "Fruit checker",
+                      "Ripe banana, unripe banana"
+                    ],
+                    [
+                      "Sign language helper",
+                      "Hand signs A, B, C"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Accuracy",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Accuracy** = how often the AI is right."
+                },
+                {
+                  "type": "code",
+                  "text": "Correct guesses ÷ total tests × 100 = accuracy %\nExample: 17 ÷ 20 × 100 = 85%"
+                },
+                {
+                  "type": "tip",
+                  "text": "Test with examples the AI has NEVER seen. Otherwise it's not a fair test!"
+                }
+              ]
+            },
+            {
+              "title": "Make it real",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Pick a useful problem",
+                    "Collect 50+ examples per class",
+                    "Train in Teachable Machine",
+                    "Test 20 times and work out accuracy",
+                    "Improve and test again"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real recycling plants use AI cameras to sort rubbish!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Sorter project",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Sorter project",
+                  "text": "Build a picture-sorting AI.",
+                  "steps": [
+                    "Choose a sorting project with 3 classes.",
+                    "Collect examples and train in Teachable Machine (with a parent's OK for the webcam).",
+                    "Test 20 times and calculate the accuracy.",
+                    "Improve it and test again."
+                  ],
+                  "deliverable": "Your accuracy before and after improving."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **A picture-sorting AI**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Qb1U2TmUmGA",
+                  "caption": "Teachable Machine: Image Classification Tutorial — QA Underground"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a classification project",
+                    "Train and test a picture-sorter",
+                    "Measure how accurate it is"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Sorting into groups = classification",
+                    "Accuracy = correct ÷ total × 100",
+                    "Test with new examples"
+                  ],
+                  "tips": [
+                    "Test with things it hasn't seen."
+                  ],
+                  "next": "Next: AI inside Scratch",
+                  "closing": "AI builder! 🗂️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is classification?",
+              "options": [
+                "AI sorting things into groups",
+                "Making a class timetable",
+                "Drawing",
+                "Deleting files"
+              ],
+              "answer": 0,
+              "why": "Sorting into classes."
+            },
+            {
+              "q": "17 correct out of 20 is what accuracy?",
+              "options": [
+                "85%",
+                "17%",
+                "20%",
+                "100%"
+              ],
+              "answer": 0,
+              "why": "17 ÷ 20 × 100 = 85."
+            },
+            {
+              "q": "Why test with new examples?",
+              "options": [
+                "For a fair test",
+                "To cheat",
+                "It's faster",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "New data is fair."
+            },
+            {
+              "q": "Which could be a sorting project?",
+              "options": [
+                "Recycling helper",
+                "Writing a poem",
+                "Playing music",
+                "Sending email"
+              ],
+              "answer": 0,
+              "why": "Sort recycling."
+            },
+            {
+              "q": "What do you do after testing?",
+              "options": [
+                "Improve and test again",
+                "Give up",
+                "Delete it",
+                "Never test again"
+              ],
+              "answer": 0,
+              "why": "Keep improving."
+            }
+          ]
+        },
+        {
+          "title": "AI inside Scratch",
+          "slides": [
+            {
+              "title": "AI inside Scratch",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 4 · Lesson 2",
+                  "title": "AI inside Scratch",
+                  "subtitle": "Put your AI model into a game!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Connect an AI model to Scratch",
+                    "Use predictions to control sprites",
+                    "Build a simple AI game"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "AI + Scratch",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Some Scratch versions can use AI models you've trained. Your tutor will share the tool to use (for example Machine Learning for Kids or a Teachable Machine Scratch extension)."
+                },
+                {
+                  "type": "warning",
+                  "text": "Your tutor sets up any accounts. Don't create accounts on your own."
+                }
+              ]
+            },
+            {
+              "title": "How it works",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Train a model (e.g. hand signs: rock, paper, scissors).",
+                    "Load it in the Scratch tool.",
+                    "Use the AI blocks: 'when model detects rock'.",
+                    "Make sprites react to the prediction."
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nforever\n  if <(prediction) = [rock]> then\n    say [Rock! 🪨]\n  end\nend"
+                }
+              ]
+            },
+            {
+              "title": "Game ideas",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Rock, paper, scissors vs the computer",
+                    "Move a sprite with hand signs",
+                    "A quiz where you hold up answer cards",
+                    "A pet that reacts to your thumbs up"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Add a 'nothing' class so your sprite doesn't react when you're not doing anything!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! AI game",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "AI game",
+                  "text": "Build an AI-powered Scratch game.",
+                  "steps": [
+                    "Use the tool your tutor sets up.",
+                    "Train a model with 3 hand signs and 'nothing'.",
+                    "Make a sprite react to each sign.",
+                    "Add a score or a win message."
+                  ],
+                  "deliverable": "Your AI Scratch game."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **AI inside Scratch**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "AJpwoWXIKSk",
+                  "caption": "How to Use Teachable Machine in Scratch | RAISE Playground Tutorial | AI Project for Kids — Kodex Academy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Connect an AI model to Scratch",
+                    "Use predictions to control sprites",
+                    "Build a simple AI game"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "AI models can power Scratch games",
+                    "Use AI blocks to react to predictions",
+                    "Add a 'nothing' class"
+                  ],
+                  "tips": [
+                    "Good lighting helps your webcam model."
+                  ],
+                  "next": "Next: A helper bot for your school",
+                  "closing": "AI game maker! 🎮"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What can AI add to a Scratch game?",
+              "options": [
+                "Reactions to things like hand signs",
+                "Nothing",
+                "Only colours",
+                "Only sounds"
+              ],
+              "answer": 0,
+              "why": "AI-powered controls."
+            },
+            {
+              "q": "Who sets up accounts for AI Scratch tools?",
+              "options": [
+                "Your tutor",
+                "You alone",
+                "A stranger",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Tutors set them up."
+            },
+            {
+              "q": "What does 'when model detects rock' do?",
+              "options": [
+                "Runs code when the AI sees 'rock'",
+                "Deletes the model",
+                "Draws a rock",
+                "Plays music"
+              ],
+              "answer": 0,
+              "why": "Reacts to predictions."
+            },
+            {
+              "q": "Why add a 'nothing' class?",
+              "options": [
+                "So sprites don't react to nothing",
+                "To slow it down",
+                "It's required",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Avoid false reactions."
+            },
+            {
+              "q": "Which is an AI game idea?",
+              "options": [
+                "Rock, paper, scissors vs the computer",
+                "A paper book",
+                "A calculator",
+                "A clock"
+              ],
+              "answer": 0,
+              "why": "Classic AI game."
+            }
+          ]
+        },
+        {
+          "title": "A helper bot for your school",
+          "slides": [
+            {
+              "title": "A helper bot for your school",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 4 · Lesson 3",
+                  "title": "A helper bot for your school",
+                  "subtitle": "Make a bot that understands what people type.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain how text classification works",
+                    "Train a model on example sentences",
+                    "Build a simple helper bot"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Text AI",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "AI can also sort **words**. Give it example sentences for each group, and it learns to understand new ones."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Class",
+                    "Example sentences"
+                  ],
+                  "rows": [
+                    [
+                      "Lunch",
+                      "'What's for lunch?', 'Is there rice today?'"
+                    ],
+                    [
+                      "Timetable",
+                      "'When is maths?', 'What's next?'"
+                    ],
+                    [
+                      "Library",
+                      "'When does the library open?'"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Build it",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Choose 3–4 topics your bot helps with.",
+                    "Write 10+ example questions for each.",
+                    "Train the model (in the tool your tutor sets up).",
+                    "In Scratch, make your bot reply to each topic."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real customer-help chatbots started with simple topic sorting just like this!"
+                }
+              ]
+            },
+            {
+              "title": "Test and improve",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask questions in new ways",
+                    "If it's wrong, add more examples",
+                    "Add a reply for 'I don't understand'"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Your bot should never ask for personal information."
+                }
+              ]
+            },
+            {
+              "title": "Try it! School helper",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "School helper",
+                  "text": "Build a school helper bot.",
+                  "steps": [
+                    "Choose 3 topics (e.g. lunch, timetable, clubs).",
+                    "Write 10 example questions for each.",
+                    "Train it and build the replies in Scratch.",
+                    "Test it with 10 new questions from family."
+                  ],
+                  "deliverable": "Your helper bot and test results."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **A helper bot for your school**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "PNKGAMBGVWg",
+                  "caption": "Smart Classroom - a Machine Learning for Kids project — Dale Lane"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain how text classification works",
+                    "Train a model on example sentences",
+                    "Build a simple helper bot"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "AI can classify text",
+                    "10+ examples per topic",
+                    "Test with new questions and improve"
+                  ],
+                  "tips": [
+                    "Ask your questions in different ways."
+                  ],
+                  "next": "Next: An AI study buddy",
+                  "closing": "Bot builder! 🤖"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a text classifier do?",
+              "options": [
+                "Sorts sentences into groups",
+                "Draws pictures",
+                "Plays music",
+                "Takes photos"
+              ],
+              "answer": 0,
+              "why": "Text sorting."
+            },
+            {
+              "q": "How many examples per topic is a good start?",
+              "options": [
+                "10+",
+                "1",
+                "0",
+                "1,000,000"
+              ],
+              "answer": 0,
+              "why": "10 or more."
+            },
+            {
+              "q": "What should the bot do when it doesn't understand?",
+              "options": [
+                "Say it doesn't understand",
+                "Guess wildly",
+                "Crash",
+                "Ask for your address"
+              ],
+              "answer": 0,
+              "why": "Be honest."
+            },
+            {
+              "q": "Should your bot ask for personal information?",
+              "options": [
+                "No",
+                "Yes",
+                "Only names",
+                "Only addresses"
+              ],
+              "answer": 0,
+              "why": "Never."
+            },
+            {
+              "q": "How do you improve a wrong bot?",
+              "options": [
+                "Add more examples",
+                "Delete it",
+                "Use fewer examples",
+                "Ignore it"
+              ],
+              "answer": 0,
+              "why": "More data."
+            }
+          ]
+        },
+        {
+          "title": "An AI study buddy",
+          "slides": [
+            {
+              "title": "An AI study buddy",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 4 · Lesson 4",
+                  "title": "An AI study buddy",
+                  "subtitle": "Use AI to learn more, not to do less.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use AI to quiz yourself",
+                    "Ask AI to explain things simply",
+                    "Avoid letting AI do your homework"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Learn with AI",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Good study prompts",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "'Quiz me with 5 questions on fractions'",
+                      "Practice"
+                    ],
+                    [
+                      "'Explain photosynthesis like I'm 10'",
+                      "Simple explanations"
+                    ],
+                    [
+                      "'Check my answer: 3/4 + 1/4 = 1'",
+                      "Feedback"
+                    ],
+                    [
+                      "'Give me a hint, not the answer'",
+                      "Thinking help"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Use only AI tools your parent or tutor has set up for you."
+                }
+              ]
+            },
+            {
+              "title": "Not OK",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Copying AI answers for homework",
+                    "Asking AI to write your essay",
+                    "Using AI in a test without permission"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "A study buddy helps **you** think. It doesn't think **for** you!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Research on learning shows that testing yourself is one of the best ways to remember things!"
+                }
+              ]
+            },
+            {
+              "title": "Make a study plan",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Pick a topic you find tricky",
+                    "Ask for a simple explanation",
+                    "Ask for 5 practice questions",
+                    "Answer them yourself",
+                    "Ask AI to check, then check with your notes too"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask for hints, not answers!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Study session",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Study session",
+                  "text": "Have a study session with AI.",
+                  "steps": [
+                    "Choose a school topic you find tricky.",
+                    "With your tutor or parent, use an approved AI to get an explanation and 5 practice questions.",
+                    "Answer them yourself without help.",
+                    "Check your answers and write what you learned."
+                  ],
+                  "deliverable": "Your study session notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **An AI study buddy**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Ou-vn7oJlR8",
+                  "caption": "Ways AI can help with your studies | AI for Students | Google — Grow with Google"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use AI to quiz yourself",
+                    "Ask AI to explain things simply",
+                    "Avoid letting AI do your homework"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Use AI to quiz yourself and explain things",
+                    "Ask for hints, not answers",
+                    "Never copy AI for homework"
+                  ],
+                  "tips": [
+                    "Test yourself. It works!"
+                  ],
+                  "next": "Next: Should AI do that?",
+                  "closing": "Smart studier! 📖"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a good study prompt?",
+              "options": [
+                "'Quiz me with 5 questions on fractions'",
+                "'Do my homework'",
+                "'Write my essay'",
+                "'Give me all the test answers'"
+              ],
+              "answer": 0,
+              "why": "Practice helps learning."
+            },
+            {
+              "q": "What should a study buddy do?",
+              "options": [
+                "Help you think",
+                "Think for you",
+                "Do your tests",
+                "Write your essays"
+              ],
+              "answer": 0,
+              "why": "You do the thinking."
+            },
+            {
+              "q": "What's a smart thing to ask for?",
+              "options": [
+                "A hint, not the answer",
+                "The full answer to copy",
+                "Someone else's homework",
+                "Test answers"
+              ],
+              "answer": 0,
+              "why": "Hints build skills."
+            },
+            {
+              "q": "Is testing yourself a good way to learn?",
+              "options": [
+                "Yes, one of the best",
+                "No",
+                "Only for maths",
+                "Only for adults"
+              ],
+              "answer": 0,
+              "why": "Self-testing works."
+            },
+            {
+              "q": "Is it OK to use AI in a test without permission?",
+              "options": [
+                "No",
+                "Yes",
+                "Only hard tests",
+                "Only easy tests"
+              ],
+              "answer": 0,
+              "why": "Never without permission."
+            }
+          ]
+        },
+        {
+          "title": "Should AI do that?",
+          "slides": [
+            {
+              "title": "Should AI do that?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 4 · Lesson 5",
+                  "title": "Should AI do that?",
+                  "subtitle": "A class debate on what AI should and shouldn't do.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Give reasons for and against AI uses",
+                    "Listen respectfully to other views",
+                    "Form your own opinion"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Big questions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Should AI mark your homework?",
+                    "Should AI choose who gets a job?",
+                    "Should AI drive cars?",
+                    "Should AI make art for competitions?",
+                    "Should AI decide what videos you see?"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "There's often no single right answer. Good thinkers look at **both sides**."
+                }
+              ]
+            },
+            {
+              "title": "Debate rules",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Give a reason for your opinion",
+                    "Use an example",
+                    "Listen without interrupting",
+                    "Disagree with ideas, not people",
+                    "It's OK to change your mind!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use 'I think… because…' to share your view."
+                }
+              ]
+            },
+            {
+              "title": "Think about",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Question",
+                    "Why it matters"
+                  ],
+                  "rows": [
+                    [
+                      "Is it fair?",
+                      "Bias could hurt people"
+                    ],
+                    [
+                      "Who is responsible if it's wrong?",
+                      "Someone must fix mistakes"
+                    ],
+                    [
+                      "Should a human check it?",
+                      "People can catch AI errors"
+                    ],
+                    [
+                      "Who benefits?",
+                      "Is it helping everyone?"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Governments around the world are making rules about what AI should and shouldn't do!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Debate prep",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Debate prep",
+                  "text": "Prepare for the class debate.",
+                  "steps": [
+                    "Choose one big question.",
+                    "Write 2 reasons FOR and 2 reasons AGAINST.",
+                    "Decide your opinion and write 'I think… because…'.",
+                    "Take part in the class debate."
+                  ],
+                  "deliverable": "Your debate notes and opinion."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Should AI do that?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "2E7l1hdjHsg",
+                  "caption": "Does AI make better decisions than humans? Thinking Ethics of AI — UNESCO"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Give reasons for and against AI uses",
+                    "Listen respectfully to other views",
+                    "Form your own opinion"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Look at both sides",
+                    "Fairness, responsibility, human checks",
+                    "Disagree with ideas, not people"
+                  ],
+                  "tips": [
+                    "'I think… because…'"
+                  ],
+                  "next": "Next module: Your AI Project",
+                  "closing": "Module 4 complete! You build smart projects and think about AI wisely! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What do good thinkers do in a debate?",
+              "options": [
+                "Look at both sides",
+                "Shout loudest",
+                "Never listen",
+                "Insult people"
+              ],
+              "answer": 0,
+              "why": "Both sides."
+            },
+            {
+              "q": "How should you disagree?",
+              "options": [
+                "With ideas, not people",
+                "By being rude",
+                "By interrupting",
+                "By leaving"
+              ],
+              "answer": 0,
+              "why": "Respect people."
+            },
+            {
+              "q": "Why might a human need to check AI decisions?",
+              "options": [
+                "People can catch AI errors",
+                "Humans are slower",
+                "No reason",
+                "AI is always right"
+              ],
+              "answer": 0,
+              "why": "Human checks help."
+            },
+            {
+              "q": "Is it OK to change your mind?",
+              "options": [
+                "Yes",
+                "No, never",
+                "Only adults can",
+                "Only on Fridays"
+              ],
+              "answer": 0,
+              "why": "Good thinkers can."
+            },
+            {
+              "q": "What sentence helps you share a view?",
+              "options": [
+                "'I think… because…'",
+                "'You're wrong!'",
+                "'Whatever.'",
+                "'No.'"
+              ],
+              "answer": 0,
+              "why": "Give reasons."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Your AI Project",
+      "summary": "Find a problem, plan, build, test, and showcase day.",
+      "lessons": [
+        {
+          "title": "Find a problem",
+          "slides": [
+            {
+              "title": "Find a problem",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 5 · Lesson 1",
+                  "title": "Find a problem",
+                  "subtitle": "Great AI projects solve real problems.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Find problems around you",
+                    "Decide if AI can help",
+                    "Choose a project idea"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Look around",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "At home: 'I can't find my things'",
+                    "At school: 'Sorting lost property takes ages'",
+                    "In your community: 'Rubbish isn't sorted for recycling'",
+                    "For a friend: 'Learning a new language is hard'"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Start with a **problem**, not with the technology."
+                }
+              ]
+            },
+            {
+              "title": "Can AI help?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "AI is good at…",
+                    "Example project"
+                  ],
+                  "rows": [
+                    [
+                      "Sorting pictures",
+                      "Recycling sorter"
+                    ],
+                    [
+                      "Understanding text",
+                      "A school FAQ bot"
+                    ],
+                    [
+                      "Recognising sounds",
+                      "A clap-controlled game"
+                    ],
+                    [
+                      "Practice and quizzes",
+                      "A spelling quiz helper"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If a simple non-AI solution works better, that's OK too!"
+                }
+              ]
+            },
+            {
+              "title": "Choose",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "List 3 problems",
+                    "For each, can Teachable Machine or a Scratch AI tool help?",
+                    "Pick the one you care about most",
+                    "Write it as: 'My project helps ___ to ___.'"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Project sentence",
+                  "text": "'My project helps my little brother learn colours by showing objects to a webcam.'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Problem finder",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Problem finder",
+                  "text": "Choose your project.",
+                  "steps": [
+                    "List 3 real problems.",
+                    "Decide if AI could help each one.",
+                    "Choose one and write your project sentence.",
+                    "Share it with your tutor."
+                  ],
+                  "deliverable": "Your problem list and project sentence."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Find a problem**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "vvnehR6JSuk",
+                  "caption": "Identifying a Problem to Solve | Part 2 #Technovation Girls beginner — Technovation"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Find problems around you",
+                    "Decide if AI can help",
+                    "Choose a project idea"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Start with a real problem",
+                    "Check if AI can help",
+                    "Write a clear project sentence"
+                  ],
+                  "tips": [
+                    "Choose something you care about."
+                  ],
+                  "next": "Next: Plan",
+                  "closing": "Problem finder! 🔎"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should an AI project start with?",
+              "options": [
+                "A real problem",
+                "The coolest tech",
+                "A random idea",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Problem first."
+            },
+            {
+              "q": "Which is a good AI project?",
+              "options": [
+                "A recycling sorter",
+                "A paper airplane",
+                "A sandwich",
+                "A chair"
+              ],
+              "answer": 0,
+              "why": "AI can sort."
+            },
+            {
+              "q": "What if a non-AI solution works better?",
+              "options": [
+                "That's OK too",
+                "Use AI anyway",
+                "Give up",
+                "Ignore it"
+              ],
+              "answer": 0,
+              "why": "Best solution wins."
+            },
+            {
+              "q": "What's a project sentence?",
+              "options": [
+                "'My project helps ___ to ___.'",
+                "Your password",
+                "A song",
+                "A quiz"
+              ],
+              "answer": 0,
+              "why": "Clear and focused."
+            },
+            {
+              "q": "How should you choose?",
+              "options": [
+                "Pick one you care about",
+                "Pick randomly",
+                "Pick the hardest",
+                "Let a stranger choose"
+              ],
+              "answer": 0,
+              "why": "Care = motivation."
+            }
+          ]
+        },
+        {
+          "title": "Plan",
+          "slides": [
+            {
+              "title": "Plan",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 5 · Lesson 2",
+                  "title": "Plan",
+                  "subtitle": "A good plan saves time.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan classes, data and features",
+                    "Sketch how the project will look",
+                    "Make a timeline"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Plan your AI",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "What will the AI recognise? (your classes)",
+                    "What examples do you need? (data)",
+                    "How many examples per class? (50+)",
+                    "What happens after each prediction?"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sketch it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Draw what the user will see",
+                    "Show what happens step by step",
+                    "Note the AI parts and the Scratch parts"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Engineers and designers sketch before they build. It's faster to fix a drawing than a finished project!"
+                }
+              ]
+            },
+            {
+              "title": "Timeline",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Day",
+                    "Task"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Collect data"
+                    ],
+                    [
+                      "2",
+                      "Train and test"
+                    ],
+                    [
+                      "3",
+                      "Build in Scratch"
+                    ],
+                    [
+                      "4",
+                      "Test with users"
+                    ],
+                    [
+                      "5",
+                      "Fix and practise presenting"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Leave extra time. Things often take longer than you think!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Project plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Project plan",
+                  "text": "Plan your project.",
+                  "steps": [
+                    "Fill in your AI plan checklist.",
+                    "Sketch what users will see.",
+                    "Make a 5-step timeline.",
+                    "Show your tutor for feedback."
+                  ],
+                  "deliverable": "Your plan, sketch and timeline."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Plan**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "UeCyZcHoTLU",
+                  "caption": "How to Solve School Problems with Design Thinking — David Lee | Learning in Perpetual Beta"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan classes, data and features",
+                    "Sketch how the project will look",
+                    "Make a timeline"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Plan classes, data and reactions",
+                    "Sketch it first",
+                    "Make a timeline with extra time"
+                  ],
+                  "tips": [
+                    "Fix a drawing, not a finished project."
+                  ],
+                  "next": "Next: Build",
+                  "closing": "Planner pro! 📋"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What are 'classes' in your AI plan?",
+              "options": [
+                "What the AI will recognise",
+                "School lessons",
+                "Your classmates",
+                "Colours"
+              ],
+              "answer": 0,
+              "why": "The groups."
+            },
+            {
+              "q": "Why sketch before building?",
+              "options": [
+                "It's faster to fix a drawing",
+                "It's required",
+                "To waste time",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Cheap to change."
+            },
+            {
+              "q": "How many examples per class?",
+              "options": [
+                "50+",
+                "1",
+                "2",
+                "0"
+              ],
+              "answer": 0,
+              "why": "Plenty of data."
+            },
+            {
+              "q": "Why leave extra time?",
+              "options": [
+                "Things often take longer",
+                "To be lazy",
+                "It's a rule",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Plan for surprises."
+            },
+            {
+              "q": "What should you show your tutor?",
+              "options": [
+                "Your plan for feedback",
+                "Nothing",
+                "Your password",
+                "Only the final project"
+              ],
+              "answer": 0,
+              "why": "Get feedback early."
+            }
+          ]
+        },
+        {
+          "title": "Build",
+          "slides": [
+            {
+              "title": "Build",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 5 · Lesson 3",
+                  "title": "Build",
+                  "subtitle": "Time to make it real!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Collect data and train your model",
+                    "Build your project in Scratch",
+                    "Save versions as you go"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Collect and train",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Collect varied examples for each class",
+                    "Train your model",
+                    "Do a quick test",
+                    "Fix the data if needed"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only use pictures, sounds or words you're allowed to use. No photos of people without permission."
+                }
+              ]
+            },
+            {
+              "title": "Build the project",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add the AI blocks",
+                    "Make sprites react to each prediction",
+                    "Add instructions for users",
+                    "Add a title screen"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Build the simplest working version first, then add extras."
+                }
+              ]
+            },
+            {
+              "title": "Stay organised",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Save versions: 'project-v1', 'project-v2'",
+                    "Note what you changed",
+                    "Ask for help when stuck for 15+ minutes"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional teams build a 'minimum viable product' (MVP) first: the simplest version that works!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Build day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Build day",
+                  "text": "Build your project.",
+                  "steps": [
+                    "Collect data and train your model.",
+                    "Build the simplest working version.",
+                    "Add a title screen and instructions.",
+                    "Save versions as you go."
+                  ],
+                  "deliverable": "Your working project (version 1)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "6Vo7xBfDdEU",
+                  "caption": "Quiz Show demo on Machine Learning for Kids — Dale Lane"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Collect data and train your model",
+                    "Build your project in Scratch",
+                    "Save versions as you go"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Collect data, train, quick test",
+                    "Build the simplest working version first",
+                    "Save versions; ask for help"
+                  ],
+                  "tips": [
+                    "MVP first!"
+                  ],
+                  "next": "Next: Test",
+                  "closing": "Builder mode! 🛠️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you build first?",
+              "options": [
+                "The simplest working version",
+                "Every extra feature",
+                "Only the title",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "MVP first."
+            },
+            {
+              "q": "What is an MVP?",
+              "options": [
+                "The simplest version that works",
+                "Most valuable player only",
+                "A virus",
+                "A type of AI"
+              ],
+              "answer": 0,
+              "why": "Minimum viable product."
+            },
+            {
+              "q": "Can you use photos of people without permission?",
+              "options": [
+                "No",
+                "Yes",
+                "Only friends",
+                "Only online photos"
+              ],
+              "answer": 0,
+              "why": "Always ask."
+            },
+            {
+              "q": "When should you ask for help?",
+              "options": [
+                "When stuck for 15+ minutes",
+                "Never",
+                "After 3 days",
+                "Before trying"
+              ],
+              "answer": 0,
+              "why": "Don't stay stuck."
+            },
+            {
+              "q": "Why save versions?",
+              "options": [
+                "So you can go back if something breaks",
+                "To use space",
+                "It's slower",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Safety net."
+            }
+          ]
+        },
+        {
+          "title": "Test",
+          "slides": [
+            {
+              "title": "Test",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 5 · Lesson 4",
+                  "title": "Test",
+                  "subtitle": "Find the problems before your users do.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Test accuracy and fairness",
+                    "Test with real users",
+                    "Fix and improve"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Test the AI",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Test 20 times and work out accuracy",
+                    "Test in different lighting and places",
+                    "Test with different hands, voices or objects (with permission)"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Remember bias: does it work for **everyone**, or just you?"
+                }
+              ]
+            },
+            {
+              "title": "Test with users",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask 3 family members to try it",
+                    "Don't help them. Watch!",
+                    "Note where they get confused",
+                    "Ask: 'What would make it better?'"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Watching people use your project shows problems you'd never notice yourself!"
+                }
+              ]
+            },
+            {
+              "title": "Fix it",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Fix"
+                  ],
+                  "rows": [
+                    [
+                      "Low accuracy",
+                      "More, varied examples"
+                    ],
+                    [
+                      "Works only for you",
+                      "Add examples from others (with permission)"
+                    ],
+                    [
+                      "Users confused",
+                      "Clearer instructions"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Fix the biggest problem first."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Test day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Test day",
+                  "text": "Test and improve your project.",
+                  "steps": [
+                    "Test accuracy 20 times.",
+                    "Test with 3 family members and take notes.",
+                    "Fix the 2 biggest problems.",
+                    "Test again and compare."
+                  ],
+                  "deliverable": "Your test notes and improvements."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Test**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "STCbSlJM9A4",
+                  "caption": "Where does bias in AI come from? — Museum of Science"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Test accuracy and fairness",
+                    "Test with real users",
+                    "Fix and improve"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Test accuracy and fairness",
+                    "Watch real users",
+                    "Fix the biggest problems first"
+                  ],
+                  "tips": [
+                    "Watch, don't help."
+                  ],
+                  "next": "Next: Showcase day",
+                  "closing": "Tester extraordinaire! 🧪"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why test with different people?",
+              "options": [
+                "To check it works for everyone",
+                "To make it slower",
+                "It's not needed",
+                "To show off"
+              ],
+              "answer": 0,
+              "why": "Fairness check."
+            },
+            {
+              "q": "While users test, you should…",
+              "options": [
+                "Watch and not help",
+                "Do it for them",
+                "Leave the room",
+                "Tell them the answers"
+              ],
+              "answer": 0,
+              "why": "Watch closely."
+            },
+            {
+              "q": "Low accuracy fix?",
+              "options": [
+                "More, varied examples",
+                "Fewer examples",
+                "Delete the model",
+                "Change the colour"
+              ],
+              "answer": 0,
+              "why": "Better data."
+            },
+            {
+              "q": "Which problem should you fix first?",
+              "options": [
+                "The biggest one",
+                "The smallest one",
+                "None",
+                "The colour"
+              ],
+              "answer": 0,
+              "why": "Big first."
+            },
+            {
+              "q": "Users confused? Fix with…",
+              "options": [
+                "Clearer instructions",
+                "Harder words",
+                "No instructions",
+                "More confusion"
+              ],
+              "answer": 0,
+              "why": "Clear instructions."
+            }
+          ]
+        },
+        {
+          "title": "Showcase day",
+          "slides": [
+            {
+              "title": "Showcase day",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "AI Creators · Module 5 · Lesson 5",
+                  "title": "Showcase day",
+                  "subtitle": "Show the world (well, your class!) what you built.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Present your AI project",
+                    "Explain how your AI learned",
+                    "Reflect on responsible AI"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your presentation",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "The problem: 'My project helps ___ to ___.'",
+                    "Demo: show it working!",
+                    "How the AI learned: your classes and data.",
+                    "Testing: your accuracy and what you fixed.",
+                    "Being responsible: how you kept it fair and safe."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Practise your demo twice. Have a backup screenshot in case the webcam misbehaves!"
+                }
+              ]
+            },
+            {
+              "title": "Showcase checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Project working",
+                    "Accuracy score ready",
+                    "One thing you improved",
+                    "AI-use and safety note",
+                    "A thank-you to your testers"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Reflect",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You learned how AI thinks, how to prompt it, how to create with it honestly, and how to build with it. You're an AI Creator! 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What are you most proud of?",
+                    "What would you improve next?",
+                    "How will you use AI wisely in the future?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Share your project with family and class. Only share publicly with a parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Showcase",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Showcase",
+                  "text": "Present your AI project.",
+                  "steps": [
+                    "Prepare your 5-part presentation.",
+                    "Practise your demo twice.",
+                    "Present in class (and to your family).",
+                    "Write your reflection."
+                  ],
+                  "deliverable": "Your presentation and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Showcase day**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "M6t26J-Bbkg",
+                  "caption": "Think Like an Engineer: Let's Design a Solution! | SciShow Kids — SciShow Kids"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Present your AI project",
+                    "Explain how your AI learned",
+                    "Reflect on responsible AI"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Problem, demo, data, testing, responsibility",
+                    "Practise and have a backup",
+                    "Reflect and celebrate"
+                  ],
+                  "tips": [
+                    "Have a backup screenshot."
+                  ],
+                  "next": "Next: Data Detectives, or another Main track!",
+                  "closing": "You're an AI Creator! Use your powers wisely! 🌟"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you show in your demo?",
+              "options": [
+                "Your project working",
+                "Your password",
+                "Your address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Show it working!"
+            },
+            {
+              "q": "Why have a backup screenshot?",
+              "options": [
+                "In case the demo doesn't work",
+                "To show off",
+                "It's required",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Be prepared."
+            },
+            {
+              "q": "What should you explain about your AI?",
+              "options": [
+                "How it learned: classes and data",
+                "Its colour",
+                "Its price",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Explain the learning."
+            },
+            {
+              "q": "Who can you share your project with?",
+              "options": [
+                "Family and class; publicly only with a parent's OK",
+                "Anyone online",
+                "Strangers",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Share safely."
+            },
+            {
+              "q": "What makes a responsible AI creator?",
+              "options": [
+                "Being fair, safe and honest",
+                "Using AI for everything",
+                "Hiding AI use",
+                "Copying others"
+              ],
+              "answer": 0,
+              "why": "Fair, safe, honest."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

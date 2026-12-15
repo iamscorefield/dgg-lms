@@ -1,0 +1,4252 @@
+{
+  "slug": "teen-my-computer-superpowers",
+  "course": {
+    "title": "My Computer Superpowers",
+    "course_type": "teen_prep",
+    "is_free": false,
+    "price": 55000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Prep",
+    "level": "beginner",
+    "duration": "4 weeks",
+    "duration_weeks": 4,
+    "short_description": "Type like a pro, keep files tidy and use Google Docs, Slides and Sheets for school. Part of the Prep package.",
+    "full_description": "For kids and teens: get the computer skills every tech creator needs. Fast typing, tidy files, smart shortcuts and the Google tools you'll use for school and projects.\n\nFor parents: the first course in the Prep package (4 courses, ₦55,000, with 1 live class a week). Your child learns touch typing, file management, keyboard shortcuts, Google Drive, Google Docs, Google Slides and Google Sheets. Each module ends with a practical Module Check.",
+    "what_you_learn": [
+      "Touch type with the right fingers",
+      "Organise, copy, move and find files",
+      "Use time-saving keyboard shortcuts",
+      "Create neat documents in Google Docs",
+      "Make and present slides in Google Slides",
+      "Use Google Sheets for sums and charts"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Typing Like a Pro",
+      "summary": "Home row, all the letters, numbers and symbols, then speed and accuracy.",
+      "lessons": [
+        {
+          "title": "The home row: where your fingers live",
+          "slides": [
+            {
+              "title": "The home row: where your fingers live",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 1 · Lesson 1",
+                  "title": "The home row: where your fingers live",
+                  "subtitle": "Every great typist starts here.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Find the home row keys",
+                    "Place each finger on its home key",
+                    "Sit with good posture"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is touch typing?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Touch typing** means typing without looking at the keyboard, using all 10 fingers."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "It feels slow at first, but soon you'll type faster than you can write, and your eyes stay on the screen."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Good touch typists can type over 60 words a minute. That's about one word every second!"
+                }
+              ]
+            },
+            {
+              "title": "The home row",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The **home row** is the middle row of letters. Your fingers rest here and come back here after every key."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Left hand",
+                    "Right hand"
+                  ],
+                  "rows": [
+                    [
+                      "Little finger → A",
+                      "Index finger → J"
+                    ],
+                    [
+                      "Ring finger → S",
+                      "Middle finger → K"
+                    ],
+                    [
+                      "Middle finger → D",
+                      "Ring finger → L"
+                    ],
+                    [
+                      "Index finger → F",
+                      "Little finger → ;"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Feel the small **bumps** on F and J. They help you find home without looking!"
+                }
+              ]
+            },
+            {
+              "title": "Sit like a pro",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Back straight, feet flat on the floor",
+                    "Wrists floating, not resting on the desk",
+                    "Screen at eye level, about an arm's length away",
+                    "Thumbs resting lightly on the space bar"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Typing with your neck bent for a long time can hurt. Take a short stretch break every 20 minutes."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Home row drill",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Home row drill",
+                  "text": "Practise with your eyes on the screen, not your hands.",
+                  "steps": [
+                    "Open a document or a free typing site your parent approves.",
+                    "Place your fingers on the home row.",
+                    "Type: asdf jkl; asdf jkl; (5 lines).",
+                    "Type these words: dad, sad, lad, fall, flask, salad."
+                  ],
+                  "deliverable": "5 clean lines of home row practice and the 6 words, typed without looking."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **The home row: where your fingers live**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Qy8bPAcq9go",
+                  "caption": "Learn Typing  -  DAY 1 | Mastering Home Row Keys | Typing Lessons For Kids  | Touch Typing Course — KidzType"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Find the home row keys",
+                    "Place each finger on its home key",
+                    "Sit with good posture"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Touch typing uses all 10 fingers without looking",
+                    "Home row: ASDF and JKL;",
+                    "Bumps on F and J guide you home"
+                  ],
+                  "tips": [
+                    "Practise 10 minutes a day. Little and often beats one long session."
+                  ],
+                  "next": "Next: Every letter, no looking",
+                  "closing": "Your fingers know their home now! ⌨️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is touch typing?",
+              "options": [
+                "Typing without looking, using all 10 fingers",
+                "Typing with one finger",
+                "Touching the screen",
+                "Typing only numbers"
+              ],
+              "answer": 0,
+              "why": "Touch typing means typing by feel with all fingers."
+            },
+            {
+              "q": "Which keys are on the left-hand home row?",
+              "options": [
+                "A S D F",
+                "Q W E R",
+                "Z X C V",
+                "1 2 3 4"
+              ],
+              "answer": 0,
+              "why": "Left hand rests on A, S, D, F."
+            },
+            {
+              "q": "Which two keys have bumps?",
+              "options": [
+                "F and J",
+                "A and L",
+                "Q and P",
+                "Space and Enter"
+              ],
+              "answer": 0,
+              "why": "F and J have bumps so you can find home without looking."
+            },
+            {
+              "q": "Which finger types K?",
+              "options": [
+                "Right middle finger",
+                "Left little finger",
+                "Right thumb",
+                "Left index finger"
+              ],
+              "answer": 0,
+              "why": "Right middle finger rests on K."
+            },
+            {
+              "q": "What's good typing posture?",
+              "options": [
+                "Back straight, feet flat, wrists floating",
+                "Slouching with the laptop on your knees",
+                "Neck bent close to the screen",
+                "Lying on the floor"
+              ],
+              "answer": 0,
+              "why": "Good posture protects your back, neck and wrists."
+            }
+          ]
+        },
+        {
+          "title": "Every letter, no looking",
+          "slides": [
+            {
+              "title": "Every letter, no looking",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 1 · Lesson 2",
+                  "title": "Every letter, no looking",
+                  "subtitle": "Reach from home to every letter on the keyboard.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know which finger types each letter",
+                    "Reach up and down from the home row",
+                    "Type full words without looking"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Fingers have zones",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Each finger is in charge of a **column** of keys. It reaches up or down, then comes back home."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Finger",
+                    "Keys"
+                  ],
+                  "rows": [
+                    [
+                      "Left little",
+                      "Q A Z"
+                    ],
+                    [
+                      "Left ring",
+                      "W S X"
+                    ],
+                    [
+                      "Left middle",
+                      "E D C"
+                    ],
+                    [
+                      "Left index",
+                      "R F V T G B"
+                    ],
+                    [
+                      "Right index",
+                      "Y H N U J M"
+                    ],
+                    [
+                      "Right middle",
+                      "I K ,"
+                    ],
+                    [
+                      "Right ring",
+                      "O L ."
+                    ],
+                    [
+                      "Right little",
+                      "P ; /"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Reach and return",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Start on the home row.",
+                    "Reach with **only** the finger you need.",
+                    "Press the key lightly.",
+                    "Return to home straight away."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Say the letters quietly as you type them. It helps your brain and fingers learn together."
+                }
+              ]
+            },
+            {
+              "title": "Don't peek!",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Looking down slows you down, because your eyes keep jumping between keyboard and screen."
+                },
+                {
+                  "type": "example",
+                  "title": "Cover up",
+                  "text": "Some learners put a light cloth over their hands while practising. Mistakes are fine. That's how you learn!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Your brain builds 'muscle memory', the same way you learned to ride a bicycle without thinking about it."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Letter ladder",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Letter ladder",
+                  "text": "Climb the keyboard one row at a time.",
+                  "steps": [
+                    "Top row words: we, were, quiet, pour, type, tower.",
+                    "Bottom row words: zoom, mix, cave, bank, men.",
+                    "Full sentence: The quick brown fox jumps over the lazy dog.",
+                    "Type the sentence 3 times without looking."
+                  ],
+                  "deliverable": "3 copies of the fox sentence (it uses every letter!)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Every letter, no looking**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "8Ke7mc1SZsA",
+                  "caption": "Learn Typing - DAY 2 | Home Row With E - I Keys | Typing Lessons For Kids | Touch Typing Course — KidzType"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know which finger types each letter",
+                    "Reach up and down from the home row",
+                    "Type full words without looking"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Each finger owns a column of keys",
+                    "Reach, press, return home",
+                    "Don't peek: build muscle memory"
+                  ],
+                  "tips": [
+                    "Accuracy first. Speed comes later."
+                  ],
+                  "next": "Next: Numbers and symbols",
+                  "closing": "Every letter unlocked! 🔤"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which finger types E?",
+              "options": [
+                "Left middle finger",
+                "Right index finger",
+                "Left little finger",
+                "Right thumb"
+              ],
+              "answer": 0,
+              "why": "E is above D, which is the left middle finger."
+            },
+            {
+              "q": "After reaching for a key, what do you do?",
+              "options": [
+                "Return to the home row",
+                "Leave your finger there",
+                "Look at the keyboard",
+                "Press Enter"
+              ],
+              "answer": 0,
+              "why": "Always return home after each key."
+            },
+            {
+              "q": "Why shouldn't you look at the keyboard?",
+              "options": [
+                "Looking slows you down",
+                "The keys might move",
+                "It's against the law",
+                "The screen turns off"
+              ],
+              "answer": 0,
+              "why": "Your eyes jump back and forth, which slows you down."
+            },
+            {
+              "q": "Which sentence uses every letter A–Z?",
+              "options": [
+                "The quick brown fox jumps over the lazy dog",
+                "I like rice",
+                "Hello world",
+                "Good morning"
+              ],
+              "answer": 0,
+              "why": "It's a famous practice sentence with all 26 letters."
+            },
+            {
+              "q": "Which finger types both R and T?",
+              "options": [
+                "Left index finger",
+                "Left ring finger",
+                "Right middle finger",
+                "Right little finger"
+              ],
+              "answer": 0,
+              "why": "The left index finger covers R, F, V, T, G and B."
+            }
+          ]
+        },
+        {
+          "title": "Numbers and symbols",
+          "slides": [
+            {
+              "title": "Numbers and symbols",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 1 · Lesson 3",
+                  "title": "Numbers and symbols",
+                  "subtitle": "Master the top row and the special characters.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Type numbers on the top row",
+                    "Use Shift for symbols",
+                    "Find common symbols like @ and !"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The number row",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Numbers live on the **top row**. The same fingers reach up two rows from home."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Left little → 1",
+                    "Left ring → 2",
+                    "Left middle → 3",
+                    "Left index → 4 and 5",
+                    "Right index → 6 and 7",
+                    "Right middle → 8",
+                    "Right ring → 9",
+                    "Right little → 0"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Some keyboards have a **number pad** on the right side, great for typing lots of numbers fast."
+                }
+              ]
+            },
+            {
+              "title": "Shift for symbols",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Most number keys also have a **symbol** on top. Hold **Shift** with the opposite hand's little finger, then press the key."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Symbol",
+                    "Name",
+                    "How"
+                  ],
+                  "rows": [
+                    [
+                      "!",
+                      "Exclamation mark",
+                      "Shift + 1"
+                    ],
+                    [
+                      "@",
+                      "At sign",
+                      "Shift + 2 (on most keyboards)"
+                    ],
+                    [
+                      "#",
+                      "Hash",
+                      "Shift + 3"
+                    ],
+                    [
+                      "?",
+                      "Question mark",
+                      "Shift + /"
+                    ],
+                    [
+                      "( )",
+                      "Brackets",
+                      "Shift + 9 and Shift + 0"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Keyboards in different countries put some symbols in different places. If @ isn't on Shift + 2, look for it on another key!"
+                }
+              ]
+            },
+            {
+              "title": "Where you'll use them",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "📧 Email addresses use **@**",
+                    "🔐 Strong passwords use symbols like **!** and **#**",
+                    "🧮 Maths uses **+ - * /**",
+                    "💻 Code uses lots of symbols like **( ) { } ;**"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Coding",
+                  "text": "In Python you'll write things like print(\"Score:\", 10 + 5). Every bracket and quote matters!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Number and symbol drill",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Number and symbol drill",
+                  "text": "Practise the top row.",
+                  "steps": [
+                    "Type 1234567890 five times.",
+                    "Type your age, today's date, and 3 phone-style numbers like 0803 000 0000 (made up!).",
+                    "Type: Wow! What's 2 + 2? (It's 4!)",
+                    "Type a made-up email like ada@example.com."
+                  ],
+                  "deliverable": "Your practice lines, typed without looking down."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Numbers and symbols**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "uuOvEbp4QGY",
+                  "caption": "How to Type Numbers Faster on Your Keyboard (2025) — BumpyPlays"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Type numbers on the top row",
+                    "Use Shift for symbols",
+                    "Find common symbols like @ and !"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Numbers are on the top row",
+                    "Hold Shift with the opposite hand for symbols",
+                    "Symbols are used in emails, passwords and code"
+                  ],
+                  "tips": [
+                    "Never type real phone numbers or emails into practice sites."
+                  ],
+                  "next": "Next: Speed and accuracy challenge",
+                  "closing": "Numbers and symbols mastered! 🔢"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where are the number keys?",
+              "options": [
+                "The top row",
+                "The home row",
+                "The bottom row",
+                "On the mouse"
+              ],
+              "answer": 0,
+              "why": "Numbers are on the top row of the keyboard."
+            },
+            {
+              "q": "How do you type ! on most keyboards?",
+              "options": [
+                "Shift + 1",
+                "Shift + 9",
+                "Ctrl + 1",
+                "Alt + !"
+              ],
+              "answer": 0,
+              "why": "Hold Shift and press 1."
+            },
+            {
+              "q": "Which symbol is used in email addresses?",
+              "options": [
+                "@",
+                "#",
+                "%",
+                "&"
+              ],
+              "answer": 0,
+              "why": "Emails look like name@example.com."
+            },
+            {
+              "q": "Which hand holds Shift?",
+              "options": [
+                "The opposite hand to the key you press",
+                "The same hand always",
+                "No hand, use your elbow",
+                "Your thumb only"
+              ],
+              "answer": 0,
+              "why": "Using the opposite hand keeps your typing smooth."
+            },
+            {
+              "q": "Why are symbols important for coders?",
+              "options": [
+                "Code uses lots of symbols like ( ) and ;",
+                "They make the computer faster",
+                "They aren't important",
+                "They change the screen colour"
+              ],
+              "answer": 0,
+              "why": "Every symbol in code matters."
+            }
+          ]
+        },
+        {
+          "title": "Speed and accuracy challenge",
+          "slides": [
+            {
+              "title": "Speed and accuracy challenge",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 1 · Lesson 4",
+                  "title": "Speed and accuracy challenge",
+                  "subtitle": "Measure your words per minute and level up!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Measure words per minute (WPM)",
+                    "Understand accuracy",
+                    "Set a typing goal"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is WPM?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**WPM** means **words per minute**: how many words you can type in one minute."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Accuracy** is how many keys you got right, shown as a percentage (%)."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Level",
+                    "WPM",
+                    "Accuracy"
+                  ],
+                  "rows": [
+                    [
+                      "🌱 Starter",
+                      "10–20",
+                      "85%+"
+                    ],
+                    [
+                      "🚀 Good",
+                      "20–35",
+                      "90%+"
+                    ],
+                    [
+                      "⭐ Great",
+                      "35–50",
+                      "95%+"
+                    ],
+                    [
+                      "🏆 Pro",
+                      "50+",
+                      "97%+"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Accuracy beats speed",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Typing fast with lots of mistakes is slower in the end, because you have to go back and fix them."
+                },
+                {
+                  "type": "tip",
+                  "text": "Slow down until you hit **95% accuracy**. Speed will come naturally."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional typists say the secret is a steady rhythm, like a drumbeat, not rushing."
+                }
+              ]
+            },
+            {
+              "title": "Train smart",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Warm up with the home row for 1 minute",
+                    "Practise 10–15 minutes a day",
+                    "Focus on letters you often miss",
+                    "Test yourself once a week and write down your score"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Tunde's chart",
+                  "text": "Week 1: 12 WPM. Week 2: 15 WPM. Week 4: 22 WPM. Small steps every day add up!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! My first speed test",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My first speed test",
+                  "text": "Find your starting score.",
+                  "steps": [
+                    "With your parent's OK, open a free typing test site.",
+                    "Do a 1-minute test. Don't look down!",
+                    "Write down your WPM and accuracy.",
+                    "Do it 2 more times and write your best score."
+                  ],
+                  "deliverable": "Your best WPM and accuracy. Share it in your live class!"
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Speed and accuracy challenge**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "K4XaN4DfUmM",
+                  "caption": "Which one should I focus first when learning touch typing, accuracy or speed? — Typesy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Measure words per minute (WPM)",
+                    "Understand accuracy",
+                    "Set a typing goal"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "WPM = words per minute",
+                    "Accuracy matters more than speed",
+                    "Practise a little every day and track your score"
+                  ],
+                  "tips": [
+                    "Aim for 95% accuracy before you push for speed."
+                  ],
+                  "next": "Next: Module Check: Typing test",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does WPM mean?",
+              "options": [
+                "Words per minute",
+                "Websites per month",
+                "Writing practice mode",
+                "Wi-Fi power meter"
+              ],
+              "answer": 0,
+              "why": "WPM is how many words you type in a minute."
+            },
+            {
+              "q": "What is accuracy in typing?",
+              "options": [
+                "How many keys you typed correctly",
+                "How loud you type",
+                "The colour of your keyboard",
+                "How long you practise"
+              ],
+              "answer": 0,
+              "why": "Accuracy is the percentage of correct keystrokes."
+            },
+            {
+              "q": "Which matters more at first?",
+              "options": [
+                "Accuracy",
+                "Speed",
+                "Neither",
+                "Keyboard colour"
+              ],
+              "answer": 0,
+              "why": "Accurate typing saves time fixing mistakes."
+            },
+            {
+              "q": "How often should you practise?",
+              "options": [
+                "A little every day",
+                "Once a year",
+                "Only before exams",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Short daily practice builds muscle memory."
+            },
+            {
+              "q": "What accuracy should you aim for before going faster?",
+              "options": [
+                "About 95%",
+                "10%",
+                "50%",
+                "It doesn't matter"
+              ],
+              "answer": 0,
+              "why": "Get to around 95% accuracy, then build speed."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Typing test",
+          "slides": [
+            {
+              "title": "Module Check: Typing test",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 1 · Module check",
+                  "title": "Module Check: Typing test",
+                  "subtitle": "Show what your fingers have learned!",
+                  "minutes": 30,
+                  "objectives": [
+                    "Take a 3-minute typing test",
+                    "Type a short paragraph with numbers and symbols",
+                    "Set your next typing goal"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your typing test",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Time to show your skills! Complete all three parts."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Speed test**: take a 3-minute typing test on a site your parent approves. Record your WPM and accuracy.",
+                    "**Paragraph**: type the paragraph below without looking, then fix any mistakes.",
+                    "**Goal**: write your typing goal for the next 4 weeks."
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "My name is ____ and I am ____ years old. I'm learning to\ntouch type at DGG Academy! My goal is 25 WPM with 95% accuracy.\nToday is __/__/____. Wow, typing is fun!"
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Fingers stay on the home row and don't peek",
+                    "Speed test score recorded (WPM + accuracy)",
+                    "Paragraph typed with capitals, numbers and symbols correct",
+                    "A clear, realistic goal written down"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Share your score and paragraph with your tutor in your live class. Every score is a good starting point!"
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Home row and finger zones",
+                    "Numbers and symbols with Shift",
+                    "WPM and accuracy"
+                  ],
+                  "tips": [
+                    "Keep practising 10 minutes a day."
+                  ],
+                  "next": "Next module: Files, Folders and Shortcuts",
+                  "closing": "Module 1 complete! You type like a pro! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where do your fingers rest between keys?",
+              "options": [
+                "The home row",
+                "The top row",
+                "The space bar",
+                "The mouse"
+              ],
+              "answer": 0,
+              "why": "Fingers always return to the home row."
+            },
+            {
+              "q": "Which finger types A?",
+              "options": [
+                "Left little finger",
+                "Right index finger",
+                "Left thumb",
+                "Right little finger"
+              ],
+              "answer": 0,
+              "why": "A is the left little finger's home key."
+            },
+            {
+              "q": "How do you type a capital letter?",
+              "options": [
+                "Hold Shift with the opposite hand and press the letter",
+                "Press Enter",
+                "Press Space twice",
+                "Use the mouse"
+              ],
+              "answer": 0,
+              "why": "Shift + the letter makes a capital."
+            },
+            {
+              "q": "What does 95% accuracy mean?",
+              "options": [
+                "95 out of 100 keys were correct",
+                "You typed 95 words",
+                "You typed for 95 minutes",
+                "Your keyboard is 95% new"
+              ],
+              "answer": 0,
+              "why": "Accuracy is the percentage of correct keys."
+            },
+            {
+              "q": "Which symbol is Shift + 1 on most keyboards?",
+              "options": [
+                "!",
+                "@",
+                "#",
+                "?"
+              ],
+              "answer": 0,
+              "why": "Shift + 1 gives an exclamation mark."
+            },
+            {
+              "q": "Why shouldn't you look down while typing?",
+              "options": [
+                "It slows you down and stops muscle memory forming",
+                "The keyboard gets shy",
+                "It makes the screen dim",
+                "It deletes your work"
+              ],
+              "answer": 0,
+              "why": "Keeping eyes on the screen builds speed."
+            },
+            {
+              "q": "Which is the best way to improve?",
+              "options": [
+                "Practise a little every day",
+                "Practise once a month for 5 hours",
+                "Only use one finger",
+                "Never test yourself"
+              ],
+              "answer": 0,
+              "why": "Short daily practice works best."
+            },
+            {
+              "q": "Which finger types J?",
+              "options": [
+                "Right index finger",
+                "Left index finger",
+                "Right little finger",
+                "Left middle finger"
+              ],
+              "answer": 0,
+              "why": "J is the right index finger's home key."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Files, Folders and Shortcuts",
+      "summary": "Organise files, copy and paste, keyboard shortcuts, finding files and Google Drive.",
+      "lessons": [
+        {
+          "title": "Organise your files like a pro",
+          "slides": [
+            {
+              "title": "Organise your files like a pro",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 2 · Lesson 1",
+                  "title": "Organise your files like a pro",
+                  "subtitle": "A tidy computer is a fast computer.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a folder structure",
+                    "Name files clearly",
+                    "Rename, move and delete files safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Plan your folders",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Pros plan their folders **before** saving things. A good plan looks like a tree 🌳."
+                },
+                {
+                  "type": "code",
+                  "text": "Documents\n└── DGG Academy\n    ├── Typing\n    ├── Projects\n    └── Certificates\n└── School\n    ├── Maths\n    └── English"
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep it simple: no more than 3 or 4 levels deep."
+                }
+              ]
+            },
+            {
+              "title": "Name files clearly",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Messy",
+                    "✅ Clear"
+                  ],
+                  "rows": [
+                    [
+                      "Untitled(3)",
+                      "2026-03-English-essay-my-hero"
+                    ],
+                    [
+                      "final final NEW",
+                      "Science-plants-v2"
+                    ],
+                    [
+                      "IMG_4471",
+                      "Birthday-party-cake"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Starting names with the date (year-month) puts files in time order automatically!"
+                }
+              ]
+            },
+            {
+              "title": "Rename, move, delete",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Rename**: right-click → Rename (or press **F2** on Windows)",
+                    "**Move**: drag into a folder, or cut and paste (next lesson!)",
+                    "**Delete**: right-click → Delete. It goes to the **Recycle Bin** (or Bin/Trash)"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Check carefully before deleting, and never delete files that aren't yours or that you don't recognise. Ask a grown-up first."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Build your folder tree",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Build your folder tree",
+                  "text": "Create your learning space.",
+                  "steps": [
+                    "Inside Documents, create a folder called DGG Academy.",
+                    "Inside it, create: Typing, Projects and Certificates.",
+                    "Save your typing practice from Module 1 into Typing with a clear name.",
+                    "Take a screenshot of your folder tree."
+                  ],
+                  "deliverable": "A screenshot showing your DGG Academy folder tree."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Organise your files like a pro**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "BY1y_RQxIdg",
+                  "caption": "How to Organize Files and Folders in Windows for Beginners — LearnFree"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a folder structure",
+                    "Name files clearly",
+                    "Rename, move and delete files safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Plan folders like a tree",
+                    "Give files clear names, starting with the date",
+                    "Rename, move and delete carefully"
+                  ],
+                  "tips": [
+                    "Tidy your folders once a week."
+                  ],
+                  "next": "Next: Copy, cut, paste and undo",
+                  "closing": "Super organiser! 🗂️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What's the best time to plan folders?",
+              "options": [
+                "Before saving things",
+                "Never",
+                "After 1,000 messy files",
+                "Only on holidays"
+              ],
+              "answer": 0,
+              "why": "Planning first keeps things tidy from the start."
+            },
+            {
+              "q": "Which file name is clearest?",
+              "options": [
+                "2026-03-English-essay-my-hero",
+                "Untitled(3)",
+                "final final NEW",
+                "asdf"
+              ],
+              "answer": 0,
+              "why": "It tells you the date, subject and topic."
+            },
+            {
+              "q": "Which key renames a file on Windows?",
+              "options": [
+                "F2",
+                "F12",
+                "Esc",
+                "Tab"
+              ],
+              "answer": 0,
+              "why": "Select the file and press F2 to rename."
+            },
+            {
+              "q": "Where do deleted files go first?",
+              "options": [
+                "The Recycle Bin (Bin/Trash)",
+                "The internet",
+                "The printer",
+                "Nowhere, they explode"
+              ],
+              "answer": 0,
+              "why": "They go to the Recycle Bin, where you can restore them."
+            },
+            {
+              "q": "Someone else's file looks unfamiliar. Should you delete it?",
+              "options": [
+                "No, ask a grown-up first",
+                "Yes, delete everything",
+                "Rename it to 'junk'",
+                "Send it to a friend"
+              ],
+              "answer": 0,
+              "why": "Never delete files you don't recognise."
+            }
+          ]
+        },
+        {
+          "title": "Copy, cut, paste and undo",
+          "slides": [
+            {
+              "title": "Copy, cut, paste and undo",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 2 · Lesson 2",
+                  "title": "Copy, cut, paste and undo",
+                  "subtitle": "The four moves that save you hours.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Copy and paste text and files",
+                    "Know the difference between cut and copy",
+                    "Undo and redo mistakes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Copy vs cut",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Copy** makes a duplicate. **Cut** picks something up to move it. **Paste** puts it down."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Action",
+                    "Shortcut (Windows)",
+                    "Mac",
+                    "What happens"
+                  ],
+                  "rows": [
+                    [
+                      "Copy",
+                      "Ctrl + C",
+                      "Cmd + C",
+                      "Original stays; a copy is ready to paste"
+                    ],
+                    [
+                      "Cut",
+                      "Ctrl + X",
+                      "Cmd + X",
+                      "Original will move when you paste"
+                    ],
+                    [
+                      "Paste",
+                      "Ctrl + V",
+                      "Cmd + V",
+                      "Puts it where your cursor is"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Undo: your time machine",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Made a mistake? **Ctrl + Z** (Cmd + Z on Mac) undoes the last thing you did. Press it again to go further back!"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Ctrl + Y** (or Cmd + Shift + Z) **redoes**, if you undo too much."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Undo has saved millions of essays and drawings. It's one of the most-used shortcuts in the world!"
+                }
+              ]
+            },
+            {
+              "title": "Using it right",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Select text by click-and-drag, or double-click a word",
+                    "Select everything with **Ctrl + A**",
+                    "You can copy whole files and folders too"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Copying someone else's work and pretending it's yours is cheating, even if it's easy to do. Use copy and paste for your **own** work, and give credit when you quote others."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Copy-paste practice",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Copy-paste practice",
+                  "text": "Use the shortcuts, not the menus!",
+                  "steps": [
+                    "Type a sentence about your favourite food.",
+                    "Copy it and paste it 3 times (Ctrl + C, Ctrl + V).",
+                    "Cut the second sentence and paste it at the end (Ctrl + X).",
+                    "Delete a word, then bring it back with Ctrl + Z."
+                  ],
+                  "deliverable": "Your document showing the copied and moved sentences."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Copy, cut, paste and undo**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "3pBBBt4-R-w",
+                  "caption": "Keyboard Shortcut Series: Copy, Cut and Paste — SauerLemon Learning"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Copy and paste text and files",
+                    "Know the difference between cut and copy",
+                    "Undo and redo mistakes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Copy duplicates, cut moves, paste puts it down",
+                    "Ctrl + Z undoes; Ctrl + Y redoes",
+                    "Use copying honestly"
+                  ],
+                  "tips": [
+                    "Before pasting, click where you want it to go."
+                  ],
+                  "next": "Next: Keyboard shortcuts that save time",
+                  "closing": "Shortcut ninja in training! 🥷"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does Ctrl + C do?",
+              "options": [
+                "Copy",
+                "Close",
+                "Cut",
+                "Colour"
+              ],
+              "answer": 0,
+              "why": "Ctrl + C copies."
+            },
+            {
+              "q": "What's the difference between cut and copy?",
+              "options": [
+                "Cut moves it; copy duplicates it",
+                "They are the same",
+                "Cut deletes forever",
+                "Copy prints it"
+              ],
+              "answer": 0,
+              "why": "Cut moves the original; copy leaves it in place."
+            },
+            {
+              "q": "Which shortcut undoes a mistake?",
+              "options": [
+                "Ctrl + Z",
+                "Ctrl + U",
+                "Ctrl + P",
+                "Ctrl + S"
+              ],
+              "answer": 0,
+              "why": "Ctrl + Z is undo."
+            },
+            {
+              "q": "How do you select everything?",
+              "options": [
+                "Ctrl + A",
+                "Ctrl + E",
+                "Ctrl + B",
+                "Ctrl + Q"
+              ],
+              "answer": 0,
+              "why": "Ctrl + A selects all."
+            },
+            {
+              "q": "Is copying a friend's homework and handing it in OK?",
+              "options": [
+                "No, that's cheating",
+                "Yes, if it's fast",
+                "Yes, if you change the font",
+                "Only on Fridays"
+              ],
+              "answer": 0,
+              "why": "Use copy and paste honestly, for your own work."
+            }
+          ]
+        },
+        {
+          "title": "Keyboard shortcuts that save time",
+          "slides": [
+            {
+              "title": "Keyboard shortcuts that save time",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 2 · Lesson 3",
+                  "title": "Keyboard shortcuts that save time",
+                  "subtitle": "Work faster than the mouse!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use the top 10 everyday shortcuts",
+                    "Switch between apps quickly",
+                    "Take a screenshot"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The top 10",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shortcut (Windows)",
+                    "Mac",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Ctrl + S",
+                      "Cmd + S",
+                      "Save"
+                    ],
+                    [
+                      "Ctrl + Z",
+                      "Cmd + Z",
+                      "Undo"
+                    ],
+                    [
+                      "Ctrl + A",
+                      "Cmd + A",
+                      "Select all"
+                    ],
+                    [
+                      "Ctrl + F",
+                      "Cmd + F",
+                      "Find a word"
+                    ],
+                    [
+                      "Ctrl + P",
+                      "Cmd + P",
+                      "Print"
+                    ],
+                    [
+                      "Ctrl + B / I / U",
+                      "Cmd + B / I / U",
+                      "Bold / Italic / Underline"
+                    ],
+                    [
+                      "Alt + Tab",
+                      "Cmd + Tab",
+                      "Switch apps"
+                    ],
+                    [
+                      "Ctrl + T",
+                      "Cmd + T",
+                      "New browser tab"
+                    ],
+                    [
+                      "Ctrl + W",
+                      "Cmd + W",
+                      "Close tab"
+                    ],
+                    [
+                      "Win + Shift + S",
+                      "Cmd + Shift + 4",
+                      "Screenshot"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How to press shortcuts",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Hold the first key (Ctrl or Cmd) down.",
+                    "Tap the second key.",
+                    "Let go of both."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Learn 2 new shortcuts a week. Stick a list next to your computer until you remember them."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional coders and designers use shortcuts constantly. It can save them hours every week!"
+                }
+              ]
+            },
+            {
+              "title": "Ctrl + F: the finder",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Need a word on a long web page or document? Press **Ctrl + F**, type the word, and the computer highlights every match."
+                },
+                {
+                  "type": "example",
+                  "title": "Homework helper",
+                  "text": "Reading a long page about the Niger River? Press Ctrl + F and type 'length' to jump straight to the answer."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Shortcut speedrun",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Shortcut speedrun",
+                  "text": "Do these using ONLY shortcuts.",
+                  "steps": [
+                    "Open a document and type 2 lines.",
+                    "Select all (Ctrl + A) and make it bold (Ctrl + B).",
+                    "Find a word with Ctrl + F.",
+                    "Save with Ctrl + S.",
+                    "Switch apps with Alt + Tab, then take a screenshot."
+                  ],
+                  "deliverable": "Your screenshot of the finished bold document."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Keyboard shortcuts that save time**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "CpDyDwTPEzo",
+                  "caption": "Tech Savvy Tips and Tricks: Keyboard Shortcuts — LearnFree"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the top 10 everyday shortcuts",
+                    "Switch between apps quickly",
+                    "Take a screenshot"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Hold the first key, tap the second",
+                    "Save, undo, find and switch with shortcuts",
+                    "Learn 2 new shortcuts a week"
+                  ],
+                  "tips": [
+                    "Ctrl + S often. Your future self will thank you!"
+                  ],
+                  "next": "Next: Finding lost files and using Google Drive",
+                  "closing": "Shortcut ninja level unlocked! ⚡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which shortcut saves your work?",
+              "options": [
+                "Ctrl + S",
+                "Ctrl + P",
+                "Ctrl + W",
+                "Ctrl + T"
+              ],
+              "answer": 0,
+              "why": "Ctrl + S saves."
+            },
+            {
+              "q": "Which shortcut finds a word on a page?",
+              "options": [
+                "Ctrl + F",
+                "Ctrl + V",
+                "Ctrl + A",
+                "Ctrl + B"
+              ],
+              "answer": 0,
+              "why": "Ctrl + F opens find."
+            },
+            {
+              "q": "How do you switch between open apps on Windows?",
+              "options": [
+                "Alt + Tab",
+                "Ctrl + Z",
+                "Shift + Enter",
+                "Ctrl + C"
+              ],
+              "answer": 0,
+              "why": "Alt + Tab switches apps."
+            },
+            {
+              "q": "How should you press a shortcut?",
+              "options": [
+                "Hold the first key, tap the second, let go",
+                "Press both very hard many times",
+                "Press them one minute apart",
+                "Use the mouse"
+              ],
+              "answer": 0,
+              "why": "Hold Ctrl (or Cmd), tap the letter, release."
+            },
+            {
+              "q": "What does Ctrl + B do in a document?",
+              "options": [
+                "Makes text bold",
+                "Opens the browser",
+                "Deletes text",
+                "Prints"
+              ],
+              "answer": 0,
+              "why": "Ctrl + B toggles bold."
+            }
+          ]
+        },
+        {
+          "title": "Finding lost files and using Google Drive",
+          "slides": [
+            {
+              "title": "Finding lost files and using Google Drive",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 2 · Lesson 4",
+                  "title": "Finding lost files and using Google Drive",
+                  "subtitle": "Never lose your work again.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Search for files on your computer",
+                    "Use Recent files",
+                    "Save and organise work in Google Drive"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Finding lost files",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🔎 **Search**: type the file name in the Start menu or File Explorer search box",
+                    "🕒 **Recent**: check 'Recent' files in File Explorer or the app you used",
+                    "🗑️ **Recycle Bin**: deleted by accident? Restore it from the Bin",
+                    "📥 **Downloads**: files from the internet usually land here"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Can't remember the name? Search for a word that was **inside** the document."
+                }
+              ]
+            },
+            {
+              "title": "What is Google Drive?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Google Drive** stores your files **in the cloud**: on Google's computers, over the internet."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Open your work on any computer or phone",
+                    "Your work saves automatically",
+                    "If your laptop breaks, your files are still safe"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'The cloud' isn't in the sky. It's huge buildings full of computers called data centres!"
+                }
+              ]
+            },
+            {
+              "title": "Using Drive well",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make folders in Drive just like on your computer",
+                    "Use **New → Folder** and **New → Google Docs**",
+                    "Use the search bar at the top to find anything"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Your Google account must be set up by your parent if you're under 13. Never share your Drive files publicly ('Anyone with the link') without your parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Drive set-up",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Drive set-up",
+                  "text": "With your parent, get your Drive ready.",
+                  "steps": [
+                    "Open Google Drive (with your parent's permission).",
+                    "Create a folder called DGG Academy.",
+                    "Inside it, create a new Google Doc called 'My typing goals'.",
+                    "Type your typing goal from Module 1. Notice it saves automatically!"
+                  ],
+                  "deliverable": "A screenshot of your DGG Academy folder in Google Drive."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Finding lost files and using Google Drive**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "P7555XLfHgs",
+                  "caption": "Google Drive: Getting Started — LearnFree"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Search for files on your computer",
+                    "Use Recent files",
+                    "Save and organise work in Google Drive"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Search, Recent, Recycle Bin and Downloads help find files",
+                    "Google Drive keeps work safe in the cloud",
+                    "Share Drive files only with your parent's OK"
+                  ],
+                  "tips": [
+                    "Put all DGG work in your DGG Academy Drive folder."
+                  ],
+                  "next": "Next: Module Check: Organise a messy folder",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where do files from the internet usually go?",
+              "options": [
+                "Downloads",
+                "Recycle Bin",
+                "Desktop wallpaper",
+                "The printer"
+              ],
+              "answer": 0,
+              "why": "Downloaded files usually land in the Downloads folder."
+            },
+            {
+              "q": "You deleted a file by accident. Where can you find it?",
+              "options": [
+                "The Recycle Bin",
+                "The keyboard",
+                "The Start button",
+                "It's gone forever"
+              ],
+              "answer": 0,
+              "why": "Restore it from the Recycle Bin."
+            },
+            {
+              "q": "What is the cloud?",
+              "options": [
+                "Computers in data centres that store your files over the internet",
+                "A fluffy thing in the sky",
+                "A type of USB stick",
+                "A screen saver"
+              ],
+              "answer": 0,
+              "why": "Cloud storage keeps files on internet-connected computers."
+            },
+            {
+              "q": "What's a big benefit of Google Drive?",
+              "options": [
+                "Your work saves automatically and you can open it anywhere",
+                "It makes you type faster",
+                "It has no rules",
+                "It deletes old files"
+              ],
+              "answer": 0,
+              "why": "Drive auto-saves and works on any device."
+            },
+            {
+              "q": "Should you share files with 'Anyone with the link' freely?",
+              "options": [
+                "No, only with your parent's OK",
+                "Yes, always",
+                "Yes, to strangers",
+                "Only private photos"
+              ],
+              "answer": 0,
+              "why": "Public links can be seen by anyone."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Organise a messy folder",
+          "slides": [
+            {
+              "title": "Module Check: Organise a messy folder",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 2 · Module check",
+                  "title": "Module Check: Organise a messy folder",
+                  "subtitle": "Turn chaos into order using everything you've learned.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Organise a messy set of files into folders",
+                    "Rename files clearly",
+                    "Use shortcuts and Google Drive"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your challenge",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your tutor will share a practice folder full of messy files (or create 10 files yourself named file1, file2…)."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Make a folder plan: at least 3 folders (for example School, Photos, Projects).",
+                    "Rename every file with a clear name (date + topic).",
+                    "Move each file into the right folder using cut and paste (Ctrl + X, Ctrl + V).",
+                    "Upload the tidy folder to your DGG Academy folder in Google Drive.",
+                    "Take a 'before' and 'after' screenshot."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "At least 3 sensible folders",
+                    "Every file has a clear name",
+                    "No files left loose at the top",
+                    "Shortcuts used (tell your tutor which ones)",
+                    "Before and after screenshots shared with your tutor"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Explain your folder plan in your live class. Why did you choose those folders?"
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Folder trees and clear names",
+                    "Copy, cut, paste and undo",
+                    "Shortcuts, search and Google Drive"
+                  ],
+                  "tips": [
+                    "Tidy as you go, not once a year."
+                  ],
+                  "next": "Next module: Google Docs for School",
+                  "closing": "Module 2 complete! Your files are under control! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What's the shortcut to cut?",
+              "options": [
+                "Ctrl + X",
+                "Ctrl + C",
+                "Ctrl + V",
+                "Ctrl + Z"
+              ],
+              "answer": 0,
+              "why": "Ctrl + X cuts."
+            },
+            {
+              "q": "What's the shortcut to paste?",
+              "options": [
+                "Ctrl + V",
+                "Ctrl + P",
+                "Ctrl + A",
+                "Ctrl + F"
+              ],
+              "answer": 0,
+              "why": "Ctrl + V pastes."
+            },
+            {
+              "q": "Which is the best file name?",
+              "options": [
+                "2026-05-Maths-fractions-homework",
+                "doc1",
+                "new",
+                "aaaa"
+              ],
+              "answer": 0,
+              "why": "Date + subject + topic is clear."
+            },
+            {
+              "q": "How deep should most folder trees go?",
+              "options": [
+                "About 3–4 levels",
+                "50 levels",
+                "Every file in its own folder",
+                "No folders at all"
+              ],
+              "answer": 0,
+              "why": "Keep folder trees simple."
+            },
+            {
+              "q": "Which shortcut renames a file on Windows?",
+              "options": [
+                "F2",
+                "F5",
+                "Ctrl + R",
+                "Alt + F4"
+              ],
+              "answer": 0,
+              "why": "Select and press F2."
+            },
+            {
+              "q": "Where does Google Drive store files?",
+              "options": [
+                "In the cloud",
+                "Only on your USB stick",
+                "On the printer",
+                "On paper"
+              ],
+              "answer": 0,
+              "why": "Drive stores files online in the cloud."
+            },
+            {
+              "q": "Which shortcut undoes a mistake?",
+              "options": [
+                "Ctrl + Z",
+                "Ctrl + Y",
+                "Ctrl + X",
+                "Ctrl + Q"
+              ],
+              "answer": 0,
+              "why": "Ctrl + Z undoes."
+            },
+            {
+              "q": "How can you find a file if you forgot its name?",
+              "options": [
+                "Search for a word inside it, or check Recent",
+                "Buy a new computer",
+                "Give up",
+                "Restart five times"
+              ],
+              "answer": 0,
+              "why": "Search and Recent files help you find lost work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Google Docs for School",
+      "summary": "Create, format and share documents, add pictures and tables, and make a school report.",
+      "lessons": [
+        {
+          "title": "Create and format a document",
+          "slides": [
+            {
+              "title": "Create and format a document",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 3 · Lesson 1",
+                  "title": "Create and format a document",
+                  "subtitle": "Make your writing look neat and easy to read.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Create a new Google Doc",
+                    "Format text: font, size, bold, colour",
+                    "Use headings and alignment"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your first Doc",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Google Docs** is a free writing app that runs in your browser and saves to Google Drive automatically."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Open Google Drive.",
+                    "Click **New → Google Docs**.",
+                    "Click 'Untitled document' at the top and give it a clear name."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Several people can type in the same Google Doc at the same time, even from different countries!"
+                }
+              ]
+            },
+            {
+              "title": "Formatting tools",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "Use it for"
+                  ],
+                  "rows": [
+                    [
+                      "Font",
+                      "The style of letters (Arial, Roboto, Lora…)"
+                    ],
+                    [
+                      "Size",
+                      "How big letters are (body text 11–12)"
+                    ],
+                    [
+                      "B / I / U",
+                      "Bold, italic, underline for important words"
+                    ],
+                    [
+                      "Text colour",
+                      "A little colour for headings, not every word!"
+                    ],
+                    [
+                      "Align",
+                      "Left, centre, right or justified"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Select the text first, **then** choose the formatting."
+                }
+              ]
+            },
+            {
+              "title": "Headings make it clear",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Use the **Styles** menu (Normal text ▾) to set **Title**, **Heading 1** and **Heading 2**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Headings break your writing into sections and automatically build an **outline** on the left."
+                },
+                {
+                  "type": "example",
+                  "title": "Neat vs messy",
+                  "text": "A page in 5 colours and 4 fonts is hard to read. One font, clear headings and a little bold looks professional."
+                }
+              ]
+            },
+            {
+              "title": "Try it! About Me doc",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "About Me doc",
+                  "text": "Create a neat one-page About Me.",
+                  "steps": [
+                    "Create a Doc called 'About Me' in your DGG Academy folder.",
+                    "Add a Title with your first name only.",
+                    "Add Heading 1 sections: My Hobbies, My Favourite Things, My Tech Goal.",
+                    "Write 2–3 sentences under each heading.",
+                    "Use bold for 3 important words."
+                  ],
+                  "deliverable": "Your formatted About Me doc (first name only!)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Create and format a document**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "jvV5SS6rP4o",
+                  "caption": "Google Docs for Kids - Episode 2: Formatting — Super Schoolhouse"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create a new Google Doc",
+                    "Format text: font, size, bold, colour",
+                    "Use headings and alignment"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Google Docs saves automatically in Drive",
+                    "Select text, then format it",
+                    "Use Title and Heading styles for structure"
+                  ],
+                  "tips": [
+                    "Less is more: one font, a little colour."
+                  ],
+                  "next": "Next: Pictures, tables and lists",
+                  "closing": "Document designer! 📝"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where do Google Docs save?",
+              "options": [
+                "Google Drive, automatically",
+                "On a floppy disk",
+                "Only when you print",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Docs auto-save to Drive."
+            },
+            {
+              "q": "What should you do before formatting text?",
+              "options": [
+                "Select it",
+                "Print it",
+                "Delete it",
+                "Close the doc"
+              ],
+              "answer": 0,
+              "why": "Select first, then format."
+            },
+            {
+              "q": "Which menu sets headings?",
+              "options": [
+                "Styles (Normal text ▾)",
+                "File → Print",
+                "Help",
+                "Insert → Emoji"
+              ],
+              "answer": 0,
+              "why": "The Styles menu sets Title and Heading levels."
+            },
+            {
+              "q": "What size is good for normal body text?",
+              "options": [
+                "11–12",
+                "72",
+                "4",
+                "200"
+              ],
+              "answer": 0,
+              "why": "11–12 is easy to read."
+            },
+            {
+              "q": "Which looks most professional?",
+              "options": [
+                "One font, clear headings, a little bold",
+                "5 colours and 4 fonts",
+                "All capitals",
+                "Everything underlined"
+              ],
+              "answer": 0,
+              "why": "Simple and consistent looks best."
+            }
+          ]
+        },
+        {
+          "title": "Pictures, tables and lists",
+          "slides": [
+            {
+              "title": "Pictures, tables and lists",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 3 · Lesson 2",
+                  "title": "Pictures, tables and lists",
+                  "subtitle": "Make documents easier to understand.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Insert and resize a picture",
+                    "Insert a table",
+                    "Make bulleted and numbered lists"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pictures",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Insert → Image** → Upload from computer, Drive, or 'Search the web'",
+                    "Drag the corner handles to resize (not the sides, or it stretches!)",
+                    "Click the picture to choose 'wrap text' or 'in line'"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only use pictures you're allowed to use. 'Search the web' in Docs shows images you can use, but still give credit when you can."
+                }
+              ]
+            },
+            {
+              "title": "Tables",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **table** puts information into **rows** (across) and **columns** (down)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Insert → Table** → choose the size (e.g. 3 × 4)."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Planet",
+                    "Position",
+                    "Fun fact"
+                  ],
+                  "rows": [
+                    [
+                      "Mercury",
+                      "1st",
+                      "Closest to the Sun"
+                    ],
+                    [
+                      "Earth",
+                      "3rd",
+                      "Our home"
+                    ],
+                    [
+                      "Jupiter",
+                      "5th",
+                      "Biggest planet"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Make the first row bold. It's the 'header row' that says what each column means."
+                }
+              ]
+            },
+            {
+              "title": "Lists",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Bulleted list** (•) for things in any order",
+                    "**Numbered list** (1, 2, 3) for steps or rankings",
+                    "Press **Tab** to indent a sub-point; **Shift + Tab** to go back"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Recipe",
+                  "text": "Ingredients → bulleted list. Steps for cooking jollof → numbered list!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! My favourites table",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My favourites table",
+                  "text": "Make an information page.",
+                  "steps": [
+                    "Create a Doc called 'My Favourites'.",
+                    "Add a table with 3 columns: Thing, My favourite, Why.",
+                    "Fill in 5 rows (food, colour, game, subject, place).",
+                    "Add a bulleted list of 3 hobbies and a numbered list of your morning routine.",
+                    "Insert one picture and resize it neatly."
+                  ],
+                  "deliverable": "Your 'My Favourites' doc with a table, 2 lists and a picture."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Pictures, tables and lists**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "5HkarJaViQU",
+                  "caption": "Google Docs: Working with Tables — LearnFree"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Insert and resize a picture",
+                    "Insert a table",
+                    "Make bulleted and numbered lists"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Insert pictures and resize from the corners",
+                    "Tables use rows and columns",
+                    "Bullets for any order; numbers for steps"
+                  ],
+                  "tips": [
+                    "Give credit for pictures you didn't make."
+                  ],
+                  "next": "Next: Spelling help and sharing safely",
+                  "closing": "Docs power-up! 📊"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How do you insert a picture?",
+              "options": [
+                "Insert → Image",
+                "File → Print",
+                "Tools → Spelling",
+                "Help → About"
+              ],
+              "answer": 0,
+              "why": "Insert → Image adds a picture."
+            },
+            {
+              "q": "How should you resize a picture?",
+              "options": [
+                "Drag a corner handle",
+                "Drag a side handle",
+                "Type its name",
+                "Delete it"
+              ],
+              "answer": 0,
+              "why": "Corners keep the shape from stretching."
+            },
+            {
+              "q": "In a table, rows go…",
+              "options": [
+                "Across",
+                "Down",
+                "Diagonally",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Rows go across; columns go down."
+            },
+            {
+              "q": "Which list is best for cooking steps?",
+              "options": [
+                "Numbered list",
+                "Bulleted list",
+                "No list",
+                "A table of colours"
+              ],
+              "answer": 0,
+              "why": "Steps happen in order, so number them."
+            },
+            {
+              "q": "Which key indents a sub-point in a list?",
+              "options": [
+                "Tab",
+                "Enter",
+                "Esc",
+                "Delete"
+              ],
+              "answer": 0,
+              "why": "Tab indents; Shift + Tab moves back."
+            }
+          ]
+        },
+        {
+          "title": "Spelling help and sharing safely",
+          "slides": [
+            {
+              "title": "Spelling help and sharing safely",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 3 · Lesson 3",
+                  "title": "Spelling help and sharing safely",
+                  "subtitle": "Polish your writing and work with others safely.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use spelling and grammar check",
+                    "Share a doc with the right permission",
+                    "Use comments to give feedback"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Spelling and grammar",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Red squiggly line = possible **spelling** mistake",
+                    "Blue line = possible **grammar** suggestion",
+                    "**Tools → Spelling and grammar** checks the whole doc"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Spell check isn't perfect. It may not know Nigerian names or words like 'jollof'. Read your work yourself too!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Read your work **out loud**. Your ears catch mistakes your eyes miss."
+                }
+              ]
+            },
+            {
+              "title": "Sharing permissions",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Click **Share** (top right) to let others see your doc. Choose carefully:"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Permission",
+                    "They can…"
+                  ],
+                  "rows": [
+                    [
+                      "Viewer",
+                      "Only read it"
+                    ],
+                    [
+                      "Commenter",
+                      "Read and add comments"
+                    ],
+                    [
+                      "Editor",
+                      "Change anything"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only share with people you know: your tutor, parent or classmates. Never 'Anyone with the link' without your parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Comments",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Select text, then click the **comment** button (💬) to leave a note without changing the writing."
+                },
+                {
+                  "type": "example",
+                  "title": "Kind feedback",
+                  "text": "'Great opening sentence! Maybe add an example in paragraph 2?' is kind and helpful. 'This is bad' isn't."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Teachers and editors use comments every day to help writers improve."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Check and share",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Check and share",
+                  "text": "Polish and share your About Me doc.",
+                  "steps": [
+                    "Open your About Me doc and run Tools → Spelling and grammar.",
+                    "Read it out loud and fix anything else.",
+                    "Share it with your tutor as Commenter.",
+                    "Add one comment to yourself: 'Next time I will…'"
+                  ],
+                  "deliverable": "Your polished doc shared with your tutor as Commenter."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Spelling help and sharing safely**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "lACw46tp6xE",
+                  "caption": "Sharing & Collaboration in Google Docs — KATE MurrayState"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use spelling and grammar check",
+                    "Share a doc with the right permission",
+                    "Use comments to give feedback"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Red = spelling, blue = grammar, but read it yourself too",
+                    "Viewer, Commenter or Editor: choose carefully",
+                    "Comments give feedback without changing the text"
+                  ],
+                  "tips": [
+                    "Share with people you know, never publicly without your parent's OK."
+                  ],
+                  "next": "Next: Make a neat school report",
+                  "closing": "Polished and safe! ✨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a red squiggly line usually mean?",
+              "options": [
+                "A possible spelling mistake",
+                "A link",
+                "A heading",
+                "The doc is shared"
+              ],
+              "answer": 0,
+              "why": "Red lines flag possible spelling mistakes."
+            },
+            {
+              "q": "Which permission lets someone only read your doc?",
+              "options": [
+                "Viewer",
+                "Editor",
+                "Owner",
+                "Commenter"
+              ],
+              "answer": 0,
+              "why": "Viewers can read but not change anything."
+            },
+            {
+              "q": "Why read your work out loud?",
+              "options": [
+                "Your ears catch mistakes your eyes miss",
+                "To wake up the computer",
+                "It's required by law",
+                "It saves the doc"
+              ],
+              "answer": 0,
+              "why": "Hearing your writing helps you spot errors."
+            },
+            {
+              "q": "Who should you share your docs with?",
+              "options": [
+                "People you know, like your tutor or parent",
+                "Anyone online",
+                "Strangers in games",
+                "Everyone, publicly"
+              ],
+              "answer": 0,
+              "why": "Share only with people you know."
+            },
+            {
+              "q": "Which comment is kind and helpful?",
+              "options": [
+                "'Great opening! Maybe add an example in paragraph 2?'",
+                "'This is bad'",
+                "'Rubbish'",
+                "'Delete it all'"
+              ],
+              "answer": 0,
+              "why": "Helpful feedback is specific and kind."
+            }
+          ]
+        },
+        {
+          "title": "Make a neat school report",
+          "slides": [
+            {
+              "title": "Make a neat school report",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 3 · Lesson 4",
+                  "title": "Make a neat school report",
+                  "subtitle": "Put it all together for a report you're proud of.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a report with sections",
+                    "Use headings, a picture and a table",
+                    "Add a title page and sources"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Report structure",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Title page**: title, your first name, class, date",
+                    "**Introduction**: what the report is about",
+                    "**Main sections**: 2–3 headings with facts",
+                    "**Conclusion**: what you learned",
+                    "**Sources**: where your facts came from"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use **Insert → Break → Page break** to start the report on a new page after the title."
+                }
+              ]
+            },
+            {
+              "title": "Making it neat",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Same font all the way through",
+                    "Headings using Heading 1 and 2 styles",
+                    "Pictures sized neatly with a short caption",
+                    "One table if it helps explain facts",
+                    "Page numbers (Insert → Page numbers)"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "You can add a **table of contents** (Insert → Table of contents) and Docs builds it from your headings!"
+                }
+              ]
+            },
+            {
+              "title": "Sources",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Always say where you got your facts. It's honest, and it lets others check them."
+                },
+                {
+                  "type": "example",
+                  "title": "A simple source",
+                  "text": "'Nigeria. Encyclopaedia Britannica. Visited 3 May 2026.' Write the site or book name and the date you looked."
+                },
+                {
+                  "type": "warning",
+                  "text": "Copying whole paragraphs from websites is plagiarism. Read, understand, then write it in your own words."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Mini report",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Mini report",
+                  "text": "Write a 1-page report on an animal found in Nigeria.",
+                  "steps": [
+                    "Choose an animal (e.g. the Nigerian dwarf goat, the grey parrot, or the Cross River gorilla).",
+                    "Add a title page and a page break.",
+                    "Write an Introduction, 2 sections with headings, and a Conclusion.",
+                    "Add a picture with a caption and a small fact table.",
+                    "List 2 sources at the end."
+                  ],
+                  "deliverable": "Your report, shared with your tutor as Commenter."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Make a neat school report**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "8r4r27DNSgE",
+                  "caption": "Google Docs Lesson for Kids | Typing, Formatting & Inserting Images (Grades 4–7) — That Tech Savvy Teacher"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a report with sections",
+                    "Use headings, a picture and a table",
+                    "Add a title page and sources"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Reports have a title page, intro, sections, conclusion and sources",
+                    "Neat = consistent fonts, styles and sizes",
+                    "Write in your own words and list sources"
+                  ],
+                  "tips": [
+                    "Use the outline on the left to check your structure."
+                  ],
+                  "next": "Next: Module Check: A one-page report",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What goes on a title page?",
+              "options": [
+                "Title, first name, class and date",
+                "Your home address",
+                "Your password",
+                "Every fact"
+              ],
+              "answer": 0,
+              "why": "Keep it simple, and first name only for online sharing."
+            },
+            {
+              "q": "How do you start a new page?",
+              "options": [
+                "Insert → Break → Page break",
+                "Press Space 500 times",
+                "Open a new doc",
+                "Print it"
+              ],
+              "answer": 0,
+              "why": "A page break starts the next page cleanly."
+            },
+            {
+              "q": "Why list sources?",
+              "options": [
+                "It's honest and lets others check facts",
+                "It makes the report longer",
+                "Teachers like long lists",
+                "It's optional and useless"
+              ],
+              "answer": 0,
+              "why": "Sources show where facts came from."
+            },
+            {
+              "q": "What is plagiarism?",
+              "options": [
+                "Copying someone's words and pretending they're yours",
+                "Adding page numbers",
+                "Using headings",
+                "Spell-checking"
+              ],
+              "answer": 0,
+              "why": "Always write in your own words and give credit."
+            },
+            {
+              "q": "What can Docs build from your headings?",
+              "options": [
+                "A table of contents",
+                "A video",
+                "A password",
+                "A spreadsheet"
+              ],
+              "answer": 0,
+              "why": "Insert → Table of contents uses your headings."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: A one-page report",
+          "slides": [
+            {
+              "title": "Module Check: A one-page report",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 3 · Module check",
+                  "title": "Module Check: A one-page report",
+                  "subtitle": "Create a polished one-page report on a topic you love.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Plan and write a one-page report",
+                    "Format it neatly with headings, a picture and a list or table",
+                    "Check spelling, list sources and share safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your report task",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Choose a topic you love: a sport, a place in Nigeria, an invention or a tech job."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Create a Doc in your DGG Academy folder.",
+                    "Title + Introduction + 2 headed sections + Conclusion.",
+                    "Include a picture with a caption, AND a table or list.",
+                    "Run spelling and grammar check, and read it out loud.",
+                    "Add at least 2 sources.",
+                    "Share with your tutor as Commenter."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clear structure with Title and Heading styles",
+                    "Written in your own words",
+                    "Picture sized neatly with a caption",
+                    "A table or list used well",
+                    "Spelling checked",
+                    "2+ sources listed",
+                    "Shared with the tutor as Commenter (not public)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "You'll get comments from your tutor. Fixing them is part of learning!"
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Create and format Docs",
+                    "Pictures, tables and lists",
+                    "Spelling, sharing and sources"
+                  ],
+                  "tips": [
+                    "Reuse this report layout for school projects."
+                  ],
+                  "next": "Next module: Slides and Sheets",
+                  "closing": "Module 3 complete! You're a Docs pro! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which permission should you give your tutor to leave feedback?",
+              "options": [
+                "Commenter",
+                "Viewer",
+                "Owner",
+                "Anyone with the link"
+              ],
+              "answer": 0,
+              "why": "Commenter lets them add comments without changing your text."
+            },
+            {
+              "q": "Which style should you use for main section titles?",
+              "options": [
+                "Heading 1",
+                "Normal text",
+                "Subtitle only",
+                "No style"
+              ],
+              "answer": 0,
+              "why": "Heading 1 marks main sections."
+            },
+            {
+              "q": "What's the best way to resize a picture?",
+              "options": [
+                "Drag a corner",
+                "Drag a side",
+                "Retype it",
+                "Zoom the browser"
+              ],
+              "answer": 0,
+              "why": "Corners keep the proportions."
+            },
+            {
+              "q": "Which is plagiarism?",
+              "options": [
+                "Copying paragraphs and calling them yours",
+                "Listing sources",
+                "Using your own words",
+                "Adding a table"
+              ],
+              "answer": 0,
+              "why": "Always write in your own words."
+            },
+            {
+              "q": "Where should your report be saved?",
+              "options": [
+                "Your DGG Academy folder in Drive",
+                "A stranger's Drive",
+                "Nowhere",
+                "The Recycle Bin"
+              ],
+              "answer": 0,
+              "why": "Keep work organised in your DGG folder."
+            },
+            {
+              "q": "What does a numbered list show?",
+              "options": [
+                "Steps or order",
+                "Random items",
+                "Pictures",
+                "Links"
+              ],
+              "answer": 0,
+              "why": "Numbers show sequence."
+            },
+            {
+              "q": "What tool checks the whole doc for spelling?",
+              "options": [
+                "Tools → Spelling and grammar",
+                "Insert → Image",
+                "File → Print",
+                "Format → Columns"
+              ],
+              "answer": 0,
+              "why": "Tools → Spelling and grammar."
+            },
+            {
+              "q": "Why include a conclusion?",
+              "options": [
+                "To sum up what you learned",
+                "To make it longer",
+                "To add your address",
+                "It isn't needed"
+              ],
+              "answer": 0,
+              "why": "A conclusion wraps up your report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Slides and Sheets",
+      "summary": "Make great slides, present with pictures and charts, and use Sheets for sums and charts.",
+      "lessons": [
+        {
+          "title": "Make a great slide",
+          "slides": [
+            {
+              "title": "Make a great slide",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 4 · Lesson 1",
+                  "title": "Make a great slide",
+                  "subtitle": "Simple, clear slides that people remember.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Create a Google Slides presentation",
+                    "Choose a theme and layouts",
+                    "Follow the rules of a great slide"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Getting started",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Google Slides** makes presentations: a set of slides you show while you talk."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "In Drive: **New → Google Slides**.",
+                    "Pick a **theme** (colours and fonts) on the right.",
+                    "Use **Slide → New slide** and choose a **layout** (Title, Title and body, etc.)."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Rules of a great slide",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "One idea per slide",
+                    "Short words, not long paragraphs (max ~6 lines)",
+                    "Big, readable text (24+ size)",
+                    "A picture that helps explain",
+                    "Strong contrast: dark text on light, or light on dark"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "People remember pictures much better than lots of words. That's why great presenters use few words and big images."
+                }
+              ]
+            },
+            {
+              "title": "Before and after",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Busy slide",
+                    "✅ Great slide"
+                  ],
+                  "rows": [
+                    [
+                      "A whole paragraph about lions",
+                      "Title: 'Lions' + 3 short facts + a photo"
+                    ],
+                    [
+                      "Yellow text on white",
+                      "Dark text on a light background"
+                    ],
+                    [
+                      "8 different fonts",
+                      "The theme's 2 fonts"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If you're reading your slide word-for-word to the audience, it has too many words!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! 3-slide starter",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "3-slide starter",
+                  "text": "Make a tiny presentation about your favourite food.",
+                  "steps": [
+                    "Create a presentation in your DGG Academy folder.",
+                    "Slide 1: Title + your first name.",
+                    "Slide 2: 3 short facts about the food + a picture.",
+                    "Slide 3: 'Why I love it' in 1–2 lines."
+                  ],
+                  "deliverable": "Your 3-slide presentation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Make a great slide**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "l_kMsWZlxns",
+                  "caption": "Google Slides for Kids: How to Make Awesome Presentations — That Tech Savvy Teacher"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create a Google Slides presentation",
+                    "Choose a theme and layouts",
+                    "Follow the rules of a great slide"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Themes and layouts give a neat start",
+                    "One idea per slide, few words, big text",
+                    "Pictures help people remember"
+                  ],
+                  "tips": [
+                    "Fewer words, bigger pictures."
+                  ],
+                  "next": "Next: Present with pictures and charts",
+                  "closing": "Slide designer! 🖼️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is Google Slides for?",
+              "options": [
+                "Making presentations",
+                "Editing videos only",
+                "Sending emails",
+                "Typing tests"
+              ],
+              "answer": 0,
+              "why": "Slides is for presentations."
+            },
+            {
+              "q": "How many ideas should a slide have?",
+              "options": [
+                "One",
+                "Ten",
+                "As many as possible",
+                "None"
+              ],
+              "answer": 0,
+              "why": "One idea per slide keeps it clear."
+            },
+            {
+              "q": "What text size is readable on slides?",
+              "options": [
+                "24 or bigger",
+                "6",
+                "8",
+                "10"
+              ],
+              "answer": 0,
+              "why": "Big text is easy to read from far away."
+            },
+            {
+              "q": "Which has good contrast?",
+              "options": [
+                "Dark text on a light background",
+                "Yellow text on white",
+                "Grey on grey",
+                "Light blue on white"
+              ],
+              "answer": 0,
+              "why": "Strong contrast is easy to read."
+            },
+            {
+              "q": "What gives your slides matching colours and fonts?",
+              "options": [
+                "A theme",
+                "A table",
+                "A comment",
+                "A page break"
+              ],
+              "answer": 0,
+              "why": "Themes set the look for every slide."
+            }
+          ]
+        },
+        {
+          "title": "Present with pictures and charts",
+          "slides": [
+            {
+              "title": "Present with pictures and charts",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 4 · Lesson 2",
+                  "title": "Present with pictures and charts",
+                  "subtitle": "Show, don't just tell.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add images and a chart to slides",
+                    "Use speaker notes",
+                    "Present in full screen"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pictures and charts",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Insert → Image** for photos",
+                    "**Insert → Chart** → Bar, Column, Line or Pie",
+                    "Click the chart → **Open source** to edit its numbers in Sheets"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Class survey",
+                  "text": "'Favourite subject' votes: Maths 8, English 5, Science 10, Art 7. A bar chart shows Science won in one glance!"
+                }
+              ]
+            },
+            {
+              "title": "Speaker notes",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Speaker notes** sit under each slide. Only **you** see them while presenting."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Write short reminders there, not a whole speech. Then your slides can stay simple."
+                },
+                {
+                  "type": "tip",
+                  "text": "Click **Slideshow** (top right) to present full screen. Use the arrow keys to move. Press **Esc** to stop."
+                }
+              ]
+            },
+            {
+              "title": "Presenting tips",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Look at your audience, not the screen",
+                    "Speak slowly and clearly",
+                    "Point to the chart when you explain it",
+                    "Practise at least twice before the real thing"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "You'll learn much more about presenting in Speak Up & Shine, another course in the Prep package!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Chart slide",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Chart slide",
+                  "text": "Add data to your food presentation.",
+                  "steps": [
+                    "Ask 5 family members their favourite food (from 4 choices).",
+                    "Add a slide with Insert → Chart → Bar.",
+                    "Open source and type in your results.",
+                    "Add speaker notes, then present all 4 slides to your family."
+                  ],
+                  "deliverable": "Your 4-slide presentation with a bar chart."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Present with pictures and charts**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "KODIRHQwsv4",
+                  "caption": "How to Make Charts in Google Slides | K-12 Students and Teachers — Jake Richards"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add images and a chart to slides",
+                    "Use speaker notes",
+                    "Present in full screen"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Insert images and charts to show information",
+                    "Speaker notes are just for you",
+                    "Slideshow presents full screen; Esc stops"
+                  ],
+                  "tips": [
+                    "Practise twice before presenting."
+                  ],
+                  "next": "Next: Sheets basics: rows, columns and cells",
+                  "closing": "Presenter power! 🎤"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How do you add a chart in Slides?",
+              "options": [
+                "Insert → Chart",
+                "File → Print",
+                "Tools → Spelling",
+                "Format → Bold"
+              ],
+              "answer": 0,
+              "why": "Insert → Chart adds one."
+            },
+            {
+              "q": "Who sees speaker notes during a presentation?",
+              "options": [
+                "Only the presenter",
+                "Everyone",
+                "Nobody",
+                "The whole internet"
+              ],
+              "answer": 0,
+              "why": "Notes are private reminders for you."
+            },
+            {
+              "q": "Which key stops a slideshow?",
+              "options": [
+                "Esc",
+                "Enter",
+                "Space",
+                "Tab"
+              ],
+              "answer": 0,
+              "why": "Esc exits the slideshow."
+            },
+            {
+              "q": "Which chart is great for comparing votes?",
+              "options": [
+                "Bar chart",
+                "A paragraph",
+                "A table of contents",
+                "An emoji"
+              ],
+              "answer": 0,
+              "why": "Bar charts make comparisons easy to see."
+            },
+            {
+              "q": "Where should you look while presenting?",
+              "options": [
+                "At your audience",
+                "Only at the screen",
+                "At the floor",
+                "At the ceiling"
+              ],
+              "answer": 0,
+              "why": "Eye contact keeps people interested."
+            }
+          ]
+        },
+        {
+          "title": "Sheets basics: rows, columns and cells",
+          "slides": [
+            {
+              "title": "Sheets basics: rows, columns and cells",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 4 · Lesson 3",
+                  "title": "Sheets basics: rows, columns and cells",
+                  "subtitle": "Spreadsheets: the grid that organises the world.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know rows, columns and cells",
+                    "Enter and format data",
+                    "Sort a list"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The grid",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Google Sheets** is a spreadsheet: a grid for organising numbers and words."
+                },
+                {
+                  "type": "key-terms",
+                  "items": [
+                    {
+                      "term": "Column",
+                      "meaning": "Goes down, named with letters (A, B, C…)"
+                    },
+                    {
+                      "term": "Row",
+                      "meaning": "Goes across, named with numbers (1, 2, 3…)"
+                    },
+                    {
+                      "term": "Cell",
+                      "meaning": "One box where a row and column meet, like B3"
+                    },
+                    {
+                      "term": "Range",
+                      "meaning": "A group of cells, like A1:A10"
+                    }
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Businesses, scientists, football clubs and schools all use spreadsheets every day."
+                }
+              ]
+            },
+            {
+              "title": "Entering data",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Click a cell and type, then press **Enter** (moves down) or **Tab** (moves right)",
+                    "Put **headings** in row 1 and make them bold",
+                    "**Freeze** row 1 (View → Freeze → 1 row) so headings stay visible",
+                    "Double-click the line between column letters to fit the width"
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Name",
+                      "Class",
+                      "Score"
+                    ],
+                    [
+                      "2",
+                      "Ada",
+                      "JSS1",
+                      "85"
+                    ],
+                    [
+                      "3",
+                      "Bayo",
+                      "JSS1",
+                      "72"
+                    ],
+                    [
+                      "4",
+                      "Chidi",
+                      "JSS1",
+                      "91"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sorting",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Select your data, then **Data → Sort range** → choose the column (e.g. Score, Z→A for highest first)."
+                },
+                {
+                  "type": "tip",
+                  "text": "Always include the whole table when sorting, or names and scores can get mixed up!"
+                },
+                {
+                  "type": "warning",
+                  "text": "Use made-up names when practising. Never put real classmates' scores or private details in a shared sheet."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Book tracker",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Book tracker",
+                  "text": "Make a sheet to track books you read.",
+                  "steps": [
+                    "Create a Sheet in your DGG Academy folder called 'Book tracker'.",
+                    "Row 1 headings: Title, Author, Pages, Stars (1–5).",
+                    "Add 5 books (real or made up).",
+                    "Bold and freeze row 1.",
+                    "Sort by Stars, highest first."
+                  ],
+                  "deliverable": "Your sorted book tracker."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Sheets basics: rows, columns and cells**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "pFUwRebuAd0",
+                  "caption": "Google Sheets: Getting Started with Spreadsheets — LearnFree"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know rows, columns and cells",
+                    "Enter and format data",
+                    "Sort a list"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Columns are letters, rows are numbers, cells are like B3",
+                    "Headings in row 1, bold and frozen",
+                    "Data → Sort range to sort the whole table"
+                  ],
+                  "tips": [
+                    "Use made-up data for practice."
+                  ],
+                  "next": "Next: Simple sums and your first chart",
+                  "closing": "Spreadsheet starter! 📋"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How are columns named?",
+              "options": [
+                "With letters (A, B, C)",
+                "With numbers",
+                "With colours",
+                "With emojis"
+              ],
+              "answer": 0,
+              "why": "Columns use letters."
+            },
+            {
+              "q": "What is cell B3?",
+              "options": [
+                "Column B, row 3",
+                "Row B, column 3",
+                "The 3rd sheet",
+                "A formula"
+              ],
+              "answer": 0,
+              "why": "Column letter, then row number."
+            },
+            {
+              "q": "Where should headings go?",
+              "options": [
+                "Row 1",
+                "The last row",
+                "Column Z",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Put headings in the top row."
+            },
+            {
+              "q": "How do you keep headings visible when scrolling?",
+              "options": [
+                "Freeze row 1",
+                "Delete row 1",
+                "Make it red",
+                "Print it"
+              ],
+              "answer": 0,
+              "why": "View → Freeze → 1 row."
+            },
+            {
+              "q": "Why include the whole table when sorting?",
+              "options": [
+                "So rows don't get mixed up",
+                "It's faster",
+                "It changes the colours",
+                "It isn't needed"
+              ],
+              "answer": 0,
+              "why": "Sorting only one column would mix up the data."
+            }
+          ]
+        },
+        {
+          "title": "Simple sums and your first chart",
+          "slides": [
+            {
+              "title": "Simple sums and your first chart",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 4 · Lesson 4",
+                  "title": "Simple sums and your first chart",
+                  "subtitle": "Let the spreadsheet do the maths!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write a formula with =",
+                    "Use SUM and AVERAGE",
+                    "Create a chart from data"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Formulas start with =",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **formula** tells Sheets to calculate. Every formula starts with an **equals sign (=)**."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Formula",
+                    "Does"
+                  ],
+                  "rows": [
+                    [
+                      "=5+3",
+                      "Adds 5 and 3 → 8"
+                    ],
+                    [
+                      "=B2+B3",
+                      "Adds the numbers in cells B2 and B3"
+                    ],
+                    [
+                      "=B2*2",
+                      "Multiplies B2 by 2"
+                    ],
+                    [
+                      "=B2/4",
+                      "Divides B2 by 4"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "If you change a number, the formula updates instantly. No rubbing out!"
+                }
+              ]
+            },
+            {
+              "title": "SUM and AVERAGE",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "=SUM(B2:B6)       ← adds every number from B2 to B6\n=AVERAGE(B2:B6)   ← finds the average\n=MAX(B2:B6)       ← the biggest number\n=MIN(B2:B6)       ← the smallest number"
+                },
+                {
+                  "type": "example",
+                  "title": "Pocket money",
+                  "text": "Track what you save each week in B2:B6. =SUM(B2:B6) shows your total savings in naira!"
+                }
+              ]
+            },
+            {
+              "title": "Your first chart",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Select your data **including headings**.",
+                    "Click **Insert → Chart**.",
+                    "In the Chart editor, pick a type: Column, Bar, Line or Pie.",
+                    "Click **Customise** to add a title."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use a **line chart** for things that change over time and a **pie chart** for parts of a whole."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Savings tracker",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Savings tracker",
+                  "text": "Plan saving for something you want.",
+                  "steps": [
+                    "Make headings: Week, Amount saved (₦).",
+                    "Add 6 weeks of made-up savings.",
+                    "Below, use =SUM and =AVERAGE.",
+                    "Insert a column chart with a title.",
+                    "Add a cell: 'Goal: ₦____'. Did you reach it?"
+                  ],
+                  "deliverable": "Your savings sheet with SUM, AVERAGE and a chart."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Simple sums and your first chart**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "bgX0JxUMrKE",
+                  "caption": "Beginners guide to graphs and charts in Google Sheets — Create Action"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write a formula with =",
+                    "Use SUM and AVERAGE",
+                    "Create a chart from data"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Formulas start with =",
+                    "SUM, AVERAGE, MAX and MIN do the maths",
+                    "Insert → Chart turns data into pictures"
+                  ],
+                  "tips": [
+                    "Change a number and watch everything update!"
+                  ],
+                  "next": "Next: Module Check: A 5-slide presentation with a chart",
+                  "closing": "Lessons complete! Next: your final Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What must every formula start with?",
+              "options": [
+                "=",
+                "+",
+                "#",
+                "@"
+              ],
+              "answer": 0,
+              "why": "Formulas begin with an equals sign."
+            },
+            {
+              "q": "What does =SUM(B2:B6) do?",
+              "options": [
+                "Adds all numbers from B2 to B6",
+                "Deletes B2 to B6",
+                "Makes them bold",
+                "Sorts them"
+              ],
+              "answer": 0,
+              "why": "SUM adds a range."
+            },
+            {
+              "q": "Which finds the average?",
+              "options": [
+                "=AVERAGE(B2:B6)",
+                "=MAX(B2:B6)",
+                "=COUNT(B2:B6)",
+                "=B2"
+              ],
+              "answer": 0,
+              "why": "AVERAGE gives the mean."
+            },
+            {
+              "q": "Which chart is best for change over time?",
+              "options": [
+                "Line chart",
+                "Pie chart",
+                "No chart",
+                "A table of contents"
+              ],
+              "answer": 0,
+              "why": "Line charts show change over time."
+            },
+            {
+              "q": "What happens to a formula when you change a number it uses?",
+              "options": [
+                "It updates automatically",
+                "It breaks forever",
+                "Nothing",
+                "The sheet deletes"
+              ],
+              "answer": 0,
+              "why": "Formulas recalculate instantly."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: A 5-slide presentation with a chart",
+          "slides": [
+            {
+              "title": "Module Check: A 5-slide presentation with a chart",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "My Computer Superpowers · Module 4 · Module check",
+                  "title": "Module Check: A 5-slide presentation with a chart",
+                  "subtitle": "Combine Sheets and Slides into one great presentation.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Collect data and analyse it in Sheets",
+                    "Build a 5-slide presentation with a chart",
+                    "Present it confidently in your live class"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your project",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Choose a question to ask at least 8 people (family, friends, or your class in the live session). For example: 'What's your favourite fruit?'"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Record the answers in a Sheet. Use =SUM to total the votes.",
+                    "Make a chart in Sheets.",
+                    "Build 5 slides: Title · My question · My results (chart) · What I found · Thank you + sources",
+                    "Add speaker notes to each slide.",
+                    "Present it in your live class (about 2 minutes)."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Data in a neat Sheet with headings and a SUM",
+                    "A clear chart with a title",
+                    "5 slides, one idea each, big text",
+                    "Speaker notes used",
+                    "Presented clearly, looking at the audience"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Practise twice at home. Your tutor will give you kind, useful feedback."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Slides: themes, one idea per slide, charts and notes",
+                    "Sheets: cells, formulas, sorting and charts",
+                    "Presenting with confidence"
+                  ],
+                  "tips": [
+                    "Keep this project. It's great for your portfolio!"
+                  ],
+                  "next": "Next: Smart & Safe Online",
+                  "closing": "Congratulations! You finished My Computer Superpowers! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What's the first step to analyse survey answers?",
+              "options": [
+                "Put them in a Sheet with headings",
+                "Delete them",
+                "Guess the results",
+                "Print them"
+              ],
+              "answer": 0,
+              "why": "Organise data in a Sheet first."
+            },
+            {
+              "q": "Which formula totals votes in B2:B9?",
+              "options": [
+                "=SUM(B2:B9)",
+                "=B2:B9",
+                "SUM B2 B9",
+                "=TOTAL"
+              ],
+              "answer": 0,
+              "why": "=SUM adds the range."
+            },
+            {
+              "q": "How many ideas per slide?",
+              "options": [
+                "One",
+                "Five",
+                "As many as fit",
+                "Zero"
+              ],
+              "answer": 0,
+              "why": "One idea per slide."
+            },
+            {
+              "q": "Where do you put reminders only you can see?",
+              "options": [
+                "Speaker notes",
+                "The title",
+                "The chart",
+                "The theme"
+              ],
+              "answer": 0,
+              "why": "Speaker notes are private to the presenter."
+            },
+            {
+              "q": "Which chart shows parts of a whole?",
+              "options": [
+                "Pie chart",
+                "Line chart",
+                "Scatter chart",
+                "No chart"
+              ],
+              "answer": 0,
+              "why": "Pie charts show shares of a total."
+            },
+            {
+              "q": "What makes text easy to read on slides?",
+              "options": [
+                "Big size and strong contrast",
+                "Tiny grey text",
+                "Lots of fonts",
+                "Long paragraphs"
+              ],
+              "answer": 0,
+              "why": "Big, high-contrast text is readable."
+            },
+            {
+              "q": "Which shortcut starts a new browser tab?",
+              "options": [
+                "Ctrl + T",
+                "Ctrl + B",
+                "Ctrl + Z",
+                "Ctrl + S"
+              ],
+              "answer": 0,
+              "why": "Ctrl + T opens a new tab."
+            },
+            {
+              "q": "Where should you look when presenting?",
+              "options": [
+                "At your audience",
+                "At the keyboard",
+                "At the floor",
+                "At your notes the whole time"
+              ],
+              "answer": 0,
+              "why": "Eye contact keeps people engaged."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

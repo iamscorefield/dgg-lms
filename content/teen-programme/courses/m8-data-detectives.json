@@ -1,0 +1,5308 @@
+{
+  "slug": "teen-data-detectives",
+  "course": {
+    "title": "Data Detectives",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Find hidden patterns in numbers and turn them into charts, with spreadsheets and Python. Ages 11+.",
+    "full_description": "For kids and teens: become a data detective! Collect your own data, crack it open in spreadsheets, turn it into charts that tell stories, analyse it with Python, and finish with your own investigation.\n\nFor parents: a Main track in data analysis. Your child learns to collect data responsibly with anonymous surveys, organise and clean it, use spreadsheet formulas (SUM, AVERAGE, COUNT, IF), choose and design honest charts, and use Python for simple statistics and charts. Google Sheets needs a Google account; Google accounts for under-13s are managed by a parent (or provided by a school). Python runs in an online editor your tutor shares or is installed with your OK. Surveys never collect names or personal details. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Collect data responsibly with surveys",
+      "Organise, sort, filter and clean data in spreadsheets",
+      "Use formulas: SUM, AVERAGE, COUNT and IF",
+      "Choose the right chart and spot misleading ones",
+      "Analyse data and make charts with Python",
+      "Run and present your own data investigation"
+    ]
+  },
+  "modules": [
+    {
+      "title": "What is Data?",
+      "summary": "Data is everywhere, collecting data with surveys, tables, clean vs messy data, and asking good questions.",
+      "lessons": [
+        {
+          "title": "Data is everywhere",
+          "slides": [
+            {
+              "title": "Data is everywhere",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 1 · Lesson 1",
+                  "title": "Data is everywhere",
+                  "subtitle": "Every click, step and score is data!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what data is",
+                    "Tell numbers data from category data",
+                    "Spot data in everyday life"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is data?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Data** is facts and information we collect by counting, measuring, observing or asking questions."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Where",
+                    "Data collected"
+                  ],
+                  "rows": [
+                    [
+                      "Football",
+                      "Goals, passes, minutes played"
+                    ],
+                    [
+                      "Weather app",
+                      "Temperature, rainfall, wind"
+                    ],
+                    [
+                      "School",
+                      "Test scores, attendance"
+                    ],
+                    [
+                      "Phone",
+                      "Steps walked, screen time"
+                    ],
+                    [
+                      "Shop",
+                      "Items sold, prices"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Two kinds of data",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "What it is",
+                    "Examples"
+                  ],
+                  "rows": [
+                    [
+                      "Numerical",
+                      "Numbers you can count or measure",
+                      "Height, age, goals, temperature"
+                    ],
+                    [
+                      "Categorical",
+                      "Groups or labels",
+                      "Favourite colour, type of pet, country"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask: 'Can I do maths with it?' If yes, it's probably numerical."
+                }
+              ]
+            },
+            {
+              "title": "Data detectives",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Data analysts** find patterns in data to answer questions and make better decisions."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Football clubs use data to choose players, and doctors use data to find which medicines work best!"
+                },
+                {
+                  "type": "example",
+                  "title": "Detective question",
+                  "text": "'Do students who sleep more get better test scores?' A data detective collects data to find out!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Data diary",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Data diary",
+                  "text": "Keep a data diary for one day.",
+                  "steps": [
+                    "Record 5 kinds of data about your day (e.g. hours of sleep, glasses of water, steps, minutes reading, mood).",
+                    "Label each as numerical or categorical.",
+                    "Write one question your data could answer.",
+                    "Share your diary in class."
+                  ],
+                  "deliverable": "Your data diary with labels and a question."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Data is everywhere**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "MKP_N9Ipm7Y",
+                  "caption": "Data for Kids - What is Data — Stela Yordanova"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what data is",
+                    "Tell numbers data from category data",
+                    "Spot data in everyday life"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Data = facts we count, measure, observe or ask about",
+                    "Numerical vs categorical",
+                    "Analysts find patterns to answer questions"
+                  ],
+                  "tips": [
+                    "Can you do maths with it? Then it's numerical."
+                  ],
+                  "next": "Next: Collecting data with surveys",
+                  "closing": "Data spotter! 🔍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is data?",
+              "options": [
+                "Facts and information we collect",
+                "Only numbers on a calculator",
+                "A type of computer",
+                "A video game"
+              ],
+              "answer": 0,
+              "why": "Facts we collect."
+            },
+            {
+              "q": "Which is numerical data?",
+              "options": [
+                "Height in cm",
+                "Favourite colour",
+                "Type of pet",
+                "Country"
+              ],
+              "answer": 0,
+              "why": "You can measure it."
+            },
+            {
+              "q": "Which is categorical data?",
+              "options": [
+                "Favourite fruit",
+                "Temperature",
+                "Age",
+                "Number of goals"
+              ],
+              "answer": 0,
+              "why": "Groups or labels."
+            },
+            {
+              "q": "What do data analysts do?",
+              "options": [
+                "Find patterns to answer questions",
+                "Fix cars",
+                "Cook food",
+                "Paint walls"
+              ],
+              "answer": 0,
+              "why": "Patterns and answers."
+            },
+            {
+              "q": "Steps walked is an example of…",
+              "options": [
+                "Numerical data",
+                "Categorical data",
+                "Not data",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "It's a number."
+            }
+          ]
+        },
+        {
+          "title": "Collecting data with surveys",
+          "slides": [
+            {
+              "title": "Collecting data with surveys",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 1 · Lesson 2",
+                  "title": "Collecting data with surveys",
+                  "subtitle": "Ask the right questions to get useful answers.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Design survey questions",
+                    "Use tally charts",
+                    "Collect data safely and respectfully"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Good survey questions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Bad",
+                    "Better"
+                  ],
+                  "rows": [
+                    [
+                      "'Do you like sport?'",
+                      "'Which sport do you like most? Football / Basketball / Athletics / Other'"
+                    ],
+                    [
+                      "'Don't you agree maths is boring?'",
+                      "'How do you feel about maths? 1–5'"
+                    ],
+                    [
+                      "'How much do you read?'",
+                      "'How many minutes did you read yesterday?'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Avoid 'leading' questions that push people towards an answer."
+                }
+              ]
+            },
+            {
+              "title": "Tally charts",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Favourite fruit   Tally        Total\nMango             |||| ||      7\nBanana            ||||         4\nOrange            |||          3"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Draw 4 lines, then cross them with the 5th. It makes counting easy!"
+                }
+              ]
+            },
+            {
+              "title": "Collect safely",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Ask permission before surveying anyone",
+                    "Keep it anonymous: no names, addresses or phone numbers",
+                    "Survey family, friends or class only (with an adult's OK)",
+                    "Never collect sensitive info (health, money, passwords)",
+                    "Let people skip questions"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Online forms need a parent's or tutor's OK. Never share survey results that could identify someone."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real researchers must get permission and protect people's privacy. It's the law in many countries!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Mini survey",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Mini survey",
+                  "text": "Run a mini survey.",
+                  "steps": [
+                    "Write 3 clear, non-leading questions with answer options.",
+                    "Ask at least 10 family members or classmates (with an adult's OK).",
+                    "Record answers in a tally chart, with no names.",
+                    "Count the totals."
+                  ],
+                  "deliverable": "Your survey questions and tally chart."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Collecting data with surveys**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ONADbRedHxE",
+                  "caption": "Collecting Data for Kids 📊 | Fun Mini Survey & Graph Learning | Happy Explorers STEM Episode — Happy Explorers Kids"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Design survey questions",
+                    "Use tally charts",
+                    "Collect data safely and respectfully"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Clear, non-leading questions with options",
+                    "Tally charts make counting easy",
+                    "Ask permission; keep it anonymous"
+                  ],
+                  "tips": [
+                    "Give answer options to make counting easy."
+                  ],
+                  "next": "Next: Tables",
+                  "closing": "Survey master! 📋"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a leading question?",
+              "options": [
+                "'Don't you agree maths is boring?'",
+                "'Which fruit do you like most?'",
+                "'How many minutes did you read?'",
+                "'What is your favourite colour?'"
+              ],
+              "answer": 0,
+              "why": "It pushes an answer."
+            },
+            {
+              "q": "How do you draw 5 in a tally?",
+              "options": [
+                "4 lines crossed by a 5th",
+                "5 dots",
+                "The number 5",
+                "A circle"
+              ],
+              "answer": 0,
+              "why": "Gate of 5."
+            },
+            {
+              "q": "Should surveys collect names and addresses?",
+              "options": [
+                "No, keep them anonymous",
+                "Yes, always",
+                "Only addresses",
+                "Only phone numbers"
+              ],
+              "answer": 0,
+              "why": "Privacy first."
+            },
+            {
+              "q": "What should you do before surveying someone?",
+              "options": [
+                "Ask permission",
+                "Nothing",
+                "Take their photo",
+                "Ask for their password"
+              ],
+              "answer": 0,
+              "why": "Always ask."
+            },
+            {
+              "q": "Why give answer options?",
+              "options": [
+                "It makes counting easier",
+                "It's confusing",
+                "It's not allowed",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Easy to count."
+            }
+          ]
+        },
+        {
+          "title": "Tables",
+          "slides": [
+            {
+              "title": "Tables",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 1 · Lesson 3",
+                  "title": "Tables",
+                  "subtitle": "Organise data so it's easy to read.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Read and build data tables",
+                    "Use rows, columns and headers",
+                    "Turn tally charts into tables"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Rows and columns",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Student",
+                    "Sleep (hrs)",
+                    "Breakfast?",
+                    "Score"
+                  ],
+                  "rows": [
+                    [
+                      "A",
+                      "9",
+                      "Yes",
+                      "82"
+                    ],
+                    [
+                      "B",
+                      "7",
+                      "No",
+                      "65"
+                    ],
+                    [
+                      "C",
+                      "8",
+                      "Yes",
+                      "78"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Each **row** is one thing (a person, a day). Each **column** is one kind of data. The top row is the **header**."
+                }
+              ]
+            },
+            {
+              "title": "Good table rules",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Clear headers with units: 'Sleep (hrs)'",
+                    "One kind of data per column",
+                    "One record per row",
+                    "Same format all the way down (all 'Yes'/'No', not 'Y', 'yes', 'YES')"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use codes like 'Student A' instead of real names to keep data anonymous."
+                }
+              ]
+            },
+            {
+              "title": "Tables in spreadsheets",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "In a spreadsheet, each box is a **cell**, named by column letter and row number: **A1**, **B3**."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Spreadsheets were first made for accountants. Now scientists, sports teams and businesses all use them!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Table builder",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Table builder",
+                  "text": "Turn your survey into a table.",
+                  "steps": [
+                    "Take your tally chart from last lesson.",
+                    "Draw a table with clear headers and totals.",
+                    "Add a column for percentages (with help if needed).",
+                    "Check: one kind of data per column?"
+                  ],
+                  "deliverable": "Your data table."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Tables**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "8uIo-MqbgrY",
+                  "caption": "Learn about Tally Charts and Picture Graphs ⭐ Pictograph | Collecting Data | Daily Math Practice 😃 — LampoFilm"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Read and build data tables",
+                    "Use rows, columns and headers",
+                    "Turn tally charts into tables"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Rows = records, columns = kinds of data",
+                    "Clear headers with units",
+                    "Cells are named like A1, B3"
+                  ],
+                  "tips": [
+                    "Same format all the way down."
+                  ],
+                  "next": "Next: Clean vs messy data",
+                  "closing": "Table tamer! 🗃️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does each row usually show?",
+              "options": [
+                "One record (a person or a day)",
+                "One kind of data",
+                "The title",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "A row is one record."
+            },
+            {
+              "q": "What does each column show?",
+              "options": [
+                "One kind of data",
+                "One person",
+                "A picture",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Columns are kinds of data."
+            },
+            {
+              "q": "What is the cell in column B, row 3 called?",
+              "options": [
+                "B3",
+                "3B",
+                "C2",
+                "BB"
+              ],
+              "answer": 0,
+              "why": "Letter then number."
+            },
+            {
+              "q": "Which header is best?",
+              "options": [
+                "'Sleep (hrs)'",
+                "'Stuff'",
+                "'Column 1'",
+                "'?'"
+              ],
+              "answer": 0,
+              "why": "Clear with units."
+            },
+            {
+              "q": "How can you keep a table anonymous?",
+              "options": [
+                "Use codes like 'Student A'",
+                "Use full names",
+                "Add addresses",
+                "Add phone numbers"
+              ],
+              "answer": 0,
+              "why": "Codes protect privacy."
+            }
+          ]
+        },
+        {
+          "title": "Clean vs messy data",
+          "slides": [
+            {
+              "title": "Clean vs messy data",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 1 · Lesson 4",
+                  "title": "Clean vs messy data",
+                  "subtitle": "Bad data in, bad answers out!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Spot messy data problems",
+                    "Explain 'garbage in, garbage out'",
+                    "Plan how to clean data"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Messy data",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Typos",
+                      "'Mango', 'mangoo', 'MANGO'"
+                    ],
+                    [
+                      "Missing values",
+                      "Empty cells"
+                    ],
+                    [
+                      "Duplicates",
+                      "The same answer entered twice"
+                    ],
+                    [
+                      "Wrong format",
+                      "'twelve' instead of 12"
+                    ],
+                    [
+                      "Impossible values",
+                      "Age: 250"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Garbage in, garbage out",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "If your data is messy or wrong, your answers will be wrong too. This is called **garbage in, garbage out**."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Data analysts often spend more time cleaning data than analysing it!"
+                }
+              ]
+            },
+            {
+              "title": "Cleaning plan",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Make all spellings the same.",
+                    "Decide what to do with blanks (remove or mark 'unknown').",
+                    "Remove duplicates.",
+                    "Fix formats (words → numbers).",
+                    "Check for impossible values."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Always keep a copy of the original data before cleaning!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Clean-up crew",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Clean-up crew",
+                  "text": "Clean a messy dataset.",
+                  "steps": [
+                    "Your tutor will share a messy table (or make one with 15 rows and mistakes on purpose).",
+                    "Find and list every problem.",
+                    "Clean it using the cleaning plan.",
+                    "Compare totals before and after."
+                  ],
+                  "deliverable": "Your list of problems and your cleaned table."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Clean vs messy data**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "JsqMx1iyMrg",
+                  "caption": "Data Cleaning Explained: Garbage In, Garbage Out | Beginner Data Prep Tutorial — Explained Hub"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Spot messy data problems",
+                    "Explain 'garbage in, garbage out'",
+                    "Plan how to clean data"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Typos, blanks, duplicates, formats, impossible values",
+                    "Garbage in, garbage out",
+                    "Keep a copy of the original"
+                  ],
+                  "tips": [
+                    "Never clean your only copy!"
+                  ],
+                  "next": "Next: Asking good questions",
+                  "closing": "Data cleaner! 🧽"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does 'garbage in, garbage out' mean?",
+              "options": [
+                "Bad data gives bad answers",
+                "Take out the bin",
+                "Delete all data",
+                "Computers eat rubbish"
+              ],
+              "answer": 0,
+              "why": "Data quality matters."
+            },
+            {
+              "q": "Which is a messy data problem?",
+              "options": [
+                "'Mango', 'mangoo', 'MANGO'",
+                "Clear headers",
+                "Same format",
+                "Correct numbers"
+              ],
+              "answer": 0,
+              "why": "Inconsistent spelling."
+            },
+            {
+              "q": "Age: 250 is an example of…",
+              "options": [
+                "An impossible value",
+                "A perfect value",
+                "A header",
+                "A chart"
+              ],
+              "answer": 0,
+              "why": "Impossible!"
+            },
+            {
+              "q": "What should you keep before cleaning?",
+              "options": [
+                "A copy of the original",
+                "Nothing",
+                "Only the messy rows",
+                "Your password"
+              ],
+              "answer": 0,
+              "why": "Always back up."
+            },
+            {
+              "q": "What is a duplicate?",
+              "options": [
+                "The same record entered twice",
+                "A missing value",
+                "A chart",
+                "A typo"
+              ],
+              "answer": 0,
+              "why": "Repeated data."
+            }
+          ]
+        },
+        {
+          "title": "Asking good questions",
+          "slides": [
+            {
+              "title": "Asking good questions",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 1 · Lesson 5",
+                  "title": "Asking good questions",
+                  "subtitle": "Great detectives start with great questions.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Tell statistical questions from simple ones",
+                    "Write questions data can answer",
+                    "Plan what data you need"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Statistical questions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Simple question",
+                    "Statistical question"
+                  ],
+                  "rows": [
+                    [
+                      "'How old am I?'",
+                      "'How old are students in my class?'"
+                    ],
+                    [
+                      "'Did it rain today?'",
+                      "'How many days did it rain this month?'"
+                    ],
+                    [
+                      "One answer",
+                      "Many answers that vary"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "A **statistical question** expects **different answers** that you can collect and analyse."
+                }
+              ]
+            },
+            {
+              "title": "Good questions are…",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Specific (who, what, when)",
+                    "Measurable (you can collect the data)",
+                    "Interesting (you care about the answer)",
+                    "Safe and respectful to ask"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Upgrade",
+                  "text": "Vague: 'Do people like games?' → Specific: 'How many hours a week do students in my class play video games?'"
+                }
+              ]
+            },
+            {
+              "title": "Plan the data",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What will you measure?",
+                    "Who will you ask, and how many?",
+                    "How will you record it?",
+                    "What would the answer help you decide?"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Scientists always start with a question. It's the first step of the scientific method!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Question lab",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Question lab",
+                  "text": "Write great data questions.",
+                  "steps": [
+                    "Write 5 questions about your school, home or community.",
+                    "Mark which are statistical.",
+                    "Improve 2 of them to be specific and measurable.",
+                    "For one, write what data you'd need to collect."
+                  ],
+                  "deliverable": "Your 5 questions, 2 improved versions and a data plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Asking good questions**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "JVzTyhk6a9g",
+                  "caption": "What is Statistics?  Data Analysis & Asking Statistical Questions - [6-8-1] — Math and Science"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Tell statistical questions from simple ones",
+                    "Write questions data can answer",
+                    "Plan what data you need"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Statistical questions expect varied answers",
+                    "Specific, measurable, interesting, safe",
+                    "Plan the data before collecting"
+                  ],
+                  "tips": [
+                    "Who, what, when: be specific."
+                  ],
+                  "next": "Next module: Spreadsheet Detective",
+                  "closing": "Module 1 complete! You think like a data detective! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a statistical question?",
+              "options": [
+                "'How tall are students in my class?'",
+                "'How tall am I?'",
+                "'What's my name?'",
+                "'Is today Monday?'"
+              ],
+              "answer": 0,
+              "why": "Many varied answers."
+            },
+            {
+              "q": "What makes a question measurable?",
+              "options": [
+                "You can collect data to answer it",
+                "It's very long",
+                "It has no answer",
+                "It's about feelings only"
+              ],
+              "answer": 0,
+              "why": "Collectable data."
+            },
+            {
+              "q": "Which is more specific?",
+              "options": [
+                "'How many hours a week do students in my class play games?'",
+                "'Do people like games?'",
+                "'Games?'",
+                "'Why games?'"
+              ],
+              "answer": 0,
+              "why": "Who, what, when."
+            },
+            {
+              "q": "What's the first step of the scientific method?",
+              "options": [
+                "Asking a question",
+                "Making a chart",
+                "Writing a report",
+                "Guessing the answer"
+              ],
+              "answer": 0,
+              "why": "Start with a question."
+            },
+            {
+              "q": "A statistical question expects…",
+              "options": [
+                "Different answers that vary",
+                "One answer only",
+                "No answer",
+                "A yes/no only"
+              ],
+              "answer": 0,
+              "why": "Variation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spreadsheet Detective",
+      "summary": "Sort and filter, your first formulas, SUM, AVERAGE and COUNT, IF for decisions, and cleaning up data.",
+      "lessons": [
+        {
+          "title": "Sort and filter",
+          "slides": [
+            {
+              "title": "Sort and filter",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 2 · Lesson 1",
+                  "title": "Sort and filter",
+                  "subtitle": "Find what you need in seconds.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Enter data in Google Sheets",
+                    "Sort data A–Z and by number",
+                    "Filter to show only some rows"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Getting started",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Google Sheets** is a free online spreadsheet. You need a Google account: under 13, your parent sets it up (or you use a school account)."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Open sheets.google.com",
+                    "Click Blank",
+                    "Type headers in row 1",
+                    "Type your data below"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Freeze the header row (View → Freeze → 1 row) so it stays visible when you scroll."
+                }
+              ]
+            },
+            {
+              "title": "Sort",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Select your data (including headers)",
+                    "Data → Sort range → tick 'Data has header row'",
+                    "Choose the column and A→Z or Z→A"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Top scorers",
+                  "text": "Sort the 'Goals' column Z→A to see the top scorers first!"
+                }
+              ]
+            },
+            {
+              "title": "Filter",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Data → Create a filter",
+                    "Click the filter icon in a header",
+                    "Tick only the values you want to see",
+                    "Filters hide rows; they don't delete them"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Online shops use sorting and filtering when you choose 'price: low to high' or 'size: M'!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Sort and seek",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Sort and seek",
+                  "text": "Sort and filter a dataset.",
+                  "steps": [
+                    "Enter your survey data (or the class dataset) into Google Sheets.",
+                    "Sort it by one number column, biggest first.",
+                    "Create a filter to show only one category.",
+                    "Write 2 things you discovered."
+                  ],
+                  "deliverable": "A screenshot of your sorted and filtered sheet, plus 2 findings."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Sort and filter**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "zQrPZvednYA",
+                  "caption": "How to sort and filter data in Google Sheets — Google Help"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Enter data in Google Sheets",
+                    "Sort data A–Z and by number",
+                    "Filter to show only some rows"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Google Sheets: account via parent or school",
+                    "Sort A→Z or Z→A",
+                    "Filters hide rows without deleting"
+                  ],
+                  "tips": [
+                    "Freeze the header row."
+                  ],
+                  "next": "Next: Your first formulas",
+                  "closing": "Sort and filter pro! 🔃"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does sorting do?",
+              "options": [
+                "Puts data in order",
+                "Deletes data",
+                "Makes a chart",
+                "Changes colours"
+              ],
+              "answer": 0,
+              "why": "Order!"
+            },
+            {
+              "q": "What does a filter do?",
+              "options": [
+                "Shows only some rows",
+                "Deletes rows forever",
+                "Adds rows",
+                "Prints the sheet"
+              ],
+              "answer": 0,
+              "why": "Hides, doesn't delete."
+            },
+            {
+              "q": "How should under-13s get a Google account?",
+              "options": [
+                "Set up by a parent or school",
+                "Lie about their age",
+                "Use a stranger's",
+                "They can't learn"
+              ],
+              "answer": 0,
+              "why": "With a parent or school."
+            },
+            {
+              "q": "Z→A on a number column shows…",
+              "options": [
+                "Biggest first",
+                "Smallest first",
+                "Random order",
+                "Only zeros"
+              ],
+              "answer": 0,
+              "why": "Descending."
+            },
+            {
+              "q": "Why freeze the header row?",
+              "options": [
+                "It stays visible when scrolling",
+                "To delete it",
+                "To make it cold",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Always see headers."
+            }
+          ]
+        },
+        {
+          "title": "Your first formulas",
+          "slides": [
+            {
+              "title": "Your first formulas",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 2 · Lesson 2",
+                  "title": "Your first formulas",
+                  "subtitle": "Let the spreadsheet do the maths!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write formulas starting with =",
+                    "Use cell references",
+                    "Copy formulas down"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Formulas",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **formula** starts with **=** and calculates something."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Formula",
+                    "Does"
+                  ],
+                  "rows": [
+                    [
+                      "=5+3",
+                      "8"
+                    ],
+                    [
+                      "=A2+B2",
+                      "Adds the values in A2 and B2"
+                    ],
+                    [
+                      "=B2*2",
+                      "Doubles B2"
+                    ],
+                    [
+                      "=C2/4",
+                      "Divides C2 by 4"
+                    ],
+                    [
+                      "=B2-A2",
+                      "Subtracts"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cell references",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Use cell names, not numbers. If the data changes, the answer updates automatically!"
+                },
+                {
+                  "type": "example",
+                  "title": "Shop totals",
+                  "text": "Price in B2, quantity in C2. Total in D2: =B2*C2. Change the price and the total updates!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "This automatic updating is why spreadsheets are so powerful!"
+                }
+              ]
+            },
+            {
+              "title": "Copy down",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Click the cell with your formula",
+                    "Drag the small blue square in the corner down",
+                    "The formula adjusts for each row (B2 → B3 → B4)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Double-click the blue square to fill all the way down automatically."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Formula shop",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Formula shop",
+                  "text": "Build a mini shop calculator.",
+                  "steps": [
+                    "Make columns: Item, Price, Quantity, Total.",
+                    "Add 5 items with prices and quantities.",
+                    "In Total, write =B2*C2 and copy it down.",
+                    "Change a price and watch the total update."
+                  ],
+                  "deliverable": "Your shop sheet with working formulas."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Your first formulas**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "8Oasjjn5wwA",
+                  "caption": "Google Sheets for Beginners: The 10-Minute Crash Course — Daily Sheets Tips"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write formulas starting with =",
+                    "Use cell references",
+                    "Copy formulas down"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Formulas start with =",
+                    "Use cell references so answers update",
+                    "Drag the blue square to copy down"
+                  ],
+                  "tips": [
+                    "Double-click the blue square to fill down."
+                  ],
+                  "next": "Next: SUM, AVERAGE and COUNT",
+                  "closing": "Formula fan! 🧮"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What must a formula start with?",
+              "options": [
+                "=",
+                "+",
+                "#",
+                "@"
+              ],
+              "answer": 0,
+              "why": "Always =."
+            },
+            {
+              "q": "What does =A2+B2 do?",
+              "options": [
+                "Adds the values in A2 and B2",
+                "Types 'A2+B2'",
+                "Deletes A2",
+                "Makes a chart"
+              ],
+              "answer": 0,
+              "why": "Adds cells."
+            },
+            {
+              "q": "Why use cell references?",
+              "options": [
+                "Answers update when data changes",
+                "They look nicer",
+                "They're required",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Automatic updates."
+            },
+            {
+              "q": "Which symbol multiplies?",
+              "options": [
+                "*",
+                "x",
+                "#",
+                "%"
+              ],
+              "answer": 0,
+              "why": "* means multiply."
+            },
+            {
+              "q": "What happens when you copy =B2*C2 down one row?",
+              "options": [
+                "It becomes =B3*C3",
+                "It stays =B2*C2",
+                "It's deleted",
+                "It becomes text"
+              ],
+              "answer": 0,
+              "why": "It adjusts."
+            }
+          ]
+        },
+        {
+          "title": "SUM, AVERAGE and COUNT",
+          "slides": [
+            {
+              "title": "SUM, AVERAGE and COUNT",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 2 · Lesson 3",
+                  "title": "SUM, AVERAGE and COUNT",
+                  "subtitle": "Three functions every data detective uses.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use SUM, AVERAGE and COUNT",
+                    "Use MIN and MAX",
+                    "Use ranges like B2:B20"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Functions",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **function** is a ready-made formula. You give it a **range** of cells."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Function",
+                    "Does",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "SUM",
+                      "Adds them all",
+                      "=SUM(B2:B20)"
+                    ],
+                    [
+                      "AVERAGE",
+                      "Finds the mean",
+                      "=AVERAGE(B2:B20)"
+                    ],
+                    [
+                      "COUNT",
+                      "Counts the numbers",
+                      "=COUNT(B2:B20)"
+                    ],
+                    [
+                      "MIN",
+                      "Smallest",
+                      "=MIN(B2:B20)"
+                    ],
+                    [
+                      "MAX",
+                      "Biggest",
+                      "=MAX(B2:B20)"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ranges",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**B2:B20** means 'from B2 to B20'. The colon means 'to'."
+                },
+                {
+                  "type": "tip",
+                  "text": "Click and drag over cells while typing a function to fill in the range automatically."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "COUNTA counts cells with anything in them, including words!"
+                }
+              ]
+            },
+            {
+              "title": "Make it useful",
+              "blocks": [
+                {
+                  "type": "example",
+                  "title": "Class sleep",
+                  "text": "=AVERAGE(B2:B25) → average hours of sleep. =MAX(B2:B25) → the most sleep. =COUNT(B2:B25) → how many answered."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Put results in a 'Summary' area with labels",
+                    "Label them: 'Average sleep:', 'Most sleep:'"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! Summary box",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Summary box",
+                  "text": "Summarise your data.",
+                  "steps": [
+                    "Use your survey or class dataset.",
+                    "Make a summary box with SUM, AVERAGE, COUNT, MIN and MAX for one number column.",
+                    "Label each result clearly.",
+                    "Write one sentence explaining what the average tells you."
+                  ],
+                  "deliverable": "Your summary box and sentence."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **SUM, AVERAGE and COUNT**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "OVYoxABc2PE",
+                  "caption": "USING SUM, AVERAGE, MIN, MAX, COUNT AND COUNTA FUNCTIONS IN GOOGLE SHEETS — Donnée Consulting"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use SUM, AVERAGE and COUNT",
+                    "Use MIN and MAX",
+                    "Use ranges like B2:B20"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "SUM, AVERAGE, COUNT, MIN, MAX",
+                    "Ranges like B2:B20",
+                    "Label your summary"
+                  ],
+                  "tips": [
+                    "Click and drag to fill in ranges."
+                  ],
+                  "next": "Next: IF: making decisions",
+                  "closing": "Function finder! 📊"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which function adds a range?",
+              "options": [
+                "SUM",
+                "COUNT",
+                "MIN",
+                "MAX"
+              ],
+              "answer": 0,
+              "why": "SUM adds."
+            },
+            {
+              "q": "What does AVERAGE find?",
+              "options": [
+                "The mean",
+                "The biggest",
+                "The smallest",
+                "The count"
+              ],
+              "answer": 0,
+              "why": "The mean."
+            },
+            {
+              "q": "What does B2:B20 mean?",
+              "options": [
+                "Cells B2 to B20",
+                "B2 divided by B20",
+                "B2 times B20",
+                "Only B2 and B20"
+              ],
+              "answer": 0,
+              "why": "Colon = to."
+            },
+            {
+              "q": "Which finds the biggest value?",
+              "options": [
+                "MAX",
+                "MIN",
+                "SUM",
+                "COUNT"
+              ],
+              "answer": 0,
+              "why": "MAX = biggest."
+            },
+            {
+              "q": "What does COUNT do?",
+              "options": [
+                "Counts the numbers in a range",
+                "Adds them",
+                "Finds the mean",
+                "Sorts them"
+              ],
+              "answer": 0,
+              "why": "Counts numbers."
+            }
+          ]
+        },
+        {
+          "title": "IF: making decisions",
+          "slides": [
+            {
+              "title": "IF: making decisions",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 2 · Lesson 4",
+                  "title": "IF: making decisions",
+                  "subtitle": "Teach your spreadsheet to decide!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write IF formulas",
+                    "Use comparison symbols",
+                    "Use COUNTIF to count matches"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "IF",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**IF** checks something and gives one answer if it's true and another if it's false."
+                },
+                {
+                  "type": "code",
+                  "text": "=IF(B2>=50, \"Pass\", \"Try again\")\n     test     if true   if false"
+                }
+              ]
+            },
+            {
+              "title": "Comparisons",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Symbol",
+                    "Means"
+                  ],
+                  "rows": [
+                    [
+                      ">",
+                      "Greater than"
+                    ],
+                    [
+                      "<",
+                      "Less than"
+                    ],
+                    [
+                      ">=",
+                      "Greater than or equal to"
+                    ],
+                    [
+                      "<=",
+                      "Less than or equal to"
+                    ],
+                    [
+                      "=",
+                      "Equal to"
+                    ],
+                    [
+                      "<>",
+                      "Not equal to"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Words in formulas need \"quotation marks\". Numbers don't."
+                }
+              ]
+            },
+            {
+              "title": "COUNTIF",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**COUNTIF** counts cells that match a rule."
+                },
+                {
+                  "type": "code",
+                  "text": "=COUNTIF(C2:C30, \"Mango\")   → how many chose mango\n=COUNTIF(B2:B30, \">8\")     → how many slept more than 8 hrs"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Banks and shops use IF-style rules all the time, like 'IF the total is over ₦10,000, give free delivery'!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Decision maker",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Decision maker",
+                  "text": "Use IF and COUNTIF.",
+                  "steps": [
+                    "Add a column that uses IF to label each row (e.g. 'Lots of sleep' if ≥ 9 hours, else 'Needs more').",
+                    "Copy it down.",
+                    "Use COUNTIF to count each label.",
+                    "Write what you found."
+                  ],
+                  "deliverable": "Your sheet with IF and COUNTIF, and your finding."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **IF: making decisions**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "aYLl_AMlmtM",
+                  "caption": "How to Use IF Function, SUMIF(S) and AVERAGEIF in Google Sheets - CORRECTLY! — LearnXpert"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write IF formulas",
+                    "Use comparison symbols",
+                    "Use COUNTIF to count matches"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "IF(test, if true, if false)",
+                    "Comparisons: >, <, >=, <=, =, <>",
+                    "COUNTIF counts matches"
+                  ],
+                  "tips": [
+                    "Words need quotation marks."
+                  ],
+                  "next": "Next: Cleaning up data",
+                  "closing": "Decision designer! 🔀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does IF do?",
+              "options": [
+                "Gives one answer if true, another if false",
+                "Adds numbers",
+                "Sorts data",
+                "Makes charts"
+              ],
+              "answer": 0,
+              "why": "Decisions."
+            },
+            {
+              "q": "What does >= mean?",
+              "options": [
+                "Greater than or equal to",
+                "Less than",
+                "Not equal",
+                "Equal only"
+              ],
+              "answer": 0,
+              "why": "At least."
+            },
+            {
+              "q": "What does <> mean?",
+              "options": [
+                "Not equal to",
+                "Equal to",
+                "Greater than",
+                "Less than"
+              ],
+              "answer": 0,
+              "why": "Not equal."
+            },
+            {
+              "q": "What does COUNTIF do?",
+              "options": [
+                "Counts cells that match a rule",
+                "Adds all cells",
+                "Deletes cells",
+                "Finds the mean"
+              ],
+              "answer": 0,
+              "why": "Counts matches."
+            },
+            {
+              "q": "What do words in formulas need?",
+              "options": [
+                "Quotation marks",
+                "Brackets only",
+                "Nothing",
+                "A # sign"
+              ],
+              "answer": 0,
+              "why": "\"Like this\"."
+            }
+          ]
+        },
+        {
+          "title": "Cleaning up data",
+          "slides": [
+            {
+              "title": "Cleaning up data",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 2 · Lesson 5",
+                  "title": "Cleaning up data",
+                  "subtitle": "Spreadsheet tools that tidy messy data fast.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use TRIM, PROPER and UPPER",
+                    "Remove duplicates",
+                    "Find and replace mistakes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Text tools",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Function",
+                    "Does",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "TRIM",
+                      "Removes extra spaces",
+                      "' mango ' → 'mango'"
+                    ],
+                    [
+                      "PROPER",
+                      "Capitalises each word",
+                      "'lagos city' → 'Lagos City'"
+                    ],
+                    [
+                      "UPPER / LOWER",
+                      "All capitals / all small",
+                      "'Mango' → 'MANGO'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use these in a new column, then copy and Paste special → Values only to replace the old data."
+                }
+              ]
+            },
+            {
+              "title": "Built-in tools",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Data → Data cleanup → Remove duplicates**",
+                    "**Edit → Find and replace** (e.g. 'mangoo' → 'Mango')",
+                    "**Data → Data cleanup → Trim whitespace**"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Messy spaces are invisible but can make 'Mango' and 'Mango ' count as different answers!"
+                }
+              ]
+            },
+            {
+              "title": "Check your work",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "All spellings the same?",
+                    "No duplicates?",
+                    "Blanks dealt with?",
+                    "Numbers stored as numbers?",
+                    "Original copy kept in another tab?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Always duplicate the tab (right-click → Duplicate) before cleaning."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Big clean",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Big clean",
+                  "text": "Clean your dataset in Sheets.",
+                  "steps": [
+                    "Duplicate your data tab first.",
+                    "Use TRIM and PROPER on a text column.",
+                    "Remove duplicates and fix typos with Find and replace.",
+                    "Run COUNTIF before and after. What changed?"
+                  ],
+                  "deliverable": "Your cleaned sheet and before/after counts."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Cleaning up data**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "UOakwNcIjLM",
+                  "caption": "EXCEL DATA CLEANING FOR BEGINNERS: TRIM, CLEAN & PROPER — Justinah Raphael-Ojo"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use TRIM, PROPER and UPPER",
+                    "Remove duplicates",
+                    "Find and replace mistakes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "TRIM, PROPER, UPPER, LOWER",
+                    "Remove duplicates; Find and replace",
+                    "Duplicate the tab first"
+                  ],
+                  "tips": [
+                    "Hidden spaces cause sneaky errors."
+                  ],
+                  "next": "Next module: Charts That Tell Stories",
+                  "closing": "Module 2 complete! You're a spreadsheet detective! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does TRIM do?",
+              "options": [
+                "Removes extra spaces",
+                "Deletes rows",
+                "Adds colours",
+                "Sorts data"
+              ],
+              "answer": 0,
+              "why": "Bye-bye spaces."
+            },
+            {
+              "q": "What does PROPER do?",
+              "options": [
+                "Capitalises each word",
+                "Deletes words",
+                "Makes everything small",
+                "Counts words"
+              ],
+              "answer": 0,
+              "why": "Title Case."
+            },
+            {
+              "q": "How do you fix 'mangoo' everywhere at once?",
+              "options": [
+                "Find and replace",
+                "Delete the sheet",
+                "Sort it",
+                "Make a chart"
+              ],
+              "answer": 0,
+              "why": "Find and replace."
+            },
+            {
+              "q": "What should you do before cleaning?",
+              "options": [
+                "Duplicate the tab",
+                "Delete the original",
+                "Nothing",
+                "Share it publicly"
+              ],
+              "answer": 0,
+              "why": "Keep the original."
+            },
+            {
+              "q": "Why do hidden spaces matter?",
+              "options": [
+                "'Mango' and 'Mango ' count as different",
+                "They don't matter",
+                "They add colour",
+                "They make charts"
+              ],
+              "answer": 0,
+              "why": "Sneaky errors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Charts That Tell Stories",
+      "summary": "Picking the right chart, bar and pie charts, line charts, making charts beautiful, and telling the story.",
+      "lessons": [
+        {
+          "title": "Picking the right chart",
+          "slides": [
+            {
+              "title": "Picking the right chart",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 3 · Lesson 1",
+                  "title": "Picking the right chart",
+                  "subtitle": "The right chart makes the answer jump out.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Match chart types to questions",
+                    "Explain bar, pie, line and scatter charts",
+                    "Avoid the wrong chart"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Chart chooser",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Question",
+                    "Chart"
+                  ],
+                  "rows": [
+                    [
+                      "Compare groups?",
+                      "Bar chart"
+                    ],
+                    [
+                      "Parts of a whole?",
+                      "Pie chart"
+                    ],
+                    [
+                      "Change over time?",
+                      "Line chart"
+                    ],
+                    [
+                      "Do two things go together?",
+                      "Scatter chart"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Ask: **what question is my chart answering?** Then choose."
+                }
+              ]
+            },
+            {
+              "title": "Examples",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Favourite fruits in class → bar",
+                    "How you spend your pocket money → pie",
+                    "Temperature each day this week → line",
+                    "Sleep vs test scores → scatter"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A good chart can show in 2 seconds what a table takes 2 minutes to explain!"
+                }
+              ]
+            },
+            {
+              "title": "Common mistakes",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Pie charts with too many slices (more than 5–6)",
+                    "Line charts for things that aren't over time",
+                    "3D effects that make it hard to read"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "When in doubt, a bar chart is usually a safe choice."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Chart match",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Chart match",
+                  "text": "Choose the right charts.",
+                  "steps": [
+                    "Your tutor gives 6 data questions (or write your own).",
+                    "For each, choose bar, pie, line or scatter.",
+                    "Write why you chose it.",
+                    "Sketch one of them on paper."
+                  ],
+                  "deliverable": "Your chart choices with reasons and a sketch."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Picking the right chart**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "o7F-tbBl_hA",
+                  "caption": "How To Choose The Right Graph (Types of Graphs and When To Use Them) — UNDATABLE"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Match chart types to questions",
+                    "Explain bar, pie, line and scatter charts",
+                    "Avoid the wrong chart"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Bar = compare, pie = parts, line = time, scatter = relationship",
+                    "Start with the question",
+                    "Avoid too many slices and 3D"
+                  ],
+                  "tips": [
+                    "Bar charts are a safe choice."
+                  ],
+                  "next": "Next: Bar and pie charts",
+                  "closing": "Chart chooser! 📈"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which chart shows change over time?",
+              "options": [
+                "Line",
+                "Pie",
+                "Bar only",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Line = time."
+            },
+            {
+              "q": "Which chart shows parts of a whole?",
+              "options": [
+                "Pie",
+                "Line",
+                "Scatter",
+                "Table"
+              ],
+              "answer": 0,
+              "why": "Pie = parts."
+            },
+            {
+              "q": "Which chart compares groups?",
+              "options": [
+                "Bar",
+                "Line",
+                "Scatter",
+                "Pie only"
+              ],
+              "answer": 0,
+              "why": "Bar = compare."
+            },
+            {
+              "q": "Which chart checks if two things go together?",
+              "options": [
+                "Scatter",
+                "Pie",
+                "Bar",
+                "Tally"
+              ],
+              "answer": 0,
+              "why": "Scatter = relationship."
+            },
+            {
+              "q": "What's a pie chart mistake?",
+              "options": [
+                "Too many slices",
+                "Few slices",
+                "Clear labels",
+                "A title"
+              ],
+              "answer": 0,
+              "why": "Keep slices few."
+            }
+          ]
+        },
+        {
+          "title": "Bar and pie charts",
+          "slides": [
+            {
+              "title": "Bar and pie charts",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 3 · Lesson 2",
+                  "title": "Bar and pie charts",
+                  "subtitle": "Build your first charts in Google Sheets.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Make a bar chart",
+                    "Make a pie chart",
+                    "Read values from charts"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Make a bar chart",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Select your category column and your number column.",
+                    "Insert → Chart.",
+                    "In the Chart editor, choose Column or Bar chart.",
+                    "Check the labels look right."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Sort your data biggest to smallest first. Sorted bar charts are easier to read!"
+                }
+              ]
+            },
+            {
+              "title": "Make a pie chart",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Select your data",
+                    "Insert → Chart → Pie chart",
+                    "Customise → Pie chart → Slice label → Percentage"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The first known pie chart was made over 200 years ago, in 1801!"
+                }
+              ]
+            },
+            {
+              "title": "Read your charts",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Which bar is tallest? Smallest?",
+                    "What's the difference between the top two?",
+                    "What percentage is the biggest slice?",
+                    "Anything surprising?"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Reading it",
+                  "text": "'Mango is the favourite with 35% of votes, almost twice as many as banana (18%).'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! First charts",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "First charts",
+                  "text": "Make a bar and a pie chart.",
+                  "steps": [
+                    "Use your survey data in Google Sheets.",
+                    "Make a sorted bar chart.",
+                    "Make a pie chart with percentage labels.",
+                    "Write 2 sentences reading each chart."
+                  ],
+                  "deliverable": "Your 2 charts and 4 sentences."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Bar and pie charts**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "oaJHlJtleuU",
+                  "caption": "Bar Graph / Pie Graph / Line Graph — Cris Cruz"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make a bar chart",
+                    "Make a pie chart",
+                    "Read values from charts"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Insert → Chart, then choose the type",
+                    "Sort bars for easy reading",
+                    "Show percentages on pie charts"
+                  ],
+                  "tips": [
+                    "Sort before charting."
+                  ],
+                  "next": "Next: Line charts",
+                  "closing": "Chart maker! 🥧"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How do you insert a chart in Google Sheets?",
+              "options": [
+                "Insert → Chart",
+                "File → Print",
+                "Edit → Delete",
+                "View → Zoom"
+              ],
+              "answer": 0,
+              "why": "Insert → Chart."
+            },
+            {
+              "q": "Why sort data before a bar chart?",
+              "options": [
+                "It's easier to read",
+                "It's required",
+                "It deletes errors",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Sorted is clearer."
+            },
+            {
+              "q": "What label is useful on pie charts?",
+              "options": [
+                "Percentage",
+                "Your name",
+                "Nothing",
+                "The date only"
+              ],
+              "answer": 0,
+              "why": "Show percentages."
+            },
+            {
+              "q": "When was the first known pie chart made?",
+              "options": [
+                "1801",
+                "2020",
+                "1999",
+                "1066"
+              ],
+              "answer": 0,
+              "why": "Over 200 years ago!"
+            },
+            {
+              "q": "Which sentence reads a chart well?",
+              "options": [
+                "'Mango is the favourite with 35% of votes'",
+                "'It's a chart'",
+                "'Colours are nice'",
+                "'I don't know'"
+              ],
+              "answer": 0,
+              "why": "Specific and clear."
+            }
+          ]
+        },
+        {
+          "title": "Line charts",
+          "slides": [
+            {
+              "title": "Line charts",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 3 · Lesson 3",
+                  "title": "Line charts",
+                  "subtitle": "See how things change over time.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Make a line chart",
+                    "Spot trends going up, down or flat",
+                    "Compare two lines"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Time on the x-axis",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Line charts put **time** along the bottom (x-axis) and the **value** up the side (y-axis)."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Day",
+                    "Temperature (°C)"
+                  ],
+                  "rows": [
+                    [
+                      "Mon",
+                      "29"
+                    ],
+                    [
+                      "Tue",
+                      "31"
+                    ],
+                    [
+                      "Wed",
+                      "30"
+                    ],
+                    [
+                      "Thu",
+                      "33"
+                    ],
+                    [
+                      "Fri",
+                      "32"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Trends",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Line goes…",
+                    "Trend"
+                  ],
+                  "rows": [
+                    [
+                      "Up ↗",
+                      "Increasing"
+                    ],
+                    [
+                      "Down ↘",
+                      "Decreasing"
+                    ],
+                    [
+                      "Flat →",
+                      "Staying the same"
+                    ],
+                    [
+                      "Up and down",
+                      "Changing / seasonal"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Scientists use line charts to track climate change over many years!"
+                }
+              ]
+            },
+            {
+              "title": "Two lines",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add a second column (e.g. 'Rainfall' or 'Last week')",
+                    "Both lines appear on one chart",
+                    "Use a legend so people know which is which",
+                    "Use clearly different colours"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Don't use more than 3–4 lines, or it gets messy."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Track it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Track it",
+                  "text": "Track something over a week.",
+                  "steps": [
+                    "Record something daily for 7 days (temperature, steps, minutes reading, glasses of water).",
+                    "Put it in Google Sheets.",
+                    "Make a line chart.",
+                    "Describe the trend in 2 sentences."
+                  ],
+                  "deliverable": "Your week of data, line chart and trend description."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Line charts**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "-9QdQCdE9nc",
+                  "caption": "How to use a bar graph and a line graph — MooMooMath and Science"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make a line chart",
+                    "Spot trends going up, down or flat",
+                    "Compare two lines"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Time on the x-axis, value on the y-axis",
+                    "Trends: up, down, flat, changing",
+                    "Legends for 2+ lines"
+                  ],
+                  "tips": [
+                    "Max 3–4 lines."
+                  ],
+                  "next": "Next: Making charts beautiful",
+                  "closing": "Trend tracker! 📉"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What usually goes on the x-axis of a line chart?",
+              "options": [
+                "Time",
+                "Colours",
+                "Names",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Time along the bottom."
+            },
+            {
+              "q": "A line going up shows…",
+              "options": [
+                "An increasing trend",
+                "A decreasing trend",
+                "No change",
+                "An error"
+              ],
+              "answer": 0,
+              "why": "Going up."
+            },
+            {
+              "q": "What helps readers tell two lines apart?",
+              "options": [
+                "A legend and different colours",
+                "Same colours",
+                "No labels",
+                "3D effects"
+              ],
+              "answer": 0,
+              "why": "Legend + colours."
+            },
+            {
+              "q": "What do scientists use line charts for?",
+              "options": [
+                "Tracking change over time",
+                "Drawing pictures",
+                "Playing music",
+                "Writing poems"
+              ],
+              "answer": 0,
+              "why": "Climate and more."
+            },
+            {
+              "q": "How many lines is too many?",
+              "options": [
+                "More than 3–4",
+                "2",
+                "1",
+                "0"
+              ],
+              "answer": 0,
+              "why": "Keep it clear."
+            }
+          ]
+        },
+        {
+          "title": "Making charts beautiful",
+          "slides": [
+            {
+              "title": "Making charts beautiful",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 3 · Lesson 4",
+                  "title": "Making charts beautiful",
+                  "subtitle": "Clear, honest and good-looking charts.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add titles, labels and units",
+                    "Use colour with purpose",
+                    "Spot misleading charts"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Chart checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "A title that says what it shows",
+                    "Axis labels with units",
+                    "Readable text size",
+                    "Colours with a purpose (highlight what matters)",
+                    "No clutter: remove extra lines and 3D"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use one bright colour for the bar you want people to notice, and grey for the rest."
+                }
+              ]
+            },
+            {
+              "title": "Customise in Sheets",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Click the chart → three dots → Edit chart",
+                    "Customise → Chart & axis titles",
+                    "Customise → Series → colour",
+                    "Customise → Gridlines and ticks"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Misleading charts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Trick",
+                    "Why it misleads"
+                  ],
+                  "rows": [
+                    [
+                      "y-axis doesn't start at 0",
+                      "Small differences look huge"
+                    ],
+                    [
+                      "Missing time periods",
+                      "Hides the full picture"
+                    ],
+                    [
+                      "Squashed or stretched axes",
+                      "Exaggerates or hides change"
+                    ],
+                    [
+                      "Pie slices that add to more than 100%",
+                      "The maths is wrong!"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Always make honest charts. A good detective never tricks their audience."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Chart glow-up",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Chart glow-up",
+                  "text": "Improve your charts.",
+                  "steps": [
+                    "Take a chart you made earlier.",
+                    "Apply the chart checklist.",
+                    "Highlight the most important bar or line.",
+                    "Make a 'before and after' comparison."
+                  ],
+                  "deliverable": "Your before-and-after charts."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Making charts beautiful**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "bgX0JxUMrKE",
+                  "caption": "Beginners guide to graphs and charts in Google Sheets — Create Action"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add titles, labels and units",
+                    "Use colour with purpose",
+                    "Spot misleading charts"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Title, labels, units, readable text",
+                    "Colour to highlight what matters",
+                    "Honest axes; no tricks"
+                  ],
+                  "tips": [
+                    "One highlight colour, the rest grey."
+                  ],
+                  "next": "Next: Telling the story",
+                  "closing": "Chart designer! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should every chart have?",
+              "options": [
+                "A clear title and labelled axes",
+                "3D effects",
+                "Lots of colours",
+                "No labels"
+              ],
+              "answer": 0,
+              "why": "Clarity first."
+            },
+            {
+              "q": "What's a misleading trick?",
+              "options": [
+                "A y-axis that doesn't start at 0",
+                "A clear title",
+                "Labelled axes",
+                "Units"
+              ],
+              "answer": 0,
+              "why": "Exaggerates differences."
+            },
+            {
+              "q": "How can you highlight what matters?",
+              "options": [
+                "One bright colour, rest grey",
+                "Rainbow colours",
+                "No colour",
+                "Hide it"
+              ],
+              "answer": 0,
+              "why": "Purposeful colour."
+            },
+            {
+              "q": "Should pie slices add up to more than 100%?",
+              "options": [
+                "No",
+                "Yes",
+                "Sometimes",
+                "Only on Fridays"
+              ],
+              "answer": 0,
+              "why": "They must make 100%."
+            },
+            {
+              "q": "Why avoid 3D effects?",
+              "options": [
+                "They make charts harder to read",
+                "They look boring",
+                "They're too simple",
+                "They're required"
+              ],
+              "answer": 0,
+              "why": "Clutter confuses."
+            }
+          ]
+        },
+        {
+          "title": "Telling the story",
+          "slides": [
+            {
+              "title": "Telling the story",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 3 · Lesson 5",
+                  "title": "Telling the story",
+                  "subtitle": "Turn your chart into a message people remember.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write a headline for a chart",
+                    "Explain findings in plain words",
+                    "Structure a data story"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Headline titles",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Boring title",
+                    "Story headline"
+                  ],
+                  "rows": [
+                    [
+                      "'Favourite fruits'",
+                      "'Mango wins by a mile!'"
+                    ],
+                    [
+                      "'Sleep data'",
+                      "'Students who sleep 9+ hours score higher'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "A **headline** tells people what to notice."
+                }
+              ]
+            },
+            {
+              "title": "The data story",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Question**: what did you want to find out?",
+                    "**Data**: what did you collect?",
+                    "**Finding**: what does the chart show?",
+                    "**So what?**: why does it matter? What should we do?"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "News websites use data stories to explain big events with charts!"
+                }
+              ]
+            },
+            {
+              "title": "Be careful",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what the data shows, not more",
+                    "'Students who sleep more score higher' ≠ 'sleep CAUSES higher scores'",
+                    "Mention if your sample was small",
+                    "Use specific numbers"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Two things happening together isn't proof that one causes the other. Detectives check carefully!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Data story",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Data story",
+                  "text": "Tell a data story.",
+                  "steps": [
+                    "Choose your best chart.",
+                    "Give it a headline title.",
+                    "Write a 4-part data story: question, data, finding, so what.",
+                    "Present it to your family in 1 minute."
+                  ],
+                  "deliverable": "Your chart with headline and data story."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Telling the story**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "FGrosLqSjkM",
+                  "caption": "How To Tell A Story With Data — Pete - HowToAnalyst"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write a headline for a chart",
+                    "Explain findings in plain words",
+                    "Structure a data story"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Headlines tell people what to notice",
+                    "Question, data, finding, so what",
+                    "Don't claim more than the data shows"
+                  ],
+                  "tips": [
+                    "Together ≠ causes."
+                  ],
+                  "next": "Next module: Python for Data",
+                  "closing": "Module 3 complete! Your charts tell stories! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a story headline?",
+              "options": [
+                "'Mango wins by a mile!'",
+                "'Chart 1'",
+                "'Data'",
+                "'Untitled'"
+              ],
+              "answer": 0,
+              "why": "Tells you what to notice."
+            },
+            {
+              "q": "What's the last part of a data story?",
+              "options": [
+                "So what? Why it matters",
+                "The title",
+                "The colours",
+                "Your name"
+              ],
+              "answer": 0,
+              "why": "Why it matters."
+            },
+            {
+              "q": "Does 'happens together' prove 'causes'?",
+              "options": [
+                "No",
+                "Yes, always",
+                "Only with charts",
+                "Only in maths"
+              ],
+              "answer": 0,
+              "why": "Correlation ≠ causation."
+            },
+            {
+              "q": "Why mention a small sample?",
+              "options": [
+                "So people know the limits",
+                "To hide it",
+                "To confuse",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Be honest."
+            },
+            {
+              "q": "What makes data stories strong?",
+              "options": [
+                "Specific numbers",
+                "Vague words",
+                "No chart",
+                "Random facts"
+              ],
+              "answer": 0,
+              "why": "Be specific."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Python for Data",
+      "summary": "A Python refresher, lists and loops with data, reading a data file, simple statistics, and charts with Python.",
+      "lessons": [
+        {
+          "title": "Python refresher",
+          "slides": [
+            {
+              "title": "Python refresher",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 4 · Lesson 1",
+                  "title": "Python refresher",
+                  "subtitle": "Get comfortable with Python again (or for the first time!).",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use print, variables and input",
+                    "Do maths in Python",
+                    "Run code in an online editor"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Where to code",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "We'll use an **online Python editor** your tutor shares, or Python installed on your computer with a parent's OK."
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't create accounts on coding websites without a parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "The basics",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "name = \"Zara\"\nage = 12\nprint(\"Hi\", name)\nprint(\"Next year you'll be\", age + 1)\n\nfav = input(\"Favourite fruit? \")\nprint(fav, \"is a great choice!\")"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Idea",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Variable",
+                      "age = 12"
+                    ],
+                    [
+                      "Text (string)",
+                      "\"Zara\""
+                    ],
+                    [
+                      "Number",
+                      "12, 3.5"
+                    ],
+                    [
+                      "Maths",
+                      "+ - * /"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Numbers from input",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "hours = int(input(\"Hours of sleep? \"))\nprint(\"That's\", hours * 7, \"hours a week!\")"
+                },
+                {
+                  "type": "tip",
+                  "text": "input() always gives text. Use int() or float() to turn it into a number."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Python is one of the most popular languages for data science in the world!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Data calculator",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Data calculator",
+                  "text": "Write a tiny data program.",
+                  "steps": [
+                    "Ask the user 3 questions with input() (e.g. hours of sleep, glasses of water, minutes reading).",
+                    "Convert them to numbers.",
+                    "Print weekly totals for each.",
+                    "Run and test it."
+                  ],
+                  "deliverable": "Your working Python program."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Python refresher**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "WnCBW_Im2UU",
+                  "caption": "Python Tutorial for Beginners #1 - Printing, Input, and Variables — Pretty Printed"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use print, variables and input",
+                    "Do maths in Python",
+                    "Run code in an online editor"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "print, variables, input",
+                    "int() and float() turn text into numbers",
+                    "Python is popular for data science"
+                  ],
+                  "tips": [
+                    "input() gives text: convert it!"
+                  ],
+                  "next": "Next: Lists and loops with data",
+                  "closing": "Python ready! 🐍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does print() do?",
+              "options": [
+                "Shows output on screen",
+                "Prints on paper only",
+                "Deletes code",
+                "Saves a file"
+              ],
+              "answer": 0,
+              "why": "Output."
+            },
+            {
+              "q": "What does input() always give you?",
+              "options": [
+                "Text",
+                "A number",
+                "A chart",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Always text."
+            },
+            {
+              "q": "How do you turn '12' into a number?",
+              "options": [
+                "int('12')",
+                "text('12')",
+                "print('12')",
+                "num'12'"
+              ],
+              "answer": 0,
+              "why": "int() converts."
+            },
+            {
+              "q": "Which is a variable assignment?",
+              "options": [
+                "age = 12",
+                "print(age)",
+                "age?",
+                "12 = age"
+              ],
+              "answer": 0,
+              "why": "name = value."
+            },
+            {
+              "q": "Why do data scientists like Python?",
+              "options": [
+                "It's popular and great for data",
+                "It's only for games",
+                "It can't do maths",
+                "It's very old"
+              ],
+              "answer": 0,
+              "why": "Data powerhouse."
+            }
+          ]
+        },
+        {
+          "title": "Lists and loops with data",
+          "slides": [
+            {
+              "title": "Lists and loops with data",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 4 · Lesson 2",
+                  "title": "Lists and loops with data",
+                  "subtitle": "Handle lots of data at once.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Store data in lists",
+                    "Loop through lists",
+                    "Use len, sum, min and max"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Lists",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "scores = [72, 85, 90, 64, 78]\nfruits = [\"Mango\", \"Banana\", \"Mango\", \"Orange\"]\nprint(scores[0])   # 72 (first item)\nprint(len(scores)) # 5"
+                },
+                {
+                  "type": "tip",
+                  "text": "Python counts from 0! The first item is [0]."
+                }
+              ]
+            },
+            {
+              "title": "Loops",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "for s in scores:\n    if s >= 75:\n        print(s, \"great!\")\n    else:\n        print(s, \"keep going\")"
+                },
+                {
+                  "type": "lead",
+                  "text": "A **for loop** does something for **each item** in a list."
+                }
+              ]
+            },
+            {
+              "title": "Built-in helpers",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Code",
+                    "Gives"
+                  ],
+                  "rows": [
+                    [
+                      "len(scores)",
+                      "How many items"
+                    ],
+                    [
+                      "sum(scores)",
+                      "Total"
+                    ],
+                    [
+                      "min(scores)",
+                      "Smallest"
+                    ],
+                    [
+                      "max(scores)",
+                      "Biggest"
+                    ],
+                    [
+                      "fruits.count(\"Mango\")",
+                      "How many Mangos"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "These are just like COUNT, SUM, MIN and MAX in spreadsheets!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! List detective",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "List detective",
+                  "text": "Analyse a list.",
+                  "steps": [
+                    "Make a list of 10 numbers (e.g. your week's data or class scores).",
+                    "Print the length, total, smallest and biggest.",
+                    "Use a loop to label each as above or below 50.",
+                    "Make a list of words and count one of them."
+                  ],
+                  "deliverable": "Your list program and its output."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Lists and loops with data**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "UJqogFfQsAs",
+                  "caption": "Python Loops - Intro to Python for Kids — CodeWizardsHQ"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Store data in lists",
+                    "Loop through lists",
+                    "Use len, sum, min and max"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Lists store many values; counting starts at 0",
+                    "for loops go through each item",
+                    "len, sum, min, max, count"
+                  ],
+                  "tips": [
+                    "Python counts from 0."
+                  ],
+                  "next": "Next: Reading a data file",
+                  "closing": "List legend! 📝"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What index is the first item in a list?",
+              "options": [
+                "0",
+                "1",
+                "-1",
+                "First"
+              ],
+              "answer": 0,
+              "why": "Python counts from 0."
+            },
+            {
+              "q": "What does len(scores) give?",
+              "options": [
+                "How many items",
+                "The total",
+                "The biggest",
+                "The first item"
+              ],
+              "answer": 0,
+              "why": "Length."
+            },
+            {
+              "q": "What does a for loop do?",
+              "options": [
+                "Repeats for each item",
+                "Deletes the list",
+                "Sorts the list",
+                "Prints once"
+              ],
+              "answer": 0,
+              "why": "Each item."
+            },
+            {
+              "q": "Which gives the total?",
+              "options": [
+                "sum(scores)",
+                "len(scores)",
+                "max(scores)",
+                "min(scores)"
+              ],
+              "answer": 0,
+              "why": "sum adds."
+            },
+            {
+              "q": "fruits.count(\"Mango\") gives…",
+              "options": [
+                "How many times Mango appears",
+                "The first fruit",
+                "The total fruits",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Counts matches."
+            }
+          ]
+        },
+        {
+          "title": "Reading a data file",
+          "slides": [
+            {
+              "title": "Reading a data file",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 4 · Lesson 3",
+                  "title": "Reading a data file",
+                  "subtitle": "Load real data from a CSV file.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain CSV files",
+                    "Download a sheet as CSV",
+                    "Read a CSV with Python"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "CSV files",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **CSV** (comma-separated values) file is a simple data table saved as text."
+                },
+                {
+                  "type": "code",
+                  "text": "fruit,votes\nMango,12\nBanana,7\nOrange,5"
+                },
+                {
+                  "type": "tip",
+                  "text": "In Google Sheets: File → Download → Comma-separated values (.csv)."
+                }
+              ]
+            },
+            {
+              "title": "Read it",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "import csv\n\nwith open(\"fruits.csv\") as f:\n    reader = csv.DictReader(f)\n    for row in reader:\n        print(row[\"fruit\"], row[\"votes\"])"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The csv module comes built into Python. No installing needed!"
+                }
+              ]
+            },
+            {
+              "title": "Collect into lists",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "names = []\nvotes = []\nwith open(\"fruits.csv\") as f:\n    for row in csv.DictReader(f):\n        names.append(row[\"fruit\"])\n        votes.append(int(row[\"votes\"]))\nprint(names, votes)"
+                },
+                {
+                  "type": "warning",
+                  "text": "Upload the file to your online editor (your tutor will show how). Make sure it has no personal information!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! CSV reader",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "CSV reader",
+                  "text": "Read your own data.",
+                  "steps": [
+                    "Download your survey sheet as CSV.",
+                    "Upload it to your Python editor.",
+                    "Read it and print each row.",
+                    "Collect one column into a list and print its total."
+                  ],
+                  "deliverable": "Your CSV-reading program and output."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Reading a data file**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "CWsTx1AbTkU",
+                  "caption": "How To Plot A Graph With Data From A CSV File In Python | Python For Beginners — TechnicallyRipped"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain CSV files",
+                    "Download a sheet as CSV",
+                    "Read a CSV with Python"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "CSV = a table saved as text",
+                    "csv.DictReader reads rows by header name",
+                    "Convert numbers with int()"
+                  ],
+                  "tips": [
+                    "Check your CSV has no personal info."
+                  ],
+                  "next": "Next: Simple statistics",
+                  "closing": "File reader! 📂"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does CSV stand for?",
+              "options": [
+                "Comma-separated values",
+                "Computer system version",
+                "Chart saved visually",
+                "Colour style values"
+              ],
+              "answer": 0,
+              "why": "Comma-separated."
+            },
+            {
+              "q": "How do you download a CSV from Google Sheets?",
+              "options": [
+                "File → Download → .csv",
+                "Insert → Chart",
+                "Edit → Undo",
+                "View → Zoom"
+              ],
+              "answer": 0,
+              "why": "File → Download."
+            },
+            {
+              "q": "Which module reads CSV files?",
+              "options": [
+                "csv",
+                "turtle",
+                "random",
+                "time"
+              ],
+              "answer": 0,
+              "why": "import csv."
+            },
+            {
+              "q": "Values read from a CSV are text. How do you make a number?",
+              "options": [
+                "int()",
+                "print()",
+                "len()",
+                "str()"
+              ],
+              "answer": 0,
+              "why": "Convert with int()."
+            },
+            {
+              "q": "What should a shared data file NOT contain?",
+              "options": [
+                "Personal information",
+                "Headers",
+                "Numbers",
+                "Categories"
+              ],
+              "answer": 0,
+              "why": "Privacy!"
+            }
+          ]
+        },
+        {
+          "title": "Simple statistics",
+          "slides": [
+            {
+              "title": "Simple statistics",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 4 · Lesson 4",
+                  "title": "Simple statistics",
+                  "subtitle": "Mean, median, mode and range, in Python!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain mean, median, mode and range",
+                    "Calculate them with Python",
+                    "Choose the best average"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The big four",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Stat",
+                    "Means",
+                    "Example: 3, 5, 5, 7, 10"
+                  ],
+                  "rows": [
+                    [
+                      "Mean",
+                      "Add up ÷ how many",
+                      "30 ÷ 5 = 6"
+                    ],
+                    [
+                      "Median",
+                      "The middle (in order)",
+                      "5"
+                    ],
+                    [
+                      "Mode",
+                      "The most common",
+                      "5"
+                    ],
+                    [
+                      "Range",
+                      "Biggest − smallest",
+                      "10 − 3 = 7"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "In Python",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "import statistics as st\n\ndata = [3, 5, 5, 7, 10]\nprint(\"Mean:\", st.mean(data))\nprint(\"Median:\", st.median(data))\nprint(\"Mode:\", st.mode(data))\nprint(\"Range:\", max(data) - min(data))"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The statistics module is built into Python too!"
+                }
+              ]
+            },
+            {
+              "title": "Which average?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "One very big or small value (outlier)? Use the **median**",
+                    "Most popular choice? Use the **mode**",
+                    "Data fairly even? The **mean** is fine"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Pocket money",
+                  "text": "Four friends get ₦500 and one gets ₦20,000. The mean is huge, but the median (₦500) shows what's normal!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Stats machine",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Stats machine",
+                  "text": "Calculate statistics.",
+                  "steps": [
+                    "Load your CSV data (or use a list).",
+                    "Print the mean, median, mode and range.",
+                    "Add a really big value and run it again.",
+                    "Which average changed most? Write why."
+                  ],
+                  "deliverable": "Your stats program and explanation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Simple statistics**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "OPaFre12j10",
+                  "caption": "Mean Median Mode and Range Explained (Updated 4K version) — Minity Maths"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain mean, median, mode and range",
+                    "Calculate them with Python",
+                    "Choose the best average"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Mean, median, mode, range",
+                    "statistics module does the maths",
+                    "Outliers? Use the median"
+                  ],
+                  "tips": [
+                    "Sort the data to find the median by hand."
+                  ],
+                  "next": "Next: Charts with Python",
+                  "closing": "Stats star! ⭐"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the mean of 2, 4, 6?",
+              "options": [
+                "4",
+                "6",
+                "2",
+                "12"
+              ],
+              "answer": 0,
+              "why": "12 ÷ 3 = 4."
+            },
+            {
+              "q": "What is the median?",
+              "options": [
+                "The middle value in order",
+                "The biggest",
+                "The most common",
+                "The total"
+              ],
+              "answer": 0,
+              "why": "The middle."
+            },
+            {
+              "q": "What is the mode?",
+              "options": [
+                "The most common value",
+                "The middle",
+                "The average",
+                "The smallest"
+              ],
+              "answer": 0,
+              "why": "Most often."
+            },
+            {
+              "q": "Range of 3, 5, 10?",
+              "options": [
+                "7",
+                "10",
+                "3",
+                "18"
+              ],
+              "answer": 0,
+              "why": "10 − 3 = 7."
+            },
+            {
+              "q": "Which average is best with a huge outlier?",
+              "options": [
+                "Median",
+                "Mean",
+                "Range",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Median resists outliers."
+            }
+          ]
+        },
+        {
+          "title": "Charts with Python",
+          "slides": [
+            {
+              "title": "Charts with Python",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 4 · Lesson 5",
+                  "title": "Charts with Python",
+                  "subtitle": "Make charts with code using matplotlib.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Make bar and line charts with matplotlib",
+                    "Add titles and labels",
+                    "Save a chart as an image"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "matplotlib",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**matplotlib** is a Python library for making charts."
+                },
+                {
+                  "type": "code",
+                  "text": "import matplotlib.pyplot as plt\n\nfruits = [\"Mango\", \"Banana\", \"Orange\"]\nvotes = [12, 7, 5]\n\nplt.bar(fruits, votes, color=\"#512d7c\")\nplt.title(\"Mango wins by a mile!\")\nplt.xlabel(\"Fruit\")\nplt.ylabel(\"Votes\")\nplt.show()"
+                },
+                {
+                  "type": "tip",
+                  "text": "Many online Python editors already include matplotlib. If not, your tutor will help."
+                }
+              ]
+            },
+            {
+              "title": "Line charts",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "days = [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"]\ntemps = [29, 31, 30, 33, 32]\nplt.plot(days, temps, marker=\"o\")\nplt.title(\"Hotter by Friday\")\nplt.savefig(\"temps.png\")"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Scientists use matplotlib for real research charts, even in space science!"
+                }
+              ]
+            },
+            {
+              "title": "Same rules apply",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Headline title",
+                    "Axis labels with units",
+                    "Honest axes",
+                    "Purposeful colour"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! Code a chart",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Code a chart",
+                  "text": "Make charts with Python.",
+                  "steps": [
+                    "Use your CSV data or lists.",
+                    "Make a bar chart with a headline title and labels.",
+                    "Make a line chart of something over time.",
+                    "Save one as a PNG."
+                  ],
+                  "deliverable": "Your 2 Python charts."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Charts with Python**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "nKxLfUrkLE8",
+                  "caption": "Matplotlib Tutorial (Part 2): Bar Charts and Analyzing Data from CSVs — Corey Schafer"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make bar and line charts with matplotlib",
+                    "Add titles and labels",
+                    "Save a chart as an image"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "matplotlib makes charts with code",
+                    "plt.bar, plt.plot, plt.title, labels",
+                    "plt.savefig saves an image"
+                  ],
+                  "tips": [
+                    "Same chart rules: honest and clear."
+                  ],
+                  "next": "Next module: Investigation Project",
+                  "closing": "Module 4 complete! You analyse data with Python! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is matplotlib?",
+              "options": [
+                "A Python library for charts",
+                "A type of mat",
+                "A spreadsheet",
+                "A game"
+              ],
+              "answer": 0,
+              "why": "Chart library."
+            },
+            {
+              "q": "Which makes a bar chart?",
+              "options": [
+                "plt.bar()",
+                "plt.plot()",
+                "print()",
+                "input()"
+              ],
+              "answer": 0,
+              "why": "plt.bar."
+            },
+            {
+              "q": "Which makes a line chart?",
+              "options": [
+                "plt.plot()",
+                "plt.bar()",
+                "plt.pie_line()",
+                "len()"
+              ],
+              "answer": 0,
+              "why": "plt.plot."
+            },
+            {
+              "q": "How do you save a chart?",
+              "options": [
+                "plt.savefig(\"file.png\")",
+                "print(chart)",
+                "save()",
+                "plt.delete()"
+              ],
+              "answer": 0,
+              "why": "savefig."
+            },
+            {
+              "q": "Do chart rules still apply in Python?",
+              "options": [
+                "Yes: titles, labels, honest axes",
+                "No",
+                "Only colours",
+                "Only in Sheets"
+              ],
+              "answer": 0,
+              "why": "Always."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Investigation Project",
+      "summary": "Pick a question, collect the data, analyse, visualise, and present your findings.",
+      "lessons": [
+        {
+          "title": "Pick a question",
+          "slides": [
+            {
+              "title": "Pick a question",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 5 · Lesson 1",
+                  "title": "Pick a question",
+                  "subtitle": "Your investigation starts with curiosity.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose an investigation question",
+                    "Make it specific and measurable",
+                    "Predict what you'll find"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ideas",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Do students who read more sleep better?",
+                    "Which days does my family use the most water?",
+                    "What's the most popular snack in my class, and does it differ by age group?",
+                    "Is our street busier in the morning or afternoon?",
+                    "How does the temperature change during the day?"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Choose a question you're genuinely curious about!"
+                }
+              ]
+            },
+            {
+              "title": "Make it strong",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Specific: who, what, when?",
+                    "Measurable: can you collect this data?",
+                    "Safe and respectful: no sensitive or personal data",
+                    "Doable in about 1 week"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Get your tutor's and a parent's OK for your question before collecting data."
+                }
+              ]
+            },
+            {
+              "title": "Predict",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **hypothesis** is your prediction: 'I think students who read more will sleep more, because reading is relaxing.'"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real scientists write a hypothesis before collecting data, so they can't 'change their mind' after seeing the results!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! My question",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My question",
+                  "text": "Choose your investigation.",
+                  "steps": [
+                    "Brainstorm 5 questions.",
+                    "Check each against the strong-question checklist.",
+                    "Choose one and write your hypothesis.",
+                    "Get your tutor's and parent's OK."
+                  ],
+                  "deliverable": "Your question and hypothesis, approved."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Pick a question**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "xj95mYTl9MY",
+                  "caption": "Statistical Questions- Math — MooMooMath and Science"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose an investigation question",
+                    "Make it specific and measurable",
+                    "Predict what you'll find"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Choose a question you're curious about",
+                    "Specific, measurable, safe, doable",
+                    "Write a hypothesis first"
+                  ],
+                  "tips": [
+                    "Curiosity makes great projects."
+                  ],
+                  "next": "Next: Collect the data",
+                  "closing": "Investigator! 🕵️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a hypothesis?",
+              "options": [
+                "Your prediction",
+                "Your final answer",
+                "A chart",
+                "A spreadsheet"
+              ],
+              "answer": 0,
+              "why": "A prediction."
+            },
+            {
+              "q": "Why write a hypothesis first?",
+              "options": [
+                "So you can't change it after seeing results",
+                "It's not needed",
+                "To guess the data",
+                "To skip analysis"
+              ],
+              "answer": 0,
+              "why": "Honest science."
+            },
+            {
+              "q": "Which question is safe?",
+              "options": [
+                "Most popular snack in class",
+                "Classmates' home addresses",
+                "Friends' passwords",
+                "Family incomes"
+              ],
+              "answer": 0,
+              "why": "No sensitive data."
+            },
+            {
+              "q": "Who should approve your question?",
+              "options": [
+                "Your tutor and a parent",
+                "Nobody",
+                "A stranger",
+                "Only you"
+              ],
+              "answer": 0,
+              "why": "Get the OK."
+            },
+            {
+              "q": "How long should data collection take?",
+              "options": [
+                "About 1 week",
+                "10 years",
+                "1 second",
+                "Forever"
+              ],
+              "answer": 0,
+              "why": "Doable."
+            }
+          ]
+        },
+        {
+          "title": "Collect the data",
+          "slides": [
+            {
+              "title": "Collect the data",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 5 · Lesson 2",
+                  "title": "Collect the data",
+                  "subtitle": "Gather your evidence carefully.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan data collection",
+                    "Collect data accurately",
+                    "Record it in a clean table"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Collection plan",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Plan",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "What?",
+                      "Snack choice, age group"
+                    ],
+                    [
+                      "Who?",
+                      "30 classmates (anonymous)"
+                    ],
+                    [
+                      "How?",
+                      "Paper survey or a form your tutor approves"
+                    ],
+                    [
+                      "When?",
+                      "Monday to Wednesday"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Aim for at least 20–30 responses or measurements. More data = more reliable."
+                }
+              ]
+            },
+            {
+              "title": "Be accurate",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask everyone the same questions the same way",
+                    "Record answers straight away",
+                    "Use the same format every time",
+                    "Note anything unusual (e.g. 'rainy day')"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Scientists call careful notes about unusual events 'field notes'!"
+                }
+              ]
+            },
+            {
+              "title": "Record cleanly",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Headers with units",
+                    "One row per response",
+                    "No names (use codes)",
+                    "Same spellings",
+                    "Backup copy saved"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Keep your data private. Share only the results, never anything that identifies a person."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Data day",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Data day",
+                  "text": "Collect your data.",
+                  "steps": [
+                    "Write your collection plan.",
+                    "Collect at least 20 responses or measurements.",
+                    "Record them in Google Sheets.",
+                    "Clean the data and keep a backup."
+                  ],
+                  "deliverable": "Your clean dataset."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Collect the data**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "xJmJTUGMuZs",
+                  "caption": "Graphing with survey data: activity for kids — Daphne Draws Data"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan data collection",
+                    "Collect data accurately",
+                    "Record it in a clean table"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Plan: what, who, how, when",
+                    "20–30+ data points, collected the same way",
+                    "Record cleanly and privately"
+                  ],
+                  "tips": [
+                    "Record straight away."
+                  ],
+                  "next": "Next: Analyse",
+                  "closing": "Evidence gatherer! 📥"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How many responses should you aim for?",
+              "options": [
+                "At least 20–30",
+                "1",
+                "2",
+                "0"
+              ],
+              "answer": 0,
+              "why": "More = more reliable."
+            },
+            {
+              "q": "Why ask everyone the same way?",
+              "options": [
+                "So the data is fair and comparable",
+                "To save paper",
+                "It's faster",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Consistency."
+            },
+            {
+              "q": "What are 'field notes'?",
+              "options": [
+                "Notes about unusual events",
+                "Football scores",
+                "Farm crops",
+                "Passwords"
+              ],
+              "answer": 0,
+              "why": "Careful notes."
+            },
+            {
+              "q": "Should you share data that identifies people?",
+              "options": [
+                "No, only share results",
+                "Yes",
+                "Only names",
+                "Only addresses"
+              ],
+              "answer": 0,
+              "why": "Privacy."
+            },
+            {
+              "q": "What should you save?",
+              "options": [
+                "A backup copy",
+                "Nothing",
+                "Only the chart",
+                "A stranger's file"
+              ],
+              "answer": 0,
+              "why": "Back it up."
+            }
+          ]
+        },
+        {
+          "title": "Analyse",
+          "slides": [
+            {
+              "title": "Analyse",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 5 · Lesson 3",
+                  "title": "Analyse",
+                  "subtitle": "Crack the case with numbers.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Summarise data with statistics",
+                    "Compare groups",
+                    "Check your hypothesis"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Summarise",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Count responses (COUNT or len)",
+                    "Find averages (mean or median)",
+                    "Find the most common answer (mode / COUNTIF)",
+                    "Find the range"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use Sheets or Python, whichever you're more confident with!"
+                }
+              ]
+            },
+            {
+              "title": "Compare groups",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Group",
+                    "Average sleep (hrs)"
+                  ],
+                  "rows": [
+                    [
+                      "Read 30+ mins",
+                      "9.1"
+                    ],
+                    [
+                      "Read under 30 mins",
+                      "8.2"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Comparing groups is often where the interesting findings hide!"
+                }
+              ]
+            },
+            {
+              "title": "Check your hypothesis",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Does the data support your prediction?",
+                    "Is the difference big or small?",
+                    "Could something else explain it?",
+                    "Was your sample big enough?"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "It's fine if your hypothesis was wrong! Finding out something unexpected is real science."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Crack the case",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Crack the case",
+                  "text": "Analyse your data.",
+                  "steps": [
+                    "Calculate key statistics.",
+                    "Compare at least 2 groups.",
+                    "Write whether your hypothesis was supported.",
+                    "List one thing that could affect your results."
+                  ],
+                  "deliverable": "Your analysis notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Analyse**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Jqbd8enkkC0",
+                  "caption": "Mean, Median, Mode Video for Kids: The Average, Middle, and Most Often | Star Toaster — Star Toaster"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Summarise data with statistics",
+                    "Compare groups",
+                    "Check your hypothesis"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Count, average, mode, range",
+                    "Compare groups",
+                    "Check the hypothesis honestly"
+                  ],
+                  "tips": [
+                    "Wrong hypotheses are still great science."
+                  ],
+                  "next": "Next: Visualise",
+                  "closing": "Case cracker! 🔓"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Is it OK if your hypothesis was wrong?",
+              "options": [
+                "Yes, that's real science",
+                "No, change the data",
+                "No, start over",
+                "Hide it"
+              ],
+              "answer": 0,
+              "why": "Unexpected = interesting."
+            },
+            {
+              "q": "Where do interesting findings often hide?",
+              "options": [
+                "In comparing groups",
+                "In the title",
+                "In the colours",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Compare!"
+            },
+            {
+              "q": "Which tool can you use for analysis?",
+              "options": [
+                "Sheets or Python",
+                "Only a calculator",
+                "Only paper",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Your choice."
+            },
+            {
+              "q": "What should you ask about your sample?",
+              "options": [
+                "Was it big enough?",
+                "Was it colourful?",
+                "Was it fast?",
+                "Was it secret?"
+              ],
+              "answer": 0,
+              "why": "Sample size matters."
+            },
+            {
+              "q": "Could something else explain a difference?",
+              "options": [
+                "Yes, always check",
+                "No, never",
+                "Only on Mondays",
+                "Only in Python"
+              ],
+              "answer": 0,
+              "why": "Think critically."
+            }
+          ]
+        },
+        {
+          "title": "Visualise",
+          "slides": [
+            {
+              "title": "Visualise",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 5 · Lesson 4",
+                  "title": "Visualise",
+                  "subtitle": "Show your findings with clear, honest charts.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose the best charts for your findings",
+                    "Make 2–3 polished charts",
+                    "Check charts for honesty"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Choose",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Comparing groups → bar chart",
+                    "Parts of a whole → pie chart (few slices)",
+                    "Over time → line chart",
+                    "Two measurements → scatter chart"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Make one chart per key finding."
+                }
+              ]
+            },
+            {
+              "title": "Polish",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Headline title",
+                    "Labelled axes with units",
+                    "Readable text",
+                    "Highlight colour",
+                    "Source note: 'Data: survey of 30 classmates, Dec 2026'"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional charts always include a source so readers can trust them!"
+                }
+              ]
+            },
+            {
+              "title": "Honesty check",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Does the y-axis start at 0 (for bar charts)?",
+                    "Are all groups shown?",
+                    "Would someone else read it the same way?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never change a chart to make your hypothesis look right."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Chart gallery",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Chart gallery",
+                  "text": "Make your project charts.",
+                  "steps": [
+                    "Make 2–3 charts, one per key finding.",
+                    "Polish each with the checklist.",
+                    "Add a source note.",
+                    "Do the honesty check."
+                  ],
+                  "deliverable": "Your polished charts."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Visualise**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "E91bGT9BjYk",
+                  "caption": "How to spot a misleading graph - Lea Gaslowitz — TED-Ed"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose the best charts for your findings",
+                    "Make 2–3 polished charts",
+                    "Check charts for honesty"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "One chart per finding",
+                    "Headline, labels, highlight, source",
+                    "Honest charts only"
+                  ],
+                  "tips": [
+                    "Add a source note."
+                  ],
+                  "next": "Next: Present your findings",
+                  "closing": "Visual storyteller! 🖼️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How many charts per key finding?",
+              "options": [
+                "One",
+                "Ten",
+                "None",
+                "Fifty"
+              ],
+              "answer": 0,
+              "why": "One each."
+            },
+            {
+              "q": "What does a source note tell readers?",
+              "options": [
+                "Where the data came from",
+                "Your password",
+                "The colours used",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Trust and transparency."
+            },
+            {
+              "q": "Should a bar chart's y-axis start at 0?",
+              "options": [
+                "Yes",
+                "No",
+                "Never",
+                "Only sometimes for fun"
+              ],
+              "answer": 0,
+              "why": "Honest scale."
+            },
+            {
+              "q": "Is it OK to change a chart to support your hypothesis?",
+              "options": [
+                "No",
+                "Yes",
+                "Only a bit",
+                "If no one notices"
+              ],
+              "answer": 0,
+              "why": "Always honest."
+            },
+            {
+              "q": "Which chart compares groups?",
+              "options": [
+                "Bar",
+                "Line",
+                "Scatter",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Bar."
+            }
+          ]
+        },
+        {
+          "title": "Present your findings",
+          "slides": [
+            {
+              "title": "Present your findings",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Data Detectives · Module 5 · Lesson 5",
+                  "title": "Present your findings",
+                  "subtitle": "Share what you discovered, detective!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Present a data investigation",
+                    "Answer questions about your data",
+                    "Reflect on what you learned"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your presentation",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "The question and your hypothesis.",
+                    "How you collected the data (and kept it private).",
+                    "Your charts and key findings.",
+                    "Was your hypothesis right?",
+                    "So what? What should people do or know?",
+                    "What you'd do differently next time."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep it to 3–5 minutes. Practise with a timer!"
+                }
+              ]
+            },
+            {
+              "title": "Answering questions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Listen to the whole question",
+                    "It's OK to say 'I'm not sure, but I think…'",
+                    "Point to your chart when explaining",
+                    "Be honest about limits"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real data scientists present findings to teams and leaders all the time!"
+                }
+              ]
+            },
+            {
+              "title": "Reflect",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You collected, cleaned, analysed and visualised real data. You're a Data Detective! 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What surprised you most?",
+                    "Which skill was hardest?",
+                    "What will you investigate next?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Share your project with family and class. Only share publicly with a parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Case closed",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Case closed",
+                  "text": "Present your investigation.",
+                  "steps": [
+                    "Prepare 6 slides (Google Slides or Canva, with a parent's OK).",
+                    "Practise with a timer (3–5 minutes).",
+                    "Present in class (and to your family).",
+                    "Write your reflection."
+                  ],
+                  "deliverable": "Your presentation and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Present your findings**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "r5_34YnCmMY",
+                  "caption": "Telling Stories with Data in 3 Steps (Quick Study) — Harvard Business Review"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Present a data investigation",
+                    "Answer questions about your data",
+                    "Reflect on what you learned"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Question, method, findings, hypothesis, so what, next time",
+                    "Answer questions honestly",
+                    "Reflect and celebrate"
+                  ],
+                  "tips": [
+                    "Practise with a timer."
+                  ],
+                  "next": "Next: Cyber Heroes, or another Main track!",
+                  "closing": "Case closed! You're a Data Detective! 🔍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How long should your presentation be?",
+              "options": [
+                "3–5 minutes",
+                "1 hour",
+                "10 seconds",
+                "All day"
+              ],
+              "answer": 0,
+              "why": "Short and sharp."
+            },
+            {
+              "q": "What if you don't know an answer?",
+              "options": [
+                "Say 'I'm not sure, but I think…'",
+                "Make something up",
+                "Leave",
+                "Ignore it"
+              ],
+              "answer": 0,
+              "why": "Be honest."
+            },
+            {
+              "q": "What should you explain about your data collection?",
+              "options": [
+                "How you collected it and kept it private",
+                "Nothing",
+                "Your password",
+                "People's names"
+              ],
+              "answer": 0,
+              "why": "Method + privacy."
+            },
+            {
+              "q": "Who can you share your project with?",
+              "options": [
+                "Family and class; publicly only with a parent's OK",
+                "Anyone online",
+                "Strangers",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Share safely."
+            },
+            {
+              "q": "What's the 'so what' part?",
+              "options": [
+                "Why the findings matter",
+                "The title",
+                "The colours",
+                "Your name"
+              ],
+              "answer": 0,
+              "why": "Why it matters."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

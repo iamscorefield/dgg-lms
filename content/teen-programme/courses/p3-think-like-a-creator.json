@@ -1,0 +1,4100 @@
+{
+  "slug": "teen-think-like-a-creator",
+  "course": {
+    "title": "Think Like a Creator",
+    "course_type": "teen_prep",
+    "is_free": false,
+    "price": 55000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Prep",
+    "level": "beginner",
+    "duration": "4 weeks",
+    "duration_weeks": 4,
+    "short_description": "Solve problems like an engineer, design for real people, and make your first games with Scratch. Part of the Prep package.",
+    "full_description": "For kids and teens: learn how creators think. Break big problems into small ones, design ideas for real people, then bring them to life with your first Scratch code and games!\n\nFor parents: the third course in the Prep package. Your child learns computational thinking (decomposition, patterns and algorithms), the design thinking process (empathy, defining problems, brainstorming and prototyping), and first coding with Scratch, a free, safe, block-based tool from MIT: sprites, events, loops, if-then logic, variables and debugging. Each module ends with a practical Module Check.",
+    "what_you_learn": [
+      "Break big problems into smaller ones",
+      "Spot patterns and write step-by-step algorithms",
+      "Use design thinking to solve problems for real people",
+      "Code sprites, events and loops in Scratch",
+      "Use if-then logic and variables to make games",
+      "Find and fix bugs, and share projects safely"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Problem Solvers",
+      "summary": "What problems really are, decomposition, spotting patterns and writing algorithms.",
+      "lessons": [
+        {
+          "title": "What is a problem, really?",
+          "slides": [
+            {
+              "title": "What is a problem, really?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 1 · Lesson 1",
+                  "title": "What is a problem, really?",
+                  "subtitle": "Every invention started with a problem someone wanted to solve.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Describe a problem clearly",
+                    "Know that problems are chances to create",
+                    "Use the problem-solving steps"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Problems are opportunities",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **problem** is a gap between **how things are** and **how we want them to be**."
+                },
+                {
+                  "type": "example",
+                  "title": "From problem to invention",
+                  "text": "Problem: power cuts make it hard to read at night. Creators invented solar lamps that charge in the sun all day. Problem → invention!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many famous apps started as a solution to a small, everyday problem, like finding a ride or sending money to family."
+                }
+              ]
+            },
+            {
+              "title": "Describe it clearly",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A clear problem statement answers:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Who** has the problem?",
+                    "**What** is the problem?",
+                    "**Why** does it matter?"
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Vague",
+                    "✅ Clear"
+                  ],
+                  "rows": [
+                    [
+                      "'School is bad'",
+                      "'JSS1 pupils waste 10 minutes each morning finding their class because the signs are confusing.'"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The problem-solving steps",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Understand** the problem (ask questions!)",
+                    "**Plan** a solution",
+                    "**Try** it",
+                    "**Check**: did it work? If not, improve it and try again"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Getting stuck is normal. Creators say 'not yet' instead of 'I can't'."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Problem spotter",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Problem spotter",
+                  "text": "Find problems you could solve.",
+                  "steps": [
+                    "List 5 small problems you notice at home or school.",
+                    "Pick one and write a clear Who / What / Why statement.",
+                    "Write 2 possible solutions (they can be wild!)."
+                  ],
+                  "deliverable": "Your 5 problems and one clear problem statement with 2 ideas."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What is a problem, really?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "_szynfjAJuQ",
+                  "caption": "Fun and Easy Problem‑Solving Tips Every Kid Can Learn! — The Mr Saad Show"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Describe a problem clearly",
+                    "Know that problems are chances to create",
+                    "Use the problem-solving steps"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A problem is a gap between now and how we want it",
+                    "Clear problems say who, what and why",
+                    "Understand → Plan → Try → Check"
+                  ],
+                  "tips": [
+                    "Keep a 'problems I noticed' list on your phone or in a notebook."
+                  ],
+                  "next": "Next: Breaking big problems into small ones",
+                  "closing": "Problem spotter activated! 🔎"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a problem?",
+              "options": [
+                "A gap between how things are and how we want them",
+                "Something to always ignore",
+                "A type of computer",
+                "A video game"
+              ],
+              "answer": 0,
+              "why": "Problems show us what could be better."
+            },
+            {
+              "q": "Which problem statement is clearest?",
+              "options": [
+                "'JSS1 pupils waste 10 minutes finding classes because signs are confusing'",
+                "'School is bad'",
+                "'Stuff is hard'",
+                "'I don't like it'"
+              ],
+              "answer": 0,
+              "why": "It says who, what and why."
+            },
+            {
+              "q": "What's the first problem-solving step?",
+              "options": [
+                "Understand the problem",
+                "Give up",
+                "Build something random",
+                "Ask someone else to do it"
+              ],
+              "answer": 0,
+              "why": "Understand before you plan."
+            },
+            {
+              "q": "Your plan didn't work. What next?",
+              "options": [
+                "Improve it and try again",
+                "Give up forever",
+                "Blame others",
+                "Hide it"
+              ],
+              "answer": 0,
+              "why": "Checking and improving is part of the process."
+            },
+            {
+              "q": "What do creators say when stuck?",
+              "options": [
+                "'Not yet'",
+                "'I can't'",
+                "'Impossible'",
+                "'I quit'"
+              ],
+              "answer": 0,
+              "why": "'Not yet' keeps you growing."
+            }
+          ]
+        },
+        {
+          "title": "Breaking big problems into small ones",
+          "slides": [
+            {
+              "title": "Breaking big problems into small ones",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 1 · Lesson 2",
+                  "title": "Breaking big problems into small ones",
+                  "subtitle": "How do you eat an elephant? One bite at a time!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain decomposition",
+                    "Break a task into smaller steps",
+                    "Use decomposition to plan a project"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is decomposition?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Decomposition** means breaking a big problem into **smaller, easier parts**."
+                },
+                {
+                  "type": "example",
+                  "title": "Planning a birthday party",
+                  "text": "Too big? Break it down: guests, food, decorations, music, games. Now each part is easy to plan, and you can share the jobs!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Engineers building a bridge or a phone never solve it all at once. They split it into hundreds of small parts."
+                }
+              ]
+            },
+            {
+              "title": "Decomposing a game",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Making a game seems huge, until you decompose it:"
+                },
+                {
+                  "type": "code",
+                  "text": "My Catch Game\n├── Characters: a basket, falling fruit\n├── Controls: arrow keys move the basket\n├── Rules: catch fruit = +1 point\n├── Ending: miss 3 fruits = game over\n└── Extras: sounds, background, start screen"
+                },
+                {
+                  "type": "tip",
+                  "text": "If a part still feels too big, break it down again!"
+                }
+              ]
+            },
+            {
+              "title": "Why it helps",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Small parts are less scary",
+                    "You can work on one part at a time",
+                    "Teams can share the parts",
+                    "It's easier to find what went wrong"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Homework",
+                  "text": "A big project due Friday? Monday: research. Tuesday: plan. Wednesday: write. Thursday: check and fix. Friday: hand in, relaxed!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Break it down",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Break it down",
+                  "text": "Decompose two big tasks.",
+                  "steps": [
+                    "Decompose 'making jollof rice' into at least 6 steps.",
+                    "Decompose 'making a simple maze game' into parts (characters, controls, rules, ending).",
+                    "Circle the part you'd do first in each one."
+                  ],
+                  "deliverable": "Your two decomposition diagrams."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Breaking big problems into small ones**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "8HFqzzZxV9k",
+                  "caption": "What is decomposition? | Computer Science – How to Think Like a Computer — BBC Bitesize for Teachers"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain decomposition",
+                    "Break a task into smaller steps",
+                    "Use decomposition to plan a project"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Decomposition = breaking big problems into small parts",
+                    "Keep breaking parts down until they're easy",
+                    "It helps you plan, share work and fix problems"
+                  ],
+                  "tips": [
+                    "Feeling overwhelmed? Decompose it!"
+                  ],
+                  "next": "Next: Spotting patterns",
+                  "closing": "Decomposition master! 🧩"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is decomposition?",
+              "options": [
+                "Breaking a big problem into smaller parts",
+                "Making a problem bigger",
+                "Deleting a file",
+                "A type of game"
+              ],
+              "answer": 0,
+              "why": "Decomposition makes big problems manageable."
+            },
+            {
+              "q": "A part of your plan still feels too big. What do you do?",
+              "options": [
+                "Break it down again",
+                "Give up",
+                "Ignore it",
+                "Make it bigger"
+              ],
+              "answer": 0,
+              "why": "Keep decomposing."
+            },
+            {
+              "q": "Which is a good decomposition of a game?",
+              "options": [
+                "Characters, controls, rules, ending",
+                "Just 'make game'",
+                "Colours only",
+                "Sounds only"
+              ],
+              "answer": 0,
+              "why": "Those are the main parts of a game."
+            },
+            {
+              "q": "Why does decomposition help teams?",
+              "options": [
+                "Different people can work on different parts",
+                "It makes everyone do everything",
+                "It stops teamwork",
+                "It isn't helpful"
+              ],
+              "answer": 0,
+              "why": "Parts can be shared."
+            },
+            {
+              "q": "How can decomposition help with homework?",
+              "options": [
+                "Plan small steps across the week",
+                "Do it all the night before",
+                "Skip it",
+                "Copy someone's"
+              ],
+              "answer": 0,
+              "why": "Small daily steps reduce stress."
+            }
+          ]
+        },
+        {
+          "title": "Spotting patterns",
+          "slides": [
+            {
+              "title": "Spotting patterns",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 1 · Lesson 3",
+                  "title": "Spotting patterns",
+                  "subtitle": "Patterns are shortcuts for your brain.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain pattern recognition",
+                    "Find patterns in everyday life",
+                    "Use patterns to solve problems faster"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a pattern?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **pattern** is something that **repeats** or follows a rule."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🔢 2, 4, 6, 8, … (add 2)",
+                    "🎨 Red, blue, red, blue, …",
+                    "📅 Market day every Thursday",
+                    "🌧️ Rainy season every year"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Your brain is a pattern-spotting machine. That's how you learned to read, talk and predict what comes next in a song!"
+                }
+              ]
+            },
+            {
+              "title": "Patterns save time",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If you spot a pattern, you can reuse a solution instead of starting again."
+                },
+                {
+                  "type": "example",
+                  "title": "Drawing faces",
+                  "text": "Every face has eyes, a nose and a mouth. Once you know that pattern, you can draw anyone: just change the details!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask: **'Have I seen something like this before?'**"
+                }
+              ]
+            },
+            {
+              "title": "Patterns in code",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Coders look for patterns so they don't write the same thing again and again."
+                },
+                {
+                  "type": "code",
+                  "text": "Without a pattern:       With a pattern (a loop):\nmove 10 steps            repeat 4\nturn 90 degrees            move 10 steps\nmove 10 steps              turn 90 degrees\nturn 90 degrees          end\nmove 10 steps\nturn 90 degrees\nmove 10 steps\nturn 90 degrees"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Both draw a square, but the second one is shorter and easier to change!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Pattern hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Pattern hunt",
+                  "text": "Find and use patterns.",
+                  "steps": [
+                    "Find 3 patterns in your home (tiles, fabric, routines…).",
+                    "Complete: 3, 6, 9, __, __ and A, C, E, __, __.",
+                    "Write the steps to draw a triangle, then spot the repeating pattern.",
+                    "Rewrite it using 'repeat 3'."
+                  ],
+                  "deliverable": "Your patterns, answers and the triangle steps with 'repeat'."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Spotting patterns**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "dhE0oQWyW3M",
+                  "caption": "PROBLEM SOLVING: What is Pattern Recognition? — TeenCoders"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain pattern recognition",
+                    "Find patterns in everyday life",
+                    "Use patterns to solve problems faster"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A pattern repeats or follows a rule",
+                    "Patterns let you reuse solutions",
+                    "In code, repeating patterns become loops"
+                  ],
+                  "tips": [
+                    "Ask: have I seen this before?"
+                  ],
+                  "next": "Next: Step-by-step plans (algorithms)",
+                  "closing": "Pattern detective! 🔁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a pattern?",
+              "options": [
+                "Something that repeats or follows a rule",
+                "A random mess",
+                "A computer virus",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Patterns repeat or follow rules."
+            },
+            {
+              "q": "What comes next: 2, 4, 6, 8, …?",
+              "options": [
+                "10",
+                "9",
+                "12",
+                "7"
+              ],
+              "answer": 0,
+              "why": "The rule is add 2."
+            },
+            {
+              "q": "Why do patterns help?",
+              "options": [
+                "You can reuse solutions",
+                "They make things slower",
+                "They delete work",
+                "They aren't useful"
+              ],
+              "answer": 0,
+              "why": "Recognising a pattern means you don't start from scratch."
+            },
+            {
+              "q": "In code, a repeating pattern often becomes a…",
+              "options": [
+                "Loop",
+                "Picture",
+                "Password",
+                "Font"
+              ],
+              "answer": 0,
+              "why": "Loops repeat instructions."
+            },
+            {
+              "q": "What comes next: A, C, E, …?",
+              "options": [
+                "G",
+                "F",
+                "D",
+                "H"
+              ],
+              "answer": 0,
+              "why": "Skip one letter each time."
+            }
+          ]
+        },
+        {
+          "title": "Step-by-step plans (algorithms)",
+          "slides": [
+            {
+              "title": "Step-by-step plans (algorithms)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 1 · Lesson 4",
+                  "title": "Step-by-step plans (algorithms)",
+                  "subtitle": "Clear instructions that anyone (or any computer) can follow.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Define an algorithm",
+                    "Write precise step-by-step instructions",
+                    "Test and fix an algorithm"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is an algorithm?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An **algorithm** is a set of **step-by-step instructions** to solve a problem or do a task."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "A recipe for puff-puff 🍩",
+                    "Directions to your friend's house 🗺️",
+                    "The steps to log in to an app 📱"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Computers can only follow algorithms. They do **exactly** what you say, nothing more, nothing less!"
+                }
+              ]
+            },
+            {
+              "title": "Be precise!",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Computers can't guess what you mean. Compare:"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Unclear",
+                    "✅ Precise"
+                  ],
+                  "rows": [
+                    [
+                      "Make tea",
+                      "1. Fill kettle with water 2. Switch it on 3. Put a teabag in a cup 4. When the water boils, pour it into the cup 5. Wait 3 minutes 6. Remove the teabag"
+                    ]
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The sandwich challenge",
+                  "text": "A teacher follows instructions EXACTLY. 'Put the bread on the knife.' The bread goes on top of the knife! Precise instructions matter."
+                }
+              ]
+            },
+            {
+              "title": "Test and fix",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Write your algorithm.",
+                    "Ask someone to follow it **exactly**.",
+                    "Watch where it goes wrong.",
+                    "Fix the step and test again."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Algorithms often include **sequence** (order), **repetition** (loops) and **selection** (if-then choices). You'll use all three in Scratch!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Robot instructions",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Robot instructions",
+                  "text": "Program a 'human robot'.",
+                  "steps": [
+                    "Write an algorithm for a family member to draw a simple house (without telling them it's a house!).",
+                    "They must follow EXACTLY what you wrote.",
+                    "Did they draw a house? Fix any unclear steps.",
+                    "Test again."
+                  ],
+                  "deliverable": "Your first algorithm, your fixed version, and both drawings."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Step-by-step plans**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "n8oJxpwmvo4",
+                  "caption": "‘What is an algorithm?’ with practical examples for primary school children - Online Computing Club — Online Computing Club"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Define an algorithm",
+                    "Write precise step-by-step instructions",
+                    "Test and fix an algorithm"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "An algorithm is step-by-step instructions",
+                    "Be precise: computers follow exactly",
+                    "Test, find mistakes and fix"
+                  ],
+                  "tips": [
+                    "If someone could misunderstand a step, rewrite it."
+                  ],
+                  "next": "Next: Module Check: Plan a solution",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an algorithm?",
+              "options": [
+                "Step-by-step instructions to solve a problem",
+                "A type of music",
+                "A computer screen",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Algorithms are precise sets of steps."
+            },
+            {
+              "q": "Why must algorithms be precise?",
+              "options": [
+                "Computers follow exactly what you say",
+                "To make them longer",
+                "Computers love long words",
+                "They don't need to be"
+              ],
+              "answer": 0,
+              "why": "Computers can't guess."
+            },
+            {
+              "q": "Which is an algorithm?",
+              "options": [
+                "A recipe",
+                "A photo",
+                "A song title",
+                "A colour"
+              ],
+              "answer": 0,
+              "why": "A recipe gives steps in order."
+            },
+            {
+              "q": "What should you do after writing an algorithm?",
+              "options": [
+                "Test it and fix mistakes",
+                "Throw it away",
+                "Never check it",
+                "Make it secret"
+              ],
+              "answer": 0,
+              "why": "Testing finds unclear steps."
+            },
+            {
+              "q": "Which three ideas do algorithms often use?",
+              "options": [
+                "Sequence, repetition and selection",
+                "Red, blue and green",
+                "Mouse, keyboard and screen",
+                "Morning, noon and night"
+              ],
+              "answer": 0,
+              "why": "Order, loops and choices."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Plan a solution",
+          "slides": [
+            {
+              "title": "Module Check: Plan a solution",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 1 · Module check",
+                  "title": "Module Check: Plan a solution",
+                  "subtitle": "Use decomposition, patterns and algorithms on a real problem.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Choose and describe a real problem",
+                    "Decompose it and spot patterns",
+                    "Write and test an algorithm for part of the solution"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your challenge",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Choose a real problem from your life (e.g. 'my younger brother forgets to brush his teeth' or 'our class never knows whose turn it is to sweep')."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Write a clear Who / What / Why problem statement.",
+                    "Decompose the solution into at least 4 parts.",
+                    "Spot one pattern you can reuse.",
+                    "Write a precise algorithm (8+ steps) for one part.",
+                    "Test it with a family member, then fix it.",
+                    "Put it all on one page (Google Docs or paper photo)."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clear problem statement (who, what, why)",
+                    "Sensible decomposition into 4+ parts",
+                    "A pattern identified",
+                    "Precise algorithm with 8+ steps",
+                    "Evidence of testing and fixing"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Present your solution in 1 minute in your live class."
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Clear problem statements",
+                    "Decomposition and patterns",
+                    "Precise algorithms, tested and fixed"
+                  ],
+                  "tips": [
+                    "You'll use this thinking in every coding project."
+                  ],
+                  "next": "Next module: Design Thinking",
+                  "closing": "Module 1 complete! You think like an engineer! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a clear problem statement include?",
+              "options": [
+                "Who, what and why",
+                "Only your name",
+                "A drawing",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Who, what and why."
+            },
+            {
+              "q": "What is decomposition?",
+              "options": [
+                "Breaking a problem into smaller parts",
+                "Spotting repeats",
+                "Writing code",
+                "Drawing pictures"
+              ],
+              "answer": 0,
+              "why": "Breaking down big problems."
+            },
+            {
+              "q": "What is pattern recognition?",
+              "options": [
+                "Finding things that repeat or follow rules",
+                "Deleting files",
+                "Typing fast",
+                "Making slides"
+              ],
+              "answer": 0,
+              "why": "Spotting repeats and rules."
+            },
+            {
+              "q": "What is an algorithm?",
+              "options": [
+                "Precise step-by-step instructions",
+                "A random guess",
+                "A picture",
+                "A type of game"
+              ],
+              "answer": 0,
+              "why": "Step-by-step instructions."
+            },
+            {
+              "q": "What comes next: 5, 10, 15, …?",
+              "options": [
+                "20",
+                "16",
+                "25",
+                "30"
+              ],
+              "answer": 0,
+              "why": "Add 5 each time."
+            },
+            {
+              "q": "What's the last step of problem solving?",
+              "options": [
+                "Check and improve",
+                "Give up",
+                "Hide it",
+                "Start a different problem"
+              ],
+              "answer": 0,
+              "why": "Check if it worked and improve."
+            },
+            {
+              "q": "Why test an algorithm with someone else?",
+              "options": [
+                "To find unclear steps",
+                "To waste time",
+                "To make it longer",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Others reveal what isn't clear."
+            },
+            {
+              "q": "Which is sequence?",
+              "options": [
+                "Doing steps in the right order",
+                "Repeating steps",
+                "Choosing between steps",
+                "Skipping steps"
+              ],
+              "answer": 0,
+              "why": "Sequence means order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Design Thinking",
+      "summary": "Understanding people, naming the real problem, brainstorming and building paper models.",
+      "lessons": [
+        {
+          "title": "Understanding people",
+          "slides": [
+            {
+              "title": "Understanding people",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 2 · Lesson 1",
+                  "title": "Understanding people",
+                  "subtitle": "Great designers start by listening.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain empathy in design",
+                    "Interview someone with good questions",
+                    "Observe how people really do things"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Empathy first",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Empathy** means understanding how someone else feels and what they need."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Design thinking** is how creators solve problems for real people. It starts with empathy."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Stage",
+                    "What you do"
+                  ],
+                  "rows": [
+                    [
+                      "1. Empathise",
+                      "Understand the people"
+                    ],
+                    [
+                      "2. Define",
+                      "Name the real problem"
+                    ],
+                    [
+                      "3. Ideate",
+                      "Brainstorm lots of ideas"
+                    ],
+                    [
+                      "4. Prototype",
+                      "Build a quick model"
+                    ],
+                    [
+                      "5. Test",
+                      "Try it with people and improve"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Good interview questions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask **open** questions: 'Tell me about…', 'How do you…?', 'What's the hardest part?'",
+                    "Avoid yes/no questions",
+                    "Ask **'Why?'** to dig deeper",
+                    "Listen more than you talk"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Grandma's phone",
+                  "text": "Instead of 'Do you like your phone?', ask 'Tell me about the last time your phone frustrated you.' Now you learn the real problem: the text is too small!"
+                }
+              ]
+            },
+            {
+              "title": "Watch and notice",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sometimes people don't say what's hard, so **watch** them do the task."
+                },
+                {
+                  "type": "tip",
+                  "text": "Write down what people **say**, **do**, **think** and **feel**. Designers call this an **empathy map**."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many product teams watch real customers use their product, because what people do often differs from what they say."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Empathy interview",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Empathy interview",
+                  "text": "Interview someone about a daily task.",
+                  "steps": [
+                    "Choose a person (parent, sibling, neighbour) and a task (cooking, getting to school, doing homework).",
+                    "Ask 5 open questions, including at least 2 'Why?' follow-ups.",
+                    "Watch them do the task if possible.",
+                    "Make an empathy map: Says, Does, Thinks, Feels."
+                  ],
+                  "deliverable": "Your interview notes and empathy map."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Understanding people**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "MqU9hCUBpag",
+                  "caption": "Design Thinking for All: Designing for Storybook Characters — Project Invent"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain empathy in design",
+                    "Interview someone with good questions",
+                    "Observe how people really do things"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Design thinking: Empathise, Define, Ideate, Prototype, Test",
+                    "Ask open questions and 'Why?'",
+                    "Watch what people do, not just what they say"
+                  ],
+                  "tips": [
+                    "Listen more than you talk."
+                  ],
+                  "next": "Next: Naming the real problem",
+                  "closing": "Empathy explorer! 💛"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is empathy?",
+              "options": [
+                "Understanding how someone feels and what they need",
+                "Building a robot",
+                "Typing fast",
+                "Winning a game"
+              ],
+              "answer": 0,
+              "why": "Empathy is understanding others."
+            },
+            {
+              "q": "What is the first stage of design thinking?",
+              "options": [
+                "Empathise",
+                "Test",
+                "Prototype",
+                "Ideate"
+              ],
+              "answer": 0,
+              "why": "Start by understanding people."
+            },
+            {
+              "q": "Which is an open question?",
+              "options": [
+                "'Tell me about the last time your phone frustrated you'",
+                "'Do you like your phone?'",
+                "'Is it blue?'",
+                "'Yes or no?'"
+              ],
+              "answer": 0,
+              "why": "Open questions get stories, not one word."
+            },
+            {
+              "q": "Why watch people do a task?",
+              "options": [
+                "They may not say what's really hard",
+                "To copy them",
+                "To laugh at them",
+                "It's not useful"
+              ],
+              "answer": 0,
+              "why": "Actions reveal hidden problems."
+            },
+            {
+              "q": "What are the 4 parts of an empathy map?",
+              "options": [
+                "Says, Does, Thinks, Feels",
+                "Red, Blue, Green, Yellow",
+                "Mouse, Keyboard, Screen, Speaker",
+                "Who, What, When, Where"
+              ],
+              "answer": 0,
+              "why": "Says, does, thinks, feels."
+            }
+          ]
+        },
+        {
+          "title": "Naming the real problem",
+          "slides": [
+            {
+              "title": "Naming the real problem",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 2 · Lesson 2",
+                  "title": "Naming the real problem",
+                  "subtitle": "Solve the right problem, not just any problem.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Turn interview notes into insights",
+                    "Write a 'How might we…' question",
+                    "Avoid jumping to solutions too soon"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "From notes to insights",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "An **insight** is a surprising discovery about what someone really needs."
+                },
+                {
+                  "type": "example",
+                  "title": "Insight",
+                  "text": "Notes: Tobi always leaves his homework at home. Insight: it's not that he forgets. He packs his bag at night in the dark during power cuts!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Look for things people repeat, complain about, or work around."
+                }
+              ]
+            },
+            {
+              "title": "How might we…?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Designers turn insights into a **'How might we…?'** question. It's open, hopeful and focused."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Too narrow",
+                    "Just right",
+                    "Too broad"
+                  ],
+                  "rows": [
+                    [
+                      "'How might we make a bag light?'",
+                      "'How might we help Tobi pack his bag easily, even in the dark?'",
+                      "'How might we fix school?'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'How might we' questions are used by design teams all over the world."
+                }
+              ]
+            },
+            {
+              "title": "Don't jump to solutions",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "It's tempting to say 'Let's build an app!' straight away. But first, make sure you understand the **real** problem."
+                },
+                {
+                  "type": "warning",
+                  "text": "A brilliant solution to the wrong problem is still a failure."
+                },
+                {
+                  "type": "tip",
+                  "text": "Check with the person: 'Is this really the problem?'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Find the insight",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Find the insight",
+                  "text": "Use your empathy interview.",
+                  "steps": [
+                    "Read your empathy map from the last lesson.",
+                    "Underline anything repeated, complained about or surprising.",
+                    "Write 1 insight.",
+                    "Write a 'How might we…?' question and check it with the person."
+                  ],
+                  "deliverable": "Your insight and 'How might we' question."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Naming the real problem**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "UeCyZcHoTLU",
+                  "caption": "How to Solve School Problems with Design Thinking — David Lee | Learning in Perpetual Beta"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Turn interview notes into insights",
+                    "Write a 'How might we…' question",
+                    "Avoid jumping to solutions too soon"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "An insight is a surprising discovery about needs",
+                    "'How might we…?' turns insights into challenges",
+                    "Make sure you're solving the right problem"
+                  ],
+                  "tips": [
+                    "Check your problem with the person you interviewed."
+                  ],
+                  "next": "Next: Brainstorming wild ideas",
+                  "closing": "Problem definer! 🎯"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an insight?",
+              "options": [
+                "A surprising discovery about what someone needs",
+                "A type of app",
+                "A password",
+                "A drawing tool"
+              ],
+              "answer": 0,
+              "why": "Insights reveal real needs."
+            },
+            {
+              "q": "Which 'How might we' question is just right?",
+              "options": [
+                "'How might we help Tobi pack his bag easily, even in the dark?'",
+                "'How might we fix school?'",
+                "'How might we make a bag light?'",
+                "'Why is Tobi bad?'"
+              ],
+              "answer": 0,
+              "why": "It's focused but open."
+            },
+            {
+              "q": "Why not jump straight to solutions?",
+              "options": [
+                "You might solve the wrong problem",
+                "Solutions are boring",
+                "Apps are banned",
+                "It's faster"
+              ],
+              "answer": 0,
+              "why": "Understand first."
+            },
+            {
+              "q": "Which is a clue for an insight?",
+              "options": [
+                "Something people repeat or complain about",
+                "The weather",
+                "Your favourite colour",
+                "A random number"
+              ],
+              "answer": 0,
+              "why": "Repeated complaints show real problems."
+            },
+            {
+              "q": "How can you check you found the real problem?",
+              "options": [
+                "Ask the person",
+                "Guess",
+                "Ask a stranger",
+                "Don't check"
+              ],
+              "answer": 0,
+              "why": "Confirm with the people you're designing for."
+            }
+          ]
+        },
+        {
+          "title": "Brainstorming wild ideas",
+          "slides": [
+            {
+              "title": "Brainstorming wild ideas",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 2 · Lesson 3",
+                  "title": "Brainstorming wild ideas",
+                  "subtitle": "Go for quantity. Great ideas hide among the wild ones.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use brainstorming rules",
+                    "Generate lots of ideas fast",
+                    "Choose the best ideas to try"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Brainstorming rules",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Go for **lots** of ideas (aim for 20!)",
+                    "**No judging** during brainstorming",
+                    "Wild ideas are welcome",
+                    "Build on others' ideas: 'Yes, and…'",
+                    "Draw, don't just write"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many great inventions came from ideas that first sounded silly."
+                }
+              ]
+            },
+            {
+              "title": "Brainstorming tricks",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "⏱️ **Speed round**: 10 ideas in 5 minutes",
+                    "🔄 **Opposite**: what would make the problem WORSE? Now flip it!",
+                    "🦸 **Superhero**: how would a superhero solve it?",
+                    "🌍 **Borrow**: how do other places or animals solve similar problems?"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Opposite trick",
+                  "text": "'How could we make Tobi forget his homework MORE?' → 'Pack in the dark!' → Flip it: 'A glow-in-the-dark checklist on his bag!'"
+                }
+              ]
+            },
+            {
+              "title": "Choosing ideas",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "After brainstorming, **now** you judge. Vote with dots or ticks:"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Category",
+                    "Ask"
+                  ],
+                  "rows": [
+                    [
+                      "Most useful",
+                      "Which helps the person most?"
+                    ],
+                    [
+                      "Most doable",
+                      "Which can we build quickly?"
+                    ],
+                    [
+                      "Most exciting",
+                      "Which is the boldest?"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Pick 1–2 ideas to prototype. Keep the others for later!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Idea storm",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Idea storm",
+                  "text": "Brainstorm for your 'How might we' question.",
+                  "steps": [
+                    "Set a timer for 10 minutes.",
+                    "Generate at least 15 ideas (draw or write).",
+                    "Use at least 2 brainstorming tricks.",
+                    "Vote: most useful, most doable, most exciting.",
+                    "Choose 1 idea to prototype."
+                  ],
+                  "deliverable": "Your idea page with at least 15 ideas and your chosen one circled."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Brainstorming wild ideas**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ElbnAxK7QEI",
+                  "caption": "The Design Process | 6 Easy Steps Explained — Learn & Laugh with Mr Gaff"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use brainstorming rules",
+                    "Generate lots of ideas fast",
+                    "Choose the best ideas to try"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Brainstorm lots of ideas with no judging",
+                    "Use tricks: speed, opposite, superhero, borrow",
+                    "Then vote and choose 1–2 to prototype"
+                  ],
+                  "tips": [
+                    "Quantity first, quality later."
+                  ],
+                  "next": "Next: Build and test a paper model",
+                  "closing": "Idea machine! 💡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What's the main goal of brainstorming?",
+              "options": [
+                "Lots of ideas",
+                "One perfect idea",
+                "Judging every idea",
+                "Silence"
+              ],
+              "answer": 0,
+              "why": "Quantity leads to quality."
+            },
+            {
+              "q": "When should you judge ideas?",
+              "options": [
+                "After brainstorming",
+                "During brainstorming",
+                "Never",
+                "Before you start"
+              ],
+              "answer": 0,
+              "why": "Judging too early stops creativity."
+            },
+            {
+              "q": "What does 'Yes, and…' mean?",
+              "options": [
+                "Building on others' ideas",
+                "Saying no",
+                "Ending the session",
+                "Copying"
+              ],
+              "answer": 0,
+              "why": "It adds to ideas instead of blocking them."
+            },
+            {
+              "q": "What's the 'opposite' trick?",
+              "options": [
+                "Think how to make it worse, then flip it",
+                "Do nothing",
+                "Copy a friend",
+                "Delete ideas"
+              ],
+              "answer": 0,
+              "why": "Flipping bad ideas can reveal good ones."
+            },
+            {
+              "q": "How many ideas should you pick to prototype?",
+              "options": [
+                "1–2",
+                "All 20",
+                "None",
+                "Only the silliest"
+              ],
+              "answer": 0,
+              "why": "Focus on the best one or two."
+            }
+          ]
+        },
+        {
+          "title": "Build and test a paper model",
+          "slides": [
+            {
+              "title": "Build and test a paper model",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 2 · Lesson 4",
+                  "title": "Build and test a paper model",
+                  "subtitle": "Make it quick, make it rough, learn fast.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build a quick prototype",
+                    "Test it with a real person",
+                    "Improve based on feedback"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a prototype?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **prototype** is a quick, rough model of your idea, made to **learn**, not to be perfect."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "📄 Paper sketches of app screens",
+                    "📦 Cardboard models",
+                    "🎭 Acting out how a service works",
+                    "🧱 Building with blocks or clay"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers often make paper prototypes of apps before writing any code, because changing paper is much faster!"
+                }
+              ]
+            },
+            {
+              "title": "Testing",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Give the prototype to the person you designed for.",
+                    "Ask them to **use** it (don't explain too much!).",
+                    "Watch and take notes.",
+                    "Ask: 'What did you like? What was confusing? What would you change?'"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Don't defend your idea. Listen! Feedback is a gift."
+                }
+              ]
+            },
+            {
+              "title": "Improve and repeat",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Use feedback to make version 2. Then test again. This loop is called **iteration**."
+                },
+                {
+                  "type": "example",
+                  "title": "Tobi's checklist",
+                  "text": "Version 1: a paper checklist. Tobi said, 'I can't see it in the dark.' Version 2: a checklist with glow-in-the-dark stickers. Tobi: 'Perfect!'"
+                },
+                {
+                  "type": "warning",
+                  "text": "Never feel bad when testing shows problems. That's exactly what testing is for!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Prototype and test",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Prototype and test",
+                  "text": "Build your chosen idea.",
+                  "steps": [
+                    "Build a quick prototype using paper, cardboard or anything at home (max 30 minutes!).",
+                    "Test it with your person.",
+                    "Write: 2 things they liked, 2 things to improve.",
+                    "Make version 2 and test again."
+                  ],
+                  "deliverable": "Photos of version 1 and version 2, plus your feedback notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Build and test a paper model**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "tmi7RRQiP-s",
+                  "caption": "Design Steps 5 and 6: Create and Test a Prototype — Teach Engineering"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build a quick prototype",
+                    "Test it with a real person",
+                    "Improve based on feedback"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A prototype is a quick model to learn from",
+                    "Test with real people and listen",
+                    "Iterate: improve and test again"
+                  ],
+                  "tips": [
+                    "Rough is good. Fast is better."
+                  ],
+                  "next": "Next: Module Check: Design challenge",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a prototype?",
+              "options": [
+                "A quick, rough model to learn from",
+                "The final perfect product",
+                "A type of password",
+                "A video"
+              ],
+              "answer": 0,
+              "why": "Prototypes help you learn fast."
+            },
+            {
+              "q": "When testing, what should you do?",
+              "options": [
+                "Watch and listen without defending your idea",
+                "Explain everything first",
+                "Argue with feedback",
+                "Skip testing"
+              ],
+              "answer": 0,
+              "why": "Listening reveals improvements."
+            },
+            {
+              "q": "What is iteration?",
+              "options": [
+                "Improving and testing again in a loop",
+                "Starting a new project",
+                "Giving up",
+                "Printing"
+              ],
+              "answer": 0,
+              "why": "Iteration makes ideas better step by step."
+            },
+            {
+              "q": "Why make paper prototypes of apps?",
+              "options": [
+                "Changing paper is faster than changing code",
+                "Paper is better than apps",
+                "Code is banned",
+                "It looks nice"
+              ],
+              "answer": 0,
+              "why": "Paper is quick to change."
+            },
+            {
+              "q": "Testing shows problems. How should you feel?",
+              "options": [
+                "Happy, because that's what testing is for",
+                "Embarrassed",
+                "Angry",
+                "Like quitting"
+              ],
+              "answer": 0,
+              "why": "Finding problems early is a win."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: Design challenge",
+          "slides": [
+            {
+              "title": "Module Check: Design challenge",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 2 · Module check",
+                  "title": "Module Check: Design challenge",
+                  "subtitle": "Go through all 5 design thinking stages for a real person.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Use all 5 stages of design thinking",
+                    "Build and test a prototype with a real person",
+                    "Show how feedback improved your design"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your challenge",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Design something that makes someone's morning routine easier (or another challenge agreed with your tutor)."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Empathise**: interview and observe one person. Make an empathy map.",
+                    "**Define**: write an insight and a 'How might we…?' question.",
+                    "**Ideate**: brainstorm 15+ ideas and choose one.",
+                    "**Prototype**: build a quick model.",
+                    "**Test**: test it, improve it, and test version 2.",
+                    "Make a 5-slide 'design story' in Google Slides with photos."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Empathy map from a real interview",
+                    "A clear 'How might we' question",
+                    "15+ brainstormed ideas",
+                    "Prototype photos (version 1 and 2)",
+                    "Feedback used to improve",
+                    "Design story presented in the live class"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Tell the story: who you helped, what you learned, how your design changed."
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Empathise and Define",
+                    "Ideate",
+                    "Prototype, Test and iterate"
+                  ],
+                  "tips": [
+                    "Use design thinking for school projects too."
+                  ],
+                  "next": "Next module: First Code with Scratch",
+                  "closing": "Module 2 complete! You're a design thinker! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What are the 5 stages of design thinking?",
+              "options": [
+                "Empathise, Define, Ideate, Prototype, Test",
+                "Plan, Build, Sell, Buy, Repeat",
+                "Read, Write, Speak, Listen, Sleep",
+                "Start, Stop, Go, Wait, End"
+              ],
+              "answer": 0,
+              "why": "Those are the five stages."
+            },
+            {
+              "q": "What starts with 'How might we…'?",
+              "options": [
+                "A design challenge question",
+                "A password",
+                "A song",
+                "A test answer"
+              ],
+              "answer": 0,
+              "why": "It frames the problem."
+            },
+            {
+              "q": "Which comes right after brainstorming?",
+              "options": [
+                "Prototype",
+                "Empathise",
+                "Define",
+                "Give up"
+              ],
+              "answer": 0,
+              "why": "Ideate → Prototype."
+            },
+            {
+              "q": "What's the goal of a prototype?",
+              "options": [
+                "To learn quickly",
+                "To be perfect",
+                "To sell",
+                "To hide your idea"
+              ],
+              "answer": 0,
+              "why": "Prototypes are for learning."
+            },
+            {
+              "q": "Which is an empathy map section?",
+              "options": [
+                "Feels",
+                "Price",
+                "Colour",
+                "Speed"
+              ],
+              "answer": 0,
+              "why": "Says, Does, Thinks, Feels."
+            },
+            {
+              "q": "What does iteration mean?",
+              "options": [
+                "Improving and testing again",
+                "Doing it once",
+                "Copying",
+                "Deleting"
+              ],
+              "answer": 0,
+              "why": "Loops of improvement."
+            },
+            {
+              "q": "Why ask 'Why?' in interviews?",
+              "options": [
+                "To dig deeper into real needs",
+                "To annoy people",
+                "To end the interview",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "'Why' uncovers deeper reasons."
+            },
+            {
+              "q": "What should you do with wild ideas?",
+              "options": [
+                "Welcome them during brainstorming",
+                "Ban them",
+                "Laugh at them",
+                "Ignore them"
+              ],
+              "answer": 0,
+              "why": "Wild ideas can spark great ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "First Code with Scratch",
+      "summary": "Meet Scratch, make characters move and talk, use loops and events, and build a mini game.",
+      "lessons": [
+        {
+          "title": "Meet Scratch",
+          "slides": [
+            {
+              "title": "Meet Scratch",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 3 · Lesson 1",
+                  "title": "Meet Scratch",
+                  "subtitle": "A free coding tool from MIT where you snap blocks together.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Open Scratch and know its main areas",
+                    "Know what sprites, the stage and blocks are",
+                    "Run your first script"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is Scratch?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Scratch** is a free coding tool made by MIT. You make games, stories and animations by **snapping blocks together**, like LEGO."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Go to **scratch.mit.edu** and click **Create**. You can start without an account."
+                },
+                {
+                  "type": "warning",
+                  "text": "To save and share online you need a Scratch account. If you're under 16, Scratch asks for a parent's email, so set it up with your parent."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Millions of young people around the world have shared projects on Scratch!"
+                }
+              ]
+            },
+            {
+              "title": "The Scratch screen",
+              "blocks": [
+                {
+                  "type": "key-terms",
+                  "items": [
+                    {
+                      "term": "Stage",
+                      "meaning": "Where your project runs (top right)"
+                    },
+                    {
+                      "term": "Sprite",
+                      "meaning": "A character or object, like the Scratch cat"
+                    },
+                    {
+                      "term": "Block palette",
+                      "meaning": "All the coding blocks, sorted by colour (left)"
+                    },
+                    {
+                      "term": "Code area",
+                      "meaning": "Where you snap blocks together (middle)"
+                    },
+                    {
+                      "term": "Green flag",
+                      "meaning": "Starts your project"
+                    },
+                    {
+                      "term": "Stop sign",
+                      "meaning": "Stops your project"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your first script",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nsay [Hello! I'm learning to code!] for (2) seconds\nmove (50) steps"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Drag 'when green flag clicked' from **Events** (yellow).",
+                    "Snap 'say Hello! for 2 seconds' from **Looks** (purple) under it.",
+                    "Snap 'move 10 steps' from **Motion** (blue) and change 10 to 50.",
+                    "Click the green flag!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Block colours tell you their type: blue = Motion, purple = Looks, yellow = Events, orange = Control."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Hello, Scratch!",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Hello, Scratch!",
+                  "text": "Make your first project.",
+                  "steps": [
+                    "Open Scratch (with your parent's OK for an account).",
+                    "Make the cat say hello and move.",
+                    "Change the backdrop (bottom right → choose a backdrop).",
+                    "Add a second sprite that says something back."
+                  ],
+                  "deliverable": "Your first project (screenshot, or a saved project with your parent's OK)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Meet Scratch**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "9jTPZfhuVro",
+                  "caption": "Getting Started with Scratch — Scratch Team"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Open Scratch and know its main areas",
+                    "Know what sprites, the stage and blocks are",
+                    "Run your first script"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Scratch is free block coding from MIT",
+                    "Sprites act on the stage; blocks go in the code area",
+                    "Green flag starts, stop sign stops"
+                  ],
+                  "tips": [
+                    "Set up your Scratch account with your parent."
+                  ],
+                  "next": "Next: Make a character move and talk",
+                  "closing": "You're a coder now! 🐱"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who made Scratch?",
+              "options": [
+                "MIT",
+                "A football club",
+                "A bank",
+                "A TV channel"
+              ],
+              "answer": 0,
+              "why": "Scratch was created at MIT."
+            },
+            {
+              "q": "What is a sprite?",
+              "options": [
+                "A character or object in your project",
+                "A drink only",
+                "The background",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Sprites are the characters you code."
+            },
+            {
+              "q": "What starts a Scratch project?",
+              "options": [
+                "The green flag",
+                "The stop sign",
+                "The backdrop",
+                "The mouse wheel"
+              ],
+              "answer": 0,
+              "why": "Click the green flag to run."
+            },
+            {
+              "q": "Which colour are Motion blocks?",
+              "options": [
+                "Blue",
+                "Purple",
+                "Yellow",
+                "Orange"
+              ],
+              "answer": 0,
+              "why": "Motion blocks are blue."
+            },
+            {
+              "q": "If you're under 16, how should you set up a Scratch account?",
+              "options": [
+                "With your parent",
+                "Secretly",
+                "With a stranger's email",
+                "You can't use Scratch"
+              ],
+              "answer": 0,
+              "why": "Scratch asks for a parent's email."
+            }
+          ]
+        },
+        {
+          "title": "Make a character move and talk",
+          "slides": [
+            {
+              "title": "Make a character move and talk",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 3 · Lesson 2",
+                  "title": "Make a character move and talk",
+                  "subtitle": "Bring your sprites to life!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Move sprites with x and y",
+                    "Make sprites talk and think",
+                    "Change costumes to animate"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Where is my sprite?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The stage is like a map with **x** (left–right) and **y** (up–down)."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Position",
+                    "x",
+                    "y"
+                  ],
+                  "rows": [
+                    [
+                      "Centre",
+                      "0",
+                      "0"
+                    ],
+                    [
+                      "Right side",
+                      "240",
+                      "0"
+                    ],
+                    [
+                      "Left side",
+                      "-240",
+                      "0"
+                    ],
+                    [
+                      "Top",
+                      "0",
+                      "180"
+                    ],
+                    [
+                      "Bottom",
+                      "0",
+                      "-180"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use 'go to x: y:' to place a sprite exactly, and 'glide 1 secs to x: y:' for smooth movement."
+                }
+              ]
+            },
+            {
+              "title": "Talking and thinking",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**say [Hi!] for 2 seconds**: speech bubble",
+                    "**think [Hmm…] for 2 seconds**: thought bubble",
+                    "**Text to Speech** extension: makes sprites actually speak out loud!"
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\ngo to x: (-150) y: (0)\nsay [Hi, I'm Zara!] for (2) seconds\nglide (2) secs to x: (150) y: (0)\nthink [Where am I going?] for (2) seconds"
+                }
+              ]
+            },
+            {
+              "title": "Animate with costumes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Many sprites have several **costumes** (pictures). Switching quickly makes them look like they're walking!"
+                },
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nrepeat (10)\n  move (10) steps\n  next costume\n  wait (0.2) seconds\nend"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Cartoons work the same way: lots of pictures shown quickly, one after another."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Mini conversation",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Mini conversation",
+                  "text": "Make two sprites chat.",
+                  "steps": [
+                    "Add 2 sprites and a backdrop.",
+                    "Sprite 1 glides in and says hello.",
+                    "Sprite 2 waits 2 seconds, then replies.",
+                    "Make one sprite walk using costumes."
+                  ],
+                  "deliverable": "Your animated conversation project."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Make a character move and talk**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "bCG6lXnU_rE",
+                  "caption": "Scratch Basics - How to Move a Sprite w/Mr Keir — Touch of STEM"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Move sprites with x and y",
+                    "Make sprites talk and think",
+                    "Change costumes to animate"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "x = left–right, y = up–down, (0,0) is the centre",
+                    "say and think make speech and thought bubbles",
+                    "next costume + wait = animation"
+                  ],
+                  "tips": [
+                    "Use 'wait' blocks to time conversations."
+                  ],
+                  "next": "Next: Loops and events",
+                  "closing": "Animator unlocked! 🎬"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does x control?",
+              "options": [
+                "Left–right position",
+                "Up–down position",
+                "Colour",
+                "Sound"
+              ],
+              "answer": 0,
+              "why": "x is horizontal."
+            },
+            {
+              "q": "Where is x: 0, y: 0?",
+              "options": [
+                "The centre of the stage",
+                "The top left",
+                "Off the screen",
+                "The bottom right"
+              ],
+              "answer": 0,
+              "why": "(0,0) is the centre."
+            },
+            {
+              "q": "Which block makes a thought bubble?",
+              "options": [
+                "think",
+                "say",
+                "move",
+                "glide"
+              ],
+              "answer": 0,
+              "why": "think shows a thought bubble."
+            },
+            {
+              "q": "How do you make a sprite look like it's walking?",
+              "options": [
+                "Switch costumes quickly while moving",
+                "Change the backdrop",
+                "Delete the sprite",
+                "Press stop"
+              ],
+              "answer": 0,
+              "why": "Costume changes create animation."
+            },
+            {
+              "q": "Which block moves smoothly to a spot?",
+              "options": [
+                "glide to x: y:",
+                "say",
+                "next costume",
+                "stop all"
+              ],
+              "answer": 0,
+              "why": "glide moves smoothly."
+            }
+          ]
+        },
+        {
+          "title": "Loops and events",
+          "slides": [
+            {
+              "title": "Loops and events",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 3 · Lesson 3",
+                  "title": "Loops and events",
+                  "subtitle": "Repeat actions and respond to clicks and keys.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use repeat and forever loops",
+                    "Use event blocks like key presses",
+                    "Combine loops and events"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Loops",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **loop** repeats blocks so you don't have to copy them again and again."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Block",
+                    "Does"
+                  ],
+                  "rows": [
+                    [
+                      "repeat (10)",
+                      "Repeats a set number of times"
+                    ],
+                    [
+                      "forever",
+                      "Repeats until you press stop"
+                    ],
+                    [
+                      "repeat until <>",
+                      "Repeats until something is true"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Remember the square pattern from Module 1? 'repeat 4: move, turn' is a loop!"
+                }
+              ]
+            },
+            {
+              "title": "Events",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Events** (yellow blocks) start scripts when something happens:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**when green flag clicked**",
+                    "**when [space] key pressed**",
+                    "**when this sprite clicked**",
+                    "**when I receive [message]**: one sprite can tell another to start!"
+                  ]
+                },
+                {
+                  "type": "code",
+                  "text": "when [right arrow] key pressed\nchange x by (10)\n\nwhen [left arrow] key pressed\nchange x by (-10)"
+                }
+              ]
+            },
+            {
+              "title": "Putting them together",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nforever\n  move (5) steps\n  if on edge, bounce\nend"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This makes a sprite bounce around the stage forever!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Set the sprite's rotation style to 'left-right' so it doesn't go upside down when it bounces."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Bouncing and controls",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Bouncing and controls",
+                  "text": "Make an interactive scene.",
+                  "steps": [
+                    "Make a ball sprite bounce forever.",
+                    "Make a second sprite move with the arrow keys (left, right, up, down).",
+                    "When the second sprite is clicked, it says 'Ouch!'",
+                    "Add a sound with 'when space key pressed'."
+                  ],
+                  "deliverable": "Your interactive project with loops and 4+ events."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Loops and events**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "NNXz_jN04rE",
+                  "caption": "Scratch Events and Loops for Beginners | Repeat vs Forever — Learn Tech with Fatima"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use repeat and forever loops",
+                    "Use event blocks like key presses",
+                    "Combine loops and events"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Loops repeat blocks: repeat, forever, repeat until",
+                    "Events start scripts: flag, keys, clicks, messages",
+                    "Loops + events = interactive projects"
+                  ],
+                  "tips": [
+                    "Use 'if on edge, bounce' to keep sprites on stage."
+                  ],
+                  "next": "Next: Your first mini game",
+                  "closing": "Loops and events mastered! 🔁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a loop do?",
+              "options": [
+                "Repeats blocks",
+                "Deletes blocks",
+                "Changes the backdrop",
+                "Saves the project"
+              ],
+              "answer": 0,
+              "why": "Loops repeat."
+            },
+            {
+              "q": "Which loop runs until you press stop?",
+              "options": [
+                "forever",
+                "repeat (10)",
+                "wait",
+                "say"
+              ],
+              "answer": 0,
+              "why": "forever keeps going."
+            },
+            {
+              "q": "What colour are Event blocks?",
+              "options": [
+                "Yellow",
+                "Blue",
+                "Purple",
+                "Green"
+              ],
+              "answer": 0,
+              "why": "Events are yellow."
+            },
+            {
+              "q": "Which event runs when you press a key?",
+              "options": [
+                "when [key] pressed",
+                "when green flag clicked",
+                "forever",
+                "glide"
+              ],
+              "answer": 0,
+              "why": "Key events respond to the keyboard."
+            },
+            {
+              "q": "What does 'if on edge, bounce' do?",
+              "options": [
+                "Turns the sprite around at the stage edge",
+                "Deletes the sprite",
+                "Makes it fly away",
+                "Changes the score"
+              ],
+              "answer": 0,
+              "why": "It keeps sprites on the stage."
+            }
+          ]
+        },
+        {
+          "title": "Your first mini game",
+          "slides": [
+            {
+              "title": "Your first mini game",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 3 · Lesson 4",
+                  "title": "Your first mini game",
+                  "subtitle": "Put it all together and make something people can play!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a simple game with decomposition",
+                    "Code a player and an obstacle",
+                    "Add a win or lose message"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Plan it first",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Use decomposition from Module 1! Our game: **Dodge the Ball**."
+                },
+                {
+                  "type": "code",
+                  "text": "Player: moves left/right with arrow keys\nBall:   falls from the top, again and again\nRule:   if the ball touches the player → 'Game over!'\nGoal:   survive as long as you can"
+                }
+              ]
+            },
+            {
+              "title": "Code the player and ball",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Player:\nwhen green flag clicked\ngo to x: (0) y: (-140)\n\nwhen [right arrow] key pressed\nchange x by (15)\n\nwhen [left arrow] key pressed\nchange x by (-15)\n\nBall:\nwhen green flag clicked\nforever\n  go to x: (pick random (-220) to (220)) y: (170)\n  repeat until <(y position) < (-170)>\n    change y by (-8)\n  end\nend"
+                },
+                {
+                  "type": "tip",
+                  "text": "'pick random' makes the ball fall from a different place each time, so the game is less predictable!"
+                }
+              ]
+            },
+            {
+              "title": "Game over!",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Add this to the ball:"
+                },
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nforever\n  if <touching [Player]?> then\n    say [Game over!]\n    stop [all]\n  end\nend"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "You've just used **if-then**. You'll learn all about it in the next module!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Game designers test their games hundreds of times. Play yours and make it fun, not too easy, not too hard."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Dodge the Ball",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Dodge the Ball",
+                  "text": "Build and test your game.",
+                  "steps": [
+                    "Build the player, ball and game-over code.",
+                    "Play it 5 times. Too easy? Make the ball faster.",
+                    "Add a backdrop and a sound when the game ends.",
+                    "Ask a family member to play and give feedback."
+                  ],
+                  "deliverable": "Your playable Dodge the Ball game and one piece of feedback."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Your first mini game**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "1jHvXakt1qw",
+                  "caption": "How to Make a Jumping Game in Scratch | Tutorial — Scratch Team"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a simple game with decomposition",
+                    "Code a player and an obstacle",
+                    "Add a win or lose message"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Plan your game with decomposition",
+                    "Code the player with key events, the ball with loops",
+                    "Use 'if touching' to end the game"
+                  ],
+                  "tips": [
+                    "Test, adjust speed, test again."
+                  ],
+                  "next": "Next: Module Check: An animated story",
+                  "closing": "Lessons complete! Next: your Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you do before coding a game?",
+              "options": [
+                "Plan it with decomposition",
+                "Start randomly",
+                "Copy another game",
+                "Skip planning"
+              ],
+              "answer": 0,
+              "why": "Planning makes coding easier."
+            },
+            {
+              "q": "What does 'pick random -220 to 220' do?",
+              "options": [
+                "Chooses a random number in that range",
+                "Always picks 0",
+                "Deletes the sprite",
+                "Plays a sound"
+              ],
+              "answer": 0,
+              "why": "It makes the ball start in different places."
+            },
+            {
+              "q": "Which block checks if the ball hits the player?",
+              "options": [
+                "touching [Player]?",
+                "say",
+                "next costume",
+                "glide"
+              ],
+              "answer": 0,
+              "why": "touching checks for collisions."
+            },
+            {
+              "q": "What does 'stop all' do?",
+              "options": [
+                "Stops the whole project",
+                "Starts the game",
+                "Moves the sprite",
+                "Changes the costume"
+              ],
+              "answer": 0,
+              "why": "It stops every script."
+            },
+            {
+              "q": "The game is too easy. What could you change?",
+              "options": [
+                "Make the ball fall faster",
+                "Delete the player",
+                "Remove the ball",
+                "Turn off the screen"
+              ],
+              "answer": 0,
+              "why": "Adjusting speed changes difficulty."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: An animated story",
+          "slides": [
+            {
+              "title": "Module Check: An animated story",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 3 · Module check",
+                  "title": "Module Check: An animated story",
+                  "subtitle": "Tell a short story with sprites, dialogue, movement and loops.",
+                  "minutes": 30,
+                  "objectives": [
+                    "Create a story with 2+ characters and 2+ scenes",
+                    "Use events, loops and costumes",
+                    "Share it with your tutor safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your story",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Create a 30–60 second animated story in Scratch. Ideas: 'The Tortoise and the Hare in Lagos traffic', 'My first day at a new school', 'A robot lost in the market'."
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Plan it: characters, setting, problem, ending (write it first!).",
+                    "Use at least 2 sprites and 2 backdrops (scenes).",
+                    "Use say/think for dialogue with good timing (wait blocks).",
+                    "Use at least one loop and costume animation.",
+                    "Use 'broadcast' and 'when I receive' to change scenes.",
+                    "Share the project link with your tutor (or a screen recording)."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Clear beginning, middle and end",
+                    "2+ sprites and 2+ backdrops",
+                    "Dialogue that's well timed",
+                    "At least one loop and costume animation",
+                    "Broadcast used to change scenes",
+                    "Shared safely (with your parent's OK)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Play it in your live class and tell everyone your favourite bit of code!"
+                }
+              ]
+            },
+            {
+              "title": "Module complete!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Module complete!",
+                  "covered": [
+                    "Sprites, stage and blocks",
+                    "Movement, dialogue and costumes",
+                    "Loops, events and broadcasts"
+                  ],
+                  "tips": [
+                    "Plan your story on paper first."
+                  ],
+                  "next": "Next module: Code Logic",
+                  "closing": "Module 3 complete! You're a Scratch storyteller! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does 'broadcast' do?",
+              "options": [
+                "Sends a message so other scripts can start",
+                "Deletes sprites",
+                "Plays a video",
+                "Saves the project"
+              ],
+              "answer": 0,
+              "why": "Broadcasts coordinate sprites and scenes."
+            },
+            {
+              "q": "Which block makes a speech bubble?",
+              "options": [
+                "say",
+                "move",
+                "repeat",
+                "glide"
+              ],
+              "answer": 0,
+              "why": "say makes speech."
+            },
+            {
+              "q": "What's a backdrop?",
+              "options": [
+                "The background of the stage",
+                "A sprite",
+                "A sound",
+                "A loop"
+              ],
+              "answer": 0,
+              "why": "Backdrops set the scene."
+            },
+            {
+              "q": "What makes a character walk?",
+              "options": [
+                "Switching costumes while moving",
+                "Changing the backdrop",
+                "Pressing stop",
+                "Deleting blocks"
+              ],
+              "answer": 0,
+              "why": "Costume animation."
+            },
+            {
+              "q": "Which block repeats until you press stop?",
+              "options": [
+                "forever",
+                "repeat 10",
+                "wait 1",
+                "say"
+              ],
+              "answer": 0,
+              "why": "forever repeats endlessly."
+            },
+            {
+              "q": "Where is x: 0, y: 0?",
+              "options": [
+                "The centre",
+                "Top left",
+                "Bottom right",
+                "Off stage"
+              ],
+              "answer": 0,
+              "why": "(0,0) is the centre."
+            },
+            {
+              "q": "What starts a project?",
+              "options": [
+                "Green flag",
+                "Stop sign",
+                "Backdrop",
+                "Costume"
+              ],
+              "answer": 0,
+              "why": "The green flag."
+            },
+            {
+              "q": "Why use 'wait' in conversations?",
+              "options": [
+                "To time when each character speaks",
+                "To delete text",
+                "To end the project",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Waits give each line time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Code Logic",
+      "summary": "If-then decisions, variables for scores, debugging, and sharing and improving projects.",
+      "lessons": [
+        {
+          "title": "If-then decisions",
+          "slides": [
+            {
+              "title": "If-then decisions",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 4 · Lesson 1",
+                  "title": "If-then decisions",
+                  "subtitle": "Teach your code to make choices.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use if-then and if-then-else",
+                    "Use conditions like touching, key pressed and comparisons",
+                    "Combine conditions with and/or"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Decisions everywhere",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**If-then** lets your program **choose** what to do. It's called **selection**."
+                },
+                {
+                  "type": "example",
+                  "title": "Real life",
+                  "text": "IF it's raining, THEN take an umbrella. ELSE wear sunglasses. 🌧️☂️ / ☀️😎"
+                },
+                {
+                  "type": "code",
+                  "text": "if <touching [Coin]?> then\n  play sound [ding]\nelse\n  say [Keep looking!]\nend"
+                }
+              ]
+            },
+            {
+              "title": "Conditions",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **condition** is a question with a yes/no answer (true/false):"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "<touching [Edge]?>",
+                    "<key [space] pressed?>",
+                    "<(score) > (10)>",
+                    "<touching color [red]?>"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Conditions are the pointy hexagon blocks. They fit inside 'if' blocks."
+                }
+              ]
+            },
+            {
+              "title": "And, or, not",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Operator",
+                    "True when…",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "and",
+                      "Both are true",
+                      "touching Coin AND score < 10"
+                    ],
+                    [
+                      "or",
+                      "At least one is true",
+                      "touching Lava OR touching Spikes"
+                    ],
+                    [
+                      "not",
+                      "The opposite",
+                      "NOT touching Ground (so we're in the air!)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Every app you use makes thousands of if-then decisions every second."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Decision maker",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Decision maker",
+                  "text": "Add choices to a project.",
+                  "steps": [
+                    "Make a sprite that says 'Ouch!' IF it touches red, ELSE says 'Safe'.",
+                    "Draw a red area on the backdrop to test it.",
+                    "Add: IF space pressed AND touching the ground, THEN jump.",
+                    "Put your if-blocks inside a forever loop so they keep checking."
+                  ],
+                  "deliverable": "Your project with at least 2 if-then decisions."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **If-then decisions**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "b8Sd0Pmq4Sc",
+                  "caption": "Boolean Expressions & Conditionals : Programming for Kids with Scratch (Computer Programming Basics) — Coding Girl"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use if-then and if-then-else",
+                    "Use conditions like touching, key pressed and comparisons",
+                    "Combine conditions with and/or"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "If-then (selection) lets code choose",
+                    "Conditions are true/false questions",
+                    "Combine with and, or, not"
+                  ],
+                  "tips": [
+                    "Put 'if' inside 'forever' to keep checking."
+                  ],
+                  "next": "Next: Variables: keeping score",
+                  "closing": "Decision coder! 🔀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does if-then do?",
+              "options": [
+                "Lets the program choose what to do",
+                "Repeats forever",
+                "Deletes sprites",
+                "Changes the font"
+              ],
+              "answer": 0,
+              "why": "If-then is selection."
+            },
+            {
+              "q": "What is a condition?",
+              "options": [
+                "A yes/no (true/false) question",
+                "A sprite",
+                "A sound",
+                "A backdrop"
+              ],
+              "answer": 0,
+              "why": "Conditions are true or false."
+            },
+            {
+              "q": "When is 'A and B' true?",
+              "options": [
+                "When both are true",
+                "When either is true",
+                "Never",
+                "Always"
+              ],
+              "answer": 0,
+              "why": "and needs both."
+            },
+            {
+              "q": "When is 'A or B' true?",
+              "options": [
+                "When at least one is true",
+                "Only when both are true",
+                "Never",
+                "Only on Mondays"
+              ],
+              "answer": 0,
+              "why": "or needs at least one."
+            },
+            {
+              "q": "Why put 'if' inside 'forever'?",
+              "options": [
+                "So it keeps checking",
+                "To stop the program",
+                "To delete it",
+                "It doesn't work there"
+              ],
+              "answer": 0,
+              "why": "Otherwise it only checks once."
+            }
+          ]
+        },
+        {
+          "title": "Variables: keeping score",
+          "slides": [
+            {
+              "title": "Variables: keeping score",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 4 · Lesson 2",
+                  "title": "Variables: keeping score",
+                  "subtitle": "Variables remember things, like your score, lives and time.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Create a variable",
+                    "Set and change a variable",
+                    "Use variables for score, lives and timers"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a variable?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **variable** is a labelled box that **stores a value** that can change, like a score."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**score**: points you've earned",
+                    "**lives**: chances left",
+                    "**timer**: seconds remaining",
+                    "**level**: which level you're on"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Go to **Variables** (orange) → **Make a Variable** → name it 'score'."
+                }
+              ]
+            },
+            {
+              "title": "Set and change",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\nset [score] to (0)\nset [lives] to (3)\n\n(on the coin sprite)\nforever\n  if <touching [Player]?> then\n    change [score] by (1)\n    go to (random position)\n  end\nend"
+                },
+                {
+                  "type": "warning",
+                  "text": "Always **set** variables at the start, or the score from your last game carries over!"
+                }
+              ]
+            },
+            {
+              "title": "Using variables to win or lose",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "if <(lives) = (0)> then\n  say [Game over!]\n  stop [all]\nend\n\nif <(score) = (10)> then\n  switch backdrop to [You win!]\nend"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Every game you play uses variables for health, coins, levels and more."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Coin collector",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Coin collector",
+                  "text": "Make a scoring game.",
+                  "steps": [
+                    "Make a player that moves with the arrow keys.",
+                    "Make a coin that jumps to a random position when collected.",
+                    "Add score (+1 per coin).",
+                    "Add a timer that counts down from 30, then says your final score."
+                  ],
+                  "deliverable": "Your coin collector game with score and timer."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Variables: keeping score**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "SlBWSId5Du8",
+                  "caption": "How to Add Score in Scratch 🍎 | Scratch Variables Explained for Kids | Beginner Coding Game — SHE Skills Closet"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create a variable",
+                    "Set and change a variable",
+                    "Use variables for score, lives and timers"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A variable stores a value that can change",
+                    "Set it at the start; change it during the game",
+                    "Use variables to decide win or lose"
+                  ],
+                  "tips": [
+                    "Always reset variables when the green flag is clicked."
+                  ],
+                  "next": "Next: Debugging: find and fix bugs",
+                  "closing": "Score keeper! 🪙"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a variable?",
+              "options": [
+                "A labelled box that stores a changing value",
+                "A type of sprite",
+                "A backdrop",
+                "A sound"
+              ],
+              "answer": 0,
+              "why": "Variables store values."
+            },
+            {
+              "q": "Why set the score to 0 at the start?",
+              "options": [
+                "So the old score doesn't carry over",
+                "To delete the game",
+                "It's not needed",
+                "To change the colour"
+              ],
+              "answer": 0,
+              "why": "Resetting starts fresh."
+            },
+            {
+              "q": "Which block adds 1 point?",
+              "options": [
+                "change [score] by (1)",
+                "set [score] to (1)",
+                "say [1]",
+                "move (1) steps"
+              ],
+              "answer": 0,
+              "why": "change adds to the value."
+            },
+            {
+              "q": "What colour are Variable blocks?",
+              "options": [
+                "Orange",
+                "Blue",
+                "Purple",
+                "Yellow"
+              ],
+              "answer": 0,
+              "why": "Variables are orange."
+            },
+            {
+              "q": "Which condition checks for game over?",
+              "options": [
+                "<(lives) = (0)>",
+                "<(score) = (100)>",
+                "when green flag clicked",
+                "next costume"
+              ],
+              "answer": 0,
+              "why": "No lives left means game over."
+            }
+          ]
+        },
+        {
+          "title": "Debugging: find and fix bugs",
+          "slides": [
+            {
+              "title": "Debugging: find and fix bugs",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 4 · Lesson 3",
+                  "title": "Debugging: find and fix bugs",
+                  "subtitle": "Every coder makes bugs. Great coders find and fix them.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what a bug is",
+                    "Use a debugging checklist",
+                    "Stay calm and test one change at a time"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a bug?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **bug** is a mistake in code that makes a program do something you didn't expect."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Debugging** is finding and fixing bugs."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "In 1947, engineers found a real moth stuck in a computer and taped it in their logbook as the 'first actual case of bug being found'!"
+                }
+              ]
+            },
+            {
+              "title": "Debugging checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Read the code slowly, block by block",
+                    "Is the right **event** starting the script?",
+                    "Are variables **set** at the start?",
+                    "Is the code on the right **sprite**?",
+                    "Are numbers right (e.g. -10 not 10)?",
+                    "Is something inside or outside a loop by mistake?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "**Rubber duck debugging**: explain your code out loud to a toy (or a friend). You'll often spot the bug yourself!"
+                }
+              ]
+            },
+            {
+              "title": "Fix it like a scientist",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Reproduce**: make the bug happen again.",
+                    "**Guess** what's causing it.",
+                    "**Change ONE thing**.",
+                    "**Test** again. Fixed? Great! Not fixed? Undo and try another idea."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "The missing score",
+                  "text": "Musa's score always stayed at 0. He found 'set score to 0' was INSIDE the forever loop, so it reset every second! He moved it out. Bug squashed! 🐛"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Bug hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Bug hunt",
+                  "text": "Find and fix bugs.",
+                  "steps": [
+                    "Open one of your games and break it on purpose in 3 ways (ask a family member to do it secretly if you can!).",
+                    "Use the checklist to find each bug.",
+                    "Fix them one at a time, testing after each fix.",
+                    "Write down each bug and how you fixed it."
+                  ],
+                  "deliverable": "Your bug log: 3 bugs, what caused them, and how you fixed them."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Debugging: find and fix bugs**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "jRHNRlbQvzk",
+                  "caption": "Debugging explained for children and beginners — EarlyFounders Labs"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what a bug is",
+                    "Use a debugging checklist",
+                    "Stay calm and test one change at a time"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A bug is a mistake in code",
+                    "Use the debugging checklist and rubber-duck it",
+                    "Reproduce → guess → change one thing → test"
+                  ],
+                  "tips": [
+                    "Change one thing at a time."
+                  ],
+                  "next": "Next: Share and improve your project",
+                  "closing": "Bug squasher! 🐛🔨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a bug?",
+              "options": [
+                "A mistake in code",
+                "A real insect only",
+                "A type of sprite",
+                "A backdrop"
+              ],
+              "answer": 0,
+              "why": "Bugs are coding mistakes."
+            },
+            {
+              "q": "What is debugging?",
+              "options": [
+                "Finding and fixing bugs",
+                "Adding bugs",
+                "Deleting projects",
+                "Drawing sprites"
+              ],
+              "answer": 0,
+              "why": "Debugging fixes mistakes."
+            },
+            {
+              "q": "What's 'rubber duck debugging'?",
+              "options": [
+                "Explaining your code out loud to find the bug",
+                "Throwing a duck at the computer",
+                "Deleting all code",
+                "Adding duck sprites"
+              ],
+              "answer": 0,
+              "why": "Talking it through helps you spot problems."
+            },
+            {
+              "q": "How many things should you change at a time?",
+              "options": [
+                "One",
+                "Everything",
+                "None",
+                "Ten"
+              ],
+              "answer": 0,
+              "why": "One change at a time shows what fixed it."
+            },
+            {
+              "q": "Musa's score kept resetting. Why?",
+              "options": [
+                "'set score to 0' was inside the forever loop",
+                "The cat was blue",
+                "The backdrop was wrong",
+                "The computer was off"
+              ],
+              "answer": 0,
+              "why": "Code in the wrong place is a common bug."
+            }
+          ]
+        },
+        {
+          "title": "Share and improve your project",
+          "slides": [
+            {
+              "title": "Share and improve your project",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 4 · Lesson 4",
+                  "title": "Share and improve your project",
+                  "subtitle": "Get feedback, give credit, keep improving.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Share a project safely",
+                    "Give and receive kind feedback",
+                    "Remix and give credit"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sharing safely",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When you **share** a Scratch project, others in the Scratch community can play it and comment."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a username that isn't your real name",
+                    "Never put personal information in projects or comments",
+                    "Follow the Scratch **Community Guidelines**: be respectful, be kind",
+                    "Ask your parent before sharing publicly"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "In DGG Academy, you can share privately with your tutor instead. Public sharing is only with your parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Feedback",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Good feedback is kind, specific and helpful:"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Kind 💛",
+                    "Specific 🎯",
+                    "Helpful 💡"
+                  ],
+                  "rows": [
+                    [
+                      "'I loved playing this!'",
+                      "'The jump feels smooth'",
+                      "'Maybe add a sound when you collect a coin?'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write 'Notes and Credits' on your project page to explain how to play."
+                }
+              ]
+            },
+            {
+              "title": "Remixing and credit",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Remixing** means making your own version of someone else's shared project."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Click **Remix** on a shared project",
+                    "Change and improve it",
+                    "Always **credit** the original creator in Notes and Credits"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Scratch automatically shows who a project was remixed from. Building on others' ideas, with credit, is how creative communities grow!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Improve it!",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Improve it!",
+                  "text": "Make version 2 of a project.",
+                  "steps": [
+                    "Choose one of your games.",
+                    "Ask 2 people to play and give kind, specific, helpful feedback.",
+                    "Make 3 improvements based on their feedback.",
+                    "Write Notes and Credits explaining how to play.",
+                    "Share it with your tutor (or publicly with your parent's OK)."
+                  ],
+                  "deliverable": "Version 2 of your game, the feedback you got, and your 3 improvements."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Share and improve your project**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "lm5ftZUyTlg",
+                  "caption": "How to Create and Share a Scratch Project — Frome Digital"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Share a project safely",
+                    "Give and receive kind feedback",
+                    "Remix and give credit"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Share safely: no personal info, follow the guidelines",
+                    "Feedback should be kind, specific and helpful",
+                    "Remix with credit"
+                  ],
+                  "tips": [
+                    "Always write Notes and Credits."
+                  ],
+                  "next": "Next: Module Check: A working game with a score",
+                  "closing": "Lessons complete! Next: your final Module Check! 🏁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should your Scratch username NOT be?",
+              "options": [
+                "Your real full name",
+                "A fun nickname",
+                "A made-up word",
+                "A creative name"
+              ],
+              "answer": 0,
+              "why": "Protect your identity."
+            },
+            {
+              "q": "Which is good feedback?",
+              "options": [
+                "'Maybe add a sound when you collect a coin?'",
+                "'This is bad'",
+                "'Boring'",
+                "'Delete it'"
+              ],
+              "answer": 0,
+              "why": "Helpful, specific suggestions."
+            },
+            {
+              "q": "What is remixing?",
+              "options": [
+                "Making your own version of someone's shared project",
+                "Deleting a project",
+                "Copying without credit",
+                "Reporting a project"
+              ],
+              "answer": 0,
+              "why": "Remixing builds on others' work."
+            },
+            {
+              "q": "What must you do when you remix?",
+              "options": [
+                "Credit the original creator",
+                "Hide who made it",
+                "Change the name to yours only",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Always give credit."
+            },
+            {
+              "q": "Before sharing publicly, you should…",
+              "options": [
+                "Ask your parent",
+                "Add your address",
+                "Share your password",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Get your parent's OK."
+            }
+          ]
+        },
+        {
+          "title": "Module Check: A working game with a score",
+          "slides": [
+            {
+              "title": "Module Check: A working game with a score",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Think Like a Creator · Module 4 · Module check",
+                  "title": "Module Check: A working game with a score",
+                  "subtitle": "Build a complete game with if-then logic, variables and no bugs!",
+                  "minutes": 30,
+                  "objectives": [
+                    "Plan and build a complete game",
+                    "Use if-then, variables (score and lives or timer) and loops",
+                    "Debug, improve from feedback and present it"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your game",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Build a complete Scratch game. Ideas: catch the falling fruit, maze escape, space dodge, or your own idea!"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Plan it with decomposition (characters, controls, rules, ending).",
+                    "Use arrow key controls.",
+                    "Use **score** and **lives** or a **timer**.",
+                    "Use at least 3 if-then decisions.",
+                    "Add a start message and a win/lose ending.",
+                    "Debug it and keep a bug log.",
+                    "Get feedback from 2 people and improve it.",
+                    "Present it in your live class."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How you'll be checked",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Plan written before coding",
+                    "Working controls",
+                    "Score plus lives or a timer that reset at the start",
+                    "3+ if-then decisions",
+                    "Clear win/lose ending",
+                    "Bug log with at least 2 fixes",
+                    "Improvements from feedback",
+                    "Notes and Credits written"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This game is a great portfolio piece. Keep improving it!"
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "If-then decisions",
+                    "Variables for score, lives and timers",
+                    "Debugging and improving through feedback"
+                  ],
+                  "tips": [
+                    "Ready for more? Code Your Own Games is waiting in Main!"
+                  ],
+                  "next": "Next: Speak Up & Shine",
+                  "closing": "Congratulations! You finished Think Like a Creator! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a variable do?",
+              "options": [
+                "Stores a value that can change",
+                "Moves a sprite",
+                "Draws a backdrop",
+                "Plays music"
+              ],
+              "answer": 0,
+              "why": "Variables store values."
+            },
+            {
+              "q": "What is a condition?",
+              "options": [
+                "A true/false question",
+                "A loop",
+                "A sprite",
+                "A costume"
+              ],
+              "answer": 0,
+              "why": "Conditions are true or false."
+            },
+            {
+              "q": "Which block resets the score?",
+              "options": [
+                "set [score] to (0)",
+                "change [score] by (1)",
+                "say [0]",
+                "move (0) steps"
+              ],
+              "answer": 0,
+              "why": "set gives it a starting value."
+            },
+            {
+              "q": "What's the first debugging step?",
+              "options": [
+                "Reproduce the bug",
+                "Delete everything",
+                "Give up",
+                "Change ten things"
+              ],
+              "answer": 0,
+              "why": "Make the bug happen again first."
+            },
+            {
+              "q": "When is 'touching Lava OR touching Spikes' true?",
+              "options": [
+                "When touching either one",
+                "Only when touching both",
+                "Never",
+                "Always"
+              ],
+              "answer": 0,
+              "why": "or needs at least one."
+            },
+            {
+              "q": "What should you plan before coding a game?",
+              "options": [
+                "Characters, controls, rules and ending",
+                "Only the colour",
+                "Nothing",
+                "The price"
+              ],
+              "answer": 0,
+              "why": "Decompose the game first."
+            },
+            {
+              "q": "What should good feedback be?",
+              "options": [
+                "Kind, specific and helpful",
+                "Mean",
+                "Vague",
+                "Silent"
+              ],
+              "answer": 0,
+              "why": "Kind, specific and helpful."
+            },
+            {
+              "q": "Why put 'if' checks inside 'forever'?",
+              "options": [
+                "So they keep checking during the game",
+                "To stop the game",
+                "To change costumes",
+                "They don't work there"
+              ],
+              "answer": 0,
+              "why": "Continuous checking."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

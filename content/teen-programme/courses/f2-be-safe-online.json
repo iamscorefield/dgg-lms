@@ -1,0 +1,1728 @@
+{
+  "slug": "teen-be-safe-online",
+  "course": {
+    "title": "Be Safe Online",
+    "course_type": "teen_free",
+    "is_free": true,
+    "price": 0,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Free",
+    "level": "beginner",
+    "duration": "2 weeks",
+    "duration_weeks": 2,
+    "short_description": "Learn to stay safe, kind and smart on the internet: passwords, privacy, strangers, scams and screen time. For ages 7+.",
+    "full_description": "For kids: the internet is full of fun, and you can be its superhero! Learn how to protect yourself and be kind to others.\n\nFor parents: a gentle online-safety course. Your child learns what the internet is, how to make strong passwords, what information to keep private, how to handle strangers and unkind messages, how to spot scams, and why they should always tell a trusted adult when something feels wrong. Every lesson has an activity and a short quiz.",
+    "what_you_learn": [
+      "Explain what the internet is",
+      "Make a strong password and keep it secret",
+      "Know which information is private",
+      "Handle strangers and unkind messages safely",
+      "Spot fake prizes and tricky links",
+      "Balance screen time with other fun things"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Your Online Safety Shield",
+      "summary": "What the internet is, strong passwords, private information and strangers online.",
+      "lessons": [
+        {
+          "title": "What is the internet?",
+          "slides": [
+            {
+              "title": "What is the internet?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Be Safe Online · Module 1 · Lesson 1",
+                  "title": "What is the internet?",
+                  "subtitle": "A giant web that connects computers all around the world.",
+                  "minutes": 10,
+                  "objectives": [
+                    "Say what the internet is",
+                    "Name things we use the internet for",
+                    "Know the internet has good and not-so-good places"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "A giant web of computers",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The **internet** is millions of computers all over the world, **connected together** so they can share information."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "When you watch a cartoon, play an online game or video-call your aunty in Abuja, information travels through the internet, sometimes across the whole world, in less than a second!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Information can travel through cables under the sea. Some of those cables reach Lagos from Europe!"
+                }
+              ]
+            },
+            {
+              "title": "What do we use the internet for?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "📚 Learning: finding answers for homework",
+                    "🎮 Playing games with friends",
+                    "📺 Watching videos and cartoons",
+                    "💬 Talking to family and friends",
+                    "🛒 Buying things (grown-ups do this!)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A **website** is a page on the internet. A **browser** (like Chrome) is the app we use to visit websites."
+                }
+              ]
+            },
+            {
+              "title": "The internet is like a big city",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Think of the internet like a big city such as Lagos. There are great places (libraries, playgrounds, markets) and there are places that are **not safe** for children."
+                },
+                {
+                  "type": "example",
+                  "title": "In a big city",
+                  "text": "You wouldn't walk into any building or follow anyone you don't know. You stay with your grown-up and go to places you know. The internet is the same!"
+                },
+                {
+                  "type": "warning",
+                  "text": "If you ever land on a page that feels scary or strange, close it and tell a grown-up straight away."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Internet map",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Internet map",
+                  "text": "Let's think about how YOU use the internet.",
+                  "steps": [
+                    "Draw a big circle and write **Internet** in the middle.",
+                    "Around it, draw 4 things you use the internet for.",
+                    "Colour the safe ones green.",
+                    "Ask a grown-up: what do THEY use the internet for? Add it to your map."
+                  ],
+                  "deliverable": "Your internet map with at least 5 things on it."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What is the internet?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ourb9j-dq8Q",
+                  "caption": "What is the Internet? — Common Sense Education"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what the internet is",
+                    "Name things we use the internet for",
+                    "Know the internet has good and not-so-good places"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "The internet connects computers all over the world",
+                    "We use it to learn, play, watch and talk",
+                    "Like a big city, it has safe and unsafe places"
+                  ],
+                  "tips": [
+                    "Stay on websites and apps your grown-up says are OK."
+                  ],
+                  "next": "Next: Strong passwords (and keeping them secret)",
+                  "closing": "You're ready to build your online safety shield! 🛡️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the internet?",
+              "options": [
+                "Computers all over the world connected together",
+                "One big computer in America",
+                "A kind of TV channel",
+                "A game"
+              ],
+              "answer": 0,
+              "why": "The internet is millions of computers connected so they can share information."
+            },
+            {
+              "q": "Which app do we use to visit websites?",
+              "options": [
+                "A calculator",
+                "A browser, like Chrome",
+                "A camera",
+                "A clock"
+              ],
+              "answer": 1,
+              "why": "A browser is the app that opens websites."
+            },
+            {
+              "q": "Which is something we use the internet for?",
+              "options": [
+                "Brushing our teeth",
+                "Video-calling family",
+                "Cooking rice",
+                "Sleeping"
+              ],
+              "answer": 1,
+              "why": "Video calls travel through the internet."
+            },
+            {
+              "q": "Why is the internet like a big city?",
+              "options": [
+                "It has traffic lights",
+                "It has safe places and unsafe places",
+                "It is very hot",
+                "It has no people"
+              ],
+              "answer": 1,
+              "why": "Like a city, the internet has great places and places that aren't safe for children."
+            },
+            {
+              "q": "A web page looks scary. What should you do?",
+              "options": [
+                "Keep clicking",
+                "Close it and tell a grown-up",
+                "Share it with friends",
+                "Hide it from everyone"
+              ],
+              "answer": 1,
+              "why": "Close it and tell a grown-up. You won't be in trouble."
+            }
+          ]
+        },
+        {
+          "title": "Strong passwords (and keeping them secret)",
+          "slides": [
+            {
+              "title": "Strong passwords (and keeping them secret)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Be Safe Online · Module 1 · Lesson 2",
+                  "title": "Strong passwords (and keeping them secret)",
+                  "subtitle": "A password is the key to your online house. Let's make a strong one!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Say what a password is for",
+                    "Make a strong password",
+                    "Know who you can share it with"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a password?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **password** is a secret word that keeps your account locked, like a key for your front door."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If someone knows your password, they can get into your games, your messages and your photos, and pretend to be you!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some of the most common passwords in the world are **123456** and **password**. They are so easy that anyone could guess them!"
+                }
+              ]
+            },
+            {
+              "title": "Weak or strong?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Weak password ❌",
+                    "Why it's weak"
+                  ],
+                  "rows": [
+                    [
+                      "123456",
+                      "Everyone tries this first"
+                    ],
+                    [
+                      "chioma",
+                      "It's just your name"
+                    ],
+                    [
+                      "password",
+                      "Way too easy to guess"
+                    ],
+                    [
+                      "2015",
+                      "It's your birth year"
+                    ]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **strong password** is long and hard to guess, but easy for YOU to remember."
+                }
+              ]
+            },
+            {
+              "title": "The secret recipe",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Pick **3 random words** you can picture: Mango + Rocket + Drum",
+                    "Join them together: **MangoRocketDrum**",
+                    "Add a number and a symbol: **MangoRocketDrum7!**",
+                    "Don't use your name, birthday or school name."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Picture the words in a funny story: a **mango** riding a **rocket** while playing a **drum**. Now you'll never forget it! 🥭🚀🥁"
+                }
+              ]
+            },
+            {
+              "title": "Keep it secret",
+              "blocks": [
+                {
+                  "type": "warning",
+                  "text": "Never share your password with friends, classmates or anyone online, even if they say they're from the game or the school."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The only people who can know your password are **your parent or guardian**."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Don't write it on a paper in your school bag",
+                    "Don't say it out loud when others can hear",
+                    "Use a different password for different accounts"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! Password chef",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Password chef",
+                  "text": "Practise the recipe, but don't use these for real accounts!",
+                  "steps": [
+                    "Pick 3 random words that make a funny picture.",
+                    "Join them together with capital letters.",
+                    "Add a number and a symbol.",
+                    "Draw the funny picture to help you remember it."
+                  ],
+                  "deliverable": "A practice strong password and your funny picture. (Make a NEW one with your grown-up for real accounts.)"
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Strong passwords**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "QgfBk2x5IOA",
+                  "caption": "Common Sense Media, Powerful Passwords — Deepa McCabe"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what a password is for",
+                    "Make a strong password",
+                    "Know who you can share it with"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A password is the key to your account",
+                    "Strong passwords are long and hard to guess",
+                    "Only your parent or guardian may know it"
+                  ],
+                  "tips": [
+                    "Never use your name or birthday as a password."
+                  ],
+                  "next": "Next: Private information: what never to share",
+                  "closing": "Your online door is locked tight! 🔐"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a password for?",
+              "options": [
+                "To keep your account locked and safe",
+                "To make the screen brighter",
+                "To make games faster",
+                "To send emails"
+              ],
+              "answer": 0,
+              "why": "A password locks your account so only you can get in."
+            },
+            {
+              "q": "Which password is the strongest?",
+              "options": [
+                "123456",
+                "chioma",
+                "MangoRocketDrum7!",
+                "password"
+              ],
+              "answer": 2,
+              "why": "It's long, has 3 random words, a number and a symbol."
+            },
+            {
+              "q": "Who can know your password?",
+              "options": [
+                "Your best friend",
+                "Your parent or guardian",
+                "Someone in the game chat",
+                "Your whole class"
+              ],
+              "answer": 1,
+              "why": "Only your parent or guardian should know it."
+            },
+            {
+              "q": "Someone online says 'I'm from the game, tell me your password.' What do you do?",
+              "options": [
+                "Tell them",
+                "Don't tell them, and tell a grown-up",
+                "Tell them half of it",
+                "Change your name"
+              ],
+              "answer": 1,
+              "why": "Real games never ask for your password. Tell a grown-up."
+            },
+            {
+              "q": "Why is your birthday a bad password?",
+              "options": [
+                "It is too long",
+                "People can easily guess it",
+                "Computers don't like numbers",
+                "It's a nice password"
+              ],
+              "answer": 1,
+              "why": "Lots of people know your birthday, so it's easy to guess."
+            }
+          ]
+        },
+        {
+          "title": "Private information: what never to share",
+          "slides": [
+            {
+              "title": "Private information: what never to share",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Be Safe Online · Module 1 · Lesson 3",
+                  "title": "Private information: what never to share",
+                  "subtitle": "Some things about you are like treasure. Keep them safe!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know what private information is",
+                    "Know what is OK to share",
+                    "Pause and think before you post"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Private information is treasure",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Private information** is anything that could help a stranger find you, or pretend to be you."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🏠 Your home address",
+                    "🏫 Your school name",
+                    "📱 Your phone number",
+                    "🔑 Your passwords",
+                    "🎂 Your full birthday",
+                    "📸 Photos in your school uniform or outside your house"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never share these online, even in a game chat, even with someone who seems really nice."
+                }
+              ]
+            },
+            {
+              "title": "What's OK to share?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "✅ Usually OK",
+                    "❌ Keep private"
+                  ],
+                  "rows": [
+                    [
+                      "Your favourite colour",
+                      "Your home address"
+                    ],
+                    [
+                      "Your favourite cartoon",
+                      "Your school name"
+                    ],
+                    [
+                      "A drawing you made",
+                      "Your phone number"
+                    ],
+                    [
+                      "A nickname (not your full name)",
+                      "Your password"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Not sure? Ask yourself: **would I tell this to a stranger at the market?** If not, don't share it online."
+                }
+              ]
+            },
+            {
+              "title": "Pause before you post",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Once something is online, it can be **copied and shared** by other people, and it's very hard to take back."
+                },
+                {
+                  "type": "example",
+                  "title": "A selfie",
+                  "text": "Ada posted a selfie in front of her school gate. Anyone looking could see her school's name on the gate. A safer photo would be one with a plain wall behind her."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Photos can hide clues: a house number, a school badge, or even where the photo was taken."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Treasure or OK?",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Treasure or OK?",
+                  "text": "Sort information into two groups.",
+                  "steps": [
+                    "Draw a treasure chest 🧰 and a big smile 😊.",
+                    "Write these in the right place: home address, favourite food, phone number, favourite colour, school name, a drawing of a cat.",
+                    "Check your answers with a grown-up."
+                  ],
+                  "deliverable": "Your sorted list: private treasure vs OK to share."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Private information: what never to share**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "4QL1FmBaof8",
+                  "caption": "Pause Before You Post — Data Protection Commission Ireland"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know what private information is",
+                    "Know what is OK to share",
+                    "Pause and think before you post"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Private information can help strangers find you",
+                    "Never share your address, school, phone number or passwords",
+                    "Pause before you post: it's hard to take things back"
+                  ],
+                  "tips": [
+                    "Use a nickname, not your full name, in games."
+                  ],
+                  "next": "Next: Strangers online: who to trust and who not to",
+                  "closing": "Your treasure is safe with you! 💎"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which of these is private information?",
+              "options": [
+                "Your favourite colour",
+                "Your home address",
+                "Your favourite cartoon",
+                "A drawing of a cat"
+              ],
+              "answer": 1,
+              "why": "Your home address could help a stranger find you."
+            },
+            {
+              "q": "Which is usually OK to share online?",
+              "options": [
+                "Your phone number",
+                "Your password",
+                "Your favourite food",
+                "Your school name"
+              ],
+              "answer": 2,
+              "why": "Your favourite food can't help anyone find you."
+            },
+            {
+              "q": "Why should you pause before you post?",
+              "options": [
+                "Posts can be copied and are hard to take back",
+                "Posting is slow",
+                "Pictures are too big",
+                "There's no reason"
+              ],
+              "answer": 0,
+              "why": "Once it's online, other people can copy and share it."
+            },
+            {
+              "q": "What could a photo in front of your school gate show?",
+              "options": [
+                "Nothing at all",
+                "Your school's name",
+                "Your password",
+                "Your favourite song"
+              ],
+              "answer": 1,
+              "why": "The gate or badge can show which school you go to."
+            },
+            {
+              "q": "In a game, what name should you use?",
+              "options": [
+                "Your full real name",
+                "A nickname",
+                "Your mum's name",
+                "Your address"
+              ],
+              "answer": 1,
+              "why": "A nickname keeps your real name private."
+            }
+          ]
+        },
+        {
+          "title": "Strangers online: who to trust and who not to",
+          "slides": [
+            {
+              "title": "Strangers online: who to trust and who not to",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Be Safe Online · Module 1 · Lesson 4",
+                  "title": "Strangers online: who to trust and who not to",
+                  "subtitle": "Not everyone online is who they say they are.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know that people can pretend online",
+                    "Spot warning signs",
+                    "Know what to do if a stranger messages you"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "People can pretend",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Online, you can't see who you're really talking to. A '10-year-old girl' could really be a **grown-up** pretending."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Most people are nice, but some people pretend to be someone else to trick children."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A **stranger** online is anyone you haven't met in real life with your parent, even if you've chatted with them many times."
+                }
+              ]
+            },
+            {
+              "title": "Warning signs 🚩",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Stop and tell a grown-up if someone online:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Asks for your address, school or phone number",
+                    "Asks for photos of you",
+                    "Says 'Don't tell your parents'",
+                    "Offers you gifts, game money or airtime",
+                    "Wants to meet you in real life",
+                    "Makes you feel uncomfortable or scared"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "A real friend never asks you to keep secrets from your parents."
+                }
+              ]
+            },
+            {
+              "title": "The S.T.O.P. plan",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**S**top chatting. You don't have to reply.",
+                    "**T**ell a trusted adult straight away.",
+                    "**O**nly talk to people you know in real life.",
+                    "**P**rotect yourself: block and report them."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "You will **never** be in trouble for telling a grown-up about something that happened online."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Safe or not safe?",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Safe or not safe?",
+                  "text": "Read each message and decide what to do.",
+                  "steps": [
+                    "Message 1: 'Hi! What school do you go to?'",
+                    "Message 2: 'Good game! Want to play again?' (from your cousin)",
+                    "Message 3: 'I'll give you free coins. Don't tell your mum.'",
+                    "For each one, say: safe or not safe? What would you do?"
+                  ],
+                  "deliverable": "Your answers for all 3 messages, checked with a grown-up."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Strangers online: who to trust and who not to**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "TK5gGo2BjRU",
+                  "caption": "The S Rule - Smart Video Lesson — Childnet International"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know that people can pretend online",
+                    "Spot warning signs",
+                    "Know what to do if a stranger messages you"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "People can pretend to be someone else online",
+                    "Watch for warning signs, like 'don't tell your parents'",
+                    "S.T.O.P.: Stop, Tell, Only people you know, Protect"
+                  ],
+                  "tips": [
+                    "Only accept friend requests from people you know in real life."
+                  ],
+                  "next": "Next module: Being a Good Digital Citizen",
+                  "closing": "You finished Module 1! Your safety shield is strong! 🛡️🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who is a stranger online?",
+              "options": [
+                "Someone you haven't met in real life with your parent",
+                "Only people who are mean",
+                "Your teacher at school",
+                "Your mum"
+              ],
+              "answer": 0,
+              "why": "Even if you chat a lot, if you haven't met them in real life, they're a stranger."
+            },
+            {
+              "q": "Which is a warning sign?",
+              "options": [
+                "'Good game!'",
+                "'Don't tell your parents'",
+                "'Happy birthday' from your aunty",
+                "'See you in class' from your classmate"
+              ],
+              "answer": 1,
+              "why": "Asking you to keep secrets from parents is a big warning sign."
+            },
+            {
+              "q": "What does the T in S.T.O.P. stand for?",
+              "options": [
+                "Type",
+                "Tell a trusted adult",
+                "Turn off the light",
+                "Try again"
+              ],
+              "answer": 1,
+              "why": "Tell a trusted adult straight away."
+            },
+            {
+              "q": "Someone offers free game coins if you send a photo. What do you do?",
+              "options": [
+                "Send the photo",
+                "Stop, don't reply, and tell a grown-up",
+                "Ask for more coins",
+                "Keep it a secret"
+              ],
+              "answer": 1,
+              "why": "This is a trick. Stop and tell a grown-up."
+            },
+            {
+              "q": "Will you get in trouble for telling a grown-up about something online?",
+              "options": [
+                "Yes, always",
+                "No, you did the right thing",
+                "Only on Sundays",
+                "Only if it's a game"
+              ],
+              "answer": 1,
+              "why": "Telling a grown-up is always the right thing to do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Being a Good Digital Citizen",
+      "summary": "Kindness online, asking for help, spotting scams and balancing screen time.",
+      "lessons": [
+        {
+          "title": "Be kind online: stopping cyberbullying",
+          "slides": [
+            {
+              "title": "Be kind online: stopping cyberbullying",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Be Safe Online · Module 2 · Lesson 1",
+                  "title": "Be kind online: stopping cyberbullying",
+                  "subtitle": "There's a real person behind every screen.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Say what cyberbullying is",
+                    "Be kind online",
+                    "Know what to do if you see or face bullying"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is cyberbullying?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Cyberbullying** is when someone uses phones, games or the internet to be mean to someone again and again."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Sending hurtful messages",
+                    "Leaving someone out of a group chat on purpose",
+                    "Sharing embarrassing photos",
+                    "Spreading lies about someone"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Words online can hurt just as much as words said in person, sometimes more, because they can be seen by many people."
+                }
+              ]
+            },
+            {
+              "title": "The kindness rule",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Before you type, ask yourself:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Is it **true**?",
+                    "Is it **kind**?",
+                    "Would I say it **to their face**?"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If the answer is no, don't send it! 🙅"
+                },
+                {
+                  "type": "tip",
+                  "text": "Be an **upstander**, not a bystander: if you see someone being bullied, don't join in. Support them and tell a grown-up."
+                }
+              ]
+            },
+            {
+              "title": "If someone is mean to you",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Don't reply** to the mean message.",
+                    "**Save it**: take a screenshot to show a grown-up.",
+                    "**Block** the person.",
+                    "**Tell** a trusted adult, like your parent or your DGG tutor."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "It is never your fault if someone bullies you."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Kindness messages",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Kindness messages",
+                  "text": "Spread some kindness!",
+                  "steps": [
+                    "Write 3 kind messages you could send a friend, like 'Great drawing!'",
+                    "Rewrite this mean message to be kind: 'Your game is rubbish.'",
+                    "Share one kind message with someone in your family today."
+                  ],
+                  "deliverable": "Your 3 kind messages and your rewritten message."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Be kind online: stopping cyberbullying**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "GL8jlfz9KyI",
+                  "caption": "Be kind online: video platforms and cyberbullying — Bullying No Way"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what cyberbullying is",
+                    "Be kind online",
+                    "Know what to do if you see or face bullying"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Cyberbullying is being mean online again and again",
+                    "True? Kind? Would I say it to their face?",
+                    "Don't reply, save it, block, tell"
+                  ],
+                  "tips": [
+                    "A kind word online can make someone's whole day."
+                  ],
+                  "next": "Next: Something feels wrong? Tell a trusted adult",
+                  "closing": "The internet is better with you in it! 💜"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is cyberbullying?",
+              "options": [
+                "Being mean to someone online again and again",
+                "Playing a game together",
+                "Sending a birthday card",
+                "Learning to code"
+              ],
+              "answer": 0,
+              "why": "Cyberbullying is using technology to hurt someone again and again."
+            },
+            {
+              "q": "Before you send a message, what should you ask?",
+              "options": [
+                "Is it long?",
+                "Is it true, kind, and would I say it to their face?",
+                "Is it funny to everyone?",
+                "Is it in capital letters?"
+              ],
+              "answer": 1,
+              "why": "If it's not true or kind, don't send it."
+            },
+            {
+              "q": "Someone sends you a mean message. What should you do FIRST?",
+              "options": [
+                "Send a meaner message back",
+                "Don't reply",
+                "Share it with everyone",
+                "Delete your account"
+              ],
+              "answer": 1,
+              "why": "Don't reply. Save it, block them and tell a grown-up."
+            },
+            {
+              "q": "What is an upstander?",
+              "options": [
+                "Someone who stands on a chair",
+                "Someone who helps when they see bullying",
+                "Someone who joins in the bullying",
+                "A type of computer"
+              ],
+              "answer": 1,
+              "why": "An upstander supports the person being hurt and tells a grown-up."
+            },
+            {
+              "q": "Is it your fault if someone bullies you?",
+              "options": [
+                "Yes",
+                "No, never",
+                "Only sometimes",
+                "Only online"
+              ],
+              "answer": 1,
+              "why": "It's never your fault. Tell a trusted adult."
+            }
+          ]
+        },
+        {
+          "title": "Something feels wrong? Tell a trusted adult",
+          "slides": [
+            {
+              "title": "Something feels wrong? Tell a trusted adult",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Be Safe Online · Module 2 · Lesson 2",
+                  "title": "Something feels wrong? Tell a trusted adult",
+                  "subtitle": "Your feelings are your alarm. Listen to them!",
+                  "minutes": 10,
+                  "objectives": [
+                    "Know your 'uh-oh' feeling",
+                    "Name your trusted adults",
+                    "Know how to tell someone"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your uh-oh feeling",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Sometimes something online makes you feel **scared, sad, confused or yucky** inside. That's your **uh-oh feeling**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Your uh-oh feeling is like an alarm 🚨. It tells you something might not be OK."
+                },
+                {
+                  "type": "example",
+                  "title": "Uh-oh moments",
+                  "text": "A video pops up that scares you. Someone asks for a photo. A message says 'keep this our secret'. These are all times to tell a grown-up."
+                }
+              ]
+            },
+            {
+              "title": "Who are your trusted adults?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **trusted adult** is a grown-up who keeps you safe and listens to you."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "👩 Mum, dad or guardian",
+                    "👵 Grandma, grandpa, aunty or uncle you live with",
+                    "🧑‍🏫 Your teacher",
+                    "💻 Your DGG tutor"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Choose at least **3** trusted adults, so if one is busy, you can go to another."
+                }
+              ]
+            },
+            {
+              "title": "How to tell",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Find a trusted adult and say 'I need to tell you something.'",
+                    "Show them what happened (don't delete it!).",
+                    "Tell them how it made you feel.",
+                    "If they don't listen, tell another trusted adult."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Telling is **not** being a tattletale. Telling keeps you and others safe."
+                },
+                {
+                  "type": "warning",
+                  "text": "If someone says 'Don't tell anyone', that's the most important time to tell!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! My safety hand",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My safety hand",
+                  "text": "Make a hand that reminds you who to tell.",
+                  "steps": [
+                    "Draw around your hand on a piece of paper.",
+                    "On each finger, write the name of a trusted adult.",
+                    "In the middle, write: 'If I feel uh-oh, I tell!'",
+                    "Stick it near your computer."
+                  ],
+                  "deliverable": "Your safety hand with 5 trusted adults."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Something feels wrong? Tell a trusted adult**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "xvR7psJq5uI",
+                  "caption": "NetSmartzKids - Tell A Trusted Adult — NetSmartz"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know your 'uh-oh' feeling",
+                    "Name your trusted adults",
+                    "Know how to tell someone"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Your uh-oh feeling is an alarm",
+                    "Trusted adults keep you safe",
+                    "Tell, show, and keep telling until someone helps"
+                  ],
+                  "tips": [
+                    "You can always tell your DGG tutor too."
+                  ],
+                  "next": "Next: Fake prizes, scams and tricky links",
+                  "closing": "Being brave enough to tell is a superpower! 🦸"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the uh-oh feeling?",
+              "options": [
+                "A feeling that something might not be OK",
+                "Feeling hungry",
+                "Feeling sleepy",
+                "A song"
+              ],
+              "answer": 0,
+              "why": "It's your body's alarm telling you something might be wrong."
+            },
+            {
+              "q": "Who is a trusted adult?",
+              "options": [
+                "Someone online you've never met",
+                "A grown-up who keeps you safe and listens",
+                "Anyone with a phone",
+                "A cartoon character"
+              ],
+              "answer": 1,
+              "why": "Trusted adults are grown-ups who keep you safe, like parents and teachers."
+            },
+            {
+              "q": "Someone says 'Don't tell anyone.' What should you do?",
+              "options": [
+                "Keep the secret",
+                "Tell a trusted adult",
+                "Forget about it",
+                "Tell them your address"
+              ],
+              "answer": 1,
+              "why": "That's the most important time to tell a trusted adult."
+            },
+            {
+              "q": "Should you delete a scary message before telling?",
+              "options": [
+                "Yes, quickly",
+                "No, show it to a trusted adult",
+                "Only if it's long",
+                "Send it to friends first"
+              ],
+              "answer": 1,
+              "why": "Keep it so you can show a trusted adult what happened."
+            },
+            {
+              "q": "Your first trusted adult is too busy. What now?",
+              "options": [
+                "Give up",
+                "Tell another trusted adult",
+                "Ask a stranger online",
+                "Keep it to yourself"
+              ],
+              "answer": 1,
+              "why": "Keep telling until someone helps you."
+            }
+          ]
+        },
+        {
+          "title": "Fake prizes, scams and tricky links",
+          "slides": [
+            {
+              "title": "Fake prizes, scams and tricky links",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Be Safe Online · Module 2 · Lesson 3",
+                  "title": "Fake prizes, scams and tricky links",
+                  "subtitle": "If it sounds too good to be true, it probably is!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Say what a scam is",
+                    "Spot fake prizes and tricky links",
+                    "Know what to do with a suspicious message"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a scam?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **scam** is a trick that someone uses to steal money, passwords or information."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Scammers often pretend to give you something amazing for free."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🎁 'You won a free phone!'",
+                    "🪙 'Click here for free game coins!'",
+                    "📱 'Free airtime! Just enter your mum's phone number'",
+                    "⚠️ 'Your account will close! Type your password now'"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Spot the trick 🔍",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Does it say you **won** something, but you never entered?",
+                    "Does it say **hurry** or **act now**?",
+                    "Does it ask for a **password**, phone number or bank card?",
+                    "Are there strange spellings like 'Rob1ox' or 'Fre3 Coins'?"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If you tick even one box, it's probably a scam!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Scammers make you hurry so you don't have time to think. Slowing down beats them!"
+                }
+              ]
+            },
+            {
+              "title": "Tricky links",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A **link** is words or a button that takes you to another page. Scammers make links that look real but go to fake websites."
+                },
+                {
+                  "type": "warning",
+                  "text": "Never click links in messages from people you don't know, and never type a password on a page you reached from a message."
+                },
+                {
+                  "type": "tip",
+                  "text": "Don't click, show a grown-up. They can help you check if it's real."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Scam detective",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Scam detective",
+                  "text": "Decide if these are real or scams.",
+                  "steps": [
+                    "'Congratulations! You won ₦1,000,000! Click here!'",
+                    "Your teacher: 'Homework is on page 12.'",
+                    "'Free 5,000 game coins! Enter your password.'",
+                    "For each one, write REAL or SCAM and one clue."
+                  ],
+                  "deliverable": "Your answers with a clue for each."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Fake prizes, scams and tricky links**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "k8UVnkh8i0c",
+                  "caption": "Common Online Scams — CyberWise"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what a scam is",
+                    "Spot fake prizes and tricky links",
+                    "Know what to do with a suspicious message"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A scam is a trick to steal money or information",
+                    "Free prizes, hurry, and password requests are big clues",
+                    "Don't click strange links: show a grown-up"
+                  ],
+                  "tips": [
+                    "Real games and apps never ask for your password in a message."
+                  ],
+                  "next": "Next: Screen time balance",
+                  "closing": "Scammers can't fool you now! 🕵️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a scam?",
+              "options": [
+                "A trick to steal money or information",
+                "A type of game",
+                "A school subject",
+                "A computer part"
+              ],
+              "answer": 0,
+              "why": "Scams try to trick you into giving away money or information."
+            },
+            {
+              "q": "A message says 'You won a free phone!' but you never entered. What is it?",
+              "options": [
+                "A real prize",
+                "Probably a scam",
+                "A school message",
+                "A birthday card"
+              ],
+              "answer": 1,
+              "why": "If it's too good to be true, it probably is."
+            },
+            {
+              "q": "Which is a scam clue?",
+              "options": [
+                "The message says 'hurry, act now!'",
+                "Your mum says dinner is ready",
+                "Your tutor shares homework",
+                "A friend says hello"
+              ],
+              "answer": 0,
+              "why": "Scammers make you hurry so you don't think."
+            },
+            {
+              "q": "A message asks for your password to get free coins. What should you do?",
+              "options": [
+                "Type your password",
+                "Don't click, and show a grown-up",
+                "Send it to friends",
+                "Type your mum's password"
+              ],
+              "answer": 1,
+              "why": "Never type passwords from a message. Show a grown-up."
+            },
+            {
+              "q": "What is a link?",
+              "options": [
+                "A chain",
+                "Words or a button that take you to another page",
+                "A password",
+                "A type of mouse"
+              ],
+              "answer": 1,
+              "why": "A link opens another page, and scammers can make fake ones."
+            }
+          ]
+        },
+        {
+          "title": "Screen time balance",
+          "slides": [
+            {
+              "title": "Screen time balance",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Be Safe Online · Module 2 · Lesson 4",
+                  "title": "Screen time balance",
+                  "subtitle": "Screens are fun, and so is the world outside them!",
+                  "minutes": 10,
+                  "objectives": [
+                    "Know why balance matters",
+                    "Notice how screens make you feel",
+                    "Make a healthy screen plan"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why balance?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Screens are great for learning and fun, but our bodies and brains also need **other things**."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🏃 Running and playing outside",
+                    "😴 Good sleep",
+                    "👨‍👩‍👧 Time with family and friends",
+                    "📖 Reading and drawing",
+                    "🍲 Eating meals without a screen"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Bright screens before bed can make it harder for your brain to fall asleep."
+                }
+              ]
+            },
+            {
+              "title": "How do screens make you feel?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "After a long time on a screen, you might feel:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Tired eyes 👀",
+                    "A sore neck or back",
+                    "Grumpy when you have to stop",
+                    "Forgetting to drink water"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Try the **20-20-20 rule**: every 20 minutes, look at something far away for 20 seconds. Your eyes will thank you!"
+                }
+              ]
+            },
+            {
+              "title": "Make a screen plan",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Agree on screen times with your grown-up.",
+                    "Do homework and chores first, then play.",
+                    "No screens at meal times or 1 hour before bed.",
+                    "Stop when your time is up, even mid-game (save first!)."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Tobi's plan",
+                  "text": "Tobi does 30 minutes of DGG lessons after school, plays outside until dinner, then has 30 minutes of games. No phone in the bedroom at night."
+                }
+              ]
+            },
+            {
+              "title": "Try it! My balance plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My balance plan",
+                  "text": "Make your own healthy screen plan.",
+                  "steps": [
+                    "Draw a clock or a list of your day.",
+                    "Colour screen time in blue and other activities in green.",
+                    "Make sure there's more green than blue!",
+                    "Show your plan to your grown-up and agree on it together."
+                  ],
+                  "deliverable": "Your daily balance plan, agreed with your grown-up."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Screen time balance**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "1rE53riDF3g",
+                  "caption": "Balancing Screen Time for Kids | Headspace Breathers | Mindfulness for Kids and Families — Headspace"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know why balance matters",
+                    "Notice how screens make you feel",
+                    "Make a healthy screen plan"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "You did it! Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "You did it! Course complete! 🎉",
+                  "covered": [
+                    "Our bodies need movement, sleep and people, not just screens",
+                    "Use the 20-20-20 rule for your eyes",
+                    "Make a screen plan with your grown-up"
+                  ],
+                  "tips": [
+                    "Keep screens out of your bedroom at night."
+                  ],
+                  "next": "Next: What is AI?",
+                  "closing": "Congratulations, online safety hero! You finished Be Safe Online! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why do we need screen time balance?",
+              "options": [
+                "Our bodies and brains need other things too",
+                "Screens are always bad",
+                "Screens get tired",
+                "There is no reason"
+              ],
+              "answer": 0,
+              "why": "We also need play, sleep, people and fresh air."
+            },
+            {
+              "q": "What is the 20-20-20 rule?",
+              "options": [
+                "Every 20 minutes, look far away for 20 seconds",
+                "Play 20 games",
+                "Sleep for 20 hours",
+                "Eat 20 sweets"
+              ],
+              "answer": 0,
+              "why": "It rests your eyes."
+            },
+            {
+              "q": "When should screens be off?",
+              "options": [
+                "At meals and before bed",
+                "Only on Mondays",
+                "Never",
+                "During lessons only"
+              ],
+              "answer": 0,
+              "why": "Screen-free meals and bedtimes help your body and sleep."
+            },
+            {
+              "q": "Which is a sign of too much screen time?",
+              "options": [
+                "Tired eyes and feeling grumpy",
+                "Feeling rested",
+                "Having more energy",
+                "Sleeping well"
+              ],
+              "answer": 0,
+              "why": "Tired eyes and grumpiness can mean it's time for a break."
+            },
+            {
+              "q": "Who should you make your screen plan with?",
+              "options": [
+                "Your grown-up",
+                "A stranger online",
+                "Nobody",
+                "Your game"
+              ],
+              "answer": 0,
+              "why": "Agree your plan with your parent or guardian."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

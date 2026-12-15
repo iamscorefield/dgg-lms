@@ -1,0 +1,5340 @@
+{
+  "slug": "teen-design-apps-people-love",
+  "course": {
+    "title": "Design Apps People Love",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Plan how apps look and work with UX/UI design and Figma, the job behind every good app. Ages 12+.",
+    "full_description": "For kids and teens: plan how apps look and work! Learn to understand users, sketch and plan screens, design in Figma, build clickable prototypes and test them with real people, then present your own design case study.\n\nFor parents: a Main track in UX (user experience) and UI (user interface) design. Your child learns user research, personas, problem statements, user flows, wireframes, layout and accessible design, then Figma skills (frames, text, colour, components, auto layout, prototypes and simple animation) and usability testing. It ends with a full design case study. Figma accounts are for ages 13+, so your tutor will guide younger learners on the right way to take part. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Explain UX and UI and spot good and bad design",
+      "Interview users and create personas and problem statements",
+      "Plan user flows and sketch wireframes",
+      "Design screens in Figma with components and auto layout",
+      "Build clickable prototypes and test them with users",
+      "Present a design case study"
+    ]
+  },
+  "modules": [
+    {
+      "title": "What is UX and UI?",
+      "summary": "Good vs bad design, users first, interviewing users, personas, and the problem statement.",
+      "lessons": [
+        {
+          "title": "Good vs bad design around you",
+          "slides": [
+            {
+              "title": "Good vs bad design around you",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 1 · Lesson 1",
+                  "title": "Good vs bad design around you",
+                  "subtitle": "Once you see bad design, you can't unsee it!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain UX and UI",
+                    "Spot good and bad design in everyday things",
+                    "Explain why design matters"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "UX and UI",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "",
+                    "UX (User Experience)",
+                    "UI (User Interface)"
+                  ],
+                  "rows": [
+                    [
+                      "Question",
+                      "Is it easy and pleasant to use?",
+                      "How does it look?"
+                    ],
+                    [
+                      "Includes",
+                      "Steps, flow, how it feels",
+                      "Colours, buttons, fonts, icons"
+                    ],
+                    [
+                      "Like a house…",
+                      "The layout of the rooms",
+                      "The paint and furniture"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "UX and UI designers work at almost every tech company, designing apps, websites and even ticket machines!"
+                }
+              ]
+            },
+            {
+              "title": "Bad design",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "A door you push that has a 'pull' handle 🚪",
+                    "A remote control with 50 tiny buttons",
+                    "A form that deletes everything when you make one mistake",
+                    "An app where you can't find the back button"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "If people keep making the same mistake, it's usually the **design's** fault, not the person's."
+                }
+              ]
+            },
+            {
+              "title": "Good design",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "You know what to do without instructions",
+                    "It tells you what's happening",
+                    "It's hard to make mistakes",
+                    "Mistakes are easy to undo",
+                    "It feels good to use"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Good design is often invisible. You only notice design when it's bad!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Design spotter",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Design spotter",
+                  "text": "Find good and bad design.",
+                  "steps": [
+                    "Find 3 examples of bad design (at home, in apps, at school).",
+                    "Find 3 examples of good design.",
+                    "For each, say if it's a UX or UI problem (or both).",
+                    "Suggest a fix for one bad design."
+                  ],
+                  "deliverable": "Your 6 examples and one redesign idea."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Good vs bad design around you**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "6chQ6JZpvTQ",
+                  "caption": "UX vs UI Design Explained with... BAD UX Design Memes — vaexperience"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain UX and UI",
+                    "Spot good and bad design in everyday things",
+                    "Explain why design matters"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "UX = how it works and feels; UI = how it looks",
+                    "Repeated mistakes usually mean bad design",
+                    "Good design is clear, forgiving and invisible"
+                  ],
+                  "tips": [
+                    "Blame the design, not the user."
+                  ],
+                  "next": "Next: Users first",
+                  "closing": "Design spotter! 👀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does UX stand for?",
+              "options": [
+                "User Experience",
+                "Universal X-ray",
+                "Unique Xbox",
+                "User Extra"
+              ],
+              "answer": 0,
+              "why": "User Experience."
+            },
+            {
+              "q": "What does UI focus on?",
+              "options": [
+                "How it looks: colours, buttons, fonts",
+                "The server",
+                "The price",
+                "The battery"
+              ],
+              "answer": 0,
+              "why": "UI is the interface."
+            },
+            {
+              "q": "People keep making the same mistake. What's likely wrong?",
+              "options": [
+                "The design",
+                "The people",
+                "The weather",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "It's usually the design."
+            },
+            {
+              "q": "Which is good design?",
+              "options": [
+                "Mistakes are easy to undo",
+                "Forms delete everything on an error",
+                "Hidden back buttons",
+                "50 tiny buttons"
+              ],
+              "answer": 0,
+              "why": "Forgiving design is good."
+            },
+            {
+              "q": "What does 'good design is invisible' mean?",
+              "options": [
+                "You only notice design when it's bad",
+                "Designs should be see-through",
+                "Don't use colours",
+                "Hide everything"
+              ],
+              "answer": 0,
+              "why": "It just works."
+            }
+          ]
+        },
+        {
+          "title": "Users first",
+          "slides": [
+            {
+              "title": "Users first",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 1 · Lesson 2",
+                  "title": "Users first",
+                  "subtitle": "Design for real people, not for yourself.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain user-centred design",
+                    "Know the UX design process",
+                    "Avoid designing only for yourself"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "User-centred design",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**User-centred design** means putting the people who will use the product at the centre of every decision."
+                },
+                {
+                  "type": "example",
+                  "title": "You are not your user",
+                  "text": "You might love tiny text and dark colours. But a grandparent using your app might need big text and strong contrast!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many products fail because they were designed for what the makers liked, not what users needed."
+                }
+              ]
+            },
+            {
+              "title": "The UX process",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "1. Research  → understand users\n2. Define    → what's the problem?\n3. Ideate    → lots of ideas\n4. Design    → sketch, then Figma\n5. Prototype → make it clickable\n6. Test      → watch users try it\n   ↻ repeat!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Remember design thinking from Prep? It's the same process!"
+                }
+              ]
+            },
+            {
+              "title": "Questions to always ask",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Who is this for?",
+                    "What are they trying to do?",
+                    "Where and when will they use it? (on a bus, at night, in a hurry?)",
+                    "What might confuse them?"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! User shoes",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "User shoes",
+                  "text": "Design from someone else's view.",
+                  "steps": [
+                    "Choose an app you use.",
+                    "Imagine 3 different users: a 70-year-old, a 9-year-old, and someone in a hurry.",
+                    "Write one problem each might have with the app.",
+                    "Suggest one change that helps all 3."
+                  ],
+                  "deliverable": "Your 3 user problems and your change."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Users first**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "4Sk9m91Yuzo",
+                  "caption": "What Is UI/UX Design? Explained for Beginners (UI vs UX) | Ep 1 — Maisha Farzana Taki"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain user-centred design",
+                    "Know the UX design process",
+                    "Avoid designing only for yourself"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Put users at the centre of every decision",
+                    "Research → define → ideate → design → prototype → test",
+                    "Ask who, what, where and what might confuse"
+                  ],
+                  "tips": [
+                    "Always ask: who is this for?"
+                  ],
+                  "next": "Next: Interviewing users (friends and family)",
+                  "closing": "User champion! 🧑‍🤝‍🧑"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is user-centred design?",
+              "options": [
+                "Putting users at the centre of every decision",
+                "Designing for yourself",
+                "Making things pretty only",
+                "Using lots of colours"
+              ],
+              "answer": 0,
+              "why": "Users first."
+            },
+            {
+              "q": "What comes first in the UX process?",
+              "options": [
+                "Research",
+                "Design",
+                "Test",
+                "Launch"
+              ],
+              "answer": 0,
+              "why": "Understand users first."
+            },
+            {
+              "q": "Why do some products fail?",
+              "options": [
+                "They're designed for the makers, not users",
+                "They're too easy",
+                "Users are wrong",
+                "They're too cheap"
+              ],
+              "answer": 0,
+              "why": "User needs matter most."
+            },
+            {
+              "q": "What happens after testing?",
+              "options": [
+                "Repeat and improve",
+                "Stop forever",
+                "Delete everything",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Design is a loop."
+            },
+            {
+              "q": "Which is a good question to ask?",
+              "options": [
+                "Where and when will they use it?",
+                "What's my favourite colour?",
+                "How can I make it complicated?",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Context matters."
+            }
+          ]
+        },
+        {
+          "title": "Interviewing users (friends and family)",
+          "slides": [
+            {
+              "title": "Interviewing users (friends and family)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 1 · Lesson 3",
+                  "title": "Interviewing users (friends and family)",
+                  "subtitle": "The best way to understand people is to ask them.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a user interview",
+                    "Ask open, non-leading questions",
+                    "Take useful notes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Planning",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Goal: what do you want to learn?",
+                    "5–8 open questions",
+                    "Who to interview (3–5 people)",
+                    "Ask permission",
+                    "Something to take notes with"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only interview family, friends or classmates, with their permission. Don't record anyone without asking."
+                }
+              ]
+            },
+            {
+              "title": "Great questions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "❌ Avoid",
+                    "✅ Ask instead"
+                  ],
+                  "rows": [
+                    [
+                      "'Would you use an app for this?'",
+                      "'How do you do this now?'"
+                    ],
+                    [
+                      "'Isn't it annoying when…?'",
+                      "'Tell me about the last time you…'"
+                    ],
+                    [
+                      "'Do you like my idea?'",
+                      "'What's the hardest part of…?'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "'Tell me about the last time…' gets real stories, and stories are gold!"
+                }
+              ]
+            },
+            {
+              "title": "During the interview",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Listen more than you talk",
+                    "Ask 'Why?' or 'Can you tell me more?'",
+                    "Don't explain your idea until the end",
+                    "Write what they say, not what you think"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "UX researchers often say the best insight comes after a few seconds of silence. Don't rush to fill pauses!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Interview time",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Interview time",
+                  "text": "Interview real users.",
+                  "steps": [
+                    "Choose a topic (e.g. how people remember homework, plan meals or find bus times).",
+                    "Write 6 open questions.",
+                    "Interview 3 people (with permission).",
+                    "Write the 3 most surprising things you learned."
+                  ],
+                  "deliverable": "Your questions, notes and 3 insights."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Interviewing users**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "5tVbFfGDQCk",
+                  "caption": "How To Conduct User Interviews Like A Pro (UX Design) — CareerFoundry"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a user interview",
+                    "Ask open, non-leading questions",
+                    "Take useful notes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Plan a goal and open questions",
+                    "Ask about real past experiences",
+                    "Listen, dig deeper, take notes"
+                  ],
+                  "tips": [
+                    "Ask 'Tell me about the last time you…'"
+                  ],
+                  "next": "Next: Personas",
+                  "closing": "Interviewer! 🎤"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is an open, non-leading question?",
+              "options": [
+                "'How do you do this now?'",
+                "'Wouldn't my app be great?'",
+                "'Isn't it annoying?'",
+                "'Yes or no?'"
+              ],
+              "answer": 0,
+              "why": "Open questions get honest answers."
+            },
+            {
+              "q": "When should you explain your idea?",
+              "options": [
+                "At the end, if at all",
+                "At the very start",
+                "Before every question",
+                "Never listen"
+              ],
+              "answer": 0,
+              "why": "Don't bias answers."
+            },
+            {
+              "q": "What should you do more of in interviews?",
+              "options": [
+                "Listen",
+                "Talk",
+                "Argue",
+                "Check your phone"
+              ],
+              "answer": 0,
+              "why": "Listen more than you talk."
+            },
+            {
+              "q": "Who can you interview for this course?",
+              "options": [
+                "Family, friends or classmates, with permission",
+                "Strangers online",
+                "Anyone in a game chat",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Stay safe."
+            },
+            {
+              "q": "Why ask about 'the last time'?",
+              "options": [
+                "It gets real stories",
+                "It's shorter",
+                "It's a trick",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Real stories reveal real needs."
+            }
+          ]
+        },
+        {
+          "title": "Personas",
+          "slides": [
+            {
+              "title": "Personas",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 1 · Lesson 4",
+                  "title": "Personas",
+                  "subtitle": "Turn research into a character you design for.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what a persona is",
+                    "Create a persona from research",
+                    "Use a persona to make decisions"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a persona?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **persona** is a made-up character based on real research. It represents a group of real users."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Teams give personas names so they can ask 'Would Amaka understand this?' in meetings!"
+                }
+              ]
+            },
+            {
+              "title": "Persona template",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "Name: Amaka (made-up)\nAge: 13\nAbout: JSS2 student, loves drawing, busy after school\nGoals: Remember homework; finish before bedtime\nFrustrations: Forgets deadlines; notes get lost\nDevices: Shares mum's phone in the evening\nQuote: \"I always remember homework at bedtime!\""
+                },
+                {
+                  "type": "tip",
+                  "text": "Base every line on things you actually heard in interviews."
+                }
+              ]
+            },
+            {
+              "title": "Using personas",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "'Would Amaka understand this button?'",
+                    "'Amaka shares a phone, so the app can't need a login every time.'",
+                    "'Amaka is busy, so adding homework must take under 10 seconds.'"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Personas are made-up characters. Never use a real person's name, photo or details in a persona."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Make a persona",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Make a persona",
+                  "text": "Create a persona from your interviews.",
+                  "steps": [
+                    "Review your interview notes.",
+                    "Find patterns: common goals and frustrations.",
+                    "Create a persona with all 7 parts.",
+                    "Write 3 design decisions your persona leads to."
+                  ],
+                  "deliverable": "Your persona and 3 design decisions."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Personas**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "L6uMQ1g2YNs",
+                  "caption": "2. User personas: How to redesign a website — Balsamiq"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what a persona is",
+                    "Create a persona from research",
+                    "Use a persona to make decisions"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A persona is a made-up character based on real research",
+                    "Goals, frustrations, devices and a quote",
+                    "Use personas to guide decisions"
+                  ],
+                  "tips": [
+                    "Every persona detail should come from research."
+                  ],
+                  "next": "Next: The problem statement",
+                  "closing": "Persona maker! 🧑‍🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a persona?",
+              "options": [
+                "A made-up character based on real research",
+                "A real customer's profile",
+                "A type of font",
+                "A screen"
+              ],
+              "answer": 0,
+              "why": "Personas represent user groups."
+            },
+            {
+              "q": "Where should persona details come from?",
+              "options": [
+                "Real interviews and research",
+                "Your imagination only",
+                "A famous person",
+                "Random guesses"
+              ],
+              "answer": 0,
+              "why": "Research-based."
+            },
+            {
+              "q": "Should you use a real person's photo in a persona?",
+              "options": [
+                "No",
+                "Yes",
+                "Only famous people",
+                "Only friends"
+              ],
+              "answer": 0,
+              "why": "Keep it made-up and private."
+            },
+            {
+              "q": "How do teams use personas?",
+              "options": [
+                "To ask 'Would this user understand this?'",
+                "To decorate walls only",
+                "To set prices",
+                "They don't"
+              ],
+              "answer": 0,
+              "why": "Personas guide decisions."
+            },
+            {
+              "q": "Which is a persona 'frustration'?",
+              "options": [
+                "'Forgets deadlines'",
+                "'Age 13'",
+                "'Name: Amaka'",
+                "'Uses a phone'"
+              ],
+              "answer": 0,
+              "why": "Frustrations are pain points."
+            }
+          ]
+        },
+        {
+          "title": "The problem statement",
+          "slides": [
+            {
+              "title": "The problem statement",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 1 · Lesson 5",
+                  "title": "The problem statement",
+                  "subtitle": "Define the right problem before solving it.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write a user problem statement",
+                    "Turn it into 'How might we…?' questions",
+                    "Brainstorm many ideas"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Problem statement",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "[User] needs a way to [need]\nbecause [insight].\n\nAmaka needs a way to record homework quickly\nbecause she forgets it by bedtime and her notes get lost."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Einstein is often quoted as saying he'd spend most of his time understanding a problem before solving it!"
+                }
+              ]
+            },
+            {
+              "title": "How might we…?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Turn the problem into hopeful questions that invite ideas:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "How might we help Amaka record homework in under 10 seconds?",
+                    "How might we remind Amaka before bedtime?",
+                    "How might we make homework notes impossible to lose?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "'How' = there's a solution. 'Might' = many possible answers. 'We' = we solve it together."
+                }
+              ]
+            },
+            {
+              "title": "Brainstorm",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Set a timer for 5 minutes",
+                    "Write as many ideas as possible",
+                    "No judging during brainstorming",
+                    "Wild ideas are welcome",
+                    "Then vote for the best 2–3"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Quantity first",
+                  "text": "20 rough ideas → choose 3 good ones → develop 1 great one."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Define it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Define it",
+                  "text": "Write your problem and ideas.",
+                  "steps": [
+                    "Write a problem statement for your persona.",
+                    "Write 3 'How might we…?' questions.",
+                    "Brainstorm for 5 minutes on your favourite question.",
+                    "Choose your top 2 ideas."
+                  ],
+                  "deliverable": "Your problem statement, HMW questions and top ideas."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **The problem statement**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ceMuuynfEdE",
+                  "caption": "Creating How Might We Statements in Design Thinking — thegreendotconsultinggroup"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write a user problem statement",
+                    "Turn it into 'How might we…?' questions",
+                    "Brainstorm many ideas"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "[User] needs a way to [need] because [insight]",
+                    "'How might we…?' opens up ideas",
+                    "Brainstorm lots, then choose"
+                  ],
+                  "tips": [
+                    "Fall in love with the problem, not your first idea."
+                  ],
+                  "next": "Next module: Sketch and Plan",
+                  "closing": "Module 1 complete! You think like a UX designer! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a problem statement?",
+              "options": [
+                "'Amaka needs a way to record homework quickly because she forgets it'",
+                "'Make an app'",
+                "'Blue is nice'",
+                "'Buttons'"
+              ],
+              "answer": 0,
+              "why": "User + need + insight."
+            },
+            {
+              "q": "What does 'How might we…?' do?",
+              "options": [
+                "Turns a problem into a question that invites ideas",
+                "Ends the project",
+                "Sets a price",
+                "Picks a font"
+              ],
+              "answer": 0,
+              "why": "It opens up solutions."
+            },
+            {
+              "q": "During brainstorming you should…",
+              "options": [
+                "Not judge ideas",
+                "Criticise every idea",
+                "Stop at one idea",
+                "Only allow perfect ideas"
+              ],
+              "answer": 0,
+              "why": "Quantity first."
+            },
+            {
+              "q": "After brainstorming, what do you do?",
+              "options": [
+                "Choose the best 2–3 ideas",
+                "Use every idea",
+                "Delete them all",
+                "Forget them"
+              ],
+              "answer": 0,
+              "why": "Vote and choose."
+            },
+            {
+              "q": "What should you fall in love with?",
+              "options": [
+                "The problem",
+                "Your first idea",
+                "A colour",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Stay focused on the user's problem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sketch and Plan",
+      "summary": "User flows, paper wireframes, layout and grids, buttons, icons and menus, and designs everyone can use.",
+      "lessons": [
+        {
+          "title": "User flows",
+          "slides": [
+            {
+              "title": "User flows",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 2 · Lesson 1",
+                  "title": "User flows",
+                  "subtitle": "Map the steps a user takes.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain a user flow",
+                    "Draw a flow with shapes and arrows",
+                    "Find unnecessary steps"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a user flow?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **user flow** maps every step a user takes to finish a task."
+                },
+                {
+                  "type": "code",
+                  "text": "(Open app) → [Home] → tap 'Add' → [Add screen]\n   → type homework → choose day → tap 'Save'\n   → <Saved?> → yes → [Home with new item] ✅\n               → no  → show error → [Add screen]"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers use simple shapes: ovals for start/end, rectangles for screens, diamonds for decisions."
+                }
+              ]
+            },
+            {
+              "title": "Fewer steps = better",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Count the taps to finish a task",
+                    "Remove any step that isn't needed",
+                    "Put the most common task first"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Before and after",
+                  "text": "Before: 7 taps to add homework. After: 3 taps (Add → type → Save), with today as the default day."
+                }
+              ]
+            },
+            {
+              "title": "Happy path and problems",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Happy path**: everything goes right",
+                    "**Error paths**: what if there's no internet? What if they type nothing?",
+                    "Plan both!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Always ask: what could go wrong at each step?"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Flow chart",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Flow chart",
+                  "text": "Map your app's main task.",
+                  "steps": [
+                    "Choose the main task for your idea from Module 1.",
+                    "Draw the user flow on paper with shapes and arrows.",
+                    "Count the steps and remove at least one.",
+                    "Add one error path."
+                  ],
+                  "deliverable": "Your user flow (before and after simplifying)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **User flows**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "fhhEwu9SqtI",
+                  "caption": "User Flows 101 - UX Basics for Beginners or Professionals — Darren Northcott - Figma, UX & UI"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain a user flow",
+                    "Draw a flow with shapes and arrows",
+                    "Find unnecessary steps"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A user flow maps every step of a task",
+                    "Fewer steps is usually better",
+                    "Plan the happy path and error paths"
+                  ],
+                  "tips": [
+                    "Count the taps!"
+                  ],
+                  "next": "Next: Paper wireframes",
+                  "closing": "Flow mapper! 🗺️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a user flow?",
+              "options": [
+                "A map of the steps a user takes to finish a task",
+                "A river",
+                "A colour palette",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Step-by-step map."
+            },
+            {
+              "q": "Which shape usually shows a decision?",
+              "options": [
+                "Diamond",
+                "Oval",
+                "Rectangle",
+                "Star"
+              ],
+              "answer": 0,
+              "why": "Diamonds = decisions."
+            },
+            {
+              "q": "Is fewer steps usually better?",
+              "options": [
+                "Yes",
+                "No",
+                "Only on tablets",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Simplify."
+            },
+            {
+              "q": "What is the 'happy path'?",
+              "options": [
+                "When everything goes right",
+                "A park",
+                "An error",
+                "A colour"
+              ],
+              "answer": 0,
+              "why": "The ideal flow."
+            },
+            {
+              "q": "Which is an error path?",
+              "options": [
+                "What happens with no internet",
+                "Saving successfully",
+                "Opening the app",
+                "Choosing a colour"
+              ],
+              "answer": 0,
+              "why": "Plan for problems."
+            }
+          ]
+        },
+        {
+          "title": "Paper wireframes",
+          "slides": [
+            {
+              "title": "Paper wireframes",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 2 · Lesson 2",
+                  "title": "Paper wireframes",
+                  "subtitle": "Sketch screens fast, change them faster.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain low-fidelity wireframes",
+                    "Sketch screens for your flow",
+                    "Test paper screens"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Wireframes",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **wireframe** is a simple sketch of a screen's layout: boxes and lines, no colours or details yet."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Fidelity",
+                    "Looks like",
+                    "Use for"
+                  ],
+                  "rows": [
+                    [
+                      "Low",
+                      "Paper sketch",
+                      "Trying lots of ideas fast"
+                    ],
+                    [
+                      "Medium",
+                      "Grey boxes on a computer",
+                      "Planning layouts"
+                    ],
+                    [
+                      "High",
+                      "Real colours and text",
+                      "Final designs"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sketching tips",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Draw phone-sized rectangles",
+                    "A box with an X = an image",
+                    "Wavy lines = text",
+                    "Label buttons with real words",
+                    "Number your screens to match your flow"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some designers sketch 'crazy 8s': 8 different versions of a screen in 8 minutes!"
+                }
+              ]
+            },
+            {
+              "title": "Test on paper",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ask someone to 'tap' your paper screens to complete a task. Swap screens as they tap."
+                },
+                {
+                  "type": "tip",
+                  "text": "It's much easier to rub out a sketch than redo a finished design!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Crazy 8s",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Crazy 8s",
+                  "text": "Sketch your screens.",
+                  "steps": [
+                    "Fold a paper into 8 boxes. Sketch 8 versions of your main screen in 8 minutes.",
+                    "Choose the best and sketch all screens in your flow.",
+                    "Test with one person by swapping paper screens.",
+                    "Fix anything confusing."
+                  ],
+                  "deliverable": "Your crazy 8s and final wireframes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Paper wireframes**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "y20E3qBmHpg",
+                  "caption": "Mobile Application Design : Paper Prototype Video — Cor-mac "
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain low-fidelity wireframes",
+                    "Sketch screens for your flow",
+                    "Test paper screens"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Wireframes are simple layout sketches",
+                    "Low fidelity = fast to change",
+                    "Test paper screens with real people"
+                  ],
+                  "tips": [
+                    "Use real words on buttons, even in sketches."
+                  ],
+                  "next": "Next: Layout and grids",
+                  "closing": "Wireframer! ✏️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a wireframe?",
+              "options": [
+                "A simple sketch of a screen layout",
+                "A metal fence",
+                "A final design",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Boxes and lines."
+            },
+            {
+              "q": "What does a box with an X usually mean?",
+              "options": [
+                "An image",
+                "A mistake",
+                "A button",
+                "Delete"
+              ],
+              "answer": 0,
+              "why": "Image placeholder."
+            },
+            {
+              "q": "What are 'crazy 8s'?",
+              "options": [
+                "8 sketches in 8 minutes",
+                "8 apps",
+                "8 colours",
+                "A game"
+              ],
+              "answer": 0,
+              "why": "Fast idea sketching."
+            },
+            {
+              "q": "Why start with low fidelity?",
+              "options": [
+                "It's fast to change",
+                "It looks final",
+                "It's required",
+                "It uses more colour"
+              ],
+              "answer": 0,
+              "why": "Speed over polish."
+            },
+            {
+              "q": "What should buttons say in sketches?",
+              "options": [
+                "Real words",
+                "Nothing",
+                "Lorem ipsum",
+                "Random letters"
+              ],
+              "answer": 0,
+              "why": "Real labels test clarity."
+            }
+          ]
+        },
+        {
+          "title": "Layout and grids",
+          "slides": [
+            {
+              "title": "Layout and grids",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 2 · Lesson 3",
+                  "title": "Layout and grids",
+                  "subtitle": "Line things up like a pro.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain grids, columns and margins",
+                    "Use alignment and spacing",
+                    "Create visual hierarchy"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Grids",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **grid** is invisible columns that help you line things up neatly."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "What it is"
+                  ],
+                  "rows": [
+                    [
+                      "Columns",
+                      "Vertical sections (phones often use 4)"
+                    ],
+                    [
+                      "Gutters",
+                      "Gaps between columns"
+                    ],
+                    [
+                      "Margins",
+                      "Space at the screen edges"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Newspapers, magazines and websites have used grids for a very long time!"
+                }
+              ]
+            },
+            {
+              "title": "Spacing",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use consistent spacing: e.g. 8, 16, 24, 32 pixels",
+                    "Related things go closer together",
+                    "Different sections get more space between them"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Many designers use an '8-point grid': every size and gap is a multiple of 8."
+                }
+              ]
+            },
+            {
+              "title": "Hierarchy",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Most important = biggest and boldest",
+                    "One main action per screen",
+                    "Group related items",
+                    "Align everything to the grid"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Homework screen",
+                  "text": "Big title 'Today', a list of tasks, and one big 'Add homework' button at the bottom."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Grid it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Grid it",
+                  "text": "Apply grids to your wireframes.",
+                  "steps": [
+                    "Redraw your main screen on a 4-column grid with margins.",
+                    "Use spacing from the 8-point scale.",
+                    "Make sure the main action is clear.",
+                    "Compare before and after."
+                  ],
+                  "deliverable": "Your before/after main screen."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Layout and grids**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "EX7PIBSxT8g",
+                  "caption": "What are Grids in Web Design for Beginners - columns and gutters — Learn UX Design"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain grids, columns and margins",
+                    "Use alignment and spacing",
+                    "Create visual hierarchy"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Columns, gutters and margins",
+                    "Consistent spacing (8-point)",
+                    "Clear hierarchy and grouping"
+                  ],
+                  "tips": [
+                    "Line everything up. Messy alignment looks unprofessional."
+                  ],
+                  "next": "Next: Buttons, icons and menus",
+                  "closing": "Grid guru! 📐"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a gutter in a grid?",
+              "options": [
+                "The gap between columns",
+                "A drain",
+                "The top bar",
+                "A button"
+              ],
+              "answer": 0,
+              "why": "Gutters separate columns."
+            },
+            {
+              "q": "How many columns do phone layouts often use?",
+              "options": [
+                "4",
+                "40",
+                "1,000",
+                "0"
+              ],
+              "answer": 0,
+              "why": "4 columns is common."
+            },
+            {
+              "q": "What is an 8-point grid?",
+              "options": [
+                "Sizes and gaps in multiples of 8",
+                "8 screens",
+                "8 colours",
+                "8 fonts"
+              ],
+              "answer": 0,
+              "why": "Consistent spacing."
+            },
+            {
+              "q": "Where should related items go?",
+              "options": [
+                "Closer together",
+                "Far apart",
+                "Off screen",
+                "Randomly"
+              ],
+              "answer": 0,
+              "why": "Proximity shows relation."
+            },
+            {
+              "q": "How many main actions per screen?",
+              "options": [
+                "One",
+                "Ten",
+                "None",
+                "All of them"
+              ],
+              "answer": 0,
+              "why": "Focus each screen."
+            }
+          ]
+        },
+        {
+          "title": "Buttons, icons and menus",
+          "slides": [
+            {
+              "title": "Buttons, icons and menus",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 2 · Lesson 4",
+                  "title": "Buttons, icons and menus",
+                  "subtitle": "The parts people tap every day.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Design clear buttons",
+                    "Use icons with labels",
+                    "Choose navigation patterns"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Buttons",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Use for"
+                  ],
+                  "rows": [
+                    [
+                      "Primary (filled)",
+                      "The main action: 'Save'"
+                    ],
+                    [
+                      "Secondary (outline)",
+                      "Other actions: 'Cancel'"
+                    ],
+                    [
+                      "Text button",
+                      "Small actions: 'Skip'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "At least 44–48 pixels tall for fingers",
+                    "Clear verbs: 'Save homework', not 'OK'",
+                    "One primary button per screen"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Touch targets need to be big enough for fingers. Tiny buttons cause mis-taps!"
+                }
+              ]
+            },
+            {
+              "title": "Icons",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use familiar icons: 🏠 home, 🔍 search, ⚙️ settings",
+                    "Add labels under icons when possible",
+                    "Keep all icons in the same style"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Icons alone can confuse people. A label makes the meaning clear for everyone."
+                }
+              ]
+            },
+            {
+              "title": "Navigation",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Pattern",
+                    "Good for"
+                  ],
+                  "rows": [
+                    [
+                      "Bottom tab bar",
+                      "3–5 main sections"
+                    ],
+                    [
+                      "Back button",
+                      "Going up a level"
+                    ],
+                    [
+                      "Menu (☰)",
+                      "Less-used items"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Put the most-used sections in a bottom tab bar where thumbs can reach."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Component sketch",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Component sketch",
+                  "text": "Design your app's controls.",
+                  "steps": [
+                    "Sketch primary, secondary and text buttons for your app.",
+                    "Choose 4 icons with labels.",
+                    "Design a bottom tab bar with 3–5 sections.",
+                    "Add them to your wireframes."
+                  ],
+                  "deliverable": "Your button, icon and navigation sketches."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Buttons, icons and menus**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "hAvjHZqxYnc",
+                  "caption": "05 • Buttons guide for beginners in UI design • English — Dezinx by Kirtanya"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Design clear buttons",
+                    "Use icons with labels",
+                    "Choose navigation patterns"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Primary, secondary and text buttons",
+                    "Icons + labels, same style",
+                    "Bottom tabs for main sections"
+                  ],
+                  "tips": [
+                    "One primary button per screen."
+                  ],
+                  "next": "Next: Designs everyone can use",
+                  "closing": "Interface builder! 🔘"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which button type is for the main action?",
+              "options": [
+                "Primary (filled)",
+                "Text button",
+                "Secondary",
+                "Hidden button"
+              ],
+              "answer": 0,
+              "why": "Primary = main."
+            },
+            {
+              "q": "Roughly how tall should buttons be for fingers?",
+              "options": [
+                "44–48 pixels",
+                "5 pixels",
+                "500 pixels",
+                "1 pixel"
+              ],
+              "answer": 0,
+              "why": "Big enough to tap."
+            },
+            {
+              "q": "Why add labels to icons?",
+              "options": [
+                "Icons alone can confuse people",
+                "To make them slower",
+                "It's decoration",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Labels clarify meaning."
+            },
+            {
+              "q": "What is a bottom tab bar good for?",
+              "options": [
+                "3–5 main sections",
+                "50 sections",
+                "Error messages",
+                "Fonts"
+              ],
+              "answer": 0,
+              "why": "Main navigation."
+            },
+            {
+              "q": "Which button label is best?",
+              "options": [
+                "'Save homework'",
+                "'OK'",
+                "'Click'",
+                "'Go'"
+              ],
+              "answer": 0,
+              "why": "Clear verbs."
+            }
+          ]
+        },
+        {
+          "title": "Designs everyone can use",
+          "slides": [
+            {
+              "title": "Designs everyone can use",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 2 · Lesson 5",
+                  "title": "Designs everyone can use",
+                  "subtitle": "Accessible design is good design.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain accessibility in design",
+                    "Check colour contrast",
+                    "Design for different abilities"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Accessibility",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Accessible design** means people with different abilities can use your product: people with low vision, colour blindness, shaky hands, or who use screen readers."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Accessible design often helps everyone, like big buttons on a bumpy bus ride!"
+                }
+              ]
+            },
+            {
+              "title": "Checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Text contrast at least 4.5:1 (use a contrast checker)",
+                    "Text size 16+ for body text",
+                    "Don't rely on colour alone (add icons or words)",
+                    "Big touch targets",
+                    "Clear labels on every input",
+                    "Simple, plain language"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Free contrast checkers tell you if your text colours pass. Your tutor will show you one."
+                }
+              ]
+            },
+            {
+              "title": "Colour blindness",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "About 1 in 12 men and 1 in 200 women have some form of colour blindness (often red-green)."
+                },
+                {
+                  "type": "example",
+                  "title": "Error messages",
+                  "text": "❌ Red border only. ✅ Red border + ⚠️ icon + 'Please enter a homework title'."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Access check",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Access check",
+                  "text": "Make your wireframes accessible.",
+                  "steps": [
+                    "Choose text and background colours and check their contrast.",
+                    "Find any place where colour alone shows meaning, and fix it.",
+                    "Check button sizes and labels.",
+                    "Write 3 accessibility improvements you made."
+                  ],
+                  "deliverable": "Your 3 accessibility improvements."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Designs everyone can use**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "1Xm5Yb8BiZg",
+                  "caption": "Accessible by Design: Color Contrast & Visual Design Basics — University of Louisiana System"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain accessibility in design",
+                    "Check colour contrast",
+                    "Design for different abilities"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Accessible design works for different abilities",
+                    "Contrast 4.5:1, size 16+, labels and big targets",
+                    "Don't rely on colour alone"
+                  ],
+                  "tips": [
+                    "Accessible design helps everyone."
+                  ],
+                  "next": "Next module: Figma Basics",
+                  "closing": "Module 2 complete! You plan like a UX designer! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is accessible design?",
+              "options": [
+                "Design that people with different abilities can use",
+                "Design that's expensive",
+                "Design with no text",
+                "Design for experts only"
+              ],
+              "answer": 0,
+              "why": "Everyone can use it."
+            },
+            {
+              "q": "What contrast ratio should normal text meet?",
+              "options": [
+                "At least 4.5:1",
+                "1:1",
+                "2:1",
+                "There's no rule"
+              ],
+              "answer": 0,
+              "why": "WCAG AA is 4.5:1."
+            },
+            {
+              "q": "How do you show an error without relying on colour?",
+              "options": [
+                "Add an icon and words",
+                "Use only red",
+                "Hide it",
+                "Make it tiny"
+              ],
+              "answer": 0,
+              "why": "Multiple signals."
+            },
+            {
+              "q": "About how many men have some colour blindness?",
+              "options": [
+                "1 in 12",
+                "1 in 1,000,000",
+                "All",
+                "None"
+              ],
+              "answer": 0,
+              "why": "It's quite common."
+            },
+            {
+              "q": "Who benefits from accessible design?",
+              "options": [
+                "Everyone",
+                "Nobody",
+                "Only designers",
+                "Only robots"
+              ],
+              "answer": 0,
+              "why": "It helps all users."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Figma Basics",
+      "summary": "A Figma tour, frames and shapes, text and colour, components, and auto layout.",
+      "lessons": [
+        {
+          "title": "Figma tour",
+          "slides": [
+            {
+              "title": "Figma tour",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 3 · Lesson 1",
+                  "title": "Figma tour",
+                  "subtitle": "Meet the tool professional designers use.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know what Figma is for",
+                    "Find your way around the interface",
+                    "Use the main tools"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is Figma?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Figma** is a design tool used by professional UX/UI designers to design apps and websites. It runs in a web browser."
+                },
+                {
+                  "type": "warning",
+                  "text": "Figma accounts are for ages **13+**. Your tutor will guide you on the right way to take part at your age."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many teams design together in Figma at the same time, like Google Docs for design!"
+                }
+              ]
+            },
+            {
+              "title": "The interface",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Area",
+                    "Where",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Toolbar",
+                      "Top or bottom",
+                      "Move, frame, shape, pen, text tools"
+                    ],
+                    [
+                      "Layers",
+                      "Left",
+                      "Everything in your design"
+                    ],
+                    [
+                      "Canvas",
+                      "Middle",
+                      "Where you design"
+                    ],
+                    [
+                      "Properties",
+                      "Right",
+                      "Size, colour, font, effects"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Shortcuts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Key",
+                    "Tool"
+                  ],
+                  "rows": [
+                    [
+                      "V",
+                      "Move"
+                    ],
+                    [
+                      "F",
+                      "Frame"
+                    ],
+                    [
+                      "R",
+                      "Rectangle"
+                    ],
+                    [
+                      "O",
+                      "Ellipse (circle)"
+                    ],
+                    [
+                      "T",
+                      "Text"
+                    ],
+                    [
+                      "Space + drag",
+                      "Move around the canvas"
+                    ],
+                    [
+                      "Ctrl + scroll",
+                      "Zoom"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Learn 3 shortcuts a week. Soon you'll be super fast!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Figma explore",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Figma explore",
+                  "text": "Explore Figma (as your tutor guides).",
+                  "steps": [
+                    "Open a new design file.",
+                    "Try each tool: frame, rectangle, ellipse, text.",
+                    "Change a shape's colour and size in Properties.",
+                    "Rename 3 layers clearly.",
+                    "Practise 3 shortcuts."
+                  ],
+                  "deliverable": "A Figma file showing each tool used."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Figma tour**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "jQ1sfKIl50E",
+                  "caption": "Figma Tutorial for Beginners (13-min crash course!) — Flux Academy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know what Figma is for",
+                    "Find your way around the interface",
+                    "Use the main tools"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Figma is a professional design tool in the browser",
+                    "Toolbar, layers, canvas, properties",
+                    "Shortcuts: V, F, R, O, T"
+                  ],
+                  "tips": [
+                    "Name your layers. Future you will thank you."
+                  ],
+                  "next": "Next: Frames and shapes",
+                  "closing": "Figma explorer! 🧭"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is Figma used for?",
+              "options": [
+                "Designing apps and websites",
+                "Writing essays",
+                "Playing music",
+                "Sending emails"
+              ],
+              "answer": 0,
+              "why": "UI/UX design tool."
+            },
+            {
+              "q": "Where do you see all the parts of your design?",
+              "options": [
+                "The Layers panel",
+                "The toolbar",
+                "The canvas only",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Layers on the left."
+            },
+            {
+              "q": "Which key selects the text tool?",
+              "options": [
+                "T",
+                "R",
+                "F",
+                "V"
+              ],
+              "answer": 0,
+              "why": "T for text."
+            },
+            {
+              "q": "Which key makes a frame?",
+              "options": [
+                "F",
+                "T",
+                "O",
+                "V"
+              ],
+              "answer": 0,
+              "why": "F for frame."
+            },
+            {
+              "q": "What age are Figma accounts for?",
+              "options": [
+                "13+",
+                "5+",
+                "Any age alone",
+                "21+"
+              ],
+              "answer": 0,
+              "why": "Your tutor guides younger learners."
+            }
+          ]
+        },
+        {
+          "title": "Frames and shapes",
+          "slides": [
+            {
+              "title": "Frames and shapes",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 3 · Lesson 2",
+                  "title": "Frames and shapes",
+                  "subtitle": "Build screens from simple pieces.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Create phone-sized frames",
+                    "Draw and style shapes",
+                    "Group and arrange layers"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Frames",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **frame** is like a screen or artboard. Choose a phone size from the frame presets on the right."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Each screen = one frame",
+                    "Name frames: '01 Home', '02 Add homework'",
+                    "Things inside a frame belong to it"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Frames can be nested: a card inside a screen, a button inside a card!"
+                }
+              ]
+            },
+            {
+              "title": "Shapes",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Property",
+                    "Changes"
+                  ],
+                  "rows": [
+                    [
+                      "Fill",
+                      "Inside colour"
+                    ],
+                    [
+                      "Stroke",
+                      "Border"
+                    ],
+                    [
+                      "Corner radius",
+                      "Round corners"
+                    ],
+                    [
+                      "Effects",
+                      "Shadows and blur"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A rectangle with a corner radius of 12 and a soft shadow makes a great card!"
+                }
+              ]
+            },
+            {
+              "title": "Arranging",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ctrl + G groups items",
+                    "Drag layers to change what's in front",
+                    "Use the align buttons to line things up",
+                    "Hold Shift while dragging to move in a straight line"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Build a card",
+                  "text": "Rectangle (white, radius 12, soft shadow) + image box + title text + small grey text = a homework card!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Screen skeleton",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Screen skeleton",
+                  "text": "Build your main screen's layout.",
+                  "steps": [
+                    "Create a phone frame named '01 Home'.",
+                    "Recreate your wireframe with rectangles and circles.",
+                    "Make a card with corner radius and a shadow.",
+                    "Align and group items neatly."
+                  ],
+                  "deliverable": "Your main screen built from frames and shapes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Frames and shapes**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "BAtkNwAAzr8",
+                  "caption": "Figma Frames Explained — Beginner Tutorial (Build Layouts the Right Way) — Clean By Design"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create phone-sized frames",
+                    "Draw and style shapes",
+                    "Group and arrange layers"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Frames are screens; name them in order",
+                    "Fill, stroke, radius and effects style shapes",
+                    "Group, align and arrange layers"
+                  ],
+                  "tips": [
+                    "Use align buttons instead of guessing."
+                  ],
+                  "next": "Next: Text and colour",
+                  "closing": "Shape builder! 🟦"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a frame in Figma?",
+              "options": [
+                "A container like a screen or artboard",
+                "A picture frame on the wall",
+                "A font",
+                "A colour"
+              ],
+              "answer": 0,
+              "why": "Frames hold your design."
+            },
+            {
+              "q": "What does 'fill' change?",
+              "options": [
+                "The inside colour",
+                "The border",
+                "The font",
+                "The size"
+              ],
+              "answer": 0,
+              "why": "Fill = inside."
+            },
+            {
+              "q": "What does 'stroke' change?",
+              "options": [
+                "The border",
+                "The inside",
+                "The shadow",
+                "The text"
+              ],
+              "answer": 0,
+              "why": "Stroke = outline."
+            },
+            {
+              "q": "Which shortcut groups items?",
+              "options": [
+                "Ctrl + G",
+                "Ctrl + Z",
+                "Ctrl + P",
+                "Ctrl + Q"
+              ],
+              "answer": 0,
+              "why": "G for group."
+            },
+            {
+              "q": "How should you name frames?",
+              "options": [
+                "In order, like '01 Home'",
+                "Frame 1, Frame 2…",
+                "Random letters",
+                "Don't name them"
+              ],
+              "answer": 0,
+              "why": "Clear, ordered names."
+            }
+          ]
+        },
+        {
+          "title": "Text and colour",
+          "slides": [
+            {
+              "title": "Text and colour",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 3 · Lesson 3",
+                  "title": "Text and colour",
+                  "subtitle": "Make screens readable and on-brand.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Style text with a type scale",
+                    "Create colour and text styles",
+                    "Use styles consistently"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "A type scale",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Style",
+                    "Size",
+                    "Use"
+                  ],
+                  "rows": [
+                    [
+                      "Heading",
+                      "28 bold",
+                      "Screen titles"
+                    ],
+                    [
+                      "Subheading",
+                      "20 semibold",
+                      "Section titles"
+                    ],
+                    [
+                      "Body",
+                      "16 regular",
+                      "Normal text"
+                    ],
+                    [
+                      "Caption",
+                      "13 regular",
+                      "Small notes"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use just 1 font family with different sizes and weights. It looks clean and professional."
+                }
+              ]
+            },
+            {
+              "title": "Styles",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Styles** save colours and text settings so you can reuse them everywhere."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create colour styles: Primary, Accent, Background, Text, Error",
+                    "Create text styles: Heading, Body, Caption",
+                    "Change a style once and every place using it updates!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Big companies keep design systems with hundreds of styles so every screen matches."
+                }
+              ]
+            },
+            {
+              "title": "Colour roles",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Primary",
+                      "Buttons and highlights"
+                    ],
+                    [
+                      "Background",
+                      "Screen colour"
+                    ],
+                    [
+                      "Surface",
+                      "Cards"
+                    ],
+                    [
+                      "Text",
+                      "Dark grey (not pure black)"
+                    ],
+                    [
+                      "Error",
+                      "Red for problems"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Check contrast for every text and background pair!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Style system",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Style system",
+                  "text": "Create your design styles.",
+                  "steps": [
+                    "Create 4 text styles (Heading, Subheading, Body, Caption).",
+                    "Create 5 colour styles.",
+                    "Apply them to your main screen.",
+                    "Change one colour style and watch everything update."
+                  ],
+                  "deliverable": "Your styled screen and style list."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Text and colour**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "TD0v_dSaiyk",
+                  "caption": "2.02 — Figma Basics — Text & Colors Styles — Peter Alfano"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Style text with a type scale",
+                    "Create colour and text styles",
+                    "Use styles consistently"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A type scale: heading, subheading, body, caption",
+                    "Styles save and reuse colours and text",
+                    "Colour roles; check contrast"
+                  ],
+                  "tips": [
+                    "Use styles, not one-off colours."
+                  ],
+                  "next": "Next: Components",
+                  "closing": "Style setter! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What are styles in Figma?",
+              "options": [
+                "Saved colour and text settings you can reuse",
+                "Hairstyles",
+                "A type of frame",
+                "Plugins"
+              ],
+              "answer": 0,
+              "why": "Reusable settings."
+            },
+            {
+              "q": "What happens when you change a style?",
+              "options": [
+                "Everything using it updates",
+                "Nothing",
+                "The file deletes",
+                "Only one item changes"
+              ],
+              "answer": 0,
+              "why": "That's the power of styles."
+            },
+            {
+              "q": "What's a good body text size?",
+              "options": [
+                "16",
+                "6",
+                "60",
+                "100"
+              ],
+              "answer": 0,
+              "why": "16 is readable."
+            },
+            {
+              "q": "How many font families should you use?",
+              "options": [
+                "Usually 1",
+                "5",
+                "10",
+                "One per screen"
+              ],
+              "answer": 0,
+              "why": "Keep it clean."
+            },
+            {
+              "q": "What colour is often better than pure black for text?",
+              "options": [
+                "Dark grey",
+                "Yellow",
+                "Light grey",
+                "Pink"
+              ],
+              "answer": 0,
+              "why": "Softer but still high contrast."
+            }
+          ]
+        },
+        {
+          "title": "Components",
+          "slides": [
+            {
+              "title": "Components",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 3 · Lesson 4",
+                  "title": "Components",
+                  "subtitle": "Design once, use everywhere.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Create a component",
+                    "Use and override instances",
+                    "Make variants"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Components",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **component** is a reusable design element, like a button. Copies of it are called **instances**."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Select a design → Create component (Ctrl + Alt + K)",
+                    "Copy it to make instances",
+                    "Edit the main component → all instances update!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Components save designers hours of work on big projects."
+                }
+              ]
+            },
+            {
+              "title": "Overrides",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "You can change some things on an instance, like its text, without breaking the link."
+                },
+                {
+                  "type": "example",
+                  "title": "Button",
+                  "text": "Main component: purple 'Button'. Instances: 'Save homework', 'Add task', 'Next'. Change the main colour to gold, and all three update!"
+                }
+              ]
+            },
+            {
+              "title": "Variants",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Variant",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Type",
+                      "Primary / Secondary"
+                    ],
+                    [
+                      "State",
+                      "Default / Pressed / Disabled"
+                    ],
+                    [
+                      "Size",
+                      "Small / Large"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Variants keep all versions of a component together in one tidy set."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Component kit",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Component kit",
+                  "text": "Make reusable components.",
+                  "steps": [
+                    "Turn your button into a component.",
+                    "Add variants: primary and secondary.",
+                    "Make a card component and a tab bar component.",
+                    "Use instances on 2 screens and change the main component to test."
+                  ],
+                  "deliverable": "Your component set and 2 screens using instances."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Components**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "RlFxaxvA3U4",
+                  "caption": "Figma Components & Variants Explained in 8 Minutes | Beginner Tutorial — DesignsWithChisom"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create a component",
+                    "Use and override instances",
+                    "Make variants"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Components are reusable; copies are instances",
+                    "Override text on instances",
+                    "Variants group versions together"
+                  ],
+                  "tips": [
+                    "Make anything you use 3+ times into a component."
+                  ],
+                  "next": "Next: Auto layout",
+                  "closing": "Component creator! 🧩"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a component?",
+              "options": [
+                "A reusable design element",
+                "A one-off shape",
+                "A colour",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Reusable building block."
+            },
+            {
+              "q": "What is an instance?",
+              "options": [
+                "A copy of a component",
+                "A mistake",
+                "A frame",
+                "A plugin"
+              ],
+              "answer": 0,
+              "why": "Instances link to the main."
+            },
+            {
+              "q": "What happens when you edit the main component?",
+              "options": [
+                "All instances update",
+                "Nothing",
+                "Instances delete",
+                "Only one changes"
+              ],
+              "answer": 0,
+              "why": "Change once, update everywhere."
+            },
+            {
+              "q": "What are variants?",
+              "options": [
+                "Different versions of a component in one set",
+                "Random colours",
+                "New files",
+                "Fonts"
+              ],
+              "answer": 0,
+              "why": "e.g. primary/secondary."
+            },
+            {
+              "q": "When should something be a component?",
+              "options": [
+                "When you use it 3+ times",
+                "Never",
+                "Only once",
+                "Only for logos"
+              ],
+              "answer": 0,
+              "why": "Reuse saves time."
+            }
+          ]
+        },
+        {
+          "title": "Auto layout",
+          "slides": [
+            {
+              "title": "Auto layout",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 3 · Lesson 5",
+                  "title": "Auto layout",
+                  "subtitle": "Designs that resize themselves!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add auto layout to frames",
+                    "Control spacing and padding",
+                    "Build responsive buttons and lists"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is auto layout?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Auto layout** makes frames grow, shrink and space their contents automatically, like Flexbox in CSS!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Shift + A adds auto layout",
+                    "Choose direction: horizontal or vertical",
+                    "Set gap and padding"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "With auto layout, a button grows automatically when you type a longer label!"
+                }
+              ]
+            },
+            {
+              "title": "Settings",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Setting",
+                    "Does"
+                  ],
+                  "rows": [
+                    [
+                      "Direction",
+                      "Row or column"
+                    ],
+                    [
+                      "Gap",
+                      "Space between items"
+                    ],
+                    [
+                      "Padding",
+                      "Space inside the edges"
+                    ],
+                    [
+                      "Hug contents",
+                      "Shrink to fit"
+                    ],
+                    [
+                      "Fill container",
+                      "Stretch to fill"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use your 8-point spacing: gap 8 or 16, padding 16 or 24."
+                }
+              ]
+            },
+            {
+              "title": "Build with it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Button**: text with horizontal auto layout and padding",
+                    "**List**: cards in vertical auto layout with a gap of 12",
+                    "**Tab bar**: icons in horizontal auto layout, 'space between'"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Homework list",
+                  "text": "Add a new card and the list makes room automatically. No dragging!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Auto layout everything",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Auto layout everything",
+                  "text": "Use auto layout on your screens.",
+                  "steps": [
+                    "Rebuild your button with auto layout.",
+                    "Build a homework list with 4 cards in vertical auto layout.",
+                    "Add a 5th card and watch it fit.",
+                    "Make the tab bar with auto layout."
+                  ],
+                  "deliverable": "Your screens rebuilt with auto layout."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Auto layout**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "3iLTarRY8a8",
+                  "caption": "Figma Auto Layout for Beginners (Complete Tutorial 2026) — Adi Purdila"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add auto layout to frames",
+                    "Control spacing and padding",
+                    "Build responsive buttons and lists"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Auto layout spaces and resizes automatically",
+                    "Direction, gap, padding, hug and fill",
+                    "Great for buttons, lists and bars"
+                  ],
+                  "tips": [
+                    "Shift + A is your new best friend."
+                  ],
+                  "next": "Next module: Make It Real",
+                  "closing": "Module 3 complete! You design in Figma! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does auto layout do?",
+              "options": [
+                "Automatically spaces and resizes contents",
+                "Deletes layers",
+                "Changes fonts",
+                "Exports files"
+              ],
+              "answer": 0,
+              "why": "Smart, flexible layouts."
+            },
+            {
+              "q": "Which shortcut adds auto layout?",
+              "options": [
+                "Shift + A",
+                "Ctrl + Z",
+                "T",
+                "R"
+              ],
+              "answer": 0,
+              "why": "Shift + A."
+            },
+            {
+              "q": "What is 'padding'?",
+              "options": [
+                "Space inside the edges",
+                "Space between items",
+                "A colour",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Inside space."
+            },
+            {
+              "q": "What does 'hug contents' do?",
+              "options": [
+                "Shrinks the frame to fit what's inside",
+                "Stretches it",
+                "Deletes it",
+                "Hides it"
+              ],
+              "answer": 0,
+              "why": "Hug = fit."
+            },
+            {
+              "q": "Auto layout is like which CSS feature?",
+              "options": [
+                "Flexbox",
+                "Comments",
+                "Colours",
+                "Fonts"
+              ],
+              "answer": 0,
+              "why": "Same idea!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Make It Real",
+      "summary": "Polished designs, clickable prototypes, simple animations, testing with users, and improving and repeating.",
+      "lessons": [
+        {
+          "title": "Polished designs",
+          "slides": [
+            {
+              "title": "Polished designs",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 4 · Lesson 1",
+                  "title": "Polished designs",
+                  "subtitle": "From wireframe to wow.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Turn wireframes into high-fidelity screens",
+                    "Apply visual design principles",
+                    "Keep screens consistent"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "High fidelity",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**High-fidelity** designs look like the real app: real text, colours, images and icons."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Real words (no 'lorem ipsum')",
+                    "Your colour and text styles",
+                    "Your components",
+                    "Real-looking content",
+                    "Consistent spacing"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Visual polish",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Consistent corner radius everywhere",
+                    "Soft, subtle shadows",
+                    "Enough white space",
+                    "Aligned to the grid",
+                    "Icons in one style"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Small details like matching corner radius make apps feel professional, even if people don't notice why!"
+                }
+              ]
+            },
+            {
+              "title": "Consistency check",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Check",
+                    "Same everywhere?"
+                  ],
+                  "rows": [
+                    [
+                      "Button style",
+                      "✅"
+                    ],
+                    [
+                      "Title size and position",
+                      "✅"
+                    ],
+                    [
+                      "Spacing",
+                      "✅"
+                    ],
+                    [
+                      "Tab bar",
+                      "✅"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Put all your screens side by side and squint. Anything that looks different should have a reason!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! High-fi screens",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "High-fi screens",
+                  "text": "Polish your design.",
+                  "steps": [
+                    "Turn 3–4 screens into high-fidelity designs.",
+                    "Use styles and components everywhere.",
+                    "Do the side-by-side consistency check.",
+                    "Fix 3 inconsistencies."
+                  ],
+                  "deliverable": "Your polished screens."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Polished designs**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "5BP6bTkmI_g",
+                  "caption": "Good Design Explained: UX and UI Tips — Deborah Bittencourt"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Turn wireframes into high-fidelity screens",
+                    "Apply visual design principles",
+                    "Keep screens consistent"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "High-fi = looks like the real app",
+                    "Consistent radius, shadows, spacing and icons",
+                    "Side-by-side consistency check"
+                  ],
+                  "tips": [
+                    "Real content shows real problems."
+                  ],
+                  "next": "Next: Clickable prototypes",
+                  "closing": "Polish pro! ✨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a high-fidelity design?",
+              "options": [
+                "One that looks like the real app",
+                "A paper sketch",
+                "A grey box layout",
+                "A text document"
+              ],
+              "answer": 0,
+              "why": "Real look and feel."
+            },
+            {
+              "q": "Should you use 'lorem ipsum' in final designs?",
+              "options": [
+                "No, use real words",
+                "Yes, always",
+                "Only in titles",
+                "Only on buttons"
+              ],
+              "answer": 0,
+              "why": "Real content."
+            },
+            {
+              "q": "What makes apps feel professional?",
+              "options": [
+                "Consistent small details",
+                "Random sizes",
+                "Many fonts",
+                "Different buttons on each screen"
+              ],
+              "answer": 0,
+              "why": "Consistency."
+            },
+            {
+              "q": "How can you check consistency?",
+              "options": [
+                "Put screens side by side and compare",
+                "Look at one screen",
+                "Print one page",
+                "Don't check"
+              ],
+              "answer": 0,
+              "why": "Compare all screens."
+            },
+            {
+              "q": "What should shadows be like?",
+              "options": [
+                "Soft and subtle",
+                "Huge and dark",
+                "Neon",
+                "Missing everywhere"
+              ],
+              "answer": 0,
+              "why": "Subtle looks clean."
+            }
+          ]
+        },
+        {
+          "title": "Clickable prototypes",
+          "slides": [
+            {
+              "title": "Clickable prototypes",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 4 · Lesson 2",
+                  "title": "Clickable prototypes",
+                  "subtitle": "Make your design feel like a real app!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Link screens in prototype mode",
+                    "Choose triggers and transitions",
+                    "Present a prototype"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Prototype mode",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **prototype** links your screens so you can tap through them like a real app, with no code!"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Switch to the **Prototype** tab (right panel).",
+                    "Select a button.",
+                    "Drag the blue circle to the screen it should open.",
+                    "Set the trigger (On tap) and the animation.",
+                    "Press ▶️ Present to try it."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Triggers and transitions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Trigger",
+                    "When"
+                  ],
+                  "rows": [
+                    [
+                      "On tap",
+                      "User taps"
+                    ],
+                    [
+                      "On drag",
+                      "User swipes"
+                    ],
+                    [
+                      "After delay",
+                      "Automatic, after time"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Transition",
+                    "Feels like"
+                  ],
+                  "rows": [
+                    [
+                      "Instant",
+                      "Immediate"
+                    ],
+                    [
+                      "Dissolve",
+                      "Fade"
+                    ],
+                    [
+                      "Move in / Slide",
+                      "New screen slides in"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use 'Slide' for going forward and 'Back' for going back, just like real apps."
+                }
+              ]
+            },
+            {
+              "title": "Share and test",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the Figma mobile app or a shared prototype link to view it on a phone (your tutor will show you)",
+                    "Start the prototype from your first screen",
+                    "Check every button goes somewhere"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers test prototypes before developers write any code. It saves lots of time and money!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Make it clickable",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Make it clickable",
+                  "text": "Prototype your main flow.",
+                  "steps": [
+                    "Link all screens in your main task flow.",
+                    "Use 'On tap' with slide transitions.",
+                    "Add back buttons.",
+                    "Present it and tap through the whole flow."
+                  ],
+                  "deliverable": "Your clickable prototype of the main flow."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Clickable prototypes**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "KD-EsBfWJmY",
+                  "caption": "Figma tutorial for beginners: Prototyping and Interactions | Figma Smart Animate — Yariv BE"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Link screens in prototype mode",
+                    "Choose triggers and transitions",
+                    "Present a prototype"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Prototype mode links screens with no code",
+                    "Triggers (on tap) and transitions (slide, dissolve)",
+                    "Test the whole flow"
+                  ],
+                  "tips": [
+                    "Every button should go somewhere."
+                  ],
+                  "next": "Next: Simple animations",
+                  "closing": "Prototype pro! 👆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a prototype?",
+              "options": [
+                "Linked screens you can tap through like a real app",
+                "The final code",
+                "A sketch",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Clickable design."
+            },
+            {
+              "q": "Which trigger happens when the user taps?",
+              "options": [
+                "On tap",
+                "After delay",
+                "On drag",
+                "On hover only"
+              ],
+              "answer": 0,
+              "why": "On tap."
+            },
+            {
+              "q": "How do you try your prototype?",
+              "options": [
+                "Press Present ▶️",
+                "Print it",
+                "Export as PDF",
+                "Close Figma"
+              ],
+              "answer": 0,
+              "why": "Present mode."
+            },
+            {
+              "q": "Why test prototypes before coding?",
+              "options": [
+                "It saves time and money",
+                "It's slower",
+                "It's required by law",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Fix design problems early."
+            },
+            {
+              "q": "Which transition feels like moving forward?",
+              "options": [
+                "Slide in",
+                "Nothing",
+                "Delete",
+                "Shake"
+              ],
+              "answer": 0,
+              "why": "Slides feel like navigation."
+            }
+          ]
+        },
+        {
+          "title": "Simple animations",
+          "slides": [
+            {
+              "title": "Simple animations",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 4 · Lesson 3",
+                  "title": "Simple animations",
+                  "subtitle": "Small movements make apps feel alive.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use Smart Animate",
+                    "Design button press and loading states",
+                    "Keep animations short and useful"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Smart Animate",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Smart Animate** moves layers smoothly between two frames when the layers have the **same name**."
+                },
+                {
+                  "type": "code",
+                  "text": "Frame A: card at the bottom (layer named 'Card')\nFrame B: card at the top (layer named 'Card')\nPrototype A → B with Smart Animate = the card glides up!"
+                }
+              ]
+            },
+            {
+              "title": "Useful animations",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Button press: slightly smaller and darker",
+                    "Success: a ✅ that pops in",
+                    "Loading: a spinner or skeleton boxes",
+                    "Opening a card into a full screen"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Good animations help people understand what changed, not just look cool."
+                }
+              ]
+            },
+            {
+              "title": "Animation rules",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Short: about 200–300 ms",
+                    "Purposeful: shows what changed",
+                    "Consistent across the app",
+                    "Not too much bouncing or spinning"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Too much movement can make some people feel dizzy. Keep it gentle!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Bring it to life",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Bring it to life",
+                  "text": "Add simple animations.",
+                  "steps": [
+                    "Make a button 'pressed' state and animate between them.",
+                    "Add a success screen where a ✅ pops in.",
+                    "Use Smart Animate to move a card.",
+                    "Keep each animation under 300 ms."
+                  ],
+                  "deliverable": "Your prototype with 3 animations."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Simple animations**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "02fO4qVnbc0",
+                  "caption": "Figma for Education: Animation basics in Figma — Figma"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use Smart Animate",
+                    "Design button press and loading states",
+                    "Keep animations short and useful"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Smart Animate needs matching layer names",
+                    "Animate presses, success and loading",
+                    "Short, purposeful and gentle"
+                  ],
+                  "tips": [
+                    "Name layers the same across frames for Smart Animate."
+                  ],
+                  "next": "Next: Testing with users",
+                  "closing": "Motion maker! 🎞️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does Smart Animate need?",
+              "options": [
+                "Layers with the same name in both frames",
+                "Different names",
+                "A video file",
+                "Code"
+              ],
+              "answer": 0,
+              "why": "Matching names."
+            },
+            {
+              "q": "How long should most UI animations be?",
+              "options": [
+                "About 200–300 ms",
+                "10 seconds",
+                "1 minute",
+                "0 ms always"
+              ],
+              "answer": 0,
+              "why": "Short and snappy."
+            },
+            {
+              "q": "What should animations do?",
+              "options": [
+                "Help people understand what changed",
+                "Only look cool",
+                "Slow people down",
+                "Hide buttons"
+              ],
+              "answer": 0,
+              "why": "Purposeful motion."
+            },
+            {
+              "q": "Why keep animations gentle?",
+              "options": [
+                "Too much movement can make people dizzy",
+                "Computers can't handle it",
+                "It's illegal",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Accessibility matters."
+            },
+            {
+              "q": "Which is a useful animation?",
+              "options": [
+                "A ✅ popping in after saving",
+                "Every element spinning",
+                "Random flashing",
+                "Shaking text"
+              ],
+              "answer": 0,
+              "why": "Feedback animation."
+            }
+          ]
+        },
+        {
+          "title": "Testing with users",
+          "slides": [
+            {
+              "title": "Testing with users",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 4 · Lesson 4",
+                  "title": "Testing with users",
+                  "subtitle": "Watch real people use your prototype.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a usability test",
+                    "Run a test without leading",
+                    "Record findings"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Plan the test",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "3 realistic tasks",
+                    "3–5 testers (family, friends or classmates)",
+                    "A note-taking sheet",
+                    "Your prototype ready on a phone or computer"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "A good task",
+                  "text": "'You just got maths homework due Friday. Add it to the app.' (Not: 'Tap the plus button.')"
+                }
+              ]
+            },
+            {
+              "title": "Run it",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Explain you're testing the design, not them.",
+                    "Ask them to think out loud.",
+                    "Give one task at a time.",
+                    "Watch quietly; don't help!",
+                    "Ask follow-up questions at the end."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If they ask 'What do I do?', reply 'What would you try?'"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A small number of testers can find many of the biggest usability problems."
+                }
+              ]
+            },
+            {
+              "title": "Record findings",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Task",
+                    "Finished?",
+                    "Problem seen",
+                    "Severity"
+                  ],
+                  "rows": [
+                    [
+                      "Add homework",
+                      "Yes, slowly",
+                      "Didn't notice the + button",
+                      "High"
+                    ],
+                    [
+                      "Mark done",
+                      "No",
+                      "Didn't know to swipe",
+                      "High"
+                    ],
+                    [
+                      "Change day",
+                      "Yes",
+                      "Day picker small",
+                      "Low"
+                    ]
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Test with people you know, with permission. Don't record their faces or voices without asking."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Usability test",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Usability test",
+                  "text": "Test your prototype.",
+                  "steps": [
+                    "Write 3 realistic tasks.",
+                    "Test with 3 people.",
+                    "Record findings in a table.",
+                    "Find the top 3 problems."
+                  ],
+                  "deliverable": "Your test plan, findings table and top 3 problems."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Testing with users**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "p4vNocXYASY",
+                  "caption": "Figma Prototype - Preparing for User Testing [Figma Tutorial for Beginners] — Headway"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a usability test",
+                    "Run a test without leading",
+                    "Record findings"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Realistic tasks, 3–5 testers",
+                    "Think out loud; don't help",
+                    "Record what happened and how severe"
+                  ],
+                  "tips": [
+                    "'What would you try?' is the best answer to 'What do I do?'"
+                  ],
+                  "next": "Next: Improve and repeat",
+                  "closing": "Usability tester! 🧪"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a better test task?",
+              "options": [
+                "'You got homework due Friday. Add it.'",
+                "'Tap the plus button.'",
+                "'Do you like it?'",
+                "'Look at it.'"
+              ],
+              "answer": 0,
+              "why": "Realistic, not instructions."
+            },
+            {
+              "q": "What should you say when testers ask 'What do I do?'",
+              "options": [
+                "'What would you try?'",
+                "Show them exactly",
+                "Do it for them",
+                "End the test"
+              ],
+              "answer": 0,
+              "why": "Don't lead."
+            },
+            {
+              "q": "What are you testing?",
+              "options": [
+                "The design, not the person",
+                "The person's intelligence",
+                "Their phone",
+                "Their spelling"
+              ],
+              "answer": 0,
+              "why": "Make testers comfortable."
+            },
+            {
+              "q": "How many testers is a good start?",
+              "options": [
+                "3–5",
+                "0",
+                "500",
+                "1,000"
+              ],
+              "answer": 0,
+              "why": "A few find many problems."
+            },
+            {
+              "q": "What should you record?",
+              "options": [
+                "Task, completion, problem and severity",
+                "Only names",
+                "Phone numbers",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Clear findings."
+            }
+          ]
+        },
+        {
+          "title": "Improve and repeat",
+          "slides": [
+            {
+              "title": "Improve and repeat",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 4 · Lesson 5",
+                  "title": "Improve and repeat",
+                  "subtitle": "Great designs are improved, not just made.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain iterative design",
+                    "Prioritise and fix problems",
+                    "Retest and compare versions"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Iteration",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Iterative design** means design → test → improve → test again. Each loop makes it better."
+                },
+                {
+                  "type": "code",
+                  "text": "  Design ─▶ Prototype ─▶ Test\n     ▲                      │\n     └────── Improve ◀──────┘"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Apps you use get updated again and again based on what users do."
+                }
+              ]
+            },
+            {
+              "title": "Prioritise",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Severity",
+                    "Means",
+                    "Do"
+                  ],
+                  "rows": [
+                    [
+                      "High",
+                      "Users can't finish the task",
+                      "Fix now"
+                    ],
+                    [
+                      "Medium",
+                      "Users are slow or confused",
+                      "Fix next"
+                    ],
+                    [
+                      "Low",
+                      "Small annoyance",
+                      "Fix if time"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Fix the problem, not the symptom. If nobody saw the + button, maybe it needs a label, not just a bigger size."
+                }
+              ]
+            },
+            {
+              "title": "Compare versions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Keep version 1 and version 2 side by side",
+                    "Retest with 1–2 new people",
+                    "Did the problems go away?",
+                    "Write what changed and why"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Change log",
+                  "text": "v2: Added 'Add homework' label to the + button (nobody found it). Added swipe hint on first use."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Version 2",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Version 2",
+                  "text": "Improve your design.",
+                  "steps": [
+                    "Sort your problems by severity.",
+                    "Fix all high and at least 2 medium problems.",
+                    "Retest with 1–2 people.",
+                    "Write a change log."
+                  ],
+                  "deliverable": "Version 2 and your change log."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Improve and repeat**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "0EeRTDvSX14",
+                  "caption": "Let’s define what the iterative design process is — Eleken"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain iterative design",
+                    "Prioritise and fix problems",
+                    "Retest and compare versions"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Design → prototype → test → improve → repeat",
+                    "Fix high severity first; fix the real cause",
+                    "Retest and log changes"
+                  ],
+                  "tips": [
+                    "Keep old versions to show your progress."
+                  ],
+                  "next": "Next module: Design Project",
+                  "closing": "Module 4 complete! Your design is tested and improved! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is iterative design?",
+              "options": [
+                "Design, test, improve, and repeat",
+                "Designing once",
+                "Never testing",
+                "Copying designs"
+              ],
+              "answer": 0,
+              "why": "Loops make it better."
+            },
+            {
+              "q": "What does 'high severity' mean?",
+              "options": [
+                "Users can't finish the task",
+                "A tiny colour issue",
+                "Nothing",
+                "Users love it"
+              ],
+              "answer": 0,
+              "why": "Fix now."
+            },
+            {
+              "q": "What should you fix: the problem or the symptom?",
+              "options": [
+                "The real problem",
+                "Only the symptom",
+                "Neither",
+                "Both by ignoring them"
+              ],
+              "answer": 0,
+              "why": "Find the root cause."
+            },
+            {
+              "q": "After fixing, what should you do?",
+              "options": [
+                "Retest",
+                "Stop",
+                "Delete v1",
+                "Launch immediately"
+              ],
+              "answer": 0,
+              "why": "Check the fix worked."
+            },
+            {
+              "q": "What is a change log?",
+              "options": [
+                "A list of what changed and why",
+                "A wooden log",
+                "A password list",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "It records improvements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Design Project",
+      "summary": "Choose a problem, research it, design, prototype and test, and present your case study.",
+      "lessons": [
+        {
+          "title": "Choose a problem",
+          "slides": [
+            {
+              "title": "Choose a problem",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 5 · Lesson 1",
+                  "title": "Choose a problem",
+                  "subtitle": "Your final project starts with a problem worth solving.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose a real problem",
+                    "Write a clear problem statement",
+                    "Plan your project timeline"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Pick a problem",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Choose a problem that real people around you have. It can be new, or the one from Module 1."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Finding the right bus or taxi route",
+                    "Sharing chores fairly at home",
+                    "Revising for exams",
+                    "Tracking pocket money",
+                    "Organising a class event"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Avoid problems that need collecting private data, chatting with strangers, or payments."
+                }
+              ]
+            },
+            {
+              "title": "Problem statement",
+              "blocks": [
+                {
+                  "type": "code",
+                  "text": "[User] needs a way to [need] because [insight].\n\nHow might we [opportunity]?"
+                },
+                {
+                  "type": "tip",
+                  "text": "A clear problem statement is the first slide of your case study!"
+                }
+              ]
+            },
+            {
+              "title": "Your timeline",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Lesson",
+                    "Goal"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Choose the problem"
+                    ],
+                    [
+                      "2",
+                      "Research: interviews and persona"
+                    ],
+                    [
+                      "3",
+                      "Design: flow, wireframes, Figma"
+                    ],
+                    [
+                      "4",
+                      "Prototype and test"
+                    ],
+                    [
+                      "5",
+                      "Present your case study"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real UX projects follow this same shape, just over weeks or months!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Project kick-off",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Project kick-off",
+                  "text": "Start your design project.",
+                  "steps": [
+                    "List 5 problems people around you have.",
+                    "Choose one and write a problem statement.",
+                    "Write 2 'How might we…?' questions.",
+                    "Get your tutor's OK."
+                  ],
+                  "deliverable": "Your chosen problem, statement and HMW questions."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Choose a problem**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "QF_OiIia0Z0",
+                  "caption": "UX Portfolio Tips - How to write great Problem Statement — yobi321"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose a real problem",
+                    "Write a clear problem statement",
+                    "Plan your project timeline"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Choose a real, safe problem",
+                    "User + need + insight; How might we…?",
+                    "Follow the 5-lesson timeline"
+                  ],
+                  "tips": [
+                    "Pick a problem you care about."
+                  ],
+                  "next": "Next: Research",
+                  "closing": "Project started! 🚀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should your project start with?",
+              "options": [
+                "A real problem worth solving",
+                "A favourite colour",
+                "A logo",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Problems first."
+            },
+            {
+              "q": "Which problem should you avoid?",
+              "options": [
+                "One needing private data or payments",
+                "Revising for exams",
+                "Sharing chores",
+                "Organising events"
+              ],
+              "answer": 0,
+              "why": "Keep it safe."
+            },
+            {
+              "q": "What are the parts of a problem statement?",
+              "options": [
+                "User, need and insight",
+                "Colour, font and size",
+                "Price and date",
+                "Name and address"
+              ],
+              "answer": 0,
+              "why": "Who, what, why."
+            },
+            {
+              "q": "What is the case study's first slide?",
+              "options": [
+                "The problem statement",
+                "The final screen",
+                "Thank you",
+                "Your address"
+              ],
+              "answer": 0,
+              "why": "Start with the problem."
+            },
+            {
+              "q": "What comes after choosing the problem?",
+              "options": [
+                "Research",
+                "Present",
+                "Animate",
+                "Publish"
+              ],
+              "answer": 0,
+              "why": "Understand users next."
+            }
+          ]
+        },
+        {
+          "title": "Research",
+          "slides": [
+            {
+              "title": "Research",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 5 · Lesson 2",
+                  "title": "Research",
+                  "subtitle": "Understand your users deeply.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Interview 3+ users",
+                    "Create a persona",
+                    "Find key insights"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Interviews",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "6 open questions",
+                    "3+ people (with permission)",
+                    "Notes with quotes",
+                    "Ask 'Tell me about the last time…'"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Find patterns",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write each finding on a sticky note (or a digital note)",
+                    "Group similar notes together",
+                    "Name each group: 'Forgets deadlines', 'No time'",
+                    "The biggest groups are your key insights"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "This method is called **affinity mapping**. Designers do it on walls covered in sticky notes!"
+                }
+              ]
+            },
+            {
+              "title": "Persona and insights",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Create your persona from the patterns",
+                    "Write your top 3 insights",
+                    "Update your problem statement if research changed your mind"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "It's great if research surprises you. That means you learned something!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Research sprint",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Research sprint",
+                  "text": "Research your problem.",
+                  "steps": [
+                    "Interview 3+ people.",
+                    "Do affinity mapping with your notes.",
+                    "Create a persona.",
+                    "Write 3 key insights and update your problem statement."
+                  ],
+                  "deliverable": "Your interview notes, affinity map, persona and insights."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Research**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "e5VbK6203Tw",
+                  "caption": "How to Conduct User Interviews? [For Beginners!] — UXtweak"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Interview 3+ users",
+                    "Create a persona",
+                    "Find key insights"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Interview with open questions",
+                    "Affinity mapping finds patterns",
+                    "Persona + top 3 insights"
+                  ],
+                  "tips": [
+                    "Let research change your mind."
+                  ],
+                  "next": "Next: Design",
+                  "closing": "Researcher! 🔬"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is affinity mapping?",
+              "options": [
+                "Grouping notes to find patterns",
+                "Drawing a map of your town",
+                "A Figma plugin",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Group similar findings."
+            },
+            {
+              "q": "What do the biggest groups show?",
+              "options": [
+                "Key insights",
+                "Nothing",
+                "Mistakes",
+                "Colours"
+              ],
+              "answer": 0,
+              "why": "Common patterns."
+            },
+            {
+              "q": "What should you do if research surprises you?",
+              "options": [
+                "Update your problem statement",
+                "Ignore it",
+                "Delete notes",
+                "Stop the project"
+              ],
+              "answer": 0,
+              "why": "Learning is the goal."
+            },
+            {
+              "q": "How many people should you interview?",
+              "options": [
+                "3+",
+                "0",
+                "1 stranger online",
+                "1,000"
+              ],
+              "answer": 0,
+              "why": "A few real users."
+            },
+            {
+              "q": "What should notes include?",
+              "options": [
+                "Real quotes",
+                "Your guesses only",
+                "Phone numbers",
+                "Addresses"
+              ],
+              "answer": 0,
+              "why": "Quotes are powerful evidence."
+            }
+          ]
+        },
+        {
+          "title": "Design",
+          "slides": [
+            {
+              "title": "Design",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 5 · Lesson 3",
+                  "title": "Design",
+                  "subtitle": "From insight to interface.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Map the user flow",
+                    "Sketch and wireframe",
+                    "Design high-fidelity screens in Figma"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Flow and sketches",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Map the main task's user flow.",
+                    "Crazy 8s for the main screen.",
+                    "Wireframe all screens on paper.",
+                    "Quick paper test with one person."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Figma design",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Phone frames named in order",
+                    "Text and colour styles",
+                    "Components: buttons, cards, tab bar",
+                    "Auto layout for lists and buttons",
+                    "Accessibility check (contrast, sizes, labels)"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Reuse your components from Module 3. Don't start from zero!"
+                }
+              ]
+            },
+            {
+              "title": "Show your thinking",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Keep everything for your case study: sketches, wireframes, early versions and final screens."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Employers often care more about HOW a designer thinks than how pretty the final screens are!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Design sprint",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Design sprint",
+                  "text": "Design your solution.",
+                  "steps": [
+                    "Map your flow and sketch crazy 8s.",
+                    "Wireframe all screens.",
+                    "Design 3–5 high-fidelity screens in Figma.",
+                    "Run the accessibility checklist.",
+                    "Save photos of your sketches for your case study."
+                  ],
+                  "deliverable": "Your flow, sketches, wireframes and Figma screens."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Design**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "HwiHqfax7Uk",
+                  "caption": "Figma tutorial for beginners - auto layout & components — Aliena Cai"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Map the user flow",
+                    "Sketch and wireframe",
+                    "Design high-fidelity screens in Figma"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Flow → sketches → wireframes → Figma",
+                    "Styles, components, auto layout, accessibility",
+                    "Save every step for your case study"
+                  ],
+                  "tips": [
+                    "Show your process, not just the result."
+                  ],
+                  "next": "Next: Prototype and test",
+                  "closing": "Designer at work! 🖥️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What order should you design in?",
+              "options": [
+                "Flow → sketches → wireframes → Figma",
+                "Figma → flow → sketches",
+                "Colours → fonts → done",
+                "Random order"
+              ],
+              "answer": 0,
+              "why": "Low to high fidelity."
+            },
+            {
+              "q": "Why save your sketches?",
+              "options": [
+                "To show your process in the case study",
+                "They're useless",
+                "To throw away",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Process matters."
+            },
+            {
+              "q": "What do employers often care about most?",
+              "options": [
+                "How you think",
+                "Only pretty screens",
+                "Your font choice",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Thinking is key."
+            },
+            {
+              "q": "What should you reuse from Module 3?",
+              "options": [
+                "Your components",
+                "Nothing",
+                "Other people's designs",
+                "Random files"
+              ],
+              "answer": 0,
+              "why": "Don't start from zero."
+            },
+            {
+              "q": "What's part of the accessibility check?",
+              "options": [
+                "Contrast, sizes and labels",
+                "Only colours you like",
+                "Animations",
+                "Prices"
+              ],
+              "answer": 0,
+              "why": "Design for everyone."
+            }
+          ]
+        },
+        {
+          "title": "Prototype and test",
+          "slides": [
+            {
+              "title": "Prototype and test",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 5 · Lesson 4",
+                  "title": "Prototype and test",
+                  "subtitle": "Make it clickable, then see what users do.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Build a clickable prototype",
+                    "Run a usability test",
+                    "Make a version 2"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Prototype",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Link the main flow with taps and transitions",
+                    "Add 1–2 simple animations",
+                    "Test it yourself from start to end"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Make sure the prototype starts on the right screen!"
+                }
+              ]
+            },
+            {
+              "title": "Test",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "3 realistic tasks",
+                    "3+ testers (with permission)",
+                    "Think out loud; don't help",
+                    "Findings table with severity"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Even professional designers are surprised by what users do in tests!"
+                }
+              ]
+            },
+            {
+              "title": "Version 2",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Fix all high-severity problems",
+                    "Fix some medium ones",
+                    "Write a change log",
+                    "Take before/after screenshots for your case study"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Case study gold",
+                  "text": "'In testing, 2 of 3 users couldn't find how to mark homework done. I added a checkbox, and in retesting, everyone found it.'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Test and improve",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Test and improve",
+                  "text": "Prototype, test and improve.",
+                  "steps": [
+                    "Build your clickable prototype.",
+                    "Test with 3+ people.",
+                    "Make version 2 and write a change log.",
+                    "Take before/after screenshots."
+                  ],
+                  "deliverable": "Your prototype, findings, v2 and change log."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Prototype and test**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "klru0jBXZvE",
+                  "caption": "Create interactive prototypes with Figma’s smart animate — LogRocket"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Build a clickable prototype",
+                    "Run a usability test",
+                    "Make a version 2"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Clickable prototype of the main flow",
+                    "Test with realistic tasks",
+                    "Fix, log changes, capture before/after"
+                  ],
+                  "tips": [
+                    "Before/after screenshots make great case study slides."
+                  ],
+                  "next": "Next: Present your case study",
+                  "closing": "Tested and improved! 🔁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you test with?",
+              "options": [
+                "Realistic tasks",
+                "Step-by-step instructions",
+                "Trick questions",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Realistic tasks reveal real problems."
+            },
+            {
+              "q": "What should you fix first in v2?",
+              "options": [
+                "High-severity problems",
+                "Small colour tweaks",
+                "Nothing",
+                "The logo"
+              ],
+              "answer": 0,
+              "why": "Biggest impact first."
+            },
+            {
+              "q": "Why take before/after screenshots?",
+              "options": [
+                "To show improvements in your case study",
+                "To fill storage",
+                "No reason",
+                "To delete v1"
+              ],
+              "answer": 0,
+              "why": "Evidence of iteration."
+            },
+            {
+              "q": "What should you check before testing?",
+              "options": [
+                "That the prototype starts on the right screen",
+                "Nothing",
+                "The weather",
+                "Your password"
+              ],
+              "answer": 0,
+              "why": "Avoid confusing testers."
+            },
+            {
+              "q": "Which is a strong case study sentence?",
+              "options": [
+                "'2 of 3 users couldn't find it, so I added a checkbox, and then everyone found it'",
+                "'It looks nice'",
+                "'I like purple'",
+                "'Done'"
+              ],
+              "answer": 0,
+              "why": "Evidence + change + result."
+            }
+          ]
+        },
+        {
+          "title": "Present your case study",
+          "slides": [
+            {
+              "title": "Present your case study",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Apps People Love · Module 5 · Lesson 5",
+                  "title": "Present your case study",
+                  "subtitle": "Tell the story of your design.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Structure a design case study",
+                    "Present your process and results",
+                    "Reflect on your growth"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Case study structure",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "**Problem**: who has it and why it matters.",
+                    "**Research**: what you learned (quotes, persona, insights).",
+                    "**Ideas**: sketches and wireframes.",
+                    "**Design**: final screens.",
+                    "**Testing**: what users struggled with and what you changed.",
+                    "**Result and next steps**."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Tell it like a story: problem → journey → solution."
+                }
+              ]
+            },
+            {
+              "title": "Presenting tips",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "3–5 minutes",
+                    "Show the prototype live (or a recording)",
+                    "Use real quotes from users",
+                    "Show before/after",
+                    "Be honest about what didn't work"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real UX designers get jobs by presenting case studies just like this!"
+                }
+              ]
+            },
+            {
+              "title": "Reflect",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You did real UX work: research, design, prototyping and testing. That's the job behind every good app! 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What are you most proud of?",
+                    "What surprised you most in research or testing?",
+                    "What would you do differently next time?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Keep your case study for family, class and future applications. Remove any real names or personal details of people you interviewed."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Case study",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Case study",
+                  "text": "Present your design case study.",
+                  "steps": [
+                    "Make 7–10 slides following the structure.",
+                    "Practise with a timer (3–5 minutes).",
+                    "Present in your live class with a live prototype demo.",
+                    "Write your reflection."
+                  ],
+                  "deliverable": "Your case study presentation and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Present your case study**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "TGVxHS3LEIw",
+                  "caption": "How to create a UX case study for beginners | Project overview & understanding the problem — Morgan UX"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Structure a design case study",
+                    "Present your process and results",
+                    "Reflect on your growth"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Problem, research, ideas, design, testing, result",
+                    "Tell it as a story with evidence",
+                    "Reflect and celebrate"
+                  ],
+                  "tips": [
+                    "Your case study is the start of your design portfolio!"
+                  ],
+                  "next": "Next: your next Main track, or keep designing!",
+                  "closing": "You're a UX/UI designer! Keep designing apps people love! 💜"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should a case study start with?",
+              "options": [
+                "The problem",
+                "The final screen",
+                "Thank you",
+                "Your favourite colour"
+              ],
+              "answer": 0,
+              "why": "Start with why."
+            },
+            {
+              "q": "How should you tell your case study?",
+              "options": [
+                "As a story: problem → journey → solution",
+                "As a list of colours",
+                "Backwards",
+                "With no words"
+              ],
+              "answer": 0,
+              "why": "Stories engage."
+            },
+            {
+              "q": "Should you mention what didn't work?",
+              "options": [
+                "Yes, be honest",
+                "No, hide it",
+                "Only if asked twice",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Honesty shows learning."
+            },
+            {
+              "q": "What should you remove from your case study?",
+              "options": [
+                "Real names or personal details of interviewees",
+                "Your sketches",
+                "Your persona",
+                "Your screens"
+              ],
+              "answer": 0,
+              "why": "Protect privacy."
+            },
+            {
+              "q": "How do UX designers often get jobs?",
+              "options": [
+                "By presenting case studies",
+                "By guessing",
+                "By copying others",
+                "By luck only"
+              ],
+              "answer": 0,
+              "why": "Case studies show skills."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

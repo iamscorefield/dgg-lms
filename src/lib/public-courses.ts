@@ -144,6 +144,8 @@ export async function getPublicCourses(): Promise<PublicCourse[]> {
         "id, title, short_description, description, full_description, what_you_learn, course_type, level, duration, is_free, status, price, basic_price, standard_price, advance_price, created_at"
       )
       .eq("status", "published")
+      // Teen Programme courses are only shown inside the teen area.
+      .or("course_type.is.null,course_type.not.like.teen_%")
       .order("created_at", { ascending: true }),
     supabase
       .from("course_modules")

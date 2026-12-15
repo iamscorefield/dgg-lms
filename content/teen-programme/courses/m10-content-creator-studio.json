@@ -1,0 +1,5384 @@
+{
+  "slug": "teen-content-creator-studio",
+  "course": {
+    "title": "Content Creator Studio",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Video editing, photos and storytelling, with strong online-safety rules. Ages 10+.",
+    "full_description": "For kids and teens: become a content creator! Learn to tell great stories, take stunning photos, film and edit videos, design thumbnails and a 'channel look', and finish with your own mini series, premiered privately for your family.\n\nFor parents: a Main track in media skills with strong online-safety rules. Your child learns storytelling, scripting and storyboards; phone photography, light, framing and editing; filming, clear sound and video editing; copyright-safe music; thumbnails, titles, consistent branding and captions for accessibility. Nothing is posted publicly without your OK. Most social media and some editing apps are for ages 13+, so learners practise on their own devices and share only with family and class. We teach privacy habits: no faces of others without permission, no school names, uniforms, home addresses or locations in content. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Write scripts, storyboards and strong hooks",
+      "Take great photos with light and framing, and edit them",
+      "Film, record clear sound and edit videos",
+      "Use copyright-safe music and give credit",
+      "Design thumbnails, titles and a consistent channel look",
+      "Create a mini series safely, with a parent's OK for anything public"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Storytelling",
+      "summary": "What makes a great story, knowing your audience, writing a script, storyboards, and hooks: the first 3 seconds.",
+      "lessons": [
+        {
+          "title": "What makes a great story",
+          "slides": [
+            {
+              "title": "What makes a great story",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 1 · Lesson 1",
+                  "title": "What makes a great story",
+                  "subtitle": "Every great video is a great story first.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Name the parts of a story",
+                    "Explain why stories grab attention",
+                    "Plan a mini story"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Story parts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "What happens",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Beginning",
+                      "Meet the character and the world",
+                      "Ada wants to bake a cake"
+                    ],
+                    [
+                      "Middle",
+                      "A problem or challenge",
+                      "The oven breaks!"
+                    ],
+                    [
+                      "End",
+                      "How it's solved, and what changed",
+                      "She makes no-bake cake and wins a prize"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Great stories need a **character**, a **problem** and a **change**."
+                }
+              ]
+            },
+            {
+              "title": "Why stories work",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Stories make us feel something: laugh, worry, cheer",
+                    "We remember stories better than facts",
+                    "A problem makes us want to know what happens next"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "People have told stories for tens of thousands of years, from cave paintings to videos!"
+                }
+              ]
+            },
+            {
+              "title": "Story types for creators",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "How-to: 'How I made my own slime'",
+                    "Challenge: 'Can I build a tower from 20 cards?'",
+                    "Day in the life (no location details!)",
+                    "Review: 'Testing 3 pencil sharpeners'",
+                    "Mini drama or comedy sketch"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Even a how-to video has a story: you start with a problem and end with a result!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Story map",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Story map",
+                  "text": "Plan a mini story.",
+                  "steps": [
+                    "Choose a story type.",
+                    "Write a beginning, middle (problem) and end (change) in 3 sentences.",
+                    "Tell your story aloud to a family member in under 1 minute.",
+                    "Ask: what was their favourite part?"
+                  ],
+                  "deliverable": "Your 3-sentence story map and family feedback."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What makes a great story**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "cYqmNO6gr2Y",
+                  "caption": "Writing a story with beginning, middle, end - tutorial for kids — The Evelyn Winters Adventure"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name the parts of a story",
+                    "Explain why stories grab attention",
+                    "Plan a mini story"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Beginning, middle, end",
+                    "Character, problem, change",
+                    "Every video type has a story"
+                  ],
+                  "tips": [
+                    "A problem makes people keep watching."
+                  ],
+                  "next": "Next: Knowing your audience",
+                  "closing": "Storyteller! 📖"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What usually happens in the middle of a story?",
+              "options": [
+                "A problem or challenge",
+                "The end credits",
+                "Nothing",
+                "The title"
+              ],
+              "answer": 0,
+              "why": "The challenge."
+            },
+            {
+              "q": "What three things do great stories need?",
+              "options": [
+                "A character, a problem and a change",
+                "Music, lights and a camera",
+                "A title only",
+                "Lots of words"
+              ],
+              "answer": 0,
+              "why": "Character, problem, change."
+            },
+            {
+              "q": "Why do stories grab attention?",
+              "options": [
+                "They make us feel and want to know what happens",
+                "They're long",
+                "They have no problems",
+                "They're boring"
+              ],
+              "answer": 0,
+              "why": "Feelings and curiosity."
+            },
+            {
+              "q": "Does a how-to video have a story?",
+              "options": [
+                "Yes: problem to result",
+                "No",
+                "Only cartoons do",
+                "Only films do"
+              ],
+              "answer": 0,
+              "why": "Every video can."
+            },
+            {
+              "q": "Which detail should a 'day in the life' video avoid?",
+              "options": [
+                "Your location",
+                "Your hobbies",
+                "Your breakfast",
+                "Your drawings"
+              ],
+              "answer": 0,
+              "why": "Keep location private."
+            }
+          ]
+        },
+        {
+          "title": "Knowing your audience",
+          "slides": [
+            {
+              "title": "Knowing your audience",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 1 · Lesson 2",
+                  "title": "Knowing your audience",
+                  "subtitle": "Who are you making this for?",
+                  "minutes": 12,
+                  "objectives": [
+                    "Describe a target audience",
+                    "Match content to the audience",
+                    "Make content kind and safe"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your audience",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Your **audience** is the people you're making content for. Knowing them helps you choose the topic, words, length and style."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Audience",
+                    "Might like"
+                  ],
+                  "rows": [
+                    [
+                      "Younger kids",
+                      "Bright colours, simple words, short videos"
+                    ],
+                    [
+                      "Your classmates",
+                      "Challenges, games, jokes"
+                    ],
+                    [
+                      "Grandparents",
+                      "Clear speech, slower pace, family moments"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Audience card",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Who are they? (age, interests)",
+                    "What do they want? (learn, laugh, relax)",
+                    "How long will they watch?",
+                    "What words do they understand?"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Example card",
+                  "text": "'My audience: my cousins aged 8–11 who love football. They want funny skills videos under 2 minutes.'"
+                }
+              ]
+            },
+            {
+              "title": "Be kind and safe",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Never make fun of real people",
+                    "No content that could scare or upset younger viewers",
+                    "Your audience for now is family and class only"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Most social media apps are for ages 13+. In this course, we share only with family and class, and anything public needs a parent's OK."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Top creators often say they make content for 'one person', a clear picture of their ideal viewer!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Audience card",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Audience card",
+                  "text": "Make an audience card.",
+                  "steps": [
+                    "Choose an audience (family, cousins, classmates).",
+                    "Fill in the 4 audience questions.",
+                    "Write 3 video ideas they'd love.",
+                    "Ask one of them which idea they'd watch first."
+                  ],
+                  "deliverable": "Your audience card and 3 ideas."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Knowing your audience**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "OFWcSnRIAmc",
+                  "caption": "How to Write a Story for kids — sreehari sreelekha"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Describe a target audience",
+                    "Match content to the audience",
+                    "Make content kind and safe"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Audience = who you're making it for",
+                    "Match topic, words, length and style",
+                    "Kind content; family and class only"
+                  ],
+                  "tips": [
+                    "Make it for one clear person."
+                  ],
+                  "next": "Next: Writing a script",
+                  "closing": "Audience expert! 🎯"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an audience?",
+              "options": [
+                "The people you make content for",
+                "A camera",
+                "An editing app",
+                "A song"
+              ],
+              "answer": 0,
+              "why": "Your viewers."
+            },
+            {
+              "q": "What might younger kids like?",
+              "options": [
+                "Bright colours and simple words",
+                "Long lectures",
+                "Scary content",
+                "Tiny text"
+              ],
+              "answer": 0,
+              "why": "Simple and bright."
+            },
+            {
+              "q": "Who is your audience in this course?",
+              "options": [
+                "Family and class",
+                "The whole internet",
+                "Strangers",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Keep it private."
+            },
+            {
+              "q": "Is it OK to make fun of real people?",
+              "options": [
+                "No",
+                "Yes",
+                "Only celebrities",
+                "Only friends"
+              ],
+              "answer": 0,
+              "why": "Be kind."
+            },
+            {
+              "q": "Most social media apps are for ages…",
+              "options": [
+                "13+",
+                "5+",
+                "8+",
+                "Any age"
+              ],
+              "answer": 0,
+              "why": "13+."
+            }
+          ]
+        },
+        {
+          "title": "Writing a script",
+          "slides": [
+            {
+              "title": "Writing a script",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 1 · Lesson 3",
+                  "title": "Writing a script",
+                  "subtitle": "Plan what you'll say before you press record.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write a short video script",
+                    "Use a simple script format",
+                    "Read it aloud to check timing"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why script?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Fewer 'umms' and mistakes",
+                    "You don't forget important parts",
+                    "Your video is shorter and clearer"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "A **script** is the plan for what you'll **say** and **show**."
+                }
+              ]
+            },
+            {
+              "title": "Script format",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Section",
+                    "Say",
+                    "Show"
+                  ],
+                  "rows": [
+                    [
+                      "Hook (0–3s)",
+                      "'This tower is made from just 20 cards!'",
+                      "Finished tower close-up"
+                    ],
+                    [
+                      "Intro",
+                      "'Hi, I'm Ada. Let's build it.'",
+                      "Me at the table (no school uniform)"
+                    ],
+                    [
+                      "Steps",
+                      "'First, fold…'",
+                      "Hands folding cards"
+                    ],
+                    [
+                      "Ending",
+                      "'Would you try it? Tell me in class!'",
+                      "Tower falls (funny!)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write how you talk. Short sentences sound natural."
+                }
+              ]
+            },
+            {
+              "title": "Timing",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "About 150 spoken words ≈ 1 minute",
+                    "Read it aloud with a timer",
+                    "Cut anything that isn't needed"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many professional presenters read their scripts aloud several times before filming!"
+                },
+                {
+                  "type": "warning",
+                  "text": "Never say your full name, school, address or where you live in a script."
+                }
+              ]
+            },
+            {
+              "title": "Try it! My script",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My script",
+                  "text": "Write a 1-minute script.",
+                  "steps": [
+                    "Choose one of your video ideas.",
+                    "Write a script with hook, intro, steps and ending.",
+                    "Fill in both 'say' and 'show'.",
+                    "Read it aloud with a timer and cut it to about 1 minute."
+                  ],
+                  "deliverable": "Your 1-minute script."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Writing a script**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "dZaApaMxzs4",
+                  "caption": "How to Write a Script for YouTube Videos (Step-by-Step Beginner Guide) — Super Solve"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write a short video script",
+                    "Use a simple script format",
+                    "Read it aloud to check timing"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Scripts plan what you say and show",
+                    "Hook, intro, steps, ending",
+                    "About 150 words per minute"
+                  ],
+                  "tips": [
+                    "Write how you talk."
+                  ],
+                  "next": "Next: Storyboards",
+                  "closing": "Script writer! ✍️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a script plan?",
+              "options": [
+                "What you say and show",
+                "Only the music",
+                "Your password",
+                "The weather"
+              ],
+              "answer": 0,
+              "why": "Say + show."
+            },
+            {
+              "q": "About how many spoken words fit in 1 minute?",
+              "options": [
+                "150",
+                "10",
+                "1,000",
+                "5"
+              ],
+              "answer": 0,
+              "why": "Roughly 150."
+            },
+            {
+              "q": "What should you never say in a script?",
+              "options": [
+                "Your school and address",
+                "Your hobby",
+                "A fun fact",
+                "'Hello'"
+              ],
+              "answer": 0,
+              "why": "Keep private."
+            },
+            {
+              "q": "How should you write a script?",
+              "options": [
+                "How you talk, in short sentences",
+                "In very long sentences",
+                "In a secret code",
+                "Without words"
+              ],
+              "answer": 0,
+              "why": "Natural."
+            },
+            {
+              "q": "How do you check timing?",
+              "options": [
+                "Read it aloud with a timer",
+                "Guess",
+                "Ask a stranger",
+                "Skip it"
+              ],
+              "answer": 0,
+              "why": "Time it."
+            }
+          ]
+        },
+        {
+          "title": "Storyboards",
+          "slides": [
+            {
+              "title": "Storyboards",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 1 · Lesson 4",
+                  "title": "Storyboards",
+                  "subtitle": "Draw your video before you film it.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Draw a storyboard",
+                    "Plan shot types",
+                    "Link storyboard to script"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What's a storyboard?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **storyboard** is a comic-strip plan of your video: one box per shot."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Draw a box for each shot",
+                    "Sketch what the camera sees (stick figures are fine!)",
+                    "Write the words or sound under each box",
+                    "Add arrows for movement"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Shot types",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shot",
+                    "Shows",
+                    "Use for"
+                  ],
+                  "rows": [
+                    [
+                      "Wide",
+                      "The whole scene",
+                      "Showing where you are (indoors, no address!)"
+                    ],
+                    [
+                      "Medium",
+                      "A person from the waist up",
+                      "Talking to camera"
+                    ],
+                    [
+                      "Close-up",
+                      "Small details",
+                      "Hands, objects, reactions"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Mix shot types to keep viewers interested."
+                }
+              ]
+            },
+            {
+              "title": "From script to storyboard",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Each line of your script becomes 1–2 boxes",
+                    "Note the shot type in each box",
+                    "Check: does every shot help tell the story?"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Film studios storyboard their films before shooting. It saves lots of time and money!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Storyboard it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Storyboard it",
+                  "text": "Storyboard your script.",
+                  "steps": [
+                    "Draw 6–10 boxes.",
+                    "Sketch each shot from your script.",
+                    "Label each box wide, medium or close-up.",
+                    "Write the words under each box."
+                  ],
+                  "deliverable": "Your storyboard."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Storyboards**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "GHjgwqcj62E",
+                  "caption": "The Basics of Storyboarding in Under 5 Minutes - Film Camp for Kids & Youth Free Class Tutorials — Film Camp for Kids & Youth"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Draw a storyboard",
+                    "Plan shot types",
+                    "Link storyboard to script"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "One box per shot",
+                    "Wide, medium, close-up",
+                    "Every shot should help the story"
+                  ],
+                  "tips": [
+                    "Stick figures are perfect!"
+                  ],
+                  "next": "Next: Hooks: the first 3 seconds",
+                  "closing": "Storyboard artist! 🎞️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a storyboard?",
+              "options": [
+                "A comic-strip plan of your video",
+                "A wooden board",
+                "A script only",
+                "A thumbnail"
+              ],
+              "answer": 0,
+              "why": "Shot-by-shot plan."
+            },
+            {
+              "q": "Which shot shows small details?",
+              "options": [
+                "Close-up",
+                "Wide",
+                "Medium",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Close-ups for details."
+            },
+            {
+              "q": "Which shot shows the whole scene?",
+              "options": [
+                "Wide",
+                "Close-up",
+                "Medium",
+                "Selfie"
+              ],
+              "answer": 0,
+              "why": "Wide."
+            },
+            {
+              "q": "Why mix shot types?",
+              "options": [
+                "To keep viewers interested",
+                "To confuse them",
+                "It's required",
+                "To make it longer"
+              ],
+              "answer": 0,
+              "why": "Variety."
+            },
+            {
+              "q": "Do you need great drawing skills for storyboards?",
+              "options": [
+                "No, stick figures are fine",
+                "Yes",
+                "Only for films",
+                "Only for adults"
+              ],
+              "answer": 0,
+              "why": "Simple is fine."
+            }
+          ]
+        },
+        {
+          "title": "Hooks: the first 3 seconds",
+          "slides": [
+            {
+              "title": "Hooks: the first 3 seconds",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 1 · Lesson 5",
+                  "title": "Hooks: the first 3 seconds",
+                  "subtitle": "Grab attention straight away!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain why hooks matter",
+                    "Write different kinds of hooks",
+                    "Test which hook works best"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why hooks matter",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Viewers decide in the first few seconds whether to keep watching. A **hook** gives them a reason to stay."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many creators test several different openings to find the one that keeps people watching!"
+                }
+              ]
+            },
+            {
+              "title": "Hook types",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Question",
+                      "'Can a paper bridge hold a phone?'"
+                    ],
+                    [
+                      "Show the result first",
+                      "Start with the finished cake"
+                    ],
+                    [
+                      "Surprise",
+                      "'This trick looks impossible…'"
+                    ],
+                    [
+                      "Challenge",
+                      "'I have 60 seconds to draw a dragon!'"
+                    ],
+                    [
+                      "Bold claim",
+                      "'This is the easiest bread you'll ever make.'"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Honest hooks",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Your hook must match your video",
+                    "No fake promises or tricks (clickbait)",
+                    "Keep it kind: no shocking or scary hooks"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Clickbait breaks trust. If your hook promises something, deliver it!"
+                },
+                {
+                  "type": "tip",
+                  "text": "Write 3 hooks for every video, then pick the best."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Hook lab",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Hook lab",
+                  "text": "Write and test hooks.",
+                  "steps": [
+                    "Write 3 different hooks for your video.",
+                    "Say each one to a family member.",
+                    "Ask: 'Which one makes you want to watch more?'",
+                    "Update your script with the winner."
+                  ],
+                  "deliverable": "Your 3 hooks, the winner and family feedback."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Hooks: the first 3 seconds**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "UOs7t4-pmnw",
+                  "caption": "How to Use Hooks in the First 3 Seconds (2026) | Stop Scroll & Go Viral Guide — iUpdateDroid"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain why hooks matter",
+                    "Write different kinds of hooks",
+                    "Test which hook works best"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Viewers decide in seconds",
+                    "Question, result first, surprise, challenge, bold claim",
+                    "Honest hooks only"
+                  ],
+                  "tips": [
+                    "Write 3 hooks, pick the best."
+                  ],
+                  "next": "Next module: Photos",
+                  "closing": "Module 1 complete! You're a storytelling pro! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a hook?",
+              "options": [
+                "An opening that makes people keep watching",
+                "A fishing tool",
+                "The ending",
+                "A thumbnail"
+              ],
+              "answer": 0,
+              "why": "Grab attention."
+            },
+            {
+              "q": "Which is a 'question' hook?",
+              "options": [
+                "'Can a paper bridge hold a phone?'",
+                "'Bye!'",
+                "'Subscribe now'",
+                "'The end'"
+              ],
+              "answer": 0,
+              "why": "A question."
+            },
+            {
+              "q": "What is clickbait?",
+              "options": [
+                "A hook that makes fake promises",
+                "A good title",
+                "A camera",
+                "A storyboard"
+              ],
+              "answer": 0,
+              "why": "It breaks trust."
+            },
+            {
+              "q": "How many hooks should you write?",
+              "options": [
+                "About 3, then pick the best",
+                "Only 1",
+                "100",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Options help."
+            },
+            {
+              "q": "Must your hook match your video?",
+              "options": [
+                "Yes",
+                "No",
+                "Sometimes",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Deliver on it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Photos",
+      "summary": "Phone camera basics, light, framing a shot, editing photos, and captions.",
+      "lessons": [
+        {
+          "title": "Phone camera basics",
+          "slides": [
+            {
+              "title": "Phone camera basics",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 2 · Lesson 1",
+                  "title": "Phone camera basics",
+                  "subtitle": "Your phone is a powerful camera!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use focus, exposure and the grid",
+                    "Hold the camera steady",
+                    "Take photos safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Camera basics",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tool",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Tap to focus",
+                      "Makes your subject sharp"
+                    ],
+                    [
+                      "Exposure slider",
+                      "Makes the photo brighter or darker"
+                    ],
+                    [
+                      "Grid lines",
+                      "Helps you line things up"
+                    ],
+                    [
+                      "Lens cleaning",
+                      "Wipe the lens! Smudges make photos blurry"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Turn on the grid in your camera settings (ask a parent if you need help)."
+                }
+              ]
+            },
+            {
+              "title": "Steady shots",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Hold the phone with two hands",
+                    "Tuck your elbows into your body",
+                    "Lean on a wall or table",
+                    "Hold your breath gently as you tap"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Most phone cameras now have more megapixels than professional cameras did 20 years ago!"
+                }
+              ]
+            },
+            {
+              "title": "Safe photography",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Ask before photographing people",
+                    "Don't photograph other children without their parent's OK",
+                    "Avoid house numbers, street signs and school logos",
+                    "Turn off location tags (ask a parent)"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Photos can contain hidden location data. Ask a parent to switch off location tags in your camera settings."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Photo walk",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Photo walk",
+                  "text": "Take a photo walk at home.",
+                  "steps": [
+                    "Clean your lens and turn on the grid.",
+                    "Take 10 photos of objects around your home (no people without permission).",
+                    "Use tap to focus and the exposure slider in each.",
+                    "Choose your best 3."
+                  ],
+                  "deliverable": "Your best 3 photos."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Phone camera basics**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "_ZYGsx1i5L8",
+                  "caption": "13 Smartphone Photography tips & tricks — Jamie Windsor"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use focus, exposure and the grid",
+                    "Hold the camera steady",
+                    "Take photos safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Tap to focus, exposure, grid, clean lens",
+                    "Hold steady with two hands",
+                    "Ask permission; no location details"
+                  ],
+                  "tips": [
+                    "Wipe your lens!"
+                  ],
+                  "next": "Next: Light",
+                  "closing": "Camera ready! 📸"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does tapping the screen usually do?",
+              "options": [
+                "Focuses on that spot",
+                "Deletes the photo",
+                "Turns off the camera",
+                "Adds music"
+              ],
+              "answer": 0,
+              "why": "Tap to focus."
+            },
+            {
+              "q": "What does the exposure slider change?",
+              "options": [
+                "Brightness",
+                "Colour of the phone",
+                "Battery",
+                "Sound"
+              ],
+              "answer": 0,
+              "why": "Brighter or darker."
+            },
+            {
+              "q": "Why clean the lens?",
+              "options": [
+                "Smudges make photos blurry",
+                "It's shiny",
+                "No reason",
+                "To delete photos"
+              ],
+              "answer": 0,
+              "why": "Clear lens, clear photo."
+            },
+            {
+              "q": "What should you ask before photographing people?",
+              "options": [
+                "Permission",
+                "Their password",
+                "Their address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Always ask."
+            },
+            {
+              "q": "What can photos secretly contain?",
+              "options": [
+                "Location data",
+                "Music",
+                "Games",
+                "Passwords"
+              ],
+              "answer": 0,
+              "why": "Turn off location tags."
+            }
+          ]
+        },
+        {
+          "title": "Light",
+          "slides": [
+            {
+              "title": "Light",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 2 · Lesson 2",
+                  "title": "Light",
+                  "subtitle": "Light makes or breaks a photo.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use natural light",
+                    "Avoid harsh light and backlight",
+                    "Notice how light changes mood"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Natural light",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Soft, natural light** from a window is one of the best (and free!) lights for photos."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Face your subject towards a window",
+                    "Avoid direct midday sun (harsh shadows)",
+                    "Cloudy days give soft, even light",
+                    "Early morning and late afternoon light is warm and golden"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Common problems",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Problem",
+                    "Fix"
+                  ],
+                  "rows": [
+                    [
+                      "Subject is dark against a bright window (backlight)",
+                      "Turn around so the light is on their face"
+                    ],
+                    [
+                      "Harsh shadows",
+                      "Move to shade or near a window"
+                    ],
+                    [
+                      "Too dark",
+                      "Add a lamp or move to brighter light; avoid flash up close"
+                    ],
+                    [
+                      "Yellow or blue tint",
+                      "Use one kind of light, not a mix"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use a white paper or card to bounce light into shadows. That's a reflector!"
+                }
+              ]
+            },
+            {
+              "title": "Light and mood",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Bright, soft light feels happy and fresh",
+                    "Low, warm light feels cosy",
+                    "Strong shadows feel dramatic"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Photographers call the hour after sunrise and before sunset 'golden hour' because of the warm light!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Light lab",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Light lab",
+                  "text": "Experiment with light.",
+                  "steps": [
+                    "Photograph the same object in 4 places: by a window, in shade, under a lamp, with the window behind it.",
+                    "Compare the 4 photos.",
+                    "Try a white paper reflector.",
+                    "Write which light was best and why."
+                  ],
+                  "deliverable": "Your 4 light test photos and notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Light**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Z6mdrlXh06o",
+                  "caption": "Cell Phone Photography Using Natural Light — Tuts Sweet!"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use natural light",
+                    "Avoid harsh light and backlight",
+                    "Notice how light changes mood"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Soft window light is great",
+                    "Fix backlight, harsh shadows and darkness",
+                    "Light changes mood"
+                  ],
+                  "tips": [
+                    "White paper makes a great reflector."
+                  ],
+                  "next": "Next: Framing a shot",
+                  "closing": "Light master! 💡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which light is great for photos?",
+              "options": [
+                "Soft window light",
+                "Harsh midday sun",
+                "Total darkness",
+                "Flashing lights"
+              ],
+              "answer": 0,
+              "why": "Soft and natural."
+            },
+            {
+              "q": "What is backlight?",
+              "options": [
+                "Bright light behind the subject",
+                "A type of camera",
+                "A phone case",
+                "A filter"
+              ],
+              "answer": 0,
+              "why": "Light behind them."
+            },
+            {
+              "q": "How can you fix harsh shadows?",
+              "options": [
+                "Move to shade or near a window",
+                "Add more sun",
+                "Turn off the camera",
+                "Use more flash up close"
+              ],
+              "answer": 0,
+              "why": "Soften the light."
+            },
+            {
+              "q": "What is 'golden hour'?",
+              "options": [
+                "Warm light after sunrise and before sunset",
+                "Lunch time",
+                "Midnight",
+                "A jewellery shop"
+              ],
+              "answer": 0,
+              "why": "Warm, beautiful light."
+            },
+            {
+              "q": "What can a white paper do?",
+              "options": [
+                "Bounce light into shadows",
+                "Delete shadows forever",
+                "Charge your phone",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "DIY reflector."
+            }
+          ]
+        },
+        {
+          "title": "Framing a shot",
+          "slides": [
+            {
+              "title": "Framing a shot",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 2 · Lesson 3",
+                  "title": "Framing a shot",
+                  "subtitle": "Where you put things matters!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use the rule of thirds",
+                    "Use leading lines and clean backgrounds",
+                    "Try different angles"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Rule of thirds",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Imagine a **3×3 grid**. Put your subject on a line or where lines cross, not always in the middle."
+                },
+                {
+                  "type": "tip",
+                  "text": "Your camera grid shows these lines!"
+                }
+              ]
+            },
+            {
+              "title": "Composition tips",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Tip",
+                    "How"
+                  ],
+                  "rows": [
+                    [
+                      "Leading lines",
+                      "Use roads, fences or edges to lead the eye to your subject"
+                    ],
+                    [
+                      "Clean background",
+                      "Move clutter or change angle"
+                    ],
+                    [
+                      "Fill the frame",
+                      "Get closer to your subject"
+                    ],
+                    [
+                      "Space to look into",
+                      "Leave space in front of a face or moving thing"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "The rule of thirds has been used by painters for hundreds of years!"
+                }
+              ]
+            },
+            {
+              "title": "Angles",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Eye level**: natural and friendly",
+                    "**Low angle**: subject looks big and powerful",
+                    "**High angle**: subject looks small or cute",
+                    "**Bird's eye**: straight down, great for food and crafts"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Try it",
+                  "text": "Photograph a toy from eye level, low and high. Which feels most exciting?"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Frame it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Frame it",
+                  "text": "Practise framing.",
+                  "steps": [
+                    "Take 3 photos using the rule of thirds.",
+                    "Take the same 3 with the subject centred. Compare.",
+                    "Take one photo with leading lines.",
+                    "Photograph one object from 3 angles."
+                  ],
+                  "deliverable": "Your framing photos with notes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Framing a shot**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "qBWe2oHQzUg",
+                  "caption": "Smartphone Photography Tips: Learn Basic Composition & Rule of Thirds — J Amado Photography"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the rule of thirds",
+                    "Use leading lines and clean backgrounds",
+                    "Try different angles"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Rule of thirds",
+                    "Leading lines, clean backgrounds, fill the frame",
+                    "Eye level, low, high, bird's eye"
+                  ],
+                  "tips": [
+                    "Move your feet, not just the zoom."
+                  ],
+                  "next": "Next: Editing photos",
+                  "closing": "Framing pro! 🖼️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does the rule of thirds suggest?",
+              "options": [
+                "Place the subject on grid lines or crossings",
+                "Always centre everything",
+                "Cut off heads",
+                "Use only thirds of the battery"
+              ],
+              "answer": 0,
+              "why": "Off-centre on the grid."
+            },
+            {
+              "q": "What are leading lines?",
+              "options": [
+                "Lines that guide the eye to the subject",
+                "Queue lines",
+                "Phone cables",
+                "Grid lines only"
+              ],
+              "answer": 0,
+              "why": "Guide the eye."
+            },
+            {
+              "q": "A low angle makes a subject look…",
+              "options": [
+                "Big and powerful",
+                "Small and cute",
+                "Invisible",
+                "Blurry"
+              ],
+              "answer": 0,
+              "why": "Low = powerful."
+            },
+            {
+              "q": "Which angle is great for food and crafts?",
+              "options": [
+                "Bird's eye (straight down)",
+                "Upside down",
+                "From behind",
+                "Very far away"
+              ],
+              "answer": 0,
+              "why": "Top-down."
+            },
+            {
+              "q": "How can you get a clean background?",
+              "options": [
+                "Move clutter or change angle",
+                "Add more clutter",
+                "Use flash",
+                "Close your eyes"
+              ],
+              "answer": 0,
+              "why": "Keep it clean."
+            }
+          ]
+        },
+        {
+          "title": "Editing photos",
+          "slides": [
+            {
+              "title": "Editing photos",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 2 · Lesson 4",
+                  "title": "Editing photos",
+                  "subtitle": "Make good photos great.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Crop and straighten photos",
+                    "Adjust brightness, contrast and colour",
+                    "Edit honestly and subtly"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Basic edits",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Edit",
+                    "Does"
+                  ],
+                  "rows": [
+                    [
+                      "Crop",
+                      "Removes distractions; improves framing"
+                    ],
+                    [
+                      "Straighten",
+                      "Fixes tilted horizons"
+                    ],
+                    [
+                      "Brightness",
+                      "Lighter or darker"
+                    ],
+                    [
+                      "Contrast",
+                      "Difference between light and dark"
+                    ],
+                    [
+                      "Saturation",
+                      "How strong colours are"
+                    ],
+                    [
+                      "Sharpen",
+                      "Makes details crisper"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Your phone's built-in photo editor can do all of these! Free apps like Snapseed can too (with a parent's OK)."
+                }
+              ]
+            },
+            {
+              "title": "Less is more",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Small changes look natural",
+                    "Too much saturation looks fake",
+                    "Compare before and after often",
+                    "Keep the original"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional photographers often spend more time editing than shooting!"
+                }
+              ]
+            },
+            {
+              "title": "Honest editing",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "It's fine to fix light and colour",
+                    "Don't change people's faces or bodies",
+                    "Don't edit photos to trick people",
+                    "Ask before editing photos of others"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Filters that change how people look can make others feel bad about themselves. Real is beautiful!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Edit challenge",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Edit challenge",
+                  "text": "Edit your best photos.",
+                  "steps": [
+                    "Choose 3 of your photos.",
+                    "Crop, straighten and adjust each.",
+                    "Make a before-and-after for each.",
+                    "Write what you changed and why."
+                  ],
+                  "deliverable": "Your before-and-after edits."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Editing photos**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "YN2z23zE4lk",
+                  "caption": "How to Use Snapseed: Edit Photos on Your Phone (Step-by-Step Guide) — Guidr"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Crop and straighten photos",
+                    "Adjust brightness, contrast and colour",
+                    "Edit honestly and subtly"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Crop, straighten, brightness, contrast, saturation",
+                    "Small changes look natural",
+                    "Edit honestly"
+                  ],
+                  "tips": [
+                    "Compare before and after."
+                  ],
+                  "next": "Next: Captions",
+                  "closing": "Photo editor! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does cropping do?",
+              "options": [
+                "Removes distractions and improves framing",
+                "Adds music",
+                "Deletes the photo",
+                "Changes the file name"
+              ],
+              "answer": 0,
+              "why": "Trim the edges."
+            },
+            {
+              "q": "Too much saturation looks…",
+              "options": [
+                "Fake",
+                "Natural",
+                "Dark",
+                "Blurry"
+              ],
+              "answer": 0,
+              "why": "Overdone colours."
+            },
+            {
+              "q": "Is it OK to change people's faces to trick others?",
+              "options": [
+                "No",
+                "Yes",
+                "Only friends",
+                "Only celebrities"
+              ],
+              "answer": 0,
+              "why": "Edit honestly."
+            },
+            {
+              "q": "What should you keep when editing?",
+              "options": [
+                "The original",
+                "Nothing",
+                "Only filters",
+                "Only the edited version"
+              ],
+              "answer": 0,
+              "why": "Keep the original."
+            },
+            {
+              "q": "What does 'straighten' fix?",
+              "options": [
+                "Tilted horizons",
+                "Blurry faces",
+                "Low battery",
+                "Loud sound"
+              ],
+              "answer": 0,
+              "why": "Level it."
+            }
+          ]
+        },
+        {
+          "title": "Captions",
+          "slides": [
+            {
+              "title": "Captions",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 2 · Lesson 5",
+                  "title": "Captions",
+                  "subtitle": "The right words make photos shine.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write engaging photo captions",
+                    "Write alt text for accessibility",
+                    "Keep captions safe"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Great captions",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Tell the story",
+                      "'Three tries, one perfect pancake 🥞'"
+                    ],
+                    [
+                      "Ask a question",
+                      "'What would you name this cat?'"
+                    ],
+                    [
+                      "Share a fact",
+                      "'Sunflowers turn to follow the sun!'"
+                    ],
+                    [
+                      "Credit",
+                      "'Photo by Ada, edited in Snapseed'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "A good caption adds something the photo can't say on its own."
+                }
+              ]
+            },
+            {
+              "title": "Alt text",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Alt text** describes a picture for people who can't see it (screen readers read it aloud)."
+                },
+                {
+                  "type": "example",
+                  "title": "Alt text",
+                  "text": "'A golden pancake on a blue plate with strawberries on top.'"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Millions of people use screen readers. Alt text makes your work for everyone!"
+                }
+              ]
+            },
+            {
+              "title": "Caption safety",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "No full names, school, address or location",
+                    "No hashtags with your school or area",
+                    "Nothing unkind about anyone",
+                    "Check spelling"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Captions are seen by everyone who sees the photo. Keep them private and kind."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Caption it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Caption it",
+                  "text": "Write captions and alt text.",
+                  "steps": [
+                    "Choose your best 3 edited photos.",
+                    "Write a story, question or fact caption for each.",
+                    "Write alt text for each.",
+                    "Make a mini photo gallery (Canva or Slides) for your family."
+                  ],
+                  "deliverable": "Your gallery with captions and alt text."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Captions**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "m49WhsBqBWQ",
+                  "caption": "Why you should always caption & transcribe your videos & audio — Easy A11y Guide"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write engaging photo captions",
+                    "Write alt text for accessibility",
+                    "Keep captions safe"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Captions add story, questions or facts",
+                    "Alt text describes images for everyone",
+                    "No personal info in captions"
+                  ],
+                  "tips": [
+                    "Add what the photo can't say."
+                  ],
+                  "next": "Next module: Video",
+                  "closing": "Module 2 complete! You're a photo pro! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a good caption do?",
+              "options": [
+                "Adds something the photo can't say",
+                "Repeats the photo exactly",
+                "Shows your address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Adds meaning."
+            },
+            {
+              "q": "What is alt text?",
+              "options": [
+                "A description of an image for screen readers",
+                "A secret password",
+                "A font",
+                "A filter"
+              ],
+              "answer": 0,
+              "why": "Accessibility."
+            },
+            {
+              "q": "Which should NOT be in a caption?",
+              "options": [
+                "Your school name",
+                "A fun fact",
+                "A question",
+                "An emoji"
+              ],
+              "answer": 0,
+              "why": "Keep private."
+            },
+            {
+              "q": "Who uses screen readers?",
+              "options": [
+                "People who can't see the screen well",
+                "Only robots",
+                "Nobody",
+                "Only teachers"
+              ],
+              "answer": 0,
+              "why": "Accessibility matters."
+            },
+            {
+              "q": "Which is a question caption?",
+              "options": [
+                "'What would you name this cat?'",
+                "'Cat.'",
+                "'Photo 1'",
+                "'IMG_2045'"
+              ],
+              "answer": 0,
+              "why": "Engage viewers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Video",
+      "summary": "Planning your shots, filming with a phone, clear sound, editing basics, and text and music (copyright-safe).",
+      "lessons": [
+        {
+          "title": "Planning your shots",
+          "slides": [
+            {
+              "title": "Planning your shots",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 3 · Lesson 1",
+                  "title": "Planning your shots",
+                  "subtitle": "A shot list saves time and stress.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Make a shot list",
+                    "Plan B-roll",
+                    "Prepare your filming space"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Shot list",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "#",
+                    "Shot",
+                    "Type",
+                    "Done?"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Hook: finished tower",
+                      "Close-up",
+                      "☐"
+                    ],
+                    [
+                      "2",
+                      "Me introducing",
+                      "Medium",
+                      "☐"
+                    ],
+                    [
+                      "3",
+                      "Hands folding cards",
+                      "Close-up",
+                      "☐"
+                    ],
+                    [
+                      "4",
+                      "Tower falling",
+                      "Wide",
+                      "☐"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "A **shot list** turns your storyboard into a checklist for filming day."
+                }
+              ]
+            },
+            {
+              "title": "B-roll",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**B-roll** is extra footage that shows what you're talking about: hands working, objects, details."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Film extra close-ups",
+                    "Film things from 2–3 angles",
+                    "Film a few seconds before and after each action"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional editors say you can never have too much B-roll!"
+                }
+              ]
+            },
+            {
+              "title": "Prepare your space",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Tidy background (nothing personal: no letters, school items or house numbers)",
+                    "Good light (face a window)",
+                    "Quiet room",
+                    "Phone charged with storage space",
+                    "Permission from anyone appearing"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Film at home or in class with an adult's OK, never in public places alone."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Shot list",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Shot list",
+                  "text": "Plan your filming.",
+                  "steps": [
+                    "Turn your storyboard into a shot list.",
+                    "Add 5 B-roll shots.",
+                    "Prepare your filming space with the checklist.",
+                    "Do a 10-second test video."
+                  ],
+                  "deliverable": "Your shot list and test video."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Planning your shots**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "4zyZb5XyA5E",
+                  "caption": "10 B-Roll Shots Every Creator Should Film Once (B-roll Library Tutorial) — Natalia Kalinska"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make a shot list",
+                    "Plan B-roll",
+                    "Prepare your filming space"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Shot list = filming checklist",
+                    "B-roll shows what you're talking about",
+                    "Prepare space: tidy, private, bright, quiet"
+                  ],
+                  "tips": [
+                    "Film extra B-roll."
+                  ],
+                  "next": "Next: Filming with a phone",
+                  "closing": "Shot planner! 📋"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a shot list?",
+              "options": [
+                "A filming checklist",
+                "A list of injections",
+                "A music playlist",
+                "A grocery list"
+              ],
+              "answer": 0,
+              "why": "Plan your shots."
+            },
+            {
+              "q": "What is B-roll?",
+              "options": [
+                "Extra footage that shows what you're talking about",
+                "A bread roll",
+                "A mistake",
+                "The title"
+              ],
+              "answer": 0,
+              "why": "Supporting shots."
+            },
+            {
+              "q": "What shouldn't be in your background?",
+              "options": [
+                "Personal items like letters or school logos",
+                "A plant",
+                "A plain wall",
+                "A bookshelf"
+              ],
+              "answer": 0,
+              "why": "Protect privacy."
+            },
+            {
+              "q": "Why film a few seconds before and after actions?",
+              "options": [
+                "It gives room to edit",
+                "To waste storage",
+                "It's required",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Editing space."
+            },
+            {
+              "q": "Where should you film?",
+              "options": [
+                "At home or in class with an adult's OK",
+                "In public alone",
+                "At strangers' houses",
+                "Anywhere without asking"
+              ],
+              "answer": 0,
+              "why": "Safe places."
+            }
+          ]
+        },
+        {
+          "title": "Filming with a phone",
+          "slides": [
+            {
+              "title": "Filming with a phone",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 3 · Lesson 2",
+                  "title": "Filming with a phone",
+                  "subtitle": "Steady, bright and clear footage.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose landscape or portrait",
+                    "Film steady shots",
+                    "Use simple camera moves"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Landscape or portrait?",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Orientation",
+                    "Best for"
+                  ],
+                  "rows": [
+                    [
+                      "Landscape (sideways)",
+                      "TV, computer screens, most videos"
+                    ],
+                    [
+                      "Portrait (upright)",
+                      "Phone-first short videos"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Decide before you start, and keep it the same for the whole video!"
+                }
+              ]
+            },
+            {
+              "title": "Steady shots",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a tripod or lean the phone on books",
+                    "Hold with two hands, elbows in",
+                    "Walk slowly and smoothly if moving",
+                    "Lock focus and exposure (long-press on many phones)"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many phones have built-in stabilisation, but a steady hand still makes a big difference!"
+                }
+              ]
+            },
+            {
+              "title": "Simple moves",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Static**: phone doesn't move",
+                    "**Pan**: turn slowly left or right",
+                    "**Push in**: move slowly closer",
+                    "**Reveal**: start on one thing, move to show another"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Reveal shot",
+                  "text": "Start on a messy table, move up to show the finished project. Ta-da!"
+                },
+                {
+                  "type": "warning",
+                  "text": "Ask everyone in your shot for permission, and never film others secretly."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Film it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Film it",
+                  "text": "Film your shots.",
+                  "steps": [
+                    "Film all the shots on your shot list.",
+                    "Film your B-roll.",
+                    "Try one pan and one reveal.",
+                    "Watch it back and reshoot anything shaky or dark."
+                  ],
+                  "deliverable": "Your filmed clips."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Filming with a phone**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "3Wst1gTfnXU",
+                  "caption": "How To Shoot B-Roll Footage With Your Phone — Dee Nimmin"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose landscape or portrait",
+                    "Film steady shots",
+                    "Use simple camera moves"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Pick landscape or portrait and stick to it",
+                    "Steady: tripod, two hands, lock focus",
+                    "Static, pan, push in, reveal"
+                  ],
+                  "tips": [
+                    "Stack books as a tripod."
+                  ],
+                  "next": "Next: Clear sound",
+                  "closing": "Camera operator! 🎥"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which orientation suits most videos on computers?",
+              "options": [
+                "Landscape",
+                "Portrait",
+                "Upside down",
+                "Diagonal"
+              ],
+              "answer": 0,
+              "why": "Sideways for screens."
+            },
+            {
+              "q": "What is a pan?",
+              "options": [
+                "Turning slowly left or right",
+                "A cooking pot",
+                "Zooming wildly",
+                "Shaking the camera"
+              ],
+              "answer": 0,
+              "why": "Smooth turn."
+            },
+            {
+              "q": "How can you make a DIY tripod?",
+              "options": [
+                "Lean the phone on books",
+                "Throw the phone",
+                "Hold it with one finger",
+                "Use a pillow upside down"
+              ],
+              "answer": 0,
+              "why": "Stack books."
+            },
+            {
+              "q": "Is it OK to film people secretly?",
+              "options": [
+                "No",
+                "Yes",
+                "Only friends",
+                "Only family"
+              ],
+              "answer": 0,
+              "why": "Always ask."
+            },
+            {
+              "q": "What should you do after filming?",
+              "options": [
+                "Watch it back and reshoot bad clips",
+                "Delete everything",
+                "Post it publicly",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Check your footage."
+            }
+          ]
+        },
+        {
+          "title": "Clear sound",
+          "slides": [
+            {
+              "title": "Clear sound",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 3 · Lesson 3",
+                  "title": "Clear sound",
+                  "subtitle": "People forgive blurry video, but not bad sound!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Record clear voice audio",
+                    "Reduce background noise",
+                    "Test sound before filming"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why sound matters",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Viewers often stop watching if they can't hear clearly. **Good sound** matters as much as good pictures!"
+                }
+              ]
+            },
+            {
+              "title": "Clear sound tips",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Record in a quiet room (turn off fans and TV)",
+                    "Get the phone close to the speaker (about an arm's length or closer)",
+                    "Soft rooms are better: curtains, carpets and cushions absorb echo",
+                    "Speak clearly and a bit slower than normal",
+                    "Do a 5-second sound test first"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A wardrobe full of clothes is a great DIY sound booth for voiceovers!"
+                }
+              ]
+            },
+            {
+              "title": "Voiceovers",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Record your voice separately, then add it over video",
+                    "Read from your script",
+                    "Leave a 2-second pause before you start",
+                    "Re-record any mistakes"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many famous cartoon voices were recorded in small, padded booths to stop echoes!"
+                },
+                {
+                  "type": "warning",
+                  "text": "Only record people who agree to be recorded."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Sound test",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Sound test",
+                  "text": "Test and record sound.",
+                  "steps": [
+                    "Record the same sentence in 3 places: a big empty room, a bedroom, a wardrobe or under a blanket.",
+                    "Listen with headphones. Which is clearest?",
+                    "Record your script voiceover in the best place.",
+                    "Re-record any mistakes."
+                  ],
+                  "deliverable": "Your sound tests and voiceover."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Clear sound**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "CcZJEuTF0ec",
+                  "caption": "Record Better Sound With Your Smartphone — Dee Nimmin"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Record clear voice audio",
+                    "Reduce background noise",
+                    "Test sound before filming"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Sound matters as much as pictures",
+                    "Quiet, close, soft rooms",
+                    "Test first; voiceovers from your script"
+                  ],
+                  "tips": [
+                    "A wardrobe makes a great sound booth."
+                  ],
+                  "next": "Next: Editing basics",
+                  "closing": "Sound engineer! 🎙️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why does clear sound matter?",
+              "options": [
+                "Viewers stop watching if they can't hear",
+                "It doesn't",
+                "It saves battery",
+                "It changes colours"
+              ],
+              "answer": 0,
+              "why": "Sound keeps viewers."
+            },
+            {
+              "q": "Which room is best for recording?",
+              "options": [
+                "A quiet room with soft things",
+                "A big echoey hall",
+                "A noisy kitchen",
+                "Outside by a road"
+              ],
+              "answer": 0,
+              "why": "Soft and quiet."
+            },
+            {
+              "q": "How close should the phone be?",
+              "options": [
+                "About an arm's length or closer",
+                "Across the room",
+                "In another room",
+                "Outside"
+              ],
+              "answer": 0,
+              "why": "Close is clearer."
+            },
+            {
+              "q": "What is a voiceover?",
+              "options": [
+                "Your voice recorded separately and added over video",
+                "A singing contest",
+                "A loud noise",
+                "A type of camera"
+              ],
+              "answer": 0,
+              "why": "Narration."
+            },
+            {
+              "q": "What should you do before recording?",
+              "options": [
+                "A short sound test",
+                "Nothing",
+                "Turn on the fan",
+                "Shout"
+              ],
+              "answer": 0,
+              "why": "Test first."
+            }
+          ]
+        },
+        {
+          "title": "Editing basics",
+          "slides": [
+            {
+              "title": "Editing basics",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 3 · Lesson 4",
+                  "title": "Editing basics",
+                  "subtitle": "Turn clips into a story.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Import and arrange clips",
+                    "Trim and split clips",
+                    "Add simple transitions"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Editing apps",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Editing apps let you cut, arrange and polish your clips. Use the one your parent approves."
+                },
+                {
+                  "type": "warning",
+                  "text": "Many editing and social apps are 13+. Under 13? Use a built-in editor or an app your parent sets up, and never post from it without a parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Core skills",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Skill",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Import",
+                      "Bring your clips in"
+                    ],
+                    [
+                      "Arrange",
+                      "Put clips in story order"
+                    ],
+                    [
+                      "Trim",
+                      "Cut the start or end of a clip"
+                    ],
+                    [
+                      "Split",
+                      "Cut a clip into two pieces"
+                    ],
+                    [
+                      "Delete",
+                      "Remove mistakes"
+                    ],
+                    [
+                      "Transitions",
+                      "Smooth changes between clips"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Cut out pauses and 'umms'. Shorter feels faster and more fun!"
+                }
+              ]
+            },
+            {
+              "title": "Editing tips",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Follow your storyboard order",
+                    "Start with your hook!",
+                    "Use B-roll to cover jumps",
+                    "Keep transitions simple (a cut is often best)",
+                    "Watch the whole thing before exporting"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Editors often say 'the story is made in the edit'. Editing can totally change how a video feels!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! First edit",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "First edit",
+                  "text": "Edit your video.",
+                  "steps": [
+                    "Import your clips into a parent-approved editor.",
+                    "Arrange them in story order with the hook first.",
+                    "Trim pauses and mistakes.",
+                    "Add B-roll and one simple transition."
+                  ],
+                  "deliverable": "Your first edit (draft)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Editing basics**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "KYoCofR2TYY",
+                  "caption": "CapCut Video Editing Tutorial for Beginners — Kevin Stratvert"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Import and arrange clips",
+                    "Trim and split clips",
+                    "Add simple transitions"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Import, arrange, trim, split, delete",
+                    "Hook first; cut pauses",
+                    "Simple transitions; watch before exporting"
+                  ],
+                  "tips": [
+                    "A simple cut is often the best transition."
+                  ],
+                  "next": "Next: Text and music (copyright-safe)",
+                  "closing": "Video editor! ✂️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does 'trim' do?",
+              "options": [
+                "Cuts the start or end of a clip",
+                "Adds music",
+                "Changes the colour",
+                "Posts the video"
+              ],
+              "answer": 0,
+              "why": "Shorten clips."
+            },
+            {
+              "q": "What should come first in your edit?",
+              "options": [
+                "The hook",
+                "The ending",
+                "A long pause",
+                "The credits"
+              ],
+              "answer": 0,
+              "why": "Hook first."
+            },
+            {
+              "q": "How can B-roll help?",
+              "options": [
+                "It covers jumps between clips",
+                "It deletes clips",
+                "It adds noise",
+                "It doesn't"
+              ],
+              "answer": 0,
+              "why": "Smooth jumps."
+            },
+            {
+              "q": "Under 13, which editing app should you use?",
+              "options": [
+                "A built-in editor or one your parent sets up",
+                "Any app by lying about your age",
+                "A stranger's account",
+                "None ever"
+              ],
+              "answer": 0,
+              "why": "With a parent."
+            },
+            {
+              "q": "Which transition is often best?",
+              "options": [
+                "A simple cut",
+                "A spinning star",
+                "A 3D cube",
+                "Fireworks"
+              ],
+              "answer": 0,
+              "why": "Simple is clean."
+            }
+          ]
+        },
+        {
+          "title": "Text and music (copyright-safe)",
+          "slides": [
+            {
+              "title": "Text and music (copyright-safe)",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 3 · Lesson 5",
+                  "title": "Text and music (copyright-safe)",
+                  "subtitle": "Add finishing touches without breaking the rules.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Add readable on-screen text",
+                    "Choose copyright-safe music",
+                    "Give credit"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "On-screen text",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Big, bold, easy-to-read fonts",
+                    "High contrast: white text with a dark outline, or dark on light",
+                    "Keep it short: 3–7 words",
+                    "Leave it on screen long enough to read twice"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Put text away from the edges so it doesn't get cut off on different screens."
+                }
+              ]
+            },
+            {
+              "title": "Copyright",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Copyright** means songs, videos and images belong to the people who made them. You need permission to use them."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Safe",
+                    "Not safe"
+                  ],
+                  "rows": [
+                    [
+                      "Music you made yourself",
+                      "Popular songs from the radio or streaming"
+                    ],
+                    [
+                      "Free music libraries your tutor recommends (check the licence)",
+                      "Music from films or TV"
+                    ],
+                    [
+                      "Built-in sound effects in your editor",
+                      "Clips from other people's videos"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Video platforms can mute or remove videos that use copyrighted music!"
+                }
+              ]
+            },
+            {
+              "title": "Give credit",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add a credits line: 'Music: [title] by [artist], [licence]'",
+                    "Credit anyone who helped",
+                    "Some free music requires credit: read the rules"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "'No copyright intended' doesn't make it OK. If you don't have permission, don't use it."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Finishing touches",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Finishing touches",
+                  "text": "Add text and music.",
+                  "steps": [
+                    "Add a title and 2–3 text labels.",
+                    "Add copyright-safe music (your own or from an approved library).",
+                    "Keep the music quieter than your voice.",
+                    "Add a credits screen."
+                  ],
+                  "deliverable": "Your finished video with text, music and credits."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Text and music**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "j5_471mO14c",
+                  "caption": "CapCut Tutorial for Beginners (2026) – Full Video Editing Guide — Metics Media"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Add readable on-screen text",
+                    "Choose copyright-safe music",
+                    "Give credit"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Big, bold, short, high-contrast text",
+                    "Only copyright-safe music",
+                    "Give credit"
+                  ],
+                  "tips": [
+                    "Music quieter than your voice."
+                  ],
+                  "next": "Next module: Graphics and Thumbnails",
+                  "closing": "Module 3 complete! You make real videos! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes on-screen text readable?",
+              "options": [
+                "Big, bold, high contrast, short",
+                "Tiny and pale",
+                "Very long sentences",
+                "Moving very fast"
+              ],
+              "answer": 0,
+              "why": "Easy to read."
+            },
+            {
+              "q": "Which music is safe to use?",
+              "options": [
+                "Music you made or from an approved free library",
+                "Popular radio songs",
+                "Film music",
+                "Other people's videos"
+              ],
+              "answer": 0,
+              "why": "Copyright-safe."
+            },
+            {
+              "q": "Does 'no copyright intended' make it OK?",
+              "options": [
+                "No",
+                "Yes",
+                "Sometimes",
+                "Only for short clips"
+              ],
+              "answer": 0,
+              "why": "Permission is needed."
+            },
+            {
+              "q": "How loud should background music be?",
+              "options": [
+                "Quieter than your voice",
+                "Louder than your voice",
+                "Silent always",
+                "Maximum volume"
+              ],
+              "answer": 0,
+              "why": "Voice first."
+            },
+            {
+              "q": "What goes in a credits screen?",
+              "options": [
+                "Music title, artist and licence, and helpers",
+                "Your address",
+                "Your password",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Give credit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Graphics and Thumbnails",
+      "summary": "Thumbnails that get clicks, titles, your channel look, staying consistent, and captions for everyone.",
+      "lessons": [
+        {
+          "title": "Thumbnails that get clicks",
+          "slides": [
+            {
+              "title": "Thumbnails that get clicks",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 4 · Lesson 1",
+                  "title": "Thumbnails that get clicks",
+                  "subtitle": "A small picture with a big job.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what makes a strong thumbnail",
+                    "Design a thumbnail in Canva",
+                    "Keep thumbnails honest and safe"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Thumbnail tips",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "One clear subject (an object or your project)",
+                    "Big, bold text (3–4 words max)",
+                    "Bright, contrasting colours",
+                    "Clean background",
+                    "Readable when tiny"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Shrink your thumbnail to phone size. Can you still read it?"
+                }
+              ]
+            },
+            {
+              "title": "Make it in Canva",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a thumbnail template (1280 × 720 pixels)",
+                    "Add your best photo or a frame from your video",
+                    "Add a bold title",
+                    "Use your channel colours"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Canva accounts are 13+. Under 13, use it with a parent or through a school/education account."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Thumbnails are often the first thing viewers judge a video by!"
+                }
+              ]
+            },
+            {
+              "title": "Honest and safe",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Thumbnails must show what's really in the video",
+                    "No shocking or scary images",
+                    "Avoid your face if your parent prefers; your project can be the star!",
+                    "No school logos, uniforms or locations"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Project as star",
+                  "text": "A close-up of your slime with 'SLIME IN 60 SECONDS!' can be more eye-catching than a face!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Thumbnail design",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Thumbnail design",
+                  "text": "Design 2 thumbnails.",
+                  "steps": [
+                    "Design 2 different thumbnails for your video in Canva (with a parent's OK).",
+                    "Shrink them to phone size and check readability.",
+                    "Ask 3 family members which they'd click.",
+                    "Choose the winner."
+                  ],
+                  "deliverable": "Your 2 thumbnails and the winner."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Thumbnails that get clicks**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "8vtUIjSohlM",
+                  "caption": "Canva tutorial - How to make thumbnails with Canva — Podia"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what makes a strong thumbnail",
+                    "Design a thumbnail in Canva",
+                    "Keep thumbnails honest and safe"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "One subject, bold text, bright colours, clean background",
+                    "1280 × 720 template",
+                    "Honest, safe, readable when tiny"
+                  ],
+                  "tips": [
+                    "Check it at phone size."
+                  ],
+                  "next": "Next: Titles",
+                  "closing": "Thumbnail designer! 🖼️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How many words should thumbnail text have?",
+              "options": [
+                "3–4 at most",
+                "50",
+                "None ever",
+                "A full paragraph"
+              ],
+              "answer": 0,
+              "why": "Short and bold."
+            },
+            {
+              "q": "What size is a common video thumbnail?",
+              "options": [
+                "1280 × 720 pixels",
+                "10 × 10 pixels",
+                "A4 paper",
+                "1 × 1 pixel"
+              ],
+              "answer": 0,
+              "why": "Standard size."
+            },
+            {
+              "q": "Must a thumbnail show what's really in the video?",
+              "options": [
+                "Yes",
+                "No",
+                "Sometimes",
+                "Only for funny videos"
+              ],
+              "answer": 0,
+              "why": "Honesty."
+            },
+            {
+              "q": "Can your project be the star instead of your face?",
+              "options": [
+                "Yes",
+                "No",
+                "Only adults",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Projects shine too."
+            },
+            {
+              "q": "How do you check readability?",
+              "options": [
+                "Shrink it to phone size",
+                "Make it huge",
+                "Print it",
+                "Close your eyes"
+              ],
+              "answer": 0,
+              "why": "Test small."
+            }
+          ]
+        },
+        {
+          "title": "Titles",
+          "slides": [
+            {
+              "title": "Titles",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 4 · Lesson 2",
+                  "title": "Titles",
+                  "subtitle": "Words that make people curious.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Write clear, catchy titles",
+                    "Match titles to thumbnails",
+                    "Avoid clickbait"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Great titles",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Weak",
+                    "Strong"
+                  ],
+                  "rows": [
+                    [
+                      "'My video'",
+                      "'I Built a Tower From 20 Cards!'"
+                    ],
+                    [
+                      "'Slime'",
+                      "'Easy Slime in 60 Seconds (No Glue!)'"
+                    ],
+                    [
+                      "'Drawing'",
+                      "'Can I Draw a Dragon in 1 Minute?'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Strong titles are **clear**, **specific** and make people **curious**."
+                }
+              ]
+            },
+            {
+              "title": "Title formulas",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "'How to ___ in ___ minutes'",
+                    "'I tried ___ for 7 days'",
+                    "'Can I ___?'",
+                    "'3 easy ways to ___'"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Title and thumbnail should work together, not say the exact same thing."
+                }
+              ]
+            },
+            {
+              "title": "Avoid clickbait",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Don't promise what the video doesn't deliver",
+                    "No ALL CAPS shouting everywhere",
+                    "No fake urgency: 'WATCH BEFORE IT'S DELETED!'"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Viewers who feel tricked often stop watching quickly, so clickbait can backfire!"
+                },
+                {
+                  "type": "warning",
+                  "text": "Never put your full name, school or location in a title."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Title workshop",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Title workshop",
+                  "text": "Write great titles.",
+                  "steps": [
+                    "Write 5 titles for your video using the formulas.",
+                    "Check each: clear, specific, curious, honest?",
+                    "Pair your best title with your winning thumbnail.",
+                    "Ask family which combo they'd click."
+                  ],
+                  "deliverable": "Your 5 titles and chosen combo."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Titles**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "nLfrMg6JNy4",
+                  "caption": "How to Make The Best Thumbnails Using Canva — Zane Hoyer"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Write clear, catchy titles",
+                    "Match titles to thumbnails",
+                    "Avoid clickbait"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Clear, specific, curious",
+                    "Use title formulas",
+                    "Honest titles only"
+                  ],
+                  "tips": [
+                    "Title + thumbnail = a team."
+                  ],
+                  "next": "Next: Your channel look",
+                  "closing": "Title master! 🏷️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which title is strongest?",
+              "options": [
+                "'I Built a Tower From 20 Cards!'",
+                "'My video'",
+                "'Video 1'",
+                "'Untitled'"
+              ],
+              "answer": 0,
+              "why": "Specific and curious."
+            },
+            {
+              "q": "What should title and thumbnail do?",
+              "options": [
+                "Work together",
+                "Say exactly the same thing",
+                "Be unrelated",
+                "Be blank"
+              ],
+              "answer": 0,
+              "why": "Team up."
+            },
+            {
+              "q": "What is clickbait?",
+              "options": [
+                "Promising what the video doesn't deliver",
+                "A good title",
+                "A thumbnail size",
+                "A camera move"
+              ],
+              "answer": 0,
+              "why": "Breaks trust."
+            },
+            {
+              "q": "What should never be in a title?",
+              "options": [
+                "Your school or location",
+                "A question",
+                "A number",
+                "An action word"
+              ],
+              "answer": 0,
+              "why": "Privacy."
+            },
+            {
+              "q": "Which is a title formula?",
+              "options": [
+                "'Can I ___?'",
+                "'Untitled'",
+                "'IMG_001'",
+                "'Hello'"
+              ],
+              "answer": 0,
+              "why": "Curiosity."
+            }
+          ]
+        },
+        {
+          "title": "Your channel look",
+          "slides": [
+            {
+              "title": "Your channel look",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 4 · Lesson 3",
+                  "title": "Your channel look",
+                  "subtitle": "Create a style people recognise.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose a channel name safely",
+                    "Pick brand colours and fonts",
+                    "Make a simple logo"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "A safe channel name",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Creative, not your real full name",
+                    "No school, age, birthday or location",
+                    "Easy to say and spell",
+                    "Kind and fun"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Safe names",
+                  "text": "'CardTowerCrafts', 'SlimeLabZee', 'DoodleRocket'"
+                },
+                {
+                  "type": "warning",
+                  "text": "This is a practice 'channel look' for your portfolio. Creating real social accounts needs a parent's OK and must follow age rules (usually 13+)."
+                }
+              ]
+            },
+            {
+              "title": "Brand kit",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Choose"
+                  ],
+                  "rows": [
+                    [
+                      "Colours",
+                      "2–3 colours that match your vibe"
+                    ],
+                    [
+                      "Fonts",
+                      "1 bold font for titles, 1 simple font for text"
+                    ],
+                    [
+                      "Logo",
+                      "A simple icon or your channel name"
+                    ],
+                    [
+                      "Style",
+                      "Fun, calm, techy, cosy…"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "In Canva, a Brand Kit stores your colours, fonts and logo (some features may need a paid plan, so a simple style sheet works too!)."
+                }
+              ]
+            },
+            {
+              "title": "Logo tips",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Simple shapes",
+                    "Readable when small",
+                    "Works in one colour too",
+                    "Original: don't copy other brands"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many famous logos are very simple, so people recognise them instantly!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Channel kit",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Channel kit",
+                  "text": "Design your channel look.",
+                  "steps": [
+                    "Choose a safe channel name.",
+                    "Pick 2–3 colours and 2 fonts.",
+                    "Design a simple logo.",
+                    "Make a one-page style sheet."
+                  ],
+                  "deliverable": "Your channel style sheet."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Your channel look**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "3b6thkp9Mbk",
+                  "caption": "How to Setup Your Canva Brand Kit (2025) | Logos, Colours, Fonts, Brand Imagery & More — Brenda Cadman, Canva Verified Expert"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose a channel name safely",
+                    "Pick brand colours and fonts",
+                    "Make a simple logo"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Safe, creative channel name",
+                    "Colours, fonts, logo, style",
+                    "Simple, readable, original logo"
+                  ],
+                  "tips": [
+                    "Simple logos are memorable."
+                  ],
+                  "next": "Next: Staying consistent",
+                  "closing": "Brand builder! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which channel name is safest?",
+              "options": [
+                "'DoodleRocket'",
+                "'AdaOkafor_LagosSchool'",
+                "'Ada_12_Ikeja'",
+                "Your full name and birthday"
+              ],
+              "answer": 0,
+              "why": "Creative and private."
+            },
+            {
+              "q": "How many brand colours is good to start?",
+              "options": [
+                "2–3",
+                "20",
+                "0",
+                "100"
+              ],
+              "answer": 0,
+              "why": "Keep it simple."
+            },
+            {
+              "q": "What makes a good logo?",
+              "options": [
+                "Simple and readable when small",
+                "Very detailed",
+                "Copied from a brand",
+                "Tiny text only"
+              ],
+              "answer": 0,
+              "why": "Simple wins."
+            },
+            {
+              "q": "Creating real social accounts needs…",
+              "options": [
+                "A parent's OK and following age rules",
+                "Nothing",
+                "A stranger's help",
+                "A fake age"
+              ],
+              "answer": 0,
+              "why": "Parent's OK."
+            },
+            {
+              "q": "Should you copy other brands' logos?",
+              "options": [
+                "No, be original",
+                "Yes",
+                "Only famous ones",
+                "Only colours"
+              ],
+              "answer": 0,
+              "why": "Original only."
+            }
+          ]
+        },
+        {
+          "title": "Staying consistent",
+          "slides": [
+            {
+              "title": "Staying consistent",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 4 · Lesson 4",
+                  "title": "Staying consistent",
+                  "subtitle": "Consistency builds trust and recognition.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use templates",
+                    "Keep a consistent style",
+                    "Plan a simple content schedule"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why consistency?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "When your videos look and sound similar, people **recognise** your work instantly."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Same colours and fonts",
+                    "Similar thumbnail layout",
+                    "Same intro or catchphrase",
+                    "Same ending"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Templates",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make a thumbnail template: same layout, swap the photo and title",
+                    "Make an intro card template",
+                    "Make an end card template"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Templates save time. Make it once, reuse it forever!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many popular creators use the same thumbnail layout for years!"
+                }
+              ]
+            },
+            {
+              "title": "A healthy schedule",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a realistic schedule (e.g. one project every 2 weeks)",
+                    "Schoolwork, sleep and play come first",
+                    "Take breaks",
+                    "Quality beats quantity"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Creating should be fun. If it ever feels stressful or someone online is unkind, take a break and talk to a trusted adult."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Template pack",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Template pack",
+                  "text": "Make your template pack.",
+                  "steps": [
+                    "Make a thumbnail template in your brand style.",
+                    "Make an intro card and an end card.",
+                    "Write your catchphrase.",
+                    "Plan a realistic 4-week schedule (school first!)."
+                  ],
+                  "deliverable": "Your template pack and schedule."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Staying consistent**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "1GIAmPD7dv0",
+                  "caption": "Canva: Styles Color & Font — Black Creek Sharables"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use templates",
+                    "Keep a consistent style",
+                    "Plan a simple content schedule"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Consistency = recognition",
+                    "Templates save time",
+                    "Healthy, realistic schedules"
+                  ],
+                  "tips": [
+                    "Make it once, reuse forever."
+                  ],
+                  "next": "Next: Captions for everyone",
+                  "closing": "Consistency champ! 🔁"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why be consistent?",
+              "options": [
+                "People recognise your work",
+                "It's boring",
+                "It's required",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Recognition."
+            },
+            {
+              "q": "What do templates do?",
+              "options": [
+                "Save time with reusable designs",
+                "Delete videos",
+                "Change your name",
+                "Add viruses"
+              ],
+              "answer": 0,
+              "why": "Reuse!"
+            },
+            {
+              "q": "What comes before creating?",
+              "options": [
+                "Schoolwork, sleep and play",
+                "Nothing",
+                "Posting every hour",
+                "Staying up late"
+              ],
+              "answer": 0,
+              "why": "Balance."
+            },
+            {
+              "q": "Quality or quantity?",
+              "options": [
+                "Quality beats quantity",
+                "Quantity always",
+                "Neither",
+                "Only speed"
+              ],
+              "answer": 0,
+              "why": "Quality."
+            },
+            {
+              "q": "If creating feels stressful, you should…",
+              "options": [
+                "Take a break and talk to a trusted adult",
+                "Work harder",
+                "Hide it",
+                "Stop sleeping"
+              ],
+              "answer": 0,
+              "why": "Look after yourself."
+            }
+          ]
+        },
+        {
+          "title": "Captions for everyone",
+          "slides": [
+            {
+              "title": "Captions for everyone",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 4 · Lesson 5",
+                  "title": "Captions for everyone",
+                  "subtitle": "Make your videos accessible.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain why captions matter",
+                    "Add captions to a video",
+                    "Check captions for accuracy"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why captions?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "People who are deaf or hard of hearing",
+                    "Viewers watching with the sound off",
+                    "People learning a new language",
+                    "Noisy places"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "**Captions** turn speech into text on screen so **everyone** can enjoy your video."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many people watch videos with the sound off, so captions help almost everyone!"
+                }
+              ]
+            },
+            {
+              "title": "Adding captions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Many editors can auto-generate captions",
+                    "Always check and fix mistakes, especially names and words that sound alike",
+                    "Keep lines short (1–2 lines on screen)",
+                    "Make sure they don't cover important things"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Your script makes captioning easy. You already have the words!"
+                }
+              ]
+            },
+            {
+              "title": "Accessible videos",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Captions on",
+                    "Clear, high-contrast text",
+                    "Describe important sounds: [laughs], [music]",
+                    "Don't rely only on colour to explain things",
+                    "Speak clearly"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Sound labels",
+                  "text": "'[tower crashes] Oh no! [laughs]'"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Caption it",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Caption it",
+                  "text": "Caption your video.",
+                  "steps": [
+                    "Add captions to your video (auto or typed).",
+                    "Fix every mistake.",
+                    "Add at least one sound label.",
+                    "Watch with the sound off. Does it still make sense?"
+                  ],
+                  "deliverable": "Your captioned video."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Captions for everyone**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "1Jrk9irbNAE",
+                  "caption": "Accessible communications: Why captions matter — MSFTEnable"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain why captions matter",
+                    "Add captions to a video",
+                    "Check captions for accuracy"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Captions help everyone",
+                    "Auto-captions need checking",
+                    "Sound labels and clear text"
+                  ],
+                  "tips": [
+                    "Watch it with sound off."
+                  ],
+                  "next": "Next module: Your Showreel",
+                  "closing": "Module 4 complete! Your content looks pro and works for everyone! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who do captions help?",
+              "options": [
+                "Almost everyone, including deaf viewers",
+                "Nobody",
+                "Only teachers",
+                "Only robots"
+              ],
+              "answer": 0,
+              "why": "Accessibility for all."
+            },
+            {
+              "q": "What must you do with auto-captions?",
+              "options": [
+                "Check and fix mistakes",
+                "Trust them completely",
+                "Delete them",
+                "Make them tiny"
+              ],
+              "answer": 0,
+              "why": "Always check."
+            },
+            {
+              "q": "What is a sound label?",
+              "options": [
+                "Text like [music] or [laughs]",
+                "A sticker",
+                "A song title",
+                "A file name"
+              ],
+              "answer": 0,
+              "why": "Describes sounds."
+            },
+            {
+              "q": "How many caption lines should be on screen?",
+              "options": [
+                "1–2",
+                "10",
+                "20",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Short lines."
+            },
+            {
+              "q": "How can you test your captions?",
+              "options": [
+                "Watch with the sound off",
+                "Turn up the volume",
+                "Close your eyes",
+                "Skip it"
+              ],
+              "answer": 0,
+              "why": "Sound-off test."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Your Showreel",
+      "summary": "Plan a mini series, create, edit, get feedback, and a private premiere for family.",
+      "lessons": [
+        {
+          "title": "Plan a mini series",
+          "slides": [
+            {
+              "title": "Plan a mini series",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 5 · Lesson 1",
+                  "title": "Plan a mini series",
+                  "subtitle": "Three episodes, one big idea!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a 3-episode mini series",
+                    "Keep a theme across episodes",
+                    "Plan safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Mini series ideas",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "'Craft Challenge': 3 crafts, 3 episodes",
+                    "'Kitchen Science': 3 safe experiments (with an adult!)",
+                    "'Draw With Me': 3 characters",
+                    "'Review Squad': 3 books or games",
+                    "'How It's Made at Home': 3 DIY projects"
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "A **series** keeps one theme so viewers know what to expect."
+                }
+              ]
+            },
+            {
+              "title": "Series plan",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Plan",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Series name",
+                      "'Kitchen Science Lab'"
+                    ],
+                    [
+                      "Episode 1",
+                      "Lava lamp in a bottle"
+                    ],
+                    [
+                      "Episode 2",
+                      "Rainbow milk"
+                    ],
+                    [
+                      "Episode 3",
+                      "Balloon rocket"
+                    ],
+                    [
+                      "Length",
+                      "1–2 minutes each"
+                    ],
+                    [
+                      "Same intro/outro",
+                      "Yes, from your templates"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Each episode can end with a teaser for the next!"
+                }
+              ]
+            },
+            {
+              "title": "Plan safely",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Adult supervision for any experiments or cooking",
+                    "Permission from anyone appearing",
+                    "No personal info, school or location",
+                    "Parent agrees with the plan"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many TV shows started as short web series!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Series plan",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Series plan",
+                  "text": "Plan your mini series.",
+                  "steps": [
+                    "Choose a theme.",
+                    "Plan 3 episodes with one-line descriptions.",
+                    "Write a script and storyboard for Episode 1.",
+                    "Get your parent's OK for the plan."
+                  ],
+                  "deliverable": "Your series plan and Episode 1 script and storyboard."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Plan a mini series**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "WAamGGjiH38",
+                  "caption": "How to Write a Video Script + Free Scripting Template — Ryan Snaadt"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a 3-episode mini series",
+                    "Keep a theme across episodes",
+                    "Plan safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "One theme, 3 episodes",
+                    "Same intro/outro; teasers between episodes",
+                    "Plan safely with a parent's OK"
+                  ],
+                  "tips": [
+                    "End with a teaser."
+                  ],
+                  "next": "Next: Create",
+                  "closing": "Series creator! 📺"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a series keep the same?",
+              "options": [
+                "The theme",
+                "Nothing",
+                "Only the music",
+                "The number of words"
+              ],
+              "answer": 0,
+              "why": "One theme."
+            },
+            {
+              "q": "How long should each episode be?",
+              "options": [
+                "1–2 minutes",
+                "2 hours",
+                "5 seconds",
+                "All day"
+              ],
+              "answer": 0,
+              "why": "Short and focused."
+            },
+            {
+              "q": "What should you add at the end of an episode?",
+              "options": [
+                "A teaser for the next",
+                "Your address",
+                "Nothing ever",
+                "A password"
+              ],
+              "answer": 0,
+              "why": "Keep them curious."
+            },
+            {
+              "q": "Who should supervise experiments?",
+              "options": [
+                "An adult",
+                "Nobody",
+                "A younger sibling",
+                "An online friend"
+              ],
+              "answer": 0,
+              "why": "Safety first."
+            },
+            {
+              "q": "Who must agree with your plan?",
+              "options": [
+                "Your parent",
+                "Strangers",
+                "Nobody",
+                "Online fans"
+              ],
+              "answer": 0,
+              "why": "Parent's OK."
+            }
+          ]
+        },
+        {
+          "title": "Create",
+          "slides": [
+            {
+              "title": "Create",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 5 · Lesson 2",
+                  "title": "Create",
+                  "subtitle": "Lights, camera, action!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Film all 3 episodes",
+                    "Use shot lists and B-roll",
+                    "Stay organised"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Filming days",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use your shot list for each episode",
+                    "Film all the same kind of shot together to save time",
+                    "Film plenty of B-roll",
+                    "Check light and sound before each session"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Film Episode 1 first, review it, then use what you learned for Episodes 2 and 3."
+                }
+              ]
+            },
+            {
+              "title": "Get creative",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Idea",
+                    "Why"
+                  ],
+                  "rows": [
+                    [
+                      "Interesting angles",
+                      "Keeps it fresh"
+                    ],
+                    [
+                      "A reveal shot",
+                      "Builds excitement"
+                    ],
+                    [
+                      "Close-up reactions",
+                      "Shows feelings"
+                    ],
+                    [
+                      "Creative B-roll",
+                      "Makes it look pro"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many creators say their best ideas came from experimenting on set!"
+                }
+              ]
+            },
+            {
+              "title": "Stay organised",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Name files: 'S1E1-shot3'",
+                    "Back up your clips",
+                    "Tick off your shot lists",
+                    "Keep notes of what to fix"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Keep all clips private on your device or a parent-approved storage. Don't upload anywhere public."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Film the series",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Film the series",
+                  "text": "Film your mini series.",
+                  "steps": [
+                    "Film Episode 1 and review it.",
+                    "Film Episodes 2 and 3.",
+                    "Capture B-roll for each.",
+                    "Organise and back up your files."
+                  ],
+                  "deliverable": "Your filmed clips for 3 episodes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Create**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "6Oud3sw21Bw",
+                  "caption": "BORING VS CREATIVE Smartphone Broll | Mobile Filmmaking Tips For Beginners — Learn Online Video"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Film all 3 episodes",
+                    "Use shot lists and B-roll",
+                    "Stay organised"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Shot lists, B-roll, check light and sound",
+                    "Try creative angles and reveals",
+                    "Name, back up and keep private"
+                  ],
+                  "tips": [
+                    "Review Episode 1 before filming the rest."
+                  ],
+                  "next": "Next: Edit",
+                  "closing": "Creator at work! 🎬"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why film Episode 1 first and review it?",
+              "options": [
+                "To learn and improve the next ones",
+                "To delete it",
+                "It's required",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Learn as you go."
+            },
+            {
+              "q": "What's a good file name?",
+              "options": [
+                "'S1E1-shot3'",
+                "'video'",
+                "'asdfgh'",
+                "'1'"
+              ],
+              "answer": 0,
+              "why": "Clear and organised."
+            },
+            {
+              "q": "Where should you keep clips?",
+              "options": [
+                "Private, on your device or approved storage",
+                "Public websites",
+                "Strangers' drives",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Keep private."
+            },
+            {
+              "q": "What makes footage look pro?",
+              "options": [
+                "Creative B-roll and angles",
+                "Shaky shots",
+                "Dark rooms",
+                "No planning"
+              ],
+              "answer": 0,
+              "why": "B-roll and angles."
+            },
+            {
+              "q": "What should you check before filming?",
+              "options": [
+                "Light and sound",
+                "Your passwords",
+                "The weather in another country",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Check basics."
+            }
+          ]
+        },
+        {
+          "title": "Edit",
+          "slides": [
+            {
+              "title": "Edit",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 5 · Lesson 3",
+                  "title": "Edit",
+                  "subtitle": "Polish your episodes until they shine.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Edit 3 consistent episodes",
+                    "Add text, music and captions",
+                    "Export in good quality"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Edit checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Hook in the first 3 seconds",
+                    "Pauses and mistakes cut",
+                    "B-roll covering jumps",
+                    "Same intro and outro",
+                    "Readable text",
+                    "Copyright-safe music, quieter than voices",
+                    "Captions checked",
+                    "Credits screen"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Consistency",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use your templates for every episode",
+                    "Same fonts, colours and music style",
+                    "Similar length",
+                    "Episode numbers in titles: 'Kitchen Science Lab #1'"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Edit all three, then watch them back to back. Do they feel like one series?"
+                }
+              ]
+            },
+            {
+              "title": "Export",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Export in 1080p if possible",
+                    "Name files clearly",
+                    "Watch the exported file all the way through",
+                    "Keep your project files in case you need to fix something"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "1080p means 1080 pixels tall, called 'Full HD'!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Final edits",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Final edits",
+                  "text": "Edit your series.",
+                  "steps": [
+                    "Edit all 3 episodes using the checklist.",
+                    "Use your templates.",
+                    "Add thumbnails and titles for each.",
+                    "Export and watch all 3 back to back."
+                  ],
+                  "deliverable": "Your 3 finished episodes with thumbnails and titles."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Edit**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "artCp7Tq9Ck",
+                  "caption": "How to Edit Videos in CapCut for Beginners (2026) | Step-by-Step Tutorial — BloxivoRealm"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Edit 3 consistent episodes",
+                    "Add text, music and captions",
+                    "Export in good quality"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Use the edit checklist",
+                    "Consistent templates and style",
+                    "Export 1080p and check"
+                  ],
+                  "tips": [
+                    "Watch all 3 back to back."
+                  ],
+                  "next": "Next: Feedback",
+                  "closing": "Series editor! 🎞️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should come in the first 3 seconds?",
+              "options": [
+                "The hook",
+                "The credits",
+                "A long pause",
+                "A black screen"
+              ],
+              "answer": 0,
+              "why": "Hook first."
+            },
+            {
+              "q": "What does 1080p mean?",
+              "options": [
+                "Full HD video, 1080 pixels tall",
+                "1080 photos",
+                "A file name",
+                "A type of music"
+              ],
+              "answer": 0,
+              "why": "Full HD."
+            },
+            {
+              "q": "How do you keep a series consistent?",
+              "options": [
+                "Use the same templates and style",
+                "Change everything each time",
+                "Use random fonts",
+                "Skip intros"
+              ],
+              "answer": 0,
+              "why": "Templates."
+            },
+            {
+              "q": "What should you do after exporting?",
+              "options": [
+                "Watch the whole file",
+                "Delete it",
+                "Post it publicly straight away",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Always check."
+            },
+            {
+              "q": "Why keep project files?",
+              "options": [
+                "To fix things later",
+                "To use storage",
+                "No reason",
+                "To share passwords"
+              ],
+              "answer": 0,
+              "why": "Fix later."
+            }
+          ]
+        },
+        {
+          "title": "Feedback",
+          "slides": [
+            {
+              "title": "Feedback",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 5 · Lesson 4",
+                  "title": "Feedback",
+                  "subtitle": "Kind, helpful feedback makes your work better.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Give kind, specific feedback",
+                    "Receive feedback well",
+                    "Improve your work"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Giving feedback",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Step",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Something you liked",
+                      "'Your hook made me laugh!'"
+                    ],
+                    [
+                      "Something to improve",
+                      "'The music was a bit loud in Episode 2.'"
+                    ],
+                    [
+                      "A suggestion",
+                      "'Maybe add captions to the intro?'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "lead",
+                  "text": "Good feedback is **kind**, **specific** and **helpful**."
+                }
+              ]
+            },
+            {
+              "title": "Receiving feedback",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Listen without arguing",
+                    "Say thank you",
+                    "Ask questions if you're not sure",
+                    "You choose which ideas to use"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional creators and filmmakers always get feedback before releasing their work!"
+                }
+              ]
+            },
+            {
+              "title": "Improve it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "List all feedback",
+                    "Choose the top 3 changes",
+                    "Make them",
+                    "Compare before and after"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Only get feedback from family, your tutor and class. If anyone is ever unkind, tell a trusted adult."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Feedback round",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Feedback round",
+                  "text": "Give and get feedback.",
+                  "steps": [
+                    "Show your series to your tutor, class or family.",
+                    "Collect feedback using liked / improve / suggest.",
+                    "Give kind feedback on a classmate's series.",
+                    "Make your top 3 improvements."
+                  ],
+                  "deliverable": "Your feedback notes and improved episodes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Feedback**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "-THUz6E2fRk",
+                  "caption": "How to Give Feedback｜Tips for both Kids and Grown-ups | When to Voice Opinions — Nathan and Aria  - Happy Hearts, Curious Minds"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Give kind, specific feedback",
+                    "Receive feedback well",
+                    "Improve your work"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Liked, improve, suggest",
+                    "Listen, thank, ask, choose",
+                    "Make the top 3 improvements"
+                  ],
+                  "tips": [
+                    "Kind, specific, helpful."
+                  ],
+                  "next": "Next: Private premiere for family",
+                  "closing": "Feedback pro! 💬"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes good feedback?",
+              "options": [
+                "Kind, specific and helpful",
+                "Mean and vague",
+                "Only 'it's bad'",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Kind and useful."
+            },
+            {
+              "q": "How should you receive feedback?",
+              "options": [
+                "Listen and say thank you",
+                "Argue",
+                "Ignore it",
+                "Get angry"
+              ],
+              "answer": 0,
+              "why": "Be open."
+            },
+            {
+              "q": "Do you have to use every suggestion?",
+              "options": [
+                "No, you choose",
+                "Yes, all of them",
+                "Never use any",
+                "Only the first"
+              ],
+              "answer": 0,
+              "why": "Your choice."
+            },
+            {
+              "q": "Who should you get feedback from?",
+              "options": [
+                "Family, your tutor and class",
+                "Strangers online",
+                "Anyone in comments",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Trusted people."
+            },
+            {
+              "q": "Which is specific feedback?",
+              "options": [
+                "'The music was a bit loud in Episode 2'",
+                "'It's fine'",
+                "'Bad'",
+                "'Meh'"
+              ],
+              "answer": 0,
+              "why": "Specific helps."
+            }
+          ]
+        },
+        {
+          "title": "Private premiere for family",
+          "slides": [
+            {
+              "title": "Private premiere for family",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Content Creator Studio · Module 5 · Lesson 5",
+                  "title": "Private premiere for family",
+                  "subtitle": "Roll out the red carpet at home!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Host a private premiere",
+                    "Present your creative process",
+                    "Reflect on your growth"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Plan your premiere",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose a time with your family",
+                    "Make a simple invite or poster (in your brand style!)",
+                    "Set up the screen, snacks and seats",
+                    "Prepare a 1-minute introduction"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Make it an event: tickets, popcorn, a 'red carpet' towel!"
+                }
+              ]
+            },
+            {
+              "title": "Your introduction",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Your series name and theme.",
+                    "One thing you're proud of.",
+                    "One challenge you solved.",
+                    "Show one behind-the-scenes item (script, storyboard or thumbnail).",
+                    "Play the episodes!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Film premieres are where creators share their work with an audience for the very first time!"
+                }
+              ]
+            },
+            {
+              "title": "Reflect and share safely",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You learned storytelling, photos, video, sound, editing and design. You're a Content Creator! 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What are you most proud of?",
+                    "What would you do differently?",
+                    "What will you create next?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Your premiere is private for family and class. Anything posted publicly needs a parent's OK, and they should help decide where and how."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Premiere night",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Premiere night",
+                  "text": "Host your private premiere.",
+                  "steps": [
+                    "Make an invite in your brand style.",
+                    "Prepare your 1-minute introduction.",
+                    "Host the premiere for your family (and present in class).",
+                    "Write your reflection."
+                  ],
+                  "deliverable": "Your premiere invite, introduction and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Private premiere for family**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "5ATMBJVxYBQ",
+                  "caption": "David Xu, 7, Singapore | Young Computer Scientists Project Showcase | ICS 2022 — Coding Lab Asia"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Host a private premiere",
+                    "Present your creative process",
+                    "Reflect on your growth"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Plan and host a private premiere",
+                    "Introduce, share a challenge, show behind the scenes",
+                    "Reflect; public only with a parent's OK"
+                  ],
+                  "tips": [
+                    "Make it an event!"
+                  ],
+                  "next": "Next: another Main track, or keep creating!",
+                  "closing": "That's a wrap! You're a Content Creator! 🎬"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who is your premiere for?",
+              "options": [
+                "Family and class",
+                "The whole internet",
+                "Strangers",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Private premiere."
+            },
+            {
+              "q": "What could you show behind the scenes?",
+              "options": [
+                "A script, storyboard or thumbnail",
+                "Your password",
+                "Your address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Show your process."
+            },
+            {
+              "q": "What does anything public need?",
+              "options": [
+                "A parent's OK",
+                "Nothing",
+                "A stranger's OK",
+                "Lots of likes"
+              ],
+              "answer": 0,
+              "why": "Parent decides."
+            },
+            {
+              "q": "What makes a premiere special?",
+              "options": [
+                "Making it an event",
+                "Doing it alone in secret",
+                "Skipping the introduction",
+                "Not watching"
+              ],
+              "answer": 0,
+              "why": "Celebrate!"
+            },
+            {
+              "q": "What should you write at the end?",
+              "options": [
+                "A reflection",
+                "Your password",
+                "A complaint",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Reflect and grow."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5352 @@
+{
+  "slug": "teen-design-cool-stuff",
+  "course": {
+    "title": "Design Cool Stuff",
+    "course_type": "teen_main",
+    "is_free": false,
+    "price": 26500,
+    "basic_price": 26500,
+    "standard_price": 55000,
+    "advance_price": 100000,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Main",
+    "level": "beginner",
+    "duration": "12 weeks",
+    "duration_weeks": 12,
+    "short_description": "Make posters, cards, logos and graphics that look pro, with design basics and Canva. Ages 7+.",
+    "full_description": "For kids and teens: make posters, logos and graphics that look amazing! Learn the secrets designers use (colour, fonts, shapes and space), then create real things in Canva and build your own design portfolio.\n\nFor parents: a Main track in graphic design basics. Your child learns colour, typography, shape, balance and white space, then uses Canva to make posters, cards, school project covers, practice social posts (never posted publicly), stickers, logos and a mini brand kit. It ends with a portfolio and showcase. Canva accounts are for ages 13+, so younger learners use Canva with a parent or through a class your tutor sets up. Live classes run 1, 2 or 3 times a week depending on the plan you choose.",
+    "what_you_learn": [
+      "Use colour, fonts, shapes and space like a designer",
+      "Find your way around Canva and use templates smartly",
+      "Make posters, cards, covers, stickers and badges",
+      "Design your own logo and mini brand kit",
+      "Give and use feedback to improve designs",
+      "Build and present your design portfolio"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Design Basics",
+      "summary": "What designers do, colours and feelings, fonts, shapes and lines, and balance and space.",
+      "lessons": [
+        {
+          "title": "What designers do",
+          "slides": [
+            {
+              "title": "What designers do",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 1 · Lesson 1",
+                  "title": "What designers do",
+                  "subtitle": "Design is everywhere. Let's find it!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Say what a graphic designer does",
+                    "Spot design around you",
+                    "Name the 5 building blocks of design"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Design is everywhere",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **graphic designer** plans how things look so people understand them quickly."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Cereal boxes 🥣",
+                    "Road signs 🛑",
+                    "Book covers 📚",
+                    "App icons 📱",
+                    "Football shirts ⚽",
+                    "Posters and adverts"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Somebody designed almost everything you can see in your room!"
+                }
+              ]
+            },
+            {
+              "title": "The 5 building blocks",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Block",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Colour",
+                      "A bright red 'SALE' sign"
+                    ],
+                    [
+                      "Font (letters)",
+                      "Fun bubbly letters for a party"
+                    ],
+                    [
+                      "Shape",
+                      "Round buttons, square boxes"
+                    ],
+                    [
+                      "Line",
+                      "Arrows pointing the way"
+                    ],
+                    [
+                      "Picture",
+                      "A photo or drawing"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Designers mix these 5 blocks like a recipe!"
+                }
+              ]
+            },
+            {
+              "title": "Good design is…",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Easy to understand",
+                    "Easy to read",
+                    "Nice to look at",
+                    "Made for the right people"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Two posters",
+                  "text": "Poster A: tiny grey words, no picture. Poster B: big title, bright picture, clear date. Which would you notice? B!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Design hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Design hunt",
+                  "text": "Find design around you.",
+                  "steps": [
+                    "Find 5 designed things at home (a box, a book, a sign…).",
+                    "For each one, say which building blocks you see.",
+                    "Choose your favourite and say why you like it.",
+                    "Choose one you would change and say how."
+                  ],
+                  "deliverable": "Your design hunt list."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What designers do**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "B7Y1Jn9rLLE",
+                  "caption": "Graphic Design For Kids — Ariel Adels"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what a graphic designer does",
+                    "Spot design around you",
+                    "Name the 5 building blocks of design"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Designers plan how things look",
+                    "5 blocks: colour, font, shape, line, picture",
+                    "Good design is clear and easy to read"
+                  ],
+                  "tips": [
+                    "Look at packets and posters like a designer."
+                  ],
+                  "next": "Next: Colours and feelings",
+                  "closing": "Design detective! 🔎"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a graphic designer do?",
+              "options": [
+                "Plans how things look so people understand them",
+                "Fixes cars",
+                "Cooks food",
+                "Drives buses"
+              ],
+              "answer": 0,
+              "why": "Designers make things clear and nice to look at."
+            },
+            {
+              "q": "Which is a building block of design?",
+              "options": [
+                "Colour",
+                "Noise",
+                "Smell",
+                "Weather"
+              ],
+              "answer": 0,
+              "why": "Colour, font, shape, line and picture."
+            },
+            {
+              "q": "Which is designed?",
+              "options": [
+                "A cereal box",
+                "A cloud",
+                "A mountain",
+                "Rain"
+              ],
+              "answer": 0,
+              "why": "People design boxes."
+            },
+            {
+              "q": "What makes good design?",
+              "options": [
+                "Easy to understand and read",
+                "Tiny words",
+                "Messy pictures",
+                "No title"
+              ],
+              "answer": 0,
+              "why": "Clear is best."
+            },
+            {
+              "q": "Which poster would you notice more?",
+              "options": [
+                "Big title, bright picture, clear date",
+                "Tiny grey words",
+                "A blank page",
+                "Upside-down text"
+              ],
+              "answer": 0,
+              "why": "Big and clear wins."
+            }
+          ]
+        },
+        {
+          "title": "Colours and feelings",
+          "slides": [
+            {
+              "title": "Colours and feelings",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 1 · Lesson 2",
+                  "title": "Colours and feelings",
+                  "subtitle": "Colours can make us feel things!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Name warm and cool colours",
+                    "Say how colours can make people feel",
+                    "Choose colours for a design"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Warm and cool",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Warm colours 🔥",
+                    "Cool colours ❄️"
+                  ],
+                  "rows": [
+                    [
+                      "Red, orange, yellow",
+                      "Blue, green, purple"
+                    ],
+                    [
+                      "Feel exciting and energetic",
+                      "Feel calm and peaceful"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many fast-food logos use red and yellow because they feel bright and exciting!"
+                }
+              ]
+            },
+            {
+              "title": "Colour feelings",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Colour",
+                    "Often feels…"
+                  ],
+                  "rows": [
+                    [
+                      "Red",
+                      "Exciting, strong, 'stop!'"
+                    ],
+                    [
+                      "Yellow",
+                      "Happy, sunny"
+                    ],
+                    [
+                      "Green",
+                      "Nature, fresh, 'go!'"
+                    ],
+                    [
+                      "Blue",
+                      "Calm, trust"
+                    ],
+                    [
+                      "Purple",
+                      "Royal, creative"
+                    ],
+                    [
+                      "Black",
+                      "Serious, fancy"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Colour feelings can be different in different places and for different people. They're a guide, not a rule!"
+                }
+              ]
+            },
+            {
+              "title": "Choosing colours",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Pick **2 or 3** main colours",
+                    "Use one bright colour to make things **pop**",
+                    "Make sure words are easy to read on the background"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Yellow words on a white background are very hard to read. Always check!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Colour mood",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Colour mood",
+                  "text": "Choose colours for feelings.",
+                  "steps": [
+                    "Draw 3 boxes on paper.",
+                    "Colour box 1 for a birthday party.",
+                    "Colour box 2 for a sleepy bedtime story.",
+                    "Colour box 3 for a football match.",
+                    "Explain your choices to someone."
+                  ],
+                  "deliverable": "Your 3 colour mood boxes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Colours and feelings**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "HAqSFD0ig3A",
+                  "caption": "Learn Colors pt. 2 with Ms. C —Graphic Design for Kids — Kids Song and Videos — Design Elementary — Design Elementary"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name warm and cool colours",
+                    "Say how colours can make people feel",
+                    "Choose colours for a design"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Warm colours feel exciting; cool colours feel calm",
+                    "Colours can give feelings",
+                    "Use 2–3 colours and keep words readable"
+                  ],
+                  "tips": [
+                    "Check that words are easy to read on your colours."
+                  ],
+                  "next": "Next: Fonts that talk",
+                  "closing": "Colour expert! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a warm colour?",
+              "options": [
+                "Orange",
+                "Blue",
+                "Green",
+                "Purple"
+              ],
+              "answer": 0,
+              "why": "Red, orange and yellow are warm."
+            },
+            {
+              "q": "Which is a cool colour?",
+              "options": [
+                "Blue",
+                "Red",
+                "Orange",
+                "Yellow"
+              ],
+              "answer": 0,
+              "why": "Blue, green and purple are cool."
+            },
+            {
+              "q": "How do cool colours often feel?",
+              "options": [
+                "Calm",
+                "Loud",
+                "Angry",
+                "Hot"
+              ],
+              "answer": 0,
+              "why": "Cool colours feel peaceful."
+            },
+            {
+              "q": "How many main colours should you pick?",
+              "options": [
+                "2 or 3",
+                "20",
+                "None",
+                "Every colour"
+              ],
+              "answer": 0,
+              "why": "A few colours look neat."
+            },
+            {
+              "q": "Which is hard to read?",
+              "options": [
+                "Yellow words on white",
+                "Black words on white",
+                "White words on dark blue",
+                "Dark words on cream"
+              ],
+              "answer": 0,
+              "why": "Low contrast is hard to read."
+            }
+          ]
+        },
+        {
+          "title": "Fonts that talk",
+          "slides": [
+            {
+              "title": "Fonts that talk",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 1 · Lesson 3",
+                  "title": "Fonts that talk",
+                  "subtitle": "Letters have personalities!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Spot serif and sans serif fonts",
+                    "Match fonts to feelings",
+                    "Make words easy to read"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a font?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **font** is a style of letters. Each font has its own personality!"
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Font type",
+                    "Looks like",
+                    "Feels"
+                  ],
+                  "rows": [
+                    [
+                      "Serif",
+                      "Little 'feet' on letters",
+                      "Classic, serious"
+                    ],
+                    [
+                      "Sans serif",
+                      "No feet, clean",
+                      "Modern, simple"
+                    ],
+                    [
+                      "Script",
+                      "Like handwriting",
+                      "Fancy, friendly"
+                    ],
+                    [
+                      "Display",
+                      "Big and fun",
+                      "Exciting, loud"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "'Sans' is French for 'without'. So 'sans serif' means 'without feet'!"
+                }
+              ]
+            },
+            {
+              "title": "Match the mood",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Party invitation → fun display font 🎉",
+                    "School report → clean sans serif 📄",
+                    "Wedding card → fancy script 💍",
+                    "Scary story → spooky display font 👻"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Easy to read",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Use at most 2 fonts",
+                    "Big title, smaller words",
+                    "Fancy fonts only for short titles",
+                    "Don't use ALL CAPITALS for long sentences"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Squint at your design. Can you still read the title? Then it's big enough!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Font personalities",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Font personalities",
+                  "text": "Explore fonts.",
+                  "steps": [
+                    "Write your first name in 4 different fonts (on a computer, or draw them).",
+                    "Say what personality each font has.",
+                    "Choose the best font for a birthday invitation and for a science poster."
+                  ],
+                  "deliverable": "Your 4 font names and your choices."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Fonts that talk**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "VVxNn_ZZiUw",
+                  "caption": "Serif vs Sans Serif — faciodesign"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Spot serif and sans serif fonts",
+                    "Match fonts to feelings",
+                    "Make words easy to read"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Fonts have personalities",
+                    "Serif has feet; sans serif doesn't",
+                    "Use 2 fonts max and keep words readable"
+                  ],
+                  "tips": [
+                    "Fancy fonts are for short titles only."
+                  ],
+                  "next": "Next: Shapes and lines",
+                  "closing": "Font friend! 🔤"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a font?",
+              "options": [
+                "A style of letters",
+                "A type of paint",
+                "A picture",
+                "A colour"
+              ],
+              "answer": 0,
+              "why": "Fonts are letter styles."
+            },
+            {
+              "q": "What does 'sans serif' mean?",
+              "options": [
+                "Without feet",
+                "With feet",
+                "Very big",
+                "Handwriting"
+              ],
+              "answer": 0,
+              "why": "Sans = without."
+            },
+            {
+              "q": "Which font fits a party invitation?",
+              "options": [
+                "A fun display font",
+                "A plain serious font",
+                "Tiny letters",
+                "No letters"
+              ],
+              "answer": 0,
+              "why": "Fun font for fun events."
+            },
+            {
+              "q": "How many fonts should you use?",
+              "options": [
+                "At most 2",
+                "10",
+                "One per word",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Fewer fonts look neater."
+            },
+            {
+              "q": "Where should fancy fonts be used?",
+              "options": [
+                "Short titles",
+                "Long paragraphs",
+                "Tiny notes",
+                "Everywhere"
+              ],
+              "answer": 0,
+              "why": "Fancy fonts are hard to read in long text."
+            }
+          ]
+        },
+        {
+          "title": "Shapes and lines",
+          "slides": [
+            {
+              "title": "Shapes and lines",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 1 · Lesson 4",
+                  "title": "Shapes and lines",
+                  "subtitle": "Simple shapes make powerful designs.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Say how shapes can feel",
+                    "Use lines to guide eyes",
+                    "Make a design from shapes"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Shape feelings",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Shape",
+                    "Can feel…",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Circle",
+                      "Friendly, soft",
+                      "Buttons, badges"
+                    ],
+                    [
+                      "Square",
+                      "Strong, steady",
+                      "Boxes, frames"
+                    ],
+                    [
+                      "Triangle",
+                      "Exciting, pointing",
+                      "Warning signs, arrows"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Many famous logos are made of very simple shapes!"
+                }
+              ]
+            },
+            {
+              "title": "Lines lead the way",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Arrows point to important things ➡️",
+                    "Lines can split a design into parts",
+                    "Wavy lines feel fun; straight lines feel neat",
+                    "Underlines make words important"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use a line or arrow to lead people's eyes to the most important thing."
+                }
+              ]
+            },
+            {
+              "title": "Shape art",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "You can make amazing pictures using only shapes!"
+                },
+                {
+                  "type": "example",
+                  "title": "Shape robot",
+                  "text": "A square head, circle eyes, a rectangle body, triangle feet, and line arms. A robot made of 5 shapes! 🤖"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Shape picture",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Shape picture",
+                  "text": "Make art from shapes.",
+                  "steps": [
+                    "Make a picture using only circles, squares, triangles and lines (on paper or in a drawing tool).",
+                    "Make an animal, a robot or a building.",
+                    "Use lines to point to the most important part.",
+                    "Give it a title."
+                  ],
+                  "deliverable": "Your shape picture."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Shapes and lines**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "0PEbCwHT7Y4",
+                  "caption": "Learn with Ms. C —Graphic Design for Kids —  Kids Song and Videos — Design Elementary — Design Elementary"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say how shapes can feel",
+                    "Use lines to guide eyes",
+                    "Make a design from shapes"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Circles feel friendly; squares strong; triangles exciting",
+                    "Lines guide people's eyes",
+                    "Simple shapes can make great designs"
+                  ],
+                  "tips": [
+                    "Start with simple shapes, then add details."
+                  ],
+                  "next": "Next: Balance and space",
+                  "closing": "Shape star! 🔺"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which shape often feels friendly?",
+              "options": [
+                "Circle",
+                "Triangle",
+                "Zigzag",
+                "Spike"
+              ],
+              "answer": 0,
+              "why": "Circles feel soft."
+            },
+            {
+              "q": "Which shape is used on many warning signs?",
+              "options": [
+                "Triangle",
+                "Circle",
+                "Heart",
+                "Star"
+              ],
+              "answer": 0,
+              "why": "Triangles feel like 'watch out'."
+            },
+            {
+              "q": "What can arrows do in a design?",
+              "options": [
+                "Point to important things",
+                "Make it slower",
+                "Change the colour",
+                "Hide words"
+              ],
+              "answer": 0,
+              "why": "Arrows guide eyes."
+            },
+            {
+              "q": "How do wavy lines feel?",
+              "options": [
+                "Fun",
+                "Serious",
+                "Angry",
+                "Cold"
+              ],
+              "answer": 0,
+              "why": "Wavy feels playful."
+            },
+            {
+              "q": "Can you make a picture from simple shapes?",
+              "options": [
+                "Yes",
+                "No",
+                "Only adults can",
+                "Only with paint"
+              ],
+              "answer": 0,
+              "why": "Shapes are powerful!"
+            }
+          ]
+        },
+        {
+          "title": "Balance and space",
+          "slides": [
+            {
+              "title": "Balance and space",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 1 · Lesson 5",
+                  "title": "Balance and space",
+                  "subtitle": "Give your design room to breathe!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain balance in a design",
+                    "Use empty space on purpose",
+                    "Make the most important thing stand out"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Balance",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Balance** means a design doesn't feel like it's falling over to one side."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Looks like"
+                  ],
+                  "rows": [
+                    [
+                      "Symmetrical",
+                      "Both sides match, like a butterfly 🦋"
+                    ],
+                    [
+                      "Asymmetrical",
+                      "Different sides, but still feels even"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Your face is almost symmetrical. So are many leaves and insects!"
+                }
+              ]
+            },
+            {
+              "title": "White space",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**White space** is the empty space around things. It doesn't have to be white!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "It makes designs look calm and neat",
+                    "It helps important things stand out",
+                    "Too much stuff = messy and hard to read"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If your design feels crowded, take something away!"
+                }
+              ]
+            },
+            {
+              "title": "The star of the show",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Every design needs one **main thing** people see first."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Make it **bigger**",
+                    "Make it **brighter**",
+                    "Give it **space** around it"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Poster",
+                  "text": "On a football poster, the team name is the star: big, bold and in the middle with space around it."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Crowded to calm",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Crowded to calm",
+                  "text": "Fix a messy design.",
+                  "steps": [
+                    "Make a messy poster on paper with lots of things squashed together.",
+                    "Now make a second poster with the same information, but more space.",
+                    "Make one thing the star (bigger and brighter).",
+                    "Ask someone which poster is easier to read."
+                  ],
+                  "deliverable": "Your messy and calm posters."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Balance and space**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "Hc7ryGUdqwU",
+                  "caption": "The Principles of Design for Kids — Art with Ms. Zoe"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain balance in a design",
+                    "Use empty space on purpose",
+                    "Make the most important thing stand out"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Balance: symmetrical or asymmetrical",
+                    "White space makes designs clear",
+                    "One star: bigger, brighter, with space"
+                  ],
+                  "tips": [
+                    "When in doubt, take something away."
+                  ],
+                  "next": "Next module: Canva Skills",
+                  "closing": "Module 1 complete! You know the designer's secrets! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is balance in design?",
+              "options": [
+                "The design doesn't feel like it's falling to one side",
+                "A gym exercise",
+                "A type of font",
+                "Using only one colour"
+              ],
+              "answer": 0,
+              "why": "Balanced designs feel even."
+            },
+            {
+              "q": "What is a symmetrical design like?",
+              "options": [
+                "A butterfly with matching sides",
+                "A messy room",
+                "A random scribble",
+                "A blank page"
+              ],
+              "answer": 0,
+              "why": "Both sides match."
+            },
+            {
+              "q": "What is white space?",
+              "options": [
+                "Empty space around things",
+                "Only the colour white",
+                "A spelling mistake",
+                "A font"
+              ],
+              "answer": 0,
+              "why": "Space can be any colour."
+            },
+            {
+              "q": "Your design feels crowded. What should you do?",
+              "options": [
+                "Take something away",
+                "Add more things",
+                "Make everything tiny",
+                "Give up"
+              ],
+              "answer": 0,
+              "why": "Less is more."
+            },
+            {
+              "q": "How do you make the main thing stand out?",
+              "options": [
+                "Bigger, brighter, with space around it",
+                "Make it tiny",
+                "Hide it",
+                "Make it the same as everything"
+              ],
+              "answer": 0,
+              "why": "Make it the star."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Canva Skills",
+      "summary": "A Canva tour, using templates the smart way, photos and elements, text effects, and downloading and printing.",
+      "lessons": [
+        {
+          "title": "Canva tour",
+          "slides": [
+            {
+              "title": "Canva tour",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 2 · Lesson 1",
+                  "title": "Canva tour",
+                  "subtitle": "Meet your new design studio!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Open Canva safely",
+                    "Find the main parts of the editor",
+                    "Make and name a new design"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is Canva?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Canva** is a website and app for making designs: posters, cards, slides, logos and more."
+                },
+                {
+                  "type": "warning",
+                  "text": "Canva accounts are for ages **13+**. If you're younger, use Canva with a parent or through a class your tutor sets up."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "People in many countries use Canva for school, business and fun."
+                }
+              ]
+            },
+            {
+              "title": "The editor",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "Where",
+                    "What it does"
+                  ],
+                  "rows": [
+                    [
+                      "Side panel",
+                      "Left",
+                      "Templates, Elements, Text, Uploads"
+                    ],
+                    [
+                      "Canvas",
+                      "Middle",
+                      "Your design"
+                    ],
+                    [
+                      "Top bar",
+                      "Top",
+                      "Edit colours, fonts, sizes"
+                    ],
+                    [
+                      "Share",
+                      "Top right",
+                      "Download and print"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Click something on your canvas and the top bar shows ways to change it."
+                }
+              ]
+            },
+            {
+              "title": "Your first design",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Click **Create a design**.",
+                    "Choose a size (e.g. Poster or A4).",
+                    "Give it a name at the top, like 'My First Design'.",
+                    "Add a heading with **Text**.",
+                    "Change its colour and font."
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Undo",
+                  "text": "Made a mistake? Press Ctrl + Z (or the undo arrow) to go back!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Hello Canva",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Hello Canva",
+                  "text": "Make your first Canva design.",
+                  "steps": [
+                    "Open Canva (with your parent or class login).",
+                    "Create a new A4 design and name it.",
+                    "Add your first name in a big heading.",
+                    "Add 3 shapes and change their colours.",
+                    "Practise undo and redo."
+                  ],
+                  "deliverable": "Your first Canva design."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Canva tour**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "DLsJc_4AGa4",
+                  "caption": "Getting Started in Canva: Tutorials for Kids & Teens — Digital Explorers Club"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Open Canva safely",
+                    "Find the main parts of the editor",
+                    "Make and name a new design"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Canva is a design tool for posters, cards and more",
+                    "Side panel, canvas, top bar, share",
+                    "Name your designs; Ctrl + Z to undo"
+                  ],
+                  "tips": [
+                    "Name every design so you can find it later."
+                  ],
+                  "next": "Next: Using templates the smart way",
+                  "closing": "Canva explorer! 🖌️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is Canva?",
+              "options": [
+                "A tool for making designs",
+                "A video game",
+                "A phone brand",
+                "A type of paint"
+              ],
+              "answer": 0,
+              "why": "Canva is for designing."
+            },
+            {
+              "q": "What age are Canva accounts for?",
+              "options": [
+                "13+",
+                "3+",
+                "Any age alone",
+                "21+"
+              ],
+              "answer": 0,
+              "why": "Younger learners use it with a parent or class."
+            },
+            {
+              "q": "Where are Templates and Elements?",
+              "options": [
+                "The side panel on the left",
+                "The bottom of the screen",
+                "Inside the printer",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Left side panel."
+            },
+            {
+              "q": "How do you undo a mistake?",
+              "options": [
+                "Ctrl + Z",
+                "Turn off the computer",
+                "Shout",
+                "Close Canva"
+              ],
+              "answer": 0,
+              "why": "Undo goes back."
+            },
+            {
+              "q": "Why name your designs?",
+              "options": [
+                "To find them later",
+                "It changes the colour",
+                "It's required to draw",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Names help you find work."
+            }
+          ]
+        },
+        {
+          "title": "Using templates the smart way",
+          "slides": [
+            {
+              "title": "Using templates the smart way",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 2 · Lesson 2",
+                  "title": "Using templates the smart way",
+                  "subtitle": "Templates are a starting point, not the finish line!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Find a template",
+                    "Change a template to make it yours",
+                    "Know when to start from scratch"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a template?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **template** is a ready-made design you can change. Like a colouring book page, you make it your own!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Search for 'birthday poster', 'science poster' and so on",
+                    "Click a template to use it",
+                    "Change everything: words, colours, pictures"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Make it yours",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Change ALL the words",
+                    "Change the colours to your choice",
+                    "Swap at least one picture",
+                    "Move things around",
+                    "Delete what you don't need"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "A good rule: change at least half of the template so it really becomes your design."
+                }
+              ]
+            },
+            {
+              "title": "Honest designing",
+              "blocks": [
+                {
+                  "type": "warning",
+                  "text": "Don't say you designed something from scratch if you used a template. It's fine to say 'I started from a Canva template and changed it'."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional designers sometimes start from templates too, especially when they need something fast!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Template makeover",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Template makeover",
+                  "text": "Make a template your own.",
+                  "steps": [
+                    "Find a poster template you like.",
+                    "Change all the words to your own event (real or pretend).",
+                    "Change the colours and at least one picture.",
+                    "Compare your version with the original. What's different?"
+                  ],
+                  "deliverable": "Your template makeover with before and after."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Using templates the smart way**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "nBndo3hK8nE",
+                  "caption": "Crash Course in Canva — Jennifer DeMonte"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Find a template",
+                    "Change a template to make it yours",
+                    "Know when to start from scratch"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Templates are starting points",
+                    "Change words, colours, pictures and layout",
+                    "Be honest about using templates"
+                  ],
+                  "tips": [
+                    "Change at least half of a template."
+                  ],
+                  "next": "Next: Photos and elements",
+                  "closing": "Template tamer! 📄"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a template?",
+              "options": [
+                "A ready-made design you can change",
+                "A finished design you can't change",
+                "A type of font",
+                "A printer"
+              ],
+              "answer": 0,
+              "why": "Templates are starting points."
+            },
+            {
+              "q": "What should you change in a template?",
+              "options": [
+                "Words, colours, pictures and layout",
+                "Nothing",
+                "Only the title",
+                "Only the size"
+              ],
+              "answer": 0,
+              "why": "Make it yours."
+            },
+            {
+              "q": "Is it OK to use templates?",
+              "options": [
+                "Yes, if you're honest about it",
+                "No, never",
+                "Only adults can",
+                "Only for logos"
+              ],
+              "answer": 0,
+              "why": "Be honest."
+            },
+            {
+              "q": "How much of a template should you change?",
+              "options": [
+                "At least half",
+                "Nothing",
+                "Just one letter",
+                "Only the colour"
+              ],
+              "answer": 0,
+              "why": "Make it really yours."
+            },
+            {
+              "q": "How do you find a template?",
+              "options": [
+                "Search in the Templates panel",
+                "Draw it by hand",
+                "Ask a stranger",
+                "Print one"
+              ],
+              "answer": 0,
+              "why": "Search Templates."
+            }
+          ]
+        },
+        {
+          "title": "Photos and elements",
+          "slides": [
+            {
+              "title": "Photos and elements",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 2 · Lesson 3",
+                  "title": "Photos and elements",
+                  "subtitle": "Add pictures, stickers and shapes!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Find and add elements",
+                    "Resize, rotate and layer items",
+                    "Use pictures safely"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Elements",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Elements** are shapes, lines, stickers, graphics, frames and photos you can add."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Search the Elements panel: 'star', 'robot', 'leaf'",
+                    "Click to add it",
+                    "Drag the corners to resize",
+                    "Use the round arrow to rotate"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some elements have a crown 👑. Those are for paid accounts. Look for free ones!"
+                }
+              ]
+            },
+            {
+              "title": "Layers",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Things can sit **in front of** or **behind** each other, like stacking paper."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Button",
+                    "Does"
+                  ],
+                  "rows": [
+                    [
+                      "Position → Forward",
+                      "Moves it in front"
+                    ],
+                    [
+                      "Position → Backward",
+                      "Moves it behind"
+                    ],
+                    [
+                      "Group",
+                      "Sticks things together"
+                    ],
+                    [
+                      "Lock",
+                      "Stops it moving by accident"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Safe pictures",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Use Canva's free photos and elements",
+                    "Or upload your own drawings and photos",
+                    "No photos of your face, school or house in public designs",
+                    "Don't use pictures of other people without their OK"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Never upload photos of other children without their parent's permission."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Sticker scene",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Sticker scene",
+                  "text": "Make a scene with elements.",
+                  "steps": [
+                    "Choose a theme: space, jungle, ocean or city.",
+                    "Add a background and at least 6 elements.",
+                    "Resize, rotate and layer them so some are in front.",
+                    "Group 2 items and lock the background."
+                  ],
+                  "deliverable": "Your sticker scene."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Photos and elements**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "k62XTqdCaiA",
+                  "caption": "Easy Canva Tutorial How To Use And Edit Elements — The Canva Nerd"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Find and add elements",
+                    "Resize, rotate and layer items",
+                    "Use pictures safely"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Elements: shapes, stickers, graphics and photos",
+                    "Resize, rotate, layer, group and lock",
+                    "Use free or your own pictures safely"
+                  ],
+                  "tips": [
+                    "Lock the background so it doesn't move."
+                  ],
+                  "next": "Next: Text effects",
+                  "closing": "Element expert! ⭐"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What are elements in Canva?",
+              "options": [
+                "Shapes, stickers, graphics and photos",
+                "Only fonts",
+                "Only colours",
+                "Printers"
+              ],
+              "answer": 0,
+              "why": "Elements are things to add."
+            },
+            {
+              "q": "What does a crown 👑 on an element mean?",
+              "options": [
+                "It's for paid accounts",
+                "It's the best",
+                "It's free",
+                "It's broken"
+              ],
+              "answer": 0,
+              "why": "Look for free ones."
+            },
+            {
+              "q": "What does 'Group' do?",
+              "options": [
+                "Sticks things together",
+                "Deletes them",
+                "Changes the font",
+                "Prints them"
+              ],
+              "answer": 0,
+              "why": "Grouped items move together."
+            },
+            {
+              "q": "What does 'Lock' do?",
+              "options": [
+                "Stops something moving by accident",
+                "Makes it secret",
+                "Deletes it",
+                "Makes it bigger"
+              ],
+              "answer": 0,
+              "why": "Locked items stay put."
+            },
+            {
+              "q": "Which pictures are safe to use?",
+              "options": [
+                "Canva's free ones or your own",
+                "Photos of other children without permission",
+                "Anything from anywhere",
+                "Photos of your house in public designs"
+              ],
+              "answer": 0,
+              "why": "Stay safe and fair."
+            }
+          ]
+        },
+        {
+          "title": "Text effects",
+          "slides": [
+            {
+              "title": "Text effects",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 2 · Lesson 4",
+                  "title": "Text effects",
+                  "subtitle": "Make your words POP!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Use text effects like shadow and outline",
+                    "Curve text",
+                    "Keep text readable"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Effects menu",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Click your text, then **Effects** at the top."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Effect",
+                    "Looks like"
+                  ],
+                  "rows": [
+                    [
+                      "Shadow",
+                      "A shadow behind the letters"
+                    ],
+                    [
+                      "Outline (Hollow)",
+                      "Only the edges of letters"
+                    ],
+                    [
+                      "Lift",
+                      "Letters float off the page"
+                    ],
+                    [
+                      "Background",
+                      "A coloured box behind words"
+                    ],
+                    [
+                      "Curve",
+                      "Words bend in a curve"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Curved text is great for badges and logos!"
+                }
+              ]
+            },
+            {
+              "title": "Make words pop",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Big, bold title",
+                    "Strong colour contrast",
+                    "One effect on the title only",
+                    "Use the Background effect when text sits on a busy picture"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "One effect is cool. Five effects at once is messy!"
+                }
+              ]
+            },
+            {
+              "title": "Spacing",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "**Letter spacing**: space between letters",
+                    "**Line spacing**: space between lines",
+                    "Uppercase titles look great with a bit more letter spacing"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Title style",
+                  "text": "'SUMMER FUN' in a big bold font, a little extra letter spacing, a soft shadow, on a calm background."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Word art",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Word art",
+                  "text": "Make cool word art.",
+                  "steps": [
+                    "Write your first name or a fun word.",
+                    "Try 5 different effects and pick your favourite.",
+                    "Make a curved version for a badge.",
+                    "Put text on a photo and use the Background effect to make it readable."
+                  ],
+                  "deliverable": "Your word art designs."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Text effects**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "M3vHYJQ11W4",
+                  "caption": "How to Use Text Effects in Canva | Canva for Beginners — Template Warriors"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use text effects like shadow and outline",
+                    "Curve text",
+                    "Keep text readable"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Effects: shadow, outline, lift, background, curve",
+                    "One effect at a time",
+                    "Letter and line spacing help readability"
+                  ],
+                  "tips": [
+                    "Keep effects for titles, not long text."
+                  ],
+                  "next": "Next: Downloading and printing",
+                  "closing": "Word wizard! ✨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where do you find text effects?",
+              "options": [
+                "Click the text, then Effects",
+                "In the printer",
+                "In the Uploads panel",
+                "Nowhere"
+              ],
+              "answer": 0,
+              "why": "Effects menu."
+            },
+            {
+              "q": "Which effect bends words?",
+              "options": [
+                "Curve",
+                "Shadow",
+                "Lift",
+                "Outline"
+              ],
+              "answer": 0,
+              "why": "Curve bends text."
+            },
+            {
+              "q": "How many effects should you use on a title?",
+              "options": [
+                "Usually one",
+                "Five at once",
+                "Ten",
+                "As many as possible"
+              ],
+              "answer": 0,
+              "why": "Keep it clean."
+            },
+            {
+              "q": "Text is on a busy photo. What helps?",
+              "options": [
+                "The Background effect",
+                "Smaller text",
+                "Lighter text",
+                "No text"
+              ],
+              "answer": 0,
+              "why": "A box behind makes it readable."
+            },
+            {
+              "q": "What is letter spacing?",
+              "options": [
+                "The space between letters",
+                "The space between pages",
+                "The font colour",
+                "A picture"
+              ],
+              "answer": 0,
+              "why": "Spacing between letters."
+            }
+          ]
+        },
+        {
+          "title": "Downloading and printing",
+          "slides": [
+            {
+              "title": "Downloading and printing",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 2 · Lesson 5",
+                  "title": "Downloading and printing",
+                  "subtitle": "Get your designs out of the computer!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose the right file type",
+                    "Download a design",
+                    "Print with an adult's help"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "File types",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "Best for"
+                  ],
+                  "rows": [
+                    [
+                      "PNG",
+                      "Clear pictures, screens and slides"
+                    ],
+                    [
+                      "JPG",
+                      "Photos, smaller files"
+                    ],
+                    [
+                      "PDF Print",
+                      "Printing posters and cards"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "For printing, choose **PDF Print**. For screens, choose **PNG**."
+                }
+              ]
+            },
+            {
+              "title": "How to download",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Click **Share** (top right).",
+                    "Click **Download**.",
+                    "Choose the file type.",
+                    "Choose which pages (if there are many).",
+                    "Click Download and find it in your Downloads folder."
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Downloading makes a copy on your computer. Your design is still saved in Canva."
+                }
+              ]
+            },
+            {
+              "title": "Printing",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Ask an adult before printing",
+                    "Check spelling first!",
+                    "Choose the right paper size (A4)",
+                    "Print one test copy first"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Ink and paper cost money. Always print one test copy before printing lots."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Print ready",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Print ready",
+                  "text": "Download and print a design.",
+                  "steps": [
+                    "Choose one design from this module.",
+                    "Check the spelling.",
+                    "Download it as PNG and as PDF Print.",
+                    "With an adult, print one test copy.",
+                    "Put your design somewhere proud!"
+                  ],
+                  "deliverable": "Your downloaded files (and a printed copy if possible)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Downloading and printing**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "JUCtKrF3bi0",
+                  "caption": "How to Download & Print from Canva (Step by Step Guide) — Mary "
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose the right file type",
+                    "Download a design",
+                    "Print with an adult's help"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "PNG for screens, JPG for photos, PDF Print for printing",
+                    "Share → Download",
+                    "Ask an adult and print a test copy first"
+                  ],
+                  "tips": [
+                    "Check spelling before downloading."
+                  ],
+                  "next": "Next module: Make Real Things",
+                  "closing": "Module 2 complete! You're a Canva pro! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which file type is best for printing?",
+              "options": [
+                "PDF Print",
+                "MP3",
+                "GIF",
+                "TXT"
+              ],
+              "answer": 0,
+              "why": "PDF Print is for printing."
+            },
+            {
+              "q": "Which file type is good for screens and slides?",
+              "options": [
+                "PNG",
+                "PDF Print",
+                "DOC",
+                "ZIP"
+              ],
+              "answer": 0,
+              "why": "PNG is clear on screens."
+            },
+            {
+              "q": "Where is the Download button?",
+              "options": [
+                "In Share (top right)",
+                "In Elements",
+                "In Text",
+                "Under the desk"
+              ],
+              "answer": 0,
+              "why": "Share → Download."
+            },
+            {
+              "q": "What should you do before printing lots?",
+              "options": [
+                "Print one test copy",
+                "Print 100 at once",
+                "Skip spelling",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Test first."
+            },
+            {
+              "q": "Who should you ask before printing?",
+              "options": [
+                "An adult",
+                "Nobody",
+                "A stranger",
+                "Your pet"
+              ],
+              "answer": 0,
+              "why": "Ask first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Make Real Things",
+      "summary": "Posters, cards and invitations, school project covers, a practice social post, and stickers and badges.",
+      "lessons": [
+        {
+          "title": "Posters",
+          "slides": [
+            {
+              "title": "Posters",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 3 · Lesson 1",
+                  "title": "Posters",
+                  "subtitle": "Make people stop and look!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Plan a poster's message",
+                    "Use hierarchy: title, details, picture",
+                    "Design a clear poster"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What a poster needs",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "A big title: WHAT is it?",
+                    "Details: WHEN and WHERE?",
+                    "A strong picture",
+                    "Who to ask or what to do next"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "People often look at a poster for only a few seconds, so the title must be clear!"
+                }
+              ]
+            },
+            {
+              "title": "Hierarchy",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Hierarchy** means the most important thing is biggest, then the next, then the next."
+                },
+                {
+                  "type": "code",
+                  "text": "1. TITLE (biggest)\n2. Picture\n3. Date and place (medium)\n4. Small details (smallest)"
+                },
+                {
+                  "type": "tip",
+                  "text": "Squint at your poster. The title should still be clear!"
+                }
+              ]
+            },
+            {
+              "title": "Poster ideas",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Class science fair",
+                    "Family movie night",
+                    "A 'Save Water' message",
+                    "Your favourite book",
+                    "A school sports day"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Don't put real addresses or phone numbers on posters you share online."
+                }
+              ]
+            },
+            {
+              "title": "Try it! My poster",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My poster",
+                  "text": "Design a poster.",
+                  "steps": [
+                    "Choose a poster idea.",
+                    "Write the title, date/time, place and one picture idea.",
+                    "Design it in Canva with clear hierarchy.",
+                    "Do the squint test.",
+                    "Download it."
+                  ],
+                  "deliverable": "Your poster."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Posters**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "XjQ8D7fj9bQ",
+                  "caption": "Easy Canva Poster Tutorial for Beginners | Step-by-Step Design Guide — Webon"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Plan a poster's message",
+                    "Use hierarchy: title, details, picture",
+                    "Design a clear poster"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Posters need a title, details, a picture and next steps",
+                    "Hierarchy: biggest = most important",
+                    "Squint test"
+                  ],
+                  "tips": [
+                    "People only look for a few seconds. Make the title big!"
+                  ],
+                  "next": "Next: Cards and invitations",
+                  "closing": "Poster pro! 🪧"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should be biggest on a poster?",
+              "options": [
+                "The title",
+                "The small details",
+                "The date only",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Title first."
+            },
+            {
+              "q": "What is hierarchy?",
+              "options": [
+                "Most important is biggest, then the next",
+                "All text the same size",
+                "Random sizes",
+                "A type of picture"
+              ],
+              "answer": 0,
+              "why": "Order of importance."
+            },
+            {
+              "q": "How long do people often look at a poster?",
+              "options": [
+                "A few seconds",
+                "An hour",
+                "A whole day",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Make it quick to read."
+            },
+            {
+              "q": "What is the squint test?",
+              "options": [
+                "Squinting to check the title is still clear",
+                "An eye exam",
+                "Closing Canva",
+                "A colour test"
+              ],
+              "answer": 0,
+              "why": "It checks what stands out."
+            },
+            {
+              "q": "What shouldn't go on posters you share online?",
+              "options": [
+                "Real addresses or phone numbers",
+                "A title",
+                "A picture",
+                "A date"
+              ],
+              "answer": 0,
+              "why": "Stay safe."
+            }
+          ]
+        },
+        {
+          "title": "Cards and invitations",
+          "slides": [
+            {
+              "title": "Cards and invitations",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 3 · Lesson 2",
+                  "title": "Cards and invitations",
+                  "subtitle": "Make someone smile!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Design a greeting card",
+                    "Include all the details on an invitation",
+                    "Use colour and fonts to set the mood"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Card layout",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Part",
+                    "What goes there"
+                  ],
+                  "rows": [
+                    [
+                      "Front",
+                      "A picture and a short message: 'Happy Birthday!'"
+                    ],
+                    [
+                      "Inside",
+                      "Your message to the person"
+                    ],
+                    [
+                      "Back",
+                      "Small: 'Designed by [first name]'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Design a folded card as a 2-page A5 design, or ask your tutor for a card template."
+                }
+              ]
+            },
+            {
+              "title": "Invitation checklist",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "WHAT: what's the event?",
+                    "WHO: who is it for?",
+                    "WHEN: date and time",
+                    "WHERE: place (only share privately!)",
+                    "RSVP: who to tell if you're coming"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Invitations with addresses should only go to people you know, never posted publicly."
+                }
+              ]
+            },
+            {
+              "title": "Set the mood",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Birthday: bright colours, fun fonts 🎈",
+                    "Eid or Christmas: festive colours ✨",
+                    "Thank-you card: soft colours, kind words 💐",
+                    "Get well soon: calm colours 🌼"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Sending handmade cards is a tradition in many cultures around the world!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Card maker",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Card maker",
+                  "text": "Design a card and an invitation.",
+                  "steps": [
+                    "Design a card for someone you love (birthday, thank you or festival).",
+                    "Design an invitation for a pretend party with all 5 details.",
+                    "Choose colours and fonts that match the mood.",
+                    "Give or show the card to the person!"
+                  ],
+                  "deliverable": "Your card and invitation."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Cards and invitations**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "cjC8qVu2hHw",
+                  "caption": "How to Make Invitation Cards in Canva (Step-by-Step Guide) — Easy Canva Tutorials"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Design a greeting card",
+                    "Include all the details on an invitation",
+                    "Use colour and fonts to set the mood"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Cards: front, inside, back",
+                    "Invitations: what, who, when, where, RSVP",
+                    "Match colours and fonts to the mood"
+                  ],
+                  "tips": [
+                    "Sign the back: 'Designed by…'"
+                  ],
+                  "next": "Next: School project covers",
+                  "closing": "Card creator! 💌"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What goes on the front of a card?",
+              "options": [
+                "A picture and a short message",
+                "Your address",
+                "A long story",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Front catches the eye."
+            },
+            {
+              "q": "What does RSVP mean on an invitation?",
+              "options": [
+                "Tell the host if you're coming",
+                "Run fast",
+                "Bring presents",
+                "Be late"
+              ],
+              "answer": 0,
+              "why": "Reply to the host."
+            },
+            {
+              "q": "Which colours suit a get-well card?",
+              "options": [
+                "Calm colours",
+                "Scary colours",
+                "Only black",
+                "Flashing colours"
+              ],
+              "answer": 0,
+              "why": "Calm and kind."
+            },
+            {
+              "q": "Where should invitations with addresses go?",
+              "options": [
+                "Only to people you know, privately",
+                "Posted publicly online",
+                "On a billboard",
+                "To strangers"
+              ],
+              "answer": 0,
+              "why": "Keep addresses private."
+            },
+            {
+              "q": "Which detail tells WHEN?",
+              "options": [
+                "Date and time",
+                "The colour",
+                "The font",
+                "The picture"
+              ],
+              "answer": 0,
+              "why": "When = date and time."
+            }
+          ]
+        },
+        {
+          "title": "School project covers",
+          "slides": [
+            {
+              "title": "School project covers",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 3 · Lesson 3",
+                  "title": "School project covers",
+                  "subtitle": "Make your schoolwork look amazing!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Design a project cover page",
+                    "Choose a picture that matches the topic",
+                    "Keep it clear and neat"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What a cover needs",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Project title (biggest)",
+                    "Subject",
+                    "Your first name and class",
+                    "A picture about the topic",
+                    "Date"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Covers for school are fine with your class. Don't post them publicly with your full name and school."
+                }
+              ]
+            },
+            {
+              "title": "Matching the topic",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Topic",
+                    "Picture idea",
+                    "Colours"
+                  ],
+                  "rows": [
+                    [
+                      "Planets",
+                      "Space and planets",
+                      "Dark blue, purple"
+                    ],
+                    [
+                      "Plants",
+                      "Leaves and flowers",
+                      "Greens"
+                    ],
+                    [
+                      "Water cycle",
+                      "Clouds and rain",
+                      "Blues"
+                    ],
+                    [
+                      "History",
+                      "Old maps",
+                      "Browns, cream"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "A neat cover can make your teacher excited to read your project!"
+                }
+              ]
+            },
+            {
+              "title": "Keep it neat",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Line things up (Canva shows purple guide lines)",
+                    "Leave space around the edges",
+                    "Use 2 fonts maximum",
+                    "Make sure the picture doesn't cover the title"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use Canva's 'Position → Align' to line things up perfectly."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Project cover",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Project cover",
+                  "text": "Design a cover for real schoolwork.",
+                  "steps": [
+                    "Choose a real or upcoming school project.",
+                    "Add the title, subject, your first name, class and date.",
+                    "Choose a matching picture and colours.",
+                    "Align everything neatly.",
+                    "Download and print it with an adult."
+                  ],
+                  "deliverable": "Your project cover."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **School project covers**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "qR_EByKBN8c",
+                  "caption": "Crafting Captivating Book Covers with Canva — Using Technology Better"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Design a project cover page",
+                    "Choose a picture that matches the topic",
+                    "Keep it clear and neat"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Title, subject, name, class, picture, date",
+                    "Match pictures and colours to the topic",
+                    "Align things and leave space"
+                  ],
+                  "tips": [
+                    "Use the purple guide lines to line things up."
+                  ],
+                  "next": "Next: A practice social post",
+                  "closing": "Cover star! 📘"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should be biggest on a project cover?",
+              "options": [
+                "The project title",
+                "The date",
+                "Your class",
+                "The border"
+              ],
+              "answer": 0,
+              "why": "Title first."
+            },
+            {
+              "q": "Which colours suit a plants project?",
+              "options": [
+                "Greens",
+                "Black and red",
+                "Grey only",
+                "Neon pink only"
+              ],
+              "answer": 0,
+              "why": "Match the topic."
+            },
+            {
+              "q": "What helps you line things up in Canva?",
+              "options": [
+                "Purple guide lines and Align",
+                "Guessing",
+                "Closing the app",
+                "Printing"
+              ],
+              "answer": 0,
+              "why": "Guides help alignment."
+            },
+            {
+              "q": "Should the picture cover the title?",
+              "options": [
+                "No",
+                "Yes",
+                "Sometimes always",
+                "Only on Mondays"
+              ],
+              "answer": 0,
+              "why": "Keep the title clear."
+            },
+            {
+              "q": "Should you post covers with your full name and school publicly?",
+              "options": [
+                "No",
+                "Yes",
+                "Only on social media",
+                "Only to strangers"
+              ],
+              "answer": 0,
+              "why": "Keep it private."
+            }
+          ]
+        },
+        {
+          "title": "A practice social post",
+          "slides": [
+            {
+              "title": "A practice social post",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 3 · Lesson 4",
+                  "title": "A practice social post",
+                  "subtitle": "Learn how social media designs work, without posting!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Design a square social post",
+                    "Write a short, clear message",
+                    "Understand why we don't post publicly"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Practice only",
+              "blocks": [
+                {
+                  "type": "warning",
+                  "text": "This is **practice only**. Most social media apps are for ages 13+. We design posts, but we **don't post them**. Share only with your family or class."
+                },
+                {
+                  "type": "lead",
+                  "text": "Social posts are designed to be seen quickly on a small phone screen."
+                }
+              ]
+            },
+            {
+              "title": "Social post rules",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Square size (1080 × 1080)",
+                    "Short message: 7 words or fewer for the main text",
+                    "Big, readable text on a phone",
+                    "One strong picture",
+                    "Your colours"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "People scroll fast! A post has about one second to catch someone's eye."
+                }
+              ]
+            },
+            {
+              "title": "Good messages",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "'Reading is a superpower 📚'",
+                    "'Drink water, stay cool 💧'",
+                    "'Be kind online ❤️'",
+                    "'Our class science fair is Friday! 🔬'"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Hold your phone (or a phone-sized paper) at arm's length. Can you still read your post?"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Practice post",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Practice post",
+                  "text": "Design a positive practice post.",
+                  "steps": [
+                    "Choose a kind or helpful message.",
+                    "Design a square post in Canva.",
+                    "Keep the main text to 7 words or fewer.",
+                    "Test it on a phone screen.",
+                    "Show it to your family (don't post it!)."
+                  ],
+                  "deliverable": "Your practice social post."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **A practice social post**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "s9v4BJEhElM",
+                  "caption": "Canva Instagram Post Tutorial for Complete Beginners — Jacqui Naunton // White Deer"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Design a square social post",
+                    "Write a short, clear message",
+                    "Understand why we don't post publicly"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Practice only: we don't post publicly",
+                    "Square size, short message, big text",
+                    "Test it on a phone screen"
+                  ],
+                  "tips": [
+                    "Positive messages make the internet better."
+                  ],
+                  "next": "Next: Stickers and badges",
+                  "closing": "Social designer! 📲"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Do we post our practice designs on social media?",
+              "options": [
+                "No, practice only",
+                "Yes, everywhere",
+                "Only on Fridays",
+                "Only to strangers"
+              ],
+              "answer": 0,
+              "why": "We share with family or class only."
+            },
+            {
+              "q": "What size is a typical square post?",
+              "options": [
+                "1080 × 1080",
+                "10 × 10",
+                "A4",
+                "A billboard"
+              ],
+              "answer": 0,
+              "why": "Square posts are 1080 × 1080."
+            },
+            {
+              "q": "How long should the main message be?",
+              "options": [
+                "7 words or fewer",
+                "200 words",
+                "A whole page",
+                "No words ever"
+              ],
+              "answer": 0,
+              "why": "Short and clear."
+            },
+            {
+              "q": "How long do people often look at a post?",
+              "options": [
+                "About a second",
+                "An hour",
+                "A day",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Catch attention fast."
+            },
+            {
+              "q": "What age are most social media apps for?",
+              "options": [
+                "13+",
+                "3+",
+                "Any age",
+                "100+"
+              ],
+              "answer": 0,
+              "why": "Most are 13+."
+            }
+          ]
+        },
+        {
+          "title": "Stickers and badges",
+          "slides": [
+            {
+              "title": "Stickers and badges",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 3 · Lesson 5",
+                  "title": "Stickers and badges",
+                  "subtitle": "Small designs, big fun!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Design for small sizes",
+                    "Make a round badge with curved text",
+                    "Make labels and stickers"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Small design rules",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Very few words",
+                    "Big, simple shapes",
+                    "Bold colours",
+                    "Thick lines",
+                    "Leave a border around the edge"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Stickers and badges are tiny, so they must be understood in a glance!"
+                }
+              ]
+            },
+            {
+              "title": "Make a badge",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Add a circle shape.",
+                    "Add a smaller circle on top in a different colour.",
+                    "Add an icon in the middle (a star, a book, a rocket).",
+                    "Add curved text around the top.",
+                    "Group it all together."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Make badges for things like 'Super Reader', 'Coding Star' or 'Kindness Champion'!"
+                }
+              ]
+            },
+            {
+              "title": "Labels",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Design name labels for books or subject labels for folders."
+                },
+                {
+                  "type": "example",
+                  "title": "Book label",
+                  "text": "A rounded rectangle, your first name in a fun font, a small icon, and space to write the subject."
+                },
+                {
+                  "type": "warning",
+                  "text": "Name labels for school books are fine, but don't put your full name and address on stickers you give away."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Sticker sheet",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Sticker sheet",
+                  "text": "Design a sticker sheet.",
+                  "steps": [
+                    "Make 3 round badges with curved text.",
+                    "Make 2 labels for your books or folders.",
+                    "Put them all on one A4 page.",
+                    "Print with an adult (sticker paper if you have it!)."
+                  ],
+                  "deliverable": "Your sticker and badge sheet."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Stickers and badges**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "4WgIEo4E84I",
+                  "caption": "Make Custom Stickers in Canva Step by Step — Royal Elements"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Design for small sizes",
+                    "Make a round badge with curved text",
+                    "Make labels and stickers"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Small designs: few words, big shapes, bold colours",
+                    "Badges: circles, icon and curved text",
+                    "Labels for books and folders"
+                  ],
+                  "tips": [
+                    "Zoom out to see how small designs really look."
+                  ],
+                  "next": "Next module: Logos and Brands",
+                  "closing": "Module 3 complete! You make real things! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What do small designs need?",
+              "options": [
+                "Few words and big, simple shapes",
+                "Lots of tiny words",
+                "Thin lines",
+                "Long sentences"
+              ],
+              "answer": 0,
+              "why": "Simple works small."
+            },
+            {
+              "q": "How do you make curved text for a badge?",
+              "options": [
+                "Use the Curve effect",
+                "Draw every letter",
+                "Rotate the page",
+                "You can't"
+              ],
+              "answer": 0,
+              "why": "Effects → Curve."
+            },
+            {
+              "q": "Why group a badge?",
+              "options": [
+                "So all the parts move together",
+                "To delete it",
+                "To change the font",
+                "To print it"
+              ],
+              "answer": 0,
+              "why": "Group keeps parts together."
+            },
+            {
+              "q": "What's a good badge idea?",
+              "options": [
+                "'Kindness Champion'",
+                "Your home address",
+                "A password",
+                "A phone number"
+              ],
+              "answer": 0,
+              "why": "Fun and positive!"
+            },
+            {
+              "q": "How can you check how small designs look?",
+              "options": [
+                "Zoom out",
+                "Zoom in a lot",
+                "Close Canva",
+                "Print 100"
+              ],
+              "answer": 0,
+              "why": "Zoom out to see real size."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Logos and Brands",
+      "summary": "What a logo is, designing your own logo, brand colours, a mini brand kit, and mockups.",
+      "lessons": [
+        {
+          "title": "What is a logo?",
+          "slides": [
+            {
+              "title": "What is a logo?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 4 · Lesson 1",
+                  "title": "What is a logo?",
+                  "subtitle": "Tiny pictures that everyone recognises!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what a logo is for",
+                    "Name types of logos",
+                    "Say what makes a logo great"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What a logo does",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **logo** is a small design that shows who a company, team or club is."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Helps people recognise a brand quickly",
+                    "Appears on products, shirts, apps and signs",
+                    "Says something about the brand's personality"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some logos are so famous that people recognise them without any words!"
+                }
+              ]
+            },
+            {
+              "title": "Types of logos",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Type",
+                    "What it is"
+                  ],
+                  "rows": [
+                    [
+                      "Wordmark",
+                      "Just the name in a special font"
+                    ],
+                    [
+                      "Lettermark",
+                      "Just initials (e.g. 'DGG')"
+                    ],
+                    [
+                      "Icon",
+                      "Just a picture or symbol"
+                    ],
+                    [
+                      "Combination",
+                      "Picture + name together"
+                    ],
+                    [
+                      "Emblem",
+                      "Name inside a shape, like a badge"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Great logos are…",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Simple",
+                    "Memorable (easy to remember)",
+                    "Work in black and white too",
+                    "Work tiny AND big",
+                    "Fit the brand's personality"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Test a logo by making it tiny. Can you still tell what it is?"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Logo hunt",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Logo hunt",
+                  "text": "Study logos around you.",
+                  "steps": [
+                    "Find 5 logos at home (on food, clothes, apps, sports teams).",
+                    "Sort them into logo types.",
+                    "Pick the simplest one and say why it works.",
+                    "Try drawing it from memory!"
+                  ],
+                  "deliverable": "Your logo hunt and sorting."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What is a logo?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "hWgayowTQcg",
+                  "caption": "What is a LOGO? — creativebobbie"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what a logo is for",
+                    "Name types of logos",
+                    "Say what makes a logo great"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A logo shows who a brand is",
+                    "Wordmark, lettermark, icon, combination, emblem",
+                    "Great logos are simple and memorable"
+                  ],
+                  "tips": [
+                    "Simple logos are easiest to remember."
+                  ],
+                  "next": "Next: Design your own logo",
+                  "closing": "Logo spotter! 🔍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a logo do?",
+              "options": [
+                "Shows who a brand is",
+                "Makes food taste better",
+                "Charges phones",
+                "Plays music"
+              ],
+              "answer": 0,
+              "why": "Logos identify brands."
+            },
+            {
+              "q": "What is a lettermark?",
+              "options": [
+                "A logo made of initials",
+                "A logo with no letters",
+                "A long sentence",
+                "A photo"
+              ],
+              "answer": 0,
+              "why": "Initials only."
+            },
+            {
+              "q": "What makes a great logo?",
+              "options": [
+                "Simple and memorable",
+                "Very complicated",
+                "Lots of tiny details",
+                "50 colours"
+              ],
+              "answer": 0,
+              "why": "Simple wins."
+            },
+            {
+              "q": "Should a logo work in black and white?",
+              "options": [
+                "Yes",
+                "No",
+                "Only in colour",
+                "Never"
+              ],
+              "answer": 0,
+              "why": "Great logos work anywhere."
+            },
+            {
+              "q": "How can you test a logo?",
+              "options": [
+                "Make it tiny and see if it's still clear",
+                "Make it invisible",
+                "Delete it",
+                "Print it huge only"
+              ],
+              "answer": 0,
+              "why": "Small size test."
+            }
+          ]
+        },
+        {
+          "title": "Design your own logo",
+          "slides": [
+            {
+              "title": "Design your own logo",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 4 · Lesson 2",
+                  "title": "Design your own logo",
+                  "subtitle": "Create a logo for a pretend brand!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Brainstorm logo ideas",
+                    "Sketch on paper first",
+                    "Build your logo in Canva"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your pretend brand",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Invent a pretend business or club: a juice stand, a coding club, a pet-sitting service, a football team."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name it",
+                    "Write 3 words for its personality (e.g. fun, fresh, friendly)",
+                    "Who is it for?"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Make your own logo. Don't copy real companies' logos; that's not fair to their designers."
+                }
+              ]
+            },
+            {
+              "title": "Sketch first",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Draw at least **6 tiny sketches** on paper",
+                    "Try different shapes, letters and icons",
+                    "Circle your 2 favourites",
+                    "Mix the best ideas"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional logo designers often sketch lots of ideas before choosing one!"
+                }
+              ]
+            },
+            {
+              "title": "Build it in Canva",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Simple shapes and one icon",
+                    "One or two fonts",
+                    "2–3 colours",
+                    "Test it tiny and in black and white"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Make a version on a light background AND a dark background."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Logo design",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Logo design",
+                  "text": "Design your logo.",
+                  "steps": [
+                    "Invent your pretend brand and 3 personality words.",
+                    "Sketch 6 logo ideas on paper.",
+                    "Build your best idea in Canva.",
+                    "Test it tiny and in black and white.",
+                    "Make a light and a dark version."
+                  ],
+                  "deliverable": "Your sketches and final logo (light and dark versions)."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Design your own logo**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "VHWtfbzfnFo",
+                  "caption": "Designing a logo | Design and Technology - I Want to Design — BBC Bitesize for Teachers"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Brainstorm logo ideas",
+                    "Sketch on paper first",
+                    "Build your logo in Canva"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Invent a brand with 3 personality words",
+                    "Sketch 6 ideas first",
+                    "Build it simple; test tiny and in black and white"
+                  ],
+                  "tips": [
+                    "Sketch fast, choose slowly."
+                  ],
+                  "next": "Next: Brand colours",
+                  "closing": "Logo designer! ✏️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you do before using Canva?",
+              "options": [
+                "Sketch ideas on paper",
+                "Copy a famous logo",
+                "Print it",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Sketch first."
+            },
+            {
+              "q": "How many sketches should you try?",
+              "options": [
+                "At least 6",
+                "Just 1",
+                "None",
+                "1,000"
+              ],
+              "answer": 0,
+              "why": "More ideas, better choices."
+            },
+            {
+              "q": "Is it OK to copy a real company's logo?",
+              "options": [
+                "No, make your own",
+                "Yes",
+                "Only if it's famous",
+                "Only for practice posts"
+              ],
+              "answer": 0,
+              "why": "Be original."
+            },
+            {
+              "q": "What are personality words for?",
+              "options": [
+                "Describing how your brand should feel",
+                "Your password",
+                "The price",
+                "The weather"
+              ],
+              "answer": 0,
+              "why": "They guide your design."
+            },
+            {
+              "q": "Why make a dark-background version?",
+              "options": [
+                "So the logo works anywhere",
+                "It's required",
+                "To hide it",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Logos appear on many backgrounds."
+            }
+          ]
+        },
+        {
+          "title": "Brand colours",
+          "slides": [
+            {
+              "title": "Brand colours",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 4 · Lesson 3",
+                  "title": "Brand colours",
+                  "subtitle": "Pick colours that are always YOU.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose a brand colour palette",
+                    "Use colour codes",
+                    "Use brand colours consistently"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "A brand palette",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Role",
+                    "How many",
+                    "Example (juice stand)"
+                  ],
+                  "rows": [
+                    [
+                      "Main colour",
+                      "1",
+                      "Orange"
+                    ],
+                    [
+                      "Accent colour",
+                      "1",
+                      "Leaf green"
+                    ],
+                    [
+                      "Neutral colours",
+                      "1–2",
+                      "Cream and dark brown"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Big brands use the same colours everywhere so you recognise them instantly!"
+                }
+              ]
+            },
+            {
+              "title": "Colour codes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Every colour has a code, called a **hex code**, like **#f2b42c** (gold) or **#512d7c** (purple)."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "In Canva, click a colour to see its code",
+                    "Write your codes down in a note",
+                    "Type the code to get the exact same colour every time"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Keep a 'brand note' with your colour codes and fonts. Designers call this a style guide!"
+                }
+              ]
+            },
+            {
+              "title": "Be consistent",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use the same colours on every design",
+                    "Use the main colour the most",
+                    "Use the accent colour for important things",
+                    "Check text is readable on each colour"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Too many colours makes a brand look messy. Stick to your palette!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! My palette",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My palette",
+                  "text": "Choose your brand colours.",
+                  "steps": [
+                    "Choose a main, accent and 1–2 neutral colours for your pretend brand.",
+                    "Find the hex code for each one.",
+                    "Make a palette page in Canva with swatches and codes.",
+                    "Recolour your logo using your palette."
+                  ],
+                  "deliverable": "Your brand palette page with hex codes."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Brand colours**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "GnUt7MlC5VM",
+                  "caption": "How to Add Brand Colours to Canva's Brand Kit Using Hex Codes — Brenda Cadman, Canva Verified Expert"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose a brand colour palette",
+                    "Use colour codes",
+                    "Use brand colours consistently"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Main, accent and neutral colours",
+                    "Hex codes give exact colours",
+                    "Use the same colours every time"
+                  ],
+                  "tips": [
+                    "Write your hex codes in a brand note."
+                  ],
+                  "next": "Next: A mini brand kit",
+                  "closing": "Colour boss! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a hex code?",
+              "options": [
+                "A code for an exact colour, like #f2b42c",
+                "A password",
+                "A font name",
+                "A logo type"
+              ],
+              "answer": 0,
+              "why": "Hex codes are exact colours."
+            },
+            {
+              "q": "Which colour should you use the most?",
+              "options": [
+                "The main colour",
+                "The accent colour",
+                "A random colour",
+                "Every colour equally"
+              ],
+              "answer": 0,
+              "why": "Main colour leads."
+            },
+            {
+              "q": "Why do brands use the same colours everywhere?",
+              "options": [
+                "So people recognise them",
+                "To save paint",
+                "It's the law",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Consistency builds recognition."
+            },
+            {
+              "q": "What is the accent colour for?",
+              "options": [
+                "Important things",
+                "Everything",
+                "Nothing",
+                "Backgrounds only"
+              ],
+              "answer": 0,
+              "why": "Accents highlight."
+            },
+            {
+              "q": "What happens with too many colours?",
+              "options": [
+                "The brand looks messy",
+                "It looks neater",
+                "Nothing",
+                "It prints faster"
+              ],
+              "answer": 0,
+              "why": "Stick to your palette."
+            }
+          ]
+        },
+        {
+          "title": "A mini brand kit",
+          "slides": [
+            {
+              "title": "A mini brand kit",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 4 · Lesson 4",
+                  "title": "A mini brand kit",
+                  "subtitle": "Everything your brand needs on one page.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what a brand kit is",
+                    "Choose brand fonts",
+                    "Make a one-page brand kit"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What's a brand kit?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **brand kit** is a page that shows how a brand looks, so every design matches."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Logo (light and dark versions)",
+                    "Colour palette with hex codes",
+                    "Heading font and text font",
+                    "Example design using the brand",
+                    "3 personality words"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Brand fonts",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Font role",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Heading font",
+                      "A bold, fun font for titles"
+                    ],
+                    [
+                      "Text font",
+                      "A simple, easy-to-read font"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Your heading font can have personality. Your text font should be easy to read."
+                }
+              ]
+            },
+            {
+              "title": "Show it in action",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Add one example on your brand kit, like a poster or a sticker using your logo, colours and fonts."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Real companies have brand guides with rules about how to use their logo, colours and fonts!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Brand kit",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Brand kit",
+                  "text": "Make your mini brand kit.",
+                  "steps": [
+                    "Create a new A4 page called '[Brand name] Brand Kit'.",
+                    "Add your logo (light and dark), palette and hex codes.",
+                    "Choose and show your 2 fonts.",
+                    "Add your 3 personality words.",
+                    "Add one example design."
+                  ],
+                  "deliverable": "Your one-page brand kit."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **A mini brand kit**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "wbjvopn0m9U",
+                  "caption": "How to Design a Logo From Scratch (Step by Step for Beginners) — Michelle Magdy Designs"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what a brand kit is",
+                    "Choose brand fonts",
+                    "Make a one-page brand kit"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A brand kit keeps designs matching",
+                    "Logo, colours, fonts, personality, example",
+                    "Heading font has personality; text font is easy to read"
+                  ],
+                  "tips": [
+                    "Check new designs against your brand kit."
+                  ],
+                  "next": "Next: Mockups: see it on a T-shirt",
+                  "closing": "Brand builder! 🧰"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a brand kit?",
+              "options": [
+                "A page showing how a brand looks",
+                "A box of toys",
+                "A tool box",
+                "A phone"
+              ],
+              "answer": 0,
+              "why": "It keeps designs consistent."
+            },
+            {
+              "q": "Which belongs in a brand kit?",
+              "options": [
+                "Logo, colours and fonts",
+                "Your address",
+                "Your password",
+                "A shopping list"
+              ],
+              "answer": 0,
+              "why": "The brand's look."
+            },
+            {
+              "q": "What should the text font be?",
+              "options": [
+                "Easy to read",
+                "Very fancy",
+                "Tiny",
+                "Upside down"
+              ],
+              "answer": 0,
+              "why": "Readable text."
+            },
+            {
+              "q": "Why add an example design?",
+              "options": [
+                "To show the brand in action",
+                "To fill space",
+                "It's not useful",
+                "To hide the logo"
+              ],
+              "answer": 0,
+              "why": "Show how it's used."
+            },
+            {
+              "q": "Do real companies have brand guides?",
+              "options": [
+                "Yes",
+                "No",
+                "Only small ones",
+                "Only in films"
+              ],
+              "answer": 0,
+              "why": "Brand guides are common."
+            }
+          ]
+        },
+        {
+          "title": "Mockups: see it on a T-shirt",
+          "slides": [
+            {
+              "title": "Mockups: see it on a T-shirt",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 4 · Lesson 5",
+                  "title": "Mockups: see it on a T-shirt",
+                  "subtitle": "See your logo in the real world!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Explain what a mockup is",
+                    "Place a design on a mockup",
+                    "Present your brand with mockups"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a mockup?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **mockup** shows your design on a real-looking object, like a T-shirt, cup or sign, without making it for real."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "T-shirts and caps 👕",
+                    "Mugs and bottles 🥤",
+                    "Phone screens 📱",
+                    "Shop signs 🏪",
+                    "Tote bags 👜"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers show mockups to clients so they can imagine the final product!"
+                }
+              ]
+            },
+            {
+              "title": "Making mockups",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use Canva's mockup tools or mockup templates (your tutor will show you)",
+                    "Or put your logo on a photo of a plain T-shirt",
+                    "Make your logo the right size: not too big!",
+                    "Check it's readable"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Download your logo as a PNG with a transparent background if your account allows, or use a plain background that matches."
+                }
+              ]
+            },
+            {
+              "title": "Present your brand",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Make a 'brand presentation' page: logo, palette, and 3 mockups."
+                },
+                {
+                  "type": "warning",
+                  "text": "Mockups are pretend. Don't sell anything or post brand designs publicly without a parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Brand in action",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Brand in action",
+                  "text": "Make mockups for your brand.",
+                  "steps": [
+                    "Make 3 mockups: a T-shirt, a cup or bottle, and a sign or bag.",
+                    "Put them on one presentation page with your logo and palette.",
+                    "Show your brand to your family.",
+                    "Ask: 'Would you buy from this brand?'"
+                  ],
+                  "deliverable": "Your brand presentation with 3 mockups."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Mockups: see it on a T-shirt**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "_7bsTIORSGI",
+                  "caption": "How to Design Realistic T-Shirt Mockups in Canva (Easy & Free!) — Rebecca Sun"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Explain what a mockup is",
+                    "Place a design on a mockup",
+                    "Present your brand with mockups"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Mockups show designs on real objects",
+                    "Size and readability matter",
+                    "Present logo, palette and mockups together"
+                  ],
+                  "tips": [
+                    "Logos on shirts look best at a sensible size."
+                  ],
+                  "next": "Next module: Your Design Portfolio",
+                  "closing": "Module 4 complete! You built a brand! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a mockup?",
+              "options": [
+                "A picture showing your design on a real-looking object",
+                "A mistake",
+                "A type of font",
+                "A real T-shirt factory"
+              ],
+              "answer": 0,
+              "why": "Mockups preview designs."
+            },
+            {
+              "q": "Why do designers show mockups?",
+              "options": [
+                "So clients can imagine the final product",
+                "To waste time",
+                "To sell secretly",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "They help people imagine."
+            },
+            {
+              "q": "What should a brand presentation include?",
+              "options": [
+                "Logo, palette and mockups",
+                "Your password",
+                "Random photos",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Show the whole brand."
+            },
+            {
+              "q": "Should your logo be huge on a T-shirt mockup?",
+              "options": [
+                "No, a sensible size",
+                "Yes, covering everything",
+                "Invisible",
+                "Upside down"
+              ],
+              "answer": 0,
+              "why": "Size matters."
+            },
+            {
+              "q": "Can you post brand designs publicly without permission?",
+              "options": [
+                "No, ask a parent first",
+                "Yes",
+                "Only to strangers",
+                "Only on Fridays"
+              ],
+              "answer": 0,
+              "why": "Ask first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Your Design Portfolio",
+      "summary": "Designing for a 'client', designing for a good cause, feedback, building your portfolio, and showcase day.",
+      "lessons": [
+        {
+          "title": "Designing for a \"client\"",
+          "slides": [
+            {
+              "title": "Designing for a \"client\"",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 5 · Lesson 1",
+                  "title": "Designing for a \"client\"",
+                  "subtitle": "Design what someone else needs.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Read a design brief",
+                    "Ask good questions",
+                    "Design to meet a brief"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a brief?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **brief** is a short note that tells a designer what the client needs."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "Brief part",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Client",
+                      "Grandma's bakery (pretend)"
+                    ],
+                    [
+                      "What",
+                      "A poster for a new cake"
+                    ],
+                    [
+                      "Who it's for",
+                      "Families"
+                    ],
+                    [
+                      "Feeling",
+                      "Warm, tasty, friendly"
+                    ],
+                    [
+                      "Must include",
+                      "Cake name, price, opening days"
+                    ],
+                    [
+                      "Deadline",
+                      "Next lesson"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ask questions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What colours do you like?",
+                    "Is there a logo I should use?",
+                    "Where will the design go?",
+                    "What's the most important thing?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Your 'client' can be a family member. Ask them what they need and design for them!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Professional designers ask lots of questions before they start, so they don't have to redo work."
+                }
+              ]
+            },
+            {
+              "title": "Show and adjust",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Show the client your first design.",
+                    "Listen to what they say.",
+                    "Make changes.",
+                    "Show the final version."
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Always be polite with clients, even if they ask for changes you don't love. It's their design!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Client project",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Client project",
+                  "text": "Design for a real person.",
+                  "steps": [
+                    "Ask a family member to be your 'client'.",
+                    "Write a brief together (use the 6 parts).",
+                    "Design it in Canva.",
+                    "Show them, listen, and make at least 2 changes.",
+                    "Ask them to rate it out of 5."
+                  ],
+                  "deliverable": "Your brief, first version, final version and rating."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Designing for a \"client\"**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "aV5UqkBKBZI",
+                  "caption": "Build Your Own Graphic Design Brief  |  FREE Brief Template & Client Sheet Download — Gareth David Studio"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Read a design brief",
+                    "Ask good questions",
+                    "Design to meet a brief"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A brief says what the client needs",
+                    "Ask questions first",
+                    "Show, listen, adjust"
+                  ],
+                  "tips": [
+                    "Listen carefully to your client."
+                  ],
+                  "next": "Next: Designing for a good cause",
+                  "closing": "Client designer! 🤝"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a design brief?",
+              "options": [
+                "A note saying what the client needs",
+                "Short trousers",
+                "A type of font",
+                "A finished poster"
+              ],
+              "answer": 0,
+              "why": "Briefs guide the design."
+            },
+            {
+              "q": "Why ask questions first?",
+              "options": [
+                "So you don't have to redo work",
+                "To waste time",
+                "To annoy the client",
+                "No reason"
+              ],
+              "answer": 0,
+              "why": "Understand before designing."
+            },
+            {
+              "q": "The client asks for changes. What do you do?",
+              "options": [
+                "Listen politely and adjust",
+                "Argue",
+                "Ignore them",
+                "Quit"
+              ],
+              "answer": 0,
+              "why": "It's their design."
+            },
+            {
+              "q": "Which is part of a brief?",
+              "options": [
+                "Who it's for",
+                "Your password",
+                "Your favourite game",
+                "The weather"
+              ],
+              "answer": 0,
+              "why": "Audience matters."
+            },
+            {
+              "q": "Who can be your pretend client?",
+              "options": [
+                "A family member",
+                "A stranger online",
+                "Nobody",
+                "A famous company"
+              ],
+              "answer": 0,
+              "why": "Keep it close and safe."
+            }
+          ]
+        },
+        {
+          "title": "Designing for a good cause",
+          "slides": [
+            {
+              "title": "Designing for a good cause",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 5 · Lesson 2",
+                  "title": "Designing for a good cause",
+                  "subtitle": "Use design to make the world better.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose a cause you care about",
+                    "Write a short, powerful message",
+                    "Design an awareness poster"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Design can help",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "Designers help causes by making messages people notice and remember."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Saving water 💧",
+                    "Keeping streets clean 🗑️",
+                    "Kindness and anti-bullying ❤️",
+                    "Caring for animals 🐾",
+                    "Reading every day 📚"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Posters have been used to share important messages for well over a hundred years!"
+                }
+              ]
+            },
+            {
+              "title": "Powerful messages",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Short: 3–7 words",
+                    "Clear action: 'Turn off the tap!'",
+                    "Positive where possible",
+                    "One strong picture",
+                    "Easy to read from far away"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Message makeover",
+                  "text": "'Water is very important and we should all try not to waste it' → 'Every drop counts 💧 Turn off the tap!'"
+                }
+              ]
+            },
+            {
+              "title": "Be kind and fair",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Don't use scary or upsetting pictures",
+                    "Don't make fun of anyone",
+                    "Use true facts only",
+                    "Show people helping"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Ask yourself: would this make someone want to help?"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Cause poster",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Cause poster",
+                  "text": "Design for a good cause.",
+                  "steps": [
+                    "Choose a cause you care about.",
+                    "Write a short message with an action (3–7 words).",
+                    "Design a poster in Canva.",
+                    "Ask 2 people: what does the poster ask you to do?",
+                    "Display it at home or school (with permission)."
+                  ],
+                  "deliverable": "Your good cause poster and feedback."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Designing for a good cause**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "-88O4ISw8Gk",
+                  "caption": "How To Make a Social Justice Poster — Favianna Rodriguez"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose a cause you care about",
+                    "Write a short, powerful message",
+                    "Design an awareness poster"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Design can help good causes",
+                    "Short message + clear action",
+                    "Be kind, fair and truthful"
+                  ],
+                  "tips": [
+                    "Make people want to help, not feel scared."
+                  ],
+                  "next": "Next: Feedback and improving",
+                  "closing": "Design for good! 🌍"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How long should a cause message be?",
+              "options": [
+                "3–7 words",
+                "100 words",
+                "A whole page",
+                "No words"
+              ],
+              "answer": 0,
+              "why": "Short and powerful."
+            },
+            {
+              "q": "Which is a clear action message?",
+              "options": [
+                "'Turn off the tap!'",
+                "'Water exists'",
+                "'Hmm'",
+                "'Things are things'"
+              ],
+              "answer": 0,
+              "why": "Tell people what to do."
+            },
+            {
+              "q": "Should you use scary pictures?",
+              "options": [
+                "No, keep it kind",
+                "Yes, always",
+                "Only very scary ones",
+                "Only for kids"
+              ],
+              "answer": 0,
+              "why": "Positive is better."
+            },
+            {
+              "q": "What facts should you use?",
+              "options": [
+                "True facts only",
+                "Made-up facts",
+                "No facts",
+                "Rumours"
+              ],
+              "answer": 0,
+              "why": "Always be truthful."
+            },
+            {
+              "q": "What should your poster make people want to do?",
+              "options": [
+                "Help",
+                "Feel scared",
+                "Ignore it",
+                "Laugh at someone"
+              ],
+              "answer": 0,
+              "why": "Inspire action."
+            }
+          ]
+        },
+        {
+          "title": "Feedback and improving",
+          "slides": [
+            {
+              "title": "Feedback and improving",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 5 · Lesson 3",
+                  "title": "Feedback and improving",
+                  "subtitle": "Great designs get better with feedback.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Ask for useful feedback",
+                    "Give kind, helpful feedback",
+                    "Improve a design using feedback"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Ask good questions",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What do you see first?",
+                    "Is anything hard to read?",
+                    "What feeling does it give you?",
+                    "What would you change?"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "'Do you like it?' gets a yes or no. 'What do you see first?' gets useful answers!"
+                }
+              ]
+            },
+            {
+              "title": "Give kind feedback",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Step",
+                    "Example"
+                  ],
+                  "rows": [
+                    [
+                      "Something good",
+                      "'Your title really stands out!'"
+                    ],
+                    [
+                      "Something to improve",
+                      "'The small words are hard to read.'"
+                    ],
+                    [
+                      "Encouragement",
+                      "'Can't wait to see the next version!'"
+                    ]
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers share work in 'crits' (critiques) to help each other improve."
+                }
+              ]
+            },
+            {
+              "title": "Improve it",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Read all the feedback.",
+                    "Choose the 2–3 most useful points.",
+                    "Make the changes.",
+                    "Compare version 1 and version 2.",
+                    "Say thank you!"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "You don't have to use every piece of feedback. Choose what makes your design better."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Feedback round",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Feedback round",
+                  "text": "Improve a design with feedback.",
+                  "steps": [
+                    "Choose your best design from this course.",
+                    "Ask 2–3 people the 4 feedback questions.",
+                    "Give one classmate kind feedback (in your live class).",
+                    "Make 2–3 changes and save version 2."
+                  ],
+                  "deliverable": "Your feedback notes and version 1 vs version 2."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Feedback and improving**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "3iQQirQQN08",
+                  "caption": "How to Ask for and Give Design Feedback — Filestage"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask for useful feedback",
+                    "Give kind, helpful feedback",
+                    "Improve a design using feedback"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Ask open questions like 'What do you see first?'",
+                    "Give feedback: good, improve, encourage",
+                    "Choose the most useful changes"
+                  ],
+                  "tips": [
+                    "Say thank you for every piece of feedback."
+                  ],
+                  "next": "Next: Building your portfolio",
+                  "closing": "Feedback champ! 💬"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which question gets more useful feedback?",
+              "options": [
+                "'What do you see first?'",
+                "'Do you like it?'",
+                "'Is it OK?'",
+                "'Yes?'"
+              ],
+              "answer": 0,
+              "why": "Open questions help."
+            },
+            {
+              "q": "What comes first in kind feedback?",
+              "options": [
+                "Something good",
+                "Something bad",
+                "Nothing",
+                "A joke about them"
+              ],
+              "answer": 0,
+              "why": "Start positive."
+            },
+            {
+              "q": "Must you use every piece of feedback?",
+              "options": [
+                "No, choose what helps",
+                "Yes, all of it",
+                "None of it",
+                "Only the meanest"
+              ],
+              "answer": 0,
+              "why": "Choose wisely."
+            },
+            {
+              "q": "What is a 'crit'?",
+              "options": [
+                "A session where designers give each other feedback",
+                "A cricket match",
+                "A type of font",
+                "A mistake"
+              ],
+              "answer": 0,
+              "why": "Critiques help designers grow."
+            },
+            {
+              "q": "What should you say after getting feedback?",
+              "options": [
+                "Thank you",
+                "Nothing",
+                "That's wrong!",
+                "Go away"
+              ],
+              "answer": 0,
+              "why": "Be gracious."
+            }
+          ]
+        },
+        {
+          "title": "Building your portfolio",
+          "slides": [
+            {
+              "title": "Building your portfolio",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 5 · Lesson 4",
+                  "title": "Building your portfolio",
+                  "subtitle": "Show off your best work in one place!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Choose your best designs",
+                    "Write short descriptions",
+                    "Make a portfolio in Canva"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What's a portfolio?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **portfolio** is a collection of your best work. Every designer has one!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers often show their portfolio when they apply for jobs or courses."
+                }
+              ]
+            },
+            {
+              "title": "Choose your best",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Choose 5–8 designs",
+                    "Show different types (poster, card, logo, badge…)",
+                    "Include your brand presentation",
+                    "Include your good cause poster",
+                    "Only your best!"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Quality over quantity: 5 great designs beat 20 okay ones."
+                }
+              ]
+            },
+            {
+              "title": "Make it",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Use a Canva Presentation or a multi-page document",
+                    "Page 1: 'Hi, I'm [first name], a designer!'",
+                    "One design per page with a short description: what it is, who it's for, what you're proud of",
+                    "Last page: 'Thanks for looking!'"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "Use your first name only, and keep your portfolio private (share with family and class unless a parent says otherwise)."
+                }
+              ]
+            },
+            {
+              "title": "Try it! My portfolio",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My portfolio",
+                  "text": "Build your design portfolio.",
+                  "steps": [
+                    "Choose 5–8 best designs.",
+                    "Make a portfolio in Canva with a cover page.",
+                    "Write a 1–2 sentence description for each.",
+                    "Add a thank-you page.",
+                    "Show it to your family."
+                  ],
+                  "deliverable": "Your design portfolio."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Building your portfolio**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "tY7XWu_TtYw",
+                  "caption": "Do this to Build a Portfolio With No Clients or Experience — Viki Johnson"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Choose your best designs",
+                    "Write short descriptions",
+                    "Make a portfolio in Canva"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "A portfolio shows your best work",
+                    "5–8 designs of different types",
+                    "Short descriptions; first name only; keep it private"
+                  ],
+                  "tips": [
+                    "Keep adding to your portfolio as you grow!"
+                  ],
+                  "next": "Next: Showcase day",
+                  "closing": "Portfolio ready! 🗂️"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a portfolio?",
+              "options": [
+                "A collection of your best work",
+                "A school bag",
+                "A type of font",
+                "A printer"
+              ],
+              "answer": 0,
+              "why": "Best work in one place."
+            },
+            {
+              "q": "How many designs should you include?",
+              "options": [
+                "5–8 of your best",
+                "Every design ever",
+                "1",
+                "100"
+              ],
+              "answer": 0,
+              "why": "Quality over quantity."
+            },
+            {
+              "q": "What should each description say?",
+              "options": [
+                "What it is, who it's for, and what you're proud of",
+                "Your address",
+                "Nothing",
+                "Your password"
+              ],
+              "answer": 0,
+              "why": "Short and helpful."
+            },
+            {
+              "q": "What name should you use?",
+              "options": [
+                "First name only",
+                "Full name and school",
+                "Your parent's name",
+                "No name"
+              ],
+              "answer": 0,
+              "why": "Stay private."
+            },
+            {
+              "q": "Who should see your portfolio?",
+              "options": [
+                "Family and class, unless a parent says otherwise",
+                "Everyone online",
+                "Strangers",
+                "Nobody"
+              ],
+              "answer": 0,
+              "why": "Share safely."
+            }
+          ]
+        },
+        {
+          "title": "Showcase day",
+          "slides": [
+            {
+              "title": "Showcase day",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "Design Cool Stuff · Module 5 · Lesson 5",
+                  "title": "Showcase day",
+                  "subtitle": "Show everyone what you can design!",
+                  "minutes": 12,
+                  "objectives": [
+                    "Present your portfolio in 2–3 minutes",
+                    "Explain your design choices",
+                    "Celebrate and reflect"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your showcase",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Say hello and your first name.",
+                    "Show your favourite design and say why you love it.",
+                    "Show your brand: logo, colours and a mockup.",
+                    "Explain one design choice (a colour, font or layout).",
+                    "Share what you'd design next."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Use designer words: 'I used warm colours to feel exciting', 'I made the title the star'."
+                }
+              ]
+            },
+            {
+              "title": "Be ready",
+              "blocks": [
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Portfolio open and ready",
+                    "Practised 2–3 times",
+                    "Speak clearly and slowly",
+                    "Smile!"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Designers present their work to clients and teams all the time. You're practising a real job skill!"
+                }
+              ]
+            },
+            {
+              "title": "Reflect",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "You learned colour, fonts, shapes, balance, Canva, logos and brands. You're a designer! 🎉"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "What are you most proud of?",
+                    "What was hardest?",
+                    "What will you design next?"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! Showcase",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Showcase",
+                  "text": "Present your portfolio.",
+                  "steps": [
+                    "Write your 5-part showcase notes.",
+                    "Practise 2–3 times.",
+                    "Present in your live class.",
+                    "Write your reflection."
+                  ],
+                  "deliverable": "Your showcase presentation and reflection."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Showcase day**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "38nQbxkxmLA",
+                  "caption": "Project Presentation Skills | Codevidhya | Coding for kids — Codevidhya"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Present your portfolio in 2–3 minutes",
+                    "Explain your design choices",
+                    "Celebrate and reflect"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Course complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Course complete! 🎉",
+                  "covered": [
+                    "Favourite design, brand, one design choice, what's next",
+                    "Use designer words",
+                    "Reflect and celebrate"
+                  ],
+                  "tips": [
+                    "Keep designing. Practice makes progress!"
+                  ],
+                  "next": "Next: your next Main track, or keep designing!",
+                  "closing": "You're a designer! Keep creating cool stuff! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you explain in your showcase?",
+              "options": [
+                "A design choice, like a colour or font",
+                "Your password",
+                "Your address",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "Explain your thinking."
+            },
+            {
+              "q": "Which is a designer sentence?",
+              "options": [
+                "'I used warm colours to feel exciting'",
+                "'It's just there'",
+                "'I don't know'",
+                "'Whatever'"
+              ],
+              "answer": 0,
+              "why": "Use design words."
+            },
+            {
+              "q": "How should you speak?",
+              "options": [
+                "Clearly and slowly",
+                "Very fast",
+                "Whispering",
+                "Not at all"
+              ],
+              "answer": 0,
+              "why": "Clear speaking helps."
+            },
+            {
+              "q": "Who presents work to clients?",
+              "options": [
+                "Designers",
+                "Nobody",
+                "Only robots",
+                "Only teachers"
+              ],
+              "answer": 0,
+              "why": "It's a real job skill."
+            },
+            {
+              "q": "What did you learn in this course?",
+              "options": [
+                "Colour, fonts, shapes, Canva, logos and brands",
+                "Only cooking",
+                "Only maths",
+                "Nothing"
+              ],
+              "answer": 0,
+              "why": "You're a designer!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

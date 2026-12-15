@@ -70,7 +70,7 @@ export default async function LearningPage(
   // 1) Load user profile with independent package payment flags
   const { data: profile, error: profileError } = await supabase
     .from("profiles")
-    .select("prep_paid, business_paid")
+    .select("prep_paid, business_paid, role")
     .eq("id", user.id)
     .single();
 
@@ -81,11 +81,17 @@ export default async function LearningPage(
   // 2) Load course (including free flags)
   const { data: course, error: courseError } = await supabase
     .from("courses")
-    .select("id, title, course_type, is_free, price")
+    .select("id, title, course_type, is_free, price, status")
     .eq("id", id)
     .single();
 
   if (courseError || !course) {
+    notFound();
+  }
+
+  // Draft courses are only visible to admins (for previewing).
+  const isAdmin = profile.role === "admin";
+  if (course.status !== "published" && !isAdmin) {
     notFound();
   }
 
@@ -102,6 +108,9 @@ export default async function LearningPage(
 
   // 4) Access rules & Strict Tier-Based Payment Gating
   const cType = (course.course_type || "").toLowerCase();
+  // Teen Programme courses: every paid level gets all modules (levels only
+  // change live-class time), so they never use the adult tier unlock.
+  const isTeenCourse = cType.startsWith("teen_");
   const isPrecourse =
     cType === "precourse" || cType === "prep_course" || cType === "prep";
   const isBusiness = cType.includes("business");
@@ -111,10 +120,10 @@ export default async function LearningPage(
     cType.includes("free") ||
     cType.includes("resource");
 
-  const isMainTieredCourse = !isFreeCourse && !isPrecourse && !isBusiness;
+  const isMainTieredCourse = !isFreeCourse && !isPrecourse && !isBusiness && !isTeenCourse && !isAdmin;
 
   let hasAccess = false;
-  if (isFreeCourse) {
+  if (isAdmin || isFreeCourse) {
     hasAccess = true;
   } else if (isPrecourse) {
     hasAccess = profile.prep_paid === true || hasPaidEnrollment;
@@ -127,6 +136,8 @@ export default async function LearningPage(
   if (!hasAccess) {
     if (isBusiness) {
       redirect("/dashboard/business?error=payment_required");
+    } else if (isTeenCourse) {
+      redirect("/dashboard/teen");
     } else if (isPrecourse) {
       redirect("/dashboard/precourse");
     } else {
@@ -196,7 +207,7 @@ export default async function LearningPage(
 
       const isLocked = isMainTieredCourse && moduleNumOneBased > unlockedCount;
       const previous = index > 0 ? rawModulesList[index - 1] : null;
-      const lockedByOrder = !isLocked && !!previous && !finishedModuleIds.has(String(previous.id));
+      const lockedByOrder = !isAdmin && !isLocked && !!previous && !finishedModuleIds.has(String(previous.id));
 
       return {
         locked_by_order: lockedByOrder,

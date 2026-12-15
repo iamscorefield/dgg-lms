@@ -32,6 +32,8 @@ export default async function FreeResourcesPage(
       "id, title, short_description, full_description, category, level, course_type, duration_weeks, price, is_free, status"
     )
     .eq("status", "published")
+    // Teen Programme courses are only shown inside the teen area.
+    .or("course_type.is.null,course_type.not.like.teen_%")
     .eq("is_free", true)
     .order("created_at", { ascending: false });
 

@@ -1,0 +1,1788 @@
+{
+  "slug": "teen-what-can-i-be-in-tech",
+  "course": {
+    "title": "What Can I Be in Tech?",
+    "course_type": "teen_free",
+    "is_free": true,
+    "price": 0,
+    "status": "draft",
+    "department": "Teen Programme",
+    "category": "Teen Programme · Free",
+    "level": "beginner",
+    "duration": "2 weeks",
+    "duration_weeks": 2,
+    "short_description": "Tour exciting tech jobs, discover your superpowers and find the track that fits you best. For ages 7+.",
+    "full_description": "For kids: game makers, designers, AI builders, cyber heroes… which one could YOU be? Take the tour and find your perfect track!\n\nFor parents: a friendly tour of technology careers, with activities that help your child notice what they enjoy and are good at. It ends with a 'superpowers' quiz that suggests which of our 10 Main tracks may suit them, and explains the Free → Prep → Main road map.",
+    "what_you_learn": [
+      "Know what different tech jobs do",
+      "Notice what you love doing",
+      "Discover your tech superpowers",
+      "Match yourself to a Main track",
+      "Understand the Free → Prep → Main road map"
+    ]
+  },
+  "modules": [
+    {
+      "title": "Tech Jobs Tour",
+      "summary": "Meet coders, game makers, designers, animators, data detectives, AI builders, cyber heroes and content creators.",
+      "lessons": [
+        {
+          "title": "Game makers and coders",
+          "slides": [
+            {
+              "title": "Game makers and coders",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "What Can I Be in Tech? · Module 1 · Lesson 1",
+                  "title": "Game makers and coders",
+                  "subtitle": "The people who build the games and apps you love.",
+                  "minutes": 10,
+                  "objectives": [
+                    "Say what a coder does",
+                    "Say what a game maker does",
+                    "Know that coding is giving computers instructions"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is a coder?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "A **coder** (or programmer) writes **instructions** that tell computers what to do. These instructions are called **code**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Every app, website and game you've ever used was made by coders."
+                },
+                {
+                  "type": "code",
+                  "text": "when green flag clicked\n  say \"Hello, I'm learning to code!\"\n  move 10 steps"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "That's real code from **Scratch**, a coding tool made for kids. You'll learn it in Prep!"
+                }
+              ]
+            },
+            {
+              "title": "What does a game maker do?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Making a game takes a whole team:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "🧠 **Game designers** plan the rules, levels and fun",
+                    "💻 **Game programmers** write the code",
+                    "🎨 **Game artists** draw the characters and worlds",
+                    "🎵 **Sound designers** make music and sound effects",
+                    "🧪 **Testers** play the game to find bugs"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "You can start making games at 7 years old. Many famous game makers started as kids!"
+                }
+              ]
+            },
+            {
+              "title": "Is this job for you?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "You might love coding and game making if you:"
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Love solving puzzles",
+                    "Wonder 'how does this game work?'",
+                    "Like making up rules for games",
+                    "Don't give up when something is tricky"
+                  ]
+                },
+                {
+                  "type": "example",
+                  "title": "Real life",
+                  "text": "Nigerian developers build apps for banks, schools, farms and games, and some work for companies all over the world from home!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! Design a game on paper",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Design a game on paper",
+                  "text": "Every game starts as an idea on paper.",
+                  "steps": [
+                    "Choose your hero (a person, animal or robot).",
+                    "Choose the goal (collect stars, escape a maze, win a race).",
+                    "Add one danger (something to avoid).",
+                    "Draw your game screen."
+                  ],
+                  "deliverable": "Your game idea drawing with hero, goal and danger."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Game makers and coders**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "s1PPdJGikUI",
+                  "caption": "Kid Dream Job: Video Game Designer! 🧠 Can You Imagine That? 🧠 Full Episode for Kids 📺 — Little Boat"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what a coder does",
+                    "Say what a game maker does",
+                    "Know that coding is giving computers instructions"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Coders write instructions called code",
+                    "Games are made by teams: designers, programmers, artists, sound and testers",
+                    "Puzzle lovers make great coders"
+                  ],
+                  "tips": [
+                    "Track to look at: Code Your Own Games (ages 7+)."
+                  ],
+                  "next": "Next: Designers and animators",
+                  "closing": "Level up! Next stop on the tour… 🎮"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a coder do?",
+              "options": [
+                "Writes instructions for computers",
+                "Fixes cars",
+                "Bakes bread",
+                "Drives buses"
+              ],
+              "answer": 0,
+              "why": "Coders write code that tells computers what to do."
+            },
+            {
+              "q": "What is code?",
+              "options": [
+                "Instructions for a computer",
+                "A secret door",
+                "A type of food",
+                "A song"
+              ],
+              "answer": 0,
+              "why": "Code is the instructions computers follow."
+            },
+            {
+              "q": "Who finds bugs in a game?",
+              "options": [
+                "Testers",
+                "Bakers",
+                "Pilots",
+                "Doctors"
+              ],
+              "answer": 0,
+              "why": "Testers play the game to find problems."
+            },
+            {
+              "q": "Which coding tool is made for kids?",
+              "options": [
+                "Scratch",
+                "A spanner",
+                "A calculator",
+                "A camera"
+              ],
+              "answer": 0,
+              "why": "Scratch is a block-coding tool made for kids."
+            },
+            {
+              "q": "Which sign shows you might like coding?",
+              "options": [
+                "You love solving puzzles",
+                "You don't like thinking",
+                "You never try again",
+                "You hate games"
+              ],
+              "answer": 0,
+              "why": "Coders love puzzles and keep trying."
+            }
+          ]
+        },
+        {
+          "title": "Designers and animators",
+          "slides": [
+            {
+              "title": "Designers and animators",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "What Can I Be in Tech? · Module 1 · Lesson 2",
+                  "title": "Designers and animators",
+                  "subtitle": "The people who make tech look amazing and move!",
+                  "minutes": 10,
+                  "objectives": [
+                    "Say what a graphic designer does",
+                    "Say what a UI/UX designer does",
+                    "Say what an animator does"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Graphic designers",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Graphic designers** use colours, pictures and words to make posters, logos, book covers and adverts."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Look at any snack packet or football club badge: a designer made that!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Every famous logo, from your favourite drink to your favourite football club, started as a designer's sketch."
+                }
+              ]
+            },
+            {
+              "title": "App designers (UI/UX)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**UI/UX designers** plan how apps look and how easy they are to use."
+                },
+                {
+                  "type": "key-terms",
+                  "items": [
+                    {
+                      "term": "UI (User Interface)",
+                      "meaning": "How the app looks: buttons, colours, screens"
+                    },
+                    {
+                      "term": "UX (User Experience)",
+                      "meaning": "How it feels to use: easy, fun, not confusing"
+                    }
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If an app is easy to use, thank a UX designer!"
+                }
+              ]
+            },
+            {
+              "title": "Animators",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Animators** make drawings and 3D models **move**. They make cartoons, films, games and adverts."
+                },
+                {
+                  "type": "example",
+                  "title": "Cartoons",
+                  "text": "Every cartoon you watch is made of many pictures shown very fast, one after another. Animators create those pictures."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Love drawing or making things",
+                    "Notice colours and shapes",
+                    "Like cartoons and films",
+                    "Care about making things easy for people"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! Logo for you",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Logo for you",
+                  "text": "Design a logo just for you!",
+                  "steps": [
+                    "Think of 3 words that describe you (for example: fun, brave, creative).",
+                    "Pick 2 colours that match those words.",
+                    "Draw a simple logo using your initials and a shape.",
+                    "Show it to your family and ask what feeling it gives them."
+                  ],
+                  "deliverable": "Your personal logo drawing."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Designers and animators**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "ZtbL5DwGCvo",
+                  "caption": "Career Day 2026 - What does a Video Game Animator do? — Shon Stewart"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what a graphic designer does",
+                    "Say what a UI/UX designer does",
+                    "Say what an animator does"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Graphic designers make posters and logos",
+                    "UI/UX designers make apps look good and easy to use",
+                    "Animators make pictures move"
+                  ],
+                  "tips": [
+                    "Tracks to look at: Design Cool Stuff (7+), Design Apps People Love (12+), Animation & 3D Worlds (9+)."
+                  ],
+                  "next": "Next: Data detectives and AI builders",
+                  "closing": "Creative stop complete! 🎨"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a graphic designer make?",
+              "options": [
+                "Posters and logos",
+                "Bridges",
+                "Medicine",
+                "Shoes"
+              ],
+              "answer": 0,
+              "why": "Graphic designers create logos, posters and more."
+            },
+            {
+              "q": "What does UX mean?",
+              "options": [
+                "How it feels to use an app",
+                "A type of TV",
+                "A password",
+                "A computer cable"
+              ],
+              "answer": 0,
+              "why": "UX is about making apps easy and pleasant to use."
+            },
+            {
+              "q": "What does an animator do?",
+              "options": [
+                "Makes pictures move",
+                "Fixes phones",
+                "Builds houses",
+                "Cooks food"
+              ],
+              "answer": 0,
+              "why": "Animators bring drawings and models to life."
+            },
+            {
+              "q": "A cartoon is made of…",
+              "options": [
+                "Many pictures shown very fast",
+                "One picture",
+                "Only sounds",
+                "Real animals"
+              ],
+              "answer": 0,
+              "why": "Lots of pictures shown quickly look like movement."
+            },
+            {
+              "q": "Which sign shows you might like design?",
+              "options": [
+                "You love drawing and colours",
+                "You hate colours",
+                "You never notice shapes",
+                "You don't like pictures"
+              ],
+              "answer": 0,
+              "why": "Designers love colours, shapes and creating."
+            }
+          ]
+        },
+        {
+          "title": "Data detectives and AI builders",
+          "slides": [
+            {
+              "title": "Data detectives and AI builders",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "What Can I Be in Tech? · Module 1 · Lesson 3",
+                  "title": "Data detectives and AI builders",
+                  "subtitle": "The people who find secrets in numbers and teach computers to learn.",
+                  "minutes": 10,
+                  "objectives": [
+                    "Say what data is",
+                    "Say what a data scientist does",
+                    "Say what an AI builder does"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "What is data?",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Data** is information: numbers, words, pictures, scores, temperatures, votes and more."
+                },
+                {
+                  "type": "example",
+                  "title": "Data in your class",
+                  "text": "How many pupils walk to school? How many come by car or keke? Writing that down is **collecting data**!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Every day, people around the world create a huge amount of data, from messages, photos, videos and games."
+                }
+              ]
+            },
+            {
+              "title": "Data detectives",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Data scientists** (data detectives 🕵️) look at data to find **patterns** and answer questions."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Which football team scores most in the second half?",
+                    "Which snacks sell best on hot days?",
+                    "Which roads have the most traffic at 8am?"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "They turn numbers into **charts** so everyone can understand."
+                }
+              ]
+            },
+            {
+              "title": "AI builders",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**AI engineers** build and train AI, like the ones you met in 'What is AI?'."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "They choose good examples, train the AI and test that it's fair and safe."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Like numbers and puzzles",
+                    "Ask lots of 'why?' questions",
+                    "Enjoy finding patterns",
+                    "Like the idea of teaching computers"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Try it! Family data survey",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Family data survey",
+                  "text": "Be a data detective at home.",
+                  "steps": [
+                    "Ask 5 people: 'What's your favourite fruit?'",
+                    "Write the answers in a table with tally marks.",
+                    "Draw a simple bar chart of the results.",
+                    "What did you discover? Write one sentence."
+                  ],
+                  "deliverable": "Your table, bar chart and discovery sentence."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Data detectives and AI builders**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "CXhN-FXMWhE",
+                  "caption": "WHAT IS DATA SCIENCE?  A quick definition for middle schoolers — T2L Academy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what data is",
+                    "Say what a data scientist does",
+                    "Say what an AI builder does"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Data is information like numbers and words",
+                    "Data scientists find patterns and make charts",
+                    "AI engineers build and train AI"
+                  ],
+                  "tips": [
+                    "Tracks to look at: Data Detectives (11+), AI Creators (9+)."
+                  ],
+                  "next": "Next: Cyber heroes and content creators",
+                  "closing": "Detective stop complete! 🔎"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is data?",
+              "options": [
+                "Information like numbers and words",
+                "A type of fruit",
+                "A game controller",
+                "A song"
+              ],
+              "answer": 0,
+              "why": "Data is any kind of information."
+            },
+            {
+              "q": "What does a data scientist do?",
+              "options": [
+                "Finds patterns in data",
+                "Paints houses",
+                "Flies planes",
+                "Sells shoes"
+              ],
+              "answer": 0,
+              "why": "Data scientists look for patterns and answers in data."
+            },
+            {
+              "q": "Asking 5 people their favourite fruit is…",
+              "options": [
+                "Collecting data",
+                "Cheating",
+                "Coding a game",
+                "Animation"
+              ],
+              "answer": 0,
+              "why": "Asking questions and recording answers is collecting data."
+            },
+            {
+              "q": "What does an AI engineer do?",
+              "options": [
+                "Builds and trains AI",
+                "Fixes cars",
+                "Grows vegetables",
+                "Bakes cake"
+              ],
+              "answer": 0,
+              "why": "AI engineers create and train AI systems."
+            },
+            {
+              "q": "Why do data detectives make charts?",
+              "options": [
+                "So everyone can understand the data easily",
+                "To waste paper",
+                "Because numbers are banned",
+                "To hide the data"
+              ],
+              "answer": 0,
+              "why": "Charts make patterns easy to see."
+            }
+          ]
+        },
+        {
+          "title": "Cyber heroes and content creators",
+          "slides": [
+            {
+              "title": "Cyber heroes and content creators",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "What Can I Be in Tech? · Module 1 · Lesson 4",
+                  "title": "Cyber heroes and content creators",
+                  "subtitle": "The protectors of the internet, and the storytellers of the internet.",
+                  "minutes": 10,
+                  "objectives": [
+                    "Say what a cyber security expert does",
+                    "Say what a content creator does",
+                    "Know that both jobs need good values"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cyber heroes 🛡️",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "**Cyber security experts** protect computers, banks, schools and people from online attacks."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "They stop scammers and hackers",
+                    "They find weak spots and fix them before bad people do",
+                    "They teach people to stay safe online"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Some companies pay 'good hackers' to try to break into their systems, with permission, so the weak spots can be fixed!"
+                }
+              ]
+            },
+            {
+              "title": "Content creators 🎬",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Content creators** make videos, photos, podcasts and posts that teach, inspire or entertain."
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Planning and writing scripts",
+                    "Filming and taking photos",
+                    "Editing videos and adding music",
+                    "Designing thumbnails"
+                  ]
+                },
+                {
+                  "type": "warning",
+                  "text": "In our programme, you will never post anything publicly without your parent's OK."
+                }
+              ]
+            },
+            {
+              "title": "Good values matter",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Both jobs need **honesty and responsibility**. Cyber heroes never hack without permission. Good creators tell the truth and are kind online."
+                },
+                {
+                  "type": "checklist",
+                  "items": [
+                    "Cyber: you like puzzles, secret codes and protecting people",
+                    "Creator: you love telling stories, filming or editing"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Tracks to look at: Cyber Heroes (12+) and Content Creator Studio (10+)."
+                }
+              ]
+            },
+            {
+              "title": "Try it! Secret message",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "Secret message",
+                  "text": "Try a tiny bit of both jobs!",
+                  "steps": [
+                    "Cyber: write your name by moving each letter one step forward (A→B, B→C…). Can your family crack it?",
+                    "Creator: plan a 30-second video about your favourite food. Write what you'd say and show.",
+                    "Pick which one you enjoyed more!"
+                  ],
+                  "deliverable": "Your secret-code name and your 30-second video plan."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Cyber heroes and content creators**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "oLW1t25uTf4",
+                  "caption": "Cybersecurity experts explain their work to children — Kaspersky"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Say what a cyber security expert does",
+                    "Say what a content creator does",
+                    "Know that both jobs need good values"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Cyber security experts protect people online",
+                    "Content creators make videos, photos and posts",
+                    "Both need honesty and responsibility"
+                  ],
+                  "tips": [
+                    "Never post publicly without your parent's OK."
+                  ],
+                  "next": "Next module: Find Your Track",
+                  "closing": "Tour complete! You've met 8 kinds of tech heroes! 🏆"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a cyber security expert do?",
+              "options": [
+                "Protects people and computers from online attacks",
+                "Bakes bread",
+                "Paints walls",
+                "Drives taxis"
+              ],
+              "answer": 0,
+              "why": "Cyber experts keep computers and people safe."
+            },
+            {
+              "q": "Do good hackers break in without permission?",
+              "options": [
+                "Yes",
+                "No, never",
+                "Only on Fridays",
+                "Only at night"
+              ],
+              "answer": 1,
+              "why": "Ethical hackers only test systems with permission."
+            },
+            {
+              "q": "What does a content creator make?",
+              "options": [
+                "Videos, photos and posts",
+                "Medicine",
+                "Roads",
+                "Shoes"
+              ],
+              "answer": 0,
+              "why": "Content creators make media that teaches or entertains."
+            },
+            {
+              "q": "In DGG Academy, before posting anything publicly you need…",
+              "options": [
+                "Your parent's OK",
+                "Nothing",
+                "A stranger's OK",
+                "A fast phone"
+              ],
+              "answer": 0,
+              "why": "Nothing goes public without your parent's permission."
+            },
+            {
+              "q": "Which value do BOTH jobs need?",
+              "options": [
+                "Honesty",
+                "Being mean",
+                "Breaking rules",
+                "Telling lies"
+              ],
+              "answer": 0,
+              "why": "Honesty and responsibility matter in both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Find Your Track",
+      "summary": "Discover what you love, find your superpowers, match a track and plan your road map.",
+      "lessons": [
+        {
+          "title": "What do you love doing?",
+          "slides": [
+            {
+              "title": "What do you love doing?",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "What Can I Be in Tech? · Module 2 · Lesson 1",
+                  "title": "What do you love doing?",
+                  "subtitle": "Your hobbies hold clues to your future!",
+                  "minutes": 10,
+                  "objectives": [
+                    "Name things you love doing",
+                    "Connect hobbies to tech jobs",
+                    "Know that you can love more than one thing"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Your clues",
+              "blocks": [
+                {
+                  "type": "lead",
+                  "text": "The things you love doing now are **clues** to the tech job you might enjoy."
+                },
+                {
+                  "type": "table",
+                  "headers": [
+                    "If you love…",
+                    "You might enjoy…"
+                  ],
+                  "rows": [
+                    [
+                      "Playing and inventing games",
+                      "Code Your Own Games"
+                    ],
+                    [
+                      "Drawing and colouring",
+                      "Design Cool Stuff"
+                    ],
+                    [
+                      "Cartoons and building things",
+                      "Animation & 3D Worlds"
+                    ],
+                    [
+                      "Asking 'how does it work?'",
+                      "Build Your Own Website or Make Your Own App"
+                    ],
+                    [
+                      "Numbers and puzzles",
+                      "Data Detectives"
+                    ],
+                    [
+                      "Secret codes and mysteries",
+                      "Cyber Heroes"
+                    ],
+                    [
+                      "Telling stories and filming",
+                      "Content Creator Studio"
+                    ],
+                    [
+                      "Robots and smart machines",
+                      "AI Creators"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "More than one thing is OK!",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Most people love **lots** of things. That's great! Many tech jobs mix skills."
+                },
+                {
+                  "type": "example",
+                  "title": "Mixing skills",
+                  "text": "A game needs coding AND drawing AND stories. A YouTube science channel needs filming AND facts AND design."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Lots of successful tech people changed what they did many times. What you love can grow and change too."
+                }
+              ]
+            },
+            {
+              "title": "Ask the people around you",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sometimes others notice our talents before we do!"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Ask your parents: 'What do you think I'm good at?'",
+                    "Ask a friend: 'What do I always talk about?'",
+                    "Ask a teacher: 'What subject do I shine in?'"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Write down what they say. Those are more clues!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! My clue board",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My clue board",
+                  "text": "Collect your clues!",
+                  "steps": [
+                    "Write or draw 5 things you love doing.",
+                    "Ask 2 people what they think you're good at.",
+                    "Use the table to match your clues to tracks.",
+                    "Circle the 2 tracks that appear most."
+                  ],
+                  "deliverable": "Your clue board with your top 2 tracks circled."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **What do you love doing?**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "1chgS47itf8",
+                  "caption": "3 New Careers Kids Can Start Learning Now  — Appsolute Kids"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Name things you love doing",
+                    "Connect hobbies to tech jobs",
+                    "Know that you can love more than one thing"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "Your hobbies are clues to your future",
+                    "It's fine to love more than one thing",
+                    "People around you can spot your talents"
+                  ],
+                  "tips": [
+                    "Keep your clue board. You'll use it in the next lessons!"
+                  ],
+                  "next": "Next: Your superpowers quiz",
+                  "closing": "Clue collector badge earned! 🧩"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What do your hobbies tell you?",
+              "options": [
+                "Clues about tech jobs you might enjoy",
+                "Nothing",
+                "Your password",
+                "The weather"
+              ],
+              "answer": 0,
+              "why": "What you love now gives clues about what you might enjoy."
+            },
+            {
+              "q": "You love drawing and colouring. Which track might suit you?",
+              "options": [
+                "Design Cool Stuff",
+                "Cyber Heroes only",
+                "No track",
+                "Data only"
+              ],
+              "answer": 0,
+              "why": "Drawing and colours fit design."
+            },
+            {
+              "q": "Is it OK to love more than one thing?",
+              "options": [
+                "Yes, many tech jobs mix skills",
+                "No, choose one forever",
+                "Only adults can",
+                "Only on weekends"
+              ],
+              "answer": 0,
+              "why": "Many tech jobs mix different skills."
+            },
+            {
+              "q": "You love secret codes and mysteries. Which track might suit you?",
+              "options": [
+                "Cyber Heroes",
+                "Design Cool Stuff",
+                "Content Creator Studio",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Secret codes and mysteries fit cyber security."
+            },
+            {
+              "q": "Who can help you find your talents?",
+              "options": [
+                "Parents, friends and teachers",
+                "Nobody",
+                "Strangers online",
+                "Only robots"
+              ],
+              "answer": 0,
+              "why": "People who know you can spot your strengths."
+            }
+          ]
+        },
+        {
+          "title": "Your superpowers quiz",
+          "slides": [
+            {
+              "title": "Your superpowers quiz",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "What Can I Be in Tech? · Module 2 · Lesson 2",
+                  "title": "Your superpowers quiz",
+                  "subtitle": "Everyone has tech superpowers. Let's find yours!",
+                  "minutes": 15,
+                  "objectives": [
+                    "Discover your top superpowers",
+                    "Understand what each superpower is good for",
+                    "Know that superpowers grow with practice"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The 6 tech superpowers",
+              "blocks": [
+                {
+                  "type": "key-terms",
+                  "items": [
+                    {
+                      "term": "🧩 Puzzle Power",
+                      "meaning": "You love solving problems step by step"
+                    },
+                    {
+                      "term": "🎨 Creative Power",
+                      "meaning": "You love making things look amazing"
+                    },
+                    {
+                      "term": "📖 Story Power",
+                      "meaning": "You love telling stories and making people feel things"
+                    },
+                    {
+                      "term": "🔢 Number Power",
+                      "meaning": "You love counting, comparing and finding patterns"
+                    },
+                    {
+                      "term": "🛡️ Guardian Power",
+                      "meaning": "You love protecting people and cracking codes"
+                    },
+                    {
+                      "term": "🤝 People Power",
+                      "meaning": "You love helping and understanding others"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Take the quiz",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For each question, pick the answer that sounds most like you. Keep score!"
+                },
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "On a free afternoon, I'd rather… **a)** build something with blocks **b)** draw **c)** make up a story **d)** count my collection",
+                    "In a group project, I'm the one who… **a)** solves the hard part **b)** makes it look nice **c)** presents it **d)** checks the facts",
+                    "My favourite game is… **a)** puzzles **b)** dress-up or building worlds **c)** role-play **d)** strategy and scores",
+                    "If a friend is in trouble online, I… **a)** work out what went wrong **b)** make them a cheer-up card **c)** listen to their story **d)** tell a grown-up and help keep them safe"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Mostly **a** = Puzzle Power · Mostly **b** = Creative Power · Mostly **c** = Story or People Power · Mostly **d** = Number or Guardian Power"
+                }
+              ]
+            },
+            {
+              "title": "Superpowers grow!",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Your superpowers aren't fixed. The more you practise, the stronger they get, just like a footballer who trains every day."
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Scientists have found that your brain makes new connections every time you learn something new!"
+                },
+                {
+                  "type": "example",
+                  "title": "Growing powers",
+                  "text": "Amaka didn't think she was 'a numbers person'. She practised a little every day and now she loves data charts!"
+                }
+              ]
+            },
+            {
+              "title": "Try it! My superpower card",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My superpower card",
+                  "text": "Make your own superhero card!",
+                  "steps": [
+                    "Take the quiz and count your answers.",
+                    "Write your top 2 superpowers.",
+                    "Draw yourself as a tech superhero using those powers.",
+                    "Give yourself a hero name!"
+                  ],
+                  "deliverable": "Your superhero card with your top 2 powers."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Your superpowers quiz**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "QvyTEx1wyOY",
+                  "caption": "Computer Science is Changing Everything — CodeAI"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Discover your top superpowers",
+                    "Understand what each superpower is good for",
+                    "Know that superpowers grow with practice"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "There are 6 tech superpowers",
+                    "Your quiz shows your strongest ones",
+                    "Superpowers grow with practice"
+                  ],
+                  "tips": [
+                    "Bring your superhero card to your first live class!"
+                  ],
+                  "next": "Next: Meet your track match",
+                  "closing": "Superpowers activated! ⚡"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which superpower is about solving problems step by step?",
+              "options": [
+                "Puzzle Power",
+                "Story Power",
+                "Creative Power",
+                "People Power"
+              ],
+              "answer": 0,
+              "why": "Puzzle Power is all about solving problems."
+            },
+            {
+              "q": "Which superpower is about making things look amazing?",
+              "options": [
+                "Creative Power",
+                "Number Power",
+                "Guardian Power",
+                "Puzzle Power"
+              ],
+              "answer": 0,
+              "why": "Creative Power is about design and art."
+            },
+            {
+              "q": "Which superpower is about protecting people and cracking codes?",
+              "options": [
+                "Guardian Power",
+                "Story Power",
+                "Creative Power",
+                "People Power"
+              ],
+              "answer": 0,
+              "why": "Guardian Power fits cyber heroes."
+            },
+            {
+              "q": "Can your superpowers grow?",
+              "options": [
+                "Yes, with practice",
+                "No, never",
+                "Only for adults",
+                "Only on your birthday"
+              ],
+              "answer": 0,
+              "why": "Practice makes your brain and skills stronger."
+            },
+            {
+              "q": "You love telling stories. Which power is that?",
+              "options": [
+                "Story Power",
+                "Number Power",
+                "Guardian Power",
+                "Puzzle Power"
+              ],
+              "answer": 0,
+              "why": "Story Power is about telling stories that make people feel things."
+            }
+          ]
+        },
+        {
+          "title": "Meet your track match",
+          "slides": [
+            {
+              "title": "Meet your track match",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "What Can I Be in Tech? · Module 2 · Lesson 3",
+                  "title": "Meet your track match",
+                  "subtitle": "Our 10 Main tracks, and which ones fit your superpowers.",
+                  "minutes": 12,
+                  "objectives": [
+                    "Know the 10 Main tracks",
+                    "Match your superpowers to tracks",
+                    "Choose your top 2 tracks"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The 10 Main tracks",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Track",
+                    "Ages",
+                    "Best superpowers"
+                  ],
+                  "rows": [
+                    [
+                      "Code Your Own Games",
+                      "7+",
+                      "Puzzle"
+                    ],
+                    [
+                      "Build Your Own Website",
+                      "11+",
+                      "Puzzle + Creative"
+                    ],
+                    [
+                      "Make Your Own App",
+                      "12+",
+                      "Puzzle + People"
+                    ],
+                    [
+                      "Design Cool Stuff",
+                      "7+",
+                      "Creative"
+                    ],
+                    [
+                      "Design Apps People Love",
+                      "12+",
+                      "Creative + People"
+                    ],
+                    [
+                      "Animation & 3D Worlds",
+                      "9+",
+                      "Creative + Story"
+                    ],
+                    [
+                      "AI Creators",
+                      "9+",
+                      "Puzzle + Creative"
+                    ],
+                    [
+                      "Data Detectives",
+                      "11+",
+                      "Number"
+                    ],
+                    [
+                      "Cyber Heroes",
+                      "12+",
+                      "Guardian + Puzzle"
+                    ],
+                    [
+                      "Content Creator Studio",
+                      "10+",
+                      "Story + Creative"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "How to choose",
+              "blocks": [
+                {
+                  "type": "numbered-list",
+                  "items": [
+                    "Look at your **top 2 superpowers**.",
+                    "Find tracks that match them **and** your age.",
+                    "Look back at your clue board: do the same tracks appear?",
+                    "Talk it over with your parent."
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "If you're too young for a track you love, start with a 7+ track now. You can do another track later!"
+                }
+              ]
+            },
+            {
+              "title": "There's no wrong choice",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Every track teaches you to **think, create and solve problems**. Those skills help in **any** job."
+                },
+                {
+                  "type": "example",
+                  "title": "Changing paths",
+                  "text": "Emeka started with Code Your Own Games, then discovered he loved drawing the characters most, so his next track was Design Cool Stuff!"
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "Your DGG tutor can help you and your parent choose in your first live class."
+                }
+              ]
+            },
+            {
+              "title": "Try it! My top 2 tracks",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My top 2 tracks",
+                  "text": "Choose your favourite tracks.",
+                  "steps": [
+                    "Use your superpower card and clue board.",
+                    "Write your top 2 tracks and why you chose them.",
+                    "Check the ages match.",
+                    "Share your choice with your parent."
+                  ],
+                  "deliverable": "Your top 2 tracks with a reason for each."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Meet your track match**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "nKIu9yen5nc",
+                  "caption": "What Most Schools Don't Teach — CodeAI"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know the 10 Main tracks",
+                    "Match your superpowers to tracks",
+                    "Choose your top 2 tracks"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "Well done!",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "Well done!",
+                  "covered": [
+                    "There are 10 Main tracks with different ages",
+                    "Match your superpowers and age to a track",
+                    "There's no wrong choice: every track builds great skills"
+                  ],
+                  "tips": [
+                    "Ask your parent to look at the track list with you."
+                  ],
+                  "next": "Next: Your road map: Free → Prep → Main",
+                  "closing": "Track match found! 🎯"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How many Main tracks are there?",
+              "options": [
+                "10",
+                "2",
+                "50",
+                "1"
+              ],
+              "answer": 0,
+              "why": "There are 10 Main tracks to choose from."
+            },
+            {
+              "q": "Which track is best for Number Power?",
+              "options": [
+                "Data Detectives",
+                "Design Cool Stuff",
+                "Content Creator Studio",
+                "Animation & 3D Worlds"
+              ],
+              "answer": 0,
+              "why": "Data Detectives is all about numbers and patterns."
+            },
+            {
+              "q": "What age is Code Your Own Games for?",
+              "options": [
+                "7+",
+                "18+",
+                "15+",
+                "3+"
+              ],
+              "answer": 0,
+              "why": "Code Your Own Games is for ages 7 and up."
+            },
+            {
+              "q": "What should you do if you're too young for a track you love?",
+              "options": [
+                "Start with a track for your age and do it later",
+                "Give up on tech",
+                "Lie about your age",
+                "Never try"
+              ],
+              "answer": 0,
+              "why": "Start with a track for your age now. You can do more later."
+            },
+            {
+              "q": "Is there a wrong track choice?",
+              "options": [
+                "No, every track builds useful skills",
+                "Yes, most are wrong",
+                "Only one is right",
+                "Only if it's hard"
+              ],
+              "answer": 0,
+              "why": "Every track teaches thinking, creating and problem-solving."
+            }
+          ]
+        },
+        {
+          "title": "Your road map: Free → Prep → Main",
+          "slides": [
+            {
+              "title": "Your road map: Free → Prep → Main",
+              "blocks": [
+                {
+                  "type": "cover",
+                  "eyebrow": "What Can I Be in Tech? · Module 2 · Lesson 4",
+                  "title": "Your road map: Free → Prep → Main",
+                  "subtitle": "Here's how your tech journey works, step by step.",
+                  "minutes": 10,
+                  "objectives": [
+                    "Know the 3 stages: Free, Prep and Main",
+                    "Know what happens in each stage",
+                    "Set your first tech goal"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The 3 stages",
+              "blocks": [
+                {
+                  "type": "table",
+                  "headers": [
+                    "Stage",
+                    "What you do",
+                    "How long"
+                  ],
+                  "rows": [
+                    [
+                      "🌱 Free (you're here!)",
+                      "Discover tech: computers, safety, AI and careers",
+                      "4 short courses"
+                    ],
+                    [
+                      "🛠️ Prep",
+                      "Build your foundations: typing, Google tools, online smarts, Scratch and confidence, with 1 live class a week",
+                      "4 courses in one package"
+                    ],
+                    [
+                      "🚀 Main",
+                      "Specialise in your chosen track with live classes",
+                      "5 modules"
+                    ]
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "Prep must be finished before Main. It gives you the skills you need to fly in your track!"
+                }
+              ]
+            },
+            {
+              "title": "What's in Prep?",
+              "blocks": [
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "⌨️ **My Computer Superpowers**: typing, files, Google Docs, Slides and Sheets",
+                    "🛡️ **Smart & Safe Online**: research, fake news, privacy and honest AI use",
+                    "🧩 **Think Like a Creator**: problem-solving and first code with Scratch",
+                    "🎤 **Speak Up & Shine**: communication, presenting and your Dream Job project"
+                  ]
+                },
+                {
+                  "type": "did-you-know",
+                  "text": "At the end of Prep you get a certificate, and then you choose your Main track!"
+                }
+              ]
+            },
+            {
+              "title": "Set your first goal",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A goal helps you keep going. Make it **small and clear**."
+                },
+                {
+                  "type": "example",
+                  "title": "Good goals",
+                  "text": "'I will finish all 4 Free courses this month.' · 'I will practise typing for 10 minutes, 3 times a week.' · 'I will make my first Scratch game by the end of Prep.'"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Talk to your parent about joining Prep when you're ready."
+                }
+              ]
+            },
+            {
+              "title": "Try it! My road map poster",
+              "blocks": [
+                {
+                  "type": "classwork",
+                  "title": "My road map poster",
+                  "text": "Draw your tech journey!",
+                  "steps": [
+                    "Draw a road with 3 stops: Free, Prep, Main.",
+                    "Colour the Free stop: you're nearly done!",
+                    "At the Main stop, write your top track.",
+                    "At the bottom, write your first goal."
+                  ],
+                  "deliverable": "Your road map poster with your goal."
+                }
+              ]
+            },
+            {
+              "title": "Watch & learn",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Watch this short video about **Your road map: Free → Prep → Main**. Watch it once, then watch again and pause when you learn something new."
+                },
+                {
+                  "type": "video",
+                  "youtube_video_code": "JC82Il2cjqA",
+                  "caption": "You Can Learn Anything — Khan Academy"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "While you watch, look for:"
+                },
+                {
+                  "type": "bullet-list",
+                  "items": [
+                    "Know the 3 stages: Free, Prep and Main",
+                    "Know what happens in each stage",
+                    "Set your first tech goal"
+                  ]
+                },
+                {
+                  "type": "tip",
+                  "text": "This video is from another channel, so the words may be a little different from ours. Only watch more YouTube videos with a grown-up's OK."
+                }
+              ]
+            },
+            {
+              "title": "You did it! Free stage complete! 🎉",
+              "blocks": [
+                {
+                  "type": "back-cover",
+                  "title": "You did it! Free stage complete! 🎉",
+                  "covered": [
+                    "Free → Prep → Main",
+                    "Prep builds your foundations and must come before Main",
+                    "Small, clear goals keep you going"
+                  ],
+                  "tips": [
+                    "Put your road map poster on your wall!"
+                  ],
+                  "next": "Next: Prep: My Computer Superpowers",
+                  "closing": "Congratulations! You finished What Can I Be in Tech? Your tech journey is just beginning! 🚀"
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What are the 3 stages in order?",
+              "options": [
+                "Free → Prep → Main",
+                "Main → Free → Prep",
+                "Prep → Main → Free",
+                "Main only"
+              ],
+              "answer": 0,
+              "why": "Start with Free, then Prep, then Main."
+            },
+            {
+              "q": "What must you finish before Main?",
+              "options": [
+                "Prep",
+                "Nothing",
+                "University",
+                "A driving test"
+              ],
+              "answer": 0,
+              "why": "Prep gives you the foundations for Main."
+            },
+            {
+              "q": "How many live classes a week does Prep have?",
+              "options": [
+                "1",
+                "0",
+                "7",
+                "20"
+              ],
+              "answer": 0,
+              "why": "Prep has one live class with a tutor every week."
+            },
+            {
+              "q": "Which is a good goal?",
+              "options": [
+                "'I will practise typing for 10 minutes, 3 times a week'",
+                "'I will be famous tomorrow'",
+                "'Something someday'",
+                "'I will never try'"
+              ],
+              "answer": 0,
+              "why": "Good goals are small and clear."
+            },
+            {
+              "q": "Which Prep course teaches Scratch?",
+              "options": [
+                "Think Like a Creator",
+                "Speak Up & Shine",
+                "Smart & Safe Online",
+                "None"
+              ],
+              "answer": 0,
+              "why": "Think Like a Creator includes your first code with Scratch."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
