@@ -69,7 +69,7 @@ const sections: PolicySection[] = [
       <ul>
         <li>Free courses are available to approved learners at no cost.</li>
         <li>Prep and Business packages give access to all courses in that package after a one-time payment.</li>
-        <li>Advanced courses are sold by tier: Basic (modules 1–2), Standard (modules 1–4) or Advance (all 7 modules). You can upgrade later.</li>
+        <li>Advanced courses are sold by tier: Basic (modules 1–2), Standard (modules 1–4) or Advance (all 7 modules). You can upgrade to a higher tier later by paying only the difference between your current tier and the new one.</li>
         <li>Modules unlock in order as you complete lessons and quizzes.</li>
         <li>Access lasts for <Placeholder>ACCESS PERIOD, e.g. 12 months / lifetime</Placeholder>. We may update course content to keep it current.</li>
       </ul>
@@ -130,7 +130,8 @@ const sections: PolicySection[] = [
       <ul>
         <li>Prices are shown in Nigerian naira (₦) and are paid online through our payment processor (Paystack).</li>
         <li>Access is given once the payment is confirmed.</li>
-        <li>For the Teen Programme, only the parent or guardian can pay.</li>
+        <li>For the Teen Programme, only the parent or guardian can pay. A child on a Main track can move up a level (Basic, Standard or Advance) by paying the difference between the two levels.</li>
+        <li>Upgrades never lower your tier or level, and the earlier payment counts towards the new one.</li>
         <li>Refunds are covered by our <Link href="/refund-policy" className={link}>Refund Policy</Link>.</li>
       </ul>
     ),
