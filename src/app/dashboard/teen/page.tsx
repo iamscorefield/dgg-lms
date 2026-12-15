@@ -30,7 +30,7 @@ export default async function TeenDashboard() {
   const young = ageFromDob(teen.date_of_birth) < 13;
   const now = new Date().toISOString();
   const [courses, { data: sessions }] = await Promise.all([
-    teen.status === "active" ? loadMyCourseProgress(supabase, user.id).catch(() => []) : Promise.resolve([]),
+    teen.status === "active" ? loadMyCourseProgress(supabase, user.id, "teen").catch(() => []) : Promise.resolve([]),
     db
       .from("one_on_one_sessions")
       .select("id, scheduled_at, meeting_link, status")

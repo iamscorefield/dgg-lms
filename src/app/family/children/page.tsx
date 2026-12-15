@@ -63,7 +63,7 @@ export default async function MyChildrenPage() {
     (kids ?? []).map(async (k) => {
       const id = k.user_id;
       const [progress, consentsNow, consentLog, certs, sessions, enrollments] = await Promise.all([
-        loadMyCourseProgress(db, id).catch(() => []),
+        loadMyCourseProgress(db, id, "teen").catch(() => []),
         db.from("teen_consents_current").select("consent_type, granted, created_at").eq("teen_id", id),
         db
           .from("teen_consents")

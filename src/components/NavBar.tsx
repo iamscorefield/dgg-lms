@@ -158,6 +158,8 @@ export default function NavBar() {
         for (const row of data as Record<string, unknown>[]) {
           const title = String(row.title ?? "").trim();
           if (!title) continue;
+          // Teen Programme courses are only for teens; never list them in the adult menu.
+          if (String(row.course_type ?? "").startsWith("teen_")) continue;
 
           const rawTrack = String(
             row.track ?? row.course_type ?? row.tier ?? row.category ?? ""

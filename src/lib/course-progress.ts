@@ -20,7 +20,9 @@ export type CourseProgress = {
  */
 export async function loadMyCourseProgress(
   supabase: SupabaseClient<Database>,
-  userId: string
+  userId: string,
+  /** "adult" hides Teen Programme courses; "teen" shows only those (teen_free counts as enrolled). */
+  audience: "adult" | "teen" = "adult"
 ): Promise<CourseProgress[]> {
   const [courses, modules, progress, enrollments] = await Promise.all([
     supabase.from("courses").select("id, title, course_type").eq("status", "published").order("id"),
@@ -53,7 +55,10 @@ export async function loadMyCourseProgress(
     (enrollments.data ?? []).filter((e) => e.payment_status !== "failed").map((e) => e.course_id)
   );
 
-  return (courses.data ?? []).map((c) => {
+  const isTeen = (t: string | null) => String(t ?? "").startsWith("teen_");
+  const list = (courses.data ?? []).filter((c) => (audience === "teen" ? isTeen(c.course_type) : !isTeen(c.course_type)));
+
+  return list.map((c) => {
     const total = totals.get(c.id) ?? 0;
     const d = Math.min(done.get(c.id) ?? 0, total);
     const pct = total > 0 ? Math.round((d / total) * 100) : 0;
@@ -66,7 +71,7 @@ export async function loadMyCourseProgress(
       started: started.has(c.id),
       pct,
       status: total > 0 && d === total ? "completed" : started.has(c.id) ? "in_progress" : "not_started",
-      enrolled: enrolled.has(c.id),
+      enrolled: enrolled.has(c.id) || (audience === "teen" && c.course_type === "teen_free"),
     };
   });
 }

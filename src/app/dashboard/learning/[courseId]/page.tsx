@@ -111,6 +111,9 @@ export default async function LearningPage(
   // Teen Programme courses: every paid level gets all modules (levels only
   // change live-class time), so they never use the adult tier unlock.
   const isTeenCourse = cType.startsWith("teen_");
+  // Teen courses are only for teens (and admins); teens only see teen courses.
+  if (isTeenCourse && !isAdmin && profile.role !== "teen") notFound();
+  if (!isTeenCourse && profile.role === "teen") redirect("/dashboard/teen");
   const isPrecourse =
     cType === "precourse" || cType === "prep_course" || cType === "prep";
   const isBusiness = cType.includes("business");

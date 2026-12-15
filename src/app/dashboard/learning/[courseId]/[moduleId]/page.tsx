@@ -230,6 +230,21 @@ export default function LearningModulePage() {
           if (courseData && courseData.status !== "published" && !isAdmin) {
             throw new Error("This course isn't available yet.");
           }
+          // Teen courses: teens (paid, unless teen_free) and admins only; teens only see teen courses.
+          const teenCourse = String(courseData?.course_type ?? "").startsWith("teen_");
+          if (courseData && !isAdmin) {
+            if (teenCourse !== (me?.role === "teen")) throw new Error("This course isn't available.");
+            if (teenCourse && courseData.course_type !== "teen_free") {
+              const { data: paidRow } = await supabase
+                .from("enrollments")
+                .select("id")
+                .eq("student_id", user.id)
+                .eq("course_id", courseData.id)
+                .eq("payment_status", "paid")
+                .maybeSingle();
+              if (!paidRow) throw new Error("This course opens once your parent has paid for it.");
+            }
+          }
           if (courseData) {
             loadedCourse = courseData;
             setCourseInfo(loadedCourse);

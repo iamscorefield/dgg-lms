@@ -38,7 +38,7 @@ export async function GET(req: Request) {
           continue;
         }
         const [progress, { count: classes }, { count: certs }] = await Promise.all([
-          loadMyCourseProgress(db, k.user_id).catch(() => []),
+          loadMyCourseProgress(db, k.user_id, "teen").catch(() => []),
           db
             .from("one_on_one_sessions")
             .select("id", { count: "exact", head: true })
