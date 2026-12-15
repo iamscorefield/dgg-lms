@@ -28,6 +28,33 @@ const sections: PolicySection[] = [
     ),
   },
   {
+    id: "upgrades",
+    title: "Upgrades: you only pay the difference",
+    body: (
+      <>
+        <p>
+          When you move up a tier on an Advanced course (Basic, Standard, Advance), or a parent moves a child up a level
+          on a Teen Programme Main track, you pay only the <strong>difference</strong> between your current tier and the
+          new one. Your earlier payment counts towards the new tier.
+        </p>
+        <ul>
+          <li>Example: Basic ₦70,000 to Standard ₦110,000 costs ₦40,000.</li>
+          <li>
+            Upgrade payments follow the rule above: they are non-refundable once the new tier&apos;s access has been
+            given.
+          </li>
+          <li>Moving down a tier is not possible, and is not a reason for a refund.</li>
+          <li>
+            <Placeholder>
+              PROPOSED, CONFIRM: if you were charged the full new-tier price instead of the difference, the extra amount
+              is refunded as a duplicate payment
+            </Placeholder>
+          </li>
+        </ul>
+      </>
+    ),
+  },
+  {
     id: "exceptions",
     title: "Exceptions",
     body: (

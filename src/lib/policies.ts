@@ -11,7 +11,7 @@ export const POLICIES: Record<
 > = {
   privacy: { title: "Privacy Policy", path: "/privacy", version: "2.1", lastUpdated: "15 December 2026" },
   terms: { title: "Terms of Use", path: "/terms", version: "2.1", lastUpdated: "15 December 2026" },
-  refund: { title: "Refund Policy", path: "/refund-policy", version: "1.0", lastUpdated: "15 December 2026" },
+  refund: { title: "Refund Policy", path: "/refund-policy", version: "1.1", lastUpdated: "15 December 2026" },
   safeguarding: { title: "Child Safeguarding Policy", path: "/safeguarding", version: "1.1", lastUpdated: "15 December 2026" },
 };
 
