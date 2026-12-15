@@ -16,7 +16,7 @@ const featureSlides = [
     src: "/images/feature-2.webp", 
     alt: "Interactive Live Cohort Hub",
     label: "Model 2",
-    badge: "🧑‍🧑‍🧒‍🧒 Batch Live Zoom Syncs",
+    badge: "🧑‍🧑‍🧒‍🧒 Live Online Group Classes",
     metric: "Mon, Wed, Thu & Saturday Classes"
   },
   { 
@@ -79,7 +79,7 @@ export default function Hero() {
                 <span className="text-[#f2b42c] text-sm">✔</span> in-dept Digital Literacy
               </div>
               <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
-                <span className="text-[#f2b42c] text-sm">✔</span> Certified Accreditations
+                <span className="text-[#f2b42c] text-sm">✔</span> Verifiable Certificates
               </div>
             </div>
 

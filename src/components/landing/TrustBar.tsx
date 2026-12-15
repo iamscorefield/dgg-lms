@@ -17,7 +17,7 @@ export default function TrustBar({
       ? "Cisco NetAcad Partner • AWS In Progress"
       : awsApproved
       ? "AWS Academy Partner • Cisco In Progress"
-      : "Global Vendor Alignment (Cisco / AWS Onboarding)";
+      : "4 Structured Learning Stages";
 
   return (
     <section
@@ -54,7 +54,7 @@ export default function TrustBar({
                 Live Credential Ledger ↗
               </h3>
               <p className="text-xs text-gray-800 mt-1 leading-relaxed">
-                Instant serial &amp; transcript lookup for employers.
+                Instant certificate lookup for employers.
               </p>
             </div>
           </Link>
@@ -69,7 +69,9 @@ export default function TrustBar({
                 {partnerStatusLabel}
               </h3>
               <p className="text-xs text-gray-800 mt-1 leading-relaxed">
-                Structured tracks, labs &amp; badge pathways in rollout.
+                {ciscoApproved || awsApproved
+                  ? "Structured tracks, labs & badge pathways in rollout."
+                  : "Free, Prep, Business & Advanced tracks with module quizzes."}
               </p>
             </div>
           </div>

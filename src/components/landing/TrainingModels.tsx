@@ -7,13 +7,13 @@ const modelData = [
     icon: "👨🏽‍💻",
     title: "Self-Paced Learning Portal",
     subtitle: "On-Demand Resource Architecture",
-    description: "Architected for ultimate professional flexibility. Master advanced technical concepts at your own speed using premium high-definition recorded modules, downloadable reference blueprints, and integrated progress checks.",
-    keywords: ["Recorded Video Lessons", "Downloadable PDFs", "Knowledge Base Testing", "Lifetime Access Archive"],
+    description: "Learn at your own pace. Every module has a video lesson, downloadable PDF notes and a quiz, and your progress is saved as you go.",
+    keywords: ["Recorded Video Lessons", "Downloadable PDFs", "Module Quizzes", "Lifetime Access Archive"],
     features: [
       "100% Flexible scheduling – learn anytime, anywhere",
-      "Comprehensive downloadable codebases, design templates & technical guides",
-      "Automated modular quizzes for real-time concept validation",
-      "Verifiable DGG Academy Industry Completion Certificate"
+      "Downloadable PDF notes for every module",
+      "Module quizzes with an 80% pass mark and free retakes",
+      "Verifiable DGG Academy certificate (Prep, Business or Advanced)"
     ],
     isFeatured: false
   },
@@ -21,13 +21,13 @@ const modelData = [
     icon: "🧑‍🧑‍🧒‍🧒",
     title: "Batch Cohort (Live Group Class)",
     subtitle: "Collaborative Interactive Sprints",
-    description: "Accelerate your training loops within a structured, high-energy environment. Join live interactive digital masterclasses with specific calendar tracks, group project sandboxes, and shared peer networking matrices.",
-    keywords: ["Live Zoom Video Classes", "Interactive Cohort Syncs", "Weekly Deliverable Appraisals", "Global Alumni Workspace"],
+    description: "Learn with a group on a set class timetable. Your tutor runs live online classes, and you work through the course with classmates.",
+    keywords: ["Live Online Classes", "Interactive Cohort Syncs", "Tutor-Led Sessions", "Student Community"],
     features: [
-      "Live interactive video coaching blocks with complete access to class recordings",
-      "Peer-to-peer programming, cross-functional design sprints & real-time team reviews",
-      "Weekly diagnostic assignments accompanied by detailed instructor review logs",
-      "Exclusive access to the collaborative DGG community slack channels"
+      "Live online classes with your assigned tutor",
+      "Peer study sessions with other students",
+      "The same video lessons, notes and quizzes as self-paced",
+      "Access to the DGG student community on the platform"
     ],
     isFeatured: true 
   },
@@ -35,13 +35,13 @@ const modelData = [
     icon: "👥",
     title: "1-on-1 Dedicated Mentorship",
     subtitle: "Elite Custom Engineering Track",
-    description: "The ultimate premium educational pathway. Partner directly with a veteran industry expert for completely personalized engineering sessions, deep core parameter analysis, and dedicated technical career guidance.",
-    keywords: ["Private Mentorship Sessions", "Customized Learning Maps", "Asymmetric Q&A Pipeline", "Direct Industry Placement Support"],
+    description: "Private sessions with a DGG tutor, planned around your goals, your pace and the skills you most need to build.",
+    keywords: ["Private Mentorship Sessions", "Customized Learning Maps", "Direct Q&A", "Career Guidance"],
     features: [
-      "Private video synchronization blocks mapped explicitly to your timeline",
-      "Customized curriculum loops prioritizing specialized skill gaps",
-      "Unlimited code audits, design reviews, and portfolio development analysis",
-      "Priority career accelerator pathways and global freelance platform onboarding"
+      "Private online sessions booked around your schedule",
+      "A learning plan focused on your skill gaps",
+      "Feedback on your projects and portfolio",
+      "Guidance on jobs, freelancing and DGG NexusHub"
     ],
     isFeatured: false
   }

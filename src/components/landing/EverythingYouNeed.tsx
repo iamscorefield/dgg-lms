@@ -3,24 +3,24 @@
 import React from "react";
 
 const freeModules = [
-  { id: "01", title: "Basic Computer & Internet Fundamentals" },
-  { id: "02", title: "Hardware, Software & Peripheral Setup" },
-  { id: "03", title: "Browser Configuration & Safe Navigation" },
-  { id: "04", title: "Introduction to Your Modern Tech Journey" }
+  { id: "01", title: "Computer Basics for Beginners: Hardware, Software & Everyday Operations" },
+  { id: "02", title: "Mastering the Internet & Web Browsers" },
+  { id: "03", title: "Everyday Workspace Productivity Tools: Microsoft Office & Google Apps" },
+  { id: "04", title: "Introduction to AI, Smart Online Research & Digital Opportunities" }
 ];
 
 const prepModules = [
-  { id: "01", title: "Core Digital Literacy & Productivity Systems" },
-  { id: "02", title: "Interactive Workshop & Cohort Integration" },
-  { id: "03", title: "Custom Project Submission & Sandboxes" },
-  { id: "04", title: "Professional Certification & Progress Tracking" }
+  { id: "01", title: "Complete Digital & Computer Foundations" },
+  { id: "02", title: "Digital Mindset, Discipline, Communication & Goal Setting" },
+  { id: "03", title: "Smart Online Learning & Navigating Digital Career Paths" },
+  { id: "04", title: "Portfolio Building, Interviews & Online Opportunities" }
 ];
 
 const businessModules = [
-  { id: "01", title: "Legal Registration with CAC (Nigeria)" },
-  { id: "02", title: "Business Name & Corporate Entity Setup" },
-  { id: "03", title: "Annual Returns, Tax & Regulatory Compliance" },
-  { id: "04", title: "Venture Operations, Planning & Scaling" }
+  { id: "01", title: "Legal Registration of Business in Nigeria (CAC, NRS & Others)" },
+  { id: "02", title: "Business Registration & Corporate Entity Setup" },
+  { id: "03", title: "Annual Returns, Compliance & Regulatory Filings" },
+  { id: "04", title: "Business Operations, Planning, Pitch Deck & Scale Frameworks" }
 ];
 
 export default function EverythingYouNeed() {
@@ -77,7 +77,7 @@ export default function EverythingYouNeed() {
 
               {/* Module List */}
               <div className="space-y-3 mb-8">
-                <h4 className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Included Modules (4 Tracks)</h4>
+                <h4 className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Included Courses (4)</h4>
                 {freeModules.map((m) => (
                   <div key={m.id} className="flex gap-3 items-start text-xs font-bold text-slate-700">
                     <span className="text-green-600 font-black">✓</span>
@@ -111,7 +111,7 @@ export default function EverythingYouNeed() {
                 Prep Course Bundle
               </h3>
               <p className="text-xs text-purple-100/80 leading-relaxed mb-6 font-medium">
-                Comprehensive preparation track with live interactive workshops, custom project execution, and certification trackers.
+                Four courses, five modules each: video lessons, PDF notes and quizzes, plus a Prep certificate when you finish all four.
               </p>
 
               {/* Price Tag */}
@@ -119,7 +119,6 @@ export default function EverythingYouNeed() {
                 <span className="text-[10px] font-black uppercase tracking-wider text-purple-200 block mb-1">
                   Standard Enrollment Fee
                 </span>
-                <div className="text-sm font-bold text-purple-300 line-through">₦125,000</div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-3xl font-black text-[#f2b42c] tracking-tight">₦75,000</span>
                   <span className="text-xs font-bold text-white/70 uppercase">One-Time</span>
@@ -128,7 +127,7 @@ export default function EverythingYouNeed() {
 
               {/* Module List */}
               <div className="space-y-3 mb-8">
-                <h4 className="text-[10px] font-black text-purple-200 uppercase tracking-widest">Included Modules (4 Core Tracks)</h4>
+                <h4 className="text-[10px] font-black text-purple-200 uppercase tracking-widest">Included Courses (4)</h4>
                 {prepModules.map((m) => (
                   <div key={m.id} className="flex gap-3 items-start text-xs font-bold text-purple-50">
                     <span className="text-[#f2b42c] font-black">✓</span>
@@ -160,7 +159,7 @@ export default function EverythingYouNeed() {
                 Business Training Track
               </h3>
               <p className="text-xs text-slate-500 leading-relaxed mb-6 font-medium">
-                Professional enterprise setup, CAC registration guidance, regulatory compliance, and venture scaling frameworks.
+                Four courses on CAC registration, entity setup, annual returns and compliance, and business planning, plus a Business certificate.
               </p>
 
               {/* Price Tag */}
@@ -168,7 +167,6 @@ export default function EverythingYouNeed() {
                 <span className="text-[10px] font-black uppercase tracking-wider text-slate-400 block mb-1">
                   Standard Business Fee
                 </span>
-                <div className="text-sm font-bold text-slate-400 line-through">₦150,000</div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-3xl font-black text-amber-600 tracking-tight">₦100,000</span>
                   <span className="text-xs font-bold text-slate-500 uppercase">One-Time</span>
@@ -177,7 +175,7 @@ export default function EverythingYouNeed() {
 
               {/* Module List */}
               <div className="space-y-3 mb-8">
-                <h4 className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Included Modules (4 Core Tracks)</h4>
+                <h4 className="text-[10px] font-black text-slate-400 uppercase tracking-widest">Included Courses (4)</h4>
                 {businessModules.map((m) => (
                   <div key={m.id} className="flex gap-3 items-start text-xs font-bold text-slate-700">
                     <span className="text-amber-600 font-black">✓</span>

@@ -5,11 +5,11 @@ import React from "react";
 const pathwayStages = [
   {
     step: "01",
-    stageName: "Stage 1: The Prep & Foundational Track",
+    stageName: "Stage 1: Free & Prep Foundations",
     durationLabel: "Immediate Onboarding",
     title: "Digital Literacy & Core System Readiness",
-    description: "Establish complete confidence by mastering foundational computer operations, hardware/software basics, and browser settings. Designed as our essential free onboarding track to orient every new learner into the DGG ecosystem.",
-    skills: ["Computer Basics", "Hardware & Software", "Browser Setup", "Tech Journey Intro", "Digital Safety"],
+    description: "Start with 4 free courses on computer basics, web browsers, office tools and AI-powered online research. Then take the Prep package (₦75,000): 4 courses on digital foundations, mindset and communication, smart online learning and portfolio building.",
+    skills: ["Computer Basics", "Web Browsers", "Office Tools", "Intro to AI", "Portfolio Building"],
     accentColor: "border-[#512d7c]"
   },
   {
@@ -17,8 +17,8 @@ const pathwayStages = [
     stageName: "Stage 2: The Business & Entrepreneurial Tier",
     durationLabel: "Practical Startup Sprints",
     title: "CAC Registration & Venture Operations",
-    description: "Master practical entrepreneurial modules tailored for Nigerian innovators. Learn step-by-step business registration with the Corporate Affairs Commission (CAC), annual returns filing, and enterprise planning with dedicated mentor oversight.",
-    skills: ["CAC Registration", "Business Planning", "Annual Returns", "Startup Operations", "Venture Growth"],
+    description: "The Business package (₦100,000) is 4 courses for Nigerian founders: registering a business with the Corporate Affairs Commission (CAC), entity setup, annual returns and compliance, and planning, pitch decks and growth.",
+    skills: ["CAC Registration", "Entity Setup", "Annual Returns", "Pitch Decks", "Business Planning"],
     accentColor: "border-[#f2b42c]"
   },
   {
@@ -26,8 +26,8 @@ const pathwayStages = [
     stageName: "Stage 3: The Main / Advance Professional Track",
     durationLabel: "Advanced Execution",
     title: "High-Demand Professional Specialization",
-    description: "Dive deep into your chosen professional industry track. Build production-grade portfolios, enterprise software systems, advanced marketing pipelines, or professional design assets tailored for remote and global employment.",
-    skills: ["Software Engineering", "UI/UX Interface Systems", "Digital Marketing", "Motion Design", "Global Freelancing"],
+    description: "Choose one of 20 career tracks, each with 7 modules. Pay for the Basic (2 modules), Standard (4) or Advance (all 7) tier, from ₦50,000, and upgrade later by paying only the difference.",
+    skills: ["Software Engineering", "UI/UX Design", "Data Analytics", "Cyber Security", "Digital Marketing"],
     accentColor: "border-slate-900"
   }
 ];

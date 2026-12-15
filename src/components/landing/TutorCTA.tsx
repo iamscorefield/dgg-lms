@@ -4,10 +4,10 @@ import React from "react";
 import { track } from "@/lib/analytics";
 
 const instructorPerks = [
-  "Monetize your technical experience through highly competitive hourly or cohort instruction tracks",
-  "Gain access to vetted, passionate African students, interns, and corporate teams ready to scale",
-  "Leverage our complete pre-built LMS platform architecture, streaming tools, and grading sandboxes",
-  "Design specialized advanced elective masterclasses mapped to modern tech frameworks"
+  "Earn from your experience by teaching live classes and one-to-one sessions",
+  "Teach motivated students who are assigned to you by the DGG admin team",
+  "Use the DGG LMS to schedule classes, follow student progress and manage sessions",
+  "Share your expertise across our 20 career tracks"
 ];
 
 export default function TutorCTA() {
@@ -76,7 +76,7 @@ export default function TutorCTA() {
                   Join Our Expert Faculty
                 </h3>
                 <p className="text-xs text-slate-500 leading-relaxed mb-6 max-w-xs font-medium">
-                  Submit your professional profile portfolio ledger, identify your domain specialization fields, and complete our swift vetting sequence.
+                  Submit your profile and areas of expertise. The admin team reviews every application before approving new tutors.
                 </p>
 
                 {/* Refined Target Action Link Button Anchor */}

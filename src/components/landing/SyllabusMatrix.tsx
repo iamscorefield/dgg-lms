@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from 'react';
-import { BookOpen, CheckCircle, Lock, LayoutGrid, Award, ArrowRight } from 'lucide-react';
+import { BookOpen, CheckCircle, LayoutGrid, Award, ArrowRight } from 'lucide-react';
 
 interface Lesson {
   id: string;
@@ -19,62 +19,20 @@ interface Module {
 export default function SyllabusMatrix() {
   const [activeModule, setActiveModule] = useState<number>(1);
 
+  // Real syllabus: Full Stack Software Engineering (7 modules, 3 tiers).
+  const steps = (quizLabel: string): Lesson[] => [
+    { id: "L1", title: "Watch the video lesson", assessment: "Learn at your own pace and replay any time" },
+    { id: "L2", title: "Read the PDF notes", assessment: "Downloadable notes to keep and revise" },
+    { id: "L3", title: "Take the module quiz", assessment: quizLabel },
+  ];
   const modules: Module[] = [
-    {
-      id: 1,
-      title: "Module 01: Core Fundamentals & Setup",
-      description: "Building the ironclad architecture and industry-standard workflows required for real-world execution.",
-      lessons: [
-        { id: "L1", title: "Concept Deep-Dive & System Initialization", assessment: "Modern Sandbox Environment Test" },
-        { id: "L2", title: "Syntax Mastery & Structuring Logic", assessment: "Practical Syntax Compilation Lab" },
-        { id: "L3", title: "Data Implementation & Variables", assessment: "Live Deployment Debugging Drill" },
-        { id: "L4", title: "Production-Ready Workflow Pipeline", assessment: "Comprehensive Module Gate-Review" }
-      ]
-    },
-    {
-      id: 2,
-      title: "Module 02: Advanced Architecture & Logic",
-      description: "Stepping out of the basics into complex engineering mechanics and structural scaling.",
-      lessons: [
-        { id: "L1", title: "Advanced Structural Pattern Analysis", assessment: "Pattern Optimization Sandbox" },
-        { id: "L2", title: "Dynamic Logic Controls & Flow", assessment: "Conditional Workflow Lab" },
-        { id: "L3", title: "Performance Execution Optimization", assessment: "Live Speed Efficiency Check" },
-        { id: "L4", title: "Integration Architecture Review", assessment: "Module 2 Engineering Capstone" }
-      ]
-    },
-    {
-      id: 3,
-      title: "Module 03: Performance Optimization",
-      description: "Refining, debugging, and transforming functional assets into lightning-fast architectures.",
-      lessons: [
-        { id: "L1", title: "Debugging Frameworks & Error Handlers", assessment: "Live Systems Failure Simulation" },
-        { id: "L2", title: "Asset Optimization & Asset Delivery", assessment: "Bandwidth & Payload Compression Lab" },
-        { id: "L3", title: "State-Management & Seamless Rendering", assessment: "Dynamic State Synchronization Check" },
-        { id: "L4", title: "Production Build Engineering", assessment: "Performance Verification Assessment" }
-      ]
-    },
-    {
-      id: 4,
-      title: "Module 04: Real-World Case Deployments",
-      description: "Applying classroom theory directly onto live corporate scenarios and complex scaling tasks.",
-      lessons: [
-        { id: "L1", title: "Client Brief Translation & Mapping", assessment: "Scope of Work Blueprint Validation" },
-        { id: "L2", title: "Agile Rapid Component Deployment", assessment: "Time-Boxed Sprint Execution Lab" },
-        { id: "L3", title: "Cross-Platform Diagnostics & Analytics", assessment: "Multi-Environment Compatibility Audit" },
-        { id: "L4", title: "End-to-End Delivery Systems", assessment: "Deployment Architecture Validation" }
-      ]
-    },
-    {
-      id: 5,
-      title: "Module 05: Capstone Matrix Strategy",
-      description: "The ultimate final phase to lock in market-ready autonomy and portfolio supremacy.",
-      lessons: [
-        { id: "L1", title: "Enterprise Scalability Implementations", assessment: "High-Volume Execution Test" },
-        { id: "L2", title: "Security Matrix & Encryption Standards", assessment: "Vulnerability Remediation Lab" },
-        { id: "L3", title: "Final Industrial Quality Benchmarks", assessment: "Peer-Review Quality Assurance Test" },
-        { id: "L4", title: "Grand Capstone System Launch", assessment: "Expert Panel Assessment Evaluation" }
-      ]
-    }
+    { id: 1, title: "Basic Tier: Frontend Foundations, Modern JavaScript & TypeScript Essentials", description: "Semantic web structure, responsive CSS layouts, modern ES6+ JavaScript and TypeScript fundamentals.", lessons: steps("Score 80%+ to unlock Module 02") },
+    { id: 2, title: "Basic Tier: Component-Driven UI Engineering with React & Next.js", description: "Reusable UI components, client state, routing and dynamic frontend views.", lessons: steps("Score 80%+ to unlock Module 03 (Standard tier)") },
+    { id: 3, title: "Standard Tier: Backend Engineering with Node.js & REST API Architecture", description: "Server environments, clean REST endpoints, middleware and secure request validation.", lessons: steps("Score 80%+ to unlock Module 04") },
+    { id: 4, title: "Standard Tier: Relational Databases, Data Modeling & Authentication", description: "Normalized SQL schemas, CRUD operations, user sessions and protected routes.", lessons: steps("Score 80%+ to unlock Module 05 (Advance tier)") },
+    { id: 5, title: "Advance Tier: Cross-Platform Mobile App Development & Shared APIs", description: "Mobile screens, navigation, device storage and live data synced with your backend.", lessons: steps("Score 80%+ to unlock Module 06") },
+    { id: 6, title: "Advance Tier: Payment Gateways, Webhooks & Third-Party Integrations", description: "End-to-end checkout flows, webhook verification and external cloud services.", lessons: steps("Score 80%+ to unlock Module 07") },
+    { id: 7, title: "Advance Tier: Cloud Deployment, Performance Optimization & Full-Stack Capstone", description: "Environment config, build speed, live web and mobile deployment, and a complete capstone project.", lessons: steps("Pass to complete the course and qualify for the Advanced certificate") },
   ];
 
   return (
@@ -87,10 +45,10 @@ export default function SyllabusMatrix() {
             Syllabus Architecture
           </span>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-[#1A0033] mt-4 mb-4">
-            A Laser-Focused, Gate-Locked Learning Matrix
+            See Inside a Real Course
           </h2>
           <p className="text-lg text-gray-600">
-            Engineered for absolute mastery, not memorization. You cannot skip ahead. Every single lesson locks until your practical application scores 80% or higher.
+            This is the actual syllabus for Full Stack Software Engineering, one of our 20 career tracks. Modules unlock in order: pass each module quiz with 80% or more to move on.
           </p>
         </div>
 
@@ -101,8 +59,8 @@ export default function SyllabusMatrix() {
               <LayoutGrid size={28} />
             </div>
             <div>
-              <p className="text-2xl font-bold">5 Modules</p>
-              <p className="text-sm text-purple-200">Per Foundation Course</p>
+              <p className="text-2xl font-bold">7 Modules</p>
+              <p className="text-sm text-purple-200">Per Career Track</p>
             </div>
           </div>
           
@@ -111,8 +69,8 @@ export default function SyllabusMatrix() {
               <BookOpen size={28} />
             </div>
             <div>
-              <p className="text-2xl font-bold">4 Deep Lessons</p>
-              <p className="text-sm text-purple-200">Structured Inside Each Module</p>
+              <p className="text-2xl font-bold">Video + PDF Notes</p>
+              <p className="text-sm text-purple-200">Inside Each Module</p>
             </div>
           </div>
 
@@ -121,8 +79,8 @@ export default function SyllabusMatrix() {
               <Award size={28} />
             </div>
             <div>
-              <p className="text-2xl font-bold">1-to-1 Practical Labs</p>
-              <p className="text-sm text-purple-200">Strict Knowledge Gates</p>
+              <p className="text-2xl font-bold">80% Pass Mark</p>
+              <p className="text-sm text-purple-200">Quiz Retakes Allowed</p>
             </div>
           </div>
         </div>
@@ -150,7 +108,7 @@ export default function SyllabusMatrix() {
                 </div>
                 <div className="flex-1">
                   <h4 className={`font-semibold text-base ${activeModule === mod.id ? 'text-[#1A0033]' : 'text-gray-700'}`}>
-                    {mod.title.split(': ')[1]}
+                    {mod.title}
                   </h4>
                   {activeModule === mod.id && (
                     <p className="text-sm text-gray-600 mt-2 leading-relaxed">
@@ -167,7 +125,7 @@ export default function SyllabusMatrix() {
             <div className="flex items-center justify-between border-b border-gray-200 pb-4 mb-6">
               <h3 className="font-bold text-lg text-[#1A0033] flex items-center gap-2">
                 <BookOpen size={20} className="text-[#6A1B9A]" />
-                Module 0{activeModule} Pipeline Structure
+                Module 0{activeModule}: What You Do
               </h3>
               <span className="text-xs bg-[#FFD700]/20 text-yellow-800 font-bold px-2.5 py-1 rounded-md border border-[#FFD700]/40">
                 Sequential Unlock
@@ -192,15 +150,12 @@ export default function SyllabusMatrix() {
                     <div className="flex items-start justify-between gap-4">
                       <div>
                         <span className="text-xs font-bold text-[#6A1B9A] uppercase tracking-wider block mb-1">
-                          Lesson 0{idx + 1}
+                          Step 0{idx + 1}
                         </span>
                         <h5 className="font-semibold text-gray-900 text-base mb-3">
                           {lesson.title}
                         </h5>
                       </div>
-                      {idx > 0 && (
-                        <Lock size={16} className="text-gray-400 mt-1 flex-shrink-0" />
-                      )}
                     </div>
 
                     {/* Target Assessment Box */}
@@ -209,17 +164,9 @@ export default function SyllabusMatrix() {
                         <ArrowRight size={15} />
                       </div>
                       <div className="flex-1">
-                        <p className="text-xs font-semibold uppercase tracking-wider text-gray-500">Required Practical Assessment:</p>
+                        <p className="text-xs font-semibold uppercase tracking-wider text-gray-500">{idx === 2 ? "To pass:" : "Details:"}</p>
                         <p className="text-sm font-medium text-gray-700 mt-0.5">{lesson.assessment}</p>
-                        {idx === 0 ? (
-                          <span className="inline-block text-[11px] text-emerald-600 font-medium mt-1">
-                            ✓ Open / Ready to take
-                          </span>
-                        ) : (
-                          <span className="inline-block text-[11px] text-gray-400 font-medium mt-1">
-                            🔒 Unlock score requirement: 80%+ on Lesson 0{idx} Test
-                          </span>
-                        )}
+                        
                       </div>
                     </div>
 

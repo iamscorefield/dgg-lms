@@ -5,27 +5,27 @@ import React from "react";
 const strategyUtilities = [
   {
     icon: "🎯",
-    title: "Timestamped Deliverable Appraisals",
+    title: "Quiz-Gated Modules",
     subtitle: "Accountability Loop",
-    description: "Every single task, code push, or creative blueprint you build is subjected to absolute professional vetting. Our system tracks submission timestamps automatically to train you for real international agency environments."
+    description: "Each module ends with a quiz. Score 80% or more to pass and unlock the next module, and retake it as many times as you need.",
   },
   {
     icon: "💬",
-    title: "Granular Assignment Feedback",
+    title: "Progress You Can See",
     subtitle: "Skill Refinement",
-    description: "No generic grading templates here. Senior technical directors audit your project sandboxes item-by-item, providing personalized, video-recorded or text-based code reviews and UI layout adjustments."
+    description: "Your dashboard tracks every module you finish and every quiz you pass, so you always know where you are in a course and what comes next.",
   },
   {
     icon: "👥",
     title: "Direct Instructor Accessibility",
     subtitle: "Real-Time Mentorship",
-    description: "Get unstuck instantly. Beyond recorded videos, you gain structured access pipelines to schedule live private query debugging, milestone alignment reviews, and open Slack/WhatsApp syncs with top engineering instructors."
+    description: "Your tutor and the admin team are reachable on the platform. Live classes, peer study sessions and the student community mean you are never learning alone.",
   },
   {
     icon: "📊",
-    title: "Production Ecosystem Simulation",
+    title: "Practical, Career-Focused Content",
     subtitle: "Portfolio Acceleration",
-    description: "Move past toy projects. Your assignments match live corporate client parameters, equipping you with robust, authentic, industry-standard case studies that stand out directly to recruiters and Upwork clients."
+    description: "Courses are built around real tasks and tools, and the Prep package includes portfolio building, so you finish with work you can show to employers and clients.",
   }
 ];
 
@@ -47,7 +47,7 @@ export default function TrainingStrategy() {
             Our Core Training Infrastructure
           </h2>
           <p className="text-sm text-slate-600 leading-relaxed">
-            We don’t just hand you video materials and leave you isolated. DGG Academy deploys active quality monitoring nodes to safeguard your transition into a professional contractor.
+            We don’t just hand you video materials and leave you isolated. DGG Academy checks your progress at every step and gives you people to learn with.
           </p>
         </div>
 

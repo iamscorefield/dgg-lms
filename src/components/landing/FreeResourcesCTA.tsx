@@ -6,7 +6,7 @@ const freebieDeliverables = [
   "Computer Basics for Beginners: Understanding Hardware, Software & Everyday Operations",
   "Everyday Workspace Productivity Tools: Complete Guide to Microsoft Office & Google Apps",
   "Mastering the Internet & Web Browsers: Unlocking Browser Features, Privacy, Settings, Safety & Online Navigation",
-  "Access to the DGG Prep courses and Introduction to AI, Smart Online Research & Digital Opportunities"
+  "Introduction to AI, Smart Online Research & Digital Opportunities"
 ];
 
 export default function FreeResourcesCTA() {
@@ -34,7 +34,7 @@ export default function FreeResourcesCTA() {
                   Access Free Resources Now
                 </h2>
                 <p className="text-sm text-slate-500 mt-2 font-medium">
-                  Sign up today to unlock introductory video modules, downloadable PDFs, and starter strategy guides—completely free, no payment required!
+                  Sign up today to unlock 4 free foundation courses with video lessons, downloadable PDF notes and quizzes. No payment required.
                 </p>
               </div>
 
@@ -75,7 +75,7 @@ export default function FreeResourcesCTA() {
                   Ready to Start?
                 </h3>
                 <p className="text-xs text-slate-500 leading-relaxed mb-6 max-w-xs font-medium">
-                  Create your clean user profile ledger and gain immediate entry path access to our open-source curriculum modules.
+                  Create your free account and start the foundation courses as soon as your account is approved.
                 </p>
 
                 {/* High-Conversion Link Button Anchor */}
