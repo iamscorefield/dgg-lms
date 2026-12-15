@@ -51,7 +51,7 @@ begin
     coalesce(nullif(meta ->> 'full_name', ''), nullif(meta ->> 'name', ''), 'Unnamed student'),
     new.email,
     wanted_role,
-    case when wanted_role = 'parent' then 'active' else 'under_review' end,
+    (case when wanted_role = 'parent' then 'active' else 'under_review' end)::public.user_status_enum,
     'free',
     nullif(meta ->> 'whatsapp_number', ''),
     case when wanted_role = 'teen' then null else nullif(meta ->> 'institution_name', '') end,
@@ -253,7 +253,7 @@ begin
                       when 'active' then 'active'
                       when 'pending' then 'under_review'
                       else 'disabled'
-                    end
+                    end::public.user_status_enum
      where id = new.user_id;
   end if;
   new.updated_at := now();

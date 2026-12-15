@@ -99,7 +99,27 @@ export async function POST(req: Request) {
     await db.auth.admin.deleteUser(teenId);
   };
 
-  // 2. Child profile (the profiles row was made by the sign-up trigger).
+  // The sign-up trigger made the profiles row, but Supabase adds
+  // app_metadata after that insert, so set the teen role here.
+  const { error: roleError } = await db
+    .from("profiles")
+    .update({
+      role: "teen",
+      status: "under_review",
+      full_name: firstName,
+      whatsapp_number: null,
+      institution_name: null,
+      discipline: null,
+      education_level: null,
+    })
+    .eq("id", teenId);
+  if (roleError) {
+    await undo();
+    console.error("family: set teen role failed", roleError.message);
+    return jsonError("Could not create the profile. Please try again.", 500);
+  }
+
+  // 2. Child profile.
   const { error: teenError } = await db.from("teen_profiles").insert({
     user_id: teenId,
     parent_id: parentId,
