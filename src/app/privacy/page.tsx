@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { publicPageMeta } from "@/lib/seo";
 import { COMPANY } from "@/lib/policies";
-import PolicyLayout, { Placeholder, type PolicySection } from "@/components/legal/PolicyLayout";
+import PolicyLayout, { type PolicySection } from "@/components/legal/PolicyLayout";
 
 export const metadata: Metadata = publicPageMeta({
   title: "Privacy Policy | DGG Academy, D-Global Growthfield",
@@ -104,7 +104,8 @@ const sections: PolicySection[] = [
           <li>Website hosting: Vercel</li>
           <li>Email delivery: Resend</li>
           <li>Sign-in with Google and, with your consent, Google Analytics: Google</li>
-          <li><Placeholder>ANY OTHER PROVIDERS, e.g. video or live-class platform</Placeholder></li>
+          <li>Live classes and consultation video calls: Google Meet (Google)</li>
+          <li>Messages and calls you choose to have with us on WhatsApp: WhatsApp (Meta)</li>
         </ul>
         <p>
           Your name, track and certificate details are shown on our public certificate verification page when someone
@@ -120,7 +121,7 @@ const sections: PolicySection[] = [
     body: (
       <p>
         Some of our providers store or process data outside Nigeria. When this happens we rely on the safeguards allowed
-        by NDPA sections 41–43: <Placeholder>SAFEGUARD USED, e.g. standard contractual clauses / adequacy decision</Placeholder>.
+        by NDPA sections 41–43: standard contractual clauses in our providers&apos; data processing agreements.
         Data is encrypted in transit and access is limited to what each provider needs.
         Our database and file storage are hosted by Supabase in the European Union (Ireland). The website&apos;s
         servers run on Vercel in the United States, and pages are delivered through Vercel&apos;s global network.
@@ -136,13 +137,13 @@ const sections: PolicySection[] = [
           <tr><th>Data</th><th>Kept for</th></tr>
         </thead>
         <tbody>
-          <tr><td>Account and profile details</td><td>While your account is open, then <Placeholder>X MONTHS</Placeholder></td></tr>
-          <tr><td>Progress and assessment results</td><td><Placeholder>X YEARS</Placeholder> after the course ends</td></tr>
-          <tr><td>Certificates and verification records</td><td><Placeholder>X YEARS / PERMANENTLY</Placeholder>, so certificates can still be verified</td></tr>
-          <tr><td>Payment records</td><td><Placeholder>X YEARS</Placeholder>, as required by tax and accounting law</td></tr>
+          <tr><td>Account and profile details</td><td>While your account is open, then 12 months</td></tr>
+          <tr><td>Progress and assessment results</td><td>6 years after the course ends</td></tr>
+          <tr><td>Certificates and verification records</td><td>Permanently, so certificates can still be verified</td></tr>
+          <tr><td>Payment records</td><td>6 years, as required by tax and accounting law</td></tr>
           <tr><td>Children&apos;s profiles</td><td>Until the parent deletes the profile or the child turns 18, then deleted or anonymised within 30 days</td></tr>
-          <tr><td>Safeguarding records</td><td><Placeholder>X YEARS</Placeholder></td></tr>
-          <tr><td>Analytics data</td><td><Placeholder>X MONTHS</Placeholder> (Google Analytics retention setting)</td></tr>
+          <tr><td>Safeguarding records</td><td>7 years</td></tr>
+          <tr><td>Analytics data</td><td>14 months (Google Analytics retention setting)</td></tr>
         </tbody>
       </table>
     ),
@@ -239,7 +240,7 @@ const sections: PolicySection[] = [
     title: "Contact and Data Protection Officer",
     body: (
       <ul>
-        <li>Data Protection Officer: <Placeholder>DPO NAME</Placeholder>, <Placeholder>DPO EMAIL</Placeholder></li>
+        <li>Data Protection Officer: DGG Academy Data Protection Team, {COMPANY.email}</li>
         <li>General enquiries: {COMPANY.email}, {COMPANY.phone}</li>
       </ul>
     ),

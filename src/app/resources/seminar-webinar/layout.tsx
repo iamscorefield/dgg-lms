@@ -3,9 +3,9 @@ import { publicPageMeta } from "@/lib/seo";
 
 // SEO metadata for this public page (the page itself is a client component).
 export const metadata: Metadata = publicPageMeta({
-  title: "Free Tech Seminars & Webinars On Demand | DGG Academy",
+  title: "Free Tech Seminars & Webinars | DGG Academy",
   description:
-    "Watch recorded DGG Academy seminars and webinars on demand: growth models, software architecture walkthroughs and global tech operations, all online.",
+    "Free DGG Academy seminars and webinars on digital skills, tech careers and growing a business. See upcoming sessions and ask to be notified.",
   path: "/resources/seminar-webinar",
 });
 

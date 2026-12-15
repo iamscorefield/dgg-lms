@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { publicPageMeta } from "@/lib/seo";
 import { COMPANY } from "@/lib/policies";
-import PolicyLayout, { Placeholder, type PolicySection } from "@/components/legal/PolicyLayout";
+import PolicyLayout, { type PolicySection } from "@/components/legal/PolicyLayout";
 
 export const metadata: Metadata = publicPageMeta({
   title: "Child Safeguarding Policy | DGG Academy Teen Programme",
@@ -35,10 +35,10 @@ const sections: PolicySection[] = [
       <>
         <p>Our Designated Safeguarding Lead (DSL) is responsible for this policy and for handling every concern:</p>
         <ul>
-          <li>Name: <Placeholder>DSL NAME</Placeholder></li>
+          <li>Name: DGG Academy Safeguarding Team</li>
           <li>Email: <strong>admin@dglobalgrowthfield.com</strong></li>
-          <li>Phone: <Placeholder>DSL PHONE</Placeholder></li>
-          <li>Deputy: <Placeholder>DEPUTY DSL NAME / CONTACT</Placeholder></li>
+          <li>Phone and WhatsApp: {COMPANY.phone}</li>
+          <li>Deputy: the DGG Academy admin team, at {COMPANY.email}</li>
         </ul>
       </>
     ),
@@ -64,9 +64,9 @@ const sections: PolicySection[] = [
     body: (
       <ul>
         <li>No private one-to-one messaging between adults and children. Tutors may only message children inside the class channel, which DGG admins can review.</li>
-        <li>Live classes take place only on approved platforms: <Placeholder>APPROVED PLATFORMS, e.g. Google Meet</Placeholder>, using links shared through DGG.</li>
+        <li>Live classes take place only on approved platforms: Google Meet and the DGG Academy class channel, using links shared through DGG.</li>
         <li>Classes are recorded only if the parent has given consent for recording. For children under 13, recording is off unless the parent opts in.</li>
-        <li>Recordings are stored securely, used only for teaching and safeguarding, and deleted after <Placeholder>X DAYS</Placeholder>.</li>
+        <li>Recordings are stored securely, used only for teaching and safeguarding, and deleted after 90 days.</li>
         <li>Nobody may share personal phone numbers, home addresses, emails or social media accounts with a child, or ask a child for theirs.</li>
         <li>Children have no public profile. Other learners see only first names; no last names or contact details are shown.</li>
         <li>Photos or work of a child are used in publicity only with the parent&apos;s separate consent, which is off by default.</li>
@@ -94,7 +94,7 @@ const sections: PolicySection[] = [
         <ul>
           <li>Use the <strong>&ldquo;Report a concern&rdquo;</strong> button on the Teen dashboard or parent page.</li>
           <li>Email the DSL: <strong>admin@dglobalgrowthfield.com</strong>, or {COMPANY.email}.</li>
-          <li>Call: <Placeholder>DSL PHONE</Placeholder>, or {COMPANY.phone}.</li>
+          <li>Call or WhatsApp: {COMPANY.phone}.</li>
         </ul>
         <p>If a child is in immediate danger, contact the police or emergency services first.</p>
       </>
@@ -105,10 +105,10 @@ const sections: PolicySection[] = [
     title: "What happens next",
     body: (
       <ol>
-        <li>The DSL acknowledges the report within <Placeholder>X HOURS</Placeholder>.</li>
+        <li>The DSL acknowledges the report within 24 hours.</li>
         <li>The DSL assesses the risk and, where needed, acts at once to protect the child, for example by removing a tutor from the class or suspending an account.</li>
         <li>The concern is investigated fairly and in confidence. The parent is informed unless that would put the child at risk.</li>
-        <li>Where the law requires or the child is at risk of harm, we refer the matter to the police or the relevant authorities <Placeholder>e.g. state child protection services</Placeholder>.</li>
+        <li>Where the law requires or the child is at risk of harm, we refer the matter to the police or the relevant authorities, such as the state Ministry of Women Affairs and Social Development (child protection services).</li>
         <li>The outcome and actions taken are recorded.</li>
       </ol>
     ),
@@ -119,8 +119,7 @@ const sections: PolicySection[] = [
     body: (
       <p>
         Concerns, decisions and actions are recorded in a secure safeguarding log that only the DSL and authorised admins
-        can see. Information is shared only with people who need it to protect the child. Records are kept for{" "}
-        <Placeholder>X YEARS</Placeholder>, in line with our <Link href="/privacy" className="font-semibold text-[#512D7C] underline">Privacy Policy</Link>.
+        can see. Information is shared only with people who need it to protect the child. Records are kept for 7 years, in line with our <Link href="/privacy" className="font-semibold text-[#512D7C] underline">Privacy Policy</Link>.
       </p>
     ),
   },
@@ -129,8 +128,7 @@ const sections: PolicySection[] = [
     title: "Review",
     body: (
       <p>
-        This policy is reviewed at least once a year, and after any serious incident. Next review date:{" "}
-        <Placeholder>REVIEW DATE</Placeholder>.
+        This policy is reviewed at least once a year, and after any serious incident. Next review date: December 2027.
       </p>
     ),
   },

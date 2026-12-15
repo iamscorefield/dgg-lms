@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { publicPageMeta } from "@/lib/seo";
 import { COMPANY } from "@/lib/policies";
-import PolicyLayout, { Placeholder, type PolicySection } from "@/components/legal/PolicyLayout";
+import PolicyLayout, { type PolicySection } from "@/components/legal/PolicyLayout";
 
 export const metadata: Metadata = publicPageMeta({
   title: "Terms of Use | DGG Academy, D-Global Growthfield",
@@ -107,7 +107,7 @@ const sections: PolicySection[] = [
         </p>
         <p>
           Placements arranged through NexusHub carry a 10% placement facilitation fee, as set out in the NexusHub
-          agreement. <Placeholder>CONFIRM FEE AND WHO PAYS IT</Placeholder>
+          agreement you sign before your first placement.
         </p>
       </>
     ),
@@ -154,7 +154,7 @@ const sections: PolicySection[] = [
       <p>
         We work hard to keep the platform available and accurate but cannot promise it will always be uninterrupted or
         error-free, and we do not guarantee any job, income or placement. To the extent the law allows, our total
-        liability to you is limited to the amount you paid us in the <Placeholder>X MONTHS</Placeholder> before the
+        liability to you is limited to the amount you paid us in the 12 months before the
         claim. Nothing in these terms limits liability that cannot be limited under Nigerian law.
       </p>
     ),

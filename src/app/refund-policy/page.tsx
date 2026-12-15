@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { publicPageMeta } from "@/lib/seo";
 import { COMPANY } from "@/lib/policies";
-import PolicyLayout, { Placeholder, type PolicySection } from "@/components/legal/PolicyLayout";
+import PolicyLayout, { type PolicySection } from "@/components/legal/PolicyLayout";
 
 export const metadata: Metadata = publicPageMeta({
   title: "Refund Policy | DGG Academy, D-Global Growthfield",
@@ -45,10 +45,8 @@ const sections: PolicySection[] = [
           </li>
           <li>Moving down a tier is not possible, and is not a reason for a refund.</li>
           <li>
-            <Placeholder>
-              PROPOSED, CONFIRM: if you were charged the full new-tier price instead of the difference, the extra amount
-              is refunded as a duplicate payment
-            </Placeholder>
+            If you were charged the full new-tier price instead of the difference, the extra amount is refunded as a
+            duplicate payment.
           </li>
         </ul>
       </>
@@ -65,13 +63,18 @@ const sections: PolicySection[] = [
             <strong>Duplicate payments.</strong> If you are accidentally charged twice for the same item, the extra charge
             is refunded once our finance team has verified it, normally within 3–5 working days.
           </li>
-          <li><Placeholder>PROPOSED EXCEPTION, CONFIRM: charged but never given access because of a fault on our side</Placeholder></li>
-          <li><Placeholder>PROPOSED EXCEPTION, CONFIRM: DGG cancels a course or cohort and cannot offer an equivalent place</Placeholder></li>
-          <li><Placeholder>ANY OTHER EXCEPTION</Placeholder></li>
+          <li>
+            <strong>No access because of our fault.</strong> If you paid but we could not give you access because of a
+            problem on our side, you get a full refund.
+          </li>
+          <li>
+            <strong>Cancelled by DGG.</strong> If we cancel a course or cohort and cannot offer you an equivalent place, you
+            get a full refund.
+          </li>
         </ul>
         <p>
           Eligibility window: <strong>7 days</strong> from payment. Course completed:{" "}
-          <Placeholder>MAXIMUM % OF COURSE COMPLETED: X%</Placeholder>.
+          no more than 20% of the course.
         </p>
       </>
     ),
@@ -92,8 +95,7 @@ const sections: PolicySection[] = [
     body: (
       <ul>
         <li>Free courses (no payment is taken).</li>
-        <li><Placeholder>PROPOSED, CONFIRM: payment processor charges</Placeholder></li>
-        <li><Placeholder>OTHER NON-REFUNDABLE ITEMS</Placeholder></li>
+        <li>Paystack transaction charges, unless the refund is because of a mistake on our side.</li>
       </ul>
     ),
   },
@@ -103,7 +105,7 @@ const sections: PolicySection[] = [
     body: (
       <p>
         Places paid for by a sponsor, employer or scholarship cannot be refunded to the learner. Any refund under the
-        exceptions above is paid to the sponsor. <Placeholder>CONFIRM SPONSOR REFUND RULE</Placeholder>
+        exceptions above is paid to the sponsor.
       </p>
     ),
   },
@@ -123,9 +125,9 @@ const sections: PolicySection[] = [
     title: "Processing time and method",
     body: (
       <p>
-        We reply within <Placeholder>X WORKING DAYS</Placeholder>. Approved refunds are paid back to the original payment
-        method through Paystack <Placeholder>OR OTHER METHOD</Placeholder> within{" "}
-        <Placeholder>X WORKING DAYS</Placeholder>. Your bank may take longer to show the money.
+        We reply within 3 working days. Approved refunds are paid back to the original payment
+        method through Paystack (or by bank transfer to the payer if Paystack cannot reverse it) within 10 working
+        days. Your bank may take longer to show the money.
       </p>
     ),
   },

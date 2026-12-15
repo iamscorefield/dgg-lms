@@ -8,7 +8,7 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
     question:
       "1. How does DGG Academy structure its courses (Basic, Standard, and Advance)?",
     answer:
-      "Every core career track on learning.dglobalgrowthfield.com follows a structured 3-stage progression: Basic (foundational concepts and core tools), Standard (intermediate workflows, real-world exercises, and applied labs), and Advance (production-grade systems, optimization, and capstone delivery). Each track is organized into 7 structured modules paired with milestone assessments so you progress step-by-step from beginner to job-ready execution.",
+      "Every core career track on learning.dglobalgrowthfield.com follows a structured 3-stage progression: Basic (foundational concepts and core tools), Standard (intermediate workflows, real-world exercises, and applied labs), and Advance (production-grade systems, optimization, and capstone delivery). Each track is organized into 7 structured modules paired with milestone assessments so you progress step-by-step from beginner to job-ready execution. You pay per tier: Basic opens modules 1–2, Standard modules 1–4 and Advance all 7, and you can upgrade later by paying only the difference.",
   },
   {
     question:
@@ -32,15 +32,16 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
     question:
       "5. How do I earn a certificate, and how can employers verify my credentials?",
     answerText:
-      "Certificates are earned through verified competence—not mere enrollment. To graduate and receive your official DGG certificate and transcript, you must complete required modules, achieve at least 75% across LMS assessments, maintain 80% attendance (for live cohorts), and pass your capstone project. Every issued certificate carries a unique serial number (e.g., DGG-TN-...) that employers can verify anytime on our Public Credential Verification Ledger.",
+      "Certificates are earned through verified competence—not mere enrollment. You complete every required module, which means reading all the lessons and passing every quiz with at least 80% (retakes are allowed). That is all Prep courses for the Prep certificate, all Business courses for the Business certificate, and all 7 modules of an Advanced course for that track. Our team then checks and issues your certificate, which carries a unique serial number that employers can verify anytime on our Public Credential Verification Ledger.",
     answer: (
       <>
         Certificates are earned through verified competence—not mere enrollment.
-        To graduate and receive your official DGG certificate and transcript,
-        you must complete required modules, achieve at least 75% across LMS
-        assessments, maintain 80% attendance (for live cohorts), and pass your
-        capstone project. Every issued certificate carries a unique serial
-        number (e.g., DGG-TN-...) that employers can verify anytime on our{" "}
+        You complete every required module, which means reading all the lessons
+        and passing every quiz with at least 80% (retakes are allowed). That is
+        all Prep courses for the Prep certificate, all Business courses for the
+        Business certificate, and all 7 modules of an Advanced course for that
+        track. Our team then checks and issues your certificate, which carries a
+        unique serial number that employers can verify anytime on our{" "}
         <Link
           href="/resources/certificate-verification"
           className="font-semibold text-[#512d7c] underline hover:text-[#3b0764]"
@@ -79,11 +80,14 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
     question:
       "10. What are your payment options, installment rules, and refund policy?",
     answerText:
-      "All tuition and bundle payments are processed securely online via Paystack (supporting cards, bank transfers, and USSD). Because digital enrollment immediately provisions cloud LMS infrastructure, course materials, and mentor capacity, all fees are non-refundable once portal access or live session links are issued—though verified emergencies may qualify for a one-time cohort deferral. See our Refund Policy for full details.",
+      "All tuition and bundle payments are processed securely online via Paystack, using the options its checkout shows you (such as card or bank transfer). Each package or tier is paid in one payment; there are no instalments, and an upgrade costs only the difference between tiers. Because digital enrollment immediately provisions cloud LMS infrastructure, course materials, and mentor capacity, all fees are non-refundable once portal access or live session links are issued—though verified emergencies may qualify for a one-time cohort deferral. See our Refund Policy for full details.",
     answer: (
       <>
         All tuition and bundle payments are processed securely online via
-        Paystack (supporting cards, bank transfers, and USSD). Because digital
+        Paystack, using the options its checkout shows you (such as card or bank
+        transfer). Each package or tier is paid in one payment; there are no
+        instalments, and an upgrade costs only the difference between tiers.
+        Because digital
         enrollment immediately provisions cloud LMS infrastructure, course
         materials, and mentor capacity, all fees are non-refundable once portal
         access or live session links are issued—though verified emergencies may

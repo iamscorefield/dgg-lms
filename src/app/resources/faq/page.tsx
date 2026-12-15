@@ -17,140 +17,112 @@ interface FAQCategory {
 export default function FAQPage() {
   const faqCategories: FAQCategory[] = [
     {
-      title: "Admission & Pricing",
+      title: "Joining & Pricing",
       icon: <CreditCard size={18} />,
       items: [
         {
-          question: "How much is the enrollment fee for the foundational Prep Program?",
-          answer: "The onboarding fee for the DGG foundational prep course is ₦75,000. This is an all-inclusive, one-time structural token utility fee that grants permanent ecosystem clearance without any future renewal rates."
+          question: "How do I join DGG Academy?",
+          answer: "Create a free Student account on the Sign Up page. Our team reviews new student profiles before the full dashboard opens, and we may contact you on WhatsApp. While you wait, you can book a free consultation call so we can recommend the right course for you."
         },
         {
-          question: "Are there any hidden recurring theme or plugin subscription costs?",
-          answer: "None at all. Our entire learning ecosystem and custom student tools are engineered with custom-coded architecture. We stripped away commercial premium plugins and bloated subscription frameworks so that students and partners bypass hidden platform utility expenses."
+          question: "How much do the courses cost?",
+          answer: "Free Foundation courses are free. The Prep Track is a one-time ₦75,000 payment that opens all 4 Prep courses. Business Training is a one-time ₦100,000 payment that opens all 4 Business courses. Advanced career tracks are paid per course and per tier: Basic (modules 1–2), Standard (modules 1–4) or Advance (all 7 modules). Advanced prices differ by course, from ₦50,000 for Basic; each course page shows its exact prices."
         },
         {
-          question: "What payment structures are accepted for enrollment clearing?",
-          answer: "All onboarding profiles clear securely through our direct Paystack infrastructure channel. The platform safely accepts automated local bank transfers, corporate debit cards, and secure digital payment tokens."
+          question: "Can I upgrade my tier later?",
+          answer: "Yes. On an Advanced course you can move from Basic to Standard or Advance at any time, and you only pay the difference between your current tier and the new one. Your earlier payment always counts."
         },
         {
-          question: "Can I pay for the enrollment fee using a corporate split installment model?",
-          answer: "Currently, our system processes the onboarding token as a flat single-transaction billing footprint via Paystack to clear server allocation hooks instantly. For special organizational or institutional group sponsorships, please contact the administrative desk directly."
+          question: "How do I pay?",
+          answer: "All payments are made online through Paystack. The Paystack checkout shows the payment options available to you, such as card or bank transfer. DGG Academy never sees or stores your card details."
         },
         {
-          question: "Is there a refund policy if I accidentally authorize a double transaction?",
-          answer: "Yes. If a network lag triggers a dual authorization on Paystack, our accounting system flag blocks the secondary charge. Once verified by our financial desk, refunds for duplicates are processed back to the originating bank socket within 3 to 5 business days. See our Refund Policy at /refund-policy for full details."
+          question: "Can I pay in instalments?",
+          answer: "Each package or tier is paid in one payment. If an employer, school or sponsor wants to pay for a group of learners, contact us and we will arrange it with you."
         },
         {
-          question: "Does the ₦75,000 fee include access to the advanced track specializations?",
-          answer: "The ₦75,000 onboarding fee covers absolute lifetime access into the 10-course foundation Prep Program. Graduating through the prep track unlocks the gateway credentials necessary to transition smoothly into advanced closed pods or specializations."
+          question: "How long do I keep access?",
+          answer: "For life. You keep access to the courses and tiers you have paid for. There is no subscription or renewal fee."
         },
         {
-          question: "Will I ever be billed for software documentation tools or sandbox usage?",
-          answer: "Never. All integrated testing environments, compiler nodes, and practical learning sandboxes deployed inside the DGG platform dashboard are entirely free and covered under your entry token clearance."
+          question: "I paid but my course is still locked. What should I do?",
+          answer: "Please don't pay again. Access opens as soon as Paystack confirms the payment, usually within a minute. Refresh the page, or sign out and back in. If it is still locked after a few minutes, email contact@dglobalgrowthfield.com with your name, the course and your Paystack payment reference."
         },
         {
-          question: "Do you offer any discounted access pricing for public secondary schools or university hubs?",
-          answer: "Yes, DGG coordinates custom partnership layouts with verified educational institutions. Campus campus clubs or student association leadership blocks can request subsidized structural deployments via our outreach support desk."
+          question: "Can I get a refund?",
+          answer: "Fees are non-refundable once course access has been given. If you are charged twice by mistake, the extra charge is refunded once our finance team has checked it, normally within 3–5 working days. See the Refund Policy for the full rules."
         },
         {
-          question: "Can international students pay using alternate foreign currency cards?",
-          answer: "Yes, our Paystack gateway pipeline is configured to automatically accept international cards. The infrastructure handles the local currency translation metrics securely at active international transaction exchange rates."
+          question: "Do you have a programme for children and teenagers?",
+          answer: "Yes, the Teen Programme for ages 7–17. A parent or guardian signs up as a Parent, adds each child, and pays for them. It includes 4 free courses, a Prep package (one ₦55,000 payment for all 4 Prep courses) and 10 Main tracks of 12 weeks at Basic ₦26,500, Standard ₦55,000 or Advance ₦100,000 (1, 2 or 3 live classes a week). Children never pay or chat privately with tutors."
         },
         {
-          question: "Is my payment data secure when inputting payment fields on this platform?",
-          answer: "Absolutely. DGG Academy never captures or logs your card records. All payment interactions are fully sandboxed and offloaded directly onto Paystack's bank-grade, PCI-DSS compliant secure verification layers."
+          question: "What is the free consultation call?",
+          answer: "A free 15–20 minute call on WhatsApp or Google Meet with a DGG Academy advisor. We learn about your background and goals and recommend the best path. Use the “Free consultation call” button on the home page or any course."
         }
       ]
     },
     {
-      title: "Syllabus & Mechanics",
+      title: "Courses & Learning",
       icon: <BookOpen size={18} />,
       items: [
         {
-          question: "What is the internal structural layout of each foundation course?",
-          answer: "Each foundational course is built as a rigid learning matrix containing 5 immersive modules. Each individual module houses exactly 4 deep-dive lessons, translating into 20 master lessons per track course."
+          question: "How are the courses organised?",
+          answer: "There are four tracks: Free Foundation (digital basics), Prep (career readiness), Business Training (registering and running a business in Nigeria) and Advanced career tracks (job-ready specialisations). Each course is split into modules, and each module has lessons and quizzes. Free courses have 2–3 modules, Prep and Business courses have 5, and Advanced courses have 7."
         },
         {
-          question: "How does the gate-locked curriculum pathway enforce mastery?",
-          answer: "You cannot skip ahead or skim modules. Every lesson features an attached 1-to-1 practical knowledge assessment lab. The next sequential lesson remains strictly database-locked until you score 80% or higher on your current practical assignment."
+          question: "Which track should I start with?",
+          answer: "If you are new to computers or the internet, start with the free courses. The Prep Track gets you ready for a digital career, Business Training is for founders and business owners, and the Advanced tracks build specialist skills. Not sure? Book a free consultation call."
         },
         {
-          question: "What happens after I complete my foundational prep modules?",
-          answer: "Upon passing all sequential gate reviews, your account graduates with elite developer clearance. Your performance scoreboard maps directly into specialized advanced tracks, such as Full Stack Development, UI/UX Design, or B2B sales pods."
+          question: "Why is a module locked?",
+          answer: "Modules open in order. To open the next module, read all the lessons in the current one and pass all its quizzes. On Advanced courses, modules beyond your tier stay locked until you upgrade."
         },
         {
-          question: "Are the practical assignments evaluated automatically or manually reviewed?",
-          answer: "The platform runs a dual-review pipeline. Your baseline logic compilations and sandbox tasks are processed instantly by automated code triggers, while high-tier portfolio design briefs undergo manual audit validation by cohort technical mentors."
+          question: "What is the pass mark for quizzes, and can I retake them?",
+          answer: "The pass mark is 80%. You can retake a quiz as many times as you need; read the explanations, revisit the lesson, then try again."
         },
         {
-          question: "Can I retake a practical knowledge assessment if my score drops below 80%?",
-          answer: "Yes, you can retake an assessment laboratory multiple times. The database gate requires an active passing condition of 80%+ to unlock the next block, so retakes are highly encouraged to refine structural execution errors."
+          question: "Are the courses self-paced?",
+          answer: "Yes, you learn at your own pace and can study on a computer or phone. Advanced tracks can also include live cohort sessions and one-on-one mentorship; your schedule shows any sessions booked for you."
         },
         {
-          question: "How many hours of weekly platform engagement are required for the Prep track?",
-          answer: "Since the LMS runs on an asynchronous framework, you set your own velocity metrics. However, for maximum retention and to sync cleanly with cohort live reviews, we recommend a target commitment of 10 to 15 hours per week."
-        },
-        {
-          question: "Are there group collaboration assignments inside the foundational tracks?",
-          answer: "Yes. While individual milestone gates remain strictly isolated for metric tracking, seasons include group sprint labs where students are combined into mini development blocks to tackle real-world case scenarios collaboratively."
-        },
-        {
-          question: "What tracking topics are included inside the initial 10-course prep index?",
-          answer: "The curriculum bridges absolute beginners into tech using topics ranging from basic internet skills, no-code prototyping, UI/UX principles, AI prompting workflows, down to legal corporate business setups in Nigeria."
-        },
-        {
-          question: "Can I switch my advanced track selection midway through the learning matrix?",
-          answer: "The foundational prep program is identical for all profiles. This unshakeable baseline allows you to evaluate your strength parameters across all tracks before locking in your permanent choice at graduation."
-        },
-        {
-          question: "Will I build live production assets during the Prep syllabus track?",
-          answer: "Yes. Every course block moves straight from abstract theories into real-world output. You will build actual responsive layouts, document automation flows, and real digital footprints that save directly into your workspace portfolio."
+          question: "Do I get a certificate?",
+          answer: "Yes. You earn the Prep certificate by completing all Prep courses, the Business certificate by completing all Business courses, and an Advanced certificate by completing all 7 modules of an Advanced course. Our team checks and issues each certificate, and anyone can confirm it on the Certificate Verification page."
         }
       ]
     },
     {
-      title: "Systems & Support",
+      title: "Account & Help",
       icon: <Terminal size={18} />,
       items: [
         {
-          question: "Why do I need to supply extra profile tracking fields during sign-up?",
-          answer: "Fields like WhatsApp contact link, institution name, major discipline, and current educational level help administration custom-tailor your roadmap. It ensures we pair your user profile with the best tech mentors and target high-demand industry workflows."
+          question: "Why does sign-up ask for my WhatsApp number, school and level of education?",
+          answer: "We use them to review your profile, contact you about your learning, and recommend the right courses. We do not sell your data. See the Privacy Policy for details."
         },
         {
-          question: "How is my registration profile synchronization handled on the database backend?",
-          answer: "Your sign-up data maps dynamically using Supabase security schemas. When you register, your authentication metadata triggers a profile insertion hook that updates your user row data with nullable safety controls."
+          question: "How is my personal information protected?",
+          answer: "Your data is stored with Supabase in the European Union and access is restricted, so learners can only see their own records. You can also turn on two-step verification in your profile. The Privacy Policy explains what we collect and your rights."
         },
         {
-          question: "What should I do if a layout view throws a caching or build error?",
-          answer: "If components don't render smoothly after a platform update, run 'npm update' in your local project terminal workspace. Next, clear your web browser cookies or perform a hard hardware cache flush to sync your local state to the active deployment framework."
+          question: "I forgot my password. What do I do?",
+          answer: "On the Login page, use the password reset option and follow the link we email you to set a new password."
         },
         {
-          question: "How securely is my personal user information protected on the platform?",
-          answer: "All profile metrics, personal parameters, and academic rows are housed safely inside our sandboxed Supabase relational architecture. We enforce strict Row-Level Security (RLS) policies, meaning your data vectors remain accessible only to you and specialized platform system administrators."
+          question: "How do I change my email address?",
+          answer: "Email contact@dglobalgrowthfield.com from your current address with the new address you want to use. We confirm it is you, then update your account."
         },
         {
-          question: "What should I do if my browser logs me out mid-session during an assessment task?",
-          answer: "This happens if your JSON Web Token (JWT) tracking session cycles through an expiration fallback window. To prevent code loss, your workspace code editor automatically maintains a local localStorage caching hook that recovers your typed arrays once you log back in."
+          question: "Which devices and browsers work best?",
+          answer: "Any up-to-date browser such as Chrome, Edge, Firefox or Safari, on a computer or a phone. A stable internet connection helps with videos."
         },
         {
-          question: "Why does the media player panel load slowly on slow network lines?",
-          answer: "Our interface video assets use dynamic streaming bitrate targets. If your connection speed drops, the framework throttles resolution metrics automatically to prevent constant buffering and maintain video playback flow."
+          question: "How do I report a problem with the website?",
+          answer: "Use the Contact page or email contact@dglobalgrowthfield.com. A screenshot and the page address help us fix it faster."
         },
         {
-          question: "Can I log into my student dashboard layout from multiple devices at once?",
-          answer: "To prevent profile security compromises, active student sessions enforce device session limitation controls. Authenticating on a secondary hardware line triggers a security token refresh that invalidates your older session."
-        },
-        {
-          question: "How do I request a formal database update if my email parameter shifts?",
-          answer: "Because user email strings act as primary unique identifiers inside our Supabase auth rows, you cannot change them manually. You must open a formal account ticket via the support escalation desk to verify your identity and authorize a secure record update."
-        },
-        {
-          question: "Which web browser engines are fully optimized to handle the DGG platform dashboards?",
-          answer: "The interface components are thoroughly performance-audited across V8 engine pipelines. We strongly recommend using the latest stable revisions of Google Chrome, Brave, Microsoft Edge, or Apple Safari for unthrottled rendering speeds."
-        },
-        {
-          question: "How do I report an interactive interface bug or system vulnerability?",
-          answer: "If you detect a responsive breakdown, structural design error, or database lag vector, capture a layout screenshot and email it straight to our technical core desk via the Contact Live Helpdesk pipeline."
+          question: "How do I report a concern about a child's safety?",
+          answer: "Use “Report a concern” on the Teen or parent dashboard, or follow the contact steps in our Child Safeguarding Policy. Concerns go straight to our Designated Safeguarding Lead."
         }
       ]
     }
@@ -166,13 +138,13 @@ export default function FAQPage() {
         {/* HEADER SECTION */}
         <div className="text-center sm:text-left max-w-3xl mb-12">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-purple-50 border border-purple-200 text-xs font-black text-[#512d7c] uppercase tracking-widest rounded-full mb-3">
-            ❓ CENTRAL REPOSITORY HUB
+            ❓ HELP CENTRE
           </span>
           <h1 className="text-3xl sm:text-4xl font-black text-[#1A0033] tracking-tight leading-tight">
-            Frequently Asked Questions Matrix
+            Frequently Asked Questions
           </h1>
           <p className="text-sm font-medium text-slate-500 mt-2 leading-relaxed">
-            Clear up structural doubts instantly. Filter through our technical navigation catalog below to resolve inquiries about onboarding fees, course architectures, gate-locking mechanics, and profile metadata protections.
+            Answers about joining, prices and payments, how the courses work, certificates, and your account.
           </p>
         </div>
 
@@ -237,16 +209,16 @@ export default function FAQPage() {
         {/* UNRESOLVED TROUBLESHOOTING CALL OUT PANEL */}
         <section className="bg-slate-50 border border-slate-200 p-6 sm:p-8 rounded-3xl flex flex-col sm:flex-row items-center justify-between gap-6 text-left shadow-3xs">
           <div className="space-y-1.5 max-w-xl">
-            <h3 className="text-lg font-black text-slate-900 tracking-tight">Unresolved Technical or Onboarding Questions?</h3>
+            <h3 className="text-lg font-black text-slate-900 tracking-tight">Still have a question?</h3>
             <p className="text-xs sm:text-sm font-medium text-slate-400 leading-relaxed">
-              If your database queries aren&apos;t clearing or you need specialized answers regarding corporate sponsorship layout partnerships, skip the queues and reach out to our active helpdesk immediately.
+              Send us a message, or book a free consultation call and talk to an advisor.
             </p>
           </div>
           <a 
             href="/contact" 
             className="w-full sm:w-auto px-5 py-3.5 bg-[#512d7c] hover:bg-[#3f2261] text-white font-black text-xs uppercase tracking-widest text-center rounded-xl shadow-sm inline-flex items-center justify-center gap-2 transition flex-shrink-0 decoration-none"
           >
-            <MessageSquare size={14} /> Open Support Portal <ArrowUpRight size={12} />
+            <MessageSquare size={14} /> Contact us <ArrowUpRight size={12} />
           </a>
         </section>
 

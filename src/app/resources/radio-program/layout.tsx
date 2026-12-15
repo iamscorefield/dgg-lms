@@ -5,7 +5,7 @@ import { publicPageMeta } from "@/lib/seo";
 export const metadata: Metadata = publicPageMeta({
   title: "Free Tech Career Radio Programme in Nigeria | DGG Academy",
   description:
-    "Listen free to the DGG Academy radio programme: tech conversations, practical growth insights and digital career roadmaps for young people in Nigeria.",
+    "The Digital Growth Hour: DGG Academy's free weekly radio programme on Top Radio 90.9 FM Lagos and Sweet FM 107.1 Abeokuta, also streamed live online.",
   path: "/resources/radio-program",
 });
 
