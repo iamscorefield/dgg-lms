@@ -92,8 +92,7 @@ function Requests({ rows }: { rows: RequestRow[] }) {
     <section id="requests" className={box}>
       <h2 className="text-xl font-bold text-[#512d7c]">Data requests</h2>
       <p className="text-xs text-gray-600">
-        Download the data and send it to the parent, or anonymise a removed learner. Respond within{" "}
-        <mark className="bg-amber-100 px-1 rounded">[DATA REQUEST RESPONSE TIME: X DAYS]</mark>.
+        Download the data and send it to the parent, or anonymise a removed learner. Respond within 30 days (Privacy Policy).
       </p>
       {rows.length === 0 ? (
         <p className="text-sm text-gray-500">No requests.</p>
@@ -187,7 +186,8 @@ function Tutors({ rows }: { rows: TutorRow[] }) {
       <h2 className="text-xl font-bold text-[#512d7c]">Tutor safeguarding checks</h2>
       <p className="text-xs text-gray-600">
         Only tutors marked cleared (and not expired) can be assigned to Teen Programme learners or use a teen class channel.
-        Required checks: <mark className="bg-amber-100 px-1 rounded">[TUTOR CHECKS: e.g. ID, references, police report, safeguarding training]</mark>.
+        Required: government ID, two references, Nigeria Police character certificate (renew every 2 years) and child-protection
+        training (refresh every 12 months). Set the expiry to whichever runs out first.
       </p>
       <div className="overflow-x-auto">
         <table className="w-full text-sm">

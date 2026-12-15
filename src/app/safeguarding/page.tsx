@@ -50,9 +50,9 @@ const sections: PolicySection[] = [
       <>
         <p>Only tutors marked &ldquo;Safeguarding cleared&rdquo; by a DGG admin can be assigned to children. To be cleared, a tutor must:</p>
         <ul>
-          <li>complete DGG&apos;s safeguarding training <Placeholder>TRAINING NAME / PROVIDER</Placeholder> and refresh it every <Placeholder>X MONTHS</Placeholder>;</li>
+          <li>complete a recognised child-protection and online-safety training course approved by DGG, and refresh it every 12 months;</li>
           <li>sign and follow our tutor code of conduct;</li>
-          <li>pass a background check: <Placeholder>BACKGROUND CHECK TYPE, e.g. police clearance / references</Placeholder>.</li>
+          <li>pass a background check: a valid government-issued ID, two references (at least one from previous work with children where possible) and a police character certificate from the Nigeria Police Force, renewed every 2 years. Tutors cannot teach Teen Programme learners until this check is recorded, and access stops automatically when it expires.</li>
         </ul>
         <p>Tutors see only the children assigned to them, by first name and age band. They do not see parents&apos; contact details unless an admin allows it.</p>
       </>

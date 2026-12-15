@@ -139,7 +139,7 @@ const sections: PolicySection[] = [
           <tr><td>Progress and assessment results</td><td><Placeholder>X YEARS</Placeholder> after the course ends</td></tr>
           <tr><td>Certificates and verification records</td><td><Placeholder>X YEARS / PERMANENTLY</Placeholder>, so certificates can still be verified</td></tr>
           <tr><td>Payment records</td><td><Placeholder>X YEARS</Placeholder>, as required by tax and accounting law</td></tr>
-          <tr><td>Children&apos;s profiles</td><td>Until the parent deletes the profile or the child turns 18, then deleted or anonymised within <Placeholder>X DAYS</Placeholder></td></tr>
+          <tr><td>Children&apos;s profiles</td><td>Until the parent deletes the profile or the child turns 18, then deleted or anonymised within 30 days</td></tr>
           <tr><td>Safeguarding records</td><td><Placeholder>X YEARS</Placeholder></td></tr>
           <tr><td>Analytics data</td><td><Placeholder>X MONTHS</Placeholder> (Google Analytics retention setting)</td></tr>
         </tbody>
@@ -208,7 +208,7 @@ const sections: PolicySection[] = [
       <p>
         Email <strong>{COMPANY.email}</strong> with &ldquo;Data request&rdquo; in the subject. Parents can also request a
         download or deletion of their child&apos;s data from the &ldquo;My Children&rdquo; page. We may ask you to
-        confirm your identity, and we will respond within <Placeholder>X DAYS</Placeholder>.
+        confirm your identity, and we will respond within 30 days.
       </p>
     ),
   },
