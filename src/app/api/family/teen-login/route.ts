@@ -1,0 +1,40 @@
+// POST /api/family/teen-login  { username, pin }
+// A child signs in on their own device with the username and PIN their
+// parent set. Wrong PINs count towards a 15-minute lockout.
+import { NextResponse } from "next/server";
+import { createAdminClient } from "@/lib/supabase-admin";
+import { PIN_RESET, afterFailedAttempt, isValidPin, jsonError, lockState, signInAs, verifyPinHash } from "@/lib/family";
+
+export const dynamic = "force-dynamic";
+
+const WRONG = "Username or PIN is not right.";
+
+export async function POST(req: Request) {
+  const b = (await req.json().catch(() => ({}))) as { username?: unknown; pin?: unknown };
+  const username = typeof b.username === "string" ? b.username.trim().toLowerCase() : "";
+  if (!/^[a-z0-9_]{4,20}$/.test(username) || !isValidPin(b.pin)) return jsonError(WRONG, 401);
+
+  const db = createAdminClient();
+  const { data: teen } = await db
+    .from("teen_profiles")
+    .select("user_id, status, pin_hash, pin_failed_attempts, pin_locked_until")
+    .eq("username", username)
+    .maybeSingle();
+  if (!teen || teen.status === "removed") return jsonError(WRONG, 401);
+
+  const lock = lockState(teen.pin_locked_until);
+  if (lock.locked) return jsonError(`Too many wrong tries. Try again in ${lock.minutesLeft} min.`, 429);
+  if (!verifyPinHash(b.pin, teen.pin_hash)) {
+    await db.from("teen_profiles").update(afterFailedAttempt(teen.pin_failed_attempts)).eq("user_id", teen.user_id);
+    return jsonError(WRONG, 401);
+  }
+  if (teen.status === "suspended" || teen.status === "rejected") {
+    return jsonError("Your profile can't be opened right now. Ask your parent to contact us.", 403);
+  }
+  await db.from("teen_profiles").update(PIN_RESET).eq("user_id", teen.user_id);
+
+  const { data: u } = await db.auth.admin.getUserById(teen.user_id);
+  if (!u.user?.email) return jsonError("Could not sign you in. Please try again.", 500);
+  await signInAs(u.user.email);
+  return NextResponse.json({ ok: true, redirect: "/dashboard/teen" });
+}
