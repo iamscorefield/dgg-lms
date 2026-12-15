@@ -11,6 +11,9 @@ export const dynamic = "force-dynamic";
 export async function POST(req: Request) {
   const guard = await requireUser();
   if (!guard.ok) return guard.response;
+  if (guard.role === "teen" || guard.role === "parent") {
+    return NextResponse.json({ error: "Teen Programme payments are arranged by the parent with DGG." }, { status: 403 });
+  }
 
   const body = (await req.json().catch(() => ({}))) as { reference?: unknown };
   const reference = typeof body.reference === "string" ? body.reference.trim() : "";

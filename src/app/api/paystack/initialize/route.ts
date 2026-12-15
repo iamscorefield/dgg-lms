@@ -40,6 +40,12 @@ export async function POST(req: Request) {
     const userId = user.id;
     const userEmail = user.email;
 
+    // Teen Programme learners never pay; their parent does.
+    const { data: payer } = await createAdminClient().from("profiles").select("role").eq("id", userId).maybeSingle();
+    if (payer?.role === "teen" || payer?.role === "parent") {
+      return NextResponse.json({ error: "Teen Programme payments are arranged by the parent with DGG." }, { status: 403 });
+    }
+
     const { data: course, error: courseError } = await supabase
       .from("courses")
       .select("id, title, price, is_free, status")

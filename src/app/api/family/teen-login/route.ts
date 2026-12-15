@@ -4,6 +4,7 @@
 import { NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { PIN_RESET, afterFailedAttempt, isValidPin, jsonError, lockState, signInAs, verifyPinHash } from "@/lib/family";
+import { logAudit } from "@/lib/audit";
 
 export const dynamic = "force-dynamic";
 
@@ -25,7 +26,9 @@ export async function POST(req: Request) {
   const lock = lockState(teen.pin_locked_until);
   if (lock.locked) return jsonError(`Too many wrong tries. Try again in ${lock.minutesLeft} min.`, 429);
   if (!verifyPinHash(b.pin, teen.pin_hash)) {
-    await db.from("teen_profiles").update(afterFailedAttempt(teen.pin_failed_attempts)).eq("user_id", teen.user_id);
+    const next = afterFailedAttempt(teen.pin_failed_attempts);
+    await db.from("teen_profiles").update(next).eq("user_id", teen.user_id);
+    if (next.pin_locked_until) await logAudit(null, "teen.pin_locked", { type: "teen", id: teen.user_id }, { via: "teen-login" });
     return jsonError(WRONG, 401);
   }
   if (teen.status === "suspended" || teen.status === "rejected") {

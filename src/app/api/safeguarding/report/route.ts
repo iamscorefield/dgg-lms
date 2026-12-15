@@ -6,7 +6,9 @@
 import { NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { currentCaller, jsonError, ownedTeen } from "@/lib/family";
-import { emailLayout, sendEmail, siteUrl, teamEmails } from "@/lib/onboarding";
+import { emailLayout, sendEmail, siteUrl } from "@/lib/onboarding";
+import { safeguardingAlertEmails } from "@/lib/staff";
+import { logAudit } from "@/lib/audit";
 
 export const dynamic = "force-dynamic";
 
@@ -48,7 +50,7 @@ export async function POST(req: Request) {
 
   try {
     await sendEmail({
-      to: teamEmails(),
+      to: await safeguardingAlertEmails(),
       subject: `Safeguarding concern #${data.id} reported`,
       html: emailLayout({
         heading: "New safeguarding concern",
@@ -59,12 +61,13 @@ export async function POST(req: Request) {
           ["Reported by (role)", caller.role ?? "unknown"],
           ["About a Teen Programme learner", teenId ? "Yes" : "No"],
         ],
-        button: { label: "Open admin", href: `${siteUrl()}/dashboard/admin/teens` },
+        button: { label: "Open the safeguarding section", href: `${siteUrl()}/dashboard/admin/teens#safeguarding` },
       }),
     });
   } catch (e) {
     console.error("safeguarding: alert email failed", e);
   }
 
+  await logAudit(caller.id, "concern.reported", { type: "safeguarding_concern", id: data.id }, { reporter_role: caller.role });
   return NextResponse.json({ ok: true, reference: data.id });
 }

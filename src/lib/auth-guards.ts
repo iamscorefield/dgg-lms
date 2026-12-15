@@ -8,7 +8,7 @@ import type { User } from "@supabase/supabase-js";
 import { createServer } from "@/lib/supabase-server";
 import { createAdminClient } from "@/lib/supabase-admin";
 
-export type AppRole = "student" | "tutor" | "admin" | "pending_tutor";
+export type AppRole = "student" | "tutor" | "admin" | "pending_tutor" | "parent" | "teen";
 
 export type GuardResult =
   | { ok: true; user: User; role: AppRole | null }

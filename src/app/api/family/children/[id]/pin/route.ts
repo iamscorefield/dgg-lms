@@ -3,6 +3,7 @@
 import { NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { PIN_RESET, hashPin, isValidPin, jsonError, ownedTeen, requireUnlockedParent } from "@/lib/family";
+import { logAudit } from "@/lib/audit";
 
 export const dynamic = "force-dynamic";
 
@@ -21,5 +22,6 @@ export async function POST(req: Request, ctx: { params: Promise<{ id: string }> 
     .update({ pin_hash: hashPin(b.pin), ...PIN_RESET })
     .eq("user_id", id);
   if (error) return jsonError("Could not save the PIN.", 500);
+  await logAudit(guard.caller.id, "child.pin_reset", { type: "teen", id });
   return NextResponse.json({ ok: true });
 }

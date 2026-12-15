@@ -13,6 +13,10 @@ export async function POST(req: Request) {
   const guard = await requireUser();
   if (!guard.ok) return guard.response;
   const userId = guard.user.id;
+  // Teen Programme: children don't enrol or pay themselves; parents arrange it.
+  if (guard.role === "teen" || guard.role === "parent") {
+    return NextResponse.json({ error: "Teen Programme enrolment is arranged by the parent with DGG." }, { status: 403 });
+  }
 
   const body = (await req.json().catch(() => ({}))) as {
     courseId?: unknown;

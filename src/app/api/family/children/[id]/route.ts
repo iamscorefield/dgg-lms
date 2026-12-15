@@ -17,6 +17,7 @@ import {
   requireUnlockedParent,
 } from "@/lib/family";
 import type { Database } from "@/lib/database.types";
+import { logAudit } from "@/lib/audit";
 
 export const dynamic = "force-dynamic";
 
@@ -52,11 +53,11 @@ export async function PATCH(req: Request, ctx: { params: Promise<{ id: string }>
   if ("gender" in b) update.gender = typeof b.gender === "string" && GENDERS.includes(b.gender) ? b.gender : null;
   if ("school" in b) update.school = cleanText(b.school, 120);
   if ("state" in b) {
-    const v = cleanText(b.state, 60);
+    const v = cleanText(b.state, 40);
     if (!v) return jsonError("Please choose a state.");
     update.state = v;
   }
-  if ("track" in b) update.track = cleanText(b.track, 80);
+  if ("track" in b) update.track = cleanText(b.track, 150);
   if ("interests" in b) update.interests = cleanText(b.interests, 300);
   if ("avatar" in b && typeof b.avatar === "string" && (AVATARS as readonly string[]).includes(b.avatar)) {
     update.avatar = b.avatar;
@@ -73,6 +74,7 @@ export async function PATCH(req: Request, ctx: { params: Promise<{ id: string }>
     // Only the first name is shown to tutors and classmates.
     await db.from("profiles").update({ full_name: update.first_name }).eq("id", id);
   }
+  await logAudit(guard.caller.id, "child.updated", { type: "teen", id }, { fields: Object.keys(update) });
   return NextResponse.json({ ok: true });
 }
 
@@ -97,5 +99,6 @@ export async function DELETE(_req: Request, ctx: { params: Promise<{ id: string 
     request_type: "deletion",
     notes: "Parent removed this child from their account.",
   });
+  await logAudit(guard.caller.id, "child.removed", { type: "teen", id });
   return NextResponse.json({ ok: true });
 }

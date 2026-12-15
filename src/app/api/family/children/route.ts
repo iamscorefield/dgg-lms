@@ -4,6 +4,7 @@
 import { NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { POLICIES } from "@/lib/policies";
+import { logAudit } from "@/lib/audit";
 import {
   AVATARS,
   CONSENT_TYPES,
@@ -38,8 +39,8 @@ export async function POST(req: Request) {
   const dob = b.dob;
   const gender = typeof b.gender === "string" && GENDERS.includes(b.gender) ? b.gender : null;
   const school = cleanText(b.school, 120);
-  const state = cleanText(b.state, 60);
-  const track = cleanText(b.track, 80);
+  const state = cleanText(b.state, 40);
+  const track = cleanText(b.track, 150);
   const interests = cleanText(b.interests, 300);
   const username = typeof b.username === "string" ? b.username.trim().toLowerCase() : "";
   const pin = b.pin;
@@ -162,5 +163,9 @@ export async function POST(req: Request) {
     return jsonError("Could not save consents. Please try again.", 500);
   }
 
+  await logAudit(parentId, "child.added", { type: "teen", id: teenId }, {
+    consents: Object.fromEntries(rows.map((r) => [r.consent_type, r.granted])),
+    policy_version: version,
+  });
   return NextResponse.json({ ok: true, teenId, under13: age < UNDER_13 });
 }

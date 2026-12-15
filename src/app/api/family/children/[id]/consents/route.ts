@@ -7,6 +7,7 @@ import { NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { POLICIES } from "@/lib/policies";
 import { jsonError, ownedTeen, requireUnlockedParent } from "@/lib/family";
+import { logAudit } from "@/lib/audit";
 
 export const dynamic = "force-dynamic";
 
@@ -35,5 +36,6 @@ export async function POST(req: Request, ctx: { params: Promise<{ id: string }> 
     console.error("family: consent insert failed", error.message);
     return jsonError("Could not save the change.", 500);
   }
+  await logAudit(guard.caller.id, "consent.changed", { type: "teen", id }, { consent: b.type, granted: b.granted });
   return NextResponse.json({ ok: true });
 }

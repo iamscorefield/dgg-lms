@@ -4,6 +4,7 @@
 import { NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { jsonError, ownedTeen, requireUnlockedParent } from "@/lib/family";
+import { logAudit } from "@/lib/audit";
 
 export const dynamic = "force-dynamic";
 
@@ -37,5 +38,6 @@ export async function POST(req: Request) {
     request_type: b.type,
   });
   if (error) return jsonError("Could not send the request.", 500);
+  await logAudit(guard.caller.id, "data_request.opened", { type: "profile", id: subjectId }, { request_type: b.type });
   return NextResponse.json({ ok: true });
 }
