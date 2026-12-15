@@ -16,7 +16,7 @@ const FAQ_ITEMS = [
   {
     question: "How do payments and refunds work?",
     answer:
-      "Payments are processed securely online. For specific refund or reschedule policies, check the course details or contact support before enrolling.",
+      "Payments are processed securely online through Paystack. Fees are non-refundable once course access is given, except for duplicate charges. See the Refund Policy at /refund-policy for full details.",
   },
   {
     question: "Will I get a certificate?",

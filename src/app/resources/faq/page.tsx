@@ -38,7 +38,7 @@ export default function FAQPage() {
         },
         {
           question: "Is there a refund policy if I accidentally authorize a double transaction?",
-          answer: "Yes. If a network lag triggers a dual authorization on Paystack, our accounting system flag blocks the secondary charge. Once verified by our financial desk, refunds for duplicates are processed back to the originating bank socket within 3 to 5 business days."
+          answer: "Yes. If a network lag triggers a dual authorization on Paystack, our accounting system flag blocks the secondary charge. Once verified by our financial desk, refunds for duplicates are processed back to the originating bank socket within 3 to 5 business days. See our Refund Policy at /refund-policy for full details."
         },
         {
           question: "Does the ₦75,000 fee include access to the advanced track specializations?",

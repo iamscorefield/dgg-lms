@@ -74,14 +74,14 @@ export default function TrustBar({
             </div>
           </div>
 
-          {/* 4. NexHub & 4-Month Residency */}
+          {/* 4. DGG NexusHub & 4-Month Residency */}
           <div className="flex items-start gap-4 bg-white p-5 rounded-2xl shadow">
             <div className="w-10 h-10 rounded-xl bg-[#f2b42c]/20 text-[#512d7c] flex items-center justify-center shrink-0">
               <Users className="w-5 h-5" />
             </div>
             <div>
               <h3 className="text-sm font-bold text-[#512d7c]">
-                NexHub &amp; Residency Loop
+                NexusHub &amp; Residency Loop
               </h3>
               <p className="text-xs text-gray-800 mt-1 leading-relaxed">
                 4-month practical sprints &amp; vetted talent matching.

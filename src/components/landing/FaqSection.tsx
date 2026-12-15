@@ -59,9 +59,9 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
   },
   {
     question:
-      "7. How do the 4-Month Volunteer Residency and NexHub talent placement work?",
+      "7. How do the 4-Month Volunteer Residency and DGG NexusHub talent placement work?",
     answer:
-      "Qualifying learners and applicants can apply for our 4-month cross-functional residency loop, which combines structured onboarding, bi-weekly production sprints, and real-world software or operational deliverables. Vetted graduates are onboarded onto NexHub (nexhub.dglobalgrowthfield.com) to connect with remote retainers, startup founders, and corporate roles, governed by our standard 10% placement facilitation framework.",
+      "Qualifying learners and applicants can apply for our 4-month cross-functional residency loop, which combines structured onboarding, bi-weekly production sprints, and real-world software or operational deliverables. Vetted graduates are onboarded onto DGG NexusHub (nexushub.dglobalgrowthfield.com) to connect with remote retainers, startup founders, and corporate roles, governed by our standard 10% placement facilitation framework.",
   },
   {
     question:
@@ -79,7 +79,7 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
     question:
       "10. What are your payment options, installment rules, and refund policy?",
     answerText:
-      "All tuition and bundle payments are processed securely online via Paystack (supporting cards, bank transfers, and USSD). Because digital enrollment immediately provisions cloud LMS infrastructure, course materials, and mentor capacity, all fees are non-refundable once portal access or live session links are issued—though verified emergencies may qualify for a one-time cohort deferral under our Terms of Service.",
+      "All tuition and bundle payments are processed securely online via Paystack (supporting cards, bank transfers, and USSD). Because digital enrollment immediately provisions cloud LMS infrastructure, course materials, and mentor capacity, all fees are non-refundable once portal access or live session links are issued—though verified emergencies may qualify for a one-time cohort deferral. See our Refund Policy for full details.",
     answer: (
       <>
         All tuition and bundle payments are processed securely online via
@@ -87,14 +87,14 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
         enrollment immediately provisions cloud LMS infrastructure, course
         materials, and mentor capacity, all fees are non-refundable once portal
         access or live session links are issued—though verified emergencies may
-        qualify for a one-time cohort deferral under our{" "}
+        qualify for a one-time cohort deferral. See our{" "}
         <Link
-          href="/terms"
+          href="/refund-policy"
           className="font-semibold text-[#512d7c] underline hover:text-[#3b0764]"
         >
-          Terms of Service
-        </Link>
-        .
+          Refund Policy
+        </Link>{" "}
+        for full details.
       </>
     ),
   },
@@ -131,7 +131,7 @@ export default function FaqSection() {
           </h2>
           <p className="text-gray-800 mt-3 max-w-2xl mx-auto text-sm sm:text-base">
             Detailed answers on our 3-stage curriculum, learning modes, prep
-            bundles, verifiable credentials, compliance scope, and NexHub
+            bundles, verifiable credentials, compliance scope, and DGG NexusHub
             residency.
           </p>
         </div>
