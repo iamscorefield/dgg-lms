@@ -47,6 +47,30 @@ export type Database = {
  Insert: {"user_id": string,"parent_id": string,"first_name": string,"last_name": string,"date_of_birth": string,"gender"?: string | null,"school"?: string | null,"state": string,"track"?: string | null,"interests"?: string | null,"username": string,"pin_hash": string,"pin_failed_attempts"?: number,"pin_locked_until"?: string | null,"avatar"?: string,"status"?: string,"created_at"?: string,"updated_at"?: string}
  Update: {"user_id"?: string,"parent_id"?: string,"first_name"?: string,"last_name"?: string,"date_of_birth"?: string,"gender"?: string | null,"school"?: string | null,"state"?: string,"track"?: string | null,"interests"?: string | null,"username"?: string,"pin_hash"?: string,"pin_failed_attempts"?: number,"pin_locked_until"?: string | null,"avatar"?: string,"status"?: string,"created_at"?: string,"updated_at"?: string}
  Relationships: [{ foreignKeyName: "teen_profiles_user_id_fkey"; columns: ["user_id"]; isOneToOne: false; referencedRelation: "profiles"; referencedColumns: ["id"] }, { foreignKeyName: "teen_profiles_parent_id_fkey"; columns: ["parent_id"]; isOneToOne: false; referencedRelation: "profiles"; referencedColumns: ["id"] }]
+},"staff_permissions": {
+ Row: {"user_id": string,"permission": string,"granted_by": string | null,"granted_at": string}
+ ComputedFields: never
+ Insert: {"user_id": string,"permission": string,"granted_by"?: string | null,"granted_at"?: string}
+ Update: {"user_id"?: string,"permission"?: string,"granted_by"?: string | null,"granted_at"?: string}
+ Relationships: []
+},"tutor_safeguarding": {
+ Row: {"tutor_id": string,"cleared": boolean,"check_type": string | null,"checked_on": string | null,"expires_on": string | null,"notes": string | null,"updated_by": string | null,"updated_at": string}
+ ComputedFields: never
+ Insert: {"tutor_id": string,"cleared"?: boolean,"check_type"?: string | null,"checked_on"?: string | null,"expires_on"?: string | null,"notes"?: string | null,"updated_by"?: string | null,"updated_at"?: string}
+ Update: {"tutor_id"?: string,"cleared"?: boolean,"check_type"?: string | null,"checked_on"?: string | null,"expires_on"?: string | null,"notes"?: string | null,"updated_by"?: string | null,"updated_at"?: string}
+ Relationships: []
+},"audit_log": {
+ Row: {"id": number,"actor_id": string | null,"action": string,"subject_type": string | null,"subject_id": string | null,"details": Json | null,"created_at": string}
+ ComputedFields: never
+ Insert: {"id"?: never,"actor_id"?: string | null,"action": string,"subject_type"?: string | null,"subject_id"?: string | null,"details"?: Json | null,"created_at"?: string}
+ Update: {"id"?: never,"actor_id"?: string | null,"action"?: string,"subject_type"?: string | null,"subject_id"?: string | null,"details"?: Json | null,"created_at"?: string}
+ Relationships: []
+},"teen_class_messages": {
+ Row: {"id": number,"course_id": number,"sender_id": string | null,"sender_name": string,"sender_role": string,"body": string,"hidden_at": string | null,"hidden_by": string | null,"created_at": string}
+ ComputedFields: never
+ Insert: {"id"?: never,"course_id": number,"sender_id"?: string | null,"sender_name"?: string,"sender_role"?: string,"body": string,"hidden_at"?: string | null,"hidden_by"?: string | null,"created_at"?: string}
+ Update: {"id"?: never,"course_id"?: number,"sender_id"?: string | null,"sender_name"?: string,"sender_role"?: string,"body"?: string,"hidden_at"?: string | null,"hidden_by"?: string | null,"created_at"?: string}
+ Relationships: []
 },"teen_consents": {
  Row: {"id": number,"teen_id": string,"parent_id": string,"consent_type": string,"granted": boolean,"policy_version": string,"created_at": string}
  ComputedFields: never
@@ -895,6 +919,7 @@ isOneToOne: false
               "average_score": number,"certificate_type": string,"completed_on": string,"course_id": number,"course_title": string,"email": string,"full_name": string,"started_on": string,"tier": string,"user_id": string
             }[]
                            },
+"tutor_teen_roster": { Args: Record<PropertyKey, never>; Returns: { teen_id: string; first_name: string; age_band: string; course_id: number; course_title: string; enrollment_id: number }[] }
 "get_my_certificate_status":
 { Args: Record<PropertyKey, never>; Returns: {
               "basic_done": boolean,"certificate_type": string,"completed_on": string,"course_id": number,"course_title": string,"has_access": boolean,"is_complete": boolean,"items_done": number,"items_total": number,"ledger_average_score": number,"ledger_completion_date": string,"ledger_course_scope": string,"ledger_full_name": string,"ledger_id": string,"ledger_track_name": string,"standard_done": boolean,"started_on": string,"tier": string
