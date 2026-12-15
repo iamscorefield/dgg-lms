@@ -35,6 +35,36 @@ export type Database = {
  Insert: {"user_id": string,"created_at"?: string,"updated_at"?: string,"status"?: string,"assigned_email"?: string | null,"heard_from"?: string | null,"notes"?: string | null,"contacted_at"?: string | null}
  Update: {"user_id"?: string,"created_at"?: string,"updated_at"?: string,"status"?: string,"assigned_email"?: string | null,"heard_from"?: string | null,"notes"?: string | null,"contacted_at"?: string | null}
  Relationships: [{ foreignKeyName: "onboarding_followups_user_id_fkey"; columns: ["user_id"]; isOneToOne: true; referencedRelation: "profiles"; referencedColumns: ["id"] }]
+},"parent_settings": {
+ Row: {"user_id": string,"phone": string | null,"phone_verified_at": string | null,"pin_hash": string | null,"pin_failed_attempts": number,"pin_locked_until": string | null,"weekly_progress_email": boolean,"created_at": string,"updated_at": string}
+ ComputedFields: never
+ Insert: {"user_id": string,"phone"?: string | null,"phone_verified_at"?: string | null,"pin_hash"?: string | null,"pin_failed_attempts"?: number,"pin_locked_until"?: string | null,"weekly_progress_email"?: boolean,"created_at"?: string,"updated_at"?: string}
+ Update: {"user_id"?: string,"phone"?: string | null,"phone_verified_at"?: string | null,"pin_hash"?: string | null,"pin_failed_attempts"?: number,"pin_locked_until"?: string | null,"weekly_progress_email"?: boolean,"created_at"?: string,"updated_at"?: string}
+ Relationships: [{ foreignKeyName: "parent_settings_user_id_fkey"; columns: ["user_id"]; isOneToOne: false; referencedRelation: "profiles"; referencedColumns: ["id"] }]
+},"teen_profiles": {
+ Row: {"user_id": string,"parent_id": string,"first_name": string,"last_name": string,"date_of_birth": string,"gender": string | null,"school": string | null,"state": string,"track": string | null,"interests": string | null,"username": string,"pin_hash": string,"pin_failed_attempts": number,"pin_locked_until": string | null,"avatar": string,"status": string,"created_at": string,"updated_at": string}
+ ComputedFields: never
+ Insert: {"user_id": string,"parent_id": string,"first_name": string,"last_name": string,"date_of_birth": string,"gender"?: string | null,"school"?: string | null,"state": string,"track"?: string | null,"interests"?: string | null,"username": string,"pin_hash": string,"pin_failed_attempts"?: number,"pin_locked_until"?: string | null,"avatar"?: string,"status"?: string,"created_at"?: string,"updated_at"?: string}
+ Update: {"user_id"?: string,"parent_id"?: string,"first_name"?: string,"last_name"?: string,"date_of_birth"?: string,"gender"?: string | null,"school"?: string | null,"state"?: string,"track"?: string | null,"interests"?: string | null,"username"?: string,"pin_hash"?: string,"pin_failed_attempts"?: number,"pin_locked_until"?: string | null,"avatar"?: string,"status"?: string,"created_at"?: string,"updated_at"?: string}
+ Relationships: [{ foreignKeyName: "teen_profiles_user_id_fkey"; columns: ["user_id"]; isOneToOne: false; referencedRelation: "profiles"; referencedColumns: ["id"] }, { foreignKeyName: "teen_profiles_parent_id_fkey"; columns: ["parent_id"]; isOneToOne: false; referencedRelation: "profiles"; referencedColumns: ["id"] }]
+},"teen_consents": {
+ Row: {"id": number,"teen_id": string,"parent_id": string,"consent_type": string,"granted": boolean,"policy_version": string,"created_at": string}
+ ComputedFields: never
+ Insert: {"id"?: number,"teen_id": string,"parent_id": string,"consent_type": string,"granted": boolean,"policy_version": string,"created_at"?: string}
+ Update: {"id"?: number,"teen_id"?: string,"parent_id"?: string,"consent_type"?: string,"granted"?: boolean,"policy_version"?: string,"created_at"?: string}
+ Relationships: [{ foreignKeyName: "teen_consents_teen_id_fkey"; columns: ["teen_id"]; isOneToOne: false; referencedRelation: "teen_profiles"; referencedColumns: ["user_id"] }, { foreignKeyName: "teen_consents_parent_id_fkey"; columns: ["parent_id"]; isOneToOne: false; referencedRelation: "profiles"; referencedColumns: ["id"] }]
+},"data_requests": {
+ Row: {"id": number,"requested_by": string,"subject_id": string | null,"request_type": string,"status": string,"notes": string | null,"processed_by": string | null,"processed_at": string | null,"created_at": string}
+ ComputedFields: never
+ Insert: {"id"?: number,"requested_by": string,"subject_id"?: string | null,"request_type": string,"status"?: string,"notes"?: string | null,"processed_by"?: string | null,"processed_at"?: string | null,"created_at"?: string}
+ Update: {"id"?: number,"requested_by"?: string,"subject_id"?: string | null,"request_type"?: string,"status"?: string,"notes"?: string | null,"processed_by"?: string | null,"processed_at"?: string | null,"created_at"?: string}
+ Relationships: [{ foreignKeyName: "data_requests_requested_by_fkey"; columns: ["requested_by"]; isOneToOne: false; referencedRelation: "profiles"; referencedColumns: ["id"] }]
+},"safeguarding_concerns": {
+ Row: {"id": number,"reporter_id": string | null,"reporter_role": string | null,"teen_id": string | null,"description": string,"status": string,"notes": string | null,"actions_taken": string | null,"created_at": string,"updated_at": string}
+ ComputedFields: never
+ Insert: {"id"?: number,"reporter_id"?: string | null,"reporter_role"?: string | null,"teen_id"?: string | null,"description": string,"status"?: string,"notes"?: string | null,"actions_taken"?: string | null,"created_at"?: string,"updated_at"?: string}
+ Update: {"id"?: number,"reporter_id"?: string | null,"reporter_role"?: string | null,"teen_id"?: string | null,"description"?: string,"status"?: string,"notes"?: string | null,"actions_taken"?: string | null,"created_at"?: string,"updated_at"?: string}
+ Relationships: []
 },"policy_acceptances": {
  Row: {"id": number,"user_id": string,"policy": string,"version": string,"accepted_at": string,"source": string}
  ComputedFields: never
@@ -839,6 +869,10 @@ isOneToOne: false
                 }
           }
           Views: {
+"teen_consents_current": {
+ Row: {"teen_id": string | null,"parent_id": string | null,"consent_type": string | null,"granted": boolean | null,"policy_version": string | null,"created_at": string | null}
+ Relationships: []
+},
             "profile_cards": {
                   Row: {
                     "avatar_url": string | null,"bio": string | null,"created_at": string | null,"discipline": string | null,"expertise": string | null,"faculty_badge_id": string | null,"full_name": string | null,"highlights": (string)[] | null,"id": string,"institution_name": string | null,"is_approved_faculty": boolean | null,"location": string | null,"modules_taught": (string)[] | null,"qualifications": string | null,"role": string | null,"role_title": string | null,"school_institution": string | null,"track_slug": string | null,"years_experience": string | null
