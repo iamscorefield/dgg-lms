@@ -15,6 +15,7 @@ import {
 } from "@/lib/family-shared";
 import { DGG_WHATSAPP_DIGITS } from "@/lib/onboarding-config";
 import Modal from "@/components/family/Modal";
+import Sidebar from "@/components/Sidebar";
 import PinInput from "@/components/family/PinInput";
 
 export type ChildView = {
@@ -109,40 +110,47 @@ export default function ChildrenManager({
       router.refresh();
     })();
   }, [params, router]);
-  const [adding, setAdding] = useState(params.get("add") === "1");
+  const [adding, setAdding] = useState(false);
   const [openId, setOpenId] = useState<string | null>(kids[0]?.id ?? null);
-
-  async function backToProfiles() {
-    await postJson("/api/family/lock", {});
-    window.location.href = "/family";
-  }
+  // Sidebar sections: ?view=payments | settings (default: the children list); ?add=1 opens "Add child".
+  const view = params.get("view") === "payments" ? "payments" : params.get("view") === "settings" ? "settings" : "children";
+  const showAdd = adding || params.get("add") === "1";
+  const closeAdd = () => {
+    setAdding(false);
+    if (params.get("add")) router.replace("/family/children");
+  };
+  const title = view === "payments" ? "Payments & fees" : view === "settings" ? "My settings" : "My Children";
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+    <div className="flex min-h-screen">
+      <Sidebar role="parent" />
+      <div className="flex-1 lg:ml-64 min-w-0">
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-20 lg:pt-10 pb-10 space-y-8">
       <header className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="text-xs font-bold tracking-widest text-[#f2b42c]">DGG ACADEMY · TEEN PROGRAMME</p>
-          <h1 className="text-3xl font-extrabold text-[#512d7c]">My Children</h1>
+          <h1 className="text-3xl font-extrabold text-[#512d7c]">{title}</h1>
+          {parent.name && <p className="text-sm text-gray-600">Parent: {parent.name}</p>}
         </div>
-        <div className="flex flex-wrap gap-2">
-          <button type="button" className={btnLine} onClick={backToProfiles}>
-            Switch profile
-          </button>
+        {view !== "settings" && (
           <button type="button" className={btnMain} onClick={() => setAdding(true)}>
             + Add child
           </button>
-        </div>
+        )}
       </header>
 
-      {kids.length === 0 && (
+      {view === "payments" && <PayBox offer={offer} />}
+
+      {view !== "settings" && kids.length === 0 && (
         <section className="bg-white rounded-2xl p-8 text-center shadow-sm">
           <p className="text-gray-700">No children yet. Add your first child to get started.</p>
         </section>
       )}
 
-      {kids.map((k) => (
+      {view !== "settings" && kids.map((k) => (
         <ChildCard
-          key={k.id}
+          key={`${view}-${k.id}`}
+          initialTab={view === "payments" ? "payments" : "overview"}
           kid={k}
           tracks={tracks}
           offer={offer}
@@ -152,13 +160,13 @@ export default function ChildrenManager({
         />
       ))}
 
-      <PayBox offer={offer} />
-      <ParentSettings parent={parent} onChanged={() => router.refresh()} />
+      {view === "children" && <PayBox offer={offer} />}
+      {view === "settings" && <ParentSettings parent={parent} onChanged={() => router.refresh()} />}
 
-      {adding && (
+      {showAdd && (
         <AddChildModal
           tracks={tracks}
-          onClose={() => setAdding(false)}
+          onClose={closeAdd}
           onDone={() => {
             setAdding(false);
             router.replace("/family/children");
@@ -167,10 +175,13 @@ export default function ChildrenManager({
         />
       )}
     </div>
+      </div>
+    </div>
   );
 }
 
 function ChildCard({
+  initialTab = "overview",
   kid,
   tracks,
   offer,
@@ -178,6 +189,7 @@ function ChildCard({
   onToggle,
   onChanged,
 }: {
+  initialTab?: Tab;
   kid: ChildView;
   tracks: string[];
   offer: TeenOffer;
@@ -185,7 +197,7 @@ function ChildCard({
   onToggle: () => void;
   onChanged: () => void;
 }) {
-  const [tab, setTab] = useState<Tab>("overview");
+  const [tab, setTab] = useState<Tab>(initialTab);
   const st = STATUS[kid.status] ?? { text: kid.status, cls: "bg-gray-100 text-gray-700" };
   const tabs: [Tab, string][] = [
     ["overview", "Progress"],
@@ -745,7 +757,7 @@ function PayBox({ offer }: { offer: TeenOffer }) {
       <p className="text-sm text-gray-700">
         Teen Programme fees: Prep package {naira(offer.prepPrice)} (one payment, all Prep courses). Main track per
         course: Basic ₦26,500, Standard ₦55,000 or Advance ₦100,000 (1, 2 or 3 live classes a week). Only you, the
-        parent, can pay: open a child above and go to the Payments tab. Need help? Message us.
+        parent, can pay, from each child&apos;s Payments tab. Need help? Message us.
       </p>
       <a
         href={`https://wa.me/${DGG_WHATSAPP_DIGITS}?text=${encodeURIComponent("Hello DGG, I'd like to enrol my child in the Teen Programme.")}`}

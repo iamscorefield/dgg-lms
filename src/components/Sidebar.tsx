@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { createBrowser } from "@/lib/supabase-client";
 
-type Role = "student" | "tutor" | "admin" | "teen";
+type Role = "student" | "tutor" | "admin" | "teen" | "parent";
 
 export default function Sidebar({ role: roleProp }: { role: Role }) {
   const [open, setOpen] = useState(false);
@@ -276,6 +276,38 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                   >
                     Profile
                   </a>
+                </>
+              )}
+
+              {role === "parent" && (
+                <>
+                  {[
+                    ["/family/children", "My Children"],
+                    ["/family/children?add=1", "Add a child"],
+                    ["/family/children?view=payments", "Payments & fees"],
+                    ["/family/children?view=settings", "My settings"],
+                    ["/safeguarding", "Safeguarding policy"],
+                  ].map(([href, label]) => (
+                    <Link
+                      key={href}
+                      href={href}
+                      onClick={() => setOpen(false)}
+                      className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                    >
+                      {label}
+                    </Link>
+                  ))}
+                  <button
+                    type="button"
+                    onClick={async () => {
+                      // Lock the parent PIN again, then back to "Who's learning?"
+                      await fetch("/api/family/lock", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+                      window.location.href = "/family";
+                    }}
+                    className="block w-full text-left py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition bg-transparent border-0 cursor-pointer"
+                  >
+                    Switch profile
+                  </button>
                 </>
               )}
 

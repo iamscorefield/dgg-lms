@@ -170,8 +170,9 @@ export default async function MyChildrenPage() {
     })),
   };
 
+  // "Track of interest" choices: the Teen Programme Main tracks (never the adult courses).
   const tracks = Array.from(
-    new Set((courseRows ?? []).filter((c) => (c.course_type ?? "main") === "main").map((c) => c.title))
+    new Set((courseRows ?? []).filter((c) => c.course_type === "teen_main").map((c) => c.title))
   );
 
   return <ChildrenManager kids={children} parent={parent} tracks={tracks} offer={offer} />;
