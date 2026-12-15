@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 import { notifyNewSignup } from '@/lib/onboarding';
+import { TRACKS, getPublicCourses } from '@/lib/public-courses';
+import { BUNDLE_PRICES_NGN } from '@/lib/payments';
 
 export const dynamic = "force-dynamic";
 
@@ -41,6 +43,9 @@ export async function POST(req) {
     // Alert the onboarding team (3 emails) and add the person to the
     // Onboarding Tracker. Never blocks or breaks the welcome email.
     await notifyNewSignup(payload.record);
+
+    // Phase 1 lists the real tracks and published courses (Free, Prep, Business, Main).
+    const roadmapHtml = await buildRoadmapHtml();
 
     // Fire the custom HTML onboarding matrix through the verified Resend pipe
     const data = await resend.emails.send({
@@ -86,51 +91,7 @@ export async function POST(req) {
 
                     <hr style="border: 0; border-top: 1px solid #e9e3f0; margin: 35px 0;">
 
-                    <!-- Section 1: The Preparatory Course Structure -->
-                    <h3 style="color: #512d7c; font-size: 18px; font-weight: 700; margin-top: 0; margin-bottom: 12px;">
-                        📚 Phase 1: The Foundational Preparatory Architecture
-                    </h3>
-                    <p>To establish an elite digital footprint, you need to transition systematically. Our curated blueprint breaks down into <strong>8 core preparatory courses</strong> designed to transition raw beginners into structured workspace professionals:</p>
-                    
-                    <div style="background-color: #fdfdfd; border: 1px solid #e9e3f0; border-radius: 20px; padding: 25px; margin-bottom: 30px;">
-                        <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
-                            <tr>
-                                <td style="padding: 8px 0; vertical-align: top; width: 30px; font-weight: bold; color: #f2b42c;">01.</td>
-                                <td style="padding: 8px 0; color: #4a4a4a;">Basic Computer & Internet Skills for Absolute Beginners</td>
-                            </tr>
-                            <tr>
-                                <td style="padding: 8px 0; vertical-align: top; font-weight: bold; color: #f2b42c;">02.</td>
-                                <td style="padding: 8px 0; color: #4a4a4a;">Getting Ready for Online Learning Ecosystems</td>
-                            </tr>
-                            <tr>
-                                <td style="padding: 8px 0; vertical-align: top; font-weight: bold; color: #f2b42c;">03.</td>
-                                <td style="padding: 8px 0; color: #4a4a4a;">Introduction to Your Modern Techie Journey</td>
-                            </tr>
-                            <tr>
-                                <td style="padding: 8px 0; vertical-align: top; font-weight: bold; color: #f2b42c;">04.</td>
-                                <td style="padding: 8px 0; color: #4a4a4a;">Introduction to No-Code Tools & Building Your First App/Website</td>
-                            </tr>
-                            <tr>
-                                <td style="padding: 8px 0; vertical-align: top; font-weight: bold; color: #f2b42c;">05.</td>
-                                <td style="padding: 8px 0; color: #4a4a4a;">Cybersecurity Fundamentals for Operational Safety</td>
-                            </tr>
-                            <tr>
-                                <td style="padding: 8px 0; vertical-align: top; font-weight: bold; color: #f2b42c;">06.</td>
-                                <td style="padding: 8px 0; color: #4a4a4a;">Introduction to Artificial Intelligence (AI) Workflows</td>
-                            </tr>
-                            <tr>
-                                <td style="padding: 8px 0; vertical-align: top; font-weight: bold; color: #f2b42c;">07.</td>
-                                <td style="padding: 8px 0; color: #4a4a4a;">Legal Registration and Structural Compliance of Business in Nigeria</td>
-                            </tr>
-                            <tr>
-                                <td style="padding: 8px 0; vertical-align: top; font-weight: bold; color: #f2b42c;">08.</td>
-                                <td style="padding: 8px 0; color: #4a4a4a; font-weight: 600; color: #512d7c;">Digital Monetization — Securing Sustainable Online Opportunities</td>
-                            </tr>
-                        </table>
-                        <div style="margin-top: 15px; padding-top: 15px; border-top: 1px dashed #e9e3f0; font-size: 13px; color: #666666; font-style: italic;">
-                            💡 <strong>Includes Weekly Live Mentorship:</strong> Review your ongoing practical execution matrices live with industrial tutors.
-                        </div>
-                    </div>
+${roadmapHtml}
 
                     <!-- CTA 1: Launch Learning Interface -->
                     <div style="text-align: center; margin-bottom: 40px;">
@@ -184,7 +145,7 @@ export async function POST(req) {
                 
                 <!-- Regional Infrastructure Footer -->
                 <div style="background-color: #faf9fc; padding: 30px 40px; text-align: center; border-top: 1px solid #e9e3f0; font-size: 11px; color: #95a5a6; line-height: 1.6;">
-                    <p style="margin: 0 0 8px 0; font-weight: 600; color: #7f8c8d;">COMMUNICATION CORRIDOR VIA WHATSAPP: 0912492316</p>
+                    <p style="margin: 0 0 8px 0; font-weight: 600; color: #7f8c8d;">COMMUNICATION CORRIDOR VIA WHATSAPP: 09124923196</p>
                     <p style="margin: 0 0 15px 0;">
                         <strong>Lagos Physical Hub:</strong> 17 Karimu Str, Gbagada<br>
                         <strong>Abeokuta Physical Hub:</strong> Office 5, Silver Cross, Leme
@@ -204,4 +165,58 @@ export async function POST(req) {
     console.error('Webhook processing failure node:', error);
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
+}
+const SITE = 'https://learning.dglobalgrowthfield.com';
+const naira = (n) => '₦' + Number(n).toLocaleString('en-NG');
+const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/** "Phase 1" of the welcome email: the 4 learning tracks in order, with their real courses and prices. */
+async function buildRoadmapHtml() {
+  let courses = [];
+  try {
+    courses = await getPublicCourses();
+  } catch (e) {
+    console.error('welcome email: could not load courses', e);
+  }
+  const of = (type) => courses.filter((c) => c.type === type);
+  const mainPrices = of('main').map((c) => c.tierPrices?.basic).filter((n) => n > 0);
+  const price = {
+    free: 'Free',
+    prep: `${naira(BUNDLE_PRICES_NGN.prep)} one-time, all Prep courses`,
+    business: `${naira(BUNDLE_PRICES_NGN.business)} one-time, all Business courses`,
+    main: mainPrices.length ? `From ${naira(Math.min(...mainPrices))} per tier` : 'Pay per tier',
+  };
+  const blurb = {
+    free: 'Start here at no cost: computer basics, the internet, everyday office tools and AI.',
+    prep: 'Get career-ready: digital foundations, mindset, smart online learning and your portfolio.',
+    business: 'Register, run and grow a compliant business in Nigeria.',
+    main: 'Job-ready 7-module career tracks. Pay per tier: Basic (Modules 1–2), Standard (1–4) or Advance (all 7).',
+  };
+
+  const steps = ['free', 'prep', 'business', 'main'].map((type, i) => {
+    const track = TRACKS.find((t) => t.type === type);
+    const list = of(type);
+    const shown = type === 'main' ? list.slice(0, 6) : list;
+    const more = list.length - shown.length;
+    const items = shown
+      .map((c) => `<li style="margin: 0 0 6px 0;"><a href="${SITE}/courses/${c.slug}" style="color: #4a4a4a; text-decoration: none;">${esc(c.shortTitle)}</a></li>`)
+      .join('');
+    return `
+      <div style="border: 1px solid #e9e3f0; border-radius: 18px; padding: 20px 22px; margin-bottom: 14px; background-color: #fdfdfd;">
+        <p style="margin: 0 0 4px 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #f2b42c;">STEP ${String(i + 1).padStart(2, '0')}${list.length ? ` · ${list.length} COURSE${list.length === 1 ? '' : 'S'}` : ''}</p>
+        <p style="margin: 0 0 4px 0; font-size: 16px; font-weight: 700; color: #512d7c;">${esc(track.name)}</p>
+        <p style="margin: 0 0 10px 0; font-size: 14px; color: #4a4a4a;">${blurb[type]}</p>
+        ${items ? `<ul style="margin: 0 0 10px 0; padding-left: 18px; font-size: 14px; line-height: 1.5;">${items}</ul>` : ''}
+        ${more > 0 ? `<p style="margin: 0 0 10px 0; font-size: 13px; color: #666666;">+ ${more} more career tracks</p>` : ''}
+        <p style="margin: 0; font-size: 13px;"><strong style="color: #512d7c;">${price[type]}</strong> · <a href="${SITE}/tracks/${track.slug}" style="color: #512d7c; font-weight: 600;">See the ${esc(track.shortName)} courses ➔</a></p>
+      </div>`;
+  });
+
+  return `
+                    <!-- Section 1: The 4 learning tracks (built from the live course list) -->
+                    <h3 style="color: #512d7c; font-size: 18px; font-weight: 700; margin-top: 0; margin-bottom: 12px;">
+                        📚 Phase 1: Your Learning Path, Step by Step
+                    </h3>
+                    <p>Our courses come in four tracks. Start free, get career-ready with Prep, add Business Training if you run (or plan to run) a business, then go deep with an Advanced career track:</p>
+                    <div style="margin-bottom: 30px;">${steps.join('')}</div>`;
 }

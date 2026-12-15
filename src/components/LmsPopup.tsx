@@ -9,7 +9,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
+import ConsultationPopup from "@/components/ConsultationPopup";
 import {
   ArrowRight,
   BarChart3,
@@ -43,7 +44,6 @@ interface LmsPopupProps {
 
 export default function LmsPopup({ isFreeUser = true }: LmsPopupProps) {
   const pathname = usePathname();
-  const router = useRouter();
   const hasMounted = useHasMounted();
 
   const [courses, setCourses] = useState<PopupCourse[]>([]);
@@ -52,6 +52,8 @@ export default function LmsPopup({ isFreeUser = true }: LmsPopupProps) {
   const [direction, setDirection] = useState(1);
   const [paused, setPaused] = useState(false);
   const [selected, setSelected] = useState<PopupCourse | null>(null);
+  const [callOpen, setCallOpen] = useState(false);
+  const closeCall = useCallback(() => setCallOpen(false), []);
   const loadedRef = useRef(false);
 
   // Never inside the student, tutor, admin, family or teen areas.
@@ -124,7 +126,8 @@ export default function LmsPopup({ isFreeUser = true }: LmsPopupProps) {
     if (w.__dggConsultationReady) {
       window.dispatchEvent(new Event("dgg:open-consultation"));
     } else {
-      router.push("/signup?consult=1");
+      // Pages without the call pop-up: open our own copy of the same form.
+      setCallOpen(true);
     }
   };
 
@@ -135,8 +138,9 @@ export default function LmsPopup({ isFreeUser = true }: LmsPopupProps) {
 
   return (
     <>
+      {callOpen && <ConsultationPopup embedded onClose={closeCall} />}
       <AnimatePresence>
-        {mode === "banner" && !selected && (
+        {mode === "banner" && !selected && !callOpen && (
           <motion.aside
             key="course-banner"
             aria-label="Explore our courses"

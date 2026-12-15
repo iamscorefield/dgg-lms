@@ -24,8 +24,22 @@ const field =
   "w-full px-4 py-3 border border-gray-300 rounded-xl text-black text-sm bg-white placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#f2b42c] focus:border-[#f2b42c]";
 const label = "block text-xs font-bold text-[#512d7c] mb-1";
 
-export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpenDelayMs?: number }) {
-  const [open, setOpen] = useState(false);
+export default function ConsultationPopup({
+  autoOpenDelayMs = 10000,
+  embedded = false,
+  onClose,
+}: {
+  autoOpenDelayMs?: number;
+  /** Opened by another component (the course showcase): starts open, no floating button, no auto-open. */
+  embedded?: boolean;
+  onClose?: () => void;
+}) {
+  const [open, setOpen] = useState(embedded);
+
+  // Embedded copy: tell the parent when it is closed so it can unmount.
+  useEffect(() => {
+    if (embedded && !open) onClose?.();
+  }, [embedded, open, onClose]);
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -49,7 +63,7 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
   // Auto-opens once per page (home, sign-up) per visitor, and never again
   // after they have booked a call.
   useEffect(() => {
-    if (typeof window === "undefined") return;
+    if (typeof window === "undefined" || embedded) return;
     const pageKey = `${SEEN_KEY}:${window.location.pathname}`;
     if (window.localStorage.getItem(BOOKED_KEY) || window.localStorage.getItem(pageKey)) return;
     const t = window.setTimeout(() => {
@@ -57,7 +71,7 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
       window.localStorage.setItem(pageKey, "1");
     }, autoOpenDelayMs);
     return () => window.clearTimeout(t);
-  }, [autoOpenDelayMs]);
+  }, [autoOpenDelayMs, embedded]);
 
   // Opened on demand: from the course showcase ("Book a free call" fires
   // dgg:open-consultation) or by a link to ?consult=1.
@@ -108,7 +122,7 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
   return (
     <>
       {/* Floating button, always available */}
-      {!open && (
+      {!open && !embedded && (
         <button
           type="button"
           onClick={() => setOpen(true)}
