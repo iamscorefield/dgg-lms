@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import toast from "react-hot-toast";
@@ -16,7 +16,6 @@ import {
 import { DGG_WHATSAPP_DIGITS } from "@/lib/onboarding-config";
 import Modal from "@/components/family/Modal";
 import PinInput from "@/components/family/PinInput";
-import { Placeholder } from "@/components/legal/PolicyLayout";
 
 export type ChildView = {
   id: string;
@@ -38,9 +37,16 @@ export type ChildView = {
   certificates: { id: string; track: string; date: string; score: number; status: string | null }[];
   upcoming: string[];
   attendance: { attended: number; total: number };
-  payments: { id: number; course: string; status: string | null; reference: string | null; date: string | null }[];
+  payments: { id: number; courseId: number; course: string; status: string | null; reference: string | null; date: string | null }[];
   consents: Record<string, boolean>;
   consentLog: { type: string; granted: boolean; version: string; at: string }[];
+};
+
+/** What a parent can buy right now (published Teen Programme courses only). */
+export type TeenOffer = {
+  prepPrice: number;
+  prep: { id: number; title: string }[];
+  main: { id: number; title: string; basic: number; standard: number; advance: number }[];
 };
 
 export type ParentView = {
@@ -77,13 +83,32 @@ export default function ChildrenManager({
   kids,
   parent,
   tracks,
+  offer,
 }: {
   kids: ChildView[];
   parent: ParentView;
   tracks: string[];
+  offer: TeenOffer;
 }) {
   const router = useRouter();
   const params = useSearchParams();
+  const verified = useRef(false);
+
+  // Back from Paystack (?paid=1&reference=...): confirm with the server, then refresh.
+  useEffect(() => {
+    const reference = params.get("reference") || params.get("trxref");
+    if (params.get("paid") !== "1" || !reference || verified.current) return;
+    verified.current = true;
+    (async () => {
+      const t = toast.loading("Confirming your payment…");
+      const r = await postJson("/api/paystack/verify", { reference });
+      toast.dismiss(t);
+      if (r.ok) toast.success("Payment confirmed. Your child's courses are open.");
+      else toast.error(r.data.error ?? "We couldn't confirm the payment yet. It will show here shortly.");
+      router.replace("/family/children");
+      router.refresh();
+    })();
+  }, [params, router]);
   const [adding, setAdding] = useState(params.get("add") === "1");
   const [openId, setOpenId] = useState<string | null>(kids[0]?.id ?? null);
 
@@ -120,13 +145,14 @@ export default function ChildrenManager({
           key={k.id}
           kid={k}
           tracks={tracks}
+          offer={offer}
           open={openId === k.id}
           onToggle={() => setOpenId(openId === k.id ? null : k.id)}
           onChanged={() => router.refresh()}
         />
       ))}
 
-      <PayBox />
+      <PayBox offer={offer} />
       <ParentSettings parent={parent} onChanged={() => router.refresh()} />
 
       {adding && (
@@ -147,12 +173,14 @@ export default function ChildrenManager({
 function ChildCard({
   kid,
   tracks,
+  offer,
   open,
   onToggle,
   onChanged,
 }: {
   kid: ChildView;
   tracks: string[];
+  offer: TeenOffer;
   open: boolean;
   onToggle: () => void;
   onChanged: () => void;
@@ -205,7 +233,7 @@ function ChildCard({
             ))}
           </div>
           {tab === "overview" && <Overview kid={kid} />}
-          {tab === "payments" && <Payments kid={kid} />}
+          {tab === "payments" && <Payments kid={kid} offer={offer} />}
           {tab === "details" && <DetailsForm kid={kid} tracks={tracks} onChanged={onChanged} />}
           {tab === "consents" && <Consents kid={kid} onChanged={onChanged} />}
           {tab === "security" && <Security kid={kid} onChanged={onChanged} />}
@@ -273,7 +301,134 @@ function Overview({ kid }: { kid: ChildView }) {
   );
 }
 
-function Payments({ kid }: { kid: ChildView }) {
+const naira = (n: number) => `₦${n.toLocaleString("en-NG")}`;
+const TIERS = [
+  { key: "basic", name: "Basic", note: "1 live class a week" },
+  { key: "standard", name: "Standard", note: "2 live classes a week" },
+  { key: "advance", name: "Advance", note: "3 live classes a week" },
+] as const;
+
+function Payments({ kid, offer }: { kid: ChildView; offer: TeenOffer }) {
+  return (
+    <div className="space-y-6">
+      <PayForChild kid={kid} offer={offer} />
+      <div>
+        <h3 className="font-bold text-[#512d7c] mb-2">Payments and receipts</h3>
+        <PaymentTable kid={kid} />
+      </div>
+    </div>
+  );
+}
+
+function PayForChild({ kid, offer }: { kid: ChildView; offer: TeenOffer }) {
+  const [busy, setBusy] = useState(false);
+  const [courseId, setCourseId] = useState<number | "">(offer.main[0]?.id ?? "");
+  const [tier, setTier] = useState<(typeof TIERS)[number]["key"]>("basic");
+  const paid = new Set(kid.payments.filter((p) => p.status === "paid").map((p) => p.courseId));
+  const prepPaid = offer.prep.length > 0 && offer.prep.every((c) => paid.has(c.id));
+  const course = offer.main.find((c) => c.id === courseId);
+
+  if (kid.status !== "active") {
+    return <p className="text-sm text-gray-600">You can pay for courses once our team has approved {kid.firstName}&apos;s profile.</p>;
+  }
+  if (offer.prep.length === 0 && offer.main.length === 0) {
+    return <p className="text-sm text-gray-600">Teen courses open soon. We&apos;ll let you know when you can enrol {kid.firstName}.</p>;
+  }
+
+  async function pay(body: Record<string, unknown>) {
+    setBusy(true);
+    const r = await postJson<{ url?: string }>("/api/family/checkout", { childId: kid.id, ...body });
+    if (r.ok && r.data.url) {
+      window.location.assign(r.data.url); // Paystack checkout, then back to this page
+      return;
+    }
+    setBusy(false);
+    toast.error(r.data.error ?? "Could not start the payment.");
+  }
+
+  return (
+    <div className="grid gap-4 md:grid-cols-2">
+      {offer.prep.length > 0 && (
+        <div className="rounded-2xl border border-[#512d7c]/15 p-5 space-y-3">
+          <p className="text-xs font-bold tracking-widest text-[#f2b42c]">PREP PACKAGE</p>
+          <p className="text-2xl font-extrabold text-[#512d7c]">{naira(offer.prepPrice)}</p>
+          <p className="text-sm text-gray-700">One payment opens all {offer.prep.length} Prep courses:</p>
+          <ul className="text-sm text-gray-700 list-disc pl-5">
+            {offer.prep.map((c) => (
+              <li key={c.id}>{c.title}</li>
+            ))}
+          </ul>
+          {prepPaid ? (
+            <p className="text-sm font-semibold text-green-700">✓ Paid. {kid.firstName} has the Prep package.</p>
+          ) : (
+            <button type="button" className={btnMain} disabled={busy} onClick={() => pay({ kind: "prep" })}>
+              {busy ? "Opening Paystack…" : `Pay ${naira(offer.prepPrice)}`}
+            </button>
+          )}
+        </div>
+      )}
+
+      {offer.main.length > 0 && (
+        <div className="rounded-2xl border border-[#512d7c]/15 p-5 space-y-3">
+          <p className="text-xs font-bold tracking-widest text-[#f2b42c]">MAIN TRACK</p>
+          <label className={label} htmlFor={`track-${kid.id}`}>Track</label>
+          <select
+            id={`track-${kid.id}`}
+            className={input}
+            value={courseId}
+            onChange={(e) => setCourseId(Number(e.target.value))}
+          >
+            {offer.main.map((c) => (
+              <option key={c.id} value={c.id}>
+                {c.title}
+                {paid.has(c.id) ? " (enrolled)" : ""}
+              </option>
+            ))}
+          </select>
+          {course && (
+            <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Level">
+              {TIERS.map((t) => (
+                <button
+                  key={t.key}
+                  type="button"
+                  role="radio"
+                  aria-checked={tier === t.key}
+                  onClick={() => setTier(t.key)}
+                  className={`rounded-xl border p-2 text-center transition ${
+                    tier === t.key ? "border-[#512d7c] bg-[#512d7c]/5 ring-2 ring-[#512d7c]/30" : "border-gray-200"
+                  }`}
+                >
+                  <span className="block text-xs font-bold text-[#512d7c] uppercase">{t.name}</span>
+                  <span className="block font-extrabold text-sm">{naira(course[t.key])}</span>
+                  <span className="block text-[11px] text-gray-600">{t.note}</span>
+                </button>
+              ))}
+            </div>
+          )}
+          {course && paid.has(course.id) ? (
+            <p className="text-sm font-semibold text-green-700">
+              ✓ {kid.firstName} is enrolled. Message us to change level.
+            </p>
+          ) : (
+            course && (
+              <button
+                type="button"
+                className={btnMain}
+                disabled={busy}
+                onClick={() => pay({ kind: "main", courseId: course.id, tier })}
+              >
+                {busy ? "Opening Paystack…" : `Pay ${naira(course[tier])}`}
+              </button>
+            )
+          )}
+          <p className="text-xs text-gray-500">12 weeks. Every level gets all lessons; the level sets live classes a week.</p>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function PaymentTable({ kid }: { kid: ChildView }) {
   if (kid.payments.length === 0) return <p className="text-sm text-gray-600">No payments or enrolments yet.</p>;
   return (
     <div className="overflow-x-auto">
@@ -549,13 +704,14 @@ function Security({ kid, onChanged }: { kid: ChildView; onChanged: () => void })
   );
 }
 
-function PayBox() {
+function PayBox({ offer }: { offer: TeenOffer }) {
   return (
     <section className="bg-white rounded-2xl shadow-sm p-6 space-y-2">
       <h2 className="text-xl font-bold text-[#512d7c]">Pay for courses</h2>
       <p className="text-sm text-gray-700">
-        Teen Programme fees: <Placeholder>TEEN COURSE FEES: TO CONFIRM</Placeholder>. Only you, the parent, can pay.
-        To enrol a child, message us and we&apos;ll send a payment link; the receipt shows under the child&apos;s Payments tab.
+        Teen Programme fees: Prep package {naira(offer.prepPrice)} (one payment, all Prep courses). Main track per
+        course: Basic ₦26,500, Standard ₦55,000 or Advance ₦100,000 (1, 2 or 3 live classes a week). Only you, the
+        parent, can pay: open a child above and go to the Payments tab. Need help? Message us.
       </p>
       <a
         href={`https://wa.me/${DGG_WHATSAPP_DIGITS}?text=${encodeURIComponent("Hello DGG, I'd like to enrol my child in the Teen Programme.")}`}

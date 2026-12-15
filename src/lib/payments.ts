@@ -15,6 +15,9 @@ export const BUNDLE_PRICES_NGN = {
 } as const;
 
 export type Bundle = keyof typeof BUNDLE_PRICES_NGN;
+
+/** Teen Programme: one payment for the whole Prep package (every published teen_prep course). */
+export const TEEN_PREP_PACKAGE_NGN = 55_000;
 export type MainTier = "basic" | "standard" | "advance";
 
 export type PaystackTransaction = {
@@ -40,7 +43,7 @@ export function unlockedModulesForTier(tier: MainTier): number {
   return 7;
 }
 
-function parseMetadata(raw: PaystackTransaction["metadata"]): Record<string, unknown> {
+export function parseMetadata(raw: PaystackTransaction["metadata"]): Record<string, unknown> {
   if (!raw) return {};
   if (typeof raw === "string") {
     try {
@@ -100,6 +103,9 @@ export async function applySuccessfulCharge(
   }
 
   const db = createAdminClient();
+
+  // CASE 0: Teen Programme, paid by the parent for one of their children.
+  if (meta.programme === "teen") return applyTeenCharge(db, tx, meta, userId, amountKobo);
 
   // CASE 1: fixed-price bundle (Prep / Business)
   const bundle = resolveBundle(meta);
@@ -166,4 +172,91 @@ export async function applySuccessfulCharge(
   }
 
   return { ok: true, applied: `course:${courseId}${tier ? `:${tier}` : ""}` };
+}
+
+/** Charge made through /api/family/checkout: true when this payment is for a teen. */
+export function isTeenCharge(tx: PaystackTransaction): boolean {
+  return parseMetadata(tx.metadata).programme === "teen";
+}
+
+/**
+ * Teen charge: metadata.user_id is the paying parent, metadata.child_id the teen.
+ * Everything is re-checked here (the child really is this parent's, the course
+ * is a teen course, the amount is the server price), because anyone holding
+ * the public key could start a Paystack charge with made-up metadata.
+ *  - teen_kind "prep": one package price -> paid enrolment in every published teen_prep course.
+ *  - teen_kind "main": tier price of one teen_main course -> paid enrolment with that tier.
+ *    Teen courses never use unlocked_modules (all modules open; the tier sets live classes).
+ */
+async function applyTeenCharge(
+  db: ReturnType<typeof createAdminClient>,
+  tx: PaystackTransaction,
+  meta: Record<string, unknown>,
+  parentId: string,
+  amountKobo: number
+): Promise<ApplyResult> {
+  const childId = typeof meta.child_id === "string" ? meta.child_id : null;
+  if (!childId) return { ok: false, status: 400, error: "Missing child_id in metadata" };
+
+  const { data: teen } = await db
+    .from("teen_profiles")
+    .select("user_id")
+    .eq("user_id", childId)
+    .eq("parent_id", parentId)
+    .neq("status", "removed")
+    .maybeSingle();
+  if (!teen) return { ok: false, status: 403, error: "Child does not belong to this parent" };
+
+  const base = {
+    student_id: childId,
+    payment_status: "paid",
+    payment_reference: tx.reference,
+    enrolled_at: new Date().toISOString(),
+  };
+
+  if (meta.teen_kind === "prep") {
+    if (amountKobo !== TEEN_PREP_PACKAGE_NGN * 100) return { ok: false, status: 400, error: "Amount mismatch" };
+    const { data: courses, error } = await db
+      .from("courses")
+      .select("id")
+      .eq("course_type", "teen_prep")
+      .eq("status", "published");
+    if (error) return { ok: false, status: 500, error: "Database read failed" };
+    if (!courses?.length) return { ok: false, status: 404, error: "No Prep courses published" };
+    const rows: TablesInsert<"enrollments">[] = courses.map((c) => ({ ...base, course_id: c.id }));
+    const { error: upsertError } = await db.from("enrollments").upsert(rows, { onConflict: "student_id,course_id" });
+    if (upsertError) {
+      console.error("applyTeenCharge: prep upsert failed", upsertError);
+      return { ok: false, status: 500, error: "Database update failed" };
+    }
+    return { ok: true, applied: `teen_prep:${courses.map((c) => c.id).join(",")}` };
+  }
+
+  if (meta.teen_kind === "main") {
+    const courseId = Number(meta.course_id);
+    const tier = normalizeMainTier(meta.tier);
+    if (!Number.isFinite(courseId) || courseId <= 0 || !tier) {
+      return { ok: false, status: 400, error: "Missing course or tier" };
+    }
+    const { data: course } = await db
+      .from("courses")
+      .select("id, course_type, basic_price, standard_price, advance_price")
+      .eq("id", courseId)
+      .maybeSingle();
+    if (!course || course.course_type !== "teen_main") return { ok: false, status: 404, error: "Course not found" };
+    const priceNgn = Number(course[`${tier}_price`] ?? 0);
+    if (!priceNgn || amountKobo !== Math.round(priceNgn * 100)) {
+      return { ok: false, status: 400, error: "Amount mismatch" };
+    }
+    const { error: upsertError } = await db
+      .from("enrollments")
+      .upsert({ ...base, course_id: courseId, access_tier: tier }, { onConflict: "student_id,course_id" });
+    if (upsertError) {
+      console.error("applyTeenCharge: main upsert failed", upsertError);
+      return { ok: false, status: 500, error: "Database update failed" };
+    }
+    return { ok: true, applied: `teen_main:${courseId}:${tier}` };
+  }
+
+  return { ok: false, status: 400, error: "Unknown teen payment" };
 }

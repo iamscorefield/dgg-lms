@@ -59,6 +59,21 @@ export default function ConsultationPopup({ autoOpenDelayMs = 10000 }: { autoOpe
     return () => window.clearTimeout(t);
   }, [autoOpenDelayMs]);
 
+  // Opened on demand: from the course showcase ("Book a free call" fires
+  // dgg:open-consultation) or by a link to ?consult=1.
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const w = window as Window & { __dggConsultationReady?: boolean };
+    w.__dggConsultationReady = true;
+    const openNow = () => setOpen(true);
+    window.addEventListener("dgg:open-consultation", openNow);
+    if (new URLSearchParams(window.location.search).get("consult") === "1") openNow();
+    return () => {
+      w.__dggConsultationReady = false;
+      window.removeEventListener("dgg:open-consultation", openNow);
+    };
+  }, []);
+
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);

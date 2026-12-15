@@ -7,7 +7,8 @@ import { redirect } from "next/navigation";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { ageBand, ageFromDob, currentCaller, isParentUnlocked } from "@/lib/family";
 import { loadMyCourseProgress } from "@/lib/course-progress";
-import ChildrenManager, { type ChildView, type ParentView } from "./ChildrenManager";
+import { TEEN_PREP_PACKAGE_NGN } from "@/lib/payments";
+import ChildrenManager, { type ChildView, type ParentView, type TeenOffer } from "./ChildrenManager";
 
 export const dynamic = "force-dynamic";
 
@@ -36,6 +37,26 @@ export default async function MyChildrenPage() {
     db.from("courses").select("title, course_type").eq("status", "published").order("id"),
     db.from("profiles").select("full_name").eq("id", parentId).maybeSingle(),
   ]);
+
+  const { data: teenCourses } = await db
+    .from("courses")
+    .select("id, title, course_type, basic_price, standard_price, advance_price")
+    .in("course_type", ["teen_prep", "teen_main"])
+    .eq("status", "published")
+    .order("id");
+  const offer: TeenOffer = {
+    prepPrice: TEEN_PREP_PACKAGE_NGN,
+    prep: (teenCourses ?? []).filter((c) => c.course_type === "teen_prep").map((c) => ({ id: c.id, title: c.title })),
+    main: (teenCourses ?? [])
+      .filter((c) => c.course_type === "teen_main" && c.basic_price && c.standard_price && c.advance_price)
+      .map((c) => ({
+        id: c.id,
+        title: c.title,
+        basic: Number(c.basic_price),
+        standard: Number(c.standard_price),
+        advance: Number(c.advance_price),
+      })),
+  };
 
   const now = new Date().toISOString();
   const children: ChildView[] = await Promise.all(
@@ -117,6 +138,7 @@ export default async function MyChildrenPage() {
         attendance: { attended, total: past.length },
         payments: (enrollments.data ?? []).map((e) => ({
           id: e.id,
+          courseId: e.course_id,
           course: (e.courses as { title?: string } | null)?.title ?? `Course ${e.course_id}`,
           status: e.payment_status,
           reference: e.payment_reference,
@@ -151,5 +173,5 @@ export default async function MyChildrenPage() {
     new Set((courseRows ?? []).filter((c) => (c.course_type ?? "main") === "main").map((c) => c.title))
   );
 
-  return <ChildrenManager kids={children} parent={parent} tracks={tracks} />;
+  return <ChildrenManager kids={children} parent={parent} tracks={tracks} offer={offer} />;
 }

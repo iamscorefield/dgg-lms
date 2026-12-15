@@ -4,14 +4,15 @@
 // payment directly with Paystack; the browser is never trusted.
 import { NextResponse } from "next/server";
 import { requireUser } from "@/lib/auth-guards";
-import { applySuccessfulCharge, fetchVerifiedTransaction } from "@/lib/payments";
+import { applySuccessfulCharge, fetchVerifiedTransaction, isTeenCharge } from "@/lib/payments";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(req: Request) {
   const guard = await requireUser();
   if (!guard.ok) return guard.response;
-  if (guard.role === "teen" || guard.role === "parent") {
+  // Teens never pay. Parents may only confirm Teen Programme charges (checked below).
+  if (guard.role === "teen") {
     return NextResponse.json({ error: "Teen Programme payments are arranged by the parent with DGG." }, { status: 403 });
   }
 
@@ -27,6 +28,10 @@ export async function POST(req: Request) {
       { error: "Payment not confirmed by Paystack yet" },
       { status: 402 }
     );
+  }
+
+  if (guard.role === "parent" && !isTeenCharge(tx)) {
+    return NextResponse.json({ error: "Teen Programme payments are arranged by the parent with DGG." }, { status: 403 });
   }
 
   const result = await applySuccessfulCharge(tx, guard.user.id);
