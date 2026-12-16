@@ -18,23 +18,47 @@ interface VerifyPageProps {
 
 export default async function PublicVerificationPage({ params }: VerifyPageProps) {
   const { id } = await params;
-  const credentialId = decodeURIComponent(id).toUpperCase();
+  const rawId = decodeURIComponent(id).trim().slice(0, 80);
+  const credentialId = rawId.toUpperCase();
+  const ids = Array.from(new Set([rawId, credentialId])).filter(Boolean);
 
-  // e.g. "DGG-PR-ABC12345" -> "ABC12345", which is the profile's tracking_id
-  // (first 8 characters of the user id, upper-cased; set by a DB trigger).
-  const userShortId = (credentialId.split("-").pop() || "").replace(/[^A-Z0-9]/g, "");
+  // Public page: look the code up in the real certificate records
+  // (same sources as /api/verify-certificate), non-sensitive columns only.
+  type Record = { holder: string; track: string; completed: string | null };
+  let record: Record | null = null;
+  if (ids.length > 0) {
+    const db = createAdminClient();
+    const { data: cert } = await db
+      .from("certifications")
+      .select("user_id, track_name, completion_date, verification_status")
+      .in("id", ids)
+      .limit(1)
+      .maybeSingle();
+    if (cert && cert.verification_status !== "invalid" && cert.verification_status !== "pending") {
+      const { data: holder } = await db
+        .from("profiles")
+        .select("full_name")
+        .eq("id", cert.user_id ?? "")
+        .maybeSingle();
+      record = {
+        holder: holder?.full_name || "DGG Academy learner",
+        track: cert.track_name,
+        completed: cert.completion_date,
+      };
+    } else if (!cert) {
+      const { data: ledger } = await db
+        .from("admin_ledgers")
+        .select("full_name, track_name, completion_date, verification_status")
+        .in("id", ids)
+        .limit(1)
+        .maybeSingle();
+      if (ledger && ledger.verification_status !== "invalid" && ledger.verification_status !== "pending") {
+        record = { holder: ledger.full_name, track: ledger.track_name, completed: ledger.completion_date };
+      }
+    }
+  }
 
-  // Public page: read server-side with explicit, non-sensitive columns only.
-  const { data: student } =
-    userShortId.length === 8
-      ? await createAdminClient()
-          .from("profiles")
-          .select("full_name, created_at, membership_status, role")
-          .eq("tracking_id", userShortId)
-          .maybeSingle()
-      : { data: null };
-
-  const isValid = student && student.role === "student";
+  const isValid = record !== null;
 
   return (
     <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-4 selection:bg-[#512d7c]/10 text-slate-800 font-sans">
@@ -68,10 +92,10 @@ export default async function PublicVerificationPage({ params }: VerifyPageProps
                 Verified Credential Authentic
               </span>
               <h2 className="text-xl sm:text-2xl font-black text-slate-800 tracking-tight mt-3">
-                {student.full_name}
+                {record!.holder}
               </h2>
               <p className="text-xs font-semibold text-slate-400 font-mono tracking-tight mt-1">
-                Security Key Node: {credentialId}
+                Certificate code: {credentialId}
               </p>
             </div>
 
@@ -82,21 +106,21 @@ export default async function PublicVerificationPage({ params }: VerifyPageProps
                 <span className="font-black text-slate-800">D-Global Growthfield Limited</span>
               </div>
               <div className="flex justify-between items-center pb-2 border-b border-slate-200/60">
-                <span className="font-bold text-slate-400 uppercase tracking-wider text-[9px]">Program Clearance:</span>
+                <span className="font-bold text-slate-400 uppercase tracking-wider text-[9px]">Programme:</span>
                 <span className="font-black text-[#512d7c] uppercase bg-purple-50 px-2 py-0.5 rounded border border-purple-100 text-[10px]">
-                  {credentialId.includes("-PR-") ? "Foundational 8-Core Prep" : "Main Track Graduate"}
+                  {record!.track}
                 </span>
               </div>
               <div className="flex justify-between items-center">
-                <span className="font-bold text-slate-400 uppercase tracking-wider text-[9px]">Onboarding Genesis:</span>
+                <span className="font-bold text-slate-400 uppercase tracking-wider text-[9px]">Completed:</span>
                 <span className="font-mono font-bold text-slate-700">
-                  {student.created_at ? new Date(student.created_at).toLocaleDateString() : "—"}
+                  {record!.completed || "—"}
                 </span>
               </div>
             </div>
 
             <p className="text-xs font-medium text-slate-400 leading-relaxed max-w-sm mx-auto italic">
-              This digital record ledger page confirms the recipient has cleared all technical projects, code review validations, and curriculum requirements hosted inside DGG Academy.
+              This certificate is on record with DGG Academy and was issued after the holder completed the programme named above.
             </p>
           </div>
         ) : (
@@ -110,10 +134,10 @@ export default async function PublicVerificationPage({ params }: VerifyPageProps
                 Verification Failure
               </span>
               <h2 className="text-lg font-black text-slate-800 tracking-tight mt-3">
-                Invalid Ledger Credential Code
+                Certificate Not Found
               </h2>
               <p className="text-xs font-medium text-slate-400 mt-1 max-w-sm mx-auto leading-relaxed">
-                The security key token reference string <span className="font-mono font-bold text-slate-700 break-all">{credentialId}</span> could not be authenticated against our active student registry database records.
+                We could not find a valid certificate with the code <span className="font-mono font-bold text-slate-700 break-all">{credentialId}</span>. Check the code, or contact DGG Academy if you think this is a mistake.
               </p>
             </div>
           </div>

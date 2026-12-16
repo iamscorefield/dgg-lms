@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = publicPageMeta({
   title: "Platform Sitemap & Ecosystem Directory | DGG Academy",
   description:
-    "Comprehensive architectural sitemap of DGG Academy, LMS course tracks, 4-month internship engine, enterprise services, and campus streaming nodes.",
+    "Every page on DGG Academy: courses and tracks, accounts, resources, certificate verification, policies and D-Global Growthfield services.",
   path: "/sitemap",
 });
 
@@ -26,164 +26,65 @@ interface MapCategory {
 
 const SITEMAP_DATA: MapCategory[] = [
   {
-    category: "LMS Learning & Academy Tracks",
-    tagline: "Foundational digital literacy, advanced engineering, and live cohort nodes.",
+    category: "Courses & Learning Tracks",
+    tagline: "Four stages: Free, Prep, Business and Advanced career tracks.",
     accent: "border-[#512D7C]",
     items: [
-      {
-        title: "Foundational 8-Course Prep Program",
-        description: "The ₦75,000 foundational prep track with live tutor pair sessions.",
-        href: "/programs/prep-track",
-        badge: "8 Modules",
-      },
-      {
-        title: "Full-Stack Software Engineering",
-        description: "Modern JavaScript, TypeScript, Next.js, Node.js, and SQL backend systems.",
-        href: "/programs/fullstack-engineering",
-        badge: "Advanced",
-      },
-      {
-        title: "Product UI/UX & System Architecture",
-        description: "Figma interface mechanics, user flow engineering, and design systems.",
-        href: "/programs/ui-ux-design",
-      },
-      {
-        title: "Executive Virtual Assistant (VA) Track",
-        description: "Administrative workflow management, CRM automations, and executive remote support.",
-        href: "/programs/virtual-assistant",
-        badge: "High Demand",
-      },
-      {
-        title: "Learner Portal & Dashboard",
-        description: "Authenticated workspace for module streaming, quizzes, and live tutor calls.",
-        href: "/dashboard/student",
-      },
-      {
-        title: "Tutor & Mentor Hub",
-        description: "Instructional rubrics, student assignment evaluation, and cohort performance logs.",
-        href: "/dashboard/tutor",
-      },
+      { title: "Free Foundation Courses", description: "4 free courses: computer basics, web browsers, office tools and AI research.", href: "/tracks/free-foundation", badge: "Free" },
+      { title: "Prep Track", description: "4 courses on digital foundations, mindset, online learning and portfolios. ₦75,000 one-time.", href: "/tracks/prep", badge: "4 Courses" },
+      { title: "Business Training", description: "4 courses on CAC registration, entity setup, annual returns and business planning. ₦100,000 one-time.", href: "/tracks/business", badge: "4 Courses" },
+      { title: "Advanced Career Tracks", description: "20 career tracks with 7 modules each. Pay per tier: Basic, Standard or Advance.", href: "/tracks/advanced", badge: "20 Tracks" },
+      { title: "Request 1-on-1 Mentorship", description: "Ask for private sessions with a DGG tutor, planned around your goals.", href: "/mentorship-request" },
+      { title: "Home: Course Catalogue", description: "Browse every published course with its modules and prices.", href: "/#enrollment-pricing" },
     ],
   },
   {
-    category: "4-Month Internship Engine & Incubation",
-    tagline: "Tri-annual loops transforming students into market-ready builders.",
+    category: "Accounts",
+    tagline: "Sign up, log in, and family accounts for parents and teens.",
     accent: "border-[#F2B42C]",
     items: [
-      {
-        title: "Internship Engine Overview",
-        description: "3 months practical tech training + 1 month live incubation cycle.",
-        href: "/internship",
-        badge: "3 Batches / Year",
-      },
-      {
-        title: "Live Incubation Project Room",
-        description: "Hands-on client software execution, API integration, and code audits.",
-        href: "/internship/incubation-lab",
-      },
-      {
-        title: "Youth Nexus Career Network",
-        description: "Global marketplace bridging graduates to Upwork, tech CEOs, and remote founders.",
-        href: "/youth-nexus",
-      },
-      {
-        title: "10% Placement Commission Portal",
-        description: "Talent matching facilitation agreements for enterprise recruiters and interns.",
-        href: "/talent-placement",
-      },
-      {
-        title: "Public Credential & Transcript Verification",
-        description: "Cryptographic hash verification endpoint for employer background checks.",
-        href: "/verify-certificate",
-        badge: "Instant Verify",
-      },
+      { title: "Create an Account", description: "Sign up free and start the foundation courses once approved.", href: "/signup" },
+      { title: "Log In", description: "Students, tutors, parents and admins log in here.", href: "/login" },
+      { title: "Teen Login", description: "Teens log in with the username and PIN their parent set.", href: "/teen-login" },
+      { title: "Family Dashboard", description: "Parents manage children, Teen Programme payments and settings.", href: "/family" },
     ],
   },
   {
-    category: "Enterprise Tech & B2B Solutions",
-    tagline: "Custom software architectures, compliance, and corporate upskilling.",
+    category: "Resources",
+    tagline: "Guides, answers, radio and certificate checks.",
     accent: "border-[#512D7C]",
     items: [
-      {
-        title: "Custom SaaS & Enterprise Architecture",
-        description: "End-to-end full stack web platforms, database schema engineering, and API pipelines.",
-        href: "https://dglobalgrowthfield.com/services/tech",
-        isExternal: true,
-      },
-      {
-        title: "CAC & Corporate Compliance Services",
-        description: "Business registrations, TIN onboarding, VAT processing, and trademark filings.",
-        href: "https://dglobalgrowthfield.com/services/compliance",
-        isExternal: true,
-      },
-      {
-        title: "Dedicated SEO Optimization Suite",
-        description: "Proprietary internal search performance tools and keyword tracking.",
-        href: "https://seo.dglobalgrowthfield.com",
-        badge: "Utility Suite",
-        isExternal: true,
-      },
-      {
-        title: "Corporate Staff Upskilling & Custom LMS",
-        description: "White-label corporate learning instances and enterprise syllabus tracking.",
-        href: "/enterprise/upskilling",
-      },
+      { title: "FAQ", description: "Answers about courses, payments, upgrades, certificates and accounts.", href: "/resources/faq" },
+      { title: "LMS Guide", description: "Step-by-step guide to signing up, enrolling, learning and passing quizzes.", href: "/resources/lms-guide" },
+      { title: "Certificate Verification", description: "Employers can check a DGG Academy certificate by its code.", href: "/resources/certificate-verification", badge: "Live Lookup" },
+      { title: "Radio Programme", description: "Weekly shows on Top Radio 90.9 FM (Lagos) and Sweet FM 107.1 (Abeokuta).", href: "/resources/radio-program" },
+      { title: "Seminars & Webinars", description: "Get notified about upcoming DGG events and watch on YouTube.", href: "/resources/seminar-webinar" },
+      { title: "DGG Live Stream", description: "Listen to DGG broadcasts online.", href: "https://live.dglobalgrowthfield.com", badge: "Live Audio" },
     ],
   },
   {
-    category: "Broadcast Media & Campus Streaming",
-    tagline: "Zero-CAC educational broadcasts and digital campus syndication.",
+    category: "D-Global Growthfield",
+    tagline: "Our parent company's services, talent network and campuses.",
     accent: "border-[#F2B42C]",
     items: [
-      {
-        title: "Live Cloud Radio Streaming Engine",
-        description: "Ultra-low-latency live web audio broadcasting infrastructure.",
-        href: "https://live.dglobalgrowthfield.com",
-        badge: "Live Audio",
-        isExternal: true,
-      },
-      {
-        title: "Commercial Radio Outreach Programs",
-        description: "Weekly broadcasts across Sweet FM 107.1 (Abeokuta) and Top Radio 90.9 FM (Lagos).",
-        href: "/media/radio-outreach",
-      },
-      {
-        title: "Campus Digital Radio Network",
-        description: "Interactive audio syndication for tertiary campuses and student unions.",
-        href: "/media/campus-radio",
-      },
-      {
-        title: "On-Air Giveaways & Data Bundle Hub",
-        description: "Airtime, mobile data, and scholarship token disbursement registry.",
-        href: "/media/giveaways",
-      },
+      { title: "DGG NexusHub", description: "Talent network connecting trained learners with work opportunities.", href: "https://nexushub.dglobalgrowthfield.com" },
+      { title: "Tech Services", description: "Software and web development for businesses.", href: "https://www.dglobalgrowthfield.com/services/tech" },
+      { title: "Business Services", description: "Business registration and compliance support.", href: "https://www.dglobalgrowthfield.com/services/business" },
+      { title: "Corporate Training", description: "Staff training programmes for organisations.", href: "https://www.dglobalgrowthfield.com/CorporateTraining" },
+      { title: "Campuses", description: "Our campus locations.", href: "https://www.dglobalgrowthfield.com/campuses" },
+      { title: "Become a Tutor", description: "Apply to teach on DGG Academy.", href: "https://apply.dglobalgrowthfield.com/tutor" },
     ],
   },
   {
-    category: "Institutional & Legal Governance",
-    tagline: "Corporate structure, policies, physical hub directions, and compliance.",
+    category: "Legal & Contact",
+    tagline: "Policies that govern DGG Academy, and how to reach us.",
     accent: "border-[#512D7C]",
     items: [
-      {
-        title: "Executive Contact & Intake Desk",
-        description: "Direct routing to Lagos and Abeokuta administrative and engineering teams.",
-        href: "/contact",
-      },
-      {
-        title: "Terms of Service & Ecosystem Rules",
-        description: "14-pillar legal framework governing academies, client NDAs, and placement fees.",
-        href: "/terms",
-      },
-      {
-        title: "Privacy & NDPA Data Governance",
-        description: "Compliance directives protecting student records, transcripts, and telemetry.",
-        href: "/privacy",
-      },
-      {
-        title: "Lagos & Abeokuta Regional Hubs",
-        description: "Physical lab locations, computer engineering suites, and visiting hours.",
-        href: "/contact#locations",
-      },
+      { title: "Contact Us", description: "Send us a message and we will reply by email or WhatsApp.", href: "/contact" },
+      { title: "Terms of Use", description: "The rules for using DGG Academy, payments and certificates.", href: "/terms" },
+      { title: "Privacy Policy", description: "How we collect, use and protect your data under the NDPA.", href: "/privacy" },
+      { title: "Refund Policy", description: "7-day refund window, upgrades and how to request a refund.", href: "/refund-policy" },
+      { title: "Safeguarding Policy", description: "How we keep teen learners safe, and how to raise a concern.", href: "/safeguarding" },
     ],
   },
 ];
@@ -196,14 +97,14 @@ export default function SitemapPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F2B42C]/20 border border-[#F2B42C]/40 text-[#F2B42C] text-xs font-semibold uppercase tracking-wider mb-4">
-              Structural Platform Index • System Map
+              Site Directory
             </div>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
-              D-Global Ecosystem Directory
+              DGG Academy Sitemap
             </h1>
             <p className="mt-4 text-slate-300 text-sm sm:text-lg leading-relaxed">
-              Explore the complete architecture of D-Global Growthfield Limited. Access learning pathways, enterprise engineering portals, live campus audio streams, and talent deployment pipelines.
-            </p>
+              Every page on DGG Academy in one place: courses, accounts, resources, policies and links to D-Global Growthfield services.
+</p>
           </div>
         </div>
       </section>
@@ -219,7 +120,7 @@ export default function SitemapPage() {
               {/* Category Header */}
               <div className="mb-6">
                 <span className="text-xs font-bold text-[#F2B42C] uppercase tracking-wider">
-                  Domain Segment 0{idx + 1}
+                  Section 0{idx + 1}
                 </span>
                 <h2 className="text-xl sm:text-2xl font-bold text-[#3B0764] mt-0.5">
                   {section.category}
@@ -255,7 +156,7 @@ export default function SitemapPage() {
                       </div>
                       <div className="mt-3 pt-2 border-t border-slate-200/60 flex items-center justify-between text-[11px] text-[#512D7C] font-semibold">
                         <span className="group-hover:translate-x-0.5 transition-transform inline-flex items-center gap-1">
-                          Navigate Resource →
+                          Open →
                         </span>
                         <code className="text-[10px] font-mono text-slate-400 font-normal">
                           {item.href.replace("https://", "")}
@@ -289,27 +190,27 @@ export default function SitemapPage() {
         <div className="mt-12 p-6 sm:p-8 rounded-2xl bg-[#1A0B2E] text-white border border-[#3B0764] shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <span className="text-xs font-bold text-[#F2B42C] uppercase tracking-wider">
-              Centralized Infrastructure
+              Need Help?
             </span>
             <h3 className="text-lg font-bold text-white mt-1">
-              Need Direct Custom Engineering or Incubation Access?
+              Not Sure Where to Start?
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">
-              Connect with our operational hubs across Lagos and Abeokuta to initiate corporate software retainers, enroll cohort talent, or license educational infrastructure.
-            </p>
+              Start with the free foundation courses, or send us a message and we will point you to the right track.
+</p>
           </div>
           <div className="flex flex-wrap gap-3 shrink-0">
             <Link
               href="/contact"
               className="py-3 px-5 rounded-xl bg-[#F2B42C] text-slate-900 font-bold text-xs hover:bg-[#f3bc42] transition-colors"
             >
-              Contact Executive Desk
+              Contact Us
             </Link>
             <Link
-              href="/programs/prep-track"
+              href="/tracks/free-foundation"
               className="py-3 px-5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-xs transition-colors"
             >
-              Explore Prep Track
+              Start Free Courses
             </Link>
           </div>
         </div>

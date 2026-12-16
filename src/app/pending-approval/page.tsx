@@ -346,7 +346,7 @@ export default function TutorPendingApprovalPage() {
                 Facilitators must deliver assigned modules according to DGG
                 Academy&apos;s lesson structure, review student submissions
                 fairly, and uphold strict grading standards so published
-                certificates carry genuine accreditation value.
+                certificates are trusted by employers.
               </p>
               <p>
                 <strong>

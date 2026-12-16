@@ -194,7 +194,7 @@ export default function ContactPageClient() {
                       required
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
-                      placeholder="e.g. Scorefield Bello"
+                      placeholder="e.g. Ada Okafor"
                       className="w-full rounded-xl border border-slate-300 px-4 py-3 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#512D7C] focus:border-transparent transition-all placeholder:text-slate-400 text-sm"
                     />
                   </div>

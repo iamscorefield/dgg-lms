@@ -24,7 +24,7 @@ interface VerificationResult {
   trackName: string;
   startDate: string;
   completion_date: string;
-  avgScore: number;
+  avgScore: number | null;
   capstoneName: string;
   capstoneUrl: string;
   status: "verified" | "pending" | "invalid";
@@ -36,6 +36,16 @@ interface VerificationResult {
   teamworkComment?: string;
   hostComment?: string;
   ceoComment?: string;
+}
+
+// Only show what is really on record: missing text stays undefined.
+function realText(v: unknown): string | undefined {
+  return typeof v === "string" && v.trim() !== "" ? v.trim() : undefined;
+}
+function realNumber(v: unknown): number | null {
+  if (v === null || v === undefined || v === "") return null;
+  const n = Number(v);
+  return Number.isFinite(n) ? n : null;
 }
 
 function toVerificationStatus(raw: unknown): "verified" | "pending" | "invalid" {
@@ -88,7 +98,7 @@ export default function CertificateVerificationPage() {
           trackName: lmsData.track_name,
           startDate: lmsData.start_date,
           completion_date: lmsData.completion_date,
-          avgScore: Number(lmsData.average_assessment_score),
+          avgScore: realNumber(lmsData.average_assessment_score),
           capstoneName: lmsData.capstone_project_name,
           capstoneUrl: lmsData.capstone_project_url || "#",
           status: toVerificationStatus(lmsData.verification_status),
@@ -107,31 +117,22 @@ export default function CertificateVerificationPage() {
         setResult({
           certId: adminData.id,
           fullName: adminData.full_name,
-          email: "N/A (Administrative On-Site Registration)",
+          email: "",
           trackName: adminData.track_name,
-          startDate: "On-Site Cohort Base",
+          startDate: "",
           completion_date: adminData.completion_date,
-          avgScore: Number(adminData.average_score || 85.0),
-          capstoneName: "Integrated Module Portfolio",
+          avgScore: realNumber(adminData.average_score),
+          capstoneName: "",
           capstoneUrl: "#",
           status: toVerificationStatus(adminData.verification_status),
           source: "admin",
           courseScope: adminData.course_scope,
-          attendanceRate: Number(adminData.attendance_rate || 100.0),
-          weeklyBreakdown:
-            adminData.weekly_breakdown || "Weekly breakdown logs synced.",
-          disciplineComment:
-            adminData.discipline_comment ||
-            "Maintained high professional conduct throughout the term.",
-          teamworkComment:
-            adminData.teamwork_comment ||
-            "Demonstrated excellent collaboration during interactive cohort exercises.",
-          hostComment:
-            adminData.host_comment ||
-            "Consistent participation and strong grasp of core lab directives.",
-          ceoComment:
-            adminData.ceo_comment ||
-            "Approved and endorsed for placement in professional tech environments.",
+          attendanceRate: realNumber(adminData.attendance_rate) ?? undefined,
+          weeklyBreakdown: realText(adminData.weekly_breakdown),
+          disciplineComment: realText(adminData.discipline_comment),
+          teamworkComment: realText(adminData.teamwork_comment),
+          hostComment: realText(adminData.host_comment),
+          ceoComment: realText(adminData.ceo_comment),
         });
         setLoading(false);
         return;
@@ -239,9 +240,13 @@ export default function CertificateVerificationPage() {
                           </span>
                         )}
                       </div>
-                      <p className="text-xs font-medium text-slate-400 flex items-center gap-1.5 font-mono">
+                      {result.email && (
+
+                        <p className="text-xs font-medium text-slate-400 flex items-center gap-1.5 font-mono">
                         <Mail size={12} /> Registry Identity: {result.email}
                       </p>
+
+                      )}
                     </div>
                     <div className="text-left sm:text-right flex-shrink-0">
                       <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 block mb-1 font-mono">
@@ -264,7 +269,7 @@ export default function CertificateVerificationPage() {
                           Program Track Entry Sync
                         </span>
                         <p className="text-sm font-bold text-slate-800 mt-0.5">
-                          {result.startDate}
+                          {result.startDate || "Not recorded"}
                         </p>
                       </div>
                     </div>
@@ -304,11 +309,15 @@ export default function CertificateVerificationPage() {
                         </span>
                         <div className="flex items-baseline gap-1 mt-1">
                           <span className="text-2xl font-black text-slate-900 font-mono">
-                            {result.avgScore.toFixed(2)}%
+                            {result.avgScore !== null ? `${result.avgScore.toFixed(2)}%` : "Not recorded"}
                           </span>
-                          <span className="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-100 uppercase">
+                          {result.avgScore !== null && (
+
+                            <span className="text-[10px] font-bold text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-100 uppercase">
                             Passed
                           </span>
+
+                          )}
                         </div>
                       </div>
                     </div>
@@ -326,7 +335,8 @@ export default function CertificateVerificationPage() {
                   )}
 
                   {/* RECRUITER DOSSIER: ATTENDANCE & BEHAVIORAL EVALUATION */}
-                  {result.source === "admin" && (
+                  {result.source === "admin" &&
+                    (result.attendanceRate !== undefined || result.weeklyBreakdown || result.disciplineComment || result.teamworkComment || result.hostComment || result.ceoComment) && (
                     <div className="space-y-4 pt-2 border-t border-slate-100">
                       <h3 className="text-xs font-black text-slate-400 uppercase tracking-widest flex items-center gap-1.5">
                         <Users size={14} className="text-[#512d7c]" />{" "}
@@ -334,7 +344,9 @@ export default function CertificateVerificationPage() {
                       </h3>
 
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div className="border border-slate-200 bg-slate-50/50 p-4 rounded-2xl space-y-1">
+                        {result.attendanceRate !== undefined && (
+
+                          <div className="border border-slate-200 bg-slate-50/50 p-4 rounded-2xl space-y-1">
                           <div className="flex items-center justify-between">
                             <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider">
                               Overall Attendance Rate
@@ -344,11 +356,16 @@ export default function CertificateVerificationPage() {
                             </span>
                           </div>
                           <p className="text-xs font-bold text-slate-700 mt-1">
-                            {result.weeklyBreakdown}
+                            {result.weeklyBreakdown || ""}
                           </p>
                         </div>
 
-                        <div className="border border-slate-200 bg-slate-50/50 p-4 rounded-2xl space-y-1">
+                        )}
+
+                        {result.disciplineComment && (
+
+
+                          <div className="border border-slate-200 bg-slate-50/50 p-4 rounded-2xl space-y-1">
                           <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider">
                             Discipline &amp; Punctuality
                           </span>
@@ -357,7 +374,13 @@ export default function CertificateVerificationPage() {
                           </p>
                         </div>
 
-                        <div className="border border-slate-200 bg-slate-50/50 p-4 rounded-2xl space-y-1">
+
+                        )}
+
+                        {result.teamworkComment && (
+
+
+                          <div className="border border-slate-200 bg-slate-50/50 p-4 rounded-2xl space-y-1">
                           <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider">
                             Teamwork &amp; Collaboration
                           </span>
@@ -366,7 +389,13 @@ export default function CertificateVerificationPage() {
                           </p>
                         </div>
 
-                        <div className="border border-slate-200 bg-slate-50/50 p-4 rounded-2xl space-y-1">
+
+                        )}
+
+                        {result.hostComment && (
+
+
+                          <div className="border border-slate-200 bg-slate-50/50 p-4 rounded-2xl space-y-1">
                           <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider">
                             Host / Instructor Engagement
                           </span>
@@ -374,9 +403,15 @@ export default function CertificateVerificationPage() {
                             {result.hostComment}
                           </p>
                         </div>
+
+
+                        )}
                       </div>
 
-                      <div className="border border-purple-200 bg-purple-50/40 p-5 rounded-2xl space-y-1.5 text-left">
+                      {result.ceoComment && (
+
+
+                        <div className="border border-purple-200 bg-purple-50/40 p-5 rounded-2xl space-y-1.5 text-left">
                         <div className="flex items-center gap-1.5 text-[#512d7c] font-black text-xs uppercase tracking-wider">
                           <MessageSquare size={14} /> Executive CEO &amp;
                           Founder Recommendation
@@ -385,6 +420,9 @@ export default function CertificateVerificationPage() {
                           &ldquo;{result.ceoComment}&rdquo;
                         </p>
                       </div>
+
+
+                      )}
                     </div>
                   )}
 
@@ -400,8 +438,7 @@ export default function CertificateVerificationPage() {
                       </div>
                       <div className="pt-2 border-t border-slate-200/60 flex items-center justify-between w-full flex-wrap gap-3">
                         <span className="text-[11px] font-medium text-slate-400">
-                          🛡️ Code repositories fully audited and verified by DGG
-                          technical administration.
+                          Capstone project on record with DGG Academy.
                         </span>
                         {result.capstoneUrl !== "#" && (
                           <a
@@ -420,7 +457,7 @@ export default function CertificateVerificationPage() {
                   <div className="pt-6 border-t border-slate-100 flex items-center justify-between">
                     <p className="text-[11px] font-medium text-slate-400 flex items-center gap-1.5">
                       <ShieldCheck size={14} className="text-emerald-600" />
-                      Live verified cryptographic record checksum cleared validated from database records.
+                      Checked live against DGG Academy certificate records.
                     </p>
                   </div>
                 </div>
