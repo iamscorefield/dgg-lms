@@ -16,7 +16,7 @@ const FAQ_ITEMS = [
   {
     question: "How do payments and refunds work?",
     answer:
-      "All payments go through Paystack, as one-time payments. You can ask for a refund within 7 days of paying if you have completed no more than 20% of the course, and duplicate charges are always refunded. On Advanced courses, upgrading to a higher tier costs only the difference. See the Refund Policy at /refund-policy for full details.",
+      "All payments go through Paystack, as one-time payments. Fees are non-refundable once course access has been given. The exceptions are a duplicate charge, no access because of a problem on our side, or a course we cancel. On Advanced courses, upgrading to a higher tier costs only the difference. See the Refund Policy at /refund-policy for full details.",
   },
   {
     question: "Will I get a certificate?",

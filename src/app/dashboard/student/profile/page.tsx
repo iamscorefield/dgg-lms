@@ -325,10 +325,10 @@ export default function StudentProfilePage() {
                 <div className="p-4 bg-purple-50/40 border border-purple-100/60 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div className="space-y-0.5">
                     <span className="text-[10px] font-black uppercase tracking-widest text-[#512d7c] flex items-center gap-1">
-                      <Award size={12} /> Master Account Verification Prefix
+                      <Award size={12} /> Student ID
                     </span>
                     <p className="text-[11px] text-slate-400 leading-normal font-medium">
-                      Primary cryptographic identifier powering your auto-generated PDF degree verification.
+                      Your unique DGG Academy student ID. Quote it when you contact us. It is not a certificate code.
                     </p>
                   </div>
                   <div 

@@ -252,7 +252,7 @@ export default function StudentPendingApprovalPage() {
             {prefix && (
               <div className="rounded-xl bg-purple-50 border border-purple-100 px-4 py-2.5 shrink-0">
                 <p className="text-[10px] font-bold uppercase tracking-wider text-[#512d7c]">
-                  Verification ID
+                  Student ID
                 </p>
                 <p className="text-xs font-mono font-bold text-gray-900 mt-0.5">
                   {prefix}

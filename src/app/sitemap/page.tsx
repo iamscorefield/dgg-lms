@@ -83,7 +83,7 @@ const SITEMAP_DATA: MapCategory[] = [
       { title: "Contact Us", description: "Send us a message and we will reply by email or WhatsApp.", href: "/contact" },
       { title: "Terms of Use", description: "The rules for using DGG Academy, payments and certificates.", href: "/terms" },
       { title: "Privacy Policy", description: "How we collect, use and protect your data under the NDPA.", href: "/privacy" },
-      { title: "Refund Policy", description: "7-day refund window, upgrades and how to request a refund.", href: "/refund-policy" },
+      { title: "Refund Policy", description: "When fees can be refunded, how upgrades work and how to ask.", href: "/refund-policy" },
       { title: "Safeguarding Policy", description: "How we keep teen learners safe, and how to raise a concern.", href: "/safeguarding" },
     ],
   },
