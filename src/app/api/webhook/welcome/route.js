@@ -46,12 +46,19 @@ export async function POST(req) {
 
     // Phase 1 lists the real tracks and published courses (Free, Prep, Business, Main).
     const roadmapHtml = await buildRoadmapHtml();
+    const role = payload.record?.role;
+    const nextStepLine =
+      role === 'parent'
+        ? 'You can now add your children and manage the Teen Programme from your Family dashboard.'
+        : role === 'tutor'
+          ? 'Our admin team will review your tutor application and get in touch.'
+          : 'Our team will review your account shortly, and you will get another email as soon as it is approved.';
 
     // Fire the custom HTML onboarding matrix through the verified Resend pipe
     const data = await resend.emails.send({
       from: 'DGG Academy <no-reply@dglobalgrowthfield.com>',
       to: [email],
-      subject: 'Welcome to DGG Academy! Your Digital Roadmap Architecture 🚀',
+      subject: 'Welcome to DGG Academy! Your learning path starts here 🚀',
       html: `
         <!DOCTYPE html>
         <html>
@@ -71,21 +78,21 @@ export async function POST(req) {
                 
                 <!-- Content Body -->
                 <div style="padding: 40px; line-height: 1.7; font-size: 15px; color: #333333;">
-                    <h2 style="color: #512d7c; font-size: 22px; font-weight: 700; margin-top: 0; margin-bottom: 20px;">Welcome to Your Digital Roadmap Hub 🚀</h2>
+                    <h2 style="color: #512d7c; font-size: 22px; font-weight: 700; margin-top: 0; margin-bottom: 20px;">Welcome to DGG Academy 🚀</h2>
                     
-                    <p>I want to personally welcome you to our tech-driven educational ecosystem. By creating an account, you have officially initialized a journey toward professional advancement, borderless digital competence, and modern capability alignment.</p>
+                    <p>I want to personally welcome you to DGG Academy. Thank you for creating an account. ${nextStepLine}</p>
                     
-                    <p>Our foundational philosophy is structured around a single execution-oriented framework: giving you the structured blueprints to <strong>learn</strong> high-demand skills, <strong>grow</strong> your authority, and <strong>earn</strong> globally by working remotely from anywhere in the world.</p>
+                    <p>Our aim is simple: to help you <strong>learn</strong> high-demand skills, <strong>grow</strong> your authority, and <strong>earn</strong> globally by working remotely from anywhere in the world.</p>
 
-                    <!-- Video Onboarding Section Placeholder -->
+                    <!-- Orientation video (real DGG YouTube video) -->
                     <div style="margin: 30px 0; background: #faf9fc; border: 2px dashed #512d7c; border-radius: 20px; padding: 25px; text-align: center;">
                         <span style="font-size: 30px; display: block; margin-bottom: 10px;">🎬</span>
-                        <h4 style="color: #512d7c; margin: 0 0 10px 0; font-size: 16px; font-weight: 700;">Watch Your Welcome & System Orientation Video</h4>
+                        <h4 style="color: #512d7c; margin: 0 0 10px 0; font-size: 16px; font-weight: 700;">Watch Our Introduction Video</h4>
                         <p style="font-size: 13px; color: #666666; margin: 0 0 20px 0; max-width: 480px; margin-left: auto; margin-right: auto;">
-                            Take a brief tour with our leadership team to understand how to maximize the learning system resources and navigate your educational path.
+                            A short video from the DGG team on how learning works at DGG Academy, on our YouTube channel.
                         </p>
-                        <a href="https://learning.dglobalgrowthfield.com" target="_blank" style="display: inline-block; background-color: #512d7c; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 700; padding: 12px 28px; border-radius: 50px; text-transform: uppercase; letter-spacing: 0.05em; box-shadow: 0 4px 6px rgba(81, 45, 124, 0.15);">
-                            Play Orientation Video ➔
+                        <a href="https://www.youtube.com/watch?v=7HORnSTriIk" target="_blank" style="display: inline-block; background-color: #512d7c; color: #ffffff; text-decoration: none; font-size: 13px; font-weight: 700; padding: 12px 28px; border-radius: 50px; text-transform: uppercase; letter-spacing: 0.05em; box-shadow: 0 4px 6px rgba(81, 45, 124, 0.15);">
+                            Watch on YouTube ➔
                         </a>
                     </div>
 
@@ -96,7 +103,7 @@ ${roadmapHtml}
                     <!-- CTA 1: Launch Learning Interface -->
                     <div style="text-align: center; margin-bottom: 40px;">
                         <a href="https://learning.dglobalgrowthfield.com" target="_blank" style="display: inline-block; background-color: #512d7c; color: #ffffff; text-decoration: none; font-size: 14px; font-weight: 700; padding: 16px 36px; border-radius: 50px; text-transform: uppercase; letter-spacing: 0.05em; box-shadow: 0 4px 12px rgba(81, 45, 124, 0.25);">
-                            Enter Learning Workspace Portal ➔
+                            Go to DGG Academy ➔
                         </a>
                     </div>
 
@@ -104,54 +111,52 @@ ${roadmapHtml}
 
                     <!-- Section 2: Radio Broadcast Network -->
                     <h3 style="color: #512d7c; font-size: 18px; font-weight: 700; margin-top: 0; margin-bottom: 12px;">
-                        🎙️ Phase 2: Tune In to The Digital Growth Hour
+                        🎙️ Tune In to The Digital Growth Hour
                     </h3>
-                    <p>Education extends beyond the terminal platform window. To stay synchronized with operational insights, market changes, and local growth blueprints, join our broadcast pipeline completely free on-air:</p>
+                    <p>Learning does not stop at the screen. Our free weekly radio programme covers digital skills, careers and online opportunities:</p>
                     
                     <div style="background-color: #fffdf7; border: 1px solid #fbeccb; border-radius: 20px; padding: 25px; margin-bottom: 35px;">
                         <p style="margin-top: 0; font-size: 14px; color: #555555;">
-                            Hosted by <strong>Justina Onyekachi (Joet)</strong>, our live broadcast intervals break down remote asset capture mechanics and global value deployment strategies:
+                            Hosted by <strong>Justina Onyekachi (Joet)</strong>, the show airs live every week on two stations:
                         </p>
                         <table style="width: 100%; font-size: 13px; border-collapse: collapse;">
                             <tr>
                                 <td style="padding: 10px; background: #ffffff; border: 1px solid #fbeccb; border-radius: 12px 0 0 12px; width: 50%;">
-                                    <strong style="color: #512d7c; display: block; font-size: 14px;">Lagos Ecosystem</strong>
+                                    <strong style="color: #512d7c; display: block; font-size: 14px;">Lagos</strong>
                                     <strong>TOP RADIO 90.9 FM</strong><br>
                                     Saturdays: 11:30 AM — 12:00 PM<br>
-                                    <span style="color: #666666; font-size: 11px;">Focus: Unlocking digital remote asset vectors.</span>
                                 </td>
                                 <td style="padding: 10px; background: #ffffff; border: 1px solid #fbeccb; border-radius: 0 12px 12px 0; width: 50%;">
-                                    <strong style="color: #512d7c; display: block; font-size: 14px;">Abeokuta Hub</strong>
+                                    <strong style="color: #512d7c; display: block; font-size: 14px;">Abeokuta</strong>
                                     <strong>SWEET FM 107.1</strong><br>
                                     Thursdays: 10:00 AM — 11:00 AM<br>
-                                    <span style="color: #666666; font-size: 11px;">Focus: Breaking down structural tech skills.</span>
                                 </td>
                             </tr>
                         </table>
                         <p style="margin-bottom: 0; margin-top: 15px; font-size: 13px; text-align: center; color: #512d7c; font-weight: 600;">
-                            📡 Streaming Globally Live online at: <a href="https://live.dglobalgrowthfield.com" target="_blank" style="color: #f2b42c; text-decoration: underline;">live.dglobalgrowthfield.com</a>
+                            📡 Listen live online at: <a href="https://live.dglobalgrowthfield.com" target="_blank" style="color: #f2b42c; text-decoration: underline;">live.dglobalgrowthfield.com</a>
                         </p>
                     </div>
 
-                    <p style="margin-bottom: 0;">Commit to the architecture, follow your milestone markers, and let's execute perfectly.</p>
+                    <p style="margin-bottom: 0;">Take it one step at a time, and reach out on WhatsApp or email if you need help. We are glad to have you.</p>
                     
                     <!-- Corporate Sign-off Matrix -->
                     <div style="margin-top: 45px; padding-top: 25px; border-top: 1px solid #e9e3f0;">
                         <p style="margin: 0; font-size: 16px; font-weight: 800; color: #512d7c; letter-spacing: -0.3px;">Scorefield</p>
                         <p style="margin: 3px 0 0 0; font-size: 12px; color: #7f8c8d; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Chief Executive Officer</p>
-                        <p style="margin: 1px 0 0 0; font-size: 12px; color: #a2a2a2; font-weight: 500;">DGG Academy Ecosystem</p>
+                        <p style="margin: 1px 0 0 0; font-size: 12px; color: #a2a2a2; font-weight: 500;">DGG Academy</p>
                     </div>
                 </div>
                 
                 <!-- Regional Infrastructure Footer -->
                 <div style="background-color: #faf9fc; padding: 30px 40px; text-align: center; border-top: 1px solid #e9e3f0; font-size: 11px; color: #95a5a6; line-height: 1.6;">
-                    <p style="margin: 0 0 8px 0; font-weight: 600; color: #7f8c8d;">COMMUNICATION CORRIDOR VIA WHATSAPP: 09124923196</p>
+                    <p style="margin: 0 0 8px 0; font-weight: 600; color: #7f8c8d;">WhatsApp: 0912 492 3196 · Email: contact@dglobalgrowthfield.com</p>
                     <p style="margin: 0 0 15px 0;">
-                        <strong>Lagos Physical Hub:</strong> 17 Karimu Str, Gbagada<br>
-                        <strong>Abeokuta Physical Hub:</strong> Office 5, Silver Cross, Leme
+                        <strong>Lagos:</strong> 17, Karimu Street, Off Fred Omojole Crescent, Soluyi, Gbagada, Lagos<br>
+                        <strong>Abeokuta:</strong> Office 5, Silver Cross Plaza, M.K.O. Abiola Way, Leme, Abẹòkúta, Ogun State
                     </p>
                     <p style="margin: 0; font-size: 10px; color: #bdc3c7;">
-                        &copy; 2026 DGG Academy. All system parameters and organizational onboarding pathways are structurally protected.
+                        &copy; 2026 D-Global Growthfield Limited. All rights reserved.
                     </p>
                 </div>
             </div>
@@ -215,7 +220,7 @@ async function buildRoadmapHtml() {
   return `
                     <!-- Section 1: The 4 learning tracks (built from the live course list) -->
                     <h3 style="color: #512d7c; font-size: 18px; font-weight: 700; margin-top: 0; margin-bottom: 12px;">
-                        📚 Phase 1: Your Learning Path, Step by Step
+                        📚 Your Learning Path, Step by Step
                     </h3>
                     <p>Our courses come in four tracks. Start free, get career-ready with Prep, add Business Training if you run (or plan to run) a business, then go deep with an Advanced career track:</p>
                     <div style="margin-bottom: 30px;">${steps.join('')}</div>`;

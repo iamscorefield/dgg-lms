@@ -30,7 +30,7 @@ function approvalEmailHtml(name: string, role: "student" | "tutor", loginUrl: st
       ]
     : [
         "Log in to your student dashboard.",
-        "Start with the free courses or unlock Prep, Business or a Main track.",
+        "Start with the free courses or unlock Prep, Business or an Advanced career track.",
         "Plan your learning schedule and join group study with classmates.",
         "Track your progress and earn your certificate.",
       ];
