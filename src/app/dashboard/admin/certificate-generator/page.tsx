@@ -39,24 +39,24 @@ function formatLongDate(iso: string | null): string {
 }
 
 export default function AdminCertificateGeneratorPage() {
-  const [inputName, setInputName] = useState("Future Bello");
+  const [inputName, setInputName] = useState("");
   const [template, setTemplate] = useState("teen-tech");
   const [inputTitle, setInputTitle] = useState("Teen-Tech Seasonal Program");
   const [inputScope, setInputScope] = useState(
     "Digital Literacy, Basic Computing Operations, Generative AI Engineering, Graphic Design Foundations via Canva, Web Structure Basics, and Project-Based Game Logic Creation."
   );
-  const [inputDate, setInputDate] = useState("September 3, 2026");
-  const [inputScore, setInputScore] = useState("88.50");
-  const [inputId, setInputId] = useState("DGG-TN-20260903");
+  const [inputDate, setInputDate] = useState("");
+  const [inputScore, setInputScore] = useState("");
+  const [inputId, setInputId] = useState("");
   const [inputStatus, setInputStatus] = useState("verified");
   
   // RECRUITER DOSSIER STATES
-  const [inputAttendance, setInputAttendance] = useState("95.00");
-  const [inputWeeklyBreakdown, setInputWeeklyBreakdown] = useState("Week 1: 5/5 Days | Week 2: 5/5 Days | Week 3: 4/5 Days | Week 4: 5/5 Days");
-  const [inputDiscipline, setInputDiscipline] = useState("Exemplary punctuality and rigorous adherence to studio code rules.");
-  const [inputTeamwork, setInputTeamwork] = useState("Collaborated effectively during group projects, demonstrating strong peer leadership.");
-  const [inputHost, setInputHost] = useState("Active lab participant with exceptional consistency during practical sessions.");
-  const [inputCeo, setInputCeo] = useState("Recommended for top-tier junior technical roles and digital production pipelines.");
+  const [inputAttendance, setInputAttendance] = useState("");
+  const [inputWeeklyBreakdown, setInputWeeklyBreakdown] = useState("");
+  const [inputDiscipline, setInputDiscipline] = useState("");
+  const [inputTeamwork, setInputTeamwork] = useState("");
+  const [inputHost, setInputHost] = useState("");
+  const [inputCeo, setInputCeo] = useState("");
 
   const [isPushing, setIsPushing] = useState(false);
   const [candidates, setCandidates] = useState<Candidate[]>([]);
@@ -92,6 +92,13 @@ export default function AdminCertificateGeneratorPage() {
     setInputDate(formatLongDate(c.completed_on));
     setInputScore(c.average_score != null ? Number(c.average_score).toFixed(2) : "");
     setInputId(`${prefix}${Math.floor(10000000 + Math.random() * 90000000)}`);
+    // Evaluation fields start blank: only write what is true for this student.
+    setInputAttendance("");
+    setInputWeeklyBreakdown("");
+    setInputDiscipline("");
+    setInputTeamwork("");
+    setInputHost("");
+    setInputCeo("");
     setLinked({
       userId: c.user_id,
       certificateType: type,
@@ -109,25 +116,23 @@ export default function AdminCertificateGeneratorPage() {
       setInputScope(
         "Digital Literacy, Basic Computing Operations, Generative AI Engineering, Graphic Design Foundations via Canva, Web Structure Basics, and Project-Based Game Logic Creation."
       );
-      setInputId("DGG-TN-20260903");
+      setInputId(`DGG-TN-${Math.floor(10000000 + Math.random() * 90000000)}`);
     } else if (type === "prep") {
       setInputTitle("DGG Prep Programme");
       setInputScope(
-        "Digital Literacy, Web Architecture, UI/UX Systems, Programming Logic, React & Next.js Frameworks, Backend Server Mechanics, Relational Databases, and Cloud Integration with Supabase Workspace Hubs."
+        "Complete Digital & Computer Foundations; Digital Mindset, Discipline, Communication & Goal Setting; Smart Online Learning & Navigating Digital Career Paths; and Portfolio Building, Interviews & Online Opportunities."
       );
-      setInputId("DGG-PR-20260715");
+      setInputId(`DGG-PR-${Math.floor(10000000 + Math.random() * 90000000)}`);
     } else if (type === "business") {
       setInputTitle("DGG Business Startup Track");
       setInputScope(
-        "CAC Registration, Corporate Entity Setup, Annual Returns, Tax & Regulatory Compliance, and Venture Operations Planning."
+        "Legal Registration of Business in Nigeria (CAC, NRS & Others); Business Registration & Corporate Entity Setup; Annual Returns, Compliance & Regulatory Filings; and Business Operations, Planning, Pitch Deck & Scale Frameworks."
       );
-      setInputId("DGG-BZ-20260715");
+      setInputId(`DGG-BZ-${Math.floor(10000000 + Math.random() * 90000000)}`);
     } else if (type === "main") {
       setInputTitle("Advanced Course Certification");
-      setInputScope(
-        "Advanced Full-Stack Web Systems Architecture, Relational Schema Normalization, and Production Grade Code Base Engineering Matrix."
-      );
-      setInputId("DGG-MN-20260607");
+      setInputScope("");
+      setInputId(`DGG-MN-${Math.floor(10000000 + Math.random() * 90000000)}`);
     } else {
       // CUSTOM TEMPLATE FIX: Instantly generate a unique custom hash to avoid primary key collision errors on Supabase
       setInputTitle("");
@@ -156,8 +161,8 @@ export default function AdminCertificateGeneratorPage() {
     setInputScope("");
     setInputDate("");
     setInputId("");
-    setInputScore("0.00");
-    setInputAttendance("100.00");
+    setInputScore("");
+    setInputAttendance("");
     setInputWeeklyBreakdown("");
     setInputDiscipline("");
     setInputTeamwork("");
@@ -168,6 +173,10 @@ export default function AdminCertificateGeneratorPage() {
   const pushRecordToSupabase = async () => {
     if (!inputId.trim() || !inputName.trim() || !inputTitle.trim()) {
       toast.error("Validation Fault: Complete ID, Name, and Track Title parameter fields.");
+      return;
+    }
+    if (!inputScore.trim() || !inputDate.trim() || !inputScope.trim()) {
+      toast.error("Enter the real average score, completion date and course scope.");
       return;
     }
 

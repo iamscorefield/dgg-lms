@@ -10,27 +10,27 @@ export default function PrepIntroPage() {
   const [loading, setLoading] = useState(false);
   const role: "student" | "tutor" | "admin" = "student";
 
-  // Streamlined to the 4 Core Prep Tracks
+  // The 4 real Prep courses (titles match the courses table).
   const prepCourses = [
-    { 
-      id: "01", 
-      title: "Basic Computer and Internet Skills for Absolute Beginners", 
-      desc: "Master essential hardware concepts, operating system navigation, and baseline internet operations confidently." 
+    {
+      id: "01",
+      title: "Complete Digital & Computer Foundations: Basics, Keyboard Mastery, Browsers & Office",
+      desc: "Computer, keyboard, browser, file and office basics in one clear foundation, with tips for low-cost setups and practical exercises."
     },
-    { 
-      id: "02", 
-      title: "Getting Ready for Online Learning", 
-      desc: "Set up professional digital workspace communication architectures and master asynchronous learning frameworks." 
+    {
+      id: "02",
+      title: "Digital Mindset, Discipline, Communication & Goal Setting",
+      desc: "Turn digital motivation into clear goals, self-discipline, self-responsibility and strong everyday communication."
     },
-    { 
-      id: "03", 
-      title: "Introduction to Modern Techie Journey", 
-      desc: "Discover multi-tier industry career paths and plan your technical track development timeline." 
+    {
+      id: "03",
+      title: "Smart Online Learning & Navigating Digital Career Paths",
+      desc: "Practical online study routines for Nigerian conditions, and realistic digital and tech career paths without the hype."
     },
-    { 
-      id: "04", 
-      title: "Introduction to No-Code Tools & Building Your First App or Website", 
-      desc: "Design responsive visual wireframes and deploy functional web applications without writing raw code lines." 
+    {
+      id: "04",
+      title: "Portfolio Building, Starting From Zero, Interviews & Online Opportunities",
+      desc: "Build proof of work, get past \"no experience, no job\", prepare for interviews and understand online opportunities."
     }
   ];
 
@@ -164,7 +164,7 @@ export default function PrepIntroPage() {
                 </div>
               </div>
               <p className="mt-4 text-xs font-medium text-slate-400 leading-relaxed italic border-t border-slate-200/60 pt-3">
-                Inside this operational briefing, your instructors map out module milestones, platform execution tools, and explain exactly how these 4 core foundational paths launch your journey.
+                A short introduction to the Prep package and how the 4 courses work.
               </p>
             </div>
 
@@ -186,20 +186,17 @@ export default function PrepIntroPage() {
                   <span className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
                     ₦75,000
                   </span>
-                  <span className="text-xs font-bold text-slate-400 uppercase tracking-wider line-through">
-                    ₦120,000
-                  </span>
                 </div>
 
                 <p className="text-xs font-medium text-slate-500 leading-relaxed mb-5">
-                  Unlock permanent unthrottled access clearance into our 4 core foundational modules with zero future subscription rates.
+                  One payment unlocks all 4 Prep courses (5 modules each) for life. No subscription.
                 </p>
 
                 <ul className="text-xs font-bold text-slate-600 space-y-2.5 mb-6 border-t border-b border-slate-200/60 py-4">
-                  <li className="flex items-center gap-2.5"><span className="text-emerald-500 text-sm">✓</span> Access to 4 Core Prep Disciplines</li>
-                  <li className="flex items-center gap-2.5"><span className="text-emerald-500 text-sm">✓</span> Step-by-Step Practical Blueprint Sequence</li>
-                  <li className="flex items-center gap-2.5"><span className="text-emerald-500 text-sm">✓</span> Real-world Project Portfolios &amp; Monetization</li>
-                  <li className="flex items-center gap-2.5"><span className="text-emerald-500 text-sm">✓</span> Direct Technical Support Loops</li>
+                  <li className="flex items-center gap-2.5"><span className="text-emerald-500 text-sm">✓</span> All 4 Prep courses, 5 modules each</li>
+                  <li className="flex items-center gap-2.5"><span className="text-emerald-500 text-sm">✓</span> Video lessons, PDF notes and quizzes</li>
+                  <li className="flex items-center gap-2.5"><span className="text-emerald-500 text-sm">✓</span> Portfolio building &amp; online opportunities</li>
+                  <li className="flex items-center gap-2.5"><span className="text-emerald-500 text-sm">✓</span> Prep certificate when you finish all 4</li>
                 </ul>
               </div>
 
@@ -224,10 +221,10 @@ export default function PrepIntroPage() {
           <section className="mb-10 text-left">
             <div className="mb-6">
               <h2 className="text-base font-black text-slate-900 uppercase tracking-wide flex items-center gap-2">
-                <span>📖</span> Included Foundational Modules (4 Core Tracks)
+                <span>📖</span> Included Prep Courses (4)
               </h2>
               <p className="text-xs font-medium text-slate-400 mt-0.5">
-                Each node is structured sequentially with structured learning resources, real objectives, and custom mentor review gates.
+                Each course has 5 modules. Pass each module quiz with 80% or more to unlock the next one.
               </p>
             </div>
             
@@ -261,28 +258,28 @@ export default function PrepIntroPage() {
                 <span className="absolute top-3 right-4 font-mono font-black text-slate-100 group-hover:text-[#f2b42c]/10 text-3xl transition-colors">01</span>
                 <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-amber-100 text-[11px] font-black text-[#f2b42c]">1</span>
                 <p className="font-bold text-slate-800 text-sm mt-1">Create Account</p>
-                <p className="text-slate-400 font-medium leading-relaxed">Secure your unique profile credentials and launch your personalized path entry setup.</p>
+                <p className="text-slate-400 font-medium leading-relaxed">Sign up and wait for your account to be approved.</p>
               </div>
 
               <div className="flex flex-col gap-2 p-4 bg-white rounded-2xl border border-slate-200/60 relative group hover:shadow-2xs transition-all">
                 <span className="absolute top-3 right-4 font-mono font-black text-slate-100 group-hover:text-[#512d7c]/10 text-3xl transition-colors">02</span>
                 <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-purple-100 text-[11px] font-black text-[#512d7c]">2</span>
-                <p className="font-bold text-slate-800 text-sm mt-1">Clear Entry Fee</p>
-                <p className="text-slate-400 font-medium leading-relaxed">Process your flat one-time entry token to gain complete permanent platform ecosystem access.</p>
+                <p className="font-bold text-slate-800 text-sm mt-1">Pay Once</p>
+                <p className="text-slate-400 font-medium leading-relaxed">Pay ₦75,000 once through Paystack for lifetime access to all 4 Prep courses.</p>
               </div>
 
               <div className="flex flex-col gap-2 p-4 bg-white rounded-2xl border border-slate-200/60 relative group hover:shadow-2xs transition-all">
                 <span className="absolute top-3 right-4 font-mono font-black text-slate-100 group-hover:text-[#f2b42c]/10 text-3xl transition-colors">03</span>
                 <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-amber-100 text-[11px] font-black text-[#f2b42c]">3</span>
-                <p className="font-bold text-slate-800 text-sm mt-1">Execute Roadmap</p>
-                <p className="text-slate-400 font-medium leading-relaxed">Tackle the 4 core structured curriculum modules sequentially using custom learning sandboxes.</p>
+                <p className="font-bold text-slate-800 text-sm mt-1">Learn</p>
+                <p className="text-slate-400 font-medium leading-relaxed">Work through the courses: a video lesson, PDF notes and a quiz in every module.</p>
               </div>
 
               <div className="flex flex-col gap-2 p-4 bg-white rounded-2xl border border-slate-200/60 relative group hover:shadow-2xs transition-all">
                 <span className="absolute top-3 right-4 font-mono font-black text-slate-100 group-hover:text-[#512d7c]/10 text-3xl transition-colors">04</span>
                 <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-purple-100 text-[11px] font-black text-[#512d7c]">4</span>
-                <p className="font-bold text-slate-800 text-sm mt-1">Advance Upward</p>
-                <p className="text-slate-400 font-medium leading-relaxed">Graduate confidently directly into your selected high-demand core specialization sprint tier.</p>
+                <p className="font-bold text-slate-800 text-sm mt-1">Move Up</p>
+                <p className="text-slate-400 font-medium leading-relaxed">Earn your Prep certificate, then go on to Business Training or an Advanced career track.</p>
               </div>
 
             </div>
@@ -292,10 +289,10 @@ export default function PrepIntroPage() {
           <section className="bg-gradient-to-r from-[#512d7c] to-[#361d53] rounded-3xl p-6 sm:p-8 text-center relative overflow-hidden shadow-md">
             <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_bottom_left,rgba(242,180,44,0.08),transparent)] pointer-events-none" />
             <h2 className="text-lg sm:text-xl font-black text-white tracking-tight mb-2">
-              Ready to unlock your permanent developer clearance?
+              Ready to start the Prep Track?
             </h2>
             <p className="text-xs font-medium text-purple-200 max-w-lg mx-auto mb-5 leading-relaxed">
-              Join your DGG Academy peers today and launch through your 4 core courses with elite support loops.
+              One payment, lifetime access to all 4 Prep courses, and a certificate when you finish.
             </p>
             <button
               type="button"

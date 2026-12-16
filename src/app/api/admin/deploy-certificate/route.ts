@@ -12,7 +12,11 @@ const CertificateSchema = z.object({
   trackName: z.string().trim().min(1).max(300),
   courseScope: z.string().trim().min(1).max(2000),
   completionDate: z.string().trim().min(1).max(100),
-  averageScore: z.coerce.number().min(0).max(100),
+  // Required, and an empty field must not become 0%.
+  averageScore: z.preprocess(
+    (v) => (v === "" || v === null ? undefined : v),
+    z.coerce.number().min(0).max(100)
+  ),
   // An empty field means "not provided", not 0%.
   attendanceRate: z.preprocess(
     (v) => (v === "" || v === null ? undefined : v),

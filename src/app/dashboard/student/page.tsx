@@ -269,21 +269,20 @@ export default async function StudentDashboard() {
               <div className="absolute top-0 right-0 w-24 h-24 bg-[#f2b42c]/5 rounded-bl-full pointer-events-none" />
               <div className="space-y-2">
                 <span className="inline-block px-2 py-0.5 text-[9px] font-black uppercase font-mono tracking-wider bg-amber-50 text-[#f2b42c] border border-amber-200 rounded-md">
-                  8 Courses Pack Bundle (Free Access Tier)
+                  Prep Track: 4 Courses
                 </span>
                 <h3 className="text-base font-black text-slate-900 tracking-tight">
                   Are you a Newbie?
                 </h3>
                 <p className="text-xs font-medium text-slate-400 leading-relaxed">
-                  Explore our foundational preparation sequence designed to help
-                  newcomers calibrate technical logic mappings before starting
-                  premium paths. Includes digital literacy, programming logic,
-                  server setups, and more.
+                  New to tech? The Prep Track covers computer foundations, a strong
+                  learning mindset, smart online study habits and portfolio
+                  building, before you choose an Advanced career track.
                 </p>
               </div>
 
               <div className="p-3 bg-purple-50/40 rounded-xl border border-purple-100/50 flex justify-between items-center text-[11px] font-bold text-slate-500 font-mono">
-                <span>Completed Sequence Node Tracks:</span>
+                <span>Prep courses completed:</span>
                 <span className="text-[#512d7c] font-black text-sm">
                   {prepCompleted}/{prepTotal}
                 </span>

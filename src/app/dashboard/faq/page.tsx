@@ -6,27 +6,27 @@ const FAQ_ITEMS = [
   {
     question: "How do I join a live class?",
     answer:
-      "Once you enroll in a course, you’ll see your live class schedule and links inside the course area. Click “Join live session” a few minutes before the start time.",
+      "Live sessions are listed on your Schedule page (group study with your tutor) and on Peer Sessions. When your tutor adds a meeting link, a “Join Live Session” button appears on the session.",
   },
   {
     question: "Can I learn at my own pace?",
     answer:
-      "Yes. Most programs include recorded lessons you can watch anytime, plus optional live sessions and one‑to‑one support.",
+      "Yes. Every module has a video lesson, PDF notes and a quiz, and your progress is saved as you go. Live group study, peer sessions and 1-on-1 mentorship are optional extras.",
   },
   {
     question: "How do payments and refunds work?",
     answer:
-      "Payments are processed securely online through Paystack. Fees are non-refundable once course access is given, except for duplicate charges. See the Refund Policy at /refund-policy for full details.",
+      "All payments go through Paystack, as one-time payments. You can ask for a refund within 7 days of paying if you have completed no more than 20% of the course, and duplicate charges are always refunded. On Advanced courses, upgrading to a higher tier costs only the difference. See the Refund Policy at /refund-policy for full details.",
   },
   {
     question: "Will I get a certificate?",
     answer:
-      "For eligible programs, you’ll receive a digital certificate once you complete all required modules and assessments.",
+      "Yes. For Prep and Business, finish every course in the package. For an Advanced course, finish all 7 modules on the Advance tier. The admin team then issues your certificate with a unique code, and you can download it from the Certificates page.",
   },
   {
     question: "How do I contact my tutor?",
     answer:
-      "Inside each course, you’ll find tutor contact options (chat, email, or scheduled calls) depending on the program.",
+      "Open the Community page: it shows your assigned tutor and your class group. For anything else, message us through the Contact page.",
   },
 ];
 

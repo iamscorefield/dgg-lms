@@ -10,26 +10,26 @@ export default function BusinessIntroPage() {
   const [loading, setLoading] = useState(false);
   const role: "student" | "tutor" | "admin" = "student";
 
-  const businessModules = [
-    { 
-      id: "01", 
-      title: "Legal Registration with CAC (Nigeria)", 
-      desc: "Navigate Corporate Affairs Commission frameworks to officially register your enterprise name or limited company." 
+  const businessCourses = [
+    {
+      id: "01",
+      title: "Get To Know Legal Registration of Business in Nigeria (Guide to CAC, NRS & Others)",
+      desc: "The legal types of Nigerian business registration, from Business Names and Enterprises to Limited Liability Companies, Incorporated Trustees and PLCs."
     },
-    { 
-      id: "02", 
-      title: "Business Name & Corporate Entity Setup Sprints", 
-      desc: "Execute name availability searches, reservation filings, and statutory documentation workflows seamlessly." 
+    {
+      id: "02",
+      title: "Advanced Business Registration & Corporate Entity Setup Sprints",
+      desc: "Legal structuring, feasibility studies, the Business Model Canvas, MEMART drafting and intellectual property protection."
     },
-    { 
-      id: "03", 
-      title: "Annual Returns, Tax & Regulatory Compliance", 
-      desc: "Master FIRS tax identification, regulatory obligations, and timely annual return filings to protect your business standing." 
+    {
+      id: "03",
+      title: "Annual Returns, Compliance & Regulatory Filings",
+      desc: "Post-incorporation duties, CAC annual returns, NRS Tax Clearance Certificates (TCC) and industry regulators such as NAFDAC, SON and NCC."
     },
-    { 
-      id: "04", 
-      title: "Venture Operations, Planning & Scaling", 
-      desc: "Establish corporate banking, asset structures, and operational frameworks designed for long-term commercial growth." 
+    {
+      id: "04",
+      title: "Business Operations, Planning, Pitch Deck & Scale Frameworks",
+      desc: "Operating SOPs, financial models, investor pitch decks, fundraising and expansion frameworks for Nigerian startups."
     }
   ];
 
@@ -146,21 +146,18 @@ export default function BusinessIntroPage() {
             <div className="bg-slate-50 rounded-3xl border border-slate-200/70 p-6 text-left h-full flex flex-col justify-between">
               <div>
                 <h2 className="text-sm font-black text-slate-800 uppercase tracking-wide flex items-center gap-2 mb-4">
-                  <span>📹</span> Business Blueprint Video: Registration &amp; Scaling
+                  <span>🧭</span> How Business Training Works
                 </h2>
-                
-                <div className="aspect-video w-full rounded-2xl bg-black border border-slate-200 shadow-inner overflow-hidden relative group">
-                  <video 
-                    src="/videos/business-intro.mp4"
-                    controls
-                    playsInline
-                    preload="metadata"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
+
+                <ol className="space-y-3 text-xs text-slate-600">
+                  <li className="flex gap-3"><span className="font-black text-amber-600">1.</span><span><strong className="text-slate-800">Pay once (₦100,000).</strong> Lifetime access to all 4 Business courses.</span></li>
+                  <li className="flex gap-3"><span className="font-black text-amber-600">2.</span><span><strong className="text-slate-800">Learn module by module.</strong> Each of the 4 courses has 5 modules with a video lesson, PDF notes and a quiz.</span></li>
+                  <li className="flex gap-3"><span className="font-black text-amber-600">3.</span><span><strong className="text-slate-800">Pass each quiz with 80%+</strong> to unlock the next module. Retakes are allowed.</span></li>
+                  <li className="flex gap-3"><span className="font-black text-amber-600">4.</span><span><strong className="text-slate-800">Earn your Business certificate</strong> when you finish all 4 courses.</span></li>
+                </ol>
               </div>
               <p className="mt-4 text-xs font-medium text-slate-400 leading-relaxed italic border-t border-slate-200/60 pt-3">
-                Watch this operational briefing to understand our step-by-step corporate registration frameworks and compliance advisory loops.
+                Business Training teaches you how to register, run and grow a compliant business in Nigeria.
               </p>
             </div>
 
@@ -182,20 +179,17 @@ export default function BusinessIntroPage() {
                   <span className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
                     ₦100,000
                   </span>
-                  <span className="text-xs font-bold text-slate-400 uppercase tracking-wider line-through">
-                    ₦150,000
-                  </span>
                 </div>
 
                 <p className="text-xs font-medium text-slate-500 leading-relaxed mb-5">
-                  Unlock permanent access clearance into our 4 core business training modules and statutory registration guides.
+                  One payment unlocks all 4 Business courses (5 modules each) for life. No subscription.
                 </p>
 
                 <ul className="text-xs font-bold text-slate-600 space-y-2.5 mb-6 border-t border-b border-slate-200/60 py-4">
-                  <li className="flex items-center gap-2.5"><span className="text-amber-600 text-sm">✓</span> Complete CAC Registration Walkthrough</li>
-                  <li className="flex items-center gap-2.5"><span className="text-amber-600 text-sm">✓</span> Corporate Entity &amp; Tax Setup Sprints</li>
-                  <li className="flex items-center gap-2.5"><span className="text-amber-600 text-sm">✓</span> Annual Returns &amp; Compliance Checklists</li>
-                  <li className="flex items-center gap-2.5"><span className="text-amber-600 text-sm">✓</span> Direct Entrepreneurship Advisory Loops</li>
+                  <li className="flex items-center gap-2.5"><span className="text-amber-600 text-sm">✓</span> Guide to CAC, NRS &amp; registration types</li>
+                  <li className="flex items-center gap-2.5"><span className="text-amber-600 text-sm">✓</span> Entity setup, MEMART &amp; IP protection</li>
+                  <li className="flex items-center gap-2.5"><span className="text-amber-600 text-sm">✓</span> Annual returns, TCC &amp; regulators</li>
+                  <li className="flex items-center gap-2.5"><span className="text-amber-600 text-sm">✓</span> Business certificate when you finish all 4</li>
                 </ul>
               </div>
 
@@ -220,15 +214,15 @@ export default function BusinessIntroPage() {
           <section className="mb-10 text-left">
             <div className="mb-6">
               <h2 className="text-base font-black text-slate-900 uppercase tracking-wide flex items-center gap-2">
-                <span>📖</span> Included Business Modules (4 Core Tracks)
+                <span>📖</span> Included Business Courses (4)
               </h2>
               <p className="text-xs font-medium text-slate-400 mt-0.5">
-                Structured enterprise modules designed to take your venture from concept to fully compliant legal status.
+                Four courses that take you from choosing a business structure to staying compliant and planning for growth.
               </p>
             </div>
             
             <div className="grid sm:grid-cols-2 gap-4">
-              {businessModules.map((course) => (
+              {businessCourses.map((course) => (
                 <div key={course.id} className="bg-slate-50/60 rounded-2xl border border-slate-200/60 p-5 hover:bg-white hover:border-slate-300 transition-all flex gap-4 group shadow-3xs">
                   <div className="h-10 w-10 rounded-xl bg-white border border-slate-200/80 flex items-center justify-center font-mono font-black text-xs text-amber-700 shadow-3xs group-hover:bg-amber-600 group-hover:text-white transition-all flex-shrink-0">
                     {course.id}
