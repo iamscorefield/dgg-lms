@@ -4,6 +4,7 @@
 // question-by-question review with the right answer and an explanation.
 
 import { ArrowRight, CheckCircle2, MessageSquareText, RotateCcw, Trophy, XCircle } from "lucide-react";
+import { optionOrder } from "@/lib/option-order";
 
 export type ReviewQuestion = {
   id: number;
@@ -153,7 +154,8 @@ export default function QuizResults({
               </p>
               <p className="mt-2 font-semibold text-slate-900">{q.question_text}</p>
               <ul className="mt-3 space-y-1.5">
-                {options.map((opt, oi) => {
+                {optionOrder(q.id, options.length).map((oi) => {
+                  const opt = options[oi];
                   const isCorrect = oi === q.correct_option_index;
                   const isChosen = oi === answer;
                   return (

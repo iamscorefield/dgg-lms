@@ -10,6 +10,7 @@ import LessonBook, { type BookSlide } from "@/components/lesson-book/LessonBook"
 import QuizResults, { type QuizResult } from "@/components/lesson-book/QuizResults";
 import { errorMessage } from "@/lib/errors";
 import { track as gaTrack, trackLabel as gaTrackLabel } from "@/lib/analytics";
+import { optionOrder } from "@/lib/option-order";
 
 type Lesson = {
   id: number;
@@ -855,7 +856,8 @@ export default function LearningModulePage() {
 
                 {activeQuestionNode.question_type === "objective" && activeQuestionNode.options_array && (
                   <div className="grid grid-cols-1 gap-2.5">
-                    {activeQuestionNode.options_array.map((option, idx) => {
+                    {optionOrder(activeQuestionNode.id, activeQuestionNode.options_array.length).map((idx) => {
+                      const option = (activeQuestionNode.options_array ?? [])[idx];
                       const isSelected = studentAnswers[activeQuestionNode.id] === idx;
                       return (
                         <button
