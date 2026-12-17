@@ -5830,17 +5830,17 @@
             }
           ],
           "video": {
-            "title": "Watch & Learn: Fintech UI/UX in Figma",
-            "youtube": "gbAtWmEc2h0",
-            "intro": "Nigerian designer David Emulo designs a fintech app in Figma, showing real decisions on layout, data and components.",
-            "caption": "Figma Mobile App Design Tutorial | Fintech UI/UX Design — David Emulo",
+            "title": "Watch & Learn: Designing a Dashboard UI in Figma",
+            "youtube": "DLo5ybmRcE0",
+            "intro": "Nigerian designer David Emulo designs a clean, scalable web dashboard in Figma, step by step.",
+            "caption": "How to Design a Clean & Scalable Dashboard UI in Figma (Step-by-Step Tutorial) — David Emulo",
             "watch_for": [
-              "Presenting financial data clearly",
-              "Component reuse",
-              "Layout decisions for money screens"
+              "Laying out the sidebar, header and content area",
+              "Building cards, charts and tables as reusable components",
+              "Keeping a data-heavy screen clean and readable"
             ],
             "task": [
-              "Use one idea from the video to improve the MarketMate home screen or dashboard."
+              "Use one idea from the video to improve your Standard Tier dashboard."
             ]
           },
           "back": {

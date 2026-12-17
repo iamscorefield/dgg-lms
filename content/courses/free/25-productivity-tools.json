@@ -477,12 +477,12 @@
             }
           ],
           "video": {
-            "title": "Watch & Learn: Word — Applying and Modifying Styles",
-            "youtube": "w2lES-5Ynbk",
-            "intro": "GCF LearnFree shows how styles keep long documents consistent — useful for CVs, letters and reports.",
-            "caption": "Word: Applying and Modifying Styles — GCF LearnFree",
-            "watch_for": ["Applying a style set", "Modifying a style", "Why styles save time"],
-            "task": ["Apply heading styles to your CV sections."]
+            "title": "Watch & Learn: Writing a CV in Word and Saving It as PDF",
+            "youtube": "a5X4yfRNwpY",
+            "intro": "A step-by-step walkthrough of writing a CV in Microsoft Word, then saving it as a PDF that is ready to send.",
+            "caption": "How to Write a CV | How to save in pdf | new format of CV — Digital Smart School",
+            "watch_for": ["The sections a modern CV needs","Keeping the layout neat and consistent","Saving the finished CV as a PDF"],
+            "task": ["Finish your CV in Word or Google Docs and export it as a PDF named Firstname-Lastname-CV.pdf."]
           },
           "back": {
             "covered": [

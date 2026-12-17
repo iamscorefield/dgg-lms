@@ -1849,17 +1849,17 @@
             }
           ],
           "video": {
-            "title": "Watch & Learn: Photoshop vs Canva",
-            "youtube": "0q9Q10IfSS8",
-            "intro": "A practical comparison of professional and template-based design tools, and when each makes sense.",
-            "caption": "Photoshop vs Canva — Which One Is Better? — InspirationTuts 2D",
+            "title": "Watch & Learn: Raster vs Vector Graphics",
+            "youtube": "jT4FPikXju8",
+            "intro": "A clear explanation of the difference between raster (pixel) and vector (path) graphics, and when to use each.",
+            "caption": "Raster and Vector Graphics - What's The Difference — Design Bundles",
             "watch_for": [
-              "What each tool does best",
-              "Limits of template tools",
-              "When professionals use each"
+              "Pixels vs paths",
+              "What happens when each is scaled up",
+              "Which file types are raster and which are vector"
             ],
             "task": [
-              "Decide which tools you'll use for each preset you created."
+              "For each preset you created, note whether the job needs raster or vector work and which software you will use."
             ]
           },
           "back": {
