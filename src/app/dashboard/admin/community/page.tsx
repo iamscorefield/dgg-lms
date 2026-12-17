@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
@@ -48,7 +49,6 @@ export default function AdminCommunityPage() {
   const [creating, setCreating] = useState(false);
 
   async function loadAdminCommunity() {
-    setLoading(true);
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -107,10 +107,7 @@ export default function AdminCommunityPage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadAdminCommunity();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadAdminCommunity);
 
   async function handleCreateTopic(e: React.FormEvent) {
     e.preventDefault();

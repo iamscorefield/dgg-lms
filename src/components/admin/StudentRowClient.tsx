@@ -1,11 +1,13 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { createBrowser } from "@/lib/supabase-client";
 import { StudentStatusActions } from "./StudentStatusActions";
 import toast from "react-hot-toast";
 import { errorMessage } from "@/lib/errors";
+
+const noopSubscribe = () => () => {};
 
 export type StudentStatusValue = "active" | "disabled" | "under_review";
 
@@ -30,7 +32,8 @@ export type StudentRowClientProps = {
 
 export function StudentRowClient({ student, onUpdated }: StudentRowClientProps) {
   const supabase = createBrowser();
-  const [mounted, setMounted] = useState(false);
+  // True in the browser, false while server rendering (portals need document).
+  const mounted = useSyncExternalStore(noopSubscribe, () => true, () => false);
   const [open, setOpen] = useState(false);
   const [status, setStatus] = useState<StudentStatusValue>(
     student.status || "active"
@@ -40,9 +43,6 @@ export function StudentRowClient({ student, onUpdated }: StudentRowClientProps) 
   );
   const [updatingStatus, setUpdatingStatus] = useState(false);
 
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   const joined = student.created_at
     ? new Date(student.created_at).toLocaleDateString()

@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import ChatPopup from "@/components/ChatPopup";
@@ -50,7 +51,6 @@ export default function StudentPeerSessionsPage() {
   const [submittingId, setSubmittingId] = useState<number | null>(null);
 
   async function loadData() {
-    setLoading(true);
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -162,10 +162,7 @@ export default function StudentPeerSessionsPage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadData();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadData);
 
   async function handleSubmitPrep(e: React.FormEvent, sessionId: number) {
     e.preventDefault();

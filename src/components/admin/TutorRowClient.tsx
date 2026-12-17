@@ -1,11 +1,13 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { createBrowser } from "@/lib/supabase-client";
 import { TutorStatusActions } from "./TutorStatusActions";
 import toast from "react-hot-toast";
 import { errorMessage } from "@/lib/errors";
+
+const noopSubscribe = () => () => {};
 
 export type TutorStatusValue = "active" | "disabled" | "under_review";
 
@@ -37,7 +39,8 @@ export type TutorRowClientProps = {
 
 export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
   const supabase = createBrowser();
-  const [mounted, setMounted] = useState(false);
+  // True in the browser, false while server rendering (portals need document).
+  const mounted = useSyncExternalStore(noopSubscribe, () => true, () => false);
   const [open, setOpen] = useState(false);
   const [status, setStatus] = useState<TutorStatusValue>(
     tutor.status || "active"
@@ -49,9 +52,6 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
   const [savingFaculty, setSavingFaculty] = useState(false);
   const [savingStatus, setSavingStatus] = useState(false);
 
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   const joined = tutor.created_at
     ? new Date(tutor.created_at).toLocaleDateString()

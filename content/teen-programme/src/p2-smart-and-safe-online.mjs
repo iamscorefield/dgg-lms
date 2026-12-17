@@ -1,4 +1,4 @@
-export default {
+const course = {
   slug: "teen-smart-and-safe-online",
   title: "Smart & Safe Online",
   nextCourse: "Think Like a Creator",
@@ -634,3 +634,5 @@ export default {
     },
   ],
 };
+
+export default course;

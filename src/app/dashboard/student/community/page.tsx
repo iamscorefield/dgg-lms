@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import ChatPopup from "@/components/ChatPopup";
@@ -62,7 +63,6 @@ export default function StudentPeersCommunityPage() {
   const [search, setSearch] = useState("");
 
   async function loadPeerCommunity() {
-    setLoading(true);
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -209,10 +209,7 @@ export default function StudentPeersCommunityPage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadPeerCommunity();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadPeerCommunity);
 
   function triggerTagDiscussion(peer: PeerMember) {
     setTaggedPeer(peer);

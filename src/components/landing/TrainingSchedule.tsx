@@ -10,18 +10,42 @@ type TimeLeft = {
   seconds: number;
 };
 
-// Next Internship Batch Date: January 11, 2027 (00:00 WAT)
-const INTERNSHIP_TARGET = new Date("2027-01-11T00:00:00+01:00");
+// Batches repeat on a fixed cycle, so the countdown rolls to the next date by
+// itself once one passes (all times West Africa Time, UTC+1):
+//   Internship: every 2 months from 11 January 2027, starting 00:00 on the 11th
+//               (Jan 11, Mar 11, May 11, Jul 11, Sep 11, Nov 11, ...)
+//   Volunteer:  every 3 months from the end of February 2027, closing 23:59:59
+//               on the month's last day (end of Feb, May, Aug, Nov, ...)
+const WAT_OFFSET_MS = 60 * 60 * 1000;
+const INTERNSHIP = { year: 2027, month: 0, everyMonths: 2 }; // month is 0-based
+const VOLUNTEER = { year: 2027, month: 1, everyMonths: 3 };
 
-function getNextEndOfFebruary(now: Date): Date {
-  // End of February (Feb 28/29 at 11:59 PM) for the current or upcoming year
-  const currentYear = now.getFullYear();
-  const thisYearFebEnd = new Date(currentYear, 2, 0, 23, 59, 59);
-  if (now <= thisYearFebEnd) {
-    return thisYearFebEnd;
+function nextCycleDate(
+  cycle: { year: number; month: number; everyMonths: number },
+  at: (year: number, month: number) => number,
+  now: Date
+): Date {
+  for (let k = 0; k < 1200; k++) {
+    const t = at(cycle.year, cycle.month + k * cycle.everyMonths);
+    if (t > now.getTime()) return new Date(t);
   }
-  return new Date(currentYear + 1, 2, 0, 23, 59, 59);
+  return new Date(at(cycle.year, cycle.month));
 }
+
+// 00:00 WAT on the 11th of the month.
+const internshipStart = (y: number, m: number) => Date.UTC(y, m, 11) - WAT_OFFSET_MS;
+// 23:59:59 WAT on the last day of the month.
+const volunteerBatch = (y: number, m: number) => Date.UTC(y, m + 1, 0, 23, 59, 59) - WAT_OFFSET_MS;
+
+const nextInternship = (now: Date) => nextCycleDate(INTERNSHIP, internshipStart, now);
+const nextVolunteer = (now: Date) => nextCycleDate(VOLUNTEER, volunteerBatch, now);
+
+const fmt = (d: Date, opts: Intl.DateTimeFormatOptions) =>
+  new Intl.DateTimeFormat("en-US", { timeZone: "Africa/Lagos", ...opts }).format(d);
+const longDate = (d: Date) => fmt(d, { month: "long", day: "numeric", year: "numeric" });
+const shortDate = (d: Date) => fmt(d, { month: "short", day: "numeric", year: "numeric" });
+const monthName = (d: Date) => fmt(d, { month: "long" });
+const monthDay = (d: Date) => fmt(d, { month: "short", day: "numeric" });
 
 function calculateTimeLeft(target: Date, now: Date): TimeLeft {
   const diff = Math.max(0, target.getTime() - now.getTime());
@@ -85,28 +109,18 @@ function CountdownStrip({
 
 export default function TrainingSchedule() {
   // Computed on first render (server too), so the page HTML shows the real
-  // countdown instead of 00s; the interval below keeps it ticking.
-  const [internshipCountdown, setInternshipCountdown] = useState<TimeLeft>(
-    () => calculateTimeLeft(INTERNSHIP_TARGET, new Date())
-  );
-  const [volunteerCountdown, setVolunteerCountdown] = useState<TimeLeft>(() => {
-    const now = new Date();
-    return calculateTimeLeft(getNextEndOfFebruary(now), now);
-  });
-
+  // countdown instead of 00s; the interval keeps it ticking and moves to the
+  // next batch date when one passes.
+  const [now, setNow] = useState(() => new Date());
   useEffect(() => {
-    const updateTimers = () => {
-      const now = new Date();
-      setInternshipCountdown(calculateTimeLeft(INTERNSHIP_TARGET, now));
-      setVolunteerCountdown(
-        calculateTimeLeft(getNextEndOfFebruary(now), now)
-      );
-    };
-
-    updateTimers();
-    const interval = setInterval(updateTimers, 1000);
+    const interval = setInterval(() => setNow(new Date()), 1000);
     return () => clearInterval(interval);
   }, []);
+
+  const internshipDate = nextInternship(now);
+  const volunteerDate = nextVolunteer(now);
+  const internshipCountdown = calculateTimeLeft(internshipDate, now);
+  const volunteerCountdown = calculateTimeLeft(volunteerDate, now);
 
   return (
     <section
@@ -150,8 +164,8 @@ export default function TrainingSchedule() {
               </div>
 
               <div className="border-b border-slate-200/60 pb-4">
-                <h3 className="text-2xl font-black text-[#512d7c] tracking-tight mb-1">
-                  Starts January 11, 2027
+                <h3 className="text-2xl font-black text-[#512d7c] tracking-tight mb-1" suppressHydrationWarning>
+                  Starts {longDate(internshipDate)}
                 </h3>
                 <p className="text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
                   🗓️ Hybrid Masterclasses &amp; Project Tracks{" "}
@@ -175,7 +189,7 @@ export default function TrainingSchedule() {
 
             <div className="pt-6 space-y-4">
               <CountdownStrip
-                label="Next Internship Batch Starts: Jan 11, 2027"
+                label={`Next Internship Batch Starts: ${shortDate(internshipDate)}`}
                 timeLeft={internshipCountdown}
                 accent="purple"
               />
@@ -208,13 +222,13 @@ export default function TrainingSchedule() {
               </div>
 
               <div className="border-b border-slate-200/60 pb-4">
-                <h3 className="text-2xl font-black text-[#512d7c] tracking-tight mb-1">
-                  Next Batch: End of February
+                <h3 className="text-2xl font-black text-[#512d7c] tracking-tight mb-1" suppressHydrationWarning>
+                  Next Batch: End of {monthName(volunteerDate)}
                 </h3>
                 <p className="text-sm font-extrabold text-slate-800 flex items-center gap-1.5">
                   🗓️ Rolling Applications{" "}
-                  <span className="text-slate-400 font-medium">
-                    (New Application Batch Opens Feb 28)
+                  <span className="text-slate-400 font-medium" suppressHydrationWarning>
+                    (New Application Batch Opens {monthDay(volunteerDate)})
                   </span>
                 </p>
               </div>
@@ -224,17 +238,16 @@ export default function TrainingSchedule() {
                   Open Applications • Batch Deployment by Cycle
                 </h4>
                 <p className="text-xs sm:text-sm leading-relaxed text-slate-500 font-medium">
-                  Volunteer applications stay open year-round. New volunteer
-                  application batches open at the end of February and across
-                  subsequent cycles based on active community and project
-                  slots.
+                  Volunteer applications stay open year-round. A new volunteer
+                  application batch opens every three months, deployed by cycle
+                  based on active community and project slots.
                 </p>
               </div>
             </div>
 
             <div className="pt-6 space-y-4">
               <CountdownStrip
-                label="New Volunteer Application Batch: End of Feb"
+                label={`New Volunteer Application Batch: ${shortDate(volunteerDate)}`}
                 timeLeft={volunteerCountdown}
                 accent="gold"
               />
@@ -255,11 +268,12 @@ export default function TrainingSchedule() {
         {/* Footnote Lifecycle Notice */}
         <div className="mt-8 max-w-2xl mx-auto bg-amber-50/50 border border-amber-200/40 p-4 rounded-2xl flex items-center gap-3 text-left">
           <span className="text-xl">💡</span>
-          <p className="text-[11px] sm:text-xs text-amber-900 leading-relaxed font-medium italic">
-            <strong>Batch Placement Notice:</strong> The next structured
-            internship batch commences January 11, 2027, while volunteer
-            applications remain open continuously with the next application
-            batch opening at the end of February.
+          <p className="text-[11px] sm:text-xs text-amber-900 leading-relaxed font-medium italic" suppressHydrationWarning>
+            <strong>Batch Placement Notice:</strong> Internship batches start
+            every two months; the next one commences {longDate(internshipDate)}.
+            Volunteer applications remain open continuously, with a new
+            application batch every three months; the next opens at the end of{" "}
+            {monthName(volunteerDate)}.
           </p>
         </div>
       </div>

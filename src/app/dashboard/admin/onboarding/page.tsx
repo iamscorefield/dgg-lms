@@ -4,7 +4,8 @@
 // Two lists the onboarding team works through:
 //   • Consultation calls: requests from the "Book a FREE consultation call" form
 //   • New sign-ups: every new account, New → Contacted → Consultation done → Approved
-import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
+import { Suspense, useCallback, useMemo, useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useSearchParams } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import toast from "react-hot-toast";
@@ -75,7 +76,6 @@ function OnboardingTracker() {
   const [drafts, setDrafts] = useState<Record<string, { status?: string; assigned?: string; notes?: string }>>({});
 
   const load = useCallback(async () => {
-    setLoading(true);
     try {
       const since = new Date(Date.now() - 120 * 86400000).toISOString();
       const [callsRes, profilesRes, followRes] = await Promise.all([
@@ -103,9 +103,7 @@ function OnboardingTracker() {
     }
   }, [supabase]);
 
-  useEffect(() => {
-    void load();
-  }, [load]);
+  useLoadOnMount(load);
 
   const closedCall = (s: string) => ["completed", "converted", "no_show", "closed"].includes(s);
   const closedSignup = (s: string) => ["approved", "not_interested"].includes(s);
@@ -201,7 +199,10 @@ function OnboardingTracker() {
           </div>
           <button
             type="button"
-            onClick={() => void load()}
+            onClick={() => {
+              setLoading(true);
+              void load();
+            }}
             className="inline-flex items-center gap-2 self-start rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-bold text-[#512d7c] hover:bg-slate-50"
           >
             <RefreshCw size={14} className={loading ? "animate-spin" : ""} /> Refresh

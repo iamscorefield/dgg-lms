@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
@@ -51,7 +52,6 @@ export default function TutorOneToOnePage() {
   const [bookingBusy, setBookingBusy] = useState(false);
 
   async function loadOneToOne() {
-    setLoading(true);
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -151,10 +151,7 @@ export default function TutorOneToOnePage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadOneToOne();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadOneToOne);
 
   function startEditNotes(item: AssignmentItem) {
     setEditingAssignment(item);

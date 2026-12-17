@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
@@ -23,7 +24,6 @@ export default function AdminTutorsPage() {
   const [statusFilter, setStatusFilter] = useState<string>("all");
 
   async function loadTutors() {
-    setLoading(true);
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -81,10 +81,7 @@ export default function AdminTutorsPage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadTutors();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadTutors);
 
   const visibleTutors = tutors.filter((t) => {
     const st = t.status || "active";

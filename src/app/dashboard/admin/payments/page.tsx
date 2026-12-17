@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState, type ComponentType } from "react";
+import { useMemo, useState, type ComponentType } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
@@ -127,7 +128,6 @@ export default function AdminPaymentsPage() {
   const [updatingKey, setUpdatingKey] = useState<string | null>(null);
 
   async function loadPaymentsAndEnrollments() {
-    setLoading(true);
 
     const {
       data: { session },
@@ -326,10 +326,7 @@ export default function AdminPaymentsPage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadPaymentsAndEnrollments();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadPaymentsAndEnrollments);
 
   async function handleMarkPaid(item: UnifiedRecord) {
     if (item.sourceTable !== "enrollments") return;
@@ -429,7 +426,10 @@ export default function AdminPaymentsPage() {
 
           <button
             type="button"
-            onClick={loadPaymentsAndEnrollments}
+            onClick={() => {
+              setLoading(true);
+              void loadPaymentsAndEnrollments();
+            }}
             className="inline-flex items-center gap-2 self-start md:self-auto px-4 py-2 rounded-xl bg-white border border-slate-200 text-xs font-bold text-[#512d7c] hover:bg-purple-50 transition cursor-pointer"
           >
             <RefreshCw className="w-3.5 h-3.5" />

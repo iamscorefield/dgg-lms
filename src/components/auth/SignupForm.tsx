@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { createBrowser } from "@/lib/supabase-client";
 import { useRouter } from "next/navigation";
 import toast from "react-hot-toast";
@@ -49,10 +49,12 @@ export default function SignupForm({
   const [loading, setLoading] = useState(false);
   const router = useRouter();
 
-  // Keep form role in sync with page toggle
-  useEffect(() => {
+  // Keep form role in sync with the page toggle (adjusted during render).
+  const [syncedRole, setSyncedRole] = useState(initialRole);
+  if (syncedRole !== initialRole) {
+    setSyncedRole(initialRole);
     setRoleChoice(initialRole);
-  }, [initialRole]);
+  }
 
   const handleSignup = async (e: React.FormEvent) => {
     e.preventDefault();

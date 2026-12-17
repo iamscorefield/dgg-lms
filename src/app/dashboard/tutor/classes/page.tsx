@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
@@ -33,7 +34,6 @@ export default function TutorClassesPage() {
   const [typeFilter, setTypeFilter] = useState("all");
 
   async function loadClasses() {
-    setLoading(true);
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -125,10 +125,7 @@ export default function TutorClassesPage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadClasses();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadClasses);
 
   const filteredClasses = useMemo(() => {
     return classes.filter((item) => {

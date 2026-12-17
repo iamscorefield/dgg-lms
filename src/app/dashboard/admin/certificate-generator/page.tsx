@@ -1,7 +1,8 @@
 /* eslint-disable @next/next/no-img-element -- plain <img> on purpose: print layout sizes the logo with CSS. */
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { createBrowser } from "@/lib/supabase-client";
 import type { Database as DB } from "@/lib/database.types";
 import Sidebar from "@/components/Sidebar";
@@ -32,6 +33,11 @@ type LinkedStudent = {
 };
 
 const TYPE_LABEL: Record<string, string> = { prep: "Prep", business: "Business", main: "Main" };
+
+/** A fresh 8-digit certificate ID with the track prefix. */
+function newCertificateId(prefix: string) {
+  return `${prefix}${Math.floor(10000000 + Math.random() * 90000000)}`;
+}
 
 function formatLongDate(iso: string | null): string {
   const d = iso ? new Date(iso) : new Date();
@@ -64,17 +70,14 @@ export default function AdminCertificateGeneratorPage() {
   const [linked, setLinked] = useState<LinkedStudent | null>(null);
 
   const loadCandidates = useCallback(async () => {
-    setCandidatesLoading(true);
     const { data, error } = await createBrowser().rpc("admin_certificate_candidates");
     if (error) toast.error("Could not load students ready for certificates.");
     setCandidates(data ?? []);
     setCandidatesLoading(false);
   }, []);
 
-  useEffect(() => {
-    // Initial fetch of the "ready for certificate" queue.
-    void loadCandidates();
-  }, [loadCandidates]);
+  // Initial fetch of the "ready for certificate" queue.
+  useLoadOnMount(loadCandidates);
 
   const prepareFromCandidate = (c: Candidate) => {
     const type = (c.certificate_type as LinkedStudent["certificateType"]) ?? "main";
@@ -91,7 +94,7 @@ export default function AdminCertificateGeneratorPage() {
     );
     setInputDate(formatLongDate(c.completed_on));
     setInputScore(c.average_score != null ? Number(c.average_score).toFixed(2) : "");
-    setInputId(`${prefix}${Math.floor(10000000 + Math.random() * 90000000)}`);
+    setInputId(newCertificateId(prefix));
     // Evaluation fields start blank: only write what is true for this student.
     setInputAttendance("");
     setInputWeeklyBreakdown("");
@@ -298,9 +301,11 @@ export default function AdminCertificateGeneratorPage() {
     printWindow.document.close();
   };
 
-  const handleLogout = () => {
+  // Sign out for real, then a full page load so nothing signed-in stays in memory.
+  const handleLogout = async () => {
     toast.success("Logging out...");
-    window.location.href = "/";
+    await createBrowser().auth.signOut();
+    window.location.replace("/login");
   };
 
   return (
@@ -637,7 +642,10 @@ export default function AdminCertificateGeneratorPage() {
               </h2>
               <button
                 type="button"
-                onClick={() => void loadCandidates()}
+                onClick={() => {
+                  setCandidatesLoading(true);
+                  void loadCandidates();
+                }}
                 className="text-[10px] font-black uppercase tracking-widest text-[#512d7c] underline bg-transparent border-0 cursor-pointer"
               >
                 Refresh

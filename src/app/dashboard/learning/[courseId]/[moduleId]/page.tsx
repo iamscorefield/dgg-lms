@@ -452,18 +452,6 @@ export default function LearningModulePage() {
     loadData();
   }, [moduleId, stringModuleId, courseId, supabase]);
 
-  // Always calls the latest handler (current answers) without restarting the timer.
-  const onQuizTimeUp = useEffectEvent(() => handleAutoSubmitQuiz());
-
-  useEffect(() => {
-    if (!quizActive || timeLeft <= 0) {
-      if (timeLeft === 0 && quizActive) onQuizTimeUp();
-      return;
-    }
-    const timer = setTimeout(() => setTimeLeft(timeLeft - 1), 1000);
-    return () => clearTimeout(timer);
-  }, [quizActive, timeLeft]);
-
   // ── Step-by-step locks ─────────────────────────────────────────────
   // Lesson N opens only after Lesson N-1 is read AND its quiz is passed.
   // Quiz N opens only after Lesson N is read. Finished items can be reviewed
@@ -697,6 +685,18 @@ export default function LearningModulePage() {
       setSubmittingQuiz(false);
     }
   };
+
+  // Always calls the latest handler (current answers) without restarting the timer.
+  const onQuizTimeUp = useEffectEvent(() => handleAutoSubmitQuiz());
+
+  useEffect(() => {
+    if (!quizActive || timeLeft <= 0) {
+      if (timeLeft === 0 && quizActive) onQuizTimeUp();
+      return;
+    }
+    const timer = setTimeout(() => setTimeLeft(timeLeft - 1), 1000);
+    return () => clearTimeout(timer);
+  }, [quizActive, timeLeft]);
 
   const handleNextLesson = async () => {
     if (!progress) return;

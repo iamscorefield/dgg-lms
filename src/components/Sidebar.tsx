@@ -31,7 +31,8 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
 
   const handleLogout = async () => {
     await supabase.auth.signOut();
-    window.location.href = "/login";
+    // Full page load so nothing signed-in stays in memory.
+    window.location.replace("/login");
   };
 
   return (
@@ -302,7 +303,7 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                     onClick={async () => {
                       // Lock the parent PIN again, then back to "Who's learning?"
                       await fetch("/api/family/lock", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
-                      window.location.href = "/family";
+                      window.location.replace("/family");
                     }}
                     className="block w-full text-left py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition bg-transparent border-0 cursor-pointer"
                   >

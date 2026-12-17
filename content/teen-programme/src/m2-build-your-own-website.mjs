@@ -17,7 +17,7 @@ const main = (title, short, full, learn, age) => ({
   what_you_learn: learn,
 });
 
-export default {
+const course = {
   slug: "teen-build-your-own-website",
   title: "Build Your Own Website",
   nextCourse: "your next Main track, or keep building your site!",
@@ -792,3 +792,5 @@ export default {
     },
   ],
 };
+
+export default course;

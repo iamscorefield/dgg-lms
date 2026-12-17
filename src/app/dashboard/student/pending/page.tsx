@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import { createBrowser } from "@/lib/supabase-client";
 import {
@@ -47,12 +48,6 @@ export default function StudentPendingApprovalPage() {
   const [message, setMessage] = useState<string | null>(null);
 
   async function fetchProfileStatus(isManualRefresh = false) {
-    if (isManualRefresh) {
-      setChecking(true);
-      setMessage(null);
-      setError(null);
-    }
-
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -97,10 +92,7 @@ export default function StudentPendingApprovalPage() {
     setChecking(false);
   }
 
-  useEffect(() => {
-    fetchProfileStatus(false);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(() => fetchProfileStatus(false));
 
   async function handleAcceptTerms(e: React.FormEvent) {
     e.preventDefault();
@@ -406,7 +398,12 @@ export default function StudentPendingApprovalPage() {
                 <button
                   type="button"
                   disabled={checking}
-                  onClick={() => fetchProfileStatus(true)}
+                  onClick={() => {
+                    setChecking(true);
+                    setMessage(null);
+                    setError(null);
+                    void fetchProfileStatus(true);
+                  }}
                   className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-gray-300 bg-white hover:bg-gray-50 text-gray-800 text-xs sm:text-sm font-semibold transition cursor-pointer"
                 >
                   <RefreshCw

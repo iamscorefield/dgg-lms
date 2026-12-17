@@ -34,9 +34,12 @@ function MentorshipRequestForm() {
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  useEffect(() => {
+  // Follow the ?track= link if it changes (adjusted during render).
+  const [syncedTrack, setSyncedTrack] = useState(trackParam);
+  if (syncedTrack !== trackParam) {
+    setSyncedTrack(trackParam);
     setTrackSlug(trackParam);
-  }, [trackParam]);
+  }
 
   useEffect(() => {
     async function loadTutor() {

@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
@@ -50,7 +51,6 @@ export default function TutorCommunityPage() {
   const [posting, setPosting] = useState(false);
 
   async function loadTutorCommunity() {
-    setLoading(true);
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -140,10 +140,7 @@ export default function TutorCommunityPage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadTutorCommunity();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadTutorCommunity);
 
   async function handleTutorReply(e: React.FormEvent) {
     e.preventDefault();

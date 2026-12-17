@@ -51,7 +51,8 @@ export default function FamilyPicker({
 
   async function signOutToLogin() {
     await createBrowser().auth.signOut();
-    window.location.href = "/login";
+    // Full page load so nothing signed-in stays in memory.
+    window.location.replace("/login");
   }
 
   async function forgetDevice() {

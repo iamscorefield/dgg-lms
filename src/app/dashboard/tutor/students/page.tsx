@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
@@ -40,6 +41,11 @@ type SessionRecord = {
   status: string;
 };
 
+/** Tomorrow as YYYY-MM-DD (UTC), the default date for a new session. */
+function tomorrowIsoDate() {
+  return new Date(Date.now() + 86400000).toISOString().slice(0, 10);
+}
+
 export default function TutorAssignedStudentsPage() {
   const router = useRouter();
   const supabase = createBrowser();
@@ -63,7 +69,6 @@ export default function TutorAssignedStudentsPage() {
   const [savingSession, setSavingSession] = useState(false);
 
   async function loadAssignedData() {
-    setLoading(true);
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -171,15 +176,10 @@ export default function TutorAssignedStudentsPage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadAssignedData();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadAssignedData);
 
   function openScheduleModal(row: AssignedStudentRow) {
-    const tomorrow = new Date(Date.now() + 86400000)
-      .toISOString()
-      .slice(0, 10);
+    const tomorrow = tomorrowIsoDate();
     setScheduleStudent(row);
     setScheduledDate(tomorrow);
     setScheduledTime("10:00");

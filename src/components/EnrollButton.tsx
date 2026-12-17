@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
 import { track, trackLabel } from "@/lib/analytics";
@@ -50,6 +51,7 @@ export function EnrollButton({
   label,
 }: EnrollButtonProps) {
   const [processing, setProcessing] = useState(false);
+  const router = useRouter();
 
   async function handleClick() {
     if (processing) return;
@@ -113,7 +115,7 @@ export function EnrollButton({
           return;
         }
         toast.success("Enrolled successfully!");
-        window.location.href = `/dashboard/learning/${courseId}`;
+        router.push(`/dashboard/learning/${courseId}`);
         return;
       }
 
@@ -193,7 +195,7 @@ export function EnrollButton({
                 "Payment received. Access will unlock within a minute; refresh if needed."
               );
             }
-            window.location.href = `/dashboard/learning/${courseId}`;
+            router.push(`/dashboard/learning/${courseId}`);
           });
         },
         onClose: () => {

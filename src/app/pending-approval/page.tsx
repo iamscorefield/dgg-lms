@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import { createBrowser } from "@/lib/supabase-client";
 import {
@@ -45,12 +46,6 @@ export default function TutorPendingApprovalPage() {
   const [message, setMessage] = useState<string | null>(null);
 
   async function fetchTutorStatus(isManualRefresh = false) {
-    if (isManualRefresh) {
-      setChecking(true);
-      setMessage(null);
-      setError(null);
-    }
-
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -105,10 +100,7 @@ export default function TutorPendingApprovalPage() {
     setChecking(false);
   }
 
-  useEffect(() => {
-    fetchTutorStatus(false);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(() => fetchTutorStatus(false));
 
   async function handleAcceptTutorTerms(e: React.FormEvent) {
     e.preventDefault();
@@ -427,7 +419,12 @@ export default function TutorPendingApprovalPage() {
                 <button
                   type="button"
                   disabled={checking}
-                  onClick={() => fetchTutorStatus(true)}
+                  onClick={() => {
+                    setChecking(true);
+                    setMessage(null);
+                    setError(null);
+                    void fetchTutorStatus(true);
+                  }}
                   className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-gray-300 bg-white hover:bg-gray-50 text-gray-800 text-xs sm:text-sm font-semibold transition cursor-pointer"
                 >
                   <RefreshCw

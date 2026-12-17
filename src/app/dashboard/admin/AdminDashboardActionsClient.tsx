@@ -1,6 +1,8 @@
 // src/app/dashboard/admin/AdminDashboardActionsClient.tsx
 "use client";
 
+import { useRouter } from "next/navigation";
+
 type Course = {
   id: number;
   title: string;
@@ -40,6 +42,7 @@ export default function AdminDashboardActionsClient({
   courses,
   applications,
 }: Props) {
+  const router = useRouter();
   return (
     <div className="space-y-12">
       {/* Courses section */}
@@ -52,7 +55,7 @@ export default function AdminDashboardActionsClient({
             className="self-start rounded-full bg-[#f2b42c] px-6 py-3 text-sm font-bold text-black hover:bg-[#e0a51a]"
             onClick={() => {
               // change this route if your "add course" page is different
-              window.location.href = "/dashboard/admin/courses/new";
+              router.push("/dashboard/admin/courses/new");
             }}
           >
             Add New Course
@@ -95,7 +98,7 @@ export default function AdminDashboardActionsClient({
                       <button
                         className="text-sm font-medium text-[#512d7c] hover:underline"
                         onClick={() =>
-                          (window.location.href = `/dashboard/admin/courses/${course.id}/edit`)
+                          router.push(`/dashboard/admin/courses/${course.id}/edit`)
                         }
                       >
                         Edit

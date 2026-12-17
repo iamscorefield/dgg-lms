@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
@@ -48,7 +49,6 @@ export default function TutorPeerSessionsPage() {
   const [creating, setCreating] = useState(false);
 
   async function loadPeerSessions() {
-    setLoading(true);
     const {
       data: { session },
     } = await supabase.auth.getSession();
@@ -104,10 +104,7 @@ export default function TutorPeerSessionsPage() {
     setLoading(false);
   }
 
-  useEffect(() => {
-    loadPeerSessions();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  useLoadOnMount(loadPeerSessions);
 
   async function handleCreateSession(e: React.FormEvent) {
     e.preventDefault();

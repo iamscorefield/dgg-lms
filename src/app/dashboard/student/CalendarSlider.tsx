@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import { useLoadWhen } from "@/lib/use-load";
 import { format, addDays, startOfWeek, isSameDay } from "date-fns";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
@@ -21,8 +22,8 @@ export default function CalendarSlider() {
   const supabase = createBrowser();
   const [selectedDate, setSelectedDate] = useState<Date>(new Date());
   const [currentWeekStart, setCurrentWeekStart] = useState<Date>(startOfWeek(new Date()));
-  const [currentTime, setCurrentTime] = useState<string>("");
-  const [loading, setLoading] = useState(false);
+  const [currentTime, setCurrentTime] = useState<string>(() => format(new Date(), "hh:mm:ss a"));
+  const [loading, setLoading] = useState(true);
 
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [editingIndex, setEditingIndex] = useState<number | null>(null);
@@ -44,13 +45,11 @@ export default function CalendarSlider() {
   const [scheduleGrid, setScheduleGrid] = useState<StudySlot[]>(defaultBlueprint());
 
   useEffect(() => {
-    setCurrentTime(format(new Date(), "hh:mm:ss a"));
     const timer = setInterval(() => setCurrentTime(format(new Date(), "hh:mm:ss a")), 1000);
     return () => clearInterval(timer);
   }, []);
 
   const fetchDaySchedule = useCallback(async (dateTarget: Date) => {
-    setLoading(true);
     const dateString = format(dateTarget, "yyyy-MM-dd");
 
     try {
@@ -100,9 +99,7 @@ export default function CalendarSlider() {
     }
   }, [supabase]);
 
-  useEffect(() => {
-    fetchDaySchedule(selectedDate);
-  }, [selectedDate, fetchDaySchedule]);
+  useLoadWhen(() => fetchDaySchedule(selectedDate), selectedDate.getTime());
 
   const handleOpenModifier = (index: number) => {
     const slot = scheduleGrid[index];
@@ -246,7 +243,7 @@ export default function CalendarSlider() {
           </p>
         </div>
         <div className="bg-slate-900 text-white font-mono text-xs px-4 py-2 rounded-2xl shadow-inner tracking-wider self-start sm:self-center">
-          🕒 TIME ZONE CLOCK: <span className="text-[#f2b42c] font-black">{currentTime || "Loading Ticker..."}</span>
+          🕒 TIME ZONE CLOCK: <span className="text-[#f2b42c] font-black" suppressHydrationWarning>{currentTime}</span>
         </div>
       </div>
 
@@ -262,7 +259,11 @@ export default function CalendarSlider() {
           return (
             <button
               key={day.toString()}
-              onClick={() => setSelectedDate(day)}
+              onClick={() => {
+                if (isSelected) return;
+                setLoading(true);
+                setSelectedDate(day);
+              }}
               className={`flex flex-col items-center justify-center p-3.5 rounded-2xl transition-all border-0 cursor-pointer ${
                 isSelected ? "bg-[#512d7c] text-white shadow-xl scale-105" : "bg-slate-50 text-gray-600 hover:bg-slate-100"
               }`}
