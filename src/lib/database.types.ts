@@ -925,6 +925,8 @@ isOneToOne: false
               "basic_done": boolean,"certificate_type": string,"completed_on": string,"course_id": number,"course_title": string,"has_access": boolean,"is_complete": boolean,"items_done": number,"items_total": number,"ledger_average_score": number,"ledger_completion_date": string,"ledger_course_scope": string,"ledger_full_name": string,"ledger_id": string,"ledger_track_name": string,"standard_done": boolean,"started_on": string,"tier": string
             }[]
                            },
+"lesson_outline": { Args: { p_course_id: number }; Returns: { module_id: string; lesson_number: number; slide_index: number; slide_title: string }[] }
+"my_module_access": { Args: { p_module_id: string }; Returns: boolean }
 "submit_quiz": { Args: { p_module_id: string; p_lesson_number: number; p_answers: Json }; Returns: Json }
 "get_my_peer_group":
 { Args: Record<PropertyKey, never>; Returns: {

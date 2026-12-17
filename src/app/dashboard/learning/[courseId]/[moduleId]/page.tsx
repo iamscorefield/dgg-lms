@@ -340,6 +340,15 @@ export default function LearningModulePage() {
           }
         }
 
+        // The database decides who may study this module (payment, tier, teen
+        // rules); lessons won't load without it, so say why instead.
+        if (!isAdmin) {
+          const { data: canStudy } = await supabase.rpc("my_module_access", { p_module_id: stringModuleId });
+          if (!canStudy) {
+            throw new Error("This course isn't unlocked on your account yet. Go to My Courses to see how to get access.");
+          }
+        }
+
         // Modules open in order: the previous module must be fully finished
         // (all lessons read and all quizzes passed).
         setLockedByOrder(false);

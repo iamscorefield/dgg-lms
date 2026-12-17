@@ -2,13 +2,9 @@
 "use client";
 import Link from "next/link";
 
-import { useState, useEffect, useRef, FormEvent } from "react";
-import { createClient } from "@supabase/supabase-js";
-
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || "";
-const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "";
-const supabase =
-  supabaseUrl && supabaseAnonKey ? createClient(supabaseUrl, supabaseAnonKey) : null;
+import { useState, useEffect, useRef } from "react";
+import CourseSearch, { type SearchCourse } from "@/components/CourseSearch";
+import type { PopupCourse } from "@/app/api/popup-courses/route";
 
 interface NavCourseLink {
   name: string;
@@ -16,75 +12,53 @@ interface NavCourseLink {
   isAction?: boolean;
 }
 
-// Fallback lists aligned with your updated catalog & quick actions
+// Used until /api/popup-courses answers (and if it fails). Same courses and course pages.
 const fallbackFreeCoursesList: NavCourseLink[] = [
-  {
-    name: "Everyday Workspace Productivity Tools: Complete Guide to Microsoft Office & Google Apps",
-    path: "/signup?track=free",
-  },
-  {
-    name: "Computer Basics for Beginners: Understanding Hardware, Software & Everyday Operations",
-    path: "/signup?track=free",
-  },
-  {
-    name: "Mastering the Internet & Web Browsers: Unlocking Browser Features, Privacy, Settings, Safety & Online Navigation",
-    path: "/signup?track=free",
-  },
-  {
-    name: "Introduction to AI, Smart Online Research & Digital Opportunities",
-    path: "/signup?track=free",
-  },
+  { name: "Introduction to AI, Smart Online Research & Digital Opportunities", path: "/courses/introduction-to-ai-smart-online-research-and-digital-opportunities" },
+  { name: "Mastering the Internet & Web Browsers", path: "/courses/mastering-the-internet-and-web-browsers" },
+  { name: "Everyday Workspace Productivity Tools", path: "/courses/everyday-workspace-productivity-tools" },
+  { name: "Computer Basics for Beginners", path: "/courses/computer-basics-for-beginners" },
   { name: "Explore All Free Resources", path: "/signup?track=free", isAction: true },
 ];
 
 const fallbackPrepCoursesList: NavCourseLink[] = [
-  {
-    name: "Complete Digital & Computer Foundations: Basics, Keyboard Mastery, Browsers & Office",
-    path: "/signup?track=prep",
-  },
-  {
-    name: "Smart Online Learning & Navigating Digital Career Paths in Nigeria",
-    path: "/signup?track=prep",
-  },
-  {
-    name: "Digital Mindset, Discipline, Communication & Goal Setting",
-    path: "/signup?track=prep",
-  },
-  {
-    name: "Portfolio Building, Starting From Zero, Interviews & Online Opportunities",
-    path: "/signup?track=prep",
-  },
+  { name: "Portfolio Building, Starting From Zero, Interviews & Online Opportunities", path: "/courses/portfolio-building-starting-from-zero-interviews-and-online-opportunities" },
+  { name: "Digital Mindset, Discipline, Communication & Goal Setting", path: "/courses/digital-mindset-discipline-communication-and-goal-setting" },
+  { name: "Smart Online Learning & Navigating Digital Career Paths", path: "/courses/smart-online-learning-and-navigating-digital-career-paths" },
+  { name: "Complete Digital & Computer Foundations", path: "/courses/complete-digital-and-computer-foundations" },
   { name: "Start your Prep Journey", path: "/signup?track=prep", isAction: true },
 ];
 
 const fallbackBusinessCoursesList: NavCourseLink[] = [
-  {
-    name: "Get To Know Legal Registration of Business in Nigeria (CAC, FIRS)",
-    path: "/signup?track=business",
-  },
-  {
-    name: "Advanced Business Registration & Corporate Entity Setup Sprints",
-    path: "/signup?track=business",
-  },
-  {
-    name: "Annual Returns, Compliance & Regulatory Filings",
-    path: "/signup?track=business",
-  },
-  {
-    name: "Business Operations, Planning, Pitch Deck & Scale Frameworks",
-    path: "/signup?track=business",
-  },
+  { name: "Get To Know Legal Registration of Business in Nigeria (Guide to CAC, NRS & Others)", path: "/courses/get-to-know-legal-registration-of-business-in-nigeria-guide-to-cac-nrs-and-others" },
+  { name: "Business Operations, Planning, Pitch Deck & Scale Frameworks", path: "/courses/business-operations-planning-pitch-deck-and-scale-frameworks" },
+  { name: "Advanced Business Registration & Corporate Entity Setup Sprints", path: "/courses/advanced-business-registration-and-corporate-entity-setup-sprints" },
+  { name: "Annual Returns, Compliance & Regulatory Filings", path: "/courses/annual-returns-compliance-and-regulatory-filings" },
   { name: "Explore Business Startup Hub", path: "/signup?track=business", isAction: true },
 ];
 
 const fallbackMainCoursesList: NavCourseLink[] = [
-  { name: "Full-Stack Web & Cloud Systems Engineering", path: "/signup?track=advance-skills" },
-  { name: "Applied Data Analytics, Reporting & Workflow Automation", path: "/signup?track=advance-skills" },
-  { name: "Digital Marketing & SEO", path: "/signup?track=advance-skills" },
-  { name: "Admin Virtual Assistant", path: "/signup?track=advance-skills" },
-  { name: "Project Management Professional", path: "/signup?track=advance-skills" },
-  { name: "UI/UX Design Masterclass", path: "/signup?track=advance-skills" },
-  { name: "And many more specialized tracks...", path: "/signup?track=advance-skills", isAction: true },
+  { name: "Full Stack Software Engineering", path: "/courses/full-stack-software-engineering" },
+  { name: "UI/UX Design Mastery", path: "/courses/ui-ux-design-mastery" },
+  { name: "Commercial Graphics Design", path: "/courses/commercial-graphics-design" },
+  { name: "3D Design & Commercial Animation", path: "/courses/3d-design-and-commercial-animation" },
+  { name: "Data Analytics & Business Intelligence", path: "/courses/data-analytics-and-business-intelligence" },
+  { name: "Cyber Security & Ethical Defense", path: "/courses/cyber-security-and-ethical-defense" },
+  { name: "Digital Product Design", path: "/courses/digital-product-design" },
+  { name: "B2B/B2C Lead Generation & Consultative Sales Pitch", path: "/courses/b2b-b2c-lead-generation-and-consultative-sales-pitch" },
+  { name: "Executive Virtual Assistant & Remote Operations", path: "/courses/executive-virtual-assistant-and-remote-operations" },
+  { name: "Database Engineering & Administration", path: "/courses/database-engineering-and-administration" },
+  { name: "Social Media Management & Brand Growth", path: "/courses/social-media-management-and-brand-growth" },
+  { name: "Applied AI Mastery", path: "/courses/applied-ai-mastery" },
+  { name: "Brand Host, Media Presenter & Commercial Ambassador", path: "/courses/brand-host-media-presenter-and-commercial-ambassador" },
+  { name: "Modern Project Management", path: "/courses/modern-project-management" },
+  { name: "Full-Funnel Digital Marketing", path: "/courses/full-funnel-digital-marketing" },
+  { name: "Search Engine Optimization (SEO)", path: "/courses/search-engine-optimization-seo" },
+  { name: "E-commerce Store Development & Operations", path: "/courses/e-commerce-store-development-and-operations" },
+  { name: "Digital Business Analysis & Visual Intelligence", path: "/courses/digital-business-analysis-and-visual-intelligence" },
+  { name: "Applied Data Science & Knowledge Discovery", path: "/courses/applied-data-science-and-knowledge-discovery" },
+  { name: "Cloud Computing & DevOps Engineering", path: "/courses/cloud-computing-and-devops-engineering" },
+  { name: "Sign up for a career track", path: "/signup?track=advance-skills", isAction: true },
 ];
 
 const resourcesList = [
@@ -95,25 +69,13 @@ const resourcesList = [
   { name: "Certificate Verification", path: "/resources/certificate-verification" },
 ];
 
-function classifyCourseTrack(raw: string): "free" | "prep" | "business" | "main" {
-  const normalized = raw.toUpperCase();
-  if (normalized.includes("FREE")) return "free";
-  if (normalized.includes("PREP")) return "prep";
-  if (normalized.includes("BIZ") || normalized.includes("BUSINESS")) return "business";
-  return "main";
-}
-
-function buildSignupUrl(trackSlug: string, courseTitle: string): string {
-  return `/signup?track=${encodeURIComponent(trackSlug)}&course=${encodeURIComponent(courseTitle)}`;
-}
-
 export default function NavBar() {
   const [activeMenu, setActiveMenu] = useState<"courses" | "resources" | null>(null);
   const [expandedCategory, setExpandedCategory] = useState<
     "free" | "prep" | "business" | "main" | null
   >("free");
-  const [searchQuery, setSearchQuery] = useState("");
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
+  const [searchCourses, setSearchCourses] = useState<SearchCourse[]>([]);
 
   const [freeCoursesList, setFreeCoursesList] = useState<NavCourseLink[]>(fallbackFreeCoursesList);
   const [prepCoursesList, setPrepCoursesList] = useState<NavCourseLink[]>(fallbackPrepCoursesList);
@@ -137,87 +99,51 @@ export default function NavBar() {
   useEffect(() => {
     let isMounted = true;
 
+    // Published adult courses (same list as the course showcase). Menu items and
+    // search results open the course page itself, not sign-up.
     async function fetchRealCourses() {
-      if (!supabase) return;
-
       try {
-        const { data, error } = await supabase
-          .from("courses")
-          .select("*")
-          .order("created_at", { ascending: true });
+        const res = await fetch("/api/popup-courses");
+        if (!res.ok) return;
+        const { courses } = (await res.json()) as { courses: PopupCourse[] };
+        if (!isMounted || !Array.isArray(courses) || courses.length === 0) return;
 
-        if (error || !data || data.length === 0 || !isMounted) return;
+        setSearchCourses(
+          courses.map((c) => ({
+            slug: c.slug,
+            title: c.title,
+            trackName: c.trackName,
+            shortDescription: c.shortDescription,
+          }))
+        );
 
-        const grouped: Record<"free" | "prep" | "business" | "main", NavCourseLink[]> = {
-          free: [],
-          prep: [],
-          business: [],
-          main: [],
-        };
+        const linksFor = (type: PopupCourse["type"]) =>
+          courses.filter((c) => c.type === type).map((c) => ({ name: c.title, path: `/courses/${c.slug}` }));
+        const free = linksFor("free");
+        const prep = linksFor("prep");
+        const business = linksFor("business");
+        const main = linksFor("main");
 
-        for (const row of data as Record<string, unknown>[]) {
-          const title = String(row.title ?? "").trim();
-          if (!title) continue;
-          // Teen Programme courses are only for teens; never list them in the adult menu.
-          if (String(row.course_type ?? "").startsWith("teen_")) continue;
-
-          const rawTrack = String(
-            row.track ?? row.course_type ?? row.tier ?? row.category ?? ""
-          );
-          const bucket = classifyCourseTrack(rawTrack);
-
-          const trackParam =
-            bucket === "free"
-              ? "free"
-              : bucket === "prep"
-              ? "prep"
-              : bucket === "business"
-              ? "business"
-              : "advance-skills";
-
-          grouped[bucket].push({
-            name: title,
-            path: buildSignupUrl(trackParam, title),
-          });
+        if (free.length > 0) {
+          setFreeCoursesList([...free, { name: "Explore All Free Resources", path: "/signup?track=free", isAction: true }]);
         }
-
-        if (grouped.free.length > 0) {
-          setFreeCoursesList([
-            ...grouped.free,
-            { name: "Explore All Free Resources", path: "/signup?track=free", isAction: true },
-          ]);
+        if (prep.length > 0) {
+          setPrepCoursesList([...prep, { name: "Start your Prep Journey", path: "/signup?track=prep", isAction: true }]);
         }
-
-        if (grouped.prep.length > 0) {
-          setPrepCoursesList([
-            ...grouped.prep,
-            { name: "Start your Prep Journey", path: "/signup?track=prep", isAction: true },
-          ]);
-        }
-
-        if (grouped.business.length > 0) {
+        if (business.length > 0) {
           setBusinessCoursesList([
-            ...grouped.business,
-            {
-              name: "Explore Business Startup Hub",
-              path: "/signup?track=business",
-              isAction: true,
-            },
+            ...business,
+            { name: "Explore Business Startup Hub", path: "/signup?track=business", isAction: true },
           ]);
         }
-
-        if (grouped.main.length > 0) {
+        if (main.length > 0) {
           setMainCoursesList([
-            ...grouped.main,
-            {
-              name: "And many more specialized tracks...",
-              path: "/signup?track=advance-skills",
-              isAction: true,
-            },
+            ...main,
+            { name: "Sign up for a career track", path: "/signup?track=advance-skills", isAction: true },
           ]);
         }
       } catch {
-        // Keep fallback lists cleanly if network or table query fails
+        // Keep the fallback lists if the request fails.
       }
     }
 
@@ -226,13 +152,6 @@ export default function NavBar() {
       isMounted = false;
     };
   }, []);
-
-  const handleSearchSubmit = (e: FormEvent) => {
-    e.preventDefault();
-    if (searchQuery.trim()) {
-      window.location.href = `/signup?search=${encodeURIComponent(searchQuery)}`;
-    }
-  };
 
   return (
     <header className="fixed top-9 sm:top-10 left-0 right-0 bg-white shadow-md z-40 border-b border-slate-200/40 font-sans">
@@ -463,43 +382,14 @@ export default function NavBar() {
             </div>
 
             {/* DESKTOP SEARCH INPUT */}
-            <form
-              onSubmit={handleSearchSubmit}
-              className="hidden md:flex flex-1 relative items-center ml-2 max-w-xs"
-            >
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="What do you want to learn?"
-                className="w-full pl-4 pr-12 py-1.5 bg-slate-50 text-xs text-slate-800 placeholder-slate-400 font-medium border border-slate-200 rounded-full focus:outline-none focus:bg-white focus:border-[#512d7c] focus:ring-1 focus:ring-[#512d7c] transition-all"
-              />
-              <button
-                type="submit"
-                className="absolute right-1 p-1 bg-[#512d7c] hover:bg-[#3b215c] text-white rounded-full border-0 flex items-center justify-center cursor-pointer"
-              >
-                <svg
-                  className="w-3 h-3"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="3"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                  />
-                </svg>
-              </button>
-            </form>
+            <CourseSearch courses={searchCourses} placeholder="What do you want to learn?" variant="desktop" />
 
             {/* MOBILE SEARCH TOGGLE */}
             <button
               type="button"
               onClick={() => setMobileSearchOpen(!mobileSearchOpen)}
-              className="p-1.5 text-slate-500 hover:text-[#512d7c] bg-slate-50 hover:bg-purple-50 rounded-full border-0 cursor-pointer transition-colors"
-              aria-label="Toggle input panel"
+              className="md:hidden p-1.5 text-slate-500 hover:text-[#512d7c] bg-slate-50 hover:bg-purple-50 rounded-full border-0 cursor-pointer transition-colors"
+              aria-label="Search courses"
             >
               <svg
                 className="w-3.5 h-3.5"
@@ -537,33 +427,7 @@ export default function NavBar() {
         {/* MOBILE SEARCH OVERLAY */}
         {mobileSearchOpen && (
           <div className="pb-3 pt-1 border-t border-slate-100 animate-fade-in">
-            <form onSubmit={handleSearchSubmit} className="relative flex items-center w-full">
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search catalog tracks..."
-                className="w-full pl-4 pr-12 py-1.5 bg-slate-50 text-xs text-slate-800 border border-slate-200 rounded-xl focus:outline-none focus:bg-white focus:border-[#512d7c]"
-              />
-              <button
-                type="submit"
-                className="absolute right-1.5 p-1 bg-[#512d7c] text-white rounded-lg border-0 flex items-center justify-center"
-              >
-                <svg
-                  className="w-3 h-3"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="3"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-                  />
-                </svg>
-              </button>
-            </form>
+            <CourseSearch courses={searchCourses} placeholder="Search courses…" variant="mobile" />
           </div>
         )}
       </div>

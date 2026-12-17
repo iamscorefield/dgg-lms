@@ -117,11 +117,13 @@ export default async function LearningPage(
   const isPrecourse =
     cType === "precourse" || cType === "prep_course" || cType === "prep";
   const isBusiness = cType.includes("business");
+  // Not price: Prep and Business courses have price 0 because they are sold as
+  // packages, so price 0 does not mean free. (Same rule as the database's
+  // private.can_study, which is what actually guards the lessons.)
   const isFreeCourse =
-    course.is_free === true ||
-    Number(course.price) === 0 ||
-    cType.includes("free") ||
-    cType.includes("resource");
+    !isPrecourse &&
+    !isBusiness &&
+    (course.is_free === true || cType.includes("free") || cType.includes("resource"));
 
   const isMainTieredCourse = !isFreeCourse && !isPrecourse && !isBusiness && !isTeenCourse && !isAdmin;
 
@@ -182,27 +184,23 @@ export default async function LearningPage(
       .map((p) => String(p.module_id))
   );
 
-  // 6) Query lesson_slides and assessment_banks using module position index ("1", "2", etc.)
+  // 6) Lesson counts come from lesson_outline (titles only, so locked modules
+  // can still show how many lessons they have); quiz counts from assessment_banks.
+  // Both use the module position index ("1", "2", etc.).
+  const { data: outline } = await supabase.rpc("lesson_outline", { p_course_id: id });
   const modules: ModuleWithCounts[] = await Promise.all(
     rawModulesList.map(async (m, index) => {
       const moduleNumOneBased = index + 1;
       const moduleNumStr = String(moduleNumOneBased);
 
-      const [slidesRes, assessmentsRes] = await Promise.all([
-        supabase
-          .from("lesson_slides")
-          .select("lesson_number")
-          .eq("course_id", String(id))
-          .eq("module_id", moduleNumStr),
-        supabase
-          .from("assessment_banks")
-          .select("lesson_number")
-          .eq("course_id", String(id))
-          .eq("module_id", moduleNumStr),
-      ]);
+      const assessmentsRes = await supabase
+        .from("assessment_banks")
+        .select("lesson_number")
+        .eq("course_id", String(id))
+        .eq("module_id", moduleNumStr);
 
       const uniqueLessons = new Set(
-        (slidesRes.data || []).map((s) => s.lesson_number)
+        (outline || []).filter((s) => s.module_id === moduleNumStr).map((s) => s.lesson_number)
       );
       const uniqueAssessments = new Set(
         (assessmentsRes.data || []).map((a) => a.lesson_number)
