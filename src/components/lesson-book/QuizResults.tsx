@@ -1,7 +1,9 @@
 "use client";
 
 // Shown straight after a quiz is submitted: score, pass/fail and a
-// question-by-question review with the right answer and an explanation.
+// question-by-question review. The server only sends the right answers and
+// explanations after a pass; after a fail the review just marks each answer
+// right or wrong.
 
 import { ArrowRight, CheckCircle2, MessageSquareText, RotateCcw, Trophy, XCircle } from "lucide-react";
 import { optionOrder } from "@/lib/option-order";
@@ -13,6 +15,8 @@ export type ReviewQuestion = {
   options_array: string[] | null;
   correct_option_index: number | null;
   explanation: string | null;
+  /** From the server grader; null for written answers. */
+  is_correct?: boolean | null;
 };
 
 export type QuizResult = {
@@ -84,7 +88,9 @@ export default function QuizResults({
               {theoryCount > 0 && " Your written answers have been saved for your tutor to read."}
             </p>
             {!passed && (
-              <p className="mt-2 text-sm text-white/80">Read the explanations below, revisit the lesson book if you need to, then try again.</p>
+              <p className="mt-2 text-sm text-white/80">
+                See which answers you got wrong below, revisit the lesson book, then try again. The right answers and explanations show once you pass.
+              </p>
             )}
             <div className="mt-5 flex flex-wrap justify-center gap-2 sm:justify-start">
               {passed ? (
@@ -144,7 +150,7 @@ export default function QuizResults({
             );
           }
 
-          const right = answer === q.correct_option_index;
+          const right = q.is_correct ?? answer === q.correct_option_index;
           const options = q.options_array ?? [];
           return (
             <li key={q.id} className={`rounded-2xl bg-white p-5 shadow-sm ring-1 ${right ? "ring-emerald-200" : "ring-rose-200"}`}>
@@ -158,11 +164,12 @@ export default function QuizResults({
                   const opt = options[oi];
                   const isCorrect = oi === q.correct_option_index;
                   const isChosen = oi === answer;
+                  const chosenRight = isChosen && right;
                   return (
                     <li
                       key={oi}
                       className={`flex items-center justify-between gap-3 rounded-xl px-3 py-2 text-sm ${
-                        isCorrect
+                        isCorrect || chosenRight
                           ? "bg-emerald-50 font-semibold text-emerald-900 ring-1 ring-emerald-200"
                           : isChosen
                           ? "bg-rose-50 text-rose-900 ring-1 ring-rose-200"

@@ -58,11 +58,27 @@ type BankQuestion = {
   question_type: "objective" | "theory";
   question_text: string;
   options_array: string[] | null;
+  // Answers and explanations are never downloaded with the questions; the
+  // server returns them from submit_quiz only after a passed attempt.
   correct_option_index: number | null;
   explanation: string | null;
+  is_correct?: boolean | null;
 };
 
 const PASS_MARK = 80;
+
+/** What public.submit_quiz returns. review has answers/explanations only when passed. */
+type SubmitQuizResult = {
+  score: number;
+  correct: number;
+  total: number;
+  passed: boolean;
+  pass_mark: number;
+  advanced: boolean;
+  finished_module: boolean;
+  progress: Progress | null;
+  review: { question_id: number; correct: boolean | null; correct_option_index?: number | null; explanation?: string | null }[];
+};
 const SECONDS_PER_OBJECTIVE = 60;
 const SECONDS_PER_THEORY = 300;
 
@@ -406,10 +422,9 @@ export default function LearningModulePage() {
             .insert({
               user_id: user.id,
               module_id: stringModuleId,
+              // Quiz progress columns use their defaults; only submit_quiz can change them.
               current_lesson_index: 0,
-              current_assessment_index: 0,
               lessons_completed: false,
-              assessments_completed: false,
             })
             .select("*")
             .single();
@@ -576,7 +591,7 @@ export default function LearningModulePage() {
       
       const response = await supabase
         .from("assessment_banks")
-        .select("*")
+        .select("id, question_index, question_type, question_text, options_array")
         .eq("course_id", String(courseId))
         .eq("module_id", modNumStr)
         .eq("lesson_number", lessonTargetNumber)
@@ -592,6 +607,8 @@ export default function LearningModulePage() {
           ...q,
           question_type: q.question_type === "theory" ? "theory" : "objective",
           options_array: Array.isArray(q.options_array) ? (q.options_array as string[]) : null,
+          correct_option_index: null,
+          explanation: null,
         }));
         setQuizQuestions(questions);
         setStudentAnswers({});
@@ -621,55 +638,47 @@ export default function LearningModulePage() {
     setSubmittingQuiz(true);
 
     try {
-      const objectives = quizQuestions.filter((q) => q.question_type === "objective");
-      const correct = objectives.filter((q) => studentAnswers[q.id] === q.correct_option_index).length;
-      const score = objectives.length > 0 ? Math.round((correct / objectives.length) * 100) : 100;
-      const passed = score >= PASS_MARK;
-      const lessonNumber = activeQuizIndex + 1;
-      // Only passing the student's NEXT quiz moves progress; re-takes are practice.
-      const advances = passed && !!progress && !progress.assessments_completed && activeQuizIndex === passedCount;
-      const finishedModule = advances && activeQuizIndex + 1 >= assessments.length;
-
-      // Keep a record of every attempt (students see their history; tutors read written answers).
-      const { error: attemptError } = await supabase.from("quiz_attempts").insert({
-        course_id: String(courseId),
-        module_id: derivedModuleNumberString,
-        lesson_number: lessonNumber,
-        score,
-        correct,
-        total_objective: objectives.length,
-        passed,
-        answers: quizQuestions.map((q) => ({
-          question_id: q.id,
-          type: q.question_type,
-          answer: studentAnswers[q.id] ?? null,
-          correct: q.question_type === "objective" ? studentAnswers[q.id] === q.correct_option_index : null,
-        })),
+      // Graded on the server: it saves the attempt, moves quiz progress on if
+      // this was the student's current quiz, and only reveals the right
+      // answers after a pass.
+      const { data, error: submitError } = await supabase.rpc("submit_quiz", {
+        p_module_id: stringModuleId,
+        p_lesson_number: activeQuizIndex + 1,
+        p_answers: studentAnswers,
       });
-      if (attemptError) console.error("Could not save quiz attempt:", attemptError.message);
+      if (submitError || !data) throw new Error(submitError?.message ?? "No result");
+      const graded = data as unknown as SubmitQuizResult;
+      const review = new Map(graded.review.map((r) => [r.question_id, r]));
+      const finishedModule = graded.finished_module;
 
-      if (advances && progress) {
+      if (graded.advanced && graded.progress) {
         setViewQuizIndex(null);
         setViewLessonIndex(null);
+        setProgress(graded.progress);
         if (finishedModule) {
           // Certificates are issued by an admin, never by the browser; this only records completion.
-          await updateProgress({ current_assessment_index: assessments.length - 1, assessments_completed: true });
           await syncEnrollmentLedger(true, currentLesson ? String(currentLesson.id) : "final_node");
           void trackCourseCompleteIfDone();
-        } else {
-          await updateProgress({ current_assessment_index: activeQuizIndex + 1 });
         }
       }
 
       setQuizActive(false);
       setQuizResult({
-        score,
-        correct,
-        total: objectives.length,
-        passed,
+        score: graded.score,
+        correct: graded.correct,
+        total: graded.total,
+        passed: graded.passed,
         finishedModule,
-        passMark: PASS_MARK,
-        questions: quizQuestions,
+        passMark: graded.pass_mark ?? PASS_MARK,
+        questions: quizQuestions.map((q) => {
+          const r = review.get(q.id);
+          return {
+            ...q,
+            is_correct: r?.correct ?? null,
+            correct_option_index: r?.correct_option_index ?? null,
+            explanation: r?.explanation ?? null,
+          };
+        }),
         answers: studentAnswers,
       });
       window.scrollTo({ top: 0, behavior: "smooth" });
