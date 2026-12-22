@@ -11,6 +11,7 @@ import {
   StudentStatusValue,
 } from "@/components/admin/StudentRowClient";
 import { Search, Users, CheckCircle2, Clock, FileSignature } from "lucide-react";
+import toast from "react-hot-toast";
 
 type StudentRow = StudentRowClientProps["student"];
 
@@ -22,6 +23,10 @@ export default function AdminStudentsPage() {
   const [students, setStudents] = useState<StudentRow[]>([]);
   const [search, setSearch] = useState("");
   const [statusFilter, setStatusFilter] = useState<string>("all");
+  const [selected, setSelected] = useState<Set<string>>(new Set());
+  const [bulkOpen, setBulkOpen] = useState(false);
+  const [bulkText, setBulkText] = useState("");
+  const [bulkDeleting, setBulkDeleting] = useState(false);
 
   async function loadStudents() {
     const {
@@ -93,6 +98,60 @@ export default function AdminStudentsPage() {
       (s.email || "").toLowerCase().includes(q)
     );
   });
+
+  const allShownSelected =
+    visibleStudents.length > 0 && visibleStudents.every((s) => selected.has(s.id));
+  function toggleOne(id: string, on: boolean) {
+    setSelected((prev) => {
+      const next = new Set(prev);
+      if (on) next.add(id);
+      else next.delete(id);
+      return next;
+    });
+  }
+  function toggleAllShown(on: boolean) {
+    setSelected((prev) => {
+      const next = new Set(prev);
+      for (const s of visibleStudents) {
+        if (on) next.add(s.id);
+        else next.delete(s.id);
+      }
+      return next;
+    });
+  }
+  async function deleteSelected() {
+    const ids = [...selected];
+    setBulkDeleting(true);
+    try {
+      let removed = 0;
+      const failed: string[] = [];
+      // The server takes up to 50 accounts per request.
+      for (let i = 0; i < ids.length; i += 50) {
+        const res = await fetch("/api/admin/students/delete", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ userIds: ids.slice(i, i + 50), confirm: bulkText.trim() }),
+        });
+        const body = (await res.json().catch(() => ({}))) as {
+          error?: string;
+          removed?: number;
+          failed?: { id: string; error?: string }[];
+        };
+        if (!res.ok && !body.failed) throw new Error(body.error || "Could not delete the accounts.");
+        removed += body.removed ?? 0;
+        failed.push(...(body.failed ?? []).map((f) => f.error || "failed"));
+      }
+      if (failed.length) toast.error(`${failed.length} could not be deleted: ${failed[0]}`);
+      if (removed) toast.success(`Deleted ${removed} account${removed === 1 ? "" : "s"}.`);
+      setBulkOpen(false);
+      setSelected(new Set());
+      await loadStudents();
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Could not delete the accounts.");
+    } finally {
+      setBulkDeleting(false);
+    }
+  }
 
   const activeCount = students.filter(
     (s) => (s.status || "active") === "active"
@@ -203,6 +262,101 @@ export default function AdminStudentsPage() {
           </button>
         </div>
 
+        {selected.size > 0 && (
+          <div className="sticky top-2 z-30 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-red-200 bg-red-50 px-4 py-3">
+            <p className="text-sm font-bold text-red-800">
+              {selected.size} account{selected.size === 1 ? "" : "s"} selected
+            </p>
+            <div className="flex gap-2">
+              <button
+                type="button"
+                onClick={() => setSelected(new Set())}
+                className="px-3 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700 cursor-pointer"
+              >
+                Clear
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  // Hand the picked students to the Messages composer (too many for a URL).
+                  sessionStorage.setItem("mail_to", JSON.stringify([...selected]));
+                  router.push("/dashboard/admin/messages?to=selected");
+                }}
+                className="px-3 py-2 rounded-xl border-0 bg-[#512d7c] hover:bg-[#3f2361] text-white text-xs font-bold cursor-pointer"
+              >
+                Message selected
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setBulkText("");
+                  setBulkOpen(true);
+                }}
+                className="px-3 py-2 rounded-xl border-0 bg-red-600 hover:bg-red-700 text-white text-xs font-bold cursor-pointer"
+              >
+                Delete selected
+              </button>
+            </div>
+          </div>
+        )}
+
+        {bulkOpen && (
+          <div
+            className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+            onClick={() => !bulkDeleting && setBulkOpen(false)}
+          >
+            <div
+              className="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 sm:p-8 text-left border border-red-100"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <h2 className="font-black text-lg text-red-700">
+                Delete {selected.size} account{selected.size === 1 ? "" : "s"}?
+              </h2>
+              <p className="mt-2 text-sm text-slate-700">
+                Each account is removed for good: login, profile, courses, progress, quiz results,
+                planner, messages and files. Parents&apos; children are deleted too. This can&apos;t
+                be undone.
+              </p>
+              <ul className="mt-3 max-h-32 overflow-y-auto text-xs text-slate-600 list-disc pl-5">
+                {students
+                  .filter((s) => selected.has(s.id))
+                  .map((s) => (
+                    <li key={s.id}>
+                      {s.full_name || "Unnamed"} ({s.email || s.role})
+                    </li>
+                  ))}
+              </ul>
+              <label className="block mt-4 text-xs font-bold text-slate-600">
+                Type DELETE to confirm
+                <input
+                  value={bulkText}
+                  onChange={(e) => setBulkText(e.target.value)}
+                  autoFocus
+                  className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-black focus:outline-none focus:ring-2 focus:ring-red-500"
+                />
+              </label>
+              <div className="mt-5 flex justify-end gap-2">
+                <button
+                  type="button"
+                  disabled={bulkDeleting}
+                  onClick={() => setBulkOpen(false)}
+                  className="px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700 cursor-pointer"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="button"
+                  disabled={bulkDeleting || bulkText.trim() !== "DELETE"}
+                  onClick={deleteSelected}
+                  className="px-4 py-2 rounded-xl border-0 bg-red-600 hover:bg-red-700 disabled:opacity-40 text-white text-xs font-bold cursor-pointer"
+                >
+                  {bulkDeleting ? "Deleting..." : "Delete for good"}
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+
         {loading ? (
           <div className="bg-white rounded-2xl border border-slate-200 p-8 text-sm text-gray-600">
             Loading students...
@@ -219,6 +373,15 @@ export default function AdminStudentsPage() {
               <table className="w-full min-w-[920px] border-collapse text-left text-sm">
                 <thead className="bg-slate-50 border-b border-slate-200 text-[#512d7c] font-black uppercase tracking-wider text-[10px]">
                   <tr>
+                    <th className="pl-4 py-4 w-8">
+                      <input
+                        type="checkbox"
+                        aria-label="Select all shown"
+                        checked={allShownSelected}
+                        onChange={(e) => toggleAllShown(e.target.checked)}
+                        className="h-4 w-4 accent-[#512d7c] cursor-pointer"
+                      />
+                    </th>
                     <th className="px-4 sm:px-6 py-4">Student &amp; Email</th>
                     <th className="px-4 py-4">Joined</th>
                     <th className="px-4 py-4">Last Login</th>
@@ -234,6 +397,8 @@ export default function AdminStudentsPage() {
                       key={s.id}
                       student={s}
                       onUpdated={loadStudents}
+                      selected={selected.has(s.id)}
+                      onSelect={(on) => toggleOne(s.id, on)}
                     />
                   ))}
                 </tbody>

@@ -69,35 +69,23 @@ async function wipeUser(db: Db, userId: string) {
     }));
 }
 
-export async function POST(req: Request) {
-  const guard = await requireAdmin();
-  if (!guard.ok) return guard.response;
+type Outcome = { id: string; ok: boolean; removed: number; error?: string };
 
-  const body = (await req.json().catch(() => null)) as { userId?: string; confirm?: string } | null;
-  const userId = body?.userId ?? "";
-  if (!UUID.test(userId)) return NextResponse.json({ error: "Invalid user." }, { status: 400 });
-  if (body?.confirm !== "DELETE") {
-    return NextResponse.json({ error: "Type DELETE to confirm." }, { status: 400 });
-  }
-  if (userId === guard.user.id) {
-    return NextResponse.json({ error: "You can't delete your own account." }, { status: 400 });
-  }
+async function deleteAccount(db: Db, adminId: string, userId: string): Promise<Outcome> {
+  if (!UUID.test(userId)) return { id: userId, ok: false, removed: 0, error: "Invalid user." };
+  if (userId === adminId) return { id: userId, ok: false, removed: 0, error: "You can't delete your own account." };
 
-  const db = createAdminClient();
   const { data: target } = await db.from("profiles").select("id, role").eq("id", userId).maybeSingle();
-  if (!target) return NextResponse.json({ error: "Account not found." }, { status: 404 });
+  if (!target) return { id: userId, ok: false, removed: 0, error: "Account not found." };
   if (!DELETABLE.has(String(target.role))) {
-    return NextResponse.json(
-      { error: "Only student, parent, teen or pending tutor accounts can be deleted here." },
-      { status: 403 }
-    );
+    return { id: userId, ok: false, removed: 0, error: "Only student, parent, teen or pending tutor accounts can be deleted here." };
   }
 
   // A parent's children go first (teen rows block deleting the parent).
   const childIds: string[] = [];
   if (target.role === "parent") {
     const { data: kids, error } = await db.from("teen_profiles").select("user_id").eq("parent_id", userId);
-    if (error) return NextResponse.json({ error: "Could not load this parent's children." }, { status: 500 });
+    if (error) return { id: userId, ok: false, removed: 0, error: "Could not load this parent's children." };
     childIds.push(...(kids ?? []).map((k) => k.user_id));
   }
 
@@ -112,22 +100,60 @@ export async function POST(req: Request) {
   } catch (e) {
     const msg = e instanceof Error ? e.message : String(e);
     console.error("Account delete failed", userId, msg);
-    await logAudit(guard.user.id, "account_delete_failed", { type: "profile", id: userId }, {
+    await logAudit(adminId, "account_delete_failed", { type: "profile", id: userId }, {
       role: target.role,
       deleted_so_far: done.length,
       error: msg.slice(0, 300),
     });
-    return NextResponse.json(
-      { error: `Delete stopped part-way (${done.length} of ${childIds.length + 1} accounts removed). Please try again.` },
-      { status: 500 }
-    );
+    return {
+      id: userId,
+      ok: false,
+      removed: done.length,
+      error: `Delete stopped part-way (${done.length} of ${childIds.length + 1} accounts removed). Please try again.`,
+    };
   }
 
-  await logAudit(guard.user.id, "account_deleted", { type: "profile", id: userId }, {
+  await logAudit(adminId, "account_deleted", { type: "profile", id: userId }, {
     role: target.role,
     children_deleted: childIds.length,
     payments: payments as never,
   });
+  return { id: userId, ok: true, removed: done.length };
+}
 
-  return NextResponse.json({ ok: true, removed: done.length });
+const MAX_PER_REQUEST = 50;
+
+export async function POST(req: Request) {
+  const guard = await requireAdmin();
+  if (!guard.ok) return guard.response;
+
+  const body = (await req.json().catch(() => null)) as
+    | { userId?: string; userIds?: string[]; confirm?: string }
+    | null;
+  if (body?.confirm !== "DELETE") {
+    return NextResponse.json({ error: "Type DELETE to confirm." }, { status: 400 });
+  }
+  const ids = [...new Set(Array.isArray(body.userIds) ? body.userIds : body.userId ? [body.userId] : [])]
+    .filter((x): x is string => typeof x === "string");
+  if (!ids.length) return NextResponse.json({ error: "No accounts selected." }, { status: 400 });
+  if (ids.length > MAX_PER_REQUEST) {
+    return NextResponse.json({ error: `Delete at most ${MAX_PER_REQUEST} accounts at a time.` }, { status: 400 });
+  }
+
+  const db = createAdminClient();
+  const results: Outcome[] = [];
+  for (const id of ids) results.push(await deleteAccount(db, guard.user.id, id));
+
+  const failed = results.filter((r) => !r.ok);
+  const removed = results.reduce((n, r) => n + r.removed, 0);
+  if (ids.length === 1 && failed.length) {
+    const status = failed[0].error === "Account not found." ? 404 : failed[0].error?.startsWith("Only") ? 403 : 400;
+    return NextResponse.json({ error: failed[0].error, removed }, { status: failed[0].removed ? 500 : status });
+  }
+  return NextResponse.json({
+    ok: failed.length === 0,
+    removed,
+    deleted: results.filter((r) => r.ok).map((r) => r.id),
+    failed: failed.map((r) => ({ id: r.id, error: r.error })),
+  });
 }

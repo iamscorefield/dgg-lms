@@ -28,9 +28,11 @@ export type StudentRowClientProps = {
     role?: string | null;
   };
   onUpdated?: () => void;
+  selected?: boolean;
+  onSelect?: (checked: boolean) => void;
 };
 
-export function StudentRowClient({ student, onUpdated }: StudentRowClientProps) {
+export function StudentRowClient({ student, onUpdated, selected = false, onSelect }: StudentRowClientProps) {
   const supabase = createBrowser();
   // True in the browser, false while server rendering (portals need document).
   const mounted = useSyncExternalStore(noopSubscribe, () => true, () => false);
@@ -302,7 +304,16 @@ export function StudentRowClient({ student, onUpdated }: StudentRowClientProps) 
 
   return (
     <>
-      <tr className="border-t last:border-b-0 hover:bg-purple-50/20 transition-colors">
+      <tr className={`border-t last:border-b-0 hover:bg-purple-50/20 transition-colors ${selected ? "bg-red-50/40" : ""}`}>
+        <td className="pl-4 py-4 w-8">
+          <input
+            type="checkbox"
+            aria-label={`Select ${student.full_name || student.email || "student"}`}
+            checked={selected}
+            onChange={(e) => onSelect?.(e.target.checked)}
+            className="h-4 w-4 accent-[#512d7c] cursor-pointer"
+          />
+        </td>
         <td className="px-4 sm:px-6 py-4 whitespace-nowrap">
           <div className="flex items-center gap-3">
             {student.avatar_url ? (

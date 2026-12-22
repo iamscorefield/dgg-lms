@@ -14,15 +14,31 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
   // Teen Programme learners get their own, smaller menu.
   const [isTeen, setIsTeen] = useState(roleProp === "teen");
   const role: Role = isTeen ? "teen" : roleProp;
+  // Unread admin mail: replies waiting for admins, new messages for students.
+  const [unreadMail, setUnreadMail] = useState(0);
 
   useEffect(() => {
-    if (roleProp !== "student") return;
+    if (roleProp !== "student" && roleProp !== "admin") return;
     let cancelled = false;
     (async () => {
       const { data: auth } = await supabase.auth.getUser();
       if (!auth.user) return;
+      if (roleProp === "admin") {
+        const { count } = await supabase
+          .from("mail_threads")
+          .select("id", { count: "exact", head: true })
+          .eq("admin_unread", true);
+        if (!cancelled) setUnreadMail(count ?? 0);
+        return;
+      }
       const { data } = await supabase.from("profiles").select("role").eq("id", auth.user.id).maybeSingle();
       if (!cancelled && data?.role === "teen") setIsTeen(true);
+      const { count } = await supabase
+        .from("mail_threads")
+        .select("id", { count: "exact", head: true })
+        .eq("student_id", auth.user.id)
+        .eq("student_unread", true);
+      if (!cancelled) setUnreadMail(count ?? 0);
     })();
     return () => {
       cancelled = true;
@@ -89,6 +105,17 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     My Dashboard
+                  </a>
+                  <a
+                    href="/dashboard/student/messages"
+                    className="flex items-center justify-between py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    <span>Messages</span>
+                    {unreadMail > 0 && (
+                      <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
+                        {unreadMail}
+                      </span>
+                    )}
                   </a>
                   <a
                     href="/dashboard/prep/intro"
@@ -360,6 +387,17 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     Manage Students
+                  </a>
+                  <a
+                    href="/dashboard/admin/messages"
+                    className="flex items-center justify-between py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    <span>Messages</span>
+                    {unreadMail > 0 && (
+                      <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
+                        {unreadMail}
+                      </span>
+                    )}
                   </a>
                   <a
                     href="/dashboard/admin/tutors"

@@ -65,6 +65,18 @@ export type Database = {
  Insert: {"id"?: never,"actor_id"?: string | null,"action": string,"subject_type"?: string | null,"subject_id"?: string | null,"details"?: Json | null,"created_at"?: string}
  Update: {"id"?: never,"actor_id"?: string | null,"action"?: string,"subject_type"?: string | null,"subject_id"?: string | null,"details"?: Json | null,"created_at"?: string}
  Relationships: []
+},"mail_threads": {
+ Row: {"id": number,"student_id": string,"created_by": string | null,"campaign_id": string | null,"kind": string,"subject": string,"student_unread": boolean,"admin_unread": boolean,"last_message_at": string,"created_at": string}
+ ComputedFields: never
+ Insert: {"id"?: never,"student_id": string,"created_by"?: string | null,"campaign_id"?: string | null,"kind"?: string,"subject": string,"student_unread"?: boolean,"admin_unread"?: boolean,"last_message_at"?: string,"created_at"?: string}
+ Update: {"id"?: never,"student_id"?: string,"created_by"?: string | null,"campaign_id"?: string | null,"kind"?: string,"subject"?: string,"student_unread"?: boolean,"admin_unread"?: boolean,"last_message_at"?: string,"created_at"?: string}
+ Relationships: []
+},"mail_messages": {
+ Row: {"id": number,"thread_id": number,"sender_id": string | null,"from_admin": boolean,"body": string,"created_at": string}
+ ComputedFields: never
+ Insert: {"id"?: never,"thread_id": number,"sender_id"?: string | null,"from_admin": boolean,"body": string,"created_at"?: string}
+ Update: {"id"?: never,"thread_id"?: number,"sender_id"?: string | null,"from_admin"?: boolean,"body"?: string,"created_at"?: string}
+ Relationships: []
 },"teen_class_messages": {
  Row: {"id": number,"course_id": number,"sender_id": string | null,"sender_name": string,"sender_role": string,"body": string,"hidden_at": string | null,"hidden_by": string | null,"created_at": string}
  ComputedFields: never
