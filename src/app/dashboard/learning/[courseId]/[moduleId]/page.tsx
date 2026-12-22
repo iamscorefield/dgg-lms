@@ -214,7 +214,7 @@ export default function LearningModulePage() {
       if (updError || !data) throw new Error("Could not update progress.");
       setProgress(data);
     } catch (err) {
-      toast.error(errorMessage(err, "Error updating progress metrics."));
+      toast.error(errorMessage(err, "Couldn't save your progress. Please try again."));
     } finally {
       setSaving(false);
     }
@@ -274,7 +274,7 @@ export default function LearningModulePage() {
           .eq("id", stringModuleId)
           .single();
         if (moduleError || !moduleData) {
-          throw new Error("Module not found matching parameters.");
+          throw new Error("We couldn't find this module.");
         }
         setModuleInfo(moduleData);
 
@@ -392,7 +392,7 @@ export default function LearningModulePage() {
           pdf_url: null,
           sort_order: idx + 1,
         }));
-        setLessons(builtLessons.length > 0 ? builtLessons : [{ id: 1, title: "Module Core Lesson", full_description: "Standard foundational lesson track", video_url: null, pdf_url: null, sort_order: 1 }]);
+        setLessons(builtLessons.length > 0 ? builtLessons : [{ id: 1, title: "Lesson 1", full_description: "This lesson is being prepared.", video_url: null, pdf_url: null, sort_order: 1 }]);
 
         // 🚀 LOAD ASSESSMENTS FROM assessment_banks (bypassing empty module_assessments table)
         const { data: assessmentsData } = await supabase
@@ -405,14 +405,14 @@ export default function LearningModulePage() {
         const uniqueAssessmentNums = Array.from(new Set((assessmentsData || []).map((a) => a.lesson_number)));
         const builtAssessments: Assessment[] = uniqueAssessmentNums.map((aNum, idx) => ({
           id: Number(aNum),
-          title: `Checkpoint ${aNum} Evaluation`,
-          full_description: `Objective verification milestone ${aNum}`,
+          title: `Quiz ${aNum}`,
+          full_description: `Quiz for lesson ${aNum}`,
           assessment_type: "objective",
           total_points: 100,
           pdf_url: null,
           sort_order: idx + 1,
         }));
-        setAssessments(builtAssessments.length > 0 ? builtAssessments : [{ id: 1, title: "Module Final Evaluation", full_description: "Core verification quiz", assessment_type: "objective", total_points: 100, pdf_url: null, sort_order: 1 }]);
+        setAssessments(builtAssessments.length > 0 ? builtAssessments : [{ id: 1, title: "Quiz 1", full_description: "Quiz for lesson 1", assessment_type: "objective", total_points: 100, pdf_url: null, sort_order: 1 }]);
 
         const { data: progressData, error: progressError } = await supabase
           .from("user_module_progress")
@@ -437,14 +437,14 @@ export default function LearningModulePage() {
             })
             .select("*")
             .single();
-          if (createError || !newProgress) throw new Error("Could not initialize progress.");
+          if (createError || !newProgress) throw new Error("Couldn't start your progress. Please refresh and try again.");
           setProgress(newProgress);
         } else {
           setProgress(progressData);
         }
       } catch (err) {
         console.error(err);
-        setError(errorMessage(err, "Error loading module container elements."));
+        setError(errorMessage(err, "Couldn't load this module. Please refresh the page."));
       } finally {
         setLoading(false);
       }
@@ -505,7 +505,7 @@ export default function LearningModulePage() {
           }
         }, { onConflict: "user_id,course_id" });
     } catch (err) {
-      console.error("Failed database synchronizer upstream:", err);
+      console.error("Couldn't save your progress:", err);
     }
   }
 
@@ -546,7 +546,7 @@ export default function LearningModulePage() {
         .order("slide_index", { ascending: true });
 
       if (response.error || !response.data || response.data.length === 0) {
-        toast.error("⚠️ No classroom slides have been deployed for this specific unit yet.");
+        toast.error("This lesson isn't available yet. Please check back soon.");
         setLessonSlides([]);
         setLessonActive(false);
       } else {
@@ -559,7 +559,7 @@ export default function LearningModulePage() {
         await syncEnrollmentLedger(false, String(currentLesson.id));
       }
     } catch {
-      toast.error("Fault parsing lesson text streams.");
+      toast.error("Couldn't open this lesson. Please check your connection and try again.");
     } finally {
       setLoading(false);
     }
@@ -595,7 +595,7 @@ export default function LearningModulePage() {
         .order("question_index", { ascending: true });
 
       if (response.error || !response.data || response.data.length === 0) {
-        toast.error("⚠️ No active assessment data found inside Supabase for this checkpoint.");
+        toast.error("This quiz isn't available yet. Please check back soon.");
         setQuizQuestions([]);
         setQuizActive(false);
       } else {
@@ -619,7 +619,7 @@ export default function LearningModulePage() {
         setQuizActive(true);
       }
     } catch {
-      toast.error("Could not trace local curriculum components.");
+      toast.error("Couldn't open this quiz. Please check your connection and try again.");
     } finally {
       setLoading(false);
     }
@@ -854,10 +854,10 @@ export default function LearningModulePage() {
                 <button 
                   type="button"
                   onClick={() => {
-                    if (confirm("Are you sure you want to suspend this active evaluation node?")) setQuizActive(false);
+                    if (confirm("Leave this quiz? Your answers won't be submitted.")) setQuizActive(false);
                   }}
                   className="p-2 hover:bg-white/10 rounded-xl text-purple-200 hover:text-white transition bg-transparent border-0 cursor-pointer flex-shrink-0"
-                  title="Suspend Quiz"
+                  title="Leave quiz"
                 >
                   <X size={18} />
                 </button>
@@ -948,7 +948,7 @@ export default function LearningModulePage() {
                   Module {derivedModuleNumberString} Panel Layout
                 </span>
                 <h1 className="text-xl sm:text-2xl font-black text-[#512d7c] tracking-tight uppercase mt-1">
-                  {moduleInfo ? moduleInfo.title : "Module Workspace"}
+                  {moduleInfo ? moduleInfo.title : "Module"}
                 </h1>
                 <p className="text-xs text-slate-400 font-medium mt-0.5">
                   Interact sequentially with learning assets, verify progress checkpoints, and unlock upcoming tracks.
@@ -1022,17 +1022,17 @@ export default function LearningModulePage() {
                       )}
                     </div>
                   ) : (
-                    <p className="text-xs text-slate-400 font-medium text-left py-4">No units available inside this track block.</p>
+                    <p className="text-xs text-slate-400 font-medium text-left py-4">No lessons in this module yet.</p>
                   )
                 ) : currentAssessment ? (
                   <div className="flex flex-col gap-4 text-left p-5 bg-slate-50 border border-slate-200/60 rounded-2xl">
                     <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-slate-200/40 pb-4">
                       <div className="min-w-0">
                         <span className="inline-flex items-center gap-1 text-[9px] bg-emerald-50 text-emerald-700 border border-emerald-200 font-black px-2 py-0.5 rounded uppercase font-mono">
-                          <ShieldCheck size={10} /> Live Grading Active
+                          <ShieldCheck size={10} /> Marked instantly
                         </span>
                         <h2 className="text-sm sm:text-base font-black text-slate-900 mt-1 uppercase tracking-wide">
-                          Checkpoint {shownQuizIndex + 1}: {currentAssessment.title}
+                          Quiz {shownQuizIndex + 1}: after Lesson {shownQuizIndex + 1}
                         </h2>
                         {!isQuizOpen(shownQuizIndex) && (
                           <p className="text-xs text-amber-700 font-bold mt-1 flex items-center gap-1">
@@ -1046,7 +1046,7 @@ export default function LearningModulePage() {
                           onClick={launchInteractiveSliderQuiz}
                           className="shrink-0 px-5 py-3 text-xs font-black uppercase tracking-widest rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] w-full sm:w-auto text-center border-0 cursor-pointer shadow-sm transition"
                         >
-                          {shownQuizIndex < passedCount ? "Practise again" : "Start Assessment"}
+                          {shownQuizIndex < passedCount ? "Practise again" : "Start quiz"}
                         </button>
                       ) : (
                         <button
@@ -1059,14 +1059,14 @@ export default function LearningModulePage() {
                       )}
                     </div>
                     <div className="bg-white border border-slate-200/60 p-4 rounded-xl">
-                      <h4 className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5"><BookOpen size={13} /> Evaluation Parameters</h4>
+                      <h4 className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5"><BookOpen size={13} /> How it works</h4>
                       <p className="text-xs font-medium text-slate-500 mt-1 leading-relaxed">
                         Answer the multiple-choice questions for this lesson. Score <strong>80% or more</strong> to pass and unlock the next lesson. You can retry as many times as you need.
                       </p>
                     </div>
                   </div>
                 ) : (
-                  <p className="text-xs text-slate-400 font-medium text-left py-4">No validation targets ready inside this module container block.</p>
+                  <p className="text-xs text-slate-400 font-medium text-left py-4">No quizzes in this module yet.</p>
                 )}
 
                 <div className="flex justify-between items-center gap-3 pt-4 border-t border-slate-100 text-[11px] font-bold text-slate-500">

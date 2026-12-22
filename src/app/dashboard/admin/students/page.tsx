@@ -10,7 +10,7 @@ import {
   StudentRowClientProps,
   StudentStatusValue,
 } from "@/components/admin/StudentRowClient";
-import { Search, Users, CheckCircle2, Clock } from "lucide-react";
+import { Search, Users, CheckCircle2, Clock, FileSignature } from "lucide-react";
 
 type StudentRow = StudentRowClientProps["student"];
 
@@ -80,7 +80,11 @@ export default function AdminStudentsPage() {
 
   const visibleStudents = students.filter((s) => {
     const st = s.status || "active";
-    if (statusFilter !== "all" && st !== statusFilter) return false;
+    if (statusFilter === "signed_waiting") {
+      if (st !== "under_review" || !s.terms_accepted_at) return false;
+    } else if (statusFilter === "not_signed") {
+      if (s.terms_accepted_at) return false;
+    } else if (statusFilter !== "all" && st !== statusFilter) return false;
 
     const q = search.trim().toLowerCase();
     if (!q) return true;
@@ -96,6 +100,10 @@ export default function AdminStudentsPage() {
   const reviewCount = students.filter(
     (s) => (s.status as StudentStatusValue | null) === "under_review"
   ).length;
+  // Signed the Terms on their pending page but not approved yet: ready for a decision.
+  const signedWaitingCount = students.filter(
+    (s) => s.status === "under_review" && !!s.terms_accepted_at
+  ).length;
 
   return (
     <div className="flex min-h-screen bg-gray-50">
@@ -108,8 +116,8 @@ export default function AdminStudentsPage() {
               Manage Students
             </h1>
             <p className="text-xs sm:text-sm text-gray-600 mt-1">
-              Identify students by name or email, review consent status, and
-              switch account status (Active, Under Review, or Disabled).
+              Find students by name or email, see who has signed the Terms,
+              change their status (Active, Under Review, Disabled) or delete an account.
             </p>
           </div>
 
@@ -134,12 +142,14 @@ export default function AdminStudentsPage() {
               <option value="active">Active</option>
               <option value="under_review">Under Review</option>
               <option value="disabled">Disabled</option>
+              <option value="signed_waiting">Signed, waiting approval</option>
+              <option value="not_signed">Not signed yet</option>
             </select>
           </div>
         </div>
 
         {/* Summary Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <div className="bg-white rounded-2xl border border-slate-100 shadow-xs p-4 flex items-center gap-3">
             <div className="h-10 w-10 rounded-xl bg-purple-50 text-[#512d7c] flex items-center justify-center">
               <Users className="w-5 h-5" />
@@ -175,6 +185,22 @@ export default function AdminStudentsPage() {
               </p>
             </div>
           </div>
+
+          <button
+            type="button"
+            onClick={() => setStatusFilter("signed_waiting")}
+            className="bg-white rounded-2xl border border-slate-100 shadow-xs p-4 flex items-center gap-3 text-left cursor-pointer hover:border-[#512d7c]/40"
+          >
+            <div className="h-10 w-10 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center">
+              <FileSignature className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="text-xs text-gray-500">Signed, waiting approval</p>
+              <p className="text-xl font-black text-blue-700">
+                {signedWaitingCount}
+              </p>
+            </div>
+          </button>
         </div>
 
         {loading ? (

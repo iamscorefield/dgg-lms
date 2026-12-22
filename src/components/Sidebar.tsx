@@ -144,7 +144,7 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                     href="/dashboard/student/schedule"
                     className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between border border-dashed border-purple-200/60 bg-purple-50/30"
                   >
-                    <span>Learning Schedule Matrix</span>
+                    <span>Study Planner</span>
                     <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">
                       NEW
                     </span>

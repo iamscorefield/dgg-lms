@@ -266,7 +266,7 @@ export default function PrepJourneyClient({
                     </p>
                     <p className="text-xs font-medium text-slate-600 leading-relaxed">
                       {course.short_description ||
-                        "Foundational prep module engineered to establish your core technical baseline."}
+                        "A prep module to build the basics before your main course."}
                     </p>
                   </div>
 

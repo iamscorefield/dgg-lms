@@ -42,6 +42,36 @@ export function StudentRowClient({ student, onUpdated }: StudentRowClientProps) 
     student.terms_accepted_at || null
   );
   const [updatingStatus, setUpdatingStatus] = useState(false);
+  const [deleteOpen, setDeleteOpen] = useState(false);
+  const [deleteText, setDeleteText] = useState("");
+  const [deleting, setDeleting] = useState(false);
+  const [deleted, setDeleted] = useState(false);
+  const isParent = student.role === "parent";
+
+  async function handleDelete() {
+    setDeleting(true);
+    try {
+      const res = await fetch("/api/admin/students/delete", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ userId: student.id, confirm: deleteText.trim() }),
+      });
+      const body = (await res.json().catch(() => ({}))) as { error?: string; removed?: number };
+      if (!res.ok) throw new Error(body.error || "Could not delete this account.");
+      toast.success(
+        body.removed && body.removed > 1
+          ? `Deleted the account and ${body.removed - 1} child account(s).`
+          : "Account and data deleted."
+      );
+      setDeleteOpen(false);
+      setDeleted(true);
+      onUpdated?.();
+    } catch (err) {
+      toast.error(errorMessage(err, "Could not delete this account."));
+    } finally {
+      setDeleting(false);
+    }
+  }
 
 
   const joined = student.created_at
@@ -212,6 +242,64 @@ export function StudentRowClient({ student, onUpdated }: StudentRowClientProps) 
     </div>
   ) : null;
 
+  const deleteModal = deleteOpen ? (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+      onClick={() => !deleting && setDeleteOpen(false)}
+    >
+      <div
+        className="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 sm:p-8 text-left border border-red-100"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <h2 className="font-black text-lg text-red-700">Delete this account?</h2>
+        <p className="mt-2 text-sm text-slate-700">
+          <strong>{student.full_name || student.email || "This user"}</strong> will be removed for
+          good: their login, profile, courses, progress, quiz results, planner, messages and
+          files. This can&apos;t be undone.
+        </p>
+        {isParent && (
+          <p className="mt-2 text-sm text-red-700 font-semibold">
+            This is a parent account: all their children&apos;s accounts are deleted too.
+          </p>
+        )}
+        <p className="mt-2 text-xs text-slate-500">
+          Their Paystack payment references are saved in the audit log (no name or email), and the
+          full payment history stays in Paystack. To only block sign-in, set the status to Disabled
+          instead.
+        </p>
+        <label className="block mt-4 text-xs font-bold text-slate-600">
+          Type DELETE to confirm
+          <input
+            value={deleteText}
+            onChange={(e) => setDeleteText(e.target.value)}
+            autoFocus
+            className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-black focus:outline-none focus:ring-2 focus:ring-red-500"
+          />
+        </label>
+        <div className="mt-5 flex justify-end gap-2">
+          <button
+            type="button"
+            disabled={deleting}
+            onClick={() => setDeleteOpen(false)}
+            className="px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700 cursor-pointer"
+          >
+            Cancel
+          </button>
+          <button
+            type="button"
+            disabled={deleting || deleteText.trim() !== "DELETE"}
+            onClick={handleDelete}
+            className="px-4 py-2 rounded-xl border-0 bg-red-600 hover:bg-red-700 disabled:opacity-40 text-white text-xs font-bold cursor-pointer"
+          >
+            {deleting ? "Deleting..." : "Delete for good"}
+          </button>
+        </div>
+      </div>
+    </div>
+  ) : null;
+
+  if (deleted) return null;
+
   return (
     <>
       <tr className="border-t last:border-b-0 hover:bg-purple-50/20 transition-colors">
@@ -325,11 +413,23 @@ export function StudentRowClient({ student, onUpdated }: StudentRowClientProps) 
               status={status}
               onStatusChanged={(next) => setStatus(next)}
             />
+
+            <button
+              type="button"
+              className="text-xs font-black uppercase tracking-wider text-red-600 hover:underline border-0 bg-transparent cursor-pointer"
+              onClick={() => {
+                setDeleteText("");
+                setDeleteOpen(true);
+              }}
+            >
+              Delete
+            </button>
           </div>
         </td>
       </tr>
 
       {mounted && modal ? createPortal(modal, document.body) : null}
+      {mounted && deleteModal ? createPortal(deleteModal, document.body) : null}
     </>
   );
 }

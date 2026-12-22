@@ -64,6 +64,9 @@ export default function SignupPage() {
       if (!error && data.user) {
         router.replace("/dashboard");
       } else {
+        // /signup?role=parent (or tutor) opens with that choice selected
+        const r = new URLSearchParams(window.location.search).get("role");
+        if (r === "parent" || r === "tutor") setRoleChoice(r);
         setCheckingSession(false);
       }
     }

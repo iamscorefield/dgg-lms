@@ -409,6 +409,12 @@ export default function NavBar() {
 
           {/* 3. RIGHT SEGMENT: LOGIN & SIGN UP */}
           <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
+            <Link
+              href="/#parents"
+              className="hidden lg:inline-block px-3 py-2 text-xs font-black text-[#512d7c] hover:underline decoration-none"
+            >
+              Parents
+            </Link>
             <a
               href="/login"
               className="px-2.5 py-1.5 sm:px-4 sm:py-2 text-[10px] sm:text-xs text-center font-black text-[#512d7c] border border-[#512d7c] sm:border-2 rounded-md sm:rounded-full hover:bg-[#512d7c] hover:text-white transition-all decoration-none"

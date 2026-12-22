@@ -5,6 +5,7 @@ import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
+import { slugify } from "@/lib/course-search";
 import {
   BookOpen,
   Search,
@@ -312,10 +313,12 @@ export default function TutorClassesPage() {
 
                 <div className="grid grid-cols-2 gap-2.5 pt-2">
                   <a
-                    href={`/dashboard/tutor/classes/${course.id}`}
+                    href={`/courses/${slugify(course.title)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-1 py-2.5 px-3 bg-[#512d7c] text-white text-xs font-bold rounded-xl hover:bg-[#3f2361] transition"
                   >
-                    <span>Open Class</span>
+                    <span>Course outline</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                   <a

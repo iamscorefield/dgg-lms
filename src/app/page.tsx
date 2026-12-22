@@ -10,6 +10,7 @@ import TrainingSchedule from '@/components/landing/TrainingSchedule';
 import FreeResourcesCTA from '@/components/landing/FreeResourcesCTA';
 import CourseGrid, { type CourseItem } from '@/components/landing/CourseGrid';
 import HowItWorks from '@/components/landing/HowItWorks';
+import ParentsSection from '@/components/landing/ParentsSection';
 import TutorsSection from '@/components/landing/TutorsSection';
 import TutorCTA from '@/components/landing/TutorCTA';
 import FaqSection, { faqPageJsonLd } from '@/components/landing/FaqSection';
@@ -90,6 +91,7 @@ export default async function Home() {
       <TrustBar />
       <TrainingModels />
       <TrainingTiers />
+      <ParentsSection />
       <EverythingYouNeed />
       <SyllabusMatrix />
       <TrainingStrategy />

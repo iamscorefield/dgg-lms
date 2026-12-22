@@ -129,6 +129,9 @@ export default function TutorPendingApprovalPage() {
 
       if (updateError) throw updateError;
 
+      // Tell the admin team this account has signed and can be approved (does not block).
+      void fetch("/api/notify/terms-signed", { method: "POST" }).catch(() => {});
+
       // Record which version of the Terms was accepted (does not block).
       void supabase
         .from("policy_acceptances")
@@ -250,7 +253,7 @@ export default function TutorPendingApprovalPage() {
               </h1>
               <p className="text-sm text-gray-600 mt-1">
                 {isDisabled
-                  ? "Your tutor workspace access is currently restricted by administration."
+                  ? "Your tutor account is on hold. Please contact support."
                   : "Before accessing your Tutor Dashboard or appearing in the DGG Academy faculty directory, please review and accept our Tutor & Facilitator Terms of Engagement."}
               </p>
             </div>

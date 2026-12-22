@@ -228,7 +228,7 @@ export default function AdminCertificateGeneratorPage() {
         });
       }
     } catch (err) {
-      toast.error(`Database Connection Fault: ${errorMessage(err)}`, {
+      toast.error(`Couldn't save the certificate: ${errorMessage(err)}`, {
         id: loadingToast,
       });
     } finally {

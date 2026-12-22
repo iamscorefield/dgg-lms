@@ -98,6 +98,18 @@ export default function Hero() {
                 Login
               </a>
             </div>
+
+            {/* Parents: Teen Programme entry point */}
+            <a
+              href="#parents"
+              className="flex items-center gap-3 max-w-md rounded-2xl border border-[#f2b42c]/50 bg-white px-4 py-3 shadow-sm hover:shadow-md transition-all decoration-none"
+            >
+              <span className="text-2xl" aria-hidden>👨‍👩‍👧</span>
+              <span className="text-left">
+                <span className="block text-xs font-black uppercase tracking-wider text-[#512d7c]">Parents: Teen Programme (ages 7–17)</span>
+                <span className="block text-xs text-slate-600">Create your account, add your child and enrol them in a course. See how →</span>
+              </span>
+            </a>
           </div>
 
           {/* 🖼️ RIGHT SECTION: MODERN RESPONSIVE BENTO GRID SLIDER */}

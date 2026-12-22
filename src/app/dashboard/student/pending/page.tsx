@@ -122,6 +122,9 @@ export default function StudentPendingApprovalPage() {
 
       if (updateError) throw updateError;
 
+      // Tell the admin team this account has signed and can be approved (does not block).
+      void fetch("/api/notify/terms-signed", { method: "POST" }).catch(() => {});
+
       // Record which version of the Terms was accepted (does not block).
       void supabase
         .from("policy_acceptances")
@@ -236,7 +239,7 @@ export default function StudentPendingApprovalPage() {
               </h1>
               <p className="text-sm text-gray-600 mt-1">
                 {isDisabled
-                  ? "Your workspace access is currently restricted by administration."
+                  ? "Your account is on hold. Please contact support."
                   : "To protect platform integrity and prevent unauthorized data flooding, all new student accounts require Terms acceptance and Academic Admin verification before dashboard access."}
               </p>
             </div>

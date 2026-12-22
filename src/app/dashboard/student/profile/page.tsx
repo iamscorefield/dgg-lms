@@ -77,7 +77,7 @@ export default function StudentProfilePage() {
 
       if (profileError) {
         console.error(profileError);
-        setError("Failed to load profile details");
+        setError("Couldn't load your profile. Please refresh the page.");
         setLoading(false);
         return;
       }
@@ -104,7 +104,7 @@ export default function StudentProfilePage() {
   const copyToClipboard = (text: string) => {
     navigator.clipboard.writeText(text);
     setCopied(true);
-    toast.success("Credential ID copied!");
+    toast.success("Student ID copied!");
     setTimeout(() => setCopied(false), 2000);
   };
 
@@ -133,10 +133,10 @@ export default function StudentProfilePage() {
 
       if (updateError) throw updateError;
 
-      setSuccess("Profile metrics synced successfully.");
+      setSuccess("Profile saved.");
       setIsEditing(false);
     } catch (err) {
-      setError(errorMessage(err, "Failed to update profile record."));
+      setError(errorMessage(err, "Couldn't save your profile. Please try again."));
     } finally {
       setSaving(false);
     }
@@ -162,7 +162,7 @@ export default function StudentProfilePage() {
       const { data, error: enrollErr } = await supabase.auth.mfa.enroll({
         factorType: "totp",
         issuer: "DGG Academy",
-        friendlyName: "Google Authenticator Node"
+        friendlyName: "Authenticator app"
       });
 
       if (enrollErr) throw enrollErr;
@@ -170,9 +170,9 @@ export default function StudentProfilePage() {
       setCurrentFactorId(data.id);
       setQrCodeUrl(data.totp.qr_code || null);
       setShow2FASetup(true);
-      setSecuritySuccess("Scan the dynamic token QR graphic to bind verification records.");
+      setSecuritySuccess("Scan the QR code with your authenticator app.");
     } catch (err) {
-      setSecurityError(errorMessage(err, "MFA Initialization failed."));
+      setSecurityError(errorMessage(err, "Couldn't start two-factor setup. Please try again."));
     } finally {
       setSecurityLoading(false);
     }
@@ -206,10 +206,10 @@ export default function StudentProfilePage() {
       setProfile((p) => ({ ...p, is_2fa_enabled: true, two_fa_enabled_at: timestamp }));
       setShow2FASetup(false);
       setVerifyCode("");
-      setSecuritySuccess("Two-factor authentication verified and enabled securely.");
-      toast.success("MFA Activation Confirmed!");
+      setSecuritySuccess("Two-factor authentication is now on.");
+      toast.success("Two-factor authentication is on!");
     } catch (err) {
-      setSecurityError(errorMessage(err, "Invalid authentication code validation."));
+      setSecurityError(errorMessage(err, "That code didn't work. Check your app and try again."));
     } finally {
       setSecurityLoading(false);
     }
@@ -235,9 +235,9 @@ export default function StudentProfilePage() {
         .eq("id", session?.user.id ?? "");
 
       setProfile((p) => ({ ...p, is_2fa_enabled: false, two_fa_enabled_at: null }));
-      setSecuritySuccess("Two-factor structural barriers turned off cleanly.");
+      setSecuritySuccess("Two-factor authentication is now off.");
     } catch {
-      setSecurityError("Failed to deactivate protection matrices.");
+      setSecurityError("Couldn't turn off two-factor authentication. Please try again.");
     } finally {
       setSecurityLoading(false);
     }
@@ -265,7 +265,7 @@ export default function StudentProfilePage() {
         {/* Banner Title Grid */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-slate-200/60 text-left">
           <div>
-            <h1 className="text-3xl font-black text-[#512d7c] tracking-tight">Student Workspace Profile</h1>
+            <h1 className="text-3xl font-black text-[#512d7c] tracking-tight">My Profile</h1>
             <p className="text-xs sm:text-sm font-medium text-slate-400 mt-0.5">
               Manage your personal enrollment data fields and secure your certificate identification protocols.
             </p>
@@ -285,7 +285,7 @@ export default function StudentProfilePage() {
                 : "border-[#512d7c] bg-[#512d7c] text-white hover:bg-[#3f2160] shadow-xs"
             }`}
           >
-            {isEditing ? "Cancel Edit" : "Modify Details"}
+            {isEditing ? "Cancel" : "Edit profile"}
           </button>
         </div>
 
@@ -308,7 +308,7 @@ export default function StudentProfilePage() {
                   )}
                 </div>
                 <div>
-                  <h2 className="text-xl font-black text-slate-900 tracking-tight">{profile.full_name || "DGG Academic Student"}</h2>
+                  <h2 className="text-xl font-black text-slate-900 tracking-tight">{profile.full_name || "DGG Academy Student"}</h2>
                   <p className="text-xs font-semibold text-slate-400 flex items-center gap-1.5 mt-0.5"><Mail size={12} /> {profile.email}</p>
                   {profile.created_at && (
                     <p className="text-[10px] font-bold text-purple-400 bg-purple-50 border border-purple-100 px-2 py-0.5 rounded-md mt-2 w-fit flex items-center gap-1">
@@ -344,19 +344,19 @@ export default function StudentProfilePage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                   <div className="space-y-1">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 flex items-center gap-1"><User size={12} /> Legal Full Name</span>
-                    <p className="text-sm font-bold text-slate-900 bg-slate-50 border border-slate-100 px-3 py-2 rounded-xl">{profile.full_name || "Not documented"}</p>
+                    <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 flex items-center gap-1"><User size={12} /> Full Name</span>
+                    <p className="text-sm font-bold text-slate-900 bg-slate-50 border border-slate-100 px-3 py-2 rounded-xl">{profile.full_name || "Not added yet"}</p>
                   </div>
                   <div className="space-y-1">
-                    <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 flex items-center gap-1"><Phone size={12} /> Registered Telephone</span>
-                    <p className="text-sm font-bold text-slate-900 bg-slate-50 border border-slate-100 px-3 py-2 rounded-xl">{profile.phone || "Not linked"}</p>
+                    <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 flex items-center gap-1"><Phone size={12} /> Phone Number</span>
+                    <p className="text-sm font-bold text-slate-900 bg-slate-50 border border-slate-100 px-3 py-2 rounded-xl">{profile.phone || "Not added yet"}</p>
                   </div>
                 </div>
 
                 <div className="space-y-1 pt-2">
-                  <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 block">Student Biography Profile Statement</span>
+                  <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 block">About Me</span>
                   <p className="text-sm font-semibold text-slate-600 bg-slate-50 border border-slate-100 px-4 py-3 rounded-2xl leading-relaxed">
-                    {profile.bio || "No workspace target biography written down yet."}
+                    {profile.bio || "You haven't written anything about yourself yet."}
                   </p>
                 </div>
               </div>
@@ -366,13 +366,13 @@ export default function StudentProfilePage() {
                 <form onSubmit={handleSubmit} className="space-y-4 text-xs pt-6 border-t border-slate-100">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Legal Full Name</label>
+                      <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Full Name</label>
                       <input
                         type="text"
                         value={profile.full_name ?? ""}
                         onChange={(e) => setProfile((p) => ({ ...p, full_name: e.target.value }))}
                         className="mt-1 block w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm focus:border-[#512d7c] focus:ring-1 focus:ring-[#512d7c] transition-all bg-slate-50/30"
-                        placeholder="First and last name mapping"
+                        placeholder="First and last name"
                       />
                     </div>
 
@@ -389,18 +389,18 @@ export default function StudentProfilePage() {
                   </div>
 
                   <div>
-                    <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Workspace Bio Profile Statement</label>
+                    <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">About Me</label>
                     <textarea
                       value={profile.bio ?? ""}
                       onChange={(e) => setProfile((p) => ({ ...p, bio: e.target.value }))}
                       className="mt-1 block w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm focus:border-[#512d7c] focus:ring-1 focus:ring-[#512d7c] transition-all bg-slate-50/30"
                       rows={3}
-                      placeholder="Share your system background profile direction goals with mentors..."
+                      placeholder="Tell your tutors a little about yourself and your goals..."
                     />
                   </div>
 
                   <div>
-                    <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Avatar Image Path URL</label>
+                    <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Profile Photo Link</label>
                     <input
                       type="url"
                       value={profile.avatar_url ?? ""}
@@ -415,7 +415,7 @@ export default function StudentProfilePage() {
                     disabled={saving}
                     className="w-full mt-2 py-3 bg-[#512d7c] hover:bg-[#3f2160] text-xs font-black uppercase tracking-widest text-white rounded-xl transition-all disabled:opacity-50 cursor-pointer border-0 shadow-xs"
                   >
-                    {saving ? "Syncing Fields..." : "Commit Parameter Updates"}
+                    {saving ? "Saving..." : "Save changes"}
                   </button>
                 </form>
               )}
@@ -457,7 +457,7 @@ export default function StudentProfilePage() {
                   disabled={securityLoading}
                   className="w-full py-3 rounded-xl bg-slate-900 text-white hover:bg-slate-950 font-black uppercase tracking-widest text-[10px] border-0 cursor-pointer shadow-xs disabled:opacity-50"
                 >
-                  {securityLoading ? "Fetching API mapping..." : "Initialize 2FA Integration"}
+                  {securityLoading ? "Starting..." : "Turn on two-factor authentication"}
                 </button>
               )}
 
@@ -468,7 +468,7 @@ export default function StudentProfilePage() {
                   disabled={securityLoading}
                   className="w-full py-3 rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 font-black uppercase tracking-widest text-[10px] cursor-pointer shadow-2xs"
                 >
-                  {securityLoading ? "Processing drop..." : "Deactivate Protection Ledger"}
+                  {securityLoading ? "Turning off..." : "Turn off two-factor authentication"}
                 </button>
               )}
 
@@ -476,19 +476,19 @@ export default function StudentProfilePage() {
               {show2FASetup && (
                 <form onSubmit={handleVerify2FA} className="mt-4 pt-4 border-t border-slate-100 space-y-4">
                   <div className="p-3 bg-slate-50 border border-slate-200/60 rounded-xl space-y-1.5 text-[11px] font-medium text-slate-500 leading-normal">
-                    <p className="m-0 font-bold text-slate-700">Registration Steps:</p>
-                    <p className="m-0">1. Scan the custom QR footprint below using standard authenticator keys (Google/Microsoft Auth).</p>
-                    <p className="m-0">2. Input the generated 6-digit rolling numerical passphrase code into the entry field below to authenticate integration tokens.</p>
+                    <p className="m-0 font-bold text-slate-700">How to set it up:</p>
+                    <p className="m-0">1. Scan the QR code below with an authenticator app (Google or Microsoft Authenticator).</p>
+                    <p className="m-0">2. Type the 6-digit code the app shows into the box below.</p>
                   </div>
 
                   {qrCodeUrl && (
                     <div className="p-2 border border-slate-200 bg-white rounded-xl w-fit mx-auto shadow-2xs">
-                      <img src={qrCodeUrl} alt="TOTP Secure QR Code Matrix" className="h-36 w-36 object-contain" />
+                      <img src={qrCodeUrl} alt="QR code for your authenticator app" className="h-36 w-36 object-contain" />
                     </div>
                   )}
 
                   <div className="space-y-1">
-                    <label className="text-[10px] font-black uppercase tracking-widest text-slate-400 flex items-center gap-1"><Key size={11} /> Multi-Factor Verification Pin</label>
+                    <label className="text-[10px] font-black uppercase tracking-widest text-slate-400 flex items-center gap-1"><Key size={11} /> 6-digit code</label>
                     <input
                       type="text"
                       inputMode="numeric"
@@ -506,7 +506,7 @@ export default function StudentProfilePage() {
                       disabled={securityLoading || verifyCode.length < 6}
                       className="flex-1 py-2.5 bg-[#512d7c] hover:bg-[#3f2160] font-black uppercase tracking-widest text-[10px] text-white rounded-xl border-0 cursor-pointer shadow-xs disabled:opacity-40"
                     >
-                      {securityLoading ? "Validating..." : "Confirm Bind"}
+                      {securityLoading ? "Validating..." : "Confirm"}
                     </button>
                     <button
                       type="button"

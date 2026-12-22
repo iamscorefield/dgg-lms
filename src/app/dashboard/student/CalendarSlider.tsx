@@ -1,256 +1,250 @@
 "use client";
 
+// Study planner. Students plan study hours for any day (saved in
+// student_learning_schedules), edit or delete them, and tick them off when
+// done. An empty day can be filled with the 4-hour plan in one click.
+// Rows with lesson_number 0 are breaks.
+
 import { useState, useEffect, useCallback } from "react";
-import { useLoadWhen } from "@/lib/use-load";
+import { useLoadOnMount, useLoadWhen } from "@/lib/use-load";
 import { format, addDays, startOfWeek, isSameDay } from "date-fns";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
 import { errorMessage } from "@/lib/errors";
 
-interface StudySlot {
+type Slot = {
+  id: string;
+  course_title: string;
+  module_number: number;
+  lesson_number: number;
+  start_time: string; // "HH:MM:SS"
+  duration_hours: number;
+  is_completed: boolean;
+};
+
+type Draft = {
   id?: string;
-  label: string;
-  time: string;
-  type: "study" | "break";
-  courseTitle?: string;
-  moduleNo?: number;
-  lessonNo?: number;
-  email_reminder_enabled?: boolean;
+  isBreak: boolean;
+  course: string;
+  module: number;
+  lesson: number;
+  time: string; // "HH:MM"
+  hours: number;
+};
+
+/** "13:00:00" + 1h -> "1:00 PM – 2:00 PM" */
+function timeRange(start: string, hours: number): string {
+  const [h, m] = start.split(":").map(Number);
+  const from = new Date(2000, 0, 1, h, m);
+  const to = new Date(2000, 0, 1, h + hours, m);
+  return `${format(from, "h:mm a")} – ${format(to, "h:mm a")}`;
 }
+
+/** Course titles without the subtitle after the colon. */
+const shortTitle = (t: string) => t.split(":")[0].trim();
 
 export default function CalendarSlider() {
   const supabase = createBrowser();
   const [selectedDate, setSelectedDate] = useState<Date>(new Date());
-  const [currentWeekStart, setCurrentWeekStart] = useState<Date>(startOfWeek(new Date()));
-  const [currentTime, setCurrentTime] = useState<string>(() => format(new Date(), "hh:mm:ss a"));
+  const [weekStart, setWeekStart] = useState<Date>(startOfWeek(new Date()));
+  const [currentTime, setCurrentTime] = useState<string>(() => format(new Date(), "h:mm:ss a"));
   const [loading, setLoading] = useState(true);
-
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [editingIndex, setEditingIndex] = useState<number | null>(null);
-  
-  const [, setInputLabel] = useState("");
-  const [inputCourse, setInputCourse] = useState("");
-  const [inputModule, setInputModule] = useState(1);
-  const [inputLesson, setInputLesson] = useState(1);
-  const [inputTime, setInputTime] = useState("");
-
-  const defaultBlueprint = (): StudySlot[] => [
-    { label: "Lesson 1 (Deep Focus Hour)", time: "08:00 AM - 09:00 AM", type: "study", courseTitle: "01. Digital Ecosystems Foundational Prep", moduleNo: 1, lessonNo: 1, email_reminder_enabled: false },
-    { label: "Lesson 2 (Deep Focus Hour + Test)", time: "09:00 AM - 10:00 AM", type: "study", courseTitle: "01. Digital Ecosystems Foundational Prep", moduleNo: 1, lessonNo: 2, email_reminder_enabled: false },
-    { label: "Strategic Mental Break (Decompress)", time: "10:00 AM - 12:00 PM", type: "break" },
-    { label: "Lesson 3 (Absorption Hour)", time: "12:00 PM - 01:00 PM", type: "study", courseTitle: "01. Digital Ecosystems Foundational Prep", moduleNo: 1, lessonNo: 3, email_reminder_enabled: false },
-    { label: "Lesson 4 (Final Milestone Assessment)", time: "01:00 PM - 02:00 PM", type: "study", courseTitle: "01. Digital Ecosystems Foundational Prep", moduleNo: 1, lessonNo: 4, email_reminder_enabled: false },
-  ];
-
-  const [scheduleGrid, setScheduleGrid] = useState<StudySlot[]>(defaultBlueprint());
+  const [slots, setSlots] = useState<Slot[]>([]);
+  const [courses, setCourses] = useState<string[]>([]);
+  const [draft, setDraft] = useState<Draft | null>(null);
+  const [saving, setSaving] = useState(false);
 
   useEffect(() => {
-    const timer = setInterval(() => setCurrentTime(format(new Date(), "hh:mm:ss a")), 1000);
+    const timer = setInterval(() => setCurrentTime(format(new Date(), "h:mm:ss a")), 1000);
     return () => clearInterval(timer);
   }, []);
 
-  const fetchDaySchedule = useCallback(async (dateTarget: Date) => {
-    const dateString = format(dateTarget, "yyyy-MM-dd");
-
+  // The student's own courses (paid or started); free courses if none yet.
+  const loadCourses = useCallback(async () => {
     try {
-      const { data: { user } } = await supabase.auth.getUser();
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
       if (!user) return;
-
-      const { data, error } = await supabase
-        .from("student_learning_schedules")
-        .select("*")
-        .eq("user_id", user.id)
-        .eq("scheduled_date", dateString)
-        .order("start_time", { ascending: true });
-
-      if (error) throw error;
-
-      if (data && data.length > 0) {
-        const mappedGrid: StudySlot[] = data.map((row) => {
-          // Helper to convert 24h format database time back to frontend display range string
-          const dbTime = row.start_time.substring(0, 5);
-          let timeRangeString = `${dbTime} Allocation Unit`;
-          
-          if(dbTime === "08:00") timeRangeString = "08:00 AM - 09:00 AM";
-          if(dbTime === "09:00") timeRangeString = "09:00 AM - 10:00 AM";
-          if(dbTime === "10:00") timeRangeString = "10:00 AM - 12:00 PM";
-          if(dbTime === "12:00") timeRangeString = "12:00 PM - 01:00 PM";
-          if(dbTime === "13:00") timeRangeString = "01:00 PM - 02:00 PM";
-
-          return {
-            id: row.id,
-            label: row.lesson_number === 0 ? "Strategic Mental Break (Decompress)" : row.course_title ? `Lesson ${row.lesson_number} (Active Focus Track)` : "Study Hour Slot",
-            time: timeRangeString,
-            type: row.lesson_number === 0 ? "break" : "study",
-            courseTitle: row.course_title,
-            moduleNo: row.module_number,
-            lessonNo: row.lesson_number,
-            email_reminder_enabled: row.email_reminder_enabled,
-          };
-        });
-        setScheduleGrid(mappedGrid);
-      } else {
-        setScheduleGrid(defaultBlueprint());
+      const [enr, prog] = await Promise.all([
+        supabase.from("enrollments").select("course_id").eq("student_id", user.id).eq("payment_status", "paid"),
+        supabase.from("user_module_progress").select("module_id").eq("user_id", user.id),
+      ]);
+      const moduleIds = (prog.data ?? []).map((p) => p.module_id);
+      const mods = moduleIds.length
+        ? (await supabase.from("course_modules").select("course_id").in("id", moduleIds)).data ?? []
+        : [];
+      const ids = [...new Set([...(enr.data ?? []).map((e) => e.course_id), ...mods.map((m) => m.course_id)])];
+      const { data: own } = ids.length
+        ? await supabase.from("courses").select("title").in("id", ids).eq("status", "published")
+        : { data: [] as { title: string }[] };
+      let titles = (own ?? []).map((c) => shortTitle(c.title));
+      if (titles.length === 0) {
+        const { data: free } = await supabase
+          .from("courses")
+          .select("title, course_type")
+          .eq("is_free", true)
+          .eq("status", "published");
+        titles = (free ?? []).filter((c) => !String(c.course_type ?? "").startsWith("teen_")).map((c) => shortTitle(c.title));
       }
+      setCourses([...new Set(titles)].sort());
     } catch (err) {
-      console.error("Database fetch error:", errorMessage(err));
-    } finally {
-      setLoading(false);
+      console.error("Could not load courses for the planner:", errorMessage(err));
     }
   }, [supabase]);
 
-  useLoadWhen(() => fetchDaySchedule(selectedDate), selectedDate.getTime());
+  const fetchDay = useCallback(
+    async (day: Date) => {
+      try {
+        const {
+          data: { user },
+        } = await supabase.auth.getUser();
+        if (!user) return;
+        const { data, error } = await supabase
+          .from("student_learning_schedules")
+          .select("id, course_title, module_number, lesson_number, start_time, duration_hours, is_completed")
+          .eq("user_id", user.id)
+          .eq("scheduled_date", format(day, "yyyy-MM-dd"))
+          .order("start_time", { ascending: true });
+        if (error) throw error;
+        setSlots((data ?? []) as Slot[]);
+      } catch (err) {
+        toast.error(`Couldn't load your plan: ${errorMessage(err)}`);
+      } finally {
+        setLoading(false);
+      }
+    },
+    [supabase]
+  );
 
-  const handleOpenModifier = (index: number) => {
-    const slot = scheduleGrid[index];
-    setEditingIndex(index);
-    setInputLabel(slot.label);
-    
-    // Extends display helper defaults directly into the editing input block field
-    let defaultTimeVal = "08:00";
-    if (index === 1) defaultTimeVal = "09:00";
-    if (index === 2) defaultTimeVal = "10:00";
-    if (index === 3) defaultTimeVal = "12:00";
-    if (index === 4) defaultTimeVal = "13:00";
-    
-    setInputTime(defaultTimeVal);
-    setInputCourse(slot.courseTitle || "");
-    setInputModule(slot.moduleNo || 1);
-    setInputLesson(slot.lessonNo || 1);
-    setIsModalOpen(true);
+  useLoadOnMount(loadCourses);
+  useLoadWhen(() => fetchDay(selectedDate), selectedDate.getTime());
+
+  const pickDay = (day: Date) => {
+    if (isSameDay(day, selectedDate)) return;
+    setLoading(true);
+    setSelectedDate(day);
   };
 
-  const handleSaveModification = async (e: React.FormEvent) => {
+  const openNew = () =>
+    setDraft({ isBreak: false, course: courses[0] ?? "", module: 1, lesson: 1, time: "09:00", hours: 1 });
+
+  const openEdit = (s: Slot) =>
+    setDraft({
+      id: s.id,
+      isBreak: s.lesson_number === 0,
+      course: s.lesson_number === 0 ? courses[0] ?? "" : s.course_title,
+      module: s.module_number || 1,
+      lesson: s.lesson_number || 1,
+      time: s.start_time.slice(0, 5),
+      hours: s.duration_hours || 1,
+    });
+
+  const saveDraft = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (editingIndex === null) return;
-
-    const targetDateStr = format(selectedDate, "yyyy-MM-dd");
-    const currentSlot = scheduleGrid[editingIndex];
-
+    if (!draft) return;
+    if (!draft.isBreak && !draft.course.trim()) return toast.error("Choose a course.");
+    setSaving(true);
     try {
-      const { data: { user } } = await supabase.auth.getUser();
-      if (!user) return toast.error("Session missing.");
-
-      // CRITICAL STRIP: Strips range expressions down to strict, clean 24-hour database clock formats
-      let cleanedTime = inputTime.trim();
-      if (cleanedTime.includes(" - ")) {
-        cleanedTime = cleanedTime.split(" - ")[0]; // Extract left side starting time unit
-      }
-      
-      // Clean letters or spaces if mixed from user keystrokes
-      if (cleanedTime.toUpperCase().includes("AM") || cleanedTime.toUpperCase().includes("PM")) {
-        if(cleanedTime.startsWith("01") || cleanedTime.startsWith("1")) cleanedTime = "13:00";
-        if(cleanedTime.startsWith("08")) cleanedTime = "08:00";
-        if(cleanedTime.startsWith("09")) cleanedTime = "09:00";
-        if(cleanedTime.startsWith("10")) cleanedTime = "10:00";
-        if(cleanedTime.startsWith("12")) cleanedTime = "12:00";
-      }
-
-      if (!cleanedTime.includes(":")) cleanedTime = "08:00:00";
-      if (cleanedTime.length === 5) cleanedTime += ":00"; // Transforms '08:00' into safe PostgreSQL format '08:00:00'
-
-      const dbPayload = {
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
+      if (!user) return toast.error("Please log in again.");
+      const row = {
         user_id: user.id,
-        course_title: inputCourse || currentSlot.label,
-        module_number: Number(inputModule),
-        lesson_number: currentSlot.type === "break" ? 0 : Number(inputLesson),
-        scheduled_date: targetDateStr,
-        start_time: cleanedTime, 
-        email_reminder_enabled: currentSlot.email_reminder_enabled || false,
+        course_title: draft.isBreak ? "Break" : draft.course.trim(),
+        module_number: draft.isBreak ? 1 : Math.max(1, draft.module),
+        lesson_number: draft.isBreak ? 0 : Math.max(1, draft.lesson),
+        scheduled_date: format(selectedDate, "yyyy-MM-dd"),
+        start_time: `${draft.time}:00`,
+        duration_hours: draft.hours,
       };
-
-      if (currentSlot.id) {
-        const { error } = await supabase
-          .from("student_learning_schedules")
-          .update(dbPayload)
-          .eq("id", currentSlot.id);
-        if (error) throw error;
-      } else {
-        const { error } = await supabase
-          .from("student_learning_schedules")
-          .insert([dbPayload]);
-        if (error) throw error;
-      }
-
-      toast.success("Schedule committed securely to database!");
-      setIsModalOpen(false);
-      fetchDaySchedule(selectedDate);
-    } catch (err) {
-      toast.error(`Database error: ${errorMessage(err)}`);
-    }
-  };
-
-  const handleToggleEmailAlert = async (index: number, currentVal: boolean) => {
-    const slot = scheduleGrid[index];
-    if (!slot.id) {
-      toast.error("Please modify and save this hour block configuration first before activating email hooks.");
-      return;
-    }
-
-    try {
-      const { error } = await supabase
-        .from("student_learning_schedules")
-        .update({ email_reminder_enabled: !currentVal })
-        .eq("id", slot.id);
-
+      const { error } = draft.id
+        ? await supabase.from("student_learning_schedules").update(row).eq("id", draft.id)
+        : await supabase.from("student_learning_schedules").insert(row);
       if (error) throw error;
-      
-      const updated = [...scheduleGrid];
-      updated[index].email_reminder_enabled = !currentVal;
-      setScheduleGrid(updated);
-      toast.success(!currentVal ? "Hourly Email Alert Active via Resend Node" : "Email alerts paused.");
+      toast.success(draft.id ? "Study hour updated." : "Study hour added.");
+      setDraft(null);
+      await fetchDay(selectedDate);
     } catch (err) {
-      toast.error(errorMessage(err));
+      toast.error(`Couldn't save: ${errorMessage(err)}`);
+    } finally {
+      setSaving(false);
     }
   };
 
-  const handleAutoApplyPreset = async () => {
-    const targetDateStr = format(selectedDate, "yyyy-MM-dd");
+  const removeSlot = async (s: Slot) => {
+    if (!confirm("Remove this from your plan?")) return;
+    const { error } = await supabase.from("student_learning_schedules").delete().eq("id", s.id);
+    if (error) return toast.error(`Couldn't remove it: ${error.message}`);
+    setSlots((list) => list.filter((x) => x.id !== s.id));
+  };
+
+  const toggleDone = async (s: Slot) => {
+    const { error } = await supabase
+      .from("student_learning_schedules")
+      .update({ is_completed: !s.is_completed })
+      .eq("id", s.id);
+    if (error) return toast.error(`Couldn't update it: ${error.message}`);
+    setSlots((list) => list.map((x) => (x.id === s.id ? { ...x, is_completed: !s.is_completed } : x)));
+  };
+
+  // 4-hour plan: two study hours, a 2-hour break, two more study hours.
+  const applyPlan = async () => {
+    if (slots.length > 0) return;
+    const course = courses[0];
+    if (!course) return toast.error("Start a course first, then plan your study hours.");
+    setSaving(true);
     try {
-      const { data: { user } } = await supabase.auth.getUser();
+      const {
+        data: { user },
+      } = await supabase.auth.getUser();
       if (!user) return;
-
-      const presetData = defaultBlueprint().map((slot, i) => ({
-        user_id: user.id,
-        course_title: slot.courseTitle || "Strategic Break Window",
-        module_number: slot.moduleNo || 1,
-        lesson_number: slot.type === "break" ? 0 : slot.lessonNo || 1,
-        scheduled_date: targetDateStr,
-        start_time: i === 0 ? "08:00:00" : i === 1 ? "09:00:00" : i === 2 ? "10:00:00" : i === 3 ? "12:00:00" : "13:00:00",
-        email_reminder_enabled: false,
-      }));
-
-      const { error } = await supabase.from("student_learning_schedules").insert(presetData);
+      const date = format(selectedDate, "yyyy-MM-dd");
+      const base = { user_id: user.id, scheduled_date: date };
+      const rows = [
+        { ...base, course_title: course, module_number: 1, lesson_number: 1, start_time: "08:00:00", duration_hours: 1 },
+        { ...base, course_title: course, module_number: 1, lesson_number: 2, start_time: "09:00:00", duration_hours: 1 },
+        { ...base, course_title: "Break", module_number: 1, lesson_number: 0, start_time: "10:00:00", duration_hours: 2 },
+        { ...base, course_title: course, module_number: 1, lesson_number: 3, start_time: "12:00:00", duration_hours: 1 },
+        { ...base, course_title: course, module_number: 1, lesson_number: 4, start_time: "13:00:00", duration_hours: 1 },
+      ];
+      const { error } = await supabase.from("student_learning_schedules").insert(rows);
       if (error) throw error;
-
-      toast.success("DGG 4-Hour Matrix written successfully!");
-      fetchDaySchedule(selectedDate);
+      toast.success("4-hour plan added. Edit any hour to match where you are in the course.");
+      await fetchDay(selectedDate);
     } catch (err) {
-      toast.error(errorMessage(err));
+      toast.error(`Couldn't add the plan: ${errorMessage(err)}`);
+    } finally {
+      setSaving(false);
     }
   };
 
-  const weekDays = Array.from({ length: 7 }, (_, i) => addDays(currentWeekStart, i));
+  const weekDays = Array.from({ length: 7 }, (_, i) => addDays(weekStart, i));
+  const studyHours = slots.filter((s) => s.lesson_number !== 0);
+  const doneHours = studyHours.filter((s) => s.is_completed).reduce((t, s) => t + (s.duration_hours || 1), 0);
+  const plannedHours = studyHours.reduce((t, s) => t + (s.duration_hours || 1), 0);
 
   return (
     <div className="w-full bg-white border border-gray-100 rounded-3xl p-6 shadow-sm space-y-6 text-left relative">
-      
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-gray-50 pb-4">
         <div>
-          <span className="text-xs font-bold text-gray-400 uppercase tracking-widest">DGG Live LMS-Space</span>
-          <p className="text-xs text-emerald-600 font-bold flex items-center gap-1.5 mt-0.5">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" /> Real-Time Learning Engine
+          <span className="text-xs font-bold text-gray-400 uppercase tracking-widest">My study plan</span>
+          <p className="text-xs text-slate-500 font-medium mt-0.5">
+            {plannedHours > 0
+              ? `${doneHours} of ${plannedHours} study ${plannedHours === 1 ? "hour" : "hours"} done on this day`
+              : "Plan your study hours for any day."}
           </p>
         </div>
         <div className="bg-slate-900 text-white font-mono text-xs px-4 py-2 rounded-2xl shadow-inner tracking-wider self-start sm:self-center">
-          🕒 TIME ZONE CLOCK: <span className="text-[#f2b42c] font-black" suppressHydrationWarning>{currentTime}</span>
+          🕒 <span className="text-[#f2b42c] font-black" suppressHydrationWarning>{currentTime}</span>
         </div>
       </div>
 
       <div className="flex items-center justify-between">
-        <button onClick={() => setCurrentWeekStart(addDays(currentWeekStart, -7))} className="text-xs font-bold text-gray-500 hover:text-[#512d7c] transition bg-gray-50 px-3 py-1.5 rounded-xl border-0 cursor-pointer">◀ Prev Week</button>
+        <button onClick={() => setWeekStart(addDays(weekStart, -7))} className="text-xs font-bold text-gray-500 hover:text-[#512d7c] transition bg-gray-50 px-3 py-1.5 rounded-xl border-0 cursor-pointer">◀ Prev week</button>
         <h3 className="font-extrabold text-gray-800 text-sm md:text-base">{format(selectedDate, "eeee, MMMM do, yyyy")}</h3>
-        <button onClick={() => setCurrentWeekStart(addDays(currentWeekStart, 7))} className="text-xs font-bold text-gray-500 hover:text-[#512d7c] transition bg-gray-50 px-3 py-1.5 rounded-xl border-0 cursor-pointer">Next Week ▶</button>
+        <button onClick={() => setWeekStart(addDays(weekStart, 7))} className="text-xs font-bold text-gray-500 hover:text-[#512d7c] transition bg-gray-50 px-3 py-1.5 rounded-xl border-0 cursor-pointer">Next week ▶</button>
       </div>
 
       <div className="grid grid-cols-7 gap-2">
@@ -259,11 +253,7 @@ export default function CalendarSlider() {
           return (
             <button
               key={day.toString()}
-              onClick={() => {
-                if (isSelected) return;
-                setLoading(true);
-                setSelectedDate(day);
-              }}
+              onClick={() => pickDay(day)}
               className={`flex flex-col items-center justify-center p-3.5 rounded-2xl transition-all border-0 cursor-pointer ${
                 isSelected ? "bg-[#512d7c] text-white shadow-xl scale-105" : "bg-slate-50 text-gray-600 hover:bg-slate-100"
               }`}
@@ -277,81 +267,134 @@ export default function CalendarSlider() {
 
       <div className="space-y-4 pt-4 border-t border-gray-100">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <h4 className="text-sm font-black text-slate-800 uppercase tracking-wide">Target Allocation Track</h4>
-          <button onClick={handleAutoApplyPreset} className="text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1.5 rounded-xl hover:bg-amber-100 transition cursor-pointer">
-            ⚡ Auto-Apply Expert Framework Preset
-          </button>
+          <h4 className="text-sm font-black text-slate-800 uppercase tracking-wide">Study hours</h4>
+          <div className="flex flex-wrap gap-2">
+            {!loading && slots.length === 0 && (
+              <button onClick={applyPlan} disabled={saving} className="text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1.5 rounded-xl hover:bg-amber-100 transition cursor-pointer disabled:opacity-50">
+                ⚡ Use the 4-hour plan
+              </button>
+            )}
+            <button onClick={openNew} className="text-xs font-bold bg-[#512d7c] text-white px-3 py-1.5 rounded-xl hover:bg-[#3f2361] transition border-0 cursor-pointer">
+              + Add a study hour
+            </button>
+          </div>
         </div>
 
         {loading ? (
-          <p className="text-sm font-medium text-gray-400 text-center py-6">Querying calendar cells database records...</p>
+          <p className="text-sm font-medium text-gray-400 text-center py-6">Loading your plan…</p>
+        ) : slots.length === 0 ? (
+          <div className="rounded-2xl border border-dashed border-slate-200 p-6 text-center">
+            <p className="text-sm font-bold text-slate-700">Nothing planned for this day yet.</p>
+            <p className="text-xs text-slate-500 mt-1">
+              Add a study hour, or use the 4-hour plan: two study hours, a two-hour break, then two more.
+            </p>
+          </div>
         ) : (
           <div className="space-y-3">
-            {scheduleGrid.map((slot, idx) => (
-              <div key={idx} className={`p-4 rounded-2xl border flex flex-col md:flex-row md:items-center justify-between gap-4 transition ${slot.type === "break" ? "bg-slate-50/60 border-slate-100 border-dashed" : "bg-white border-slate-100 shadow-sm"}`}>
-                <div className="flex items-start gap-3.5">
-                  <span className="text-xl mt-0.5">{slot.type === "break" ? "☕" : "🎯"}</span>
-                  <div>
-                    <div className="flex flex-wrap items-center gap-2">
-                      <p className={`text-sm font-bold ${slot.type === "break" ? "text-gray-400 font-medium" : "text-gray-800"}`}>{slot.label}</p>
-                      {slot.type === "study" && slot.moduleNo && (
-                        <span className="text-[10px] bg-amber-50 text-amber-800 border border-amber-200 px-2 py-0.5 rounded font-bold">M{slot.moduleNo} • L{slot.lessonNo}</span>
-                      )}
+            {slots.map((s) => {
+              const isBreak = s.lesson_number === 0;
+              return (
+                <div key={s.id} className={`p-4 rounded-2xl border flex flex-col md:flex-row md:items-center justify-between gap-4 transition ${isBreak ? "bg-slate-50/60 border-slate-100 border-dashed" : s.is_completed ? "bg-emerald-50/40 border-emerald-100" : "bg-white border-slate-100 shadow-sm"}`}>
+                  <div className="flex items-start gap-3.5">
+                    <span className="text-xl mt-0.5">{isBreak ? "☕" : s.is_completed ? "✅" : "🎯"}</span>
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <p className={`text-sm font-bold ${isBreak ? "text-gray-400 font-medium" : "text-gray-800"}`}>
+                          {isBreak ? "Break" : `Lesson ${s.lesson_number}`}
+                        </p>
+                        {!isBreak && (
+                          <span className="text-[10px] bg-amber-50 text-amber-800 border border-amber-200 px-2 py-0.5 rounded font-bold">
+                            Module {s.module_number}
+                          </span>
+                        )}
+                      </div>
+                      <p className="text-xs font-bold text-slate-400 mt-0.5">{timeRange(s.start_time, s.duration_hours || 1)}</p>
+                      {!isBreak && <p className="text-xs text-[#512d7c] font-semibold mt-1 bg-purple-50/50 px-2 py-0.5 rounded-lg inline-block">📖 {s.course_title}</p>}
                     </div>
-                    <p className="text-xs font-bold text-slate-400 mt-0.5">{slot.time} {slot.type === "study" && !slot.id && "(Unsaved Local Preset)"}</p>
-                    {slot.courseTitle && <p className="text-xs text-[#512d7c] font-semibold mt-1 bg-purple-50/50 px-2 py-0.5 rounded-lg inline-block">📖 {slot.courseTitle}</p>}
+                  </div>
+
+                  <div className="flex items-center gap-2 justify-end self-stretch md:self-center pt-2 md:pt-0 border-t md:border-0 border-slate-50">
+                    {!isBreak && (
+                      <label className="flex items-center gap-2 cursor-pointer select-none mr-2">
+                        <input type="checkbox" checked={s.is_completed} onChange={() => toggleDone(s)} className="rounded border-gray-300 text-[#512d7c] w-4 h-4 cursor-pointer" />
+                        <span className="text-xs font-bold text-gray-500">Done</span>
+                      </label>
+                    )}
+                    <button onClick={() => openEdit(s)} className="text-xs font-bold text-[#512d7c] bg-purple-50 hover:bg-purple-100 px-3 py-1.5 rounded-xl border-0 cursor-pointer">Edit</button>
+                    <button onClick={() => removeSlot(s)} className="text-xs font-bold text-rose-600 bg-rose-50 hover:bg-rose-100 px-3 py-1.5 rounded-xl border-0 cursor-pointer">Remove</button>
                   </div>
                 </div>
-
-                {slot.type === "study" && (
-                  <div className="flex items-center gap-4 justify-between md:justify-end self-stretch md:self-center pt-2 md:pt-0 border-t md:border-0 border-slate-50">
-                    <label className="flex items-center gap-2 cursor-pointer select-none">
-                      <input type="checkbox" checked={slot.email_reminder_enabled || false} onChange={() => handleToggleEmailAlert(idx, slot.email_reminder_enabled || false)} className="rounded border-gray-300 text-[#512d7c] w-4 h-4 cursor-pointer" />
-                      <span className="text-xs font-bold text-gray-500">Hourly Reminder</span>
-                    </label>
-                    <button onClick={() => handleOpenModifier(idx)} className="text-xs font-bold text-[#512d7c] bg-purple-50 hover:bg-purple-100 px-3 py-1.5 rounded-xl border-0 cursor-pointer">Modify Hour</button>
-                  </div>
-                )}
-              </div>
-            ))}
+              );
+            })}
           </div>
         )}
       </div>
 
-      {isModalOpen && (
+      {draft && (
         <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 p-4">
-          <form onSubmit={handleSaveModification} className="bg-white rounded-3xl p-6 w-full max-w-md space-y-4 shadow-2xl border border-gray-100">
-            <h3 className="text-base font-black text-[#512d7c] uppercase tracking-tight border-b pb-2">Modify Schedule Target Row</h3>
-            
-            <div className="space-y-1">
-              <label className="text-xs font-bold text-gray-500 block">Course Track Title Description</label>
-              <input type="text" value={inputCourse} onChange={(e) => setInputCourse(e.target.value)} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none focus:border-[#512d7c]" required />
-            </div>
+          <form onSubmit={saveDraft} className="bg-white rounded-3xl p-6 w-full max-w-md space-y-4 shadow-2xl border border-gray-100">
+            <h3 className="text-base font-black text-[#512d7c] uppercase tracking-tight border-b pb-2">
+              {draft.id ? "Edit study hour" : "Add a study hour"}
+            </h3>
+
+            <label className="flex items-center gap-2 text-xs font-bold text-gray-600 cursor-pointer">
+              <input type="checkbox" checked={draft.isBreak} onChange={(e) => setDraft({ ...draft, isBreak: e.target.checked })} className="w-4 h-4" />
+              This is a break
+            </label>
+
+            {!draft.isBreak && (
+              <>
+                <div className="space-y-1">
+                  <label className="text-xs font-bold text-gray-500 block">Course</label>
+                  {courses.length > 0 ? (
+                    <select value={draft.course} onChange={(e) => setDraft({ ...draft, course: e.target.value })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none focus:border-[#512d7c] bg-white" required>
+                      {!courses.includes(draft.course) && draft.course && <option value={draft.course}>{draft.course}</option>}
+                      {courses.map((c) => (
+                        <option key={c} value={c}>{c}</option>
+                      ))}
+                    </select>
+                  ) : (
+                    <input type="text" value={draft.course} onChange={(e) => setDraft({ ...draft, course: e.target.value })} placeholder="Course name" className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none focus:border-[#512d7c]" required />
+                  )}
+                </div>
+
+                <div className="grid grid-cols-2 gap-3">
+                  <div className="space-y-1">
+                    <label className="text-xs font-bold text-gray-500 block">Module</label>
+                    <input type="number" value={draft.module} onChange={(e) => setDraft({ ...draft, module: Number(e.target.value) })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" min={1} max={20} required />
+                  </div>
+                  <div className="space-y-1">
+                    <label className="text-xs font-bold text-gray-500 block">Lesson</label>
+                    <input type="number" value={draft.lesson} onChange={(e) => setDraft({ ...draft, lesson: Number(e.target.value) })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" min={1} max={20} required />
+                  </div>
+                </div>
+              </>
+            )}
 
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-1">
-                <label className="text-xs font-bold text-gray-500 block">Module ID Base No</label>
-                <input type="number" value={inputModule} onChange={(e) => setInputModule(Number(e.target.value))} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" min={1} required />
+                <label className="text-xs font-bold text-gray-500 block">Start time</label>
+                <input type="time" value={draft.time} onChange={(e) => setDraft({ ...draft, time: e.target.value })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" required />
               </div>
               <div className="space-y-1">
-                <label className="text-xs font-bold text-gray-500 block">Lesson Target No</label>
-                <input type="number" value={inputLesson} onChange={(e) => setInputLesson(Number(e.target.value))} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" min={1} required />
+                <label className="text-xs font-bold text-gray-500 block">How long</label>
+                <select value={draft.hours} onChange={(e) => setDraft({ ...draft, hours: Number(e.target.value) })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none bg-white">
+                  {[1, 2, 3, 4].map((h) => (
+                    <option key={h} value={h}>{h} {h === 1 ? "hour" : "hours"}</option>
+                  ))}
+                </select>
               </div>
-            </div>
-
-            <div className="space-y-1">
-              <label className="text-xs font-bold text-gray-500 block">Start Timestamp Hour Range (24H Format standard)</label>
-              <input type="text" value={inputTime} onChange={(e) => setInputTime(e.target.value)} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" placeholder="e.g., 08:00 or 13:00" required />
             </div>
 
             <div className="flex items-center gap-2 justify-end pt-2">
-              <button type="button" onClick={() => setIsModalOpen(false)} className="px-4 py-2 text-xs font-bold text-gray-400 hover:text-gray-600 bg-gray-50 rounded-xl border-0 cursor-pointer">Cancel</button>
-              <button type="submit" className="px-4 py-2 text-xs font-bold bg-[#512d7c] text-white rounded-xl shadow-md border-0 cursor-pointer">Commit to Database</button>
+              <button type="button" onClick={() => setDraft(null)} className="px-4 py-2 text-xs font-bold text-gray-400 hover:text-gray-600 bg-gray-50 rounded-xl border-0 cursor-pointer">Cancel</button>
+              <button type="submit" disabled={saving} className="px-4 py-2 text-xs font-bold bg-[#512d7c] text-white rounded-xl shadow-md border-0 cursor-pointer disabled:opacity-50">
+                {saving ? "Saving…" : "Save"}
+              </button>
             </div>
           </form>
         </div>
       )}
-
     </div>
   );
 }

@@ -248,7 +248,7 @@ export default async function StudentDashboard() {
                         >
                           {progressState.pct > 0
                             ? "Resume Learning"
-                            : "Launch Course Workspace"}
+                            : "Open course"}
                         </a>
                       </div>
                     </div>

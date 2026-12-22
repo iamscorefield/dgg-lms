@@ -142,7 +142,7 @@ export default async function StudentProgressPage() {
             <div className="p-3 bg-blue-50 text-blue-600 rounded-xl"><Flame size={20} /></div>
             <div>
               <p className="text-[11px] font-black uppercase text-slate-400 tracking-wider">Active Status</p>
-              <p className="text-xs font-black text-emerald-600 bg-emerald-50 border border-emerald-100 px-2 py-0.5 rounded-md uppercase mt-1 inline-block tracking-wide animate-pulse">Synchronized</p>
+              <p className="text-xs font-black text-emerald-600 bg-emerald-50 border border-emerald-100 px-2 py-0.5 rounded-md uppercase mt-1 inline-block tracking-wide animate-pulse">Up to date</p>
             </div>
           </div>
         </div>
