@@ -12,6 +12,7 @@ import CourseGrid, { type CourseItem } from '@/components/landing/CourseGrid';
 import HowItWorks from '@/components/landing/HowItWorks';
 import ParentsSection from '@/components/landing/ParentsSection';
 import TutorsSection from '@/components/landing/TutorsSection';
+import FeaturedEducators from '@/components/courses/FeaturedEducators';
 import TutorCTA from '@/components/landing/TutorCTA';
 import FaqSection, { faqPageJsonLd } from '@/components/landing/FaqSection';
 import ReviewsSocialProofToast from '@/components/ReviewsSocialProofToast';
@@ -93,7 +94,8 @@ export default async function Home() {
       <TrainingTiers />
       <ParentsSection />
       <EverythingYouNeed />
-      <SyllabusMatrix />
+            <SyllabusMatrix />
+      <FeaturedEducators />
       <TrainingStrategy />
       <TrainingSchedule />
       <FreeResourcesCTA />
