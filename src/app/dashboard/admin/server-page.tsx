@@ -42,9 +42,10 @@ export default async function AdminDashboardServer({
     supabase.from("courses").select("*"),
     supabase
       .from("tutor_applications")
-      .select("id, status, experience, user_id")
-      .eq("status", "approved"),
-    supabase.from("profiles").select("id, role, status"),
+      .select("id, status, experience, user_id, applied_at")
+      .eq("status", "pending")
+      .order("applied_at", { ascending: false }),
+    supabase.from("profiles").select("id, role, status, full_name, email"),
   ]);
 
   if (coursesError) console.error("Admin overview courses error:", coursesError);
@@ -52,20 +53,21 @@ export default async function AdminDashboardServer({
   if (profilesError) console.error("Admin overview profiles error:", profilesError);
 
   const allCourses = coursesData || [];
-  const allApplications = applicationsData || [];
   const allProfiles = profilesData || [];
+  // Show each applicant's real name and email (the application only stores their id).
+  const people = new Map(allProfiles.map((p) => [p.id, p]));
+  const allApplications = (applicationsData || []).map((a) => ({
+    ...a,
+    name: people.get(a.user_id)?.full_name || null,
+    email: people.get(a.user_id)?.email || null,
+  }));
 
   const activeStudentsCount = allProfiles.filter(
-    (p) =>
-      p.role !== "admin" &&
-      p.role !== "tutor" &&
-      (p.status || "active") === "active"
+    (p) => p.role === "student" && (p.status || "active") === "active"
   ).length;
 
   const approvedTutorsCount = allProfiles.filter(
-    (p) =>
-      (p.role === "tutor" || p.role === "pending_tutor") &&
-      (p.status || "active") === "active"
+    (p) => p.role === "tutor" && (p.status || "active") === "active"
   ).length;
 
   const filteredCourses = queryText
@@ -78,7 +80,7 @@ export default async function AdminDashboardServer({
 
   const filteredApplications = queryText
     ? allApplications.filter((a) =>
-        `${a.experience || ""} ${a.user_id || ""} ${a.status || ""}`
+        `${a.experience || ""} ${a.name || ""} ${a.email || ""}`
           .toLowerCase()
           .includes(queryText)
       )
@@ -93,14 +95,14 @@ export default async function AdminDashboardServer({
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-xs">
           <div>
             <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">
-              DGG Academy Command Center
+              DGG Academy Admin
             </p>
             <h1 className="text-2xl sm:text-4xl font-black text-[#512d7c] tracking-tight">
               Welcome back, {profile?.full_name || "Admin"}
             </h1>
             <p className="text-xs sm:text-sm text-gray-600 mt-1.5 max-w-xl">
-              Oversee courses, tutor applications, active learners, 1-to-1
-              assignments, payments, and forum topics from one central hub.
+              Courses, tutor applications, students, 1-to-1 tutors, payments
+              and the community forum, all in one place.
             </p>
           </div>
 
@@ -143,7 +145,7 @@ export default async function AdminDashboardServer({
               {activeStudentsCount}
             </p>
             <p className="text-[11px] text-gray-400 mt-1">
-              Approved &amp; active learners
+              Students with active accounts
             </p>
           </div>
 
@@ -155,24 +157,24 @@ export default async function AdminDashboardServer({
               {approvedTutorsCount}
             </p>
             <p className="text-[11px] text-gray-400 mt-1">
-              Assigned &amp; faculty tutors
+              Approved tutors
             </p>
           </div>
 
           <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
             <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
-              Tutor Applications
+              Pending Tutor Applications
             </p>
             <p className="text-2xl sm:text-3xl font-black text-amber-700 mt-2">
               {allApplications.length}
             </p>
             <p className="text-[11px] text-gray-400 mt-1">
-              Review &amp; approve faculty
+              Waiting for your review
             </p>
           </div>
         </div>
 
-        {/* Quick Workspace Shortcuts */}
+        {/* Shortcuts */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
           <a
             href="/dashboard/admin/students"
@@ -180,7 +182,7 @@ export default async function AdminDashboardServer({
           >
             <p className="font-bold text-[#512d7c] text-sm">Manage Students</p>
             <p className="text-gray-500 mt-0.5">
-              Switch active, under review, or disabled status
+              Approve, disable, message or delete
             </p>
           </a>
           <a

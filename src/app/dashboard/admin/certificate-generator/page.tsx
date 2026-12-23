@@ -108,7 +108,7 @@ export default function AdminCertificateGeneratorPage() {
       courseId: c.course_id,
       label: `${c.full_name ?? c.email ?? "Student"} · ${TYPE_LABEL[type] ?? type}${type === "main" && c.course_title ? ` · ${c.course_title}` : ""}`,
     });
-    toast.success("Student details loaded. Review, add comments, then deploy.");
+    toast.success("Student details loaded. Check them, add comments, then issue the certificate.");
   };
   const [logoError, setLogoError] = useState(false);
 
@@ -175,7 +175,7 @@ export default function AdminCertificateGeneratorPage() {
 
   const pushRecordToSupabase = async () => {
     if (!inputId.trim() || !inputName.trim() || !inputTitle.trim()) {
-      toast.error("Validation Fault: Complete ID, Name, and Track Title parameter fields.");
+      toast.error("Fill in the certificate ID, student name and course title.");
       return;
     }
     if (!inputScore.trim() || !inputDate.trim() || !inputScope.trim()) {
@@ -184,7 +184,7 @@ export default function AdminCertificateGeneratorPage() {
     }
 
     setIsPushing(true);
-    const loadingToast = toast.loading("Deploying row entry to admin_ledgers ledger...");
+    const loadingToast = toast.loading("Issuing the certificate...");
 
     try {
       const res = await fetch("/api/admin/deploy-certificate", {
@@ -215,7 +215,7 @@ export default function AdminCertificateGeneratorPage() {
         toast.success(
           linked
             ? "Certificate issued! The student can now download it from their Certificates page."
-            : "Certificate deployed to the public registry.",
+            : "Certificate saved. Anyone can verify it with its ID.",
           { id: loadingToast }
         );
         if (linked) {
@@ -241,7 +241,7 @@ export default function AdminCertificateGeneratorPage() {
     const printWindow = window.open("", "_blank");
 
     if (!printWindow) {
-      toast.error("Browser blocked print popup window. Check browser configurations.");
+      toast.error("Your browser blocked the print window. Allow pop-ups for this site and try again.");
       return;
     }
 
@@ -249,7 +249,7 @@ export default function AdminCertificateGeneratorPage() {
       <!DOCTYPE html>
       <html>
       <head>
-        <title>DGG_Administrative_Print_Job</title>
+        <title>DGG Academy Certificate</title>
         <style>
           @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Playfair+Display:ital,wght@1,700;1,900&display=swap');
           @page { size: A4 landscape; margin: 0 !important; }
@@ -746,7 +746,7 @@ export default function AdminCertificateGeneratorPage() {
                     <option value="prep">DGG Prep Programme</option>
                     <option value="business">DGG Business Startup Track</option>
                     <option value="main">Advanced Course Certification</option>
-                    <option value="custom">-- Custom System Track Entry --</option>
+                    <option value="custom">Other (type the course title)</option>
                   </select>
                 </div>
 
@@ -777,7 +777,7 @@ export default function AdminCertificateGeneratorPage() {
 
                 <div>
                   <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
-                    <Calendar size={12} /> Certified Log Date
+                    <Calendar size={12} /> Completion date
                   </label>
                   <input
                     type="text"
@@ -900,8 +900,8 @@ export default function AdminCertificateGeneratorPage() {
                     onChange={(e) => setInputStatus(e.target.value)}
                     className="w-full p-3 bg-[#f8f7fc] border border-[#ebe7f4] rounded-xl text-xs font-medium focus:outline-none focus:border-[#512d7c] focus:bg-white transition"
                   >
-                    <option value="verified">Verified System Credential</option>
-                    <option value="specimen">Preview Specimen Template</option>
+                    <option value="verified">Final (issued certificate)</option>
+                    <option value="specimen">Preview only</option>
                   </select>
                 </div>
               </div>
@@ -924,7 +924,7 @@ export default function AdminCertificateGeneratorPage() {
                   disabled={isPushing}
                   className="col-span-2 px-4 py-3 bg-[#00875a] hover:bg-[#00704a] text-white text-[10px] font-black uppercase tracking-wider rounded-xl transition disabled:opacity-50 flex items-center justify-center gap-1.5 cursor-pointer border-0"
                 >
-                  <Database size={12} /> {isPushing ? "Synchronizing..." : "Synchronize & Deploy to Database"}
+                  <Database size={12} /> {isPushing ? "Saving..." : "Issue certificate"}
                 </button>
                 <button
                   onClick={executeCertificatePrint}
@@ -966,14 +966,14 @@ export default function AdminCertificateGeneratorPage() {
                       )}
                     </div>
                     <div className={`status-badge ${inputStatus === "verified" ? "verified" : ""}`}>
-                      {inputStatus === "verified" ? `VERIFIED CREDENTIAL | SCORE: ${inputScore}%` : "PREVIEW SPECIMEN TEMPLATE"}
+                      {inputStatus === "verified" ? `VERIFIED CREDENTIAL | SCORE: ${inputScore}%` : "PREVIEW ONLY"}
                     </div>
                   </div>
 
                   <div className="cert-body">
                     <h1 className="cert-main-title">Certificate of Completion</h1>
                     <div className="divider-line"></div>
-                    <p className="cert-sub-text">This institutional record certifies that the authorized participant</p>
+                    <p className="cert-sub-text">This is to certify that</p>
                     
                     <div className="student-name-container">
                       <h2 className="student-name-text">{inputName || "[PARTICIPANT NAME]"}</h2>
@@ -1012,7 +1012,7 @@ export default function AdminCertificateGeneratorPage() {
                           }}>
                             {inputStatus === "verified" ? "APPROVED" : "SPECIMEN"}
                           </div>
-                          <span>2026</span>
+                          <span>{inputDate.match(/\b(19|20)\d{2}\b/)?.[0] ?? new Date().getFullYear()}</span>
                         </div>
                       </div>
                       <p className="sign-title font-bold text-[#512d7c]">Administrative Office</p>
@@ -1024,7 +1024,7 @@ export default function AdminCertificateGeneratorPage() {
                           {inputId || "[CREDENTIAL ID]"}
                         </span>
                       </div>
-                      <p className="sign-title">Log Date: {inputDate || "[LOG DATE]"}</p>
+                      <p className="sign-title">Completed: {inputDate || "[DATE]"}</p>
                     </div>
                   </div>
 

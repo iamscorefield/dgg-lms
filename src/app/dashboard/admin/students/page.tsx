@@ -78,6 +78,9 @@ export default function AdminStudentsPage() {
     );
 
     setStudents(filteredRoles);
+    // ?q=... (e.g. from the Onboarding tracker) pre-fills the search box.
+    const q = new URLSearchParams(window.location.search).get("q");
+    if (q) setSearch(q);
     setLoading(false);
   }
 
@@ -387,7 +390,7 @@ export default function AdminStudentsPage() {
                     <th className="px-4 py-4">Last Login</th>
                     <th className="px-4 py-4">Packages / Progress</th>
                     <th className="px-4 py-4 text-center">Consent</th>
-                    <th className="px-4 py-4">Status Switcher</th>
+                    <th className="px-4 py-4">Status</th>
                     <th className="px-4 sm:px-6 py-4 text-right">Actions</th>
                   </tr>
                 </thead>

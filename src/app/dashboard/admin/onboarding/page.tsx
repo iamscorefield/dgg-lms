@@ -367,7 +367,7 @@ function OnboardingTracker() {
                       <a href={`mailto:${s.email}`} className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 text-slate-700 px-3 py-1.5 text-xs font-bold"><Mail size={13} /> {s.email}</a>
                     )}
                     <a
-                      href={isTutor ? "/dashboard/admin/tutors" : `/dashboard/admin/students/${s.id}`}
+                      href={isTutor ? "/dashboard/admin/tutors" : `/dashboard/admin/students?q=${encodeURIComponent(s.email || s.full_name || "")}`}
                       className="inline-flex items-center gap-1.5 rounded-lg bg-purple-50 text-[#512d7c] px-3 py-1.5 text-xs font-bold"
                     >
                       Open in Admin →

@@ -181,8 +181,8 @@ export default async function AdminAssignmentsPage({
           Assign Tutors &amp; 1‑to‑1
         </h1>
         <p className="text-sm text-gray-700 mb-6 max-w-2xl">
-          Select a student and a tutor from the dropdowns to assign or switch a
-          tutor in <code className="text-xs">one_on_one_assignments</code>.
+          Pick a student and a tutor to assign a 1-to-1 tutor, or to switch the
+          tutor a student already has.
         </p>
 
         {errorMessage && (

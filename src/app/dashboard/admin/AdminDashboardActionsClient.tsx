@@ -2,19 +2,32 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import toast from "react-hot-toast";
 
 type Course = {
   id: number;
   title: string;
   course_type: string | null;
   price: number | null;
+  is_free?: boolean | null;
+  basic_price?: number | null;
 };
+
+const naira = (n: number) => `₦${n.toLocaleString()}`;
+function priceLabel(c: Course) {
+  if (c.is_free || c.course_type === "free" || c.course_type === "teen_free") return "Free";
+  if (c.basic_price) return `From ${naira(Number(c.basic_price))}`;
+  return c.price ? naira(Number(c.price)) : "Not set";
+}
 
 type Application = {
   id: number;
   status: string | null;
   experience: string | null;
   user_id: string;
+  name?: string | null;
+  email?: string | null;
+  applied_at?: string | null;
 };
 
 type Props = {
@@ -31,7 +44,7 @@ async function callApi(url: string, body: unknown) {
 
   if (!res.ok) {
     const data = (await res.json().catch(() => ({}))) as { error?: string };
-    alert(data.error || "Operation failed");
+    toast.error(data.error || "That didn't work. Please try again.");
     return;
   }
 
@@ -54,7 +67,6 @@ export default function AdminDashboardActionsClient({
           <button
             className="self-start rounded-full bg-[#f2b42c] px-6 py-3 text-sm font-bold text-black hover:bg-[#e0a51a]"
             onClick={() => {
-              // change this route if your "add course" page is different
               router.push("/dashboard/admin/courses/new");
             }}
           >
@@ -88,10 +100,10 @@ export default function AdminDashboardActionsClient({
                 >
                   <td className="px-4 py-3">{course.title}</td>
                   <td className="px-4 py-3">
-                    {course.course_type?.replace("_", " ")}
+                    {course.course_type?.replace("_", " ") || "—"}
                   </td>
                   <td className="px-4 py-3">
-                    ₦{Number(course.price).toLocaleString()}
+                    {priceLabel(course)}
                   </td>
                   <td className="px-4 py-3">
                     <div className="flex flex-wrap gap-3">
@@ -105,11 +117,15 @@ export default function AdminDashboardActionsClient({
                       </button>
                       <button
                         className="text-sm font-medium text-red-600 hover:underline"
-                        onClick={() =>
-                          callApi("/api/admin/courses/delete", {
-                            courseId: course.id,
-                          })
-                        }
+                        onClick={() => {
+                          if (
+                            window.confirm(
+                              `Delete "${course.title}" for good? Courses with students can't be deleted (unpublish them instead).`
+                            )
+                          ) {
+                            void callApi("/api/admin/courses/delete", { courseId: course.id });
+                          }
+                        }}
                       >
                         Delete
                       </button>
@@ -166,13 +182,13 @@ export default function AdminDashboardActionsClient({
                   className="border-b last:border-b-0 hover:bg-gray-50"
                 >
                   <td className="px-4 py-3">
-                    {app.user_id}
+                    {app.name || "Unnamed applicant"}
                   </td>
                   <td className="px-4 py-3">
-                    {app.status}
+                    {app.email || "—"}
                   </td>
                   <td className="px-4 py-3">
-                    {app.experience || "N/A"}
+                    {app.experience || "Not given"}
                   </td>
                   <td className="px-4 py-3">
                     <div className="flex flex-wrap gap-3">
@@ -189,12 +205,14 @@ export default function AdminDashboardActionsClient({
                       </button>
                       <button
                         className="text-sm font-medium text-red-600 hover:underline"
-                        onClick={() =>
-                          callApi("/api/admin/tutors/reject", {
-                            applicationId: app.id,
-                            userId: app.user_id,
-                          })
-                        }
+                        onClick={() => {
+                          if (window.confirm(`Reject ${app.name || "this applicant"}'s tutor application?`)) {
+                            void callApi("/api/admin/tutors/reject", {
+                              applicationId: app.id,
+                              userId: app.user_id,
+                            });
+                          }
+                        }}
                       >
                         Reject
                       </button>

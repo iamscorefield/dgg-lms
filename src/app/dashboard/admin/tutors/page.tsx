@@ -209,7 +209,7 @@ export default function AdminTutorsPage() {
                   <th className="px-4 py-3.5">Homepage / Badge</th>
                   <th className="px-4 py-3.5">Joined</th>
                   <th className="px-4 py-3.5">Last Login</th>
-                  <th className="px-4 py-3.5">Status Switcher</th>
+                  <th className="px-4 py-3.5">Status</th>
                   <th className="px-4 py-3.5 text-right">Actions</th>
                 </tr>
               </thead>
