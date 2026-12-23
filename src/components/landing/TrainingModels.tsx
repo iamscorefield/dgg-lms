@@ -22,7 +22,7 @@ const modelData = [
     title: "Batch Cohort (Live Group Class)",
     subtitle: "Collaborative Interactive Sprints",
     description: "Learn with a group on a set class timetable. Your tutor runs live online classes, and you work through the course with classmates.",
-    keywords: ["Live Online Classes", "Interactive Cohort Syncs", "Tutor-Led Sessions", "Student Community"],
+    keywords: ["Live Online Classes", "Group Classes", "Tutor-Led Sessions", "Student Community"],
     features: [
       "Live online classes with your assigned tutor",
       "Peer study sessions with other students",
@@ -34,7 +34,7 @@ const modelData = [
   {
     icon: "👥",
     title: "1-on-1 Dedicated Mentorship",
-    subtitle: "Elite Custom Engineering Track",
+    subtitle: "Advanced career track",
     description: "Private sessions with a DGG tutor, planned around your goals, your pace and the skills you most need to build.",
     keywords: ["Private Mentorship Sessions", "Customized Learning Maps", "Direct Q&A", "Career Guidance"],
     features: [

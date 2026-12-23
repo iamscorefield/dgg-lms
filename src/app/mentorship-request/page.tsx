@@ -64,20 +64,21 @@ function MentorshipRequestForm() {
     setError(null);
 
     try {
-      const { error: insertError } = await supabase
-        .from("mentorship_requests")
-        .insert({
-          tutor_id: tutorId || null,
-          track_slug: trackSlug || null,
-          student_name: studentName.trim(),
-          student_email: studentEmail.trim(),
-          student_phone: studentPhone.trim() || null,
-          preferred_schedule: preferredSchedule.trim() || null,
-          learning_goal: learningGoal.trim(),
-          status: "pending",
-        });
-
-      if (insertError) throw insertError;
+      const res = await fetch("/api/mentorship-request", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          tutorId: tutorId || null,
+          trackSlug: trackSlug || null,
+          name: studentName.trim(),
+          email: studentEmail.trim(),
+          phone: studentPhone.trim(),
+          schedule: preferredSchedule.trim(),
+          goal: learningGoal.trim(),
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error ?? "Could not submit your mentorship request.");
       setSubmitted(true);
     } catch (err) {
       console.error(err);

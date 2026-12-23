@@ -167,23 +167,22 @@ export default function CertificateVerificationPage() {
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
         <div className="text-left mb-10">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-purple-50 border border-purple-200 text-xs font-black text-[#512d7c] uppercase tracking-widest rounded-full mb-3">
-            🛡️ SECURE VERIFICATION CENTRAL
+            🛡️ CERTIFICATE CHECK
           </span>
           <h1 className="text-3xl font-black text-[#1A0033] tracking-tight leading-tight">
-            Academic Credential &amp; Professional Dossier Verification
+            Check a DGG Academy certificate
           </h1>
           <p className="text-sm font-medium text-slate-500 mt-2 leading-relaxed">
-            Validate authentic graduation records, transcripts, and stakeholder
-            recommendations directly online. Input a unique{" "}
+            Check that a certificate is real. Enter the{" "}
             <strong>Certificate Serial Number</strong> or{" "}
-            <strong>Registered Email</strong> to review credential status.
+            <strong>the graduate&apos;s email</strong> to see the record.
           </p>
         </div>
 
         <div className="bg-slate-50 border border-slate-200 p-5 sm:p-6 rounded-3xl mb-8 shadow-3xs text-left">
           <form onSubmit={handleVerification} className="space-y-2">
             <label className="block text-xs font-black text-slate-500 uppercase tracking-wider mb-1">
-              Query Credential Reference Sockets
+              Certificate number or email
             </label>
             <div className="relative flex flex-col sm:flex-row gap-3 items-center">
               <div className="relative w-full flex-1">
@@ -195,7 +194,7 @@ export default function CertificateVerificationPage() {
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Enter Certificate Serial Number (e.g. DGG-TN-...) or Student Email..."
+                  placeholder="e.g. DGG-TN-... or name@email.com"
                   className="w-full pl-11 pr-4 py-3.5 bg-white border border-slate-200 rounded-xl text-sm font-medium focus:outline-none focus:border-[#512d7c] focus:ring-1 focus:ring-[#512d7c] transition"
                   required
                 />
@@ -236,7 +235,7 @@ export default function CertificateVerificationPage() {
 
                         {result.source === "admin" && (
                           <span className="inline-flex items-center gap-1 px-2.5 py-0.5 bg-amber-50 border border-amber-200 rounded text-[10px] font-black text-amber-700 uppercase tracking-wider">
-                            <ShieldCheck size={12} /> Admin Verified Dossier
+                            <ShieldCheck size={12} /> Verified by DGG Academy
                           </span>
                         )}
                       </div>
@@ -250,7 +249,7 @@ export default function CertificateVerificationPage() {
                     </div>
                     <div className="text-left sm:text-right flex-shrink-0">
                       <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 block mb-1 font-mono">
-                        Secure Verification Key
+                        Certificate number
                       </span>
                       <span className="font-mono text-base font-black text-[#512d7c] bg-purple-50 px-3 py-1 rounded border border-purple-100/60 shadow-3xs">
                         {result.certId}
@@ -266,7 +265,7 @@ export default function CertificateVerificationPage() {
                       />
                       <div>
                         <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider block">
-                          Program Track Entry Sync
+                          Start date
                         </span>
                         <p className="text-sm font-bold text-slate-800 mt-0.5">
                           {result.startDate || "Not recorded"}
@@ -280,7 +279,7 @@ export default function CertificateVerificationPage() {
                       />
                       <div>
                         <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider block">
-                          Graduation Sign-Off Date
+                          Completion date
                         </span>
                         <p className="text-sm font-bold text-slate-800 mt-0.5">
                           {result.completion_date}
@@ -291,13 +290,12 @@ export default function CertificateVerificationPage() {
 
                   <div className="space-y-4">
                     <h3 className="text-xs font-black text-slate-400 uppercase tracking-widest border-b border-slate-100 pb-1 flex items-center gap-1.5">
-                      <Award size={14} className="text-[#512d7c]" /> Curricular
-                      Achievement Summary Metrics
+                      <Award size={14} className="text-[#512d7c]" /> Results
                     </h3>
                     <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
                       <div className="md:col-span-8 text-left">
                         <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider block">
-                          Completed Academic Specialization Track
+                          Track completed
                         </span>
                         <p className="text-base font-black text-[#1A0033] mt-1 tracking-tight leading-snug">
                           {result.trackName}
@@ -305,7 +303,7 @@ export default function CertificateVerificationPage() {
                       </div>
                       <div className="md:col-span-4 text-left border-t md:border-t-0 md:border-l border-slate-100 pt-4 md:pt-0 md:pl-6 flex-shrink-0">
                         <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider block">
-                          Milestone Scoreboard Average
+                          Average quiz score
                         </span>
                         <div className="flex items-baseline gap-1 mt-1">
                           <span className="text-2xl font-black text-slate-900 font-mono">
@@ -340,7 +338,7 @@ export default function CertificateVerificationPage() {
                     <div className="space-y-4 pt-2 border-t border-slate-100">
                       <h3 className="text-xs font-black text-slate-400 uppercase tracking-widest flex items-center gap-1.5">
                         <Users size={14} className="text-[#512d7c]" />{" "}
-                        Professional Transcript &amp; Behavioral Audit Dossier
+                        Transcript and tutor comments
                       </h3>
 
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -430,7 +428,7 @@ export default function CertificateVerificationPage() {
                     <div className="border border-slate-200 rounded-2xl p-5 space-y-3 bg-slate-50/40 text-left">
                       <div>
                         <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider block">
-                          Verified System Capstone Production Build
+                          Final project
                         </span>
                         <h4 className="font-bold text-slate-800 text-sm sm:text-base mt-0.5 tracking-tight leading-snug">
                           {result.capstoneName}
@@ -447,7 +445,7 @@ export default function CertificateVerificationPage() {
                             rel="noreferrer"
                             className="inline-flex items-center gap-1.5 px-4 py-2 bg-white border border-slate-200 hover:border-slate-300 rounded-xl text-xs font-bold text-[#512d7c] transition shadow-3xs hover:shadow-2xs decoration-none"
                           >
-                            Inspect Live Build <ExternalLink size={12} />
+                            View project <ExternalLink size={12} />
                           </a>
                         )}
                       </div>
@@ -492,9 +490,7 @@ export default function CertificateVerificationPage() {
                     No Record Found
                   </h3>
                   <p className="text-xs sm:text-sm font-medium text-slate-500 leading-relaxed max-w-sm">
-                    No active certificate profile, matching administrative
-                    code, or student account record string was detected inside
-                    our database registry modules.
+                    We couldn&apos;t find a certificate for that number or email. Check for typos, or contact us if you think this is a mistake.
                   </p>
                 </div>
               </div>
@@ -508,11 +504,10 @@ export default function CertificateVerificationPage() {
               <ShieldQuestion size={20} />
             </div>
             <h3 className="text-sm font-black text-slate-700 uppercase tracking-wider">
-              Awaiting Verification Target Input
+              Enter a certificate to check
             </h3>
             <p className="text-xs font-medium text-slate-400 max-w-xs leading-normal">
-              Enter a verified student parameter above to cross-examine our
-              secure data ledger.
+              Type a certificate number or the graduate&apos;s email above.
             </p>
           </div>
         )}

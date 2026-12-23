@@ -30,7 +30,8 @@ export async function GET(req: NextRequest) {
     const { data: owner } = await db
       .from("profiles")
       .select("id")
-      .ilike("email", q)
+            // Exact match only: escape LIKE wildcards so "%" or "_" can't match other people.
+      .ilike("email", q.replace(/[\\%_]/g, (c) => `\\${c}`))
       .maybeSingle();
     ownerId = owner?.id ?? null;
   }
@@ -81,10 +82,8 @@ export async function GET(req: NextRequest) {
     }
   }
 
-  // PATH C: account exists but no certificate yet
-  if (ownerId) {
-    return NextResponse.json({ status: "student_pending" });
-  }
+    // No certificate. Never say whether an email has an account (privacy).
+
 
   return NextResponse.json({ status: "not_found" });
 }

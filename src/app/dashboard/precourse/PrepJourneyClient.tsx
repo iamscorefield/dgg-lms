@@ -106,13 +106,13 @@ export default function PrepJourneyClient({
         <section className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
             <p className="text-xs font-black tracking-widest text-[#f2b42c] uppercase mb-1">
-              Phase 1: Foundational Execution
+              Step 1: Prep package
             </p>
             <h1 className="text-3xl md:text-4xl font-black text-[#512d7c] tracking-tight">
-              Start Prep Journey Workspace
+              Your Prep courses
             </h1>
             <p className="mt-2 text-sm text-slate-600 max-w-2xl font-medium leading-relaxed">
-              Access your core foundational prep tracks designed to build an unshakeable baseline before you step into advanced specialized sprints.
+              Build strong basics here before you move on to your main career track.
             </p>
           </div>
           <div className="bg-white rounded-2xl shadow-xs p-4 w-full md:max-w-sm border border-purple-50">
@@ -135,7 +135,7 @@ export default function PrepJourneyClient({
                 🔒 Prep Journey Package Locked
               </p>
               <p className="text-xs text-amber-900 mt-0.5">
-                Your profile has not yet unlocked this foundational tier. You can inspect course outlines, but module viewer access requires activation.
+                You haven&apos;t unlocked the Prep package yet. You can look at the course outlines, but you need to pay to open the lessons.
               </p>
             </div>
             <button
@@ -231,7 +231,7 @@ export default function PrepJourneyClient({
               : "No prep tracks published yet."}
           </p>
           <p className="hidden sm:block">
-            Prep curriculum tracks are displayed here.
+            All Prep courses are listed here.
           </p>
         </section>
 
@@ -239,7 +239,7 @@ export default function PrepJourneyClient({
         <section>
           {!hasCourses ? (
             <div className="bg-white rounded-2xl shadow-xs p-8 text-center text-sm font-medium text-slate-600 border border-slate-100">
-              No prep courses are currently synced to this workspace vector. Check back once your admin publishes active prep modules.
+              No Prep courses are available yet. Please check back soon.
             </div>
           ) : (
             <div className="grid gap-5 md:grid-cols-2">
@@ -254,7 +254,7 @@ export default function PrepJourneyClient({
                         {course.category || "Prep Track"}
                       </span>
                       <span className="inline-flex items-center rounded-md bg-amber-50 border border-amber-200 px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-amber-700">
-                        Active Node
+                        Available
                       </span>
                     </div>
 

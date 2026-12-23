@@ -267,7 +267,7 @@ export default function StudentProfilePage() {
           <div>
             <h1 className="text-3xl font-black text-[#512d7c] tracking-tight">My Profile</h1>
             <p className="text-xs sm:text-sm font-medium text-slate-400 mt-0.5">
-              Manage your personal enrollment data fields and secure your certificate identification protocols.
+              Update your details. Keep your full name correct, as it is used on your certificates.
             </p>
           </div>
           <button

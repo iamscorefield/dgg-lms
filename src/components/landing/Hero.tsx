@@ -7,14 +7,14 @@ import { useEffect, useState } from "react";
 const featureSlides = [
   { 
     src: "/images/feature-1.webp", 
-    alt: "Self-Paced Portal Video Engine",
+    alt: "Self-paced online lessons",
     label: "Model 1",
     badge: "👨🏽‍💻 Recorded Lessons & Quizzes",
     metric: "Lifetime Access Archive"
   },
   { 
     src: "/images/feature-2.webp", 
-    alt: "Interactive Live Cohort Hub",
+    alt: "Live online classes with a tutor",
     label: "Model 2",
     badge: "🧑‍🧑‍🧒‍🧒 Live Online Group Classes",
     metric: "Mon, Wed, Thu & Saturday Classes"
@@ -70,7 +70,7 @@ export default function Hero() {
             {/* Inbuilt Micro-Checklist Metrics for Higher Conversion */}
             <div className="grid grid-cols-2 gap-3 pt-2 pb-4 text-left max-w-md">
               <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
-                <span className="text-[#f2b42c] text-sm">✔</span> Stage 1-3 Core Matrix
+                <span className="text-[#f2b42c] text-sm">✔</span> Basic, Standard &amp; Advance levels
               </div>
               <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
                 <span className="text-[#f2b42c] text-sm">✔</span> Digital Monetization (upwork, freelancing, etc)

@@ -35,7 +35,7 @@ export default function EverythingYouNeed() {
         {/* Modern Section Title Architecture */}
         <div className="text-center max-w-3xl mx-auto mb-16 pt-8">
           <span className="inline-block px-4 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase bg-[#512d7c]/5 text-[#512d7c] border border-[#512d7c]/10 mb-4">
-            Curriculum Ecosystem
+            What you can learn
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#512d7c] tracking-tight leading-none mb-4">
             Choose Your Learning &amp; Business Track

@@ -32,7 +32,7 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
     question:
       "5. How do I earn a certificate, and how can employers verify my credentials?",
     answerText:
-      "Certificates are earned through verified competence—not mere enrollment. You complete every required module, which means reading all the lessons and passing every quiz with at least 80% (retakes are allowed). That is all Prep courses for the Prep certificate, all Business courses for the Business certificate, and all 7 modules of an Advanced course for that track. Our team then checks and issues your certificate, which carries a unique serial number that employers can verify anytime on our Public Credential Verification Ledger.",
+      "Certificates are earned through verified competence—not mere enrollment. You complete every required module, which means reading all the lessons and passing every quiz with at least 80% (retakes are allowed). That is all Prep courses for the Prep certificate, all Business courses for the Business certificate, and all 7 modules of an Advanced course for that track. Our team then checks and issues your certificate, which carries a unique serial number that employers can verify anytime on our public certificate check page.",
     answer: (
       <>
         Certificates are earned through verified competence—not mere enrollment.
@@ -46,7 +46,7 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
           href="/resources/certificate-verification"
           className="font-semibold text-[#512d7c] underline hover:text-[#3b0764]"
         >
-          Public Credential Verification Ledger
+          Check a certificate
         </Link>
         .
       </>
@@ -62,7 +62,7 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
     question:
       "7. How do the 4-Month Volunteer Residency and DGG NexusHub talent placement work?",
     answer:
-      "Qualifying learners and applicants can apply for our 4-month cross-functional residency loop, which combines structured onboarding, bi-weekly production sprints, and real-world software or operational deliverables. Vetted graduates are onboarded onto DGG NexusHub (nexushub.dglobalgrowthfield.com) to connect with remote retainers, startup founders, and corporate roles, governed by our standard 10% placement facilitation framework.",
+      "Qualifying learners can apply for our 4-month volunteer residency: guided onboarding, work in two-week sprints, and real projects for real clients. Strong graduates join DGG NexusHub (nexushub.dglobalgrowthfield.com) to find remote work, startup and company roles. When we help you land a role, a 10% placement fee applies.",
   },
   {
     question:

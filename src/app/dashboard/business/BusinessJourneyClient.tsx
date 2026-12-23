@@ -104,13 +104,13 @@ export default function BusinessJourneyClient({
         <section className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
             <p className="text-xs font-black tracking-widest text-amber-700 uppercase mb-1">
-              Enterprise Tier: Business Workspace
+              Business Training
             </p>
             <h1 className="text-3xl md:text-4xl font-black text-[#512d7c] tracking-tight">
               Business Startup Journey
             </h1>
             <p className="mt-2 text-sm text-slate-600 max-w-2xl font-medium leading-relaxed">
-              Access your active corporate registration blueprints, legal documentation modules, and venture scaling frameworks.
+              Learn how to register, run and grow your business in Nigeria, step by step.
             </p>
           </div>
           <div className="bg-white rounded-2xl shadow-xs p-4 w-full md:max-w-sm border border-purple-50">
@@ -133,7 +133,7 @@ export default function BusinessJourneyClient({
                 🔒 Business Startup Package Locked (₦100,000 One-Time Fee)
               </p>
               <p className="text-xs text-amber-900 mt-0.5">
-                Your profile has not yet unlocked this enterprise tier. You can browse course outlines, but module viewer access requires activation.
+                You haven&apos;t unlocked Business Training yet. You can look at the course outlines, but you need to pay to open the lessons.
               </p>
             </div>
             <button
@@ -194,7 +194,7 @@ export default function BusinessJourneyClient({
               : "No business modules published yet."}
           </p>
           <p className="hidden sm:block">
-            Business startup curriculum tracks are displayed here.
+            All Business Training courses are listed here.
           </p>
         </section>
 
@@ -202,7 +202,7 @@ export default function BusinessJourneyClient({
         <section>
           {!hasCourses ? (
             <div className="bg-white rounded-2xl shadow-xs p-8 text-center text-sm font-medium text-slate-600 border border-slate-100">
-              No business modules are currently synced to this workspace. Ensure your admin has published business courses.
+              No business courses are available yet. Please check back soon.
             </div>
           ) : (
             <div className="grid gap-5 md:grid-cols-2">
@@ -217,7 +217,7 @@ export default function BusinessJourneyClient({
                         Business Track
                       </span>
                       <span className="inline-flex items-center rounded-md bg-purple-50 border border-purple-200 px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-[#512d7c]">
-                        Active Node
+                        Available
                       </span>
                     </div>
 
@@ -229,7 +229,7 @@ export default function BusinessJourneyClient({
                     </p>
                     <p className="text-xs font-medium text-slate-600 leading-relaxed">
                       {course.short_description ||
-                        "Corporate enterprise module designed for legal registration and scaling."}
+                        "A business course on registering and growing your business."}
                     </p>
                   </div>
 
@@ -282,7 +282,7 @@ export default function BusinessJourneyClient({
                   About this business course
                 </h3>
                 <p className="text-sm font-medium text-slate-700 leading-relaxed">
-                  {selectedCourse.full_description || selectedCourse.short_description || "Comprehensive enterprise setup module."}
+                  {selectedCourse.full_description || selectedCourse.short_description || "A business course on registering and growing your business."}
                 </p>
               </div>
 

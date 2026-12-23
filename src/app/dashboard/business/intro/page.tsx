@@ -54,7 +54,7 @@ export default function BusinessIntroPage() {
         return;
       }
 
-      const amount = 100000; // Verified Business Tier Pricing (₦100k)
+      const amount = 100000; // must match BUNDLE_PRICES_NGN.business in src/lib/payments.ts
       if (!window.PaystackPop) {
         toast.error("Payment is still loading. Please try again in a moment.");
         setLoading(false);
@@ -132,10 +132,10 @@ export default function BusinessIntroPage() {
                 📈 DGG Academy Business Tier
               </span>
               <h1 className="text-2xl sm:text-3xl lg:text-4xl font-black text-[#512d7c] tracking-tight leading-tight max-w-3xl">
-                Launch and scale your enterprise with legal certainty
+                Start and grow your business the right way
               </h1>
               <p className="text-xs sm:text-sm font-medium text-slate-500 max-w-2xl mt-3 leading-relaxed">
-                Our Business Startup Track is engineered for entrepreneurs seeking complete corporate registration guidance, regulatory compliance mastery, and professional venture structuring from day one.
+                For founders and business owners: how to register with CAC, stay compliant with tax and regulators, and set up your business properly from day one.
               </p>
             </div>
           </section>
@@ -164,7 +164,7 @@ export default function BusinessIntroPage() {
             {/* Payment Widget Box */}
             <div className="bg-slate-50 rounded-3xl border-2 border-amber-500/30 p-6 sm:p-8 shadow-2xs text-left relative overflow-hidden h-full flex flex-col justify-between">
               <div className="absolute top-0 right-0 bg-amber-600 text-white font-black uppercase text-[9px] tracking-widest px-3 py-1 rounded-bl-xl shadow-xs">
-                Enterprise Access
+                Business Training
               </div>
 
               <div>
@@ -203,7 +203,7 @@ export default function BusinessIntroPage() {
                   {loading ? "Loading..." : "Authorize ₦100,000 Business Access"}
                 </button>
                 <p className="text-[10px] text-center font-medium text-slate-400 leading-relaxed">
-                  Securely processed via Paystack Infrastructure. Single billing footprint. No renewal rates apply.
+                  Paid securely with Paystack. One payment only, no renewals.
                 </p>
               </div>
             </div>

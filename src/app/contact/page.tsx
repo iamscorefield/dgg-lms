@@ -2,34 +2,35 @@
 
 import { FormEvent, useState } from "react";
 import Link from "next/link";
-import { createBrowser } from "@/lib/supabase-client";
 
 const INQUIRY_TYPES = [
-  "Academy & 4-Month Internship",
-  "B2B Software & SaaS Engineering",
-  "CAC & Corporate Compliance",
-  "Media, Radio & Campus Syndication",
-  "Recruiter & Talent Matching",
-  "General Inquiries",
+  "Courses & DGG Academy",
+  "4-month internship",
+  "Staff training for companies",
+  "Software projects for businesses",
+  "CAC & business registration",
+  "Media, radio & partnerships",
+  "Hiring our graduates",
+  "Something else",
 ];
 
 const LOCATIONS = [
   {
-    city: "Lagos Hub",
+    city: "Lagos",
     state: "Lagos State, Nigeria",
-    focus: "Executive Operations, Corporate Client Engineering & Media Partnerships",
+    focus: "Head office, company clients and media partnerships",
     contact: "admin@dglobalgrowthfield.com",
   },
   {
-    city: "Abeokuta Hub",
+    city: "Abeokuta",
     state: "Ogun State, Nigeria",
-    focus: "Hybrid Training Labs, Youth Incubation & Broadcast Operations",
+    focus: "Training centre, youth programmes and radio",
     contact: "support@dglobalgrowthfield.com",
   },
 ];
 
 export default function ContactPageClient() {
-  const supabase = createBrowser();
+  
 
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
@@ -39,12 +40,15 @@ export default function ContactPageClient() {
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
   const [status, setStatus] = useState<null | "success" | "error">(null);
+  const [errorText, setErrorText] = useState("Please fill in your name, email and message.");
+  const [website, setWebsite] = useState(""); // honeypot: hidden from people
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setStatus(null);
 
     if (!fullName || !email || !message) {
+      setErrorText("Please fill in your name, email and message.");
       setStatus("error");
       return;
     }
@@ -52,17 +56,15 @@ export default function ContactPageClient() {
     try {
       setLoading(true);
 
-      const { error } = await supabase.from("contact_messages").insert({
-        name: fullName,
-        email,
-        phone,
-        inquiry_type: inquiryType,
-        subject: subject || inquiryType,
-        message,
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: fullName, email, phone, topic: inquiryType, subject, message, website }),
       });
+      const data = await res.json().catch(() => ({}));
 
-      if (error) {
-        console.error(error);
+      if (!res.ok) {
+        setErrorText(data.error ?? "We couldn't send your message. Please try again or email us.");
         setStatus("error");
       } else {
         setStatus("success");
@@ -72,8 +74,8 @@ export default function ContactPageClient() {
         setSubject("");
         setMessage("");
       }
-    } catch (err) {
-      console.error(err);
+    } catch {
+      setErrorText("We couldn't send your message. Please check your internet and try again.");
       setStatus("error");
     } finally {
       setLoading(false);
@@ -87,13 +89,13 @@ export default function ContactPageClient() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F2B42C]/20 border border-[#F2B42C]/40 text-[#F2B42C] text-xs font-semibold uppercase tracking-wider mb-4">
-              Direct Access Channels • Lagos & Abeokuta
+              Contact us • Lagos & Abeokuta
             </div>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight">
-              Connect With Our Executive & Engineering Teams
+              Get in touch with DGG Academy
             </h1>
             <p className="mt-4 text-slate-300 text-sm sm:text-lg leading-relaxed">
-              Whether you are an enterprise partner scaling custom software, a prospective learner joining our 4-month practical incubation loop, or a recruiter seeking vetted engineering talent—we are ready to collaborate.
+              Questions about courses, the 4-month internship, staff training, software projects or hiring our graduates? Send us a message and we&apos;ll get back to you.
             </p>
           </div>
         </div>
@@ -110,28 +112,28 @@ export default function ContactPageClient() {
             <div className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm space-y-6">
               <h2 className="text-lg font-bold text-[#3B0764] flex items-center gap-2">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#F2B42C]"></span>
-                Direct Communication Desks
+                Email and phone
               </h2>
 
               <div className="space-y-4 text-sm">
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
-                  <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Executive & Institutional Partnerships</p>
+                  <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Partnerships & companies</p>
                   <a href="mailto:admin@dglobalgrowthfield.com" className="text-sm sm:text-base font-bold text-[#512D7C] hover:underline block mt-0.5">
                     admin@dglobalgrowthfield.com
                   </a>
-                  <p className="text-xs text-slate-500 mt-1">Enterprise retainers, SaaS inquiries, and bilateral trade alliances.</p>
+                  <p className="text-xs text-slate-500 mt-1">Company training, software projects and partnerships.</p>
                 </div>
 
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
-                  <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Academy, LMS & Student Support</p>
+                  <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Students & course support</p>
                   <a href="mailto:support@dglobalgrowthfield.com" className="text-sm sm:text-base font-bold text-[#512D7C] hover:underline block mt-0.5">
                     support@dglobalgrowthfield.com
                   </a>
-                  <p className="text-xs text-slate-500 mt-1">Cohorts, 4-month internships, certifications, and portal access.</p>
+                  <p className="text-xs text-slate-500 mt-1">Courses, internships, certificates and help signing in.</p>
                 </div>
 
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
-                  <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Direct Voice & WhatsApp Desk</p>
+                  <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">Phone & WhatsApp</p>
                   <p className="text-sm sm:text-base font-bold text-slate-800 mt-0.5">+234 (0912) 492 3196</p>
                   <p className="text-xs text-slate-500 mt-1">Monday – Saturday: 9:00 AM – 6:00 PM (WAT)</p>
                 </div>
@@ -141,7 +143,7 @@ export default function ContactPageClient() {
             {/* Regional Hubs Box */}
             <div className="bg-[#1A0B2E] text-white p-6 sm:p-8 rounded-2xl border border-[#3B0764] shadow-sm">
               <h3 className="text-base font-bold text-[#F2B42C] mb-4 uppercase tracking-wider text-xs">
-                Physical Innovation Hubs
+                Our offices
               </h3>
               <div className="space-y-4">
                 {LOCATIONS.map((loc, idx) => (
@@ -175,9 +177,9 @@ export default function ContactPageClient() {
             <div className="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 sm:p-10">
               <div className="mb-8">
                 <span className="text-xs font-bold text-[#F2B42C] uppercase tracking-wider">Direct Intake Form</span>
-                <h2 className="text-2xl font-bold text-[#3B0764] mt-1">Send a Message or Project Request</h2>
+                <h2 className="text-2xl font-bold text-[#3B0764] mt-1">Send us a message</h2>
                 <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                  Complete the parameters below. Your submission routes straight into our system queue for timely follow-up.
+                  Fill in the form and our team will reply by email or WhatsApp.
                 </p>
               </div>
 
@@ -187,7 +189,7 @@ export default function ContactPageClient() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
                     <label className="block font-semibold text-slate-700 mb-1.5 text-xs uppercase tracking-wide">
-                      Full Legal Name <span className="text-red-500">*</span>
+                      Full name <span className="text-red-500">*</span>
                     </label>
                     <input
                       type="text"
@@ -201,7 +203,7 @@ export default function ContactPageClient() {
 
                   <div>
                     <label className="block font-semibold text-slate-700 mb-1.5 text-xs uppercase tracking-wide">
-                      Corporate or Personal Email <span className="text-red-500">*</span>
+                      Email <span className="text-red-500">*</span>
                     </label>
                     <input
                       type="email"
@@ -218,7 +220,7 @@ export default function ContactPageClient() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
                     <label className="block font-semibold text-slate-700 mb-1.5 text-xs uppercase tracking-wide">
-                      WhatsApp / Phone Contact
+                      WhatsApp / phone number
                     </label>
                     <input
                       type="tel"
@@ -231,7 +233,7 @@ export default function ContactPageClient() {
 
                   <div>
                     <label className="block font-semibold text-slate-700 mb-1.5 text-xs uppercase tracking-wide">
-                      Engagement Category <span className="text-red-500">*</span>
+                      What is it about? <span className="text-red-500">*</span>
                     </label>
                     <select
                       value={inquiryType}
@@ -247,16 +249,28 @@ export default function ContactPageClient() {
                   </div>
                 </div>
 
+                {/* Hidden from people; bots fill it in */}
+                <input
+                  type="text"
+                  name="website"
+                  value={website}
+                  onChange={(e) => setWebsite(e.target.value)}
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  className="hidden"
+                />
+
                 {/* Subject Line */}
                 <div>
                   <label className="block font-semibold text-slate-700 mb-1.5 text-xs uppercase tracking-wide">
-                    Subject / Objective
+                    Subject
                   </label>
                   <input
                     type="text"
                     value={subject}
                     onChange={(e) => setSubject(e.target.value)}
-                    placeholder="Briefly state your primary objective..."
+                    placeholder="e.g. Question about the Prep package"
                     className="w-full rounded-xl border border-slate-300 px-4 py-3 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#512D7C] focus:border-transparent transition-all placeholder:text-slate-400 text-sm"
                   />
                 </div>
@@ -264,14 +278,14 @@ export default function ContactPageClient() {
                 {/* Message Body */}
                 <div>
                   <label className="block font-semibold text-slate-700 mb-1.5 text-xs uppercase tracking-wide">
-                    Detailed Message or Specification <span className="text-red-500">*</span>
+                    Your message <span className="text-red-500">*</span>
                   </label>
                   <textarea
                     rows={5}
                     required
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
-                    placeholder="Provide details regarding your inquiry, technical scope, cohort batch, or operational requirements..."
+                    placeholder="Tell us how we can help..."
                     className="w-full rounded-xl border border-slate-300 p-4 text-slate-800 focus:outline-none focus:ring-2 focus:ring-[#512D7C] focus:border-transparent transition-all placeholder:text-slate-400 text-sm leading-relaxed"
                   />
                 </div>
@@ -283,22 +297,22 @@ export default function ContactPageClient() {
                   className="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-[#3B0764] to-[#512D7C] text-white font-bold tracking-wide hover:opacity-95 transition-opacity disabled:opacity-50 shadow-md flex items-center justify-center gap-2 text-sm sm:text-base cursor-pointer"
                 >
                   {loading ? (
-                    <span>Processing Submission...</span>
+                    <span>Sending...</span>
                   ) : (
-                    <span>Transmit Message to Executive Desk →</span>
+                    <span>Send message →</span>
                   )}
                 </button>
 
                 {/* Feedback Alerts */}
                 {status === "success" && (
                   <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm">
-                    <strong>Message Transmitted Successfully:</strong> Our operations desk has received your submission and will respond via email or WhatsApp promptly.
+                    <strong>Message sent.</strong> Thank you! Our team will reply by email or WhatsApp soon.
                   </div>
                 )}
 
                 {status === "error" && (
                   <div className="p-4 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-xs sm:text-sm">
-                    <strong>Transmission Error:</strong> Please verify your input parameters and ensure required fields are completed.
+                    <strong>Not sent.</strong> {errorText}
                   </div>
                 )}
               </form>
@@ -315,7 +329,7 @@ export default function ContactPageClient() {
 
       {/* Global Bottom Banner */}
       <footer className="border-t border-slate-200 bg-white py-8 text-center text-xs text-slate-500">
-        <p>© 2026 D-Global Growthfield Limited. All rights reserved. Registered under Nigerian Corporate Law.</p>
+        <p>© 2026 D-Global Growthfield Limited. All rights reserved. Registered in Nigeria.</p>
       </footer>
     </main>
   );

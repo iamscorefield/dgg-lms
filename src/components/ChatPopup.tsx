@@ -98,7 +98,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
           }
         }
       } catch (err) {
-        console.error("LMS Chat sync exception failure:", err);
+        console.error("Chat failed to load:", err);
       } finally {
         setCheckingAssignment(false);
       }
@@ -247,7 +247,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
               <div className="h-2.5 w-2.5 rounded-full bg-emerald-400 border border-white/20 animate-pulse" />
               <div>
                 <h3 className="text-xs font-black uppercase tracking-wider">
-                  {role === "student" ? "Tutor Workspace Chat" : activeStudent ? "Direct Student Support" : "Instructor Support Desk"}
+                  {role === "student" ? "Chat with your tutor" : activeStudent ? "Student chat" : "Your students"}
                 </h3>
                 <p className="text-[11px] text-purple-200 font-medium truncate max-w-[180px] sm:max-w-[220px]">
                   {role === "student" ? assignedTutor?.name : activeStudent ? activeStudent.name : `${studentRoster.length} Linked Students`}
@@ -268,7 +268,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
             /* VIEW A: THE TUTOR ROSTER LIST INBOX TRACKS INDEX PANEL */
             <div className="flex-1 overflow-y-auto bg-slate-50 divide-y divide-slate-100 min-h-0">
               <div className="p-3 bg-slate-100 text-slate-400 text-[10px] font-black uppercase tracking-wider font-mono text-left">
-                Assigned Student Support Roster channels
+                Pick a student to chat with
               </div>
               {studentRoster.map((student) => (
                 <div
@@ -304,10 +304,10 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
                 {messages.length === 0 && (
                   <div className="my-auto px-6 text-center space-y-2">
                     <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider font-mono leading-relaxed">
-                      👋 Secure real-time chat channel active!
+                      👋 Say hello!
                     </p>
                     <p className="text-xs text-gray-400 font-medium max-w-[240px] mx-auto leading-normal">
-                      Messages sent below deliver instantly to your linked workspace dashboard ledger history track.
+                      Messages arrive straight away and stay saved here.
                     </p>
                   </div>
                 )}

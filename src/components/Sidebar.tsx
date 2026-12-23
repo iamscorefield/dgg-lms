@@ -399,6 +399,12 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                       </span>
                     )}
                   </a>
+                                    <a
+                    href="/dashboard/admin/enquiries"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    Enquiries
+                  </a>
                   <a
                     href="/dashboard/admin/tutors"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"

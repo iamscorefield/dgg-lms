@@ -3,7 +3,7 @@ import { publicPageMeta } from "@/lib/seo";
 import Link from "next/link";
 
 export const metadata: Metadata = publicPageMeta({
-  title: "Platform Sitemap & Ecosystem Directory | DGG Academy",
+  title: "Sitemap | DGG Academy",
   description:
     "Every page on DGG Academy: courses and tracks, accounts, resources, certificate verification, policies and D-Global Growthfield services.",
   path: "/sitemap",

@@ -5,7 +5,7 @@ import { publicPageMeta } from "@/lib/seo";
 export const metadata: Metadata = publicPageMeta({
   title: "Verify a DGG Academy Certificate | Credential Check",
   description:
-    "Check that a DGG Academy certificate is genuine. Enter the certificate serial number to confirm the graduate's record in our public verification ledger.",
+    "Check that a DGG Academy certificate is genuine. Enter the certificate serial number to confirm the graduate's record in our public certificate records.",
   path: "/resources/certificate-verification",
 });
 

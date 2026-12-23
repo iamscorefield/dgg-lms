@@ -187,7 +187,7 @@ export function EnrollButton({
               toast.success(
                 isUpgrade
                   ? `Upgraded to ${selectedTier?.toUpperCase()} tier! Modules unlocked.`
-                  : "Payment successful! Redirecting to your course workspace..."
+                  : "Payment successful! Taking you to your course..."
               );
             } else {
               // The signed webhook will still apply it; tell the user honestly.

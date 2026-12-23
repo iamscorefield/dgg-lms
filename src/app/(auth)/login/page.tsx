@@ -58,7 +58,7 @@ export default function LoginPage() {
     } else {
       setResetStatus({
         type: "success",
-        msg: "🔒 Direct reset sequence dispatched! Please check your email inbox link to update security tokens.",
+        msg: "Reset link sent! Check your email (and spam folder) and tap the link to set a new password.",
       });
       setResetEmail("");
     }
@@ -125,7 +125,7 @@ export default function LoginPage() {
             </div>
 
             <h2 className="text-2xl sm:text-3xl font-bold text-[#512d7c] mb-4 tracking-tight">
-              {isForgotView ? "Recover Account Access" : "Log in to access your dashboard"}
+              {isForgotView ? "Reset your password" : "Log in to access your dashboard"}
             </h2>
           </div>
 
@@ -162,7 +162,7 @@ export default function LoginPage() {
                     onClick={() => setIsForgotView(true)}
                     className="text-xs font-bold text-[#512d7c] hover:underline bg-transparent border-0 cursor-pointer"
                   >
-                    Forgot your account password?
+                    Forgot your password?
                   </button>
                 </div>
               </div>
@@ -170,7 +170,7 @@ export default function LoginPage() {
           ) : (
             <div className="bg-slate-50 p-6 rounded-3xl border border-slate-200/60 shadow-2xs space-y-4 text-left animate-in zoom-in-95 duration-200">
               <p className="text-xs font-medium text-slate-500 leading-relaxed">
-                Provide your matriculated digital email credential ledger identity below. Our security node will automatically map an active credential authorization cipher to verify your access channels.
+                Enter the email you signed up with and we&apos;ll send you a link to set a new password.
               </p>
 
               {resetStatus && (
@@ -186,7 +186,7 @@ export default function LoginPage() {
               <form onSubmit={handleRequestPasswordReset} className="space-y-4">
                 <div className="space-y-1">
                   <label className="text-[10px] font-black uppercase text-slate-400 tracking-wider block font-mono pl-1">
-                    Registered Email Address
+                    Your email
                   </label>
                   <input
                     type="email"
@@ -204,7 +204,7 @@ export default function LoginPage() {
                     disabled={sendingReset}
                     className="flex-1 py-3 bg-[#512d7c] hover:bg-[#3d215d] disabled:opacity-50 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition border-0 cursor-pointer shadow-3xs"
                   >
-                    {sendingReset ? "Transmitting..." : "Send Reset Link"}
+                    {sendingReset ? "Sending..." : "Send Reset Link"}
                   </button>
                   <button
                     type="button"

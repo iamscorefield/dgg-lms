@@ -245,7 +245,7 @@ export default async function LearningPage(
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-6">
             <div>
               <p className="text-xs font-semibold text-[#512d7c] uppercase tracking-wide mb-1">
-                Course Workspace
+                Your course
               </p>
               <h1 className="text-lg md:text-xl font-bold text-gray-900">
                 {course.title}

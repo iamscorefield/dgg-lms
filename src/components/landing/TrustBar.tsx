@@ -51,7 +51,7 @@ export default function TrustBar({
             </div>
             <div>
               <h3 className="text-sm font-bold text-[#512d7c] group-hover:underline">
-                Live Credential Ledger ↗
+                Check a certificate ↗
               </h3>
               <p className="text-xs text-gray-800 mt-1 leading-relaxed">
                 Instant certificate lookup for employers.
@@ -83,7 +83,7 @@ export default function TrustBar({
             </div>
             <div>
               <h3 className="text-sm font-bold text-[#512d7c]">
-                NexusHub &amp; Residency Loop
+                NexusHub &amp; Residency
               </h3>
               <p className="text-xs text-gray-800 mt-1 leading-relaxed">
                 4-month practical sprints &amp; vetted talent matching.

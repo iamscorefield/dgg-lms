@@ -20,12 +20,12 @@ export default function UpdatePasswordPage() {
     e.preventDefault();
     
     if (password.length < 6) {
-      setStatus({ type: "error", msg: "Security standard fault: Password must be at least 6 characters long." });
+      setStatus({ type: "error", msg: "Your password must be at least 6 characters long." });
       return;
     }
 
     if (password !== confirmPassword) {
-      setStatus({ type: "error", msg: "Validation fault: Passwords do not match." });
+      setStatus({ type: "error", msg: "The two passwords don't match." });
       return;
     }
 
@@ -44,7 +44,7 @@ export default function UpdatePasswordPage() {
     } else {
       setStatus({
         type: "success",
-        msg: "🔒 Password tokens successfully updated! Redirecting to your learning workspace dashboard hub...",
+        msg: "Password updated! Taking you to your dashboard...",
       });
       
       // Clear inputs and auto boot them into the platform area safely
@@ -79,10 +79,10 @@ export default function UpdatePasswordPage() {
               <Lock size={18} className="text-[#512d7c]" />
             </span>
             <h2 className="text-2xl sm:text-3xl font-black text-[#512d7c] tracking-tight">
-              Establish New Password
+              Set a new password
             </h2>
             <p className="text-xs font-medium text-slate-400 leading-relaxed">
-              Input your updated credentials. This will instantly refresh your security signature token matrices globally across all active sessions.
+              Choose a new password for your account. Use at least 6 characters.
             </p>
           </div>
 
@@ -143,7 +143,7 @@ export default function UpdatePasswordPage() {
                 disabled={updating}
                 className="w-full py-3.5 bg-[#512d7c] hover:bg-[#3d215d] disabled:opacity-50 text-white font-bold text-xs uppercase tracking-wider rounded-xl transition border-0 cursor-pointer shadow-3xs mt-2"
               >
-                {updating ? "Saving New Password..." : "Update Protection Keys"}
+                {updating ? "Saving..." : "Save new password"}
               </button>
             </form>
           </div>

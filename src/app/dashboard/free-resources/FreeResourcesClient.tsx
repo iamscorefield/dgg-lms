@@ -77,13 +77,13 @@ export default function FreeResourcesClient({
         <section className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
             <p className="text-xs font-black tracking-widest text-[#f2b42c] uppercase mb-1">
-              Complimentary Access
+              Free
             </p>
             <h1 className="text-3xl md:text-4xl font-black text-[#512d7c] tracking-tight">
-              Free Resources Library
+              Free courses
             </h1>
             <p className="mt-2 text-sm text-slate-600 max-w-2xl font-medium leading-relaxed">
-              Explore complimentary guides, toolkits, and free learning materials published by your instructors.
+              Start here. These courses are free for everyone.
             </p>
           </div>
           <div className="bg-white rounded-2xl shadow-xs p-4 w-full md:max-w-sm border border-purple-50">
@@ -139,7 +139,7 @@ export default function FreeResourcesClient({
         <section>
           {!hasCourses ? (
             <div className="bg-white rounded-2xl shadow-xs p-8 text-center text-sm font-medium text-slate-600 border border-slate-100">
-              No free resources are currently published. Check back later for new updates!
+              No free courses are available yet. Please check back soon.
             </div>
           ) : (
             <div className="grid gap-5 md:grid-cols-2">
@@ -162,7 +162,7 @@ export default function FreeResourcesClient({
                     </p>
                     <p className="text-xs font-medium text-slate-600 leading-relaxed">
                       {course.short_description ||
-                        "Complimentary learning resource provided for student growth."}
+                        "A free course to help you get started."}
                     </p>
                   </div>
 

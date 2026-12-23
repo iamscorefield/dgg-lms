@@ -235,12 +235,11 @@ export default function TrainingSchedule() {
 
               <div className="space-y-2">
                 <h4 className="text-sm font-black text-[#512d7c] uppercase tracking-wide">
-                  Open Applications • Batch Deployment by Cycle
+                  Applications open all year
                 </h4>
                 <p className="text-xs sm:text-sm leading-relaxed text-slate-500 font-medium">
                   Volunteer applications stay open year-round. A new volunteer
-                  application batch opens every three months, deployed by cycle
-                  based on active community and project slots.
+                  group starts every three months, depending on how many project places are open.
                 </p>
               </div>
             </div>

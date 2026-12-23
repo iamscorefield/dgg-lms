@@ -28,7 +28,7 @@ export default function FreeResourcesCTA() {
             <div className="lg:col-span-7 space-y-6">
               <div>
                 <span className="inline-block px-3 py-1 bg-[#512d7c]/5 border border-[#512d7c]/10 text-[#512d7c] rounded-md font-bold text-[9px] tracking-widest uppercase mb-3">
-                  🎁 Zero-Cost Onboarding Node
+                  🎁 Free to start
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-black text-[#512d7c] tracking-tight leading-none">
                   Access Free Resources Now

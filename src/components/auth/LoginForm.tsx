@@ -35,10 +35,7 @@ export default function LoginForm() {
       // 2. 🛡️ MFA ASSURANCE INTERCEPTOR
       const { data: mfaData, error: mfaError } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
 
-      // 🔍 DGG SECURITY DEBUG ENGINE
-      console.log("--- DGG SECURITY DEBUG ---");
-      console.log("MFA Data Matrix:", mfaData);
-      console.log("MFA System Error:", mfaError);
+      
 
       if (mfaError) throw mfaError;
 

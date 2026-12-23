@@ -177,10 +177,8 @@ export default function SignupForm({
         <div className="bg-purple-50/50 p-6 rounded-xl border border-purple-100 space-y-5 animate-fadeIn">
           <div className="text-sm text-gray-600 bg-white p-4 rounded-lg border border-purple-200 shadow-sm leading-relaxed">
             💡 <span className="font-bold text-[#512d7c]">Why we ask:</span> DGG
-            Academy custom-tailors your learning pathway. Your educational
-            background helps our administration map your profile to high-demand
-            corporate workflows and pair you with the perfect tech ecosystem
-            mentors.
+            Academy uses your education background to suggest the right courses
+            for you and match you with a suitable tutor.
           </div>
 
           {/* WhatsApp Field */}

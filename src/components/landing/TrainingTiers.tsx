@@ -43,13 +43,13 @@ export default function TrainingTiers() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-20">
           <span className="inline-block px-4 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase bg-[#f2b42c]/10 text-[#512d7c] border border-[#f2b42c]/20 mb-4">
-            Syllabus Blueprint
+            How the courses fit together
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#512d7c] tracking-tight leading-none mb-4 uppercase">
             Your Three-Tier Learning Architecture
           </h2>
           <p className="text-sm text-slate-400 font-medium leading-relaxed">
-            Progress seamlessly through our structured curriculum pipeline—from foundational Prep onboarding to specialized Business entrepreneurship and advanced Main professional tracks.
+            Move step by step: start with the Prep package, then Business Training if you run a business, or an Advanced career track.
           </p>
         </div>
 

@@ -55,7 +55,7 @@ export default function PrepIntroPage() {
         return;
       }
 
-      const amount = 75000; // Verified 75k structural token pricing setting
+      const amount = 75000; // must match BUNDLE_PRICES_NGN.prep in src/lib/payments.ts
       if (!window.PaystackPop) {
         toast.error("Payment is still loading. Please try again in a moment.");
         setLoading(false);
@@ -137,7 +137,7 @@ export default function PrepIntroPage() {
                 Start your tech journey with absolute confidence
               </h1>
               <p className="text-xs sm:text-sm font-medium text-slate-500 max-w-2xl mt-3 leading-relaxed">
-                This foundational program is engineered specifically for beginners looking for an unshakeable starting baseline before selecting advanced tracks. Bypass random tutorial loops, master ecosystem workflows, and forge winning production habits from day one.
+                Made for beginners who want strong basics before choosing a main career track. No more random tutorials: learn the tools, habits and skills you need, step by step.
               </p>
             </div>
           </section>
@@ -149,7 +149,7 @@ export default function PrepIntroPage() {
             <div className="bg-slate-50 rounded-3xl border border-slate-200/70 p-6 text-left h-full flex flex-col justify-between">
               <div>
                 <h2 className="text-sm font-black text-slate-800 uppercase tracking-wide flex items-center gap-2 mb-4">
-                  <span>📹</span> Intro Blueprint Video: How Prep Executes
+                  <span>📹</span> Intro video: how the Prep package works
                 </h2>
                 
                 {/* Immersive HTML5 Video Component Block */}
@@ -176,7 +176,7 @@ export default function PrepIntroPage() {
 
               <div>
                 <h2 className="text-xs font-black text-[#512d7c] uppercase tracking-widest mb-1">
-                  Full Onboarding Token
+                  Prep package
                 </h2>
                 <h3 className="text-base font-black text-slate-800 tracking-tight">
                   One-time Student Membership
@@ -210,7 +210,7 @@ export default function PrepIntroPage() {
                   {loading ? "Loading..." : "Authorize ₦75,000 Membership"}
                 </button>
                 <p className="text-[10px] text-center font-medium text-slate-400 leading-relaxed">
-                  Securely processed via Paystack Infrastructure. Single billing footprint. No renewal rates apply.
+                  Paid securely with Paystack. One payment only, no renewals.
                 </p>
               </div>
             </div>

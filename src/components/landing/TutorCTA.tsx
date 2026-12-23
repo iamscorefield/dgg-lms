@@ -29,13 +29,13 @@ export default function TutorCTA() {
             <div className="lg:col-span-7 space-y-6">
               <div>
                 <span className="inline-block px-3 py-1 bg-[#f2b42c]/10 border border-[#f2b42c]/30 text-amber-700 rounded-md font-bold text-[9px] tracking-widest uppercase mb-3">
-                  🤝 Faculty Recruitment Node
+                  🤝 We&apos;re hiring tutors
                 </span>
                 <h2 className="text-3xl sm:text-4xl font-black text-[#512d7c] tracking-tight leading-none">
                   Become a Tutor at DGG Academy
                 </h2>
                 <p className="text-sm text-slate-500 mt-2 font-medium">
-                  Share your technical expertise, teach passionate upcoming engineers and analysts, and scale your earning power while engineering real socioeconomic impact.
+                  Share your skills, teach eager learners across Nigeria, and earn while making a real difference.
                 </p>
               </div>
 
