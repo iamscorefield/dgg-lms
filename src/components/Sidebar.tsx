@@ -345,10 +345,10 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                     href="/dashboard/teen"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
-                    My Learning
+                                        My Learning
                   </a>
                   <a
-                    href="/dashboard/certificates"
+                    href="/dashboard/teen/certificates"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     My Certificates

@@ -87,8 +87,9 @@ export async function proxy(req: NextRequest) {
   if (role === "teen") {
     const inTeen = path.startsWith("/dashboard/teen");
     if (!active) return inTeen ? res : redirectTo(req, "/dashboard/teen");
-    const allowed =
-      inTeen || path.startsWith("/dashboard/learning/") || path.startsWith("/dashboard/certificates");
+        // The adult certificates page doesn't know teen courses; teens have their own.
+    if (path.startsWith("/dashboard/certificates")) return redirectTo(req, "/dashboard/teen/certificates");
+    const allowed = inTeen || path.startsWith("/dashboard/learning/");
     return allowed ? res : redirectTo(req, "/dashboard/teen");
   }
 

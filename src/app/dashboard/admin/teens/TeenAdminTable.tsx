@@ -244,7 +244,7 @@ export default function TeenAdminTable({
                             <ul className="max-h-48 overflow-y-auto space-y-1">
                               {r.consentLog.map((c, i) => (
                                 <li key={i}>
-                                  {new Date(c.at).toLocaleString("en-GB")} · {c.type}: {c.granted ? "given" : "not given"} (v{c.version})
+                                  {new Date(c.at).toLocaleString("en-GB", { timeZone: "Africa/Lagos" })} · {c.type}: {c.granted ? "given" : "not given"} (v{c.version})
                                 </li>
                               ))}
                             </ul>

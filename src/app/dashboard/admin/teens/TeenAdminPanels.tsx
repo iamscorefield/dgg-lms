@@ -42,7 +42,7 @@ export type AuditRow = { id: number; at: string; actor: string; action: string; 
 const btn = "px-3 py-1.5 rounded-full text-xs font-bold disabled:opacity-50";
 const box = "bg-white rounded-2xl shadow-sm p-5 space-y-4";
 const input = "w-full border border-gray-300 rounded-lg px-3 py-2 text-sm text-black bg-white";
-const when = (iso: string) => new Date(iso).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
+const when = (iso: string) => new Date(iso).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" });
 
 export default function TeenAdminPanels({
   requests,

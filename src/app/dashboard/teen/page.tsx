@@ -126,8 +126,9 @@ export default async function TeenDashboard() {
                             weekday: "short",
                             day: "numeric",
                             month: "short",
-                            hour: "2-digit",
+                                                        hour: "2-digit",
                             minute: "2-digit",
+                            timeZone: "Africa/Lagos",
                           })}
                         </span>
                         {s.meeting_link && (
@@ -144,7 +145,7 @@ export default async function TeenDashboard() {
                     ))}
                 </ul>
               )}
-              <Link href="/dashboard/certificates" className="inline-block mt-5 text-sm font-bold text-[#512d7c] underline">
+              <Link href="/dashboard/teen/certificates" className="inline-block mt-5 text-sm font-bold text-[#512d7c] underline">
                 {young ? "See my certificates" : "My certificates"} →
               </Link>
             </section>

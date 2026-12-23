@@ -111,7 +111,7 @@ export default function ClassChannel({
                 </p>
                 <p className="text-sm whitespace-pre-wrap break-words">{m.body}</p>
                 <p className={`text-[10px] mt-1 ${mine ? "text-white/70" : "text-gray-500"}`}>
-                  {new Date(m.created_at).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}
+                  {new Date(m.created_at).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })}
                   {m.hidden_at && " · hidden"}
                   {canModerate && !m.hidden_at && (
                     <button type="button" onClick={() => hide(m.id)} className="ml-2 underline">
