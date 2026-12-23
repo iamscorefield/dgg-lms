@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
+import FeaturedEducators from "@/components/courses/FeaturedEducators";
 import { createBrowser } from "@/lib/supabase-client";
 import { X, Lock, Unlock } from "lucide-react";
 
@@ -397,9 +398,13 @@ export default function CoursesClient({
                   </div>
                 );
               })}
-            </div>
+                        </div>
           )}
         </section>
+
+        <div className="-mx-6 lg:-mx-10 rounded-3xl overflow-hidden">
+          <FeaturedEducators />
+        </div>
       </div>
 
       {/* INTERACTIVE COURSE DETAIL MODAL */}

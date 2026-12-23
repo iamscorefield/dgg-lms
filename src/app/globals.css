@@ -65,3 +65,22 @@ html[data-embed="1"] .site-chrome {
 html[data-embed="1"] .site-main {
   padding-top: 0;
 }
+
+/* Featured educators: two rows of channel icons scrolling in opposite directions. */
+@keyframes dgg-marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes dgg-marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+.dgg-marquee-left { animation: dgg-marquee-left 45s linear infinite; }
+.dgg-marquee-right { animation: dgg-marquee-right 45s linear infinite; }
+.dgg-marquee:hover .dgg-marquee-left,
+.dgg-marquee:hover .dgg-marquee-right,
+.dgg-marquee:focus-within .dgg-marquee-left,
+.dgg-marquee:focus-within .dgg-marquee-right { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .dgg-marquee-left, .dgg-marquee-right { animation: none; }
+}

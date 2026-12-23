@@ -9,6 +9,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import TrackOnView from "@/components/analytics/TrackOnView";
 import TrackedLink from "@/components/analytics/TrackedLink";
 import { trackLabel } from "@/lib/analytics";
+import FeaturedEducators from "@/components/courses/FeaturedEducators";
 
 export const revalidate = 3600;
 export const dynamicParams = false;
@@ -133,7 +134,9 @@ export default async function TrackPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="px-4 sm:px-6 lg:px-8 pb-20">
+      <FeaturedEducators />
+
+      <section className="px-4 sm:px-6 lg:px-8 py-16">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-xl font-extrabold text-[#2f1652]">Other tracks</h2>
           <ul className="mt-4 flex flex-wrap gap-3">
