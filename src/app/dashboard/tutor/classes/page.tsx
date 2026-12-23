@@ -5,7 +5,6 @@ import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
-import { slugify } from "@/lib/course-search";
 import {
   BookOpen,
   Search,
@@ -33,6 +32,8 @@ export default function TutorClassesPage() {
   const [classes, setClasses] = useState<TutorClassCard[]>([]);
   const [search, setSearch] = useState("");
   const [typeFilter, setTypeFilter] = useState("all");
+  const [allCourses, setAllCourses] = useState<{ id: number; title: string; course_type: string | null }[]>([]);
+  const [allSearch, setAllSearch] = useState("");
 
   async function loadClasses() {
     const {
@@ -113,6 +114,14 @@ export default function TutorClassesPage() {
     );
 
     setClasses(Array.from(mergedMap.values()));
+
+    // Every published adult course, so tutors can read lessons and prepare.
+    const { data: published } = await supabase
+      .from("courses")
+      .select("id, title, course_type")
+      .eq("status", "published")
+      .order("title", { ascending: true });
+    setAllCourses((published || []).filter((c) => !String(c.course_type || "").startsWith("teen_")));
     setLoading(false);
   }
 
@@ -303,12 +312,10 @@ export default function TutorClassesPage() {
 
                 <div className="grid grid-cols-2 gap-2.5 pt-2">
                   <a
-                    href={`/courses/${slugify(course.title)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href={`/dashboard/learning/${course.id}`}
                     className="inline-flex items-center justify-center gap-1 py-2.5 px-3 bg-[#512d7c] text-white text-xs font-bold rounded-xl hover:bg-[#3f2361] transition"
                   >
-                    <span>Course outline</span>
+                    <span>Open lessons</span>
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </a>
                   <a
@@ -323,6 +330,41 @@ export default function TutorClassesPage() {
             ))}
           </div>
         )}
+
+        {/* All courses: read any lesson to prepare */}
+        <section className="bg-white rounded-2xl border border-gray-100 shadow-xs p-5 sm:p-6 space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+              <h2 className="text-lg font-black text-[#512d7c]">All courses</h2>
+              <p className="text-xs text-gray-500 mt-0.5">
+                As an approved tutor you can read every lesson, to prepare for your classes.
+              </p>
+            </div>
+            <input
+              value={allSearch}
+              onChange={(e) => setAllSearch(e.target.value)}
+              placeholder="Search courses..."
+              className="w-full sm:w-64 px-3 py-2 text-xs bg-white border border-slate-200 rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+            />
+          </div>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+            {allCourses
+              .filter((c) => c.title.toLowerCase().includes(allSearch.trim().toLowerCase()))
+              .map((c) => (
+                <li key={c.id}>
+                  <a
+                    href={`/dashboard/learning/${c.id}`}
+                    className="flex items-center justify-between gap-2 rounded-xl border border-slate-200 px-3 py-2.5 text-xs font-semibold text-slate-800 hover:border-[#512d7c] hover:bg-purple-50/40 transition"
+                  >
+                    <span className="truncate">{c.title}</span>
+                    <span className="shrink-0 text-[10px] uppercase tracking-wide text-slate-400">
+                      {String(c.course_type || "").replace("_", " ")}
+                    </span>
+                  </a>
+                </li>
+              ))}
+          </ul>
+        </section>
       </div>
     </div>
   );

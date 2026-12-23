@@ -70,7 +70,7 @@ export default async function LearningPage(
   // 1) Load user profile with independent package payment flags
   const { data: profile, error: profileError } = await supabase
     .from("profiles")
-    .select("prep_paid, business_paid, role")
+    .select("prep_paid, business_paid, role, status, terms_accepted_at")
     .eq("id", user.id)
     .single();
 
@@ -91,6 +91,10 @@ export default async function LearningPage(
 
   // Draft courses are only visible to admins (for previewing).
   const isAdmin = profile.role === "admin";
+  // Approved tutors can read every published adult course (to prepare and teach).
+  // The database (private.can_study) applies the same rule to the lessons.
+  const isTutorReader =
+    profile.role === "tutor" && (profile.status ?? "active") === "active" && !!profile.terms_accepted_at;
   if (course.status !== "published" && !isAdmin) {
     notFound();
   }
@@ -113,6 +117,7 @@ export default async function LearningPage(
   const isTeenCourse = cType.startsWith("teen_");
   // Teen courses are only for teens (and admins); teens only see teen courses.
   if (isTeenCourse && !isAdmin && profile.role !== "teen") notFound();
+  if (profile.role === "tutor" && !isTutorReader) redirect("/pending-approval");
   if (!isTeenCourse && profile.role === "teen") redirect("/dashboard/teen");
   const isPrecourse =
     cType === "precourse" || cType === "prep_course" || cType === "prep";
@@ -125,10 +130,11 @@ export default async function LearningPage(
     !isBusiness &&
     (course.is_free === true || cType.includes("free") || cType.includes("resource"));
 
-  const isMainTieredCourse = !isFreeCourse && !isPrecourse && !isBusiness && !isTeenCourse && !isAdmin;
+  const isMainTieredCourse =
+    !isFreeCourse && !isPrecourse && !isBusiness && !isTeenCourse && !isAdmin && !isTutorReader;
 
   let hasAccess = false;
-  if (isAdmin || isFreeCourse) {
+  if (isAdmin || isTutorReader || isFreeCourse) {
     hasAccess = true;
   } else if (isPrecourse) {
     hasAccess = profile.prep_paid === true || hasPaidEnrollment;
@@ -208,7 +214,7 @@ export default async function LearningPage(
 
       const isLocked = isMainTieredCourse && moduleNumOneBased > unlockedCount;
       const previous = index > 0 ? rawModulesList[index - 1] : null;
-      const lockedByOrder = !isAdmin && !isLocked && !!previous && !finishedModuleIds.has(String(previous.id));
+      const lockedByOrder = !isAdmin && !isTutorReader && !isLocked && !!previous && !finishedModuleIds.has(String(previous.id));
 
       return {
         locked_by_order: lockedByOrder,
@@ -232,7 +238,7 @@ export default async function LearningPage(
 
   return (
     <div className="flex min-h-screen bg-gray-50">
-      <Sidebar role="student" />
+      <Sidebar role={isTutorReader ? "tutor" : "student"} />
 
       <div className="flex-1 lg:ml-64 p-4 lg:p-8">
         <div className="max-w-6xl mx-auto">

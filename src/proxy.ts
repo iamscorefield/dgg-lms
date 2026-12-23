@@ -94,7 +94,9 @@ export async function proxy(req: NextRequest) {
 
   if (role === "tutor") {
     if (!active || !profile?.terms_accepted_at) return redirectTo(req, "/pending-approval");
-    return inTutor ? res : redirectTo(req, "/dashboard/tutor");
+    // Approved tutors may also read course lessons (the database checks each lesson).
+    if (inTutor || path.startsWith("/dashboard/learning/")) return res;
+    return redirectTo(req, "/dashboard/tutor");
   }
 
   if (role === "student") {

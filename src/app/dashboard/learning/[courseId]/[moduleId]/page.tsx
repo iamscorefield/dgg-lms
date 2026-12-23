@@ -145,6 +145,7 @@ export default function LearningModulePage() {
   const [activeQuizIndex, setActiveQuizIndex] = useState(0);
   // Previous module not finished yet (modules unlock in order).
   const [lockedByOrder, setLockedByOrder] = useState(false);
+  const [isTutorViewer, setIsTutorViewer] = useState(false);
 
   // --- INTERACTIVE LESSON TEXTBOOK ENGINE STATES ---
   const [lessonActive, setLessonActive] = useState(false);
@@ -234,8 +235,17 @@ export default function LearningModulePage() {
         setUserId(user.id);
         setUserEmail(user.email || "unknown@student.dglobalgrowthfield.com");
 
-        const { data: me } = await supabase.from("profiles").select("role").eq("id", user.id).maybeSingle();
+        const { data: me } = await supabase
+          .from("profiles")
+          .select("role, status, terms_accepted_at")
+          .eq("id", user.id)
+          .maybeSingle();
         const isAdmin = me?.role === "admin";
+        // Approved tutors read every published adult course: no tier or order locks.
+        const isTutorReader =
+          me?.role === "tutor" && (me.status ?? "active") === "active" && !!me.terms_accepted_at;
+        setIsTutorViewer(isTutorReader);
+        const isReader = isAdmin || isTutorReader;
 
         let loadedCourse: CourseInfo | null = null;
         if (courseId) {
@@ -308,7 +318,7 @@ export default function LearningModulePage() {
         const cType = String(loadedCourse?.course_type || "").toLowerCase();
         // Teen Programme courses give every paid level all modules; admins preview everything.
         const isMainTiered =
-          !isAdmin &&
+          !isReader &&
           !cType.startsWith("teen_") &&
           !loadedCourse?.is_free &&
           cType !== "free" &&
@@ -352,7 +362,7 @@ export default function LearningModulePage() {
         // Modules open in order: the previous module must be fully finished
         // (all lessons read and all quizzes passed).
         setLockedByOrder(false);
-        if (previousModuleId && !isAdmin) {
+        if (previousModuleId && !isReader) {
           const { data: prevProgress } = await supabase
             .from("user_module_progress")
             .select("lessons_completed, assessments_completed")
@@ -733,7 +743,7 @@ export default function LearningModulePage() {
 
   return (
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased">
-      <Sidebar role="student" />
+      <Sidebar role={isTutorViewer ? "tutor" : "student"} />
 
       <div className="flex-1 lg:ml-64 p-3 sm:p-6 lg:p-10 w-full max-w-full overflow-x-hidden">
         {isModuleLockedByTier ? (
