@@ -339,7 +339,7 @@ export default function TutorCommunityPage() {
                           )}
                         </div>
                         <span className="text-[11px] text-gray-400">
-                          {new Date(c.created_at).toLocaleString()}
+                          {new Date(c.created_at).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })}
                         </span>
                       </div>
                       <p className="text-gray-800 text-sm">{c.body}</p>

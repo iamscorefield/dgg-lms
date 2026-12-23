@@ -202,7 +202,7 @@ export default function TutorOneToOnePage() {
 
     setBookingBusy(true);
     try {
-      const isoTime = new Date(`${sessionDate}T${sessionTime}:00`).toISOString();
+      const isoTime = new Date(`${sessionDate}T${sessionTime}:00+01:00`).toISOString(); // Nigeria time
       const { error } = await supabase.from("one_on_one_sessions").insert({
         assignment_id: bookingAssignment.id,
         tutor_id: tutorId,
@@ -314,7 +314,7 @@ export default function TutorOneToOnePage() {
                         </td>
                         <td className="px-4 py-3 text-xs text-gray-500 whitespace-nowrap">
                           {item.assigned_at
-                            ? new Date(item.assigned_at).toLocaleDateString()
+                            ? new Date(item.assigned_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })
                             : "—"}
                         </td>
                         <td className="px-4 py-3 text-right whitespace-nowrap space-x-2">
@@ -383,7 +383,7 @@ export default function TutorOneToOnePage() {
                             </span>
                           </div>
                           <p className="text-xs text-gray-700 font-medium">
-                            {new Date(sess.scheduled_at).toLocaleString()}
+                            {new Date(sess.scheduled_at).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })}
                           </p>
                           {sess.agenda_notes && (
                             <p className="text-xs text-gray-600">
@@ -512,7 +512,7 @@ export default function TutorOneToOnePage() {
                 </div>
                 <div>
                   <label className="block font-semibold text-gray-700 mb-1">
-                    Time
+                    Time (Nigeria time)
                   </label>
                   <input
                     type="time"

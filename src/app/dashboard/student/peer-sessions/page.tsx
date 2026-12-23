@@ -262,7 +262,7 @@ export default function StudentPeerSessionsPage() {
                     {sess.session_at && (
                       <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-gray-700 bg-amber-50 border border-amber-200 px-3 py-1.5 rounded-xl shrink-0">
                         <Calendar className="w-3.5 h-3.5 text-[#512d7c]" />
-                        <span>{new Date(sess.session_at).toLocaleString()}</span>
+                        <span>{new Date(sess.session_at).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })}</span>
                       </div>
                     )}
                   </div>

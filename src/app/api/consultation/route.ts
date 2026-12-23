@@ -91,8 +91,7 @@ export async function POST(req: Request) {
     weekday: "long",
     day: "numeric",
     month: "long",
-    year: "numeric",
-  })} at ${c.preferredTime} (Nigeria time)`;
+    year: "numeric", timeZone: "Africa/Lagos" })} at ${c.preferredTime} (Nigeria time)`;
   const digits = c.phone.replace(/\D/g, "");
   const wa = `https://wa.me/${digits.startsWith("0") ? `234${digits.slice(1)}` : digits}`;
 

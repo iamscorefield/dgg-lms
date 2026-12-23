@@ -258,8 +258,7 @@ export default async function StudentDashboard() {
           {/* RIGHT COLUMN: FOUNDATION COMPACT HERO BANNER */}
           <div className="lg:col-span-1 space-y-6">
             <h2 className="text-lg font-black text-slate-900 uppercase tracking-tight flex items-center gap-2">
-              <Sparkles size={18} className="text-[#f2b42c]" /> Foundation Node
-              Kit
+              <Sparkles size={18} className="text-[#f2b42c]" /> Start with the basics
             </h2>
 
             <div className="bg-white border border-slate-200/80 rounded-3xl p-6 shadow-2xs text-left space-y-5 relative overflow-hidden">
@@ -289,7 +288,7 @@ export default async function StudentDashboard() {
                 href="/dashboard/precourse"
                 className="inline-flex w-full items-center justify-center gap-1.5 py-3 bg-[#f2b42c] hover:bg-[#d9a123] text-black text-xs font-black uppercase tracking-widest rounded-xl transition border-0 shadow-2xs cursor-pointer"
               >
-                Access Prep Portal <ArrowRight size={13} />
+                Open Prep courses <ArrowRight size={13} />
               </Link>
             </div>
           </div>

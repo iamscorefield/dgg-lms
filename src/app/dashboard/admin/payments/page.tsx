@@ -569,7 +569,7 @@ export default function AdminPaymentsPage() {
                     <tr key={item.key} className="hover:bg-purple-50/20">
                       <td className="px-4 py-3.5 font-mono text-xs text-slate-600 whitespace-nowrap">
                         {item.createdAt
-                          ? new Date(item.createdAt).toLocaleDateString()
+                          ? new Date(item.createdAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })
                           : "—"}
                       </td>
                       <td className="px-4 py-3.5 whitespace-nowrap">

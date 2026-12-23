@@ -163,7 +163,7 @@ export default function TutorResourcesClient({
                   </h3>
                   <span className="inline-flex items-center gap-1 text-[11px] text-gray-400 shrink-0">
                     <Calendar className="w-3 h-3" />
-                    {new Date(r.created_at).toLocaleDateString()}
+                    {new Date(r.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })}
                   </span>
                 </div>
 

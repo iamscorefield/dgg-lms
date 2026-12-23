@@ -312,7 +312,7 @@ export default function StudentProfilePage() {
                   <p className="text-xs font-semibold text-slate-400 flex items-center gap-1.5 mt-0.5"><Mail size={12} /> {profile.email}</p>
                   {profile.created_at && (
                     <p className="text-[10px] font-bold text-purple-400 bg-purple-50 border border-purple-100 px-2 py-0.5 rounded-md mt-2 w-fit flex items-center gap-1">
-                      <Calendar size={10} /> Matriculated on {new Date(profile.created_at).toLocaleDateString()}
+                      <Calendar size={10} /> Joined on {new Date(profile.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })}
                     </p>
                   )}
                 </div>
@@ -431,7 +431,7 @@ export default function StudentProfilePage() {
                     <Shield size={14} className="text-[#512d7c]" /> Account Security
                   </h3>
                   <p className="text-[11px] font-medium text-slate-400 leading-normal">
-                    Protect access paths using a multi-factor TOTP authenticator signature.
+                    Add a second step to your login with the Google Authenticator app.
                   </p>
                 </div>
                 <span className={`inline-flex items-center rounded-md px-2 py-0.5 text-[9px] font-mono font-black ${
@@ -443,7 +443,7 @@ export default function StudentProfilePage() {
 
               {profile.two_fa_enabled_at && profile.is_2fa_enabled && (
                 <p className="text-[10px] font-bold text-slate-400 bg-slate-50 border border-slate-100 px-2 py-1 rounded-md w-fit">
-                  Activated Lock: {new Date(profile.two_fa_enabled_at).toLocaleDateString()}
+                  Turned on: {new Date(profile.two_fa_enabled_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })}
                 </p>
               )}
 

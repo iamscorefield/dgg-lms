@@ -41,7 +41,7 @@ function newCertificateId(prefix: string) {
 
 function formatLongDate(iso: string | null): string {
   const d = iso ? new Date(iso) : new Date();
-  return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+  return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "Africa/Lagos" });
 }
 
 export default function AdminCertificateGeneratorPage() {
@@ -631,7 +631,7 @@ export default function AdminCertificateGeneratorPage() {
               Admin Dashboard – Welcome, Admin!
             </h1>
             <p className="text-xs sm:text-sm font-medium text-[#64748b] mt-1">
-              Construct high-fidelity landscape credentials and coordinate master registry data channels cleanly.
+              Create a student&apos;s certificate, preview it, then issue it so they can download it.
             </p>
           </div>
 
@@ -700,7 +700,7 @@ export default function AdminCertificateGeneratorPage() {
             {linked && (
               <div className="flex items-center justify-between gap-3 p-3 rounded-xl bg-purple-50 border border-purple-100 text-xs">
                 <span>
-                  Issuing for: <b className="text-[#512d7c]">{linked.label}</b>. Deploying will make it downloadable on their Certificates page.
+                  Issuing for: <b className="text-[#512d7c]">{linked.label}</b>. Issuing it will make it downloadable on their Certificates page.
                 </span>
                 <button
                   type="button"
@@ -717,7 +717,7 @@ export default function AdminCertificateGeneratorPage() {
             
             <div className="xl:col-span-4 bg-white border border-[#ebe7f4] p-6 rounded-3xl shadow-xs space-y-6">
               <h2 className="text-xs font-black uppercase tracking-wider text-[#512d7c] pb-3 border-b border-[#ebe7f4] flex items-center gap-2">
-                <KeyRound size={16} /> Ledger Record Controls
+                <KeyRound size={16} /> Certificate number
               </h2>
 
               <div className="space-y-4">
@@ -881,7 +881,7 @@ export default function AdminCertificateGeneratorPage() {
 
                 <div>
                   <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2">
-                    System Registry Credential ID
+                    Certificate number
                   </label>
                   <input
                     type="text"

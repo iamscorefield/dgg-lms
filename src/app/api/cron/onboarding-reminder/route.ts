@@ -71,7 +71,7 @@ export async function GET(req: Request) {
     (p) =>
       `<li>${esc(p.full_name)} (${esc(p.email)}${p.whatsapp_number ? `, ${esc(p.whatsapp_number)}` : ""}), ${
         p.role === "pending_tutor" ? "Tutor" : "Student"
-      }, signed up ${esc(new Date(p.created_at ?? "").toLocaleDateString("en-NG"))} · <em>${esc(
+      }, signed up ${esc(new Date(p.created_at ?? "").toLocaleDateString("en-NG", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" }))} · <em>${esc(
         fu.get(p.id)?.assigned_email ?? "unassigned"
       )}</em></li>`
   );

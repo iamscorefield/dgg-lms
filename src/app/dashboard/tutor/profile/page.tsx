@@ -499,7 +499,7 @@ export default function TutorProfilePage() {
             <div className="space-y-5 text-sm text-gray-800 border-t border-gray-100 pt-5">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-[#512d7c] mb-1.5">
-                  Executive Teaching Bio
+                  Teaching bio
                 </p>
                 <p className="leading-relaxed">
                   {profile.bio || "No bio added yet."}
@@ -755,7 +755,7 @@ export default function TutorProfilePage() {
 
               <div>
                 <label className="block text-xs font-semibold text-gray-700">
-                  Executive Teaching Bio
+                  Teaching bio
                 </label>
                 <textarea
                   required

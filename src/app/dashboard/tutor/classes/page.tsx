@@ -157,7 +157,7 @@ export default function TutorClassesPage() {
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           <div>
             <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">
-              Tutor Teaching Hub
+              My teaching
             </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
               My Classes

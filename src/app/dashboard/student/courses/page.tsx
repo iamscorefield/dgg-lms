@@ -41,7 +41,7 @@ export default async function StudentCoursesPage() {
               My Learning Path
             </h1>
             <p className="text-xs sm:text-sm font-medium text-slate-400 mt-0.5">
-              Review active workspace access portals, inspect current course progress variables, and track completions.
+              See the courses you&apos;re in, how far you&apos;ve got, and what you&apos;ve finished.
             </p>
           </div>
           

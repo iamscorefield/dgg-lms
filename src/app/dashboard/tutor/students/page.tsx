@@ -201,7 +201,7 @@ export default function TutorAssignedStudentsPage() {
 
     setSavingSession(true);
     try {
-      const isoDateTime = new Date(`${scheduledDate}T${scheduledTime}:00`).toISOString();
+      const isoDateTime = new Date(`${scheduledDate}T${scheduledTime}:00+01:00`).toISOString(); // Nigeria time
 
       const { error } = await supabase.from("one_on_one_sessions").insert({
         assignment_id: scheduleStudent.assignment_id,
@@ -505,7 +505,7 @@ export default function TutorAssignedStudentsPage() {
                         >
                           <div>
                             <p className="font-semibold text-gray-900">
-                              {new Date(s.scheduled_at).toLocaleString()}
+                              {new Date(s.scheduled_at).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })}
                             </p>
                             {s.agenda_notes && (
                               <p className="text-gray-600 mt-0.5">
@@ -580,7 +580,7 @@ export default function TutorAssignedStudentsPage() {
                 </div>
                 <div>
                   <label className="block font-semibold text-gray-700 mb-1">
-                    Time
+                    Time (Nigeria time)
                   </label>
                   <input
                     type="time"

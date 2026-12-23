@@ -77,13 +77,13 @@ export function StudentRowClient({ student, onUpdated, selected = false, onSelec
 
 
   const joined = student.created_at
-    ? new Date(student.created_at).toLocaleDateString()
+    ? new Date(student.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })
     : "—";
   const lastLogin = student.last_login_at
-    ? new Date(student.last_login_at).toLocaleDateString()
+    ? new Date(student.last_login_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })
     : "—";
   const termsAgreedDate = termsAcceptedAt
-    ? new Date(termsAcceptedAt).toLocaleString()
+    ? new Date(termsAcceptedAt).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })
     : null;
 
   const statusBadgeStyle =

@@ -276,7 +276,7 @@ function OnboardingTracker() {
                     <div className="rounded-xl bg-purple-50 border border-purple-100 px-3 py-2 text-sm font-bold text-[#512d7c] flex items-center gap-2">
                       {c.call_method === "google_meet" ? <Video size={15} /> : <Phone size={15} />}
                       {c.call_method === "google_meet" ? "Google Meet" : "WhatsApp call"} ·{" "}
-                      {new Date(`${c.preferred_date}T12:00:00`).toLocaleDateString("en-NG", { weekday: "short", day: "numeric", month: "short" })} at {c.preferred_time}
+                      {new Date(`${c.preferred_date}T12:00:00`).toLocaleDateString("en-NG", { weekday: "short", day: "numeric", month: "short", timeZone: "Africa/Lagos" })} at {c.preferred_time}
                     </div>
                     <dl className="grid grid-cols-[auto,1fr] gap-x-3 gap-y-1 text-xs">
                       <dt className="font-bold text-slate-500">Interested in</dt><dd className="text-slate-800">{c.interested_skill}</dd>

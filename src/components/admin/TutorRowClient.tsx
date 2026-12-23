@@ -54,10 +54,10 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
 
 
   const joined = tutor.created_at
-    ? new Date(tutor.created_at).toLocaleDateString()
+    ? new Date(tutor.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })
     : "—";
   const lastLogin = tutor.last_login_at
-    ? new Date(tutor.last_login_at).toLocaleString()
+    ? new Date(tutor.last_login_at).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })
     : "—";
 
   const statusBadgeClass =

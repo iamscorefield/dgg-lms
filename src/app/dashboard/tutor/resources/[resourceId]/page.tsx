@@ -184,7 +184,7 @@ export default async function TutorResourceDetailPage(
                 {resource.title}
               </h1>
               <p className="text-[11px] text-gray-500 mt-1">
-                Created on {new Date(resource.created_at).toLocaleDateString()}
+                Created on {new Date(resource.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })}
               </p>
             </div>
             <Link

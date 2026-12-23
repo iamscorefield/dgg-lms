@@ -141,7 +141,7 @@ export default async function TutorResourceItemPage(
               </span>
             </p>
             <p className="text-[11px] text-gray-400 mt-1">
-              Created on {new Date(item.created_at).toLocaleDateString()}
+              Created on {new Date(item.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })}
             </p>
           </header>
 

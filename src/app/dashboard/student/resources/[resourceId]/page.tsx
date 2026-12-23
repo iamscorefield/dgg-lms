@@ -185,7 +185,7 @@ export default async function StudentResourceDetailPage(
               {resource.title || "Untitled resource"}
             </h1>
             <p className="text-[11px] text-gray-500">
-              Shared on {new Date(resource.created_at).toLocaleDateString()}
+              Shared on {new Date(resource.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })}
             </p>
           </header>
 

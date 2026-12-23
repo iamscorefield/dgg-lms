@@ -376,7 +376,7 @@ export default function StudentPendingApprovalPage() {
                   <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0" />
                   <span>
                     Terms accepted on{" "}
-                    {new Date(profile!.terms_accepted_at!).toLocaleString()} —
+                    {new Date(profile!.terms_accepted_at!).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })} —
                     Awaiting Academic Admin activation.
                   </span>
                 </div>

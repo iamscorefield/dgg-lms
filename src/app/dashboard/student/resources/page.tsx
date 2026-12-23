@@ -244,7 +244,7 @@ export default async function StudentResourcesPage() {
                     <div className="mt-3 flex items-center justify-between text-[11px] text-gray-500">
                       <span>
                         Created on{" "}
-                        {new Date(r.created_at).toLocaleDateString()}
+                        {new Date(r.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })}
                       </span>
                       <span className="inline-flex items-center gap-1 text-[#f2b42c] font-semibold">
                         View details

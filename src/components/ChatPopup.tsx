@@ -324,7 +324,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
                     >
                       <p className="font-medium whitespace-pre-wrap break-words">{msg.message_text}</p>
                       <span className={`block text-[8px] font-mono mt-1 font-bold text-right ${isMe ? "text-purple-200" : "text-slate-400"}`}>
-                        {new Date(msg.created_at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}
+                        {new Date(msg.created_at).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })}
                       </span>
                     </div>
                   );

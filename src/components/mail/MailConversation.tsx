@@ -38,7 +38,7 @@ export function KindBadge({ kind }: { kind: string }) {
 }
 
 export const when = (iso: string) =>
-  new Date(iso).toLocaleString("en-NG", { dateStyle: "medium", timeStyle: "short" });
+  new Date(iso).toLocaleString("en-NG", { dateStyle: "medium", timeStyle: "short", timeZone: "Africa/Lagos" });
 
 export default function MailConversation({
   thread,

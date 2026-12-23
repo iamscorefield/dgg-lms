@@ -100,7 +100,7 @@ export default function TutorOverviewClient({
                   {assignment.assignedAt && (
                     <p className="text-[11px] text-gray-400">
                       Assigned{" "}
-                      {new Date(assignment.assignedAt).toLocaleDateString()}
+                      {new Date(assignment.assignedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })}
                     </p>
                   )}
                 </div>

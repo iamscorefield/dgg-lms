@@ -363,7 +363,7 @@ export default async function AdminAssignmentsPage({
                       </td>
                       <td className="px-4 py-3 text-right text-[11px] text-gray-500 whitespace-nowrap">
                         {item.assigned_at
-                          ? new Date(item.assigned_at).toLocaleDateString()
+                          ? new Date(item.assigned_at).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "Africa/Lagos" })
                           : "—"}
                       </td>
                     </tr>
