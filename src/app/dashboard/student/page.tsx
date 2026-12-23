@@ -71,21 +71,19 @@ export default async function StudentDashboard() {
       <div className="flex-1 lg:ml-64 p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
         {/* Top Navigation Row Context */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-200/60">
-          <div className="relative w-full max-w-xl group">
+          <form action="/dashboard/courses" method="GET" className="relative w-full max-w-xl group">
             <Search
               className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-[#512d7c] transition-colors"
               size={18}
             />
             <input
-              type="text"
-              placeholder="Search your courses database..."
+              type="search"
+              name="q"
+              aria-label="Search courses"
+              placeholder="Search courses, e.g. data, design, business..."
               className="w-full pl-12 pr-6 py-3.5 bg-white border border-slate-200 rounded-2xl text-sm placeholder:text-slate-400 focus:outline-none focus:border-[#512d7c] focus:ring-1 focus:ring-[#512d7c] transition-all shadow-2xs"
             />
-          </div>
-
-          <div className="text-[11px] font-black font-mono uppercase text-slate-400 tracking-wider bg-slate-100 px-3 py-1.5 rounded-xl border border-slate-200/40 w-fit self-end md:self-auto">
-            Operational Node Hub: 2026
-          </div>
+          </form>
         </div>
 
         {/* Welcome Hero Component */}
@@ -101,8 +99,7 @@ export default async function StudentDashboard() {
               Welcome back, {profile?.full_name?.split(" ")[0] || "Student"}!
             </h1>
             <p className="text-xs sm:text-sm text-purple-200 font-medium max-w-xl leading-relaxed pt-1">
-              Track your active program workflows, check verified assessment weight
-              configurations, and process your certification streams cleanly.
+              Pick up where you stopped, see your progress and find your next course.
             </p>
           </div>
         </div>
@@ -115,7 +112,7 @@ export default async function StudentDashboard() {
             </div>
             <div>
               <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 block">
-                Enrolled Tracks
+                My Courses
               </span>
               <span className="text-2xl font-black text-slate-900 block mt-0.5">
                 {enrollments?.length || 0}
@@ -157,7 +154,7 @@ export default async function StudentDashboard() {
             </div>
             <div>
               <span className="text-[10px] font-black uppercase tracking-widest text-slate-400 block">
-                Active In-Progress
+                In Progress
               </span>
               <span className="text-2xl font-black text-slate-900 block mt-0.5">
                 {progressList.filter((p) => p.status === "in_progress").length}
@@ -173,23 +170,23 @@ export default async function StudentDashboard() {
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-black text-slate-900 uppercase tracking-tight flex items-center gap-2">
                 <Layers size={18} className="text-[#512d7c]" /> Your Premium
-                Training Tracks
+                My Paid Courses
               </h2>
               <span className="text-[11px] font-bold text-slate-400 bg-white border border-slate-200/80 px-2.5 py-1 rounded-xl shadow-3xs">
-                Paid Core Modules
+                Your enrolments
               </span>
             </div>
 
             {enrollments?.length === 0 ? (
               <div className="bg-white border border-slate-200/60 rounded-3xl p-8 text-center space-y-4">
                 <p className="text-sm font-medium text-slate-500">
-                  No core premium training tracks mapped onto your profile yet.
+                  You haven&apos;t enrolled in a paid course yet.
                 </p>
                 <Link
                   href="/dashboard/courses"
                   className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#512d7c] text-white text-xs font-black uppercase tracking-wider rounded-xl hover:bg-[#3f2160] transition border-0 cursor-pointer"
                 >
-                  Browse Academy Tracks <ArrowRight size={12} />
+                  Browse courses <ArrowRight size={12} />
                 </Link>
               </div>
             ) : (
@@ -211,7 +208,7 @@ export default async function StudentDashboard() {
                           <span className="text-[9px] font-mono font-black text-white bg-[#512d7c] px-2 py-0.5 rounded-md uppercase tracking-wider">
                             {enrollment.courses?.course_type
                               ? enrollment.courses.course_type.replace("_", " ")
-                              : "Core Module"}
+                              : "Course"}
                           </span>
                           <span
                             className={`text-[9px] font-black font-mono uppercase ${
@@ -231,7 +228,7 @@ export default async function StudentDashboard() {
                       <div className="space-y-4 pt-4">
                         <div className="space-y-1.5">
                           <div className="flex justify-between text-[10px] font-black text-slate-400 font-mono">
-                            <span>COMPLETION WEIGHT</span>
+                            <span>PROGRESS</span>
                             <span>{progressState.pct}%</span>
                           </div>
                           <div className="w-full bg-slate-100 rounded-full h-2 overflow-hidden">

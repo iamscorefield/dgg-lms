@@ -115,12 +115,12 @@ export default function BusinessJourneyClient({
           </div>
           <div className="bg-white rounded-2xl shadow-xs p-4 w-full md:max-w-sm border border-purple-50">
             <p className="text-xs font-black text-slate-800 uppercase tracking-wide mb-2">
-              💼 Workspace Navigation
+              💼 How it works
             </p>
             <ul className="space-y-1.5 text-xs text-slate-600 font-medium">
-              <li>• Review active business setup modules.</li>
-              <li>• Download legal registration templates.</li>
-              <li>• Execute compliance milestones sequentially.</li>
+              <li>• Work through your Business courses, module by module.</li>
+              <li>• Pass each quiz with 80% or more to move on.</li>
+              <li>• Finish them all to earn your Business certificate.</li>
             </ul>
           </div>
         </section>

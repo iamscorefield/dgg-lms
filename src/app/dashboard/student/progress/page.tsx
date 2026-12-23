@@ -38,19 +38,14 @@ export default async function StudentProgressPage() {
     moduleCountByCourse.set(m.course_id, (moduleCountByCourse.get(m.course_id) || 0) + 1);
   });
 
-  // 3. Fetch analytics hour engines and operational interaction counters
-  const { data: analyticsLog } = await supabase
-    .from("student_analytics_logs")
-    .select("*")
-    .eq("user_id", userId)
+  // 3. Last sign-in (recorded on the profile at each login)
+  const { data: me } = await supabase
+    .from("profiles")
+    .select("last_login_at")
+    .eq("id", userId)
     .maybeSingle();
 
-  const { data: engagementCounters } = await supabase
-    .from("structural_engagement_counters")
-    .select("*")
-    .eq("user_id", userId);
-
-  // Structural aggregates metrics evaluation
+  // Totals
   const totalCourses = enrollments?.length || 0;
   let completedCourses = 0;
 
@@ -77,24 +72,23 @@ export default async function StudentProgressPage() {
       completedCourses++;
     }
 
-    // Aggregate click matrices for this specified path from engagement logs
-    const courseEngagement = (engagementCounters || []).filter((e) => String(e.course_id) === String(enrollment.course_id));
-    const totalLessonOpenHits = courseEngagement.reduce((sum, curr) => sum + (curr.lesson_open_hits || 0), 0);
-    const totalAssessmentOpenHits = courseEngagement.reduce((sum, curr) => sum + (curr.assessment_open_hits || 0), 0);
+    // A module is finished when its lessons are read and its quizzes passed.
+    const modulesFinished = matchingProgress.filter((m) => m.lessons_completed && m.assessments_completed).length;
+    const modulesTotal = moduleCountByCourse.get(enrollment.course_id) || 0;
 
     return {
       ...enrollment,
       percentage: calculatedPercentage || 0,
-      lessonHits: totalLessonOpenHits || 0, 
-      assessmentHits: totalAssessmentOpenHits || 0
+      modulesFinished,
+      modulesTotal,
     };
   });
 
 
-  const totalHoursSpent = analyticsLog?.total_hours_spent ? Number(analyticsLog.total_hours_spent).toFixed(1) : "0.0";
-  const lastLoginString = analyticsLog?.last_login_at 
-    ? new Date(analyticsLog.last_login_at).toLocaleDateString("en-NG", { hour: "2-digit", minute: "2-digit" })
-    : "No logins logged";
+  const totalModulesFinished = detailedCourseProgress.reduce((n, c) => n + c.modulesFinished, 0);
+  const lastLoginString = me?.last_login_at
+    ? new Date(me.last_login_at).toLocaleString("en-NG", { timeZone: "Africa/Lagos", dateStyle: "medium", timeStyle: "short" })
+    : "Not recorded yet";
 
   return (
     <div className="flex min-h-screen bg-gray-50 text-slate-800">
@@ -105,19 +99,19 @@ export default async function StudentProgressPage() {
         {/* Title Header Section */}
         <div className="text-left">
           <h1 className="text-2xl sm:text-3xl font-black text-[#512d7c] tracking-tight">
-            Learning Progress Matrix
+            My Progress
           </h1>
           <p className="text-xs sm:text-sm font-medium text-slate-500 mt-1">
-            Audit your system usage timelines, monitor verification completion marks, and maintain your weekly curriculum velocity.
+            How far you are in each paid course. A module counts as finished when you&apos;ve read its lessons and passed its quizzes.
           </p>
         </div>
 
-        {/* Top High-Fidelity Stats Cards Deck */}
+        {/* Stats */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
           <div className="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex items-center gap-4 text-left">
             <div className="p-3 bg-purple-50 text-[#512d7c] rounded-xl"><BookOpen size={20} /></div>
             <div>
-              <p className="text-[11px] font-black uppercase text-slate-400 tracking-wider">Total Tracks</p>
+              <p className="text-[11px] font-black uppercase text-slate-400 tracking-wider">My Courses</p>
               <p className="text-xl sm:text-2xl font-black text-slate-900">{totalCourses}</p>
             </div>
           </div>
@@ -133,8 +127,8 @@ export default async function StudentProgressPage() {
           <div className="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex items-center gap-4 text-left">
             <div className="p-3 bg-amber-50 text-amber-600 rounded-xl"><Clock size={20} /></div>
             <div>
-              <p className="text-[11px] font-black uppercase text-slate-400 tracking-wider">Dashboard Hours</p>
-              <p className="text-xl sm:text-2xl font-black text-slate-900">{totalHoursSpent} hrs</p>
+              <p className="text-[11px] font-black uppercase text-slate-400 tracking-wider">Modules Finished</p>
+              <p className="text-xl sm:text-2xl font-black text-slate-900">{totalModulesFinished}</p>
             </div>
           </div>
 
@@ -147,13 +141,13 @@ export default async function StudentProgressPage() {
           </div>
         </div>
 
-        {/* Modern Tracking Splits Core Grid System Layout */}
+        {/* Courses and account */}
         <div className="grid gap-6 lg:grid-cols-3">
           
-          {/* Left Column: Course Wise Completion Track Cards */}
+          {/* Left: progress per course */}
           <div className="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-5 text-left">
             <h2 className="text-sm font-black text-slate-900 uppercase tracking-widest flex items-center gap-1.5 border-b border-slate-100 pb-3">
-              <Activity size={16} className="text-[#512d7c]" /> Course-Wise Progress Tracker
+              <Activity size={16} className="text-[#512d7c]" /> Progress by course
             </h2>
             
             {(!enrollments || enrollments.length === 0) ? (
@@ -167,9 +161,8 @@ export default async function StudentProgressPage() {
                     <div className="flex items-start justify-between gap-4">
                       <div className="min-w-0">
                         <h3 className="text-xs sm:text-sm font-black text-slate-900 tracking-tight leading-snug">
-                          {item.courses?.title || "Specialized Cohort Track"}
+                          {item.courses?.title || "Course"}
                         </h3>
-                        <p className="text-[10px] text-slate-400 font-bold mt-0.5 uppercase tracking-wider font-mono">ID: {item.course_id}</p>
                       </div>
                       <span className="text-xs font-black text-[#512d7c] bg-purple-50 border border-purple-100 px-2.5 py-1 rounded-lg shrink-0 font-mono">
                         {item.percentage}% Done
@@ -184,16 +177,16 @@ export default async function StudentProgressPage() {
                       />
                     </div>
 
-                    {/* Interactive Click Metrics Matrix Badges */}
-                    <div className="flex flex-wrap items-center gap-4 pt-1 text-[11px] text-slate-500 font-bold">
-                      <div className="flex items-center gap-1">
-                        <span className="text-slate-400">Textbook Open Hits:</span>
-                        <span className="text-[#512d7c] bg-white border border-slate-200 px-1.5 py-0.5 rounded font-mono">{item.lessonHits} times</span>
-                      </div>
-                      <div className="flex items-center gap-1">
-                        <span className="text-slate-400">Assessments Entered:</span>
-                        <span className="text-[#512d7c] bg-white border border-slate-200 px-1.5 py-0.5 rounded font-mono">{item.assessmentHits} times</span>
-                      </div>
+                    <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-[11px] text-slate-500 font-bold">
+                      <span>
+                        Modules finished:{" "}
+                        <span className="text-[#512d7c]">
+                          {item.modulesFinished} of {item.modulesTotal}
+                        </span>
+                      </span>
+                      <a href={`/dashboard/learning/${item.course_id}`} className="text-[#512d7c] hover:underline">
+                        Continue →
+                      </a>
                     </div>
                   </div>
                 ))}
@@ -201,29 +194,26 @@ export default async function StudentProgressPage() {
             )}
           </div>
 
-          {/* Right Column: Platform Audit Session Timestamps Panel */}
+          {/* Right: account */}
           <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-4 text-left h-fit">
             <h2 className="text-sm font-black text-slate-900 uppercase tracking-widest flex items-center gap-1.5 border-b border-slate-100 pb-3">
-              <Calendar size={16} className="text-[#512d7c]" /> Security Sign-In Audit
+              <Calendar size={16} className="text-[#512d7c]" /> Your account
             </h2>
 
             <div className="space-y-4 font-sans">
               <div className="p-3.5 bg-slate-50 border border-slate-200/60 rounded-xl space-y-1">
-                <span className="text-[10px] font-black uppercase text-slate-400 tracking-wider block">Last Server Network Link</span>
-                <p className="text-xs font-black text-slate-800 font-mono tracking-tight">{lastLoginString} (WAT)</p>
+                <span className="text-[10px] font-black uppercase text-slate-400 tracking-wider block">Last sign-in</span>
+                <p className="text-xs font-black text-slate-800">{lastLoginString}</p>
               </div>
 
               <div className="p-3.5 bg-slate-50 border border-slate-200/60 rounded-xl space-y-1.5">
-                <span className="text-[10px] font-black uppercase text-slate-400 tracking-wider block">Current Profile Verification</span>
+                <span className="text-[10px] font-black uppercase text-slate-400 tracking-wider block">Account</span>
                 <div className="text-xs text-slate-600 font-medium leading-relaxed space-y-1 font-sans">
-                  <p className="flex items-center justify-between"><span className="text-slate-400">User Email:</span> <span className="font-bold text-slate-800 truncate max-w-[150px]">{user.email}</span></p>
-                  <p className="flex items-center justify-between"><span className="text-slate-400">Gate Account:</span> <span className="font-bold text-emerald-600 uppercase text-[10px] bg-emerald-50 border border-emerald-100 px-1.5 rounded">Active</span></p>
+                  <p className="flex items-center justify-between"><span className="text-slate-400">Email:</span> <span className="font-bold text-slate-800 truncate max-w-[150px]">{user.email}</span></p>
+                  <p className="flex items-center justify-between"><span className="text-slate-400">Status:</span> <span className="font-bold text-emerald-600 uppercase text-[10px] bg-emerald-50 border border-emerald-100 px-1.5 rounded">Active</span></p>
                 </div>
               </div>
 
-              <div className="rounded-xl border border-dashed border-slate-200 p-4 text-center text-[11px] font-bold text-slate-400 leading-normal">
-                ⏱️ Operational session telemetry hooks refresh automatically each time textbook nodes are closed or final assessments grade results are committed.
-              </div>
             </div>
           </div>
 

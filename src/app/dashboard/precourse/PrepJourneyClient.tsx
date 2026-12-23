@@ -117,12 +117,12 @@ export default function PrepJourneyClient({
           </div>
           <div className="bg-white rounded-2xl shadow-xs p-4 w-full md:max-w-sm border border-purple-50">
             <p className="text-xs font-black text-slate-800 uppercase tracking-wide mb-2">
-              💡 Workspace Navigation
+              💡 How it works
             </p>
             <ul className="space-y-1.5 text-xs text-slate-600 font-medium">
-              <li>• Review your active prep modules and core resources.</li>
-              <li>• Track milestone completion gates sequentially.</li>
-              <li>• Proceed to main or business portals upon graduation.</li>
+              <li>• Work through your 4 Prep courses, module by module.</li>
+              <li>• Each module opens once you finish the one before.</li>
+              <li>• When you finish, move on to Business or an Advanced course.</li>
             </ul>
           </div>
         </section>

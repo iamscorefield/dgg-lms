@@ -214,7 +214,7 @@ export default function CertificatesPage() {
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#512d7c] mb-1">
                 <Layers size={14} /> Student Dashboard
               </div>
-              <h1 className="text-3xl font-black text-slate-900 tracking-tight sm:text-4xl">Credentials &amp; Diplomas</h1>
+              <h1 className="text-3xl font-black text-slate-900 tracking-tight sm:text-4xl">My Certificates</h1>
               <p className="text-xs sm:text-sm font-medium text-slate-400 mt-1">
                 Track your progress. Once you finish a track, our team issues your official certificate and it becomes downloadable here.
               </p>

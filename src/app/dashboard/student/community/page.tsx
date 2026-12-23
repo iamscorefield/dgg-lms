@@ -187,7 +187,7 @@ export default function StudentPeersCommunityPage() {
           full_name: safeName,
           discipline: p.discipline || null,
           school_institution: p.school_institution || null,
-          course_title: courseByStudentId[p.id] || "Assigned Cohort Track",
+          course_title: courseByStudentId[p.id] || "Your course",
           isSelf: p.id === uid,
         });
       }

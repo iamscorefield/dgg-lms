@@ -83,7 +83,7 @@ export default function StudentPendingApprovalPage() {
       setAgreed(true);
       if (isManualRefresh) {
         setMessage(
-          "Your account is still under Academic Admin review. Please check back shortly."
+          "Our team is still reviewing your account. Please check back soon."
         );
       }
     }
@@ -142,7 +142,7 @@ export default function StudentPendingApprovalPage() {
         prev ? { ...prev, terms_accepted_at: acceptedTimestamp } : prev
       );
       setMessage(
-        "Terms of Service acceptance recorded. Watch the LMS walkthrough below while your profile awaits Academic Admin approval."
+        "Thanks, your agreement is saved. Watch the walkthrough below while our team reviews your account."
       );
     } catch (err) {
       console.error(err);
@@ -240,7 +240,7 @@ export default function StudentPendingApprovalPage() {
               <p className="text-sm text-gray-600 mt-1">
                 {isDisabled
                   ? "Your account is on hold. Please contact support."
-                  : "To protect platform integrity and prevent unauthorized data flooding, all new student accounts require Terms acceptance and Academic Admin verification before dashboard access."}
+                  : "To keep DGG Academy safe, every new account agrees to our Terms and is checked by our team before the dashboard opens."}
               </p>
             </div>
 

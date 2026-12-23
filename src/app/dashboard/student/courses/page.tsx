@@ -57,7 +57,7 @@ export default async function StudentCoursesPage() {
               <Bookmark size={22} />
             </div>
             <div className="space-y-1">
-              <h3 className="text-base font-black text-slate-900 uppercase tracking-wide">No Active Tracks Found</h3>
+              <h3 className="text-base font-black text-slate-900 uppercase tracking-wide">No courses yet</h3>
               <p className="text-xs font-medium text-slate-400 leading-relaxed max-w-sm mx-auto">
                 You are not enrolled in any paid core modules yet. Visit our main digital catalog to unlock advanced full-stack systems.
               </p>
@@ -130,7 +130,7 @@ export default async function StudentCoursesPage() {
                   <div className="p-6 pt-0 space-y-4">
                     <div className="bg-slate-50 border border-slate-200/50 p-4 rounded-2xl space-y-2">
                       <div className="flex justify-between items-center text-[10px] font-black font-mono text-slate-400">
-                        <span>COMPLETION RATIO</span>
+                        <span>PROGRESS</span>
                         <span className="text-[#512d7c]">{progressState.pct}%</span>
                       </div>
                       
@@ -147,7 +147,7 @@ export default async function StudentCoursesPage() {
                       href={`/dashboard/learning/${targetCourse.id}`}
                       className="w-full py-3 bg-[#512d7c] hover:bg-[#3f2160] text-white text-center font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-3xs cursor-pointer border-0 flex items-center justify-center gap-2 group-hover:gap-3"
                     >
-                      <span>{progressState.pct > 0 ? "Resume Module Track" : "Launch Core Track"}</span>
+                      <span>{progressState.pct > 0 ? "Continue" : "Open course"}</span>
                       <Play size={12} className="fill-white shrink-0" />
                     </Link>
                   </div>
