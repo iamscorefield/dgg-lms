@@ -17,7 +17,7 @@ const AUDIENCE_LABEL: Record<Audience, string> = {
   free_only: "Active students with no paid course yet",
   not_approved: "Students waiting for approval",
   all_active: "All active students",
-  ids: "Students I chose",
+  ids: "Specific student(s): search and pick",
 };
 
 const TEMPLATES: { label: string; kind: "notice" | "reminder" | "warning"; subject: string; body: string }[] = [
@@ -56,6 +56,9 @@ export default function AdminMessagesPage() {
   // composer
   const [audience, setAudience] = useState<Audience>("free_only");
   const [chosen, setChosen] = useState<string[]>([]);
+  // Student picker (for "Specific student(s)")
+  const [roster, setRoster] = useState<{ id: string; full_name: string | null; email: string | null; status: string | null }[] | null>(null);
+  const [pickSearch, setPickSearch] = useState("");
   const [kind, setKind] = useState<"notice" | "reminder" | "warning">("reminder");
   const [subject, setSubject] = useState("");
   const [body, setBody] = useState("");
@@ -107,6 +110,17 @@ export default function AdminMessagesPage() {
     await loadThreads();
   }
   useLoadOnMount(readQuery);
+
+  async function loadRoster() {
+    if (audience !== "ids" || roster !== null) return;
+    const { data } = await supabase
+      .from("profiles")
+      .select("id, full_name, email, status")
+      .eq("role", "student")
+      .order("full_name", { ascending: true });
+    setRoster(data ?? []);
+  }
+  useLoadWhen(loadRoster, `${audience}|${composing}`);
 
   async function previewCount() {
     if (!composing) return;
@@ -254,19 +268,81 @@ export default function AdminMessagesPage() {
                     onChange={(e) => setAudience(e.target.value as Audience)}
                     className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-black bg-white"
                   >
-                    {(Object.keys(AUDIENCE_LABEL) as Audience[])
-                      .filter((a) => a !== "ids" || chosen.length > 0)
-                      .map((a) => (
-                        <option key={a} value={a}>
-                          {a === "ids" ? `${AUDIENCE_LABEL.ids} (${chosen.length})` : AUDIENCE_LABEL[a]}
-                        </option>
-                      ))}
+                    {(Object.keys(AUDIENCE_LABEL) as Audience[]).map((a) => (
+                      <option key={a} value={a}>
+                        {a === "ids" && chosen.length ? `${AUDIENCE_LABEL.ids} (${chosen.length} picked)` : AUDIENCE_LABEL[a]}
+                      </option>
+                    ))}
                   </select>
                   <span className="block mt-1 font-normal text-slate-500">
                     {count === null ? "Counting..." : `${count} student${count === 1 ? "" : "s"} will get this.`}
-                    {" "}To pick people by hand, tick them in Manage Students and press &quot;Message selected&quot;.
                   </span>
                 </label>
+
+                {audience === "ids" && (
+                  <div className="rounded-2xl border border-slate-200 p-3 space-y-2">
+                    {chosen.length > 0 && (
+                      <div className="flex flex-wrap gap-1.5">
+                        {chosen.map((id) => {
+                          const p = roster?.find((r) => r.id === id);
+                          return (
+                            <button
+                              key={id}
+                              type="button"
+                              onClick={() => setChosen((c) => c.filter((x) => x !== id))}
+                              className="inline-flex items-center gap-1 rounded-full bg-purple-50 border border-purple-200 px-2.5 py-1 text-[11px] font-semibold text-[#512d7c] cursor-pointer"
+                              title="Remove"
+                            >
+                              {p?.full_name || p?.email || "Student"} ×
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
+                    <input
+                      value={pickSearch}
+                      onChange={(e) => setPickSearch(e.target.value)}
+                      placeholder="Search students by name or email..."
+                      className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-black focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
+                    />
+                    <ul className="max-h-56 overflow-y-auto divide-y divide-slate-100">
+                      {roster === null ? (
+                        <li className="p-3 text-xs text-slate-500">Loading students...</li>
+                      ) : (
+                        roster
+                          .filter((r) => {
+                            const q = pickSearch.trim().toLowerCase();
+                            return !q || (r.full_name || "").toLowerCase().includes(q) || (r.email || "").toLowerCase().includes(q);
+                          })
+                          .slice(0, 100)
+                          .map((r) => {
+                            const on = chosen.includes(r.id);
+                            return (
+                              <li key={r.id}>
+                                <label className="flex items-center gap-3 px-2 py-2 cursor-pointer hover:bg-slate-50 rounded-lg">
+                                  <input
+                                    type="checkbox"
+                                    checked={on}
+                                    onChange={() =>
+                                      setChosen((c) => (on ? c.filter((x) => x !== r.id) : [...c, r.id]))
+                                    }
+                                    className="accent-[#512d7c]"
+                                  />
+                                  <span className="min-w-0 flex-1">
+                                    <span className="block text-sm font-semibold text-slate-800 truncate">{r.full_name || "Unnamed"}</span>
+                                    <span className="block text-[11px] text-slate-500 truncate">{r.email}</span>
+                                  </span>
+                                  {r.status && r.status !== "active" && (
+                                    <span className="text-[10px] font-bold uppercase text-amber-700">{r.status.replace("_", " ")}</span>
+                                  )}
+                                </label>
+                              </li>
+                            );
+                          })
+                      )}
+                    </ul>
+                  </div>
+                )}
 
                 <div>
                   <p className="text-xs font-bold text-slate-600 mb-1">Start from a template (optional)</p>

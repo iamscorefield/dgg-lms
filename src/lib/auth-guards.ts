@@ -45,6 +45,24 @@ export async function requireUser(): Promise<GuardResult> {
   return { ok: true, user, role: await getRole(user.id) };
 }
 
+/**
+ * Like requireUser, but also accepts the mobile app's login:
+ * "Authorization: Bearer <access token>" (checked with Supabase Auth).
+ */
+export async function requireUserFromRequest(req: Request): Promise<GuardResult> {
+  const auth = req.headers.get("authorization") ?? "";
+  const token = auth.toLowerCase().startsWith("bearer ") ? auth.slice(7).trim() : "";
+  if (!token) return requireUser();
+  const { data, error } = await createAdminClient().auth.getUser(token);
+  if (error || !data.user) {
+    return {
+      ok: false,
+      response: NextResponse.json({ error: "Not authenticated" }, { status: 401 }),
+    };
+  }
+  return { ok: true, user: data.user, role: await getRole(data.user.id) };
+}
+
 /** Signed-in user whose profile role is 'admin'. */
 export async function requireAdmin(): Promise<GuardResult> {
   const result = await requireUser();
