@@ -45,8 +45,6 @@ export default async function TutorDashboard() {
   const [
     { data: assignmentsData, error: assignErr },
     { data: peerSessionsData },
-    { data: coursesData },
-    { data: submissionsData },
   ] = await Promise.all([
     supabase
       .from("one_on_one_assignments")
@@ -59,12 +57,6 @@ export default async function TutorDashboard() {
       .from("peer_assessment_sessions")
       .select("id, title, session_at, created_by_tutor_id")
       .eq("created_by_tutor_id", tutorId),
-    supabase.from("courses").select("id, title"),
-    supabase
-      .from("peer_assessment_submissions")
-      .select("id, session_id")
-      .order("created_at", { ascending: false })
-      .limit(100),
   ]);
 
   if (assignErr) {
@@ -108,14 +100,18 @@ export default async function TutorDashboard() {
   const mySessionIds = new Set(
     (peerSessionsData || []).map((s) => s.id)
   );
-  const peerNotesCount = (submissionsData || []).filter((sub) =>
-    mySessionIds.has(sub.session_id)
-  ).length;
+  // Prep notes students shared on this tutor's own sessions.
+  let peerNotesCount = 0;
+  if (mySessionIds.size > 0) {
+    const { count } = await supabase
+      .from("peer_assessment_submissions")
+      .select("id", { count: "exact", head: true })
+      .in("session_id", [...mySessionIds]);
+    peerNotesCount = count ?? 0;
+  }
 
-  const coursesCount =
-    uniqueCourseIds.size > 0
-      ? uniqueCourseIds.size
-      : (coursesData || []).length;
+  // Only the courses this tutor's students are taking.
+  const coursesCount = uniqueCourseIds.size;
 
   return (
     <div className="flex min-h-screen bg-gray-50">
@@ -126,14 +122,14 @@ export default async function TutorDashboard() {
         <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-xs flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 text-left">
           <div>
             <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">
-              DGG Academy Faculty Workspace
+              DGG Academy · Tutor Dashboard
             </p>
             <h1 className="text-2xl sm:text-4xl font-black text-[#512d7c] tracking-tight">
               Welcome back, {profile?.full_name || "Tutor"}
             </h1>
             <p className="text-xs sm:text-sm text-gray-600 mt-1.5 max-w-2xl">
-              Manage your assigned 1-to-1 learners, publish peer prep sessions,
-              and guide discussions inside your student cohort.
+              See your students, book 1-to-1 sessions, run peer prep sessions
+              and answer questions in your class group.
             </p>
           </div>
 
@@ -163,7 +159,7 @@ export default async function TutorDashboard() {
               {formattedAssignments.length}
             </p>
             <p className="text-[11px] text-gray-400 mt-1">
-              Active 1-to-1 &amp; group links
+              Students assigned to you
             </p>
           </div>
 
@@ -175,7 +171,7 @@ export default async function TutorDashboard() {
               {(peerSessionsData || []).length}
             </p>
             <p className="text-[11px] text-gray-400 mt-1">
-              Published pre-session prompts
+              Sessions you created
             </p>
           </div>
 
@@ -187,19 +183,19 @@ export default async function TutorDashboard() {
               {peerNotesCount}
             </p>
             <p className="text-[11px] text-gray-400 mt-1">
-              Shared by your cohort
+              Shared by your students
             </p>
           </div>
 
           <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
             <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
-              Learning Tracks
+              Your Courses
             </p>
             <p className="text-2xl sm:text-3xl font-black text-amber-700 mt-2">
               {coursesCount}
             </p>
             <p className="text-[11px] text-gray-400 mt-1">
-              Active academy tracks
+              Courses your students take
             </p>
           </div>
         </div>
@@ -214,7 +210,7 @@ export default async function TutorDashboard() {
               Assigned Students
             </p>
             <p className="text-gray-500 mt-0.5">
-              View learner profiles &amp; cohort details
+              Their courses, progress and notes
             </p>
           </a>
           <a
@@ -225,7 +221,7 @@ export default async function TutorDashboard() {
               Peer Prep Sessions
             </p>
             <p className="text-gray-500 mt-0.5">
-              Create prompts &amp; review peer prep
+              Create sessions and read prep notes
             </p>
           </a>
           <a
@@ -236,7 +232,7 @@ export default async function TutorDashboard() {
               Peer Group Forum
             </p>
             <p className="text-gray-500 mt-0.5">
-              Tag learners &amp; guide topic threads
+              Answer questions and guide topics
             </p>
           </a>
           <Link

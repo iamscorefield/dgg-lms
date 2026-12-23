@@ -91,7 +91,7 @@ export default function TutorPendingApprovalPage() {
       setAgreed(true);
       if (isManualRefresh) {
         setMessage(
-          "Your Faculty Terms acceptance is on file. Your tutor application is still awaiting Academic Admin approval."
+          "You've already agreed to the Tutor Terms. Your application is still waiting for our team to approve it."
         );
       }
     }
@@ -108,7 +108,7 @@ export default function TutorPendingApprovalPage() {
 
     if (!agreed) {
       setError(
-        "Please check the box confirming you have read and agreed to DGG Academy's Tutor & Faculty Terms of Service."
+        "Please tick the box to confirm you've read and agree to the DGG Academy Tutor Terms."
       );
       return;
     }
@@ -158,11 +158,11 @@ export default function TutorPendingApprovalPage() {
         prev ? { ...prev, terms_accepted_at: acceptedTimestamp } : prev
       );
       setMessage(
-        "Tutor & Faculty Terms acceptance recorded. Your profile is queued for Academic Admin verification."
+        "Thanks, your agreement is saved. Our team will now review your profile."
       );
     } catch (err) {
       console.error(err);
-      setError(errorMessage(err, "Failed to record Tutor Terms acceptance."));
+      setError(errorMessage(err, "Couldn't save your agreement. Please try again."));
     } finally {
       setSubmitting(false);
     }
@@ -254,7 +254,7 @@ export default function TutorPendingApprovalPage() {
               <p className="text-sm text-gray-600 mt-1">
                 {isDisabled
                   ? "Your tutor account is on hold. Please contact support."
-                  : "Before accessing your Tutor Dashboard or appearing in the DGG Academy faculty directory, please review and accept our Tutor & Facilitator Terms of Engagement."}
+                  : "Before you can use the Tutor Dashboard or appear on our website, please read and accept the Tutor Terms."}
               </p>
             </div>
 
@@ -412,10 +412,10 @@ export default function TutorPendingApprovalPage() {
                   <ShieldCheck className="w-4 h-4 text-[#f2b42c]" />
                   <span>
                     {submitting
-                      ? "Recording Agreement..."
+                      ? "Saving..."
                       : hasAcceptedTerms
-                      ? "Tutor Agreement Confirmed"
-                      : "I Agree & Submit for Admin Review"}
+                      ? "Agreement saved"
+                      : "I agree, send for review"}
                   </span>
                 </button>
 

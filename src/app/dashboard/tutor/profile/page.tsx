@@ -306,7 +306,7 @@ export default function TutorProfilePage() {
       }));
       setNewHighlight("");
       setNewModule("");
-      setSuccess("Faculty profile updated successfully.");
+      setSuccess("Profile saved.");
       setIsEditing(false);
     } catch (err) {
       setError(errorMessage(err, "Something went wrong"));
@@ -381,7 +381,7 @@ export default function TutorProfilePage() {
                 : "border-[#512d7c] bg-[#512d7c] text-white hover:bg-[#3f2160]"
             }`}
           >
-            {isEditing ? "Cancel edit" : "Edit Faculty Profile"}
+            {isEditing ? "Cancel edit" : "Edit profile"}
           </button>
         </div>
 
@@ -873,7 +873,7 @@ export default function TutorProfilePage() {
                   disabled={saving}
                   className="w-full sm:w-auto px-7 py-2.5 bg-[#512d7c] text-xs sm:text-sm font-semibold text-white rounded-full hover:bg-[#3f2160] disabled:opacity-60 disabled:cursor-not-allowed cursor-pointer"
                 >
-                  {saving ? "Saving..." : "Save Faculty Profile"}
+                  {saving ? "Saving..." : "Save profile"}
                 </button>
               </div>
             </form>

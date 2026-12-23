@@ -282,7 +282,7 @@ export default function TutorPeerSessionsPage() {
           <div className="space-y-5">
             {sessions.map((sess) => {
               const creatorName =
-                tutorsById[sess.created_by_tutor_id] || "Faculty Tutor";
+                tutorsById[sess.created_by_tutor_id] || "Tutor";
               const sessionSubs = submissions.filter(
                 (sub) => sub.session_id === sess.id
               );

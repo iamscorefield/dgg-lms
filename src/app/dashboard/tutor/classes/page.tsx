@@ -46,17 +46,7 @@ export default function TutorClassesPage() {
 
     const tutorId = session.user.id;
 
-    // 1. Check courses directly owned/assigned via tutor_id if column exists
-    const { data: directCourses, error: directErr } = await supabase
-      .from("courses")
-      .select("*")
-      .eq("tutor_id", tutorId);
-
-    if (directErr) {
-      console.warn("courses.tutor_id query notice:", directErr.message || "");
-    }
-
-    // 2. Also check courses linked through this tutor's 1-on-1 assignments -> enrollments
+    // Courses come from this tutor's 1-on-1 assignments -> enrollments
     const { data: assignmentsData } = await supabase
       .from("one_on_one_assignments")
       .select("id, enrollment_id")
@@ -104,7 +94,7 @@ export default function TutorClassesPage() {
     });
 
     const mergedMap = new Map<string, TutorClassCard>();
-    [...(directCourses || []), ...(assignedCoursesData || [])].forEach(
+    (assignedCoursesData || []).forEach(
       (c) => {
         if (!c || c.id === undefined || c.id === null) return;
         const key = String(c.id);
@@ -226,9 +216,9 @@ export default function TutorClassesPage() {
               <Layers className="w-5 h-5" />
             </div>
             <div>
-              <p className="text-xs text-gray-500">Active Teaching Mode</p>
+              <p className="text-xs text-gray-500">How you teach</p>
               <p className="text-sm font-black text-amber-800 mt-1">
-                1-to-1 &amp; Cohort Prep
+                1-to-1 &amp; group prep
               </p>
             </div>
           </div>
