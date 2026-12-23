@@ -14,7 +14,13 @@ import {
   Sparkles,
   GraduationCap,
   CheckCircle2,
+  CalendarClock,
 } from "lucide-react";
+
+/** Sessions that started up to an hour ago still count as upcoming (class in progress). */
+function sessionsFrom(): string {
+  return new Date(Date.now() - 60 * 60 * 1000).toISOString();
+}
 
 export default async function StudentDashboard() {
   const supabase = await createServer();
@@ -62,7 +68,17 @@ export default async function StudentDashboard() {
     .from("admin_ledgers")
     .select("id", { count: "exact", head: true })
     .eq("user_id", studentId);
-  const earnedCertificatesCount = issuedCertificates ?? 0;
+    const earnedCertificatesCount = issuedCertificates ?? 0;
+
+  // Upcoming 1-to-1 sessions booked by the student's tutor (with the meeting link).
+  const { data: upcomingSessions } = await supabase
+    .from("one_on_one_sessions")
+    .select("id, scheduled_at, meeting_link, agenda_notes, status")
+    .eq("student_id", studentId)
+    .gte("scheduled_at", sessionsFrom())
+    .neq("status", "cancelled")
+    .order("scheduled_at")
+    .limit(5);
 
   return (
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased selection:bg-[#512d7c]/10">
@@ -103,6 +119,39 @@ export default async function StudentDashboard() {
             </p>
           </div>
         </div>
+
+                {(upcomingSessions ?? []).length > 0 && (
+          <section className="bg-white rounded-3xl border border-amber-200 p-5 sm:p-6 shadow-2xs">
+            <h2 className="flex items-center gap-2 text-base font-black text-[#512d7c]">
+              <CalendarClock size={18} /> Your upcoming classes
+            </h2>
+            <ul className="mt-3 divide-y divide-slate-100">
+              {(upcomingSessions ?? []).map((s) => (
+                <li key={s.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
+                  <div>
+                    <p className="text-sm font-bold text-slate-900">
+                      {new Date(s.scheduled_at).toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Africa/Lagos" })}{" "}
+                      <span className="font-medium text-slate-500">(Nigeria time)</span>
+                    </p>
+                    <p className="text-xs text-slate-600">1-to-1 session with your tutor{s.agenda_notes ? `: ${s.agenda_notes}` : ""}</p>
+                  </div>
+                  {s.meeting_link ? (
+                    <a
+                      href={s.meeting_link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="px-4 py-2 rounded-xl bg-[#f2b42c] text-[#2f1652] text-xs font-black uppercase tracking-wider hover:bg-[#e0a51a]"
+                    >
+                      Join
+                    </a>
+                  ) : (
+                    <span className="text-xs text-slate-500">Link coming soon</span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {/* Advanced Analytical Cards Grid */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
