@@ -5,6 +5,7 @@ import { Mail, MessageSquare, GraduationCap } from "lucide-react";
 import Sidebar from "@/components/Sidebar";
 import { getRole, getVerifiedUser } from "@/lib/auth-guards";
 import { createAdminClient } from "@/lib/supabase-admin";
+import MentorshipStatus from "./MentorshipStatus";
 
 export const dynamic = "force-dynamic";
 
@@ -89,7 +90,7 @@ export default async function AdminEnquiriesPage() {
                   <span>Tutor: {m.tutor_id ? tutorName.get(m.tutor_id) ?? "Tutor" : "Any"}</span>
                   {m.track_slug && <span>Track: {m.track_slug}</span>}
                   {m.preferred_schedule && <span>Best times: {m.preferred_schedule}</span>}
-                  <span className="px-2 rounded-full bg-amber-100 text-amber-900 text-xs font-semibold capitalize">{m.status ?? "pending"}</span>
+                  <MentorshipStatus id={m.id} status={m.status} />
                 </p>
                 <p className="text-sm text-slate-800 whitespace-pre-wrap">{m.learning_goal}</p>
               </article>
