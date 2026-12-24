@@ -2,89 +2,83 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import { ShieldCheck } from "lucide-react";
 import { createBrowser } from "@/lib/supabase-client";
 import toast from "react-hot-toast";
 import { errorMessage } from "@/lib/errors";
+import { AuthShell, FormAlert, Spinner, labelCls, primaryBtn } from "@/components/auth/AuthUI";
 
 export default function VerifyMfaPage() {
   const [code, setCode] = useState("");
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
   const supabase = createBrowser();
   const router = useRouter();
 
   const handleVerify = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (code.length < 6) return toast.error("Please enter all 6 digits.");
+    if (code.length < 6) {
+      setError("Please enter all 6 digits.");
+      return;
+    }
     setLoading(true);
-
+    setError("");
     try {
-      // 1. Query Supabase factor tables linked to the logged-in user session
       const { data: factors, error: factorsError } = await supabase.auth.mfa.listFactors();
       if (factorsError) throw factorsError;
-
-      // Extract the Time-based One-time Password (TOTP) factor entry row
       const totpFactor = factors.totp?.[0];
-      if (!totpFactor) {
-        throw new Error("Two-step sign-in isn't set up on this account.");
-      }
+      if (!totpFactor) throw new Error("Two-step sign-in isn't set up on this account.");
 
-      // 2. Transmit challenge check parameters securely to Supabase auth core servers
       const { error: challengeError } = await supabase.auth.mfa.challengeAndVerify({
         factorId: totpFactor.id,
         code: code.trim(),
       });
-
       if (challengeError) throw challengeError;
 
       toast.success("Verified. Welcome back!");
       router.replace("/dashboard");
     } catch (err) {
-      toast.error(errorMessage(err, "That code didn't work. Please try again."));
+      setError(errorMessage(err, "That code didn't work. Please try again."));
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4 font-sans">
-      <form 
-        onSubmit={handleVerify} 
-        className="bg-white p-6 sm:p-8 rounded-3xl border border-gray-100 shadow-xl max-w-md w-full space-y-6 text-left"
-      >
-        <div className="space-y-2">
-          <div className="flex items-center gap-2">
-            <span className="p-2 bg-purple-50 text-[#512d7c] rounded-xl text-xl">🛡️</span>
-            <h2 className="text-xl font-black text-[#512d7c] uppercase tracking-tight">Security check</h2>
-          </div>
-          <p className="text-xs text-gray-400 font-medium leading-relaxed pl-1">
-            Enter the 6-digit code shown in your Google Authenticator app.
-          </p>
-        </div>
+    <AuthShell
+      image="/images/login.jpg"
+      imageAlt="A DGG Academy student learning online"
+      headline="One more step."
+      subline="Your account has two-step sign-in turned on, which keeps it safe."
+    >
+      <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#f2b42c]/20 text-[#512d7c]">
+        <ShieldCheck className="h-6 w-6" />
+      </span>
+      <h2 className="mt-4 text-2xl font-extrabold tracking-tight text-[#512d7c]">Security check</h2>
+      <p className="mt-1 text-sm text-slate-600">Enter the 6-digit code from your authenticator app.</p>
 
-        <div className="space-y-1.5">
-          <label className="text-[10px] font-black uppercase text-slate-400 tracking-wider block font-mono pl-1">
-            6-digit code
-          </label>
+      <form onSubmit={handleVerify} className="mt-6 space-y-4">
+        {error && <FormAlert kind="error">{error}</FormAlert>}
+        <div>
+          <label htmlFor="mfa-code" className={labelCls}>6-digit code</label>
           <input
+            id="mfa-code"
             type="text"
+            inputMode="numeric"
+            autoComplete="one-time-code"
             maxLength={6}
             placeholder="000000"
             value={code}
             onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))}
-            className="w-full text-center text-2xl font-mono font-black tracking-[0.5em] border border-gray-200 bg-slate-50/50 rounded-2xl p-3.5 outline-none focus:border-[#512d7c] focus:bg-white text-black transition-all"
+            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3.5 text-center font-mono text-2xl font-bold tracking-[0.5em] text-slate-900 transition focus:border-[#512d7c] focus:outline-none focus:ring-4 focus:ring-[#512d7c]/10"
             required
             autoFocus
           />
         </div>
-
-        <button
-          type="submit"
-          disabled={loading || code.length < 6}
-          className="w-full py-3.5 bg-[#512d7c] hover:bg-purple-900 disabled:opacity-50 text-white text-xs font-black uppercase tracking-wider rounded-xl shadow-md transition border-0 cursor-pointer"
-        >
-          {loading ? "Checking..." : "Verify and continue"}
+        <button type="submit" disabled={loading || code.length < 6} className={primaryBtn}>
+          {loading ? <><Spinner /> Checking…</> : "Verify and continue"}
         </button>
       </form>
-    </div>
+    </AuthShell>
   );
 }

@@ -207,7 +207,7 @@ export default function PrepIntroPage() {
                   disabled={loading}
                   className="w-full inline-flex items-center justify-center rounded-xl bg-[#512d7c] hover:bg-[#402263] px-6 py-3.5 text-xs font-black uppercase tracking-widest text-white transition disabled:opacity-50 active:scale-98 shadow-sm cursor-pointer"
                 >
-                  {loading ? "Loading..." : "Authorize ₦75,000 Membership"}
+                  {loading ? "Opening payment…" : "Pay ₦75,000 for the Prep package"}
                 </button>
                 <p className="text-[10px] text-center font-medium text-slate-400 leading-relaxed">
                   Paid securely with Paystack. One payment only, no renewals.
@@ -300,7 +300,7 @@ export default function PrepIntroPage() {
               disabled={loading}
               className="inline-flex items-center justify-center rounded-xl bg-[#f2b42c] hover:bg-[#dfa21e] px-6 py-3 text-xs font-black uppercase tracking-widest text-black shadow-lg transition disabled:opacity-50 cursor-pointer border-0"
             >
-              {loading ? "Loading..." : "Become a DGG Student (₦75,000)"}
+              {loading ? "Opening payment…" : "Join the Prep package (₦75,000)"}
             </button>
           </section>
 

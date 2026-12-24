@@ -200,7 +200,7 @@ export default function BusinessIntroPage() {
                   disabled={loading}
                   className="w-full inline-flex items-center justify-center rounded-xl bg-[#512d7c] hover:bg-[#402263] px-6 py-3.5 text-xs font-black uppercase tracking-widest text-white transition disabled:opacity-50 active:scale-98 shadow-sm cursor-pointer"
                 >
-                  {loading ? "Loading..." : "Authorize ₦100,000 Business Access"}
+                  {loading ? "Opening payment…" : "Pay ₦100,000 for the Business package"}
                 </button>
                 <p className="text-[10px] text-center font-medium text-slate-400 leading-relaxed">
                   Paid securely with Paystack. One payment only, no renewals.
