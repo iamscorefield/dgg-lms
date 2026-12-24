@@ -2,66 +2,78 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import toast from "react-hot-toast";
 import { postJson } from "@/lib/family-client";
 import PinInput from "@/components/family/PinInput";
+import { AuthShell, FormAlert, Spinner, inputCls, labelCls, primaryBtn } from "@/components/auth/AuthUI";
 
 // Teen Programme: a child signs in on their own device with the username and
-// PIN their parent set up.
+// PIN their parent set up. Same look as the other sign-in pages.
 export default function TeenLoginPage() {
   const [username, setUsername] = useState("");
   const [pin, setPin] = useState("");
   const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (pin.length !== 4) return void toast.error("Enter your 4-digit PIN.");
+    if (pin.length !== 4) {
+      setError("Enter your 4-digit PIN.");
+      return;
+    }
     setBusy(true);
+    setError("");
     const r = await postJson<{ redirect?: string }>("/api/family/teen-login", { username, pin });
-    setBusy(false);
-    if (!r.ok) return void toast.error(r.data.error ?? "Could not sign you in.");
+    if (!r.ok) {
+      setBusy(false);
+      setError(r.data.error ?? "Could not sign you in. Check your username and PIN.");
+      return;
+    }
     window.location.href = r.data.redirect ?? "/dashboard/teen";
   }
 
   return (
-    <div className="min-h-[70vh] flex items-center justify-center px-6 py-16 bg-[#f8f5fc]">
-      <form onSubmit={submit} className="w-full max-w-sm bg-white rounded-2xl shadow-sm p-8 space-y-5">
-        <div className="text-center space-y-1">
-          <p className="text-4xl">🦉</p>
-          <h1 className="text-2xl font-extrabold text-[#512d7c]">Teen Programme sign in</h1>
-          <p className="text-sm text-gray-600">Use the username and PIN your parent gave you.</p>
-        </div>
+    <AuthShell
+      image="/images/signup.jpg"
+      imageAlt="A young learner studying"
+      headline="Ready to learn?"
+      subline="Sign in with the username and PIN your parent gave you."
+      points={["Lessons made for your age", "Learn and chat with your class", "Earn your own certificates"]}
+    >
+      <p className="text-4xl" aria-hidden="true">🦉</p>
+      <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#512d7c]">Teen Programme sign in</h2>
+      <p className="mt-1 text-sm text-slate-600">For learners aged 7–17.</p>
+
+      <form onSubmit={submit} className="mt-6 space-y-4">
+        {error && <FormAlert kind="error">{error}</FormAlert>}
         <div>
-          <label htmlFor="t-user" className="block text-sm font-semibold text-[#512d7c] mb-1">
-            Username
-          </label>
+          <label htmlFor="t-user" className={labelCls}>Username</label>
           <input
             id="t-user"
             value={username}
             onChange={(e) => setUsername(e.target.value.toLowerCase().replace(/[^a-z0-9_]/g, ""))}
             autoComplete="username"
             autoCapitalize="none"
+            spellCheck={false}
+            placeholder="e.g. ada_codes"
             required
-            className="w-full px-4 py-3 border border-gray-300 rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
+            className={inputCls}
           />
         </div>
         <PinInput id="t-pin" value={pin} onChange={setPin} autoFocus={false} />
-        <button
-          type="submit"
-          disabled={busy}
-          className="w-full py-3 bg-[#f2b42c] text-black font-bold rounded-full hover:bg-[#e0a51a] disabled:opacity-60"
-        >
-          {busy ? "Signing in..." : "Sign in"}
+        <button type="submit" disabled={busy} className={primaryBtn}>
+          {busy ? <><Spinner /> Signing in…</> : "Sign in"}
         </button>
-        <p className="text-center text-xs text-gray-600">
-          Forgot your PIN? Ask your parent to reset it.
-          <br />
+      </form>
+
+      <div className="mt-6 space-y-2 rounded-xl bg-[#f8f5fc] px-4 py-3 text-center text-sm text-slate-700">
+        <p>Forgot your PIN? Ask your parent to reset it.</p>
+        <p>
           Parent or adult learner?{" "}
-          <Link href="/login" className="text-[#512d7c] underline">
-            Sign in here
+          <Link href="/login" className="font-semibold text-[#512d7c] hover:underline">
+            Log in here
           </Link>
         </p>
-      </form>
-    </div>
+      </div>
+    </AuthShell>
   );
 }

@@ -23,7 +23,7 @@ export default function PinInput({
 
   return (
     <div>
-      <label htmlFor={id} className="block text-sm font-semibold text-[#512d7c] mb-1">
+      <label htmlFor={id} className="mb-1.5 block text-sm font-semibold text-slate-800">
         {label}
       </label>
       <input
@@ -35,8 +35,13 @@ export default function PinInput({
         pattern="[0-9]{4}"
         maxLength={4}
         value={value}
-        onChange={(e) => onChange(e.target.value.replace(/\D/g, "").slice(0, 4))}
-        className="w-full text-center tracking-[1em] text-2xl font-bold px-4 py-3 border border-gray-300 rounded-xl text-black focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
+        onChange={(e) => {
+          e.target.setCustomValidity("");
+          onChange(e.target.value.replace(/\D/g, "").slice(0, 4));
+        }}
+        // A plain message instead of the browser's "match the requested format".
+        onInvalid={(e) => e.currentTarget.setCustomValidity("Enter your 4-digit PIN.")}
+        className="w-full text-center tracking-[1em] text-2xl font-bold px-4 py-3 border border-slate-300 rounded-xl text-black transition focus:outline-none focus:border-[#512d7c] focus:ring-4 focus:ring-[#512d7c]/10"
         placeholder="••••"
       />
     </div>
