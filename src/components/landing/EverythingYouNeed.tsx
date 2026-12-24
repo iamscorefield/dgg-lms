@@ -46,7 +46,7 @@ export default function EverythingYouNeed() {
         </div>
 
         {/* 🚀 THREE-COLUMN DISTINCT TIER GRID */}
-        <div className="dgg-swipe-lg grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch max-w-7xl mx-auto">
+        <div data-swipe="next" className="dgg-swipe-lg grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch max-w-7xl mx-auto">
           
           {/* TIER 1: FREE FOUNDATION TRACK */}
           <div className="bg-white border border-slate-200/90 rounded-[2.5rem] p-8 shadow-2xs flex flex-col justify-between text-left relative overflow-hidden hover:border-green-500/30 transition-all">

@@ -97,7 +97,7 @@ export default function TutorsSectionClient({
         </div>
 
         {/* Faculty Cards Grid */}
-        <div className="dgg-swipe grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div data-swipe="next" className="dgg-swipe grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredTutors.map((tutor) => {
             const skills = tutor.expertise
               ? tutor.expertise

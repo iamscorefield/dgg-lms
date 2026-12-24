@@ -52,7 +52,7 @@ export default function TrainingStrategy() {
         </div>
 
         {/* 🚀 2x2 ULTRA-MODERN UTILITIES BENTO GRID MAP */}
-        <div className="dgg-swipe grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div data-swipe="spotlight" className="dgg-swipe grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {strategyUtilities.map((utility, idx) => (
             <div 
               key={idx} 

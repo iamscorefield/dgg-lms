@@ -17,6 +17,7 @@ import TutorCTA from '@/components/landing/TutorCTA';
 import FaqSection, { faqPageJsonLd } from '@/components/landing/FaqSection';
 import ReviewsSocialProofToast from '@/components/ReviewsSocialProofToast';
 import ConsultationPopup from '@/components/ConsultationPopup';
+import SwipeAutoplay from '@/components/landing/SwipeAutoplay';
 import JsonLd from '@/components/seo/JsonLd';
 import { getPublicCourses, type PublicCourse } from '@/lib/public-courses';
 import {
@@ -109,7 +110,8 @@ export default async function Home() {
       <ReviewsSocialProofToast />
 
       {/* Free consultation call: pop-up after 10s + floating button */}
-      <ConsultationPopup />
+            <ConsultationPopup />
+      <SwipeAutoplay />
     </main>
   );
 }

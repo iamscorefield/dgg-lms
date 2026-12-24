@@ -117,3 +117,31 @@ html[data-embed="1"] .site-main {
   .dgg-swipe-lg::-webkit-scrollbar { display: none; }
   .dgg-swipe-lg > * { flex: 0 0 var(--swipe-w, min(85%, 420px)); scroll-snap-align: center; min-width: 0; }
 }
+
+/* Moving rows (see src/components/landing/SwipeAutoplay.tsx). Phones/tablets only. */
+.dgg-swipe-dots { display: none; }
+@media (max-width: 1023px) {
+  .dgg-swipe-dots:not([hidden]) { display: flex; justify-content: center; gap: 6px; margin-top: 0.25rem; }
+  .dgg-swipe-dots button { width: 7px; height: 7px; border-radius: 9999px; background: rgba(81, 45, 124, 0.22); border: 0; padding: 0; transition: width 0.35s ease, background 0.35s ease; cursor: pointer; }
+  .dgg-swipe-dots button.on { width: 22px; background: #512d7c; }
+  .dgg-swipe.is-drifting { scroll-snap-type: none; scroll-behavior: auto; }
+
+  [data-swipe] > * { transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease; }
+
+  /* next: active card lifts a little */
+  .dgg-swipe-next > *:not(.is-active) { transform: translateY(6px); }
+
+  /* prev: cards sit at a slight tilt until they arrive */
+  .dgg-swipe-prev > *:not(.is-active) { transform: scale(0.95) rotate(-1.2deg); opacity: 0.8; }
+
+  /* spotlight: one card in focus, the others dim */
+  .dgg-swipe-spotlight > *:not(.is-active) { transform: scale(0.9); opacity: 0.45; }
+
+  /* pop: cards appear one after another */
+  .dgg-pop-armed > * { opacity: 0; transform: translateY(28px) scale(0.96); }
+  .dgg-pop-armed.is-revealed > * { opacity: 1; transform: none; }
+  .dgg-pop-armed.is-revealed > *:not(.is-active) { transform: scale(0.96); }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-swipe] > * { transition: none !important; }
+}

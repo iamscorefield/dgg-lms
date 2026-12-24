@@ -50,7 +50,7 @@ export default function ParentsSection() {
           </p>
         </div>
 
-        <div className="dgg-swipe grid md:grid-cols-3 gap-6">
+        <div data-swipe="pop" className="dgg-swipe grid md:grid-cols-3 gap-6">
           {STEPS.map((s) => (
             <div key={s.n} className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
               <div className="h-10 w-10 rounded-full bg-[#512d7c] text-[#f2b42c] font-black flex items-center justify-center">
