@@ -1,256 +1,188 @@
+// Admin overview: live numbers, what needs attention now, and shortcuts to
+// every admin page. The editing itself lives on each page (courses, tutors...).
+import Link from "next/link";
+import { redirect } from "next/navigation";
+import {
+  Award,
+  BookOpen,
+  ClipboardList,
+  CreditCard,
+  FileText,
+  GraduationCap,
+  Inbox,
+  Mail,
+  MessagesSquare,
+  PhoneCall,
+  ShieldCheck,
+  UserCog,
+  Users,
+  UsersRound,
+  type LucideIcon,
+} from "lucide-react";
 import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
-import { redirect } from "next/navigation";
-import AdminDashboardActionsClient from "./AdminDashboardActionsClient";
+import { createAdminClient } from "@/lib/supabase-admin";
 
 export const dynamic = "force-dynamic";
 
-export default async function AdminDashboardServer({
-  searchParams,
-}: {
-  searchParams?: Promise<{ q?: string }>;
-}) {
+type Shortcut = { href: string; label: string; hint: string; Icon: LucideIcon };
+
+const GROUPS: { title: string; items: Shortcut[] }[] = [
+  {
+    title: "People",
+    items: [
+      { href: "/dashboard/admin/students", label: "Students & parents", hint: "Status, message or delete", Icon: Users },
+      { href: "/dashboard/admin/tutors", label: "Tutors", hint: "Applications, status, reports", Icon: UserCog },
+      { href: "/dashboard/admin/teens", label: "Teen Programme", hint: "Approve teens, courses, tutors", Icon: UsersRound },
+      { href: "/dashboard/admin/assignments", label: "Assign 1-to-1 tutors", hint: "Link or switch tutors", Icon: ClipboardList },
+    ],
+  },
+  {
+    title: "Learning",
+    items: [
+      { href: "/dashboard/admin/courses", label: "Courses", hint: "Add and edit courses", Icon: BookOpen },
+      { href: "/dashboard/admin/progress", label: "Learning progress", hint: "Live progress, PDF reports", Icon: GraduationCap },
+      { href: "/dashboard/admin/certificate-generator", label: "Certificates", hint: "Issue and check certificates", Icon: Award },
+      { href: "/dashboard/admin/community", label: "Community", hint: "Topics and moderation", Icon: MessagesSquare },
+    ],
+  },
+  {
+    title: "Messages & enquiries",
+    items: [
+      { href: "/dashboard/admin/messages", label: "Messages", hint: "Notices, replies, campaigns", Icon: Mail },
+      { href: "/dashboard/admin/enquiries", label: "Enquiries", hint: "Contact and mentorship requests", Icon: Inbox },
+      { href: "/dashboard/admin/onboarding", label: "Onboarding & calls", hint: "Book-a-call and new sign-ups", Icon: PhoneCall },
+    ],
+  },
+  {
+    title: "Money",
+    items: [
+      { href: "/dashboard/admin/payments", label: "Payments & enrolments", hint: "Paystack, tiers, free access", Icon: CreditCard },
+    ],
+  },
+];
+
+export default async function AdminDashboardServer() {
   const supabase = await createServer();
   const {
     data: { user },
   } = await supabase.auth.getUser();
+  if (!user) redirect("/login");
 
-  if (!user) {
-    redirect("/login");
-  }
+  const { data: profile } = await supabase.from("profiles").select("full_name, role").eq("id", user.id).maybeSingle();
+  if (profile?.role !== "admin") redirect("/dashboard");
 
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("full_name, role")
-    .eq("id", user.id)
-    .maybeSingle();
+    // Counts only (no personal data), read with the service role after the admin check above.
+  const db = createAdminClient();
+  const count = async (q: PromiseLike<{ count: number | null }>) => (await q).count ?? 0;
+  const head = { count: "exact" as const, head: true };
+  const [students, tutors, teens, courses, paid, apps, teensPending, unread, consults, mentorship, signups, concerns] =
+    await Promise.all([
+      count(db.from("profiles").select("id", head).eq("role", "student").or("status.is.null,status.eq.active")),
+      count(db.from("profiles").select("id", head).eq("role", "tutor").or("status.is.null,status.eq.active")),
+      count(db.from("teen_profiles").select("user_id", head).eq("status", "active")),
+      count(db.from("courses").select("id", head)),
+      count(db.from("enrollments").select("id", head).eq("payment_status", "paid")),
+      count(db.from("tutor_applications").select("id", head).eq("status", "pending")),
+      count(db.from("teen_profiles").select("user_id", head).eq("status", "pending")),
+      count(db.from("mail_threads").select("id", head).eq("admin_unread", true)),
+      count(db.from("consultation_requests").select("id", head).eq("status", "new")),
+      count(db.from("mentorship_requests").select("id", head).eq("status", "pending")),
+      count(db.from("onboarding_followups").select("id", head).eq("status", "new")),
+      count(db.from("safeguarding_concerns").select("id", head).eq("status", "open")),
+    ]);
 
-  if (profile?.role !== "admin") {
-    redirect("/dashboard");
-  }
+  const stats = [
+    { label: "Active students", value: students },
+    { label: "Active teens", value: teens },
+    { label: "Active tutors", value: tutors },
+    { label: "Courses", value: courses },
+    { label: "Paid enrolments", value: paid },
+  ];
 
-  const resolvedParams = searchParams ? await searchParams : {};
-  const queryText = String(resolvedParams?.q || "")
-    .trim()
-    .toLowerCase();
-
-  const [
-    { data: coursesData, error: coursesError },
-    { data: applicationsData, error: appsError },
-    { data: profilesData, error: profilesError },
-  ] = await Promise.all([
-    supabase.from("courses").select("*"),
-    supabase
-      .from("tutor_applications")
-      .select("id, status, experience, user_id, applied_at")
-      .eq("status", "pending")
-      .order("applied_at", { ascending: false }),
-    supabase.from("profiles").select("id, role, status, full_name, email"),
-  ]);
-
-  if (coursesError) console.error("Admin overview courses error:", coursesError);
-  if (appsError) console.error("Admin overview applications error:", appsError);
-  if (profilesError) console.error("Admin overview profiles error:", profilesError);
-
-  const allCourses = coursesData || [];
-  const allProfiles = profilesData || [];
-  // Show each applicant's real name and email (the application only stores their id).
-  const people = new Map(allProfiles.map((p) => [p.id, p]));
-  const allApplications = (applicationsData || []).map((a) => ({
-    ...a,
-    name: people.get(a.user_id)?.full_name || null,
-    email: people.get(a.user_id)?.email || null,
-  }));
-
-  const activeStudentsCount = allProfiles.filter(
-    (p) => p.role === "student" && (p.status || "active") === "active"
-  ).length;
-
-  const approvedTutorsCount = allProfiles.filter(
-    (p) => p.role === "tutor" && (p.status || "active") === "active"
-  ).length;
-
-  const filteredCourses = queryText
-    ? allCourses.filter((c) =>
-        `${c.title || ""} ${c.description || ""} ${c.category || ""}`
-          .toLowerCase()
-          .includes(queryText)
-      )
-    : allCourses;
-
-  const filteredApplications = queryText
-    ? allApplications.filter((a) =>
-        `${a.experience || ""} ${a.name || ""} ${a.email || ""}`
-          .toLowerCase()
-          .includes(queryText)
-      )
-    : allApplications;
+  const attention = [
+    { n: concerns, label: "Open safeguarding concerns", href: "/dashboard/admin/teens", Icon: ShieldCheck, urgent: true },
+    { n: apps, label: "Tutor applications to review", href: "/dashboard/admin/tutors#applications", Icon: UserCog },
+    { n: teensPending, label: "Teens waiting for approval", href: "/dashboard/admin/teens", Icon: UsersRound },
+    { n: unread, label: "Unread messages", href: "/dashboard/admin/messages", Icon: Mail },
+    { n: consults, label: "New book-a-call requests", href: "/dashboard/admin/onboarding", Icon: PhoneCall },
+    { n: signups, label: "New sign-ups to follow up", href: "/dashboard/admin/onboarding", Icon: FileText },
+    { n: mentorship, label: "Mentorship requests", href: "/dashboard/admin/enquiries", Icon: Inbox },
+  ].filter((a) => a.n > 0);
 
   return (
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="admin" />
 
       <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-8">
-        {/* Top Bar: Welcome + Search */}
-        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-xs">
-          <div>
-            <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">
-              DGG Academy Admin
-            </p>
-            <h1 className="text-2xl sm:text-4xl font-black text-[#512d7c] tracking-tight">
-              Welcome back, {profile?.full_name || "Admin"}
-            </h1>
-            <p className="text-xs sm:text-sm text-gray-600 mt-1.5 max-w-xl">
-              Courses, tutor applications, students, 1-to-1 tutors, payments
-              and the community forum, all in one place.
-            </p>
-          </div>
-
-          <form method="GET" className="w-full lg:w-80 flex items-center gap-2">
-            <input
-              type="text"
-              name="q"
-              defaultValue={resolvedParams?.q || ""}
-              placeholder="Filter courses or applications..."
-              className="w-full px-4 py-2.5 border border-slate-200 rounded-xl text-xs sm:text-sm text-black bg-slate-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#512d7c]"
-            />
-            <button
-              type="submit"
-              className="px-4 py-2.5 rounded-xl bg-[#512d7c] hover:bg-[#3f2361] text-white text-xs font-bold shrink-0 cursor-pointer"
-            >
-              Filter
-            </button>
-          </form>
+        <div>
+          <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c]">DGG Academy Admin</p>
+          <h1 className="text-2xl sm:text-3xl font-black text-[#512d7c] tracking-tight">
+            Welcome back, {(profile?.full_name || "Admin").split(" ")[0]}
+          </h1>
         </div>
 
-        {/* Live KPI Summary Grid */}
-        <div className="grid grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-6">
-          <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
-              Total Courses
-            </p>
-            <p className="text-2xl sm:text-3xl font-black text-[#512d7c] mt-2">
-              {allCourses.length}
-            </p>
-            <p className="text-[11px] text-gray-400 mt-1">
-              Catalog &amp; learning tracks
-            </p>
-          </div>
-
-          <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
-              Active Students
-            </p>
-            <p className="text-2xl sm:text-3xl font-black text-emerald-700 mt-2">
-              {activeStudentsCount}
-            </p>
-            <p className="text-[11px] text-gray-400 mt-1">
-              Students with active accounts
-            </p>
-          </div>
-
-          <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
-              Active Tutors
-            </p>
-            <p className="text-2xl sm:text-3xl font-black text-[#512d7c] mt-2">
-              {approvedTutorsCount}
-            </p>
-            <p className="text-[11px] text-gray-400 mt-1">
-              Approved tutors
-            </p>
-          </div>
-
-          <div className="bg-white p-5 sm:p-6 rounded-2xl border border-slate-100 shadow-xs">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-gray-500">
-              Pending Tutor Applications
-            </p>
-            <p className="text-2xl sm:text-3xl font-black text-amber-700 mt-2">
-              {allApplications.length}
-            </p>
-            <p className="text-[11px] text-gray-400 mt-1">
-              Waiting for your review
-            </p>
-          </div>
-        </div>
-
-        {/* Shortcuts */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-3 text-xs">
-          <a
-            href="/dashboard/admin/students"
-            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
-          >
-            <p className="font-bold text-[#512d7c] text-sm">Manage Students</p>
-            <p className="text-gray-500 mt-0.5">
-                            Approve, disable, message or delete
-            </p>
-          </a>
-          <a
-            href="/dashboard/admin/progress"
-            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
-          >
-            <p className="font-bold text-[#512d7c] text-sm">Learning Progress</p>
-            <p className="text-gray-500 mt-0.5">
-              See how far each student and teen has got, live
-            </p>
-          </a>
-          <a
-            href="/dashboard/admin/assignments"
-            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
-          >
-            <p className="font-bold text-[#512d7c] text-sm">
-              Assign Tutors &amp; 1-to-1
-            </p>
-            <p className="text-gray-500 mt-0.5">
-              Link or switch tutors for student groups
-            </p>
-          </a>
-          <a
-            href="/dashboard/admin/payments"
-            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
-          >
-            <p className="font-bold text-[#512d7c] text-sm">
-              Payments &amp; Enrollments
-            </p>
-            <p className="text-gray-500 mt-0.5">
-              Prep, Business, tiered courses &amp; free access
-            </p>
-          </a>
-          <a
-            href="/dashboard/admin/community"
-            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
-          >
-            <p className="font-bold text-[#512d7c] text-sm">
-              Community Forum Topics
-            </p>
-            <p className="text-gray-500 mt-0.5">
-              Create &amp; pin topics and moderate threads
-            </p>
-          </a>
-        </div>
-
-        {/* Course & Application Actions */}
-        <section className="space-y-4">
-          <div className="flex items-center justify-between">
-            <h2 className="text-xl sm:text-2xl font-bold text-[#512d7c]">
-              Courses &amp; Tutor Applications
-            </h2>
-            {queryText && (
-              <span className="text-xs text-gray-500">
-                Showing {filteredCourses.length} course(s) for &ldquo;{resolvedParams?.q}&rdquo;
-              </span>
-            )}
-          </div>
-
-          <div className="bg-white rounded-2xl border border-slate-100 shadow-xs overflow-x-auto">
-            <div className="p-4 sm:p-6">
-              <AdminDashboardActionsClient
-                courses={filteredCourses}
-                applications={filteredApplications}
-              />
+        <div className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-5 gap-3 sm:gap-4">
+          {stats.map((s) => (
+            <div key={s.label} className="bg-white rounded-2xl border border-slate-100 shadow-xs p-4">
+              <p className="text-[11px] font-bold uppercase tracking-wider text-slate-500">{s.label}</p>
+              <p className="mt-1 text-2xl sm:text-3xl font-black text-[#512d7c]">{s.value}</p>
             </div>
-          </div>
+          ))}
+        </div>
+
+        <section>
+          <h2 className="mb-3 text-sm font-black uppercase tracking-wider text-slate-500">Needs attention</h2>
+          {attention.length ? (
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3">
+              {attention.map((a) => (
+                <Link
+                  key={a.label}
+                  href={a.href}
+                  className={`flex items-center gap-3 rounded-2xl border p-4 transition hover:shadow-sm ${
+                    a.urgent ? "border-red-200 bg-red-50" : "border-amber-200 bg-amber-50"
+                  }`}
+                >
+                  <span
+                    className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-lg font-black ${
+                      a.urgent ? "bg-red-600 text-white" : "bg-[#f2b42c] text-[#512d7c]"
+                    }`}
+                  >
+                    {a.n}
+                  </span>
+                  <span className={`text-sm font-bold ${a.urgent ? "text-red-700" : "text-amber-800"}`}>{a.label} →</span>
+                </Link>
+              ))}
+            </div>
+          ) : (
+            <p className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm font-bold text-emerald-700">
+              All clear. Nothing is waiting for you right now.
+            </p>
+          )}
         </section>
+
+        {GROUPS.map((g) => (
+          <section key={g.title}>
+            <h2 className="mb-3 text-sm font-black uppercase tracking-wider text-slate-500">{g.title}</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3">
+              {g.items.map(({ href, label, hint, Icon }) => (
+                <Link
+                  key={href}
+                  href={href}
+                  className="group flex items-center gap-3 rounded-2xl border border-slate-100 bg-white p-4 shadow-xs transition hover:border-[#512d7c]"
+                >
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#512d7c] text-white group-hover:bg-[#f2b42c] group-hover:text-[#512d7c] transition">
+                    <Icon className="h-5 w-5" />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-sm font-bold text-[#512d7c]">{label}</span>
+                    <span className="block text-xs text-slate-500">{hint}</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ))}
       </div>
     </div>
   );

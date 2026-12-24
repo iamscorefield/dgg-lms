@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense } from "react";
+import { Suspense, useEffect } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
@@ -42,7 +42,18 @@ function EmbedAwareExtras() {
 }
 
 export function LayoutShell({ children }: { children: React.ReactNode }) {
-  const pathname = usePathname();
+    const pathname = usePathname();
+
+  // Dark mode only applies on dashboards; public pages always stay light.
+  useEffect(() => {
+    let want = false;
+    try {
+      want = localStorage.getItem("dgg-theme") === "dark" && /^\/(dashboard|family)/.test(pathname ?? "");
+    } catch {
+      /* storage blocked: stay light */
+    }
+    document.documentElement.classList.toggle("dark", want);
+  }, [pathname]);
 
   // Routes where header/nav/footer should be hidden
   const hideChrome =

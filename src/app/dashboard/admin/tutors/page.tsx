@@ -10,6 +10,7 @@ import {
   TutorRowClientProps,
   TutorStatusValue,
 } from "@/components/admin/TutorRowClient";
+import TutorApplications from "@/components/admin/TutorApplications";
 import { Search, UserCheck, Clock, ShieldOff } from "lucide-react";
 
 type TutorRow = TutorRowClientProps["tutor"];
@@ -66,8 +67,9 @@ export default function AdminTutorsPage() {
         expertise,
         created_at,
         status,
-        status_reason,
-        last_login_at
+                status_reason,
+        last_login_at,
+        role
       `
       )
       .in("role", ["tutor", "pending_tutor"])
@@ -147,6 +149,8 @@ export default function AdminTutorsPage() {
             </select>
           </div>
         </div>
+
+                <TutorApplications onChanged={loadTutors} />
 
         {/* Summary Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">

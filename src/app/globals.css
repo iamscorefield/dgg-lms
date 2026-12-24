@@ -161,3 +161,168 @@ html[data-embed="1"] .site-main {
     input, select, textarea { font-size: max(16px, 1em); }
   }
 }
+
+/* ---------- Dashboard top bar ---------- */
+/* Pages leave room for the floating mobile menu button; the top bar now does that. */
+/* Inside the utilities layer: Tailwind's own !important pt-16! is layered, and a layered
+   !important beats an unlayered one; here the more specific selector wins. */
+@layer utilities {
+  @media (max-width: 1023.98px) {
+    body:has(.dash-header) .max-lg\:pt-16\! {
+      padding-top: 1rem !important;
+    }
+  }
+}
+
+/* ---------- Dark mode (dashboards only; <html class="dark">) ----------
+   One remap of the colours the dashboards use, instead of dark: classes on every
+   element. Unlayered, so it wins over Tailwind's utilities. */
+html.dark {
+  color-scheme: dark;
+  --dk-bg: #120c1d;
+  --dk-card: #1d1530;
+  --dk-card2: #261c3d;
+  --dk-line: #3a2d55;
+  --dk-text: #ece8f4;
+  --dk-sub: #b9b0cc;
+  --dk-mute: #8d83a3;
+  --dk-purple: #c9a8f5;
+}
+html.dark body,
+html.dark .bg-gray-50,
+html.dark .bg-slate-50,
+html.dark .bg-\[\#f8f5fc\],
+html.dark .bg-\[\#f8f7fc\],
+html.dark .bg-\[\#faf9fc\] {
+  background-color: var(--dk-bg);
+}
+html.dark .bg-white,
+html.dark .bg-white\/80,
+html.dark .bg-white\/90,
+html.dark .bg-white\/95 {
+  background-color: var(--dk-card);
+}
+html.dark .bg-gray-100,
+html.dark .bg-slate-100,
+html.dark .bg-slate-200,
+html.dark .bg-gray-200,
+html.dark .bg-purple-50,
+html.dark .bg-purple-50\/40,
+html.dark .bg-purple-50\/50,
+html.dark .bg-purple-100,
+html.dark .bg-\[\#512d7c\]\/5,
+html.dark .bg-\[\#512d7c\]\/10,
+html.dark .hover\:bg-purple-50:hover,
+html.dark .hover\:bg-purple-100:hover,
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-slate-100:hover,
+html.dark .hover\:bg-gray-50:hover,
+html.dark .hover\:bg-gray-100:hover,
+html.dark .hover\:bg-gray-200:hover,
+html.dark .hover\:bg-purple-50\/20:hover {
+  background-color: var(--dk-card2);
+}
+html.dark .bg-amber-50,
+html.dark .bg-amber-100,
+html.dark .bg-yellow-50,
+html.dark .bg-\[\#f2b42c\]\/10 {
+  background-color: rgba(242, 180, 44, 0.12);
+}
+html.dark .bg-emerald-50,
+html.dark .bg-green-50 {
+  background-color: rgba(16, 185, 129, 0.12);
+}
+html.dark .bg-red-50 {
+  background-color: rgba(239, 68, 68, 0.12);
+}
+html.dark .bg-blue-50,
+html.dark .bg-indigo-50 {
+  background-color: rgba(59, 130, 246, 0.12);
+}
+html.dark .from-white {
+  --tw-gradient-from: var(--dk-card);
+}
+html.dark .to-\[\#fdf6e3\] {
+  --tw-gradient-to: var(--dk-card2);
+}
+
+html.dark .text-black,
+html.dark .text-gray-900,
+html.dark .text-slate-900,
+html.dark .text-gray-800,
+html.dark .text-slate-800,
+html.dark .text-\[\#2a1545\],
+html.dark .text-\[\#1b102b\] {
+  color: var(--dk-text);
+}
+html.dark .text-gray-700,
+html.dark .text-slate-700,
+html.dark .text-gray-600,
+html.dark .text-slate-600 {
+  color: var(--dk-sub);
+}
+html.dark .text-gray-500,
+html.dark .text-slate-500,
+html.dark .text-gray-400,
+html.dark .text-slate-400 {
+  color: var(--dk-mute);
+}
+html.dark .text-\[\#512d7c\],
+html.dark .hover\:text-\[\#512d7c\]:hover {
+  color: var(--dk-purple);
+}
+html.dark .text-amber-700,
+html.dark .text-amber-800,
+html.dark .text-amber-900 {
+  color: #fcd34d;
+}
+html.dark .text-emerald-700,
+html.dark .text-emerald-800,
+html.dark .text-green-700 {
+  color: #6ee7b7;
+}
+html.dark .text-red-700,
+html.dark .text-red-800 {
+  color: #fca5a5;
+}
+/* Purple text on the gold chips and buttons stays dark purple. */
+html.dark .bg-\[\#f2b42c\].text-\[\#512d7c\],
+html.dark .bg-\[\#f2b42c\] .text-\[\#512d7c\],
+html.dark .bg-\[\#f2b42c\].text-black,
+html.dark .bg-\[\#f2b42c\] .text-black,
+html.dark .bg-\[\#f2b42c\].text-\[\#1b102b\] {
+  color: #2a1545;
+}
+
+html.dark .border-gray-100,
+html.dark .border-gray-200,
+html.dark .border-gray-300,
+html.dark .border-slate-100,
+html.dark .border-slate-200,
+html.dark .border-slate-200\/60,
+html.dark .border-slate-200\/80,
+html.dark .border-slate-300,
+html.dark .border-purple-100,
+html.dark .border-purple-200,
+html.dark .border-\[\#ebe7f4\],
+html.dark .divide-slate-100 > * + *,
+html.dark .divide-gray-100 > * + * {
+  border-color: var(--dk-line);
+}
+html.dark input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+html.dark select,
+html.dark textarea {
+  background-color: var(--dk-card2);
+  color: var(--dk-text);
+  border-color: var(--dk-line);
+}
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: var(--dk-mute);
+}
+html.dark .shadow-sm,
+html.dark .shadow-xs,
+html.dark .shadow-lg,
+html.dark .shadow-2xl {
+  --tw-shadow-color: rgba(0, 0, 0, 0.5);
+}

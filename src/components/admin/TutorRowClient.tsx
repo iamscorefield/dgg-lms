@@ -33,10 +33,13 @@ export type TutorRowClientProps = {
     created_at: string | null;
     status: TutorStatusValue | null;
     status_reason: string | null;
-    last_login_at: string | null;
+        last_login_at: string | null;
+    role?: string | null;
   };
   onUpdated?: () => void;
 };
+
+type Impact = { students: number; resources: number; groupSessions: number };
 
 export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
   const supabase = createBrowser();
@@ -52,7 +55,46 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
   );
   const [badgeId, setBadgeId] = useState<string>(tutor.faculty_badge_id ?? "");
   const [savingFaculty, setSavingFaculty] = useState(false);
-  const [savingStatus, setSavingStatus] = useState(false);
+    const [savingStatus, setSavingStatus] = useState(false);
+  const [deleteOpen, setDeleteOpen] = useState(false);
+  const [deleteText, setDeleteText] = useState("");
+  const [deleting, setDeleting] = useState(false);
+  const [deleted, setDeleted] = useState(false);
+  const [impact, setImpact] = useState<Impact | null>(null);
+  const pending = tutor.role === "pending_tutor";
+
+  async function openDelete() {
+    setDeleteText("");
+    setImpact(null);
+    setDeleteOpen(true);
+    try {
+      const res = await fetch(`/api/admin/students/delete?userId=${encodeURIComponent(tutor.id)}`);
+      if (res.ok) setImpact((await res.json()) as Impact);
+    } catch {
+      /* the box still works without the counts */
+    }
+  }
+
+  async function handleDelete() {
+    setDeleting(true);
+    try {
+      const res = await fetch("/api/admin/students/delete", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ userId: tutor.id, confirm: deleteText.trim() }),
+      });
+      const body = (await res.json().catch(() => ({}))) as { error?: string };
+      if (!res.ok) throw new Error(body.error || "Could not delete this tutor.");
+      toast.success("Tutor account and data deleted.");
+      setDeleteOpen(false);
+      setDeleted(true);
+      onUpdated?.();
+    } catch (err) {
+      toast.error(errorMessage(err, "Could not delete this tutor."));
+    } finally {
+      setDeleting(false);
+    }
+  }
 
 
   const joined = tutor.created_at
@@ -255,6 +297,75 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
     </div>
   ) : null;
 
+    const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+  const deleteModal = deleteOpen ? (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+      onClick={() => !deleting && setDeleteOpen(false)}
+    >
+      <div
+        className="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 sm:p-8 text-left border border-red-100"
+        onClick={(e) => e.stopPropagation()}
+      >
+        <h2 className="font-black text-lg text-red-700">Delete this tutor?</h2>
+        <p className="mt-2 text-sm text-slate-700">
+          <strong>{tutor.full_name || tutor.email || "This tutor"}</strong> will be removed for good:
+          their login, profile, resources, group study sessions, chats, messages and files. This
+          can&apos;t be undone.
+        </p>
+        <div className="mt-3 rounded-2xl bg-red-50 border border-red-100 p-3 text-xs text-red-800 space-y-1">
+          {impact ? (
+            <>
+              <p>
+                <strong>{plural(impact.students, "student", "students")}</strong> will lose this tutor
+                and show as unassigned (their courses and progress stay). Assign them a new tutor after.
+              </p>
+              <p>
+                <strong>{plural(impact.resources, "resource", "resources")}</strong> and{" "}
+                <strong>{plural(impact.groupSessions, "group study session", "group study sessions")}</strong>{" "}
+                will be deleted.
+              </p>
+            </>
+          ) : (
+            <p>Checking what this tutor is linked to...</p>
+          )}
+        </div>
+        <p className="mt-2 text-xs text-slate-500">
+          To only block sign-in, set the status to Disabled instead.
+        </p>
+        <label className="block mt-4 text-xs font-bold text-slate-600">
+          Type DELETE to confirm
+          <input
+            value={deleteText}
+            onChange={(e) => setDeleteText(e.target.value)}
+            autoFocus
+            className="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-black focus:outline-none focus:ring-2 focus:ring-red-500"
+          />
+        </label>
+        <div className="mt-5 flex justify-end gap-2">
+          <button
+            type="button"
+            disabled={deleting}
+            onClick={() => setDeleteOpen(false)}
+            className="px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-bold text-slate-700 cursor-pointer"
+          >
+            Cancel
+          </button>
+          <button
+            type="button"
+            disabled={deleting || deleteText.trim() !== "DELETE"}
+            onClick={handleDelete}
+            className="px-4 py-2 rounded-xl border-0 bg-red-600 hover:bg-red-700 disabled:opacity-40 text-white text-xs font-bold cursor-pointer"
+          >
+            {deleting ? "Deleting..." : "Delete for good"}
+          </button>
+        </div>
+      </div>
+    </div>
+  ) : null;
+
+  if (deleted) return null;
+
   return (
     <>
       <tr className="border-t last:border-b-0 hover:bg-purple-50/20 transition-colors">
@@ -281,6 +392,11 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
               <span className="text-[11px] font-mono text-slate-600 truncate">
                 {tutor.email || "No email on profile"}
               </span>
+                            {pending && (
+                <span className="w-fit mt-0.5 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-black uppercase tracking-wide text-amber-800">
+                  Pending approval
+                </span>
+              )}
               {tutor.role_title && (
                 <span className="text-[11px] font-medium text-slate-500 truncate">
                   {tutor.role_title}
@@ -386,15 +502,23 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
           >
             Report
           </button>
-          <TutorStatusActions
+                    <TutorStatusActions
             tutorId={tutor.id}
             status={status}
             onStatusChanged={(next) => setStatus(next)}
           />
+          <button
+            type="button"
+            className="ml-3 font-bold text-red-600 hover:underline cursor-pointer border-0 bg-transparent"
+            onClick={openDelete}
+          >
+            Delete
+          </button>
         </td>
       </tr>
 
-      {mounted && modal ? createPortal(modal, document.body) : null}
+            {mounted && modal ? createPortal(modal, document.body) : null}
+      {mounted && deleteModal ? createPortal(deleteModal, document.body) : null}
       {mounted && reporting
         ? createPortal(
             <TutorReportModal tutorId={tutor.id} tutorName={tutor.full_name || "Tutor"} onClose={() => setReporting(false)} />,

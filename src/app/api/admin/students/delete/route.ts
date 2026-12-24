@@ -1,6 +1,9 @@
 // src/app/api/admin/students/delete/route.ts
-// Admin-only: permanently deletes a student, parent, teen or pending-tutor
+// Admin-only: permanently deletes a student, parent, teen, tutor or pending-tutor
 // account and its data. Deleting a parent also deletes their children.
+// Deleting a tutor ends their 1-to-1 assignments first (the students stay and
+// show as unassigned, ready for a new tutor); their resources, group study
+// sessions and chats go with them. GET ?userId= shows what will be removed.
 //
 // Order matters, because a few old tables point at profiles without
 // ON DELETE CASCADE:
@@ -16,13 +19,28 @@ import { NextResponse } from "next/server";
 import { requireAdmin } from "@/lib/auth-guards";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { logAudit } from "@/lib/audit";
+import { REPORT_BUCKET, reportPath } from "@/lib/report-files";
 
-const DELETABLE = new Set(["student", "parent", "teen", "pending_tutor"]);
+const DELETABLE = new Set(["student", "parent", "teen", "pending_tutor", "tutor"]);
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 type Db = ReturnType<typeof createAdminClient>;
 
 async function wipeUser(db: Db, userId: string) {
+  // As a tutor: their 1-to-1 assignments point at them without cascade.
+  {
+    const { error } = await db.from("one_on_one_assignments").delete().eq("tutor_id", userId);
+    if (error) throw new Error(`tutor assignments: ${error.message}`);
+  }
+  // Report PDFs live in storage, keyed by thread; the threads themselves cascade.
+  try {
+    const { data: threads } = await db.from("mail_threads").select("id").eq("student_id", userId);
+    const paths = (threads ?? []).map((t) => reportPath(t.id));
+    if (paths.length) await db.storage.from(REPORT_BUCKET).remove(paths);
+  } catch {
+    /* storage cleanup is best effort */
+  }
+
   const { data: enrolments, error: enrErr } = await db
     .from("enrollments")
     .select("id, course_id, payment_reference, payment_status, access_tier, enrolled_at")
@@ -78,7 +96,7 @@ async function deleteAccount(db: Db, adminId: string, userId: string): Promise<O
   const { data: target } = await db.from("profiles").select("id, role").eq("id", userId).maybeSingle();
   if (!target) return { id: userId, ok: false, removed: 0, error: "Account not found." };
   if (!DELETABLE.has(String(target.role))) {
-    return { id: userId, ok: false, removed: 0, error: "Only student, parent, teen or pending tutor accounts can be deleted here." };
+        return { id: userId, ok: false, removed: 0, error: "Only student, parent, teen or tutor accounts can be deleted here." };
   }
 
   // A parent's children go first (teen rows block deleting the parent).
@@ -122,6 +140,22 @@ async function deleteAccount(db: Db, adminId: string, userId: string): Promise<O
 }
 
 const MAX_PER_REQUEST = 50;
+
+/** What deleting a tutor takes with it, for the confirm box. */
+export async function GET(req: Request) {
+  const guard = await requireAdmin();
+  if (!guard.ok) return guard.response;
+  const userId = new URL(req.url).searchParams.get("userId") ?? "";
+  if (!UUID.test(userId)) return NextResponse.json({ error: "Invalid user." }, { status: 400 });
+  const db = createAdminClient();
+  const count = async (q: PromiseLike<{ count: number | null }>) => (await q).count ?? 0;
+  const [students, resources, groupSessions] = await Promise.all([
+    count(db.from("one_on_one_assignments").select("id", { count: "exact", head: true }).eq("tutor_id", userId)),
+    count(db.from("tutor_resources").select("id", { count: "exact", head: true }).eq("tutor_id", userId)),
+    count(db.from("group_study_sessions").select("id", { count: "exact", head: true }).eq("tutor_id", userId)),
+  ]);
+  return NextResponse.json({ students, resources, groupSessions });
+}
 
 export async function POST(req: Request) {
   const guard = await requireAdmin();

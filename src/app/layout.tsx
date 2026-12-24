@@ -27,6 +27,11 @@ export const metadata: Metadata = {
 const EMBED_FLAG_SCRIPT =
   "try{if(/[?&](embed|modal)=1(&|$)/.test(location.search))document.documentElement.setAttribute('data-embed','1')}catch(e){}";
 
+// Dark mode (dashboards only): the switch in DashboardHeader saves "dgg-theme";
+// set before first paint so there is no white flash. LayoutShell keeps it in step.
+const THEME_SCRIPT =
+  "try{if(localStorage.getItem('dgg-theme')==='dark'&&/^\\/(dashboard|family)/.test(location.pathname))document.documentElement.classList.add('dark')}catch(e){}";
+
 // Google Consent Mode v2: everything denied until the visitor accepts on the
 // cookie banner. gtag.js itself is only loaded after consent (src/lib/analytics.ts).
 const CONSENT_DEFAULT_SCRIPT =
@@ -41,7 +46,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.className} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: EMBED_FLAG_SCRIPT }} />
+                <script dangerouslySetInnerHTML={{ __html: EMBED_FLAG_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         <script dangerouslySetInnerHTML={{ __html: CONSENT_DEFAULT_SCRIPT }} />
       </head>
       <body suppressHydrationWarning>
