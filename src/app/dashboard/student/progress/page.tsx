@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
+import ProgressReports from "@/components/mail/ProgressReports";
 import { createServer } from "@/lib/supabase-server";
 import { loadMyCourseProgress } from "@/lib/course-progress";
 import { redirect } from "next/navigation";
@@ -47,6 +48,8 @@ export default async function StudentProgressPage() {
             How far you are in each course you&apos;re enrolled in. The bar moves with every lesson you read, and a module counts as finished when you&apos;ve read its lessons and passed its quiz.
           </p>
         </div>
+
+        <ProgressReports />
 
         {/* Stats */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">

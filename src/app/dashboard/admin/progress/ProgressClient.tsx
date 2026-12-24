@@ -316,7 +316,8 @@ function LearnerCard({ l, open, onToggle }: { l: Learner; open: boolean; onToggl
 
       {open && (
         <div className="border-t border-slate-100 px-4 pb-4 pt-3 space-y-4">
-          {groups.length > 0 && (
+          {/* Free courses are open to everyone, so every learner has something to report on. */}
+          {(
             <div className="flex justify-end">
               <button
                 type="button"
@@ -377,51 +378,99 @@ function CourseRow({ c }: { c: LearnerCourse }) {
   );
 }
 
-// Admin picks course(s), writes a note, previews and sends a lesson-by-lesson
-// report into the learner's Messages (teens: a copy also goes to the parent).
+// Admin picks a package (or All), writes a short note, previews the PDF and
+// sends it: a message in Messages with the PDF attached, plus the PDF by email.
+// Teens: choose teen and parent, parent only, or teen only (the email goes to the parent).
+type PkgOption = { key: string; label: string; courses: string[] };
+
 function ReportModal({ l, onClose }: { l: Learner; onClose: () => void }) {
-  const [picked, setPicked] = useState<Set<number>>(() => new Set(l.courses.filter((c) => c.lastActive).map((c) => c.id)));
+  const [pkgs, setPkgs] = useState<PkgOption[] | null>(null);
+  const [scope, setScope] = useState("all");
   const [note, setNote] = useState("");
   const [email, setEmail] = useState(true);
-  const [busy, setBusy] = useState(false);
+  const [to, setTo] = useState<"both" | "parent" | "learner">("both");
+  const [busy, setBusy] = useState<"" | "pdf" | "send">("");
   const [error, setError] = useState("");
-  const [preview, setPreview] = useState<{ title: string; body: string }[] | null>(null);
   const [done, setDone] = useState("");
 
-  async function call(isPreview: boolean) {
-    setBusy(true);
+  useEffect(() => {
+    let live = true;
+    fetch(`/api/admin/progress-report?learner=${encodeURIComponent(l.id)}`)
+      .then((r) => r.json())
+      .then((j) => {
+        if (!live) return;
+        if (!j.ok) return setError(j.error || "Could not load this learner's courses.");
+        setPkgs(j.packages);
+        setScope(j.packages.length === 1 ? j.packages[0].key : "all");
+      })
+      .catch(() => live && setError("Could not load this learner's courses."));
+    return () => {
+      live = false;
+    };
+  }, [l.id]);
+
+  const payload = (extra: object) =>
+    JSON.stringify({ learnerId: l.id, scope, note, email, to, ...extra });
+
+  async function previewPdf() {
+    setBusy("pdf");
+    setError("");
+    // Open the tab now (browsers block pop-ups opened after a wait).
+    const tab = window.open("", "_blank");
+    try {
+      const res = await fetch("/api/admin/progress-report", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: payload({ preview: "pdf" }),
+      });
+      if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || "Could not make the PDF.");
+      const url = URL.createObjectURL(await res.blob());
+      if (tab) tab.location.href = url;
+      else window.location.assign(url);
+      window.setTimeout(() => URL.revokeObjectURL(url), 60_000);
+    } catch (e) {
+      tab?.close();
+      setError(e instanceof Error ? e.message : "Could not make the PDF.");
+    } finally {
+      setBusy("");
+    }
+  }
+
+  async function send() {
+    setBusy("send");
     setError("");
     try {
       const res = await fetch("/api/admin/progress-report", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ learnerId: l.id, courseIds: [...picked], note, email, preview: isPreview }),
+        body: payload({}),
       });
       const j = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(j.error || "Something went wrong.");
-      if (isPreview) setPreview(j.reports);
-      else
-        setDone(
-          `Sent ${j.sent} message${j.sent === 1 ? "" : "s"}${j.parentCopy ? " (including the parent's copy)" : ""}${
-            j.emailed ? ` · ${j.emailed} email${j.emailed === 1 ? "" : "s"}` : ""
-          }.`
-        );
+      const who =
+        l.kind !== "teen" ? l.name : j.to === "parent" ? "the parent" : j.to === "learner" ? l.name : `${l.name} and the parent`;
+      setDone(
+        `Sent to ${who} in Messages, with the PDF attached.` +
+          (j.attached < j.sent ? " (The PDF couldn't be attached to every message.)" : "") +
+          (j.emailed
+            ? ` The PDF was also emailed to ${j.emailTo === "parent" ? "the parent" : l.name}.`
+            : email && !(l.kind === "teen" && to === "learner")
+            ? " The email couldn't be sent (no working email address on file)."
+            : "")
+      );
     } catch (e) {
       setError(e instanceof Error ? e.message : "Something went wrong.");
     } finally {
-      setBusy(false);
+      setBusy("");
     }
   }
 
-  const toggleCourse = (id: number) => {
-    setPreview(null);
-    setPicked((s) => {
-      const n = new Set(s);
-      if (n.has(id)) n.delete(id);
-      else n.add(id);
-      return n;
-    });
-  };
+  const options: PkgOption[] = pkgs
+    ? pkgs.length > 1
+      ? [...pkgs, { key: "all", label: "All", courses: pkgs.flatMap((p) => p.courses) }]
+      : pkgs
+    : [];
+  const chosen = options.find((o) => o.key === scope);
 
   return (
     <div className="fixed inset-0 z-[60] flex items-center justify-center bg-black/50 p-4" onClick={onClose}>
@@ -430,14 +479,14 @@ function ReportModal({ l, onClose }: { l: Learner; onClose: () => void }) {
         aria-modal="true"
         aria-label={`Send progress report to ${l.name}`}
         onClick={(e) => e.stopPropagation()}
-        className="flex max-h-[90dvh] w-full max-w-2xl flex-col rounded-3xl bg-white shadow-2xl"
+        className="flex max-h-[90dvh] w-full max-w-xl flex-col rounded-3xl bg-white shadow-2xl"
       >
         <div className="flex items-start justify-between gap-3 border-b border-slate-100 p-5">
           <div>
             <h3 className="text-lg font-black text-[#512d7c]">Send progress report</h3>
             <p className="text-xs text-slate-500">
-              To {l.name}
-              {l.kind === "teen" ? ` · a copy also goes to ${l.parentName ?? "their parent"}` : ""}. It arrives in their Messages.
+              {l.name}
+              {l.kind === "teen" ? ` · parent: ${l.parentName ?? "on file"}` : ""} · message with the PDF, plus email
             </p>
           </div>
           <button type="button" onClick={onClose} aria-label="Close" className="rounded-lg p-1 text-slate-400 hover:bg-slate-100 cursor-pointer border-0 bg-transparent">
@@ -451,51 +500,77 @@ function ReportModal({ l, onClose }: { l: Learner; onClose: () => void }) {
           ) : (
             <>
               <div>
-                <p className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-500">Courses (one message each)</p>
-                <div className="flex flex-wrap gap-2">
-                  {l.courses.map((c) => (
-                    <button
-                      key={c.id}
-                      type="button"
-                      onClick={() => toggleCourse(c.id)}
-                      aria-pressed={picked.has(c.id)}
-                      className={`rounded-full border px-3 py-1.5 text-xs font-semibold cursor-pointer ${
-                        picked.has(c.id) ? "border-[#512d7c] bg-[#512d7c] text-white" : "border-slate-200 bg-white text-slate-700"
-                      }`}
-                    >
-                      {c.title} · {c.pct}%
-                    </button>
-                  ))}
-                </div>
+                <p className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-500">Which courses?</p>
+                {pkgs === null && !error ? (
+                  <p className="text-sm text-slate-500">Loading...</p>
+                ) : (
+                  <div className="flex flex-wrap gap-2">
+                    {options.map((o) => (
+                      <button
+                        key={o.key}
+                        type="button"
+                        onClick={() => setScope(o.key)}
+                        aria-pressed={scope === o.key}
+                        className={`rounded-full border px-3.5 py-1.5 text-xs font-bold cursor-pointer ${
+                          scope === o.key ? "border-[#512d7c] bg-[#512d7c] text-white" : "border-slate-200 bg-white text-slate-700"
+                        }`}
+                      >
+                        {o.label} · {o.courses.length}
+                      </button>
+                    ))}
+                  </div>
+                )}
+                {chosen && (
+                  <p className="mt-2 text-xs text-slate-500">
+                    {chosen.courses.length} course{chosen.courses.length === 1 ? "" : "s"}: {chosen.courses.join(", ")}
+                  </p>
+                )}
               </div>
               <label className="block">
-                <span className="mb-1 block text-xs font-bold uppercase tracking-wide text-slate-500">Your message (shown above the report)</span>
+                <span className="mb-1 block text-xs font-bold uppercase tracking-wide text-slate-500">Short note (shown at the top)</span>
                 <textarea
                   value={note}
-                  onChange={(e) => {
-                    setNote(e.target.value);
-                    setPreview(null);
-                  }}
-                  maxLength={1500}
+                  onChange={(e) => setNote(e.target.value)}
+                  maxLength={1000}
                   rows={3}
-                  placeholder="e.g. We've looked at your progress. Good start! Please finish the quizzes in Module 2 this week."
+                  placeholder="e.g. We've looked at your progress. Good start! Please watch the videos and finish the Module 2 quizzes this week."
                   className="w-full rounded-xl border border-slate-200 p-3 text-sm focus:border-[#512d7c] focus:outline-none"
                 />
               </label>
-              <label className="flex items-center gap-2 text-sm text-slate-700">
-                <input type="checkbox" checked={email} onChange={(e) => setEmail(e.target.checked)} className="h-4 w-4 accent-[#512d7c]" />
-                Also email a copy{l.kind === "teen" ? " to the parent" : ""}
-              </label>
-              {preview && (
-                <div className="space-y-3">
-                  <p className="text-xs font-bold uppercase tracking-wide text-slate-500">Preview</p>
-                  {preview.map((r) => (
-                    <pre key={r.title} className="max-h-72 overflow-y-auto whitespace-pre-wrap rounded-xl bg-slate-50 p-3 font-sans text-xs text-slate-700">
-                      {r.body}
-                    </pre>
-                  ))}
+              {l.kind === "teen" && (
+                <div>
+                  <p className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-500">Send to</p>
+                  <div className="flex flex-wrap gap-2">
+                    {([
+                      ["both", "Teen and parent"],
+                      ["parent", "Parent only"],
+                      ["learner", "Teen only"],
+                    ] as const).map(([k, label]) => (
+                      <button
+                        key={k}
+                        type="button"
+                        onClick={() => setTo(k)}
+                        aria-pressed={to === k}
+                        className={`rounded-full border px-3.5 py-1.5 text-xs font-bold cursor-pointer ${
+                          to === k ? "border-[#512d7c] bg-[#512d7c] text-white" : "border-slate-200 bg-white text-slate-700"
+                        }`}
+                      >
+                        {label}
+                      </button>
+                    ))}
+                  </div>
                 </div>
               )}
+              <label className="flex items-center gap-2 text-sm text-slate-700">
+                <input
+                  type="checkbox"
+                  checked={email && !(l.kind === "teen" && to === "learner")}
+                  disabled={l.kind === "teen" && to === "learner"}
+                  onChange={(e) => setEmail(e.target.checked)}
+                  className="h-4 w-4 accent-[#512d7c]"
+                />
+                Also email the PDF{l.kind === "teen" ? " to the parent" : ""}
+              </label>
               {error && <p className="text-sm font-semibold text-red-600">{error}</p>}
             </>
           )}
@@ -510,19 +585,19 @@ function ReportModal({ l, onClose }: { l: Learner; onClose: () => void }) {
             <>
               <button
                 type="button"
-                disabled={busy || !picked.size}
-                onClick={() => call(true)}
+                disabled={!!busy || !chosen}
+                onClick={previewPdf}
                 className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-bold text-[#512d7c] disabled:opacity-50 cursor-pointer"
               >
-                Preview
+                {busy === "pdf" ? "Making PDF..." : "Preview PDF"}
               </button>
               <button
                 type="button"
-                disabled={busy || !picked.size}
-                onClick={() => call(false)}
+                disabled={!!busy || !chosen}
+                onClick={send}
                 className="inline-flex items-center gap-2 rounded-xl bg-[#512d7c] px-4 py-2 text-sm font-bold text-white disabled:opacity-50 cursor-pointer border-0"
               >
-                <Send className="h-4 w-4" /> {busy ? "Working..." : "Send report"}
+                <Send className="h-4 w-4" /> {busy === "send" ? "Sending..." : "Send report"}
               </button>
             </>
           )}

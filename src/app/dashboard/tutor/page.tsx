@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
+import ProgressReports from "@/components/mail/ProgressReports";
 import ChatPopup from "@/components/ChatPopup";
 import { createServer } from "@/lib/supabase-server";
 import { redirect } from "next/navigation";
@@ -249,6 +250,11 @@ export default async function TutorDashboard() {
         </div>
 
         {/* Searchable Assigned Students + Quick Action Panels */}
+        <ProgressReports
+          title="My performance reports"
+          blurb="From the DGG Academy team: your students' progress, sessions and activity."
+        />
+
         <TutorOverviewClient assignments={formattedAssignments} />
       </div>
 

@@ -8,7 +8,7 @@ export const OG_SIZE = { width: 1200, height: 627 };
 export const OG_ALT = OG_IMAGE_ALT;
 
 export async function renderOgImage() {
-  const logo = await readFile(join(process.cwd(), "public/images/logo.png"));
+    const logo = await readFile(join(process.cwd(), "public/images/logo-crest.png"));
   const logoSrc = `data:image/png;base64,${logo.toString("base64")}`;
 
   return new ImageResponse(
@@ -28,7 +28,7 @@ export async function renderOgImage() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: 24 }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={logoSrc} width={96} height={96} alt="" style={{ borderRadius: 20, background: "white" }} />
+          <img src={logoSrc} width={112} height={112} alt="" />
           <div style={{ display: "flex", flexDirection: "column" }}>
             <div style={{ fontSize: 52, fontWeight: 800 }}>DGG Academy</div>
             <div style={{ fontSize: 24, color: "#f2b42c" }}>by D-Global Growthfield Limited</div>

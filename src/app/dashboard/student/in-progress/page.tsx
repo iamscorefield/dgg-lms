@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Sidebar from "@/components/Sidebar";
+import ProgressReports from "@/components/mail/ProgressReports";
 import { createBrowser } from "@/lib/supabase-client";
 import { loadMyCourseProgress, type CourseProgress } from "@/lib/course-progress";
 import { BookOpen, Layers, CheckCircle2, Clock } from "lucide-react";
@@ -59,6 +60,8 @@ export default function InProgressPage() {
             A module counts as done when you finish its lessons and its assessments.
           </p>
         </div>
+
+        <ProgressReports />
 
         {loadError && (
           <div className="p-4 rounded-2xl border border-red-200 bg-red-50 text-sm font-bold text-red-700">{loadError}</div>

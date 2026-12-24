@@ -9,6 +9,7 @@ import { ageFromDob } from "@/lib/family";
 import { AVATAR_EMOJI } from "@/lib/family-shared";
 import { loadMyCourseProgress } from "@/lib/course-progress";
 import TeenActions from "./TeenActions";
+import ProgressReports from "@/components/mail/ProgressReports";
 
 export const dynamic = "force-dynamic";
 
@@ -55,6 +56,8 @@ export default async function TeenDashboard() {
             <p className="text-gray-700">{young ? "Ready to learn something new today?" : "Here's your learning at a glance."}</p>
           </div>
         </header>
+
+        <ProgressReports />
 
         {teen.status === "pending" && (
           <section className={`${card} border border-amber-200`}>

@@ -16,6 +16,7 @@ import {
 import { DGG_WHATSAPP_DIGITS } from "@/lib/onboarding-config";
 import Modal from "@/components/family/Modal";
 import Sidebar from "@/components/Sidebar";
+import ProgressReports from "@/components/mail/ProgressReports";
 import PinInput from "@/components/family/PinInput";
 
 export type ChildView = {
@@ -140,6 +141,13 @@ export default function ChildrenManager({
       </header>
 
       {view === "payments" && <PayBox offer={offer} />}
+
+      {view === "children" && (
+        <ProgressReports
+          title="My children's progress reports"
+          blurb="Sent by the DGG Academy team: each lesson read, video watched and quiz passed. Also in Messages."
+        />
+      )}
 
       {view !== "settings" && kids.length === 0 && (
         <section className="bg-white rounded-2xl p-8 text-center shadow-sm">

@@ -42,7 +42,7 @@ const ORGANIZATION_JSON_LD = {
   '@type': 'EducationalOrganization',
   name: SITE_NAME,
   url: SITE_URL,
-  logo: `${SITE_URL}/images/logo.png`,
+    logo: `${SITE_URL}/images/logo-crest.png`,
   parentOrganization: {
     '@type': 'Organization',
     name: PARENT_ORG,

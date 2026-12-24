@@ -4,6 +4,7 @@
 // newest at the bottom, reply box underneath. Used by the admin and student inboxes.
 import { useState } from "react";
 import toast from "react-hot-toast";
+import { FileDown } from "lucide-react";
 import { createBrowser } from "@/lib/supabase-client";
 import { useLoadWhen } from "@/lib/use-load";
 
@@ -101,6 +102,26 @@ export default function MailConversation({
     }
   }
 
+    // Progress reports sent by the team carry a PDF (kept privately; the link lasts 5 minutes).
+  const hasReport = /(progress|performance) report/i.test(thread.subject);
+  const [opening, setOpening] = useState(false);
+  async function openReport() {
+    setOpening(true);
+    const tab = window.open("", "_blank");
+    try {
+      const res = await fetch(`/api/mail/${thread.id}/report`);
+      const j = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
+      if (!res.ok || !j.url) throw new Error(j.error || "Couldn't open the PDF.");
+      if (tab) tab.location.href = j.url;
+      else window.location.assign(j.url);
+    } catch (e) {
+      tab?.close();
+      toast.error(e instanceof Error ? e.message : "Couldn't open the PDF.");
+    } finally {
+      setOpening(false);
+    }
+  }
+
   const otherName = viewer === "admin" ? thread.student?.full_name || thread.student?.email || "Student" : "DGG Academy";
 
   return (
@@ -112,8 +133,18 @@ export default function MailConversation({
         </div>
         <p className="text-xs text-slate-500 mt-1">
           {viewer === "admin" ? `To ${otherName}` : "From DGG Academy"}
-                    {viewer === "admin" && thread.student?.email && !thread.student.email.endsWith(".invalid") ? ` · ${thread.student.email}` : ""}
+                                        {viewer === "admin" && thread.student?.email && !thread.student.email.endsWith(".invalid") ? ` · ${thread.student.email}` : ""}
         </p>
+        {hasReport && (
+          <button
+            type="button"
+            onClick={openReport}
+            disabled={opening}
+            className="mt-3 inline-flex items-center gap-2 rounded-xl bg-[#512d7c] px-4 py-2 text-xs font-bold text-white hover:bg-[#3f2261] disabled:opacity-60 cursor-pointer border-0"
+          >
+            <FileDown className="h-4 w-4" /> {opening ? "Opening..." : "Download PDF report"}
+          </button>
+        )}
       </div>
 
       <div className="flex-1 overflow-y-auto py-4 space-y-3">

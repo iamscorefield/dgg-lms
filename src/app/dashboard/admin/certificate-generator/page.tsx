@@ -953,7 +953,7 @@ export default function AdminCertificateGeneratorPage() {
                     <div className="brand-logo-block">
                       {!logoError ? (
                         <img
-                          src="/images/logo.png"
+                                                    src="/images/logo-crest.png"
                           alt="DGG Academy Logo"
                           className="brand-logo-img"
                           onError={() => setLogoError(true)}

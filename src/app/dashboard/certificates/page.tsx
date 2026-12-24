@@ -328,9 +328,9 @@ export default function CertificatesPage() {
                         <div className="flex justify-between items-center w-full relative z-10 pl-16">
                           <div className="flex items-center gap-3 text-left">
                             <img
-                              src="/favicon.ico"
-                              alt="DGG Icon"
-                              className="h-11 w-11 object-contain p-1 bg-[#f2b42c] rounded-full border border-[#512d7c]"
+                                                            src="/images/logo-crest.png"
+                              alt="DGG Academy"
+                              className="h-12 w-12 object-contain"
                             />
                             <div className="flex flex-col justify-center">
                               <h4 className="text-[13px] font-black uppercase tracking-[0.18em] text-[#512d7c] m-0 p-0 leading-none">D-GLOBAL</h4>

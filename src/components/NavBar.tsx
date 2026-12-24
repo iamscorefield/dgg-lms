@@ -165,9 +165,9 @@ export default function NavBar() {
           <div className="flex items-center flex-shrink-0">
             <Link href="/" className="flex items-center">
               <img
-                src="/images/logo.png"
+                                src="/images/logo-crest.png"
                 alt="DGG Academy"
-                className="h-6 xs:h-7 sm:h-10 object-contain"
+                className="h-8 w-8 xs:h-9 xs:w-9 sm:h-12 sm:w-12 object-contain"
               />
             </Link>
           </div>

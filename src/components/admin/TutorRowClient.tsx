@@ -4,6 +4,7 @@ import { useState, useSyncExternalStore } from "react";
 import { createPortal } from "react-dom";
 import { createBrowser } from "@/lib/supabase-client";
 import { TutorStatusActions } from "./TutorStatusActions";
+import TutorReportModal from "./TutorReportModal";
 import toast from "react-hot-toast";
 import { errorMessage } from "@/lib/errors";
 
@@ -42,6 +43,7 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
   // True in the browser, false while server rendering (portals need document).
   const mounted = useSyncExternalStore(noopSubscribe, () => true, () => false);
   const [open, setOpen] = useState(false);
+  const [reporting, setReporting] = useState(false);
   const [status, setStatus] = useState<TutorStatusValue>(
     tutor.status || "active"
   );
@@ -377,6 +379,13 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
           >
             View
           </button>
+          <button
+            type="button"
+            className="font-bold text-[#512d7c] hover:underline mr-3 cursor-pointer"
+            onClick={() => setReporting(true)}
+          >
+            Report
+          </button>
           <TutorStatusActions
             tutorId={tutor.id}
             status={status}
@@ -386,6 +395,12 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
       </tr>
 
       {mounted && modal ? createPortal(modal, document.body) : null}
+      {mounted && reporting
+        ? createPortal(
+            <TutorReportModal tutorId={tutor.id} tutorName={tutor.full_name || "Tutor"} onClose={() => setReporting(false)} />,
+            document.body
+          )
+        : null}
     </>
   );
 }

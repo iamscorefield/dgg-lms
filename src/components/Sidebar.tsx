@@ -19,7 +19,6 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
   const [unreadMail, setUnreadMail] = useState(0);
 
   useEffect(() => {
-        if (roleProp === "tutor") return;
     let cancelled = false;
     (async () => {
       const { data: auth } = await supabase.auth.getUser();
@@ -33,7 +32,7 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
         return;
       }
       const { data } = await supabase.from("profiles").select("role").eq("id", auth.user.id).maybeSingle();
-            if (!cancelled && (data?.role === "teen" || data?.role === "parent")) setDetected(data.role);
+      if (!cancelled && (data?.role === "teen" || data?.role === "parent" || data?.role === "tutor")) setDetected(data.role);
       const { count } = await supabase
         .from("mail_threads")
         .select("id", { count: "exact", head: true })
@@ -83,9 +82,9 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
           {/* Logo (fixed at top of sidebar) */}
           <div className="p-6 flex items-center gap-3 shrink-0 text-left">
             <img
-              src="/favicon.ico"
+                            src="/images/logo-crest.png"
               alt="DGG Academy"
-              className="h-10 w-auto object-contain p-1 bg-[#f2b42c] rounded-full border border-[#512d7c]"
+              className="h-12 w-12 object-contain"
               onError={(e) => {
                 e.currentTarget.src =
                   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23512d7c'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3C/svg%3E";
@@ -299,6 +298,17 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                   >
                     Teaching Resources
                   </Link>
+                  <a
+                    href="/dashboard/student/messages"
+                    className="flex items-center justify-between py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    <span>Messages</span>
+                    {unreadMail > 0 && (
+                      <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
+                        {unreadMail}
+                      </span>
+                    )}
+                  </a>
                   <a
                     href="/dashboard/tutor/profile"
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
