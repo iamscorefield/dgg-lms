@@ -147,6 +147,8 @@ export default function LearningModulePage() {
   // Previous module not finished yet (modules unlock in order).
   const [lockedByOrder, setLockedByOrder] = useState(false);
   const [isTutorViewer, setIsTutorViewer] = useState(false);
+  // Only learners save "video watched" (tutors and admins only read lessons).
+  const [isStaffReader, setIsStaffReader] = useState(false);
 
   // --- INTERACTIVE LESSON TEXTBOOK ENGINE STATES ---
   const [lessonActive, setLessonActive] = useState(false);
@@ -247,6 +249,7 @@ export default function LearningModulePage() {
           me?.role === "tutor" && (me.status ?? "active") === "active" && !!me.terms_accepted_at;
         setIsTutorViewer(isTutorReader);
         const isReader = isAdmin || isTutorReader;
+        setIsStaffReader(isReader);
 
         let loadedCourse: CourseInfo | null = null;
         if (courseId) {
@@ -745,14 +748,14 @@ export default function LearningModulePage() {
   // Lesson video watched (80% or to the end): saved once per lesson for progress reports.
   const recordVideoWatched = useMemo(
     () => () => {
-      if (!courseId || !derivedModuleNumberString) return;
+      if (!courseId || !derivedModuleNumberString || isStaffReader) return;
       void supabase
         .from("lesson_video_views")
         .insert({ course_id: String(courseId), module_id: derivedModuleNumberString, lesson_number: openLessonIndex + 1 })
         .then(() => undefined); // already saved (duplicate) is fine
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [courseId, derivedModuleNumberString, openLessonIndex]
+    [courseId, derivedModuleNumberString, openLessonIndex, isStaffReader]
   );
 
   return (
