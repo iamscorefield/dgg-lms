@@ -290,7 +290,7 @@ function Overview({ kid }: { kid: ChildView }) {
           </p>
         </div>
         <div>
-          <h3 className="font-bold text-[#512d7c]">Upcoming classes</h3>
+          <h3 className="font-bold text-[#512d7c]">Upcoming classes (Nigeria time)</h3>
           {kid.upcoming.length === 0 ? <p>None scheduled</p> : kid.upcoming.map((u) => <p key={u}>{fmtDateTime(u)}</p>)}
         </div>
         <div>

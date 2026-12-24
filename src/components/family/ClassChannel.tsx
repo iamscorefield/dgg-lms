@@ -115,7 +115,7 @@ export default function ClassChannel({
                   {m.hidden_at && " · hidden"}
                   {canModerate && !m.hidden_at && (
                     <button type="button" onClick={() => hide(m.id)} className="ml-2 underline">
-                      hide
+                      Hide
                     </button>
                   )}
                 </p>
