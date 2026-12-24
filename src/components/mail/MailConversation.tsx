@@ -112,7 +112,7 @@ export default function MailConversation({
         </div>
         <p className="text-xs text-slate-500 mt-1">
           {viewer === "admin" ? `To ${otherName}` : "From DGG Academy"}
-          {viewer === "admin" && thread.student?.email ? ` · ${thread.student.email}` : ""}
+                    {viewer === "admin" && thread.student?.email && !thread.student.email.endsWith(".invalid") ? ` · ${thread.student.email}` : ""}
         </p>
       </div>
 

@@ -22,6 +22,9 @@ const KIND_LABEL: Record<MailKind, string> = { notice: "Notice", reminder: "Remi
 
 type Recipient = { id: string; email: string | null; full_name: string | null };
 
+/** Teen logins use a placeholder address (reserved .invalid domain): never email it. */
+export const deliverableEmail = (e: string | null | undefined) => (e && !/\.invalid$/i.test(e.trim()) ? e : null);
+
 /** Students for an audience. Only role=student accounts can receive admin mail. */
 export async function resolveAudience(type: AudienceType, ids: string[] = []): Promise<Recipient[]> {
   const db = createAdminClient();
@@ -57,7 +60,7 @@ async function emailStudents(kind: MailKind, subject: string, body: string, peop
     return 0;
   }
   const resend = new Resend(process.env.RESEND_API_KEY);
-  const withEmail = people.filter((p) => p.email);
+    const withEmail = people.filter((p) => deliverableEmail(p.email));
   let sent = 0;
   for (let i = 0; i < withEmail.length; i += 100) {
     const chunk = withEmail.slice(i, i + 100);
@@ -139,9 +142,10 @@ export async function addMessage(threadId: number, senderId: string, fromAdmin: 
 
 /** Tells a student about an admin reply. Never throws. */
 export async function emailStudentReply(student: Recipient, kind: MailKind, subject: string, body: string) {
-  if (!student.email) return;
+    const to = deliverableEmail(student.email);
+  if (!to) return;
   await sendEmail({
-    to: [student.email],
+    to: [to],
     subject: `Re: ${subject}`,
     html: studentEmailHtml(kind, `Re: ${subject}`, body, student.full_name),
   });
@@ -151,11 +155,11 @@ export async function emailStudentReply(student: Recipient, kind: MailKind, subj
 export async function emailTeamReply(student: Recipient, subject: string, body: string) {
   await sendEmail({
     to: teamEmails(),
-    replyTo: student.email ?? undefined,
-    subject: `Reply from ${student.full_name || student.email}: ${subject}`,
+        replyTo: deliverableEmail(student.email) ?? undefined,
+    subject: `Reply from ${student.full_name || deliverableEmail(student.email) || "a learner"}: ${subject}`,
     html: emailLayout({
       heading: "A student replied to your message",
-      intro: `<strong>${esc(student.full_name || student.email)}</strong> replied to "${esc(subject)}":<br><br>${esc(body.slice(0, 2000)).replace(/\n/g, "<br>")}`,
+            intro: `<strong>${esc(student.full_name || deliverableEmail(student.email) || "A learner")}</strong> replied to "${esc(subject)}":<br><br>${esc(body.slice(0, 2000)).replace(/\n/g, "<br>")}`,
       button: { label: "Open Admin Messages", href: `${siteUrl()}/dashboard/admin/messages` },
     }),
   });
