@@ -194,7 +194,7 @@ export default function TutorPeerSessionsPage() {
 
             <div>
               <label className="block font-semibold text-gray-700 mb-1">
-                Live Session Date &amp; Time (Optional)
+                Live Session Date &amp; Time, Nigeria time (Optional)
               </label>
               <div className="flex gap-2">
                 <input

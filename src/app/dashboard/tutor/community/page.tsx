@@ -192,14 +192,13 @@ export default function TutorCommunityPage() {
       <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-6">
         <div>
           <p className="text-xs font-bold uppercase tracking-wider text-[#f2b42c] mb-1">
-            Assigned Cohort Discussions
+            Your Students
           </p>
           <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
             Peer Group Forum &amp; Guidance
           </h1>
           <p className="text-sm text-gray-600 mt-1 max-w-2xl">
-            Follow ongoing peer discussions among your assigned students, tag a
-            learner to unblock them, and guide pre-session conversations.
+            Follow your students&apos; discussions, tag a student who is stuck to help them, and guide the conversation before live sessions.
           </p>
         </div>
 
