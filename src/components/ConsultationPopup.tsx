@@ -21,7 +21,8 @@ function lagosToday() {
 }
 
 const field =
-  "w-full px-4 py-3 border border-gray-300 rounded-xl text-black text-sm bg-white placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#f2b42c] focus:border-[#f2b42c]";
+    // 16px text on phones so iPhones don't zoom in when a box is tapped.
+  "w-full px-3.5 py-2.5 sm:px-4 sm:py-3 border border-gray-300 rounded-xl text-black text-base sm:text-sm bg-white placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#f2b42c] focus:border-[#f2b42c]";
 const label = "block text-xs font-bold text-[#512d7c] mb-1";
 
 export default function ConsultationPopup({
@@ -90,9 +91,15 @@ export default function ConsultationPopup({
 
   useEffect(() => {
     if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+        const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    // Stop the page behind from scrolling while the form is open.
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prev;
+    };
   }, [open]);
 
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
@@ -135,35 +142,39 @@ export default function ConsultationPopup({
 
       {open && (
         <div
-          className="fixed inset-0 z-[10000] flex items-end sm:items-center justify-center bg-black/50 p-0 sm:p-4"
+                    className="dgg-fade-in fixed inset-0 z-[10000] flex items-end sm:items-center justify-center bg-black/50 p-0 sm:p-4"
           role="dialog"
           aria-modal="true"
           aria-labelledby="consult-title"
           onClick={(e) => e.target === e.currentTarget && setOpen(false)}
         >
-          <div className="relative w-full sm:max-w-2xl max-h-[92vh] overflow-y-auto bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl">
-            <button
-              type="button"
-              onClick={() => setOpen(false)}
-              aria-label="Close"
-              className="absolute top-4 right-4 z-10 h-9 w-9 inline-flex items-center justify-center rounded-full bg-white/90 text-gray-600 hover:bg-gray-100"
-            >
-              <X size={18} />
-            </button>
-
-            <div className="bg-gradient-to-br from-[#512d7c] to-[#30164c] text-white px-6 pt-7 pb-6 rounded-t-3xl">
+                    {/* Phones: a sheet that slides up and fits the visible screen. Laptops: a centred card. */}
+          <div className="dgg-sheet-in relative flex w-full flex-col overflow-hidden bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl sm:max-w-2xl max-h-[88dvh] sm:max-h-[90vh]">
+            <div className="relative shrink-0 bg-gradient-to-br from-[#512d7c] to-[#30164c] text-white px-5 pt-3 pb-4 sm:px-6 sm:pt-7 sm:pb-6">
+              <span aria-hidden="true" className="mx-auto mb-3 block h-1.5 w-10 rounded-full bg-white/30 sm:hidden" />
+              <button
+                type="button"
+                onClick={() => setOpen(false)}
+                aria-label="Close"
+                className="absolute top-3 right-3 sm:top-4 sm:right-4 h-9 w-9 inline-flex items-center justify-center rounded-full bg-white/15 text-white hover:bg-white/25 cursor-pointer"
+              >
+                <X size={18} />
+              </button>
               <p className="text-[11px] font-black tracking-widest text-[#f2b42c] uppercase">Free · 15–20 minutes</p>
-              <h2 id="consult-title" className="text-2xl font-extrabold mt-1 pr-10">
+              <h2 id="consult-title" className="text-lg sm:text-2xl font-extrabold mt-1 pr-10 leading-snug">
                 Not sure which course is right for you?
               </h2>
-              <p className="text-sm text-white/80 mt-2">
-                Book a <strong>free consultation call</strong> with a DGG Academy advisor before you sign up. We&apos;ll
-                understand your background and goals, then recommend the best path for you.
+              <p className="text-xs sm:text-sm text-white/80 mt-1.5 sm:mt-2">
+                Book a <strong>free call</strong> with a DGG Academy advisor. We&apos;ll learn about your goals and recommend
+                the best path for you.
               </p>
             </div>
 
+            <div className="flex-1 overflow-y-auto overscroll-contain">
+
+
             {done ? (
-              <div className="p-8 text-center space-y-3">
+                            <div className="p-6 sm:p-8 text-center space-y-3">
                 <CheckCircle2 size={48} className="mx-auto text-emerald-500" />
                 <h3 className="text-xl font-extrabold text-[#512d7c]">Your call is booked!</h3>
                 <p className="text-sm text-gray-600">
@@ -179,7 +190,7 @@ export default function ConsultationPopup({
                 </button>
               </div>
             ) : (
-              <form onSubmit={submit} className="p-6 space-y-5">
+                            <form onSubmit={submit} className="px-4 pt-4 sm:px-6 sm:pt-6 space-y-4 sm:space-y-5">
                 {/* honeypot */}
                 <input type="text" name="website" value={form.website} onChange={set("website")} className="hidden" tabIndex={-1} autoComplete="off" />
 
@@ -276,16 +287,18 @@ export default function ConsultationPopup({
 
                 {error && <p className="text-sm font-semibold text-red-600 bg-red-50 border border-red-200 rounded-xl p-3">{error}</p>}
 
-                <div className="flex flex-col-reverse sm:flex-row gap-3 pt-1">
-                  <button type="button" onClick={() => setOpen(false)} className="flex-1 py-3 rounded-full border border-gray-300 text-gray-700 font-semibold hover:bg-gray-50">
+                                {/* Buttons stay in reach at the bottom while the form scrolls. */}
+                <div className="sticky bottom-0 -mx-4 sm:mx-0 flex flex-col-reverse sm:flex-row gap-2 sm:gap-3 border-t border-gray-100 sm:border-0 bg-white px-4 sm:px-0 pt-3 sm:pt-4 pb-[max(env(safe-area-inset-bottom),0.75rem)] sm:pb-6">
+                  <button type="button" onClick={() => setOpen(false)} className="flex-1 py-2.5 sm:py-3 rounded-full border border-gray-300 text-sm sm:text-base text-gray-700 font-semibold hover:bg-gray-50 cursor-pointer">
                     No thanks, continue to sign up
                   </button>
-                  <button type="submit" disabled={sending} className="flex-1 py-3 rounded-full bg-[#f2b42c] text-black font-bold hover:bg-[#e0a51a] disabled:opacity-60">
+                  <button type="submit" disabled={sending} className="flex-1 py-3 rounded-full bg-[#f2b42c] text-black font-bold hover:bg-[#e0a51a] disabled:opacity-60 cursor-pointer">
                     {sending ? "Booking…" : "Book my free call"}
                   </button>
                 </div>
-              </form>
+                            </form>
             )}
+            </div>
           </div>
         </div>
       )}
