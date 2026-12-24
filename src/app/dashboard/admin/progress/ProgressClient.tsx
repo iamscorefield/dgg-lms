@@ -1,0 +1,342 @@
+"use client";
+// Admin learning-progress view: summary, search and filters, one card per
+// learner with a bar for each course, teens grouped under their parent.
+// Refreshes the data every 20 seconds (pause button available).
+import { useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
+import { ChevronDown, Pause, Play, Search, Users, GraduationCap, Activity, Trophy } from "lucide-react";
+import type { Learner, LearnerCourse, PackageKey } from "@/lib/admin-progress";
+import { PACKAGE_LABEL } from "@/lib/admin-progress-labels";
+
+const REFRESH_MS = 20_000;
+const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+
+const when = (iso: string | null) =>
+  iso
+    ? new Date(iso).toLocaleString("en-GB", {
+        day: "numeric",
+        month: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        timeZone: "Africa/Lagos",
+      })
+    : "Not started yet";
+
+const timeOnly = (iso: string) =>
+  new Date(iso).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit", timeZone: "Africa/Lagos" });
+
+function barColour(pct: number) {
+  if (pct >= 100) return "bg-emerald-500";
+  if (pct >= 60) return "bg-[#512d7c]";
+  if (pct >= 25) return "bg-[#8a5cc2]";
+  return "bg-[#f2b42c]";
+}
+
+function Bar({ pct, thin = false }: { pct: number; thin?: boolean }) {
+  return (
+    <div className={`w-full overflow-hidden rounded-full bg-slate-100 ${thin ? "h-1.5" : "h-2.5"}`}>
+      <div className={`h-full rounded-full transition-all duration-700 ${barColour(pct)}`} style={{ width: `${pct}%` }} />
+    </div>
+  );
+}
+
+const PKG_ORDER: PackageKey[] = ["free", "prep", "business", "main", "teen_free", "teen_prep", "teen_main"];
+
+type Kind = "all" | "student" | "teen";
+type Sort = "recent" | "high" | "low" | "name";
+
+export default function ProgressClient({ learners, loadedAt }: { learners: Learner[]; loadedAt: string }) {
+  const router = useRouter();
+  const [kind, setKind] = useState<Kind>("all");
+  const [pkg, setPkg] = useState<"all" | PackageKey>("all");
+  const [q, setQ] = useState("");
+  const [sort, setSort] = useState<Sort>("recent");
+  const [live, setLive] = useState(true);
+  const [open, setOpen] = useState<Set<string>>(new Set());
+
+  // Live: re-load the data from the server every 20 seconds.
+  useEffect(() => {
+    if (!live) return;
+    const t = window.setInterval(() => router.refresh(), REFRESH_MS);
+    return () => window.clearInterval(t);
+  }, [live, router]);
+
+  const now = new Date(loadedAt).getTime();
+
+  const stats = useMemo(() => {
+    const withCourses = learners.filter((l) => l.courses.length);
+    return {
+      students: learners.filter((l) => l.kind === "student").length,
+      teens: learners.filter((l) => l.kind === "teen").length,
+      activeWeek: learners.filter((l) => l.lastActive && now - new Date(l.lastActive).getTime() < WEEK_MS).length,
+      completed: learners.reduce((s, l) => s + l.coursesCompleted, 0),
+      avg: withCourses.length ? Math.round(withCourses.reduce((s, l) => s + l.overallPct, 0) / withCourses.length) : 0,
+    };
+  }, [learners, now]);
+
+  const shown = useMemo(() => {
+    const term = q.trim().toLowerCase();
+    const list = learners
+      .filter((l) => kind === "all" || l.kind === kind)
+      .filter((l) => pkg === "all" || l.courses.some((c) => c.pkg === pkg))
+      .filter(
+        (l) =>
+          !term ||
+          [l.name, l.email, l.username, l.parentName, ...l.courses.map((c) => c.title)]
+            .filter(Boolean)
+            .some((v) => String(v).toLowerCase().includes(term))
+      )
+      .map((l) => (pkg === "all" ? l : { ...l, courses: l.courses.filter((c) => c.pkg === pkg) }));
+    const by: Record<Sort, (a: Learner, b: Learner) => number> = {
+      recent: (a, b) => (b.lastActive ?? "").localeCompare(a.lastActive ?? ""),
+      high: (a, b) => b.overallPct - a.overallPct,
+      low: (a, b) => a.overallPct - b.overallPct,
+      name: (a, b) => a.name.localeCompare(b.name),
+    };
+    return [...list].sort(by[sort]);
+  }, [learners, kind, pkg, q, sort]);
+
+  const students = shown.filter((l) => l.kind === "student");
+  // Teens grouped under their parent.
+  const families = useMemo(() => {
+    const m = new Map<string, { parentName: string; kids: Learner[] }>();
+    for (const t of shown.filter((l) => l.kind === "teen")) {
+      const key = t.parentId ?? "none";
+      const f = m.get(key) ?? { parentName: t.parentName ?? "Parent", kids: [] };
+      f.kids.push(t);
+      m.set(key, f);
+    }
+    return Array.from(m.values());
+  }, [shown]);
+
+  const toggle = (id: string) =>
+    setOpen((s) => {
+      const n = new Set(s);
+      if (n.has(id)) n.delete(id);
+      else n.add(id);
+      return n;
+    });
+  const expandAll = () => setOpen(new Set(shown.map((l) => l.id)));
+  const collapseAll = () => setOpen(new Set());
+
+  return (
+    <div className="space-y-6">
+      {/* Summary */}
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        {[
+          { label: "Students", value: stats.students, sub: `${stats.teens} teen learner${stats.teens === 1 ? "" : "s"}`, Icon: Users },
+          { label: "Active this week", value: stats.activeWeek, sub: "read a lesson or took a quiz", Icon: Activity },
+          { label: "Courses completed", value: stats.completed, sub: "all modules and quizzes done", Icon: Trophy },
+          { label: "Average progress", value: `${stats.avg}%`, sub: "across courses they're in", Icon: GraduationCap },
+        ].map(({ label, value, sub, Icon }) => (
+          <div key={label} className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
+            <div className="flex items-center justify-between">
+              <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{label}</p>
+              <Icon className="h-4 w-4 text-[#f2b42c]" />
+            </div>
+            <p className="mt-2 text-2xl sm:text-3xl font-extrabold text-[#512d7c]">{value}</p>
+            <p className="mt-0.5 text-xs text-slate-500">{sub}</p>
+          </div>
+        ))}
+      </div>
+
+      {/* Controls */}
+      <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-3">
+        <div className="flex flex-wrap items-center gap-2">
+          {(["all", "student", "teen"] as Kind[]).map((k) => (
+            <button
+              key={k}
+              type="button"
+              onClick={() => setKind(k)}
+              className={`rounded-full px-4 py-1.5 text-sm font-semibold transition cursor-pointer ${
+                kind === k ? "bg-[#512d7c] text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"
+              }`}
+            >
+              {k === "all" ? "Everyone" : k === "student" ? "Students" : "Teens (by parent)"}
+            </button>
+          ))}
+          <span className="ml-auto inline-flex items-center gap-2 text-xs text-slate-500">
+            <span className={`h-2 w-2 rounded-full ${live ? "bg-emerald-500 animate-pulse" : "bg-slate-300"}`} />
+            {live ? "Live" : "Paused"} · updated {timeOnly(loadedAt)}
+            <button
+              type="button"
+              onClick={() => setLive((v) => !v)}
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2 py-1 font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+            >
+              {live ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5" />}
+              {live ? "Pause" : "Resume"}
+            </button>
+          </span>
+        </div>
+        <div className="flex flex-col sm:flex-row gap-2">
+          <label className="relative flex-1">
+            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+            <input
+              value={q}
+              onChange={(e) => setQ(e.target.value)}
+              placeholder="Search a name, email, username, parent or course"
+              className="w-full rounded-xl border border-slate-300 py-2.5 pl-9 pr-3 text-sm text-slate-900 focus:border-[#512d7c] focus:outline-none focus:ring-4 focus:ring-[#512d7c]/10"
+            />
+          </label>
+          <select
+            value={pkg}
+            onChange={(e) => setPkg(e.target.value as "all" | PackageKey)}
+            className="rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900"
+            aria-label="Package"
+          >
+            <option value="all">All packages</option>
+            {PKG_ORDER.map((p) => (
+              <option key={p} value={p}>
+                {PACKAGE_LABEL[p]}
+              </option>
+            ))}
+          </select>
+          <select
+            value={sort}
+            onChange={(e) => setSort(e.target.value as Sort)}
+            className="rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900"
+            aria-label="Sort"
+          >
+            <option value="recent">Most recently active</option>
+            <option value="high">Highest progress</option>
+            <option value="low">Lowest progress</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </div>
+        <div className="flex gap-3 text-xs font-semibold text-[#512d7c]">
+          <button type="button" onClick={expandAll} className="hover:underline cursor-pointer">
+            Open all
+          </button>
+          <button type="button" onClick={collapseAll} className="hover:underline cursor-pointer">
+            Close all
+          </button>
+          <span className="ml-auto font-normal text-slate-500">
+            Showing {shown.length} learner{shown.length === 1 ? "" : "s"}
+          </span>
+        </div>
+      </div>
+
+      {shown.length === 0 && (
+        <p className="rounded-2xl border bg-white p-8 text-center text-sm text-slate-500">No learners match these filters.</p>
+      )}
+
+      {kind !== "teen" && students.length > 0 && (
+        <section className="space-y-3">
+          {kind === "all" && <h2 className="text-lg font-bold text-[#512d7c]">Students</h2>}
+          {students.map((l) => (
+            <LearnerCard key={l.id} l={l} open={open.has(l.id)} onToggle={() => toggle(l.id)} />
+          ))}
+        </section>
+      )}
+
+      {kind !== "student" && families.length > 0 && (
+        <section className="space-y-4">
+          {kind === "all" && <h2 className="text-lg font-bold text-[#512d7c]">Teen Programme</h2>}
+          {families.map((f) => (
+            <div key={f.parentName + f.kids[0].id} className="rounded-2xl border border-[#f2b42c]/40 bg-[#f2b42c]/5 p-3 sm:p-4 space-y-3">
+              <p className="text-sm font-bold text-slate-800">
+                Parent: {f.parentName}{" "}
+                <span className="font-normal text-slate-500">
+                  · {f.kids.length} child{f.kids.length === 1 ? "" : "ren"}
+                </span>
+              </p>
+              {f.kids.map((l) => (
+                <LearnerCard key={l.id} l={l} open={open.has(l.id)} onToggle={() => toggle(l.id)} />
+              ))}
+            </div>
+          ))}
+        </section>
+      )}
+    </div>
+  );
+}
+
+function LearnerCard({ l, open, onToggle }: { l: Learner; open: boolean; onToggle: () => void }) {
+  const groups = PKG_ORDER.map((p) => ({ pkg: p, courses: l.courses.filter((c) => c.pkg === p) })).filter((g) => g.courses.length);
+  return (
+    <article className="rounded-2xl border border-slate-200 bg-white">
+      <button
+        type="button"
+        onClick={onToggle}
+        aria-expanded={open}
+        className="flex w-full items-center gap-3 p-4 text-left cursor-pointer"
+      >
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#512d7c]/10 font-bold text-[#512d7c]">
+          {l.name.charAt(0).toUpperCase()}
+        </span>
+        <span className="min-w-0 flex-1">
+          <span className="flex flex-wrap items-center gap-x-2">
+            <span className="truncate font-bold text-slate-900">{l.name}</span>
+            {l.status && l.status !== "active" && (
+              <span className="rounded-full bg-amber-100 px-2 text-[11px] font-semibold capitalize text-amber-900">
+                {l.status.replace(/_/g, " ")}
+              </span>
+            )}
+          </span>
+          <span className="block truncate text-xs text-slate-500">
+            {l.kind === "teen" ? `@${l.username}` : l.email} · last active {when(l.lastActive)}
+          </span>
+          <span className="mt-2 flex items-center gap-3">
+            <Bar pct={l.overallPct} />
+            <span className="w-10 shrink-0 text-right text-sm font-bold text-[#512d7c]">{l.overallPct}%</span>
+          </span>
+        </span>
+        <span className="hidden sm:block shrink-0 text-right text-xs text-slate-500">
+          {l.courses.length} course{l.courses.length === 1 ? "" : "s"}
+          <br />
+          {l.coursesCompleted} completed
+        </span>
+        <ChevronDown className={`h-5 w-5 shrink-0 text-slate-400 transition ${open ? "rotate-180" : ""}`} />
+      </button>
+
+      {open && (
+        <div className="border-t border-slate-100 px-4 pb-4 pt-3 space-y-4">
+          {groups.length === 0 ? (
+            <p className="text-sm text-slate-500">Not in any course yet.</p>
+          ) : (
+            groups.map((g) => (
+              <div key={g.pkg}>
+                <p className="mb-2 text-xs font-bold uppercase tracking-wide text-slate-500">{PACKAGE_LABEL[g.pkg]}</p>
+                <ul className="space-y-2.5">
+                  {g.courses.map((c) => (
+                    <CourseRow key={c.id} c={c} />
+                  ))}
+                </ul>
+              </div>
+            ))
+          )}
+        </div>
+      )}
+    </article>
+  );
+}
+
+function CourseRow({ c }: { c: LearnerCourse }) {
+  return (
+    <li className="rounded-xl bg-slate-50 p-3">
+      <div className="flex items-start justify-between gap-3">
+        <p className="text-sm font-semibold text-slate-800">{c.title}</p>
+        <span
+          className={`shrink-0 rounded-full px-2 py-0.5 text-[11px] font-bold ${
+            c.status === "completed"
+              ? "bg-emerald-100 text-emerald-800"
+              : c.status === "in_progress"
+              ? "bg-[#512d7c]/10 text-[#512d7c]"
+              : "bg-slate-200 text-slate-600"
+          }`}
+        >
+          {c.status === "completed" ? "Completed" : c.status === "in_progress" ? "In progress" : "Not started"}
+        </span>
+      </div>
+      <div className="mt-2 flex items-center gap-3">
+        <Bar pct={c.pct} thin />
+        <span className="w-10 shrink-0 text-right text-sm font-bold text-slate-700">{c.pct}%</span>
+      </div>
+      <p className="mt-1 text-xs text-slate-500">
+        {c.doneModules} of {c.totalModules} modules done · {c.lessonsRead} of {c.totalLessons} lessons read
+        {c.lastActive ? ` · last activity ${when(c.lastActive)}` : ""}
+        {!c.enrolled ? " · trying it (not enrolled)" : ""}
+      </p>
+    </li>
+  );
+}

@@ -389,6 +389,12 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                     Manage Students
                   </a>
                   <a
+                    href="/dashboard/admin/progress"
+                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    Learning Progress
+                  </a>
+                  <a
                     href="/dashboard/admin/messages"
                     className="flex items-center justify-between py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
