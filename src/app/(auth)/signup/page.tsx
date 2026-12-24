@@ -2,12 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import Image from "next/image";
+import Link from "next/link";
+import toast from "react-hot-toast";
 import SignupForm from "@/components/auth/SignupForm";
+import { AuthShell } from "@/components/auth/AuthUI";
 import ConsultationPopup from "@/components/ConsultationPopup";
 import { createBrowser } from "@/lib/supabase-client";
-import toast from "react-hot-toast";
-import PolicyAgreement, { PENDING_POLICY_KEY } from "@/components/auth/PolicyAgreement";
+import { PENDING_POLICY_KEY } from "@/components/auth/PolicyAgreement";
 import { acceptedVersions } from "@/lib/policies";
 
 export type RoleChoice = "student" | "tutor" | "parent";
@@ -15,19 +16,14 @@ export type RoleChoice = "student" | "tutor" | "parent";
 export default function SignupPage() {
   const supabase = createBrowser();
   const router = useRouter();
-  const [checkingSession, setCheckingSession] = useState(true);
   const [roleChoice, setRoleChoice] = useState<RoleChoice>("student");
-  // Shared by the Google button and the email form (one choice, two boxes).
+  // Shared by the Google button and the email form (one choice).
   const [agreed, setAgreed] = useState(false);
   // Parents agree to a different set of policies, so ask again on a change.
   const chooseRole = (r: RoleChoice) => {
+    if (r === roleChoice) return;
     setRoleChoice(r);
     setAgreed(false);
-  };
-
-  const handleScrollToForm = () => {
-    const el = document.getElementById("signup-form");
-    if (el) el.scrollIntoView({ behavior: "smooth" });
   };
 
   const handleOAuthSignup = async () => {
@@ -35,193 +31,56 @@ export default function SignupPage() {
       toast.error("Please tick the box to agree to the Terms of Use and Privacy Policy.");
       return;
     }
-    if (typeof window !== "undefined") {
-      // remember if they chose student or tutor
-      window.localStorage.setItem("signup_role", roleChoice);
-      // recorded against the account in /auth/callback
-      try {
-        window.localStorage.setItem(
-          PENDING_POLICY_KEY,
-          JSON.stringify(acceptedVersions(["terms", "privacy"]))
-        );
-      } catch {}
-    }
-
-    const redirectTo =
-      typeof window !== "undefined"
-        ? `${window.location.origin}/auth/callback`
-        : undefined;
-
+    // Remember the role and the policy versions; /auth/callback saves them.
+    window.localStorage.setItem("signup_role", roleChoice);
+    try {
+      window.localStorage.setItem(PENDING_POLICY_KEY, JSON.stringify(acceptedVersions(["terms", "privacy"])));
+    } catch {}
     await supabase.auth.signInWithOAuth({
       provider: "google",
-      options: redirectTo ? { redirectTo } : undefined,
+      options: { redirectTo: `${window.location.origin}/auth/callback` },
     });
   };
 
   useEffect(() => {
-    async function checkUser() {
+    // /signup?role=parent (or tutor) opens with that choice selected
+    const r = new URLSearchParams(window.location.search).get("role");
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- read once from the URL after mount
+    if (r === "parent" || r === "tutor") setRoleChoice(r);
+    let cancelled = false;
+    (async () => {
       const { data, error } = await supabase.auth.getUser();
-      if (!error && data.user) {
-        router.replace("/dashboard");
-      } else {
-        // /signup?role=parent (or tutor) opens with that choice selected
-        const r = new URLSearchParams(window.location.search).get("role");
-        if (r === "parent" || r === "tutor") setRoleChoice(r);
-        setCheckingSession(false);
-      }
-    }
-    checkUser();
+      if (!cancelled && !error && data.user) router.replace("/dashboard");
+    })();
+    return () => {
+      cancelled = true;
+    };
   }, [router, supabase]);
 
-  if (checkingSession) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-white">
-        <p className="text-sm text-gray-500">Checking your session...</p>
-      </div>
-    );
-  }
+  const copy =
+    roleChoice === "tutor"
+      ? { headline: "Teach what you know.", subline: "Share your skills with eager learners across Nigeria, and earn while you do it.", points: ["Students matched to you by our team", "Live classes and 1-to-1 sessions", "Ready-made lessons to teach from"] }
+      : roleChoice === "parent"
+      ? { headline: "Tech skills for your child, the safe way.", subline: "One parent account for the whole family. You follow every step of their learning.", points: ["For ages 7–17", "You see their classes, grades and certificates", "Vetted tutors and a safeguarding policy"] }
+      : { headline: "Start learning for free.", subline: "Practical digital, tech and business skills, at your own pace, with real tutors.", points: undefined };
 
   return (
-    <div className="min-h-screen bg-white flex flex-col lg:flex-row">
-      {/* Left - Image (desktop only) */}
-      <div className="relative w-full lg:w-1/2 hidden lg:flex items-center justify-center bg-[#f5f5f5]">
-        <Image
-          src="/images/signup.jpg"
-          alt="Sign up"
-          width={650}
-          height={1000}
-          className="h-auto w-auto max-h-[500vh] object-contain m-4 rounded-3xl"
-          priority
-        />
-      </div>
-
-      {/* Right - Form */}
-      <div className="w-full lg:w-1/2 bg-white flex items-center justify-center px-6 sm:px-8 py-12 lg:py-24">
-        <div className="max-w-md w-full space-y-8">
-          {/* Icon + switch link + title */}
-          <div className="text-center space-y-4 mt-6 lg:mt-10">
-            <div className="flex itemscenter justify-center gap-3 mb-2">
-              <span className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#f2b42c] text-[#512d7c] font-bold">
-                ✨
-              </span>
-              <span className="text-sm text-gray-600">
-                Already have an account?{" "}
-                <a
-                  href="/login"
-                  className="text-[#512d7c] font-semibold hover:underline"
-                >
-                  Switch to login
-                </a>
-              </span>
-            </div>
-
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#512d7c] mb-1">
-              Create your DGG Academy account
-            </h2>
-
-            {/* Shared role toggle */}
-            <div className="mt-3">
-              <p className="block text-base font-semibold text-[#512d7c] mb-2">
-                I want to sign up as
-              </p>
-              <div className="flex gap-4 justify-center">
-                <button
-                  type="button"
-                  onClick={() => chooseRole("student")}
-                  className={`px-4 py-2 rounded-full border text-sm font-medium ${
-                    roleChoice === "student"
-                      ? "bg-[#512d7c] text-white border-[#512d7c]"
-                      : "bg-white text-[#512d7c] border-gray-300"
-                  }`}
-                >
-                  Student
-                </button>
-                <button
-                  type="button"
-                  onClick={() => chooseRole("tutor")}
-                  className={`px-4 py-2 rounded-full border text-sm font-medium ${
-                    roleChoice === "tutor"
-                      ? "bg-[#512d7c] text-white border-[#512d7c]"
-                      : "bg-white text-[#512d7c] border-gray-300"
-                  }`}
-                >
-                  Tutor
-                </button>
-                <button
-                  type="button"
-                  onClick={() => chooseRole("parent")}
-                  className={`px-4 py-2 rounded-full border text-sm font-medium ${
-                    roleChoice === "parent"
-                      ? "bg-[#512d7c] text-white border-[#512d7c]"
-                      : "bg-white text-[#512d7c] border-gray-300"
-                  }`}
-                >
-                  Parent
-                </button>
-              </div>
-              {roleChoice === "parent" && (
-                <p className="mt-3 text-sm text-gray-600">
-                  For the Teen Programme (ages 7–17). You create the account, then add each child
-                  with their own PIN. Learners aged 18+ sign up as a Student.
-                </p>
-              )}
-            </div>
-          </div>
-
-          {/* Social / Email options (parents sign up by email, with a phone number) */}
-          {roleChoice !== "parent" && (
-          <>
-          <div className="space-y-4 mt-4">
-            <PolicyAgreement id="agree-oauth" checked={agreed} onChange={setAgreed} />
-
-            {/* Google signup uses same roleChoice */}
-            <button
-              type="button"
-              onClick={handleOAuthSignup}
-              className="w-full py-3 sm:py-4 border border-gray-300 rounded-full flex items-center justify-center gap-3 hover:bg-gray-50 transition"
-            >
-              <span className="text-2xl font-bold text-red-600">G</span>
-              <span className="font-medium text-black">
-                Continue with Google as{" "}
-                {roleChoice === "student" ? "Student" : "Tutor"}
-              </span>
-            </button>
-
-            {/* Scroll to email form */}
-            <button
-              type="button"
-              onClick={handleScrollToForm}
-              className="w-full py-3 sm:py-4 border border-gray-300 rounded-full flex items-center justify-center gap-3 hover:bg-gray-50 transition"
-            >
-              <span className="text-2xl">✉️</span>
-              <span className="font-medium text-black">
-                Continue with email as{" "}
-                {roleChoice === "student" ? "Student" : "Tutor"}
-              </span>
-            </button>
-          </div>
-
-          <div className="text-center text-black my-4">or</div>
-          </>
-          )}
-
-          {/* Email form section */}
-          <div id="signup-form">
-            <SignupForm initialRole={roleChoice} agreed={agreed} onAgreedChange={setAgreed} />
-          </div>
-
-          <p className="text-center text-black mt-6">
-            Already have an account?{" "}
-            <a
-              href="/login"
-              className="text-[#f2b42c] font-bold hover:underline"
-            >
-              Log in
-            </a>
-          </p>
-        </div>
-      </div>
+    <AuthShell image="/images/signup.jpg" imageAlt="A DGG Academy student studying" headline={copy.headline} subline={copy.subline} points={copy.points}>
+      <h2 className="text-2xl font-extrabold tracking-tight text-[#512d7c]">Create your account</h2>
+      <p className="mt-1 mb-6 text-sm text-slate-600">
+        Already have one?{" "}
+        <Link href="/login" className="font-semibold text-[#512d7c] hover:underline">
+          Log in
+        </Link>
+      </p>
+      <SignupForm
+        role={roleChoice}
+        onRoleChange={chooseRole}
+        agreed={agreed}
+        onAgreedChange={setAgreed}
+        onGoogle={handleOAuthSignup}
+      />
       <ConsultationPopup />
-    </div>
+    </AuthShell>
   );
 }

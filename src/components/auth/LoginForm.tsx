@@ -5,26 +5,32 @@ import { createBrowser } from '@/lib/supabase-client';
 import { useRouter } from 'next/navigation';
 import toast from 'react-hot-toast';
 import { track } from '@/lib/analytics';
+import { inputCls, labelCls, primaryBtn, PasswordInput, FormAlert, Spinner } from '@/components/auth/AuthUI';
 
-export default function LoginForm() {
+export default function LoginForm({ onForgot }: { onForgot: () => void }) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
   const router = useRouter();
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
+    setError('');
     const supabase = createBrowser();
 
-    // 1. Authenticate primary credentials (Email + Password)
-    const { error } = await supabase.auth.signInWithPassword({
-      email,
-      password,
-    });
+    // 1. Email + password
+    const { error: authError } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
 
-    if (error) {
-      toast.error(error.message);
+    if (authError) {
+      setError(
+        /invalid login credentials/i.test(authError.message)
+          ? 'That email and password don’t match. Check them and try again.'
+          : /email not confirmed/i.test(authError.message)
+          ? 'Please confirm your email first. Check your inbox (and spam) for the link we sent.'
+          : authError.message
+      );
       setLoading(false);
       return;
     }
@@ -32,26 +38,20 @@ export default function LoginForm() {
     track('login', { method: 'email' });
 
     try {
-      // 2. 🛡️ MFA ASSURANCE INTERCEPTOR
+      // 2. Accounts with an authenticator app must enter their code next.
       const { data: mfaData, error: mfaError } = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
-
-      
-
       if (mfaError) throw mfaError;
 
       if (mfaData && mfaData.nextLevel === 'aal2' && mfaData.currentLevel !== 'aal2') {
-        // User has verified Google Authenticator active! Route to verification prompt page.
-        toast.success('Two-factor verification required.');
+        toast.success('Enter the code from your authenticator app.');
         router.push('/verify-mfa');
         return;
       }
 
-      // 3. Baseline Success Fallback if no verified MFA configuration is active
-      toast.success('Logged in successfully!');
+      toast.success('Welcome back!');
       router.push('/dashboard');
       router.refresh();
-    } catch (mfaCatchErr) {
-      console.error('MFA assurance verification error:', mfaCatchErr);
+    } catch {
       router.push('/dashboard');
     } finally {
       setLoading(false);
@@ -59,37 +59,47 @@ export default function LoginForm() {
   };
 
   return (
-    <form onSubmit={handleLogin} className="space-y-6">
+    <form onSubmit={handleLogin} className="space-y-4" noValidate={false}>
+      {error && <FormAlert kind="error">{error}</FormAlert>}
+
       <div>
-        <label className="block text-lg font-bold text-[#512d7c] mb-2 text-left">Email</label>
+        <label htmlFor="login-email" className={labelCls}>Email</label>
         <input
+          id="login-email"
           type="email"
-          placeholder="Enter your email"
+          autoComplete="email"
+          inputMode="email"
+          placeholder="you@example.com"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           required
-          className="w-full px-5 py-4 border border-gray-300 rounded-lg text-black placeholder:text-gray-600 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
+          className={inputCls}
         />
       </div>
 
       <div>
-        <label className="block text-lg font-bold text-[#512d7c] mb-2 text-left">Password</label>
-        <input
-          type="password"
-          placeholder="Enter your password"
+        <div className="mb-1.5 flex items-center justify-between">
+          <label htmlFor="login-password" className="text-sm font-semibold text-slate-800">Password</label>
+          <button
+            type="button"
+            onClick={onForgot}
+            className="text-sm font-semibold text-[#512d7c] hover:underline cursor-pointer"
+          >
+            Forgot password?
+          </button>
+        </div>
+        <PasswordInput
+          id="login-password"
+          autoComplete="current-password"
+          placeholder="Your password"
           value={password}
           onChange={(e) => setPassword(e.target.value)}
           required
-          className="w-full px-5 py-4 border border-gray-300 rounded-lg text-black placeholder:text-gray-600 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
         />
       </div>
 
-      <button
-        type="submit"
-        disabled={loading}
-        className="w-full py-5 bg-[#f2b42c] text-black text-xl font-bold rounded-full shadow-lg hover:bg-[#e0a51a] cursor-pointer border-0"
-      >
-        {loading ? 'Logging in...' : 'Log in'}
+      <button type="submit" disabled={loading} className={primaryBtn}>
+        {loading ? <><Spinner /> Logging in…</> : 'Log in'}
       </button>
     </form>
   );

@@ -132,3 +132,8 @@ html[data-embed="1"] .site-main {
   }
   .dgg-drift-v > * { flex: 0 0 auto !important; width: 100%; }
 }
+
+/* Sign-in / sign-up: cards and steps slide in gently. */
+@keyframes dgg-auth-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.dgg-auth-in { animation: dgg-auth-in 0.35s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .dgg-auth-in { animation: none; } }

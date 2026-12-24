@@ -58,7 +58,7 @@ export default function FAQPage() {
         },
         {
           question: "What is the free consultation call?",
-          answer: "A free 15–20 minute call on WhatsApp or Google Meet with a DGG Academy advisor. We learn about your background and goals and recommend the best path. Use the “Free consultation call” button on the home page or any course."
+          answer: "A free 15–20 minute call on WhatsApp or Google Meet with a DGG Academy advisor. We learn about your background and goals and recommend the best path. Use the “Book a call” button on the home page or any course."
         }
       ]
     },

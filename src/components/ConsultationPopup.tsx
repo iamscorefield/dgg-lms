@@ -126,9 +126,10 @@ export default function ConsultationPopup({
         <button
           type="button"
           onClick={() => setOpen(true)}
-          className="fixed bottom-5 left-5 z-[9970] inline-flex items-center gap-2 rounded-full bg-[#512d7c] text-white px-5 py-3 text-sm font-bold shadow-xl shadow-[#512d7c]/30 hover:bg-[#3f2160] transition animate-bounce hover:animate-none ring-4 ring-[#f2b42c]/60"
+          aria-label="Book a free call with DGG Academy"
+          className="fixed bottom-4 left-4 z-[9970] inline-flex items-center gap-1.5 rounded-full bg-[#512d7c] text-white px-3.5 py-2 text-xs font-bold shadow-lg shadow-[#512d7c]/30 hover:bg-[#3f2160] transition animate-bounce hover:animate-none ring-2 ring-[#f2b42c]/70"
         >
-          <PhoneCall size={16} className="text-[#f2b42c]" /> Free consultation call
+          <PhoneCall size={14} className="text-[#f2b42c]" /> Book a call
         </button>
       )}
 
