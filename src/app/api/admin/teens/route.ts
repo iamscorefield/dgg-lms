@@ -12,6 +12,8 @@ import { requireAdmin } from "@/lib/auth-guards";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { unlockedModulesForTier } from "@/lib/payments";
 import { logAudit } from "@/lib/audit";
+import { deliverableEmail } from "@/lib/mail";
+import { emailLayout, esc, sendEmail, siteUrl } from "@/lib/onboarding";
 
 export const dynamic = "force-dynamic";
 
@@ -23,6 +25,63 @@ const STATUS_FOR: Record<string, string> = {
 };
 
 const fail = (error: string, status = 400) => NextResponse.json({ error }, { status });
+
+/** Parent gets a Messages notice and an email when their teen's account changes. Never blocks the action. */
+async function tellParent(db: ReturnType<typeof createAdminClient>, adminId: string, teenId: string, status: string) {
+  try {
+    const { data: t } = await db.from("teen_profiles").select("first_name, username, parent_id").eq("user_id", teenId).maybeSingle();
+    if (!t) return;
+    const { data: p } = await db.from("profiles").select("id, email, full_name").eq("id", t.parent_id).maybeSingle();
+    if (!p) return;
+    const name = t.first_name;
+    const hi = (p.full_name || "there").split(" ")[0];
+    const copy =
+      status === "active"
+        ? {
+            subject: `${name}'s DGG Academy account is approved`,
+            heading: `${name} is approved 🎉`,
+            text: `Good news: ${name}'s account is approved and ready. ${name} can now sign in with their username (${t.username}) and PIN, on the website using Teen login, or in the DGG Academy app. The free teen courses are open now, and you can follow ${name}'s progress from your parent dashboard.`,
+            button: { label: "Open my parent dashboard", href: `${siteUrl()}/family` },
+          }
+        : status === "rejected"
+          ? {
+              subject: `About ${name}'s DGG Academy application`,
+              heading: "About your child's application",
+              text: `We couldn't approve ${name}'s account at this time. If you think this is a mistake or you'd like to talk it through, please contact the DGG Academy team and we'll help.`,
+              button: { label: "Contact us", href: `${siteUrl()}/contact` },
+            }
+          : {
+              subject: `${name}'s DGG Academy account is paused`,
+              heading: "Account paused",
+              text: `${name}'s account has been paused for now, so they can't sign in. If you have any questions, please contact the DGG Academy team.`,
+              button: { label: "Contact us", href: `${siteUrl()}/contact` },
+            };
+    const body = `Hi ${hi},\n\n${copy.text}\n\nScorefield\nChief Executive Officer, DGG Academy`;
+    const now = new Date().toISOString();
+    const { data: thread } = await db
+      .from("mail_threads")
+      .insert({ student_id: p.id, created_by: adminId, kind: "notice", subject: copy.subject.slice(0, 150), student_unread: true, admin_unread: false, last_message_at: now })
+      .select("id")
+      .single();
+    if (thread) await db.from("mail_messages").insert({ thread_id: thread.id, sender_id: adminId, from_admin: true, body });
+    const to = deliverableEmail(p.email);
+    if (to)
+      await sendEmail({
+        to: [to],
+        subject: copy.subject,
+        html: emailLayout({
+          heading: copy.heading,
+          intro:
+            `Hi ${esc(hi)},<br><br>${esc(copy.text)}` +
+            `<br><br><strong style="color:#512d7c">Scorefield</strong><br><span style="color:#64748b;font-size:12px">Chief Executive Officer, DGG Academy</span>`,
+          button: copy.button,
+          footer: "Replies to this email are not monitored. Use Messages in your parent dashboard to reach us.",
+        }),
+      });
+  } catch (e) {
+    console.error("Parent notice failed", e);
+  }
+}
 
 export async function POST(req: Request) {
   const guard = await requireAdmin();
@@ -46,7 +105,8 @@ export async function POST(req: Request) {
     const status = STATUS_FOR[b.action];
     const { error } = await db.from("teen_profiles").update({ status }).eq("user_id", teen.user_id);
     if (error) return fail(error.message, 500);
-    await logAudit(adminId, `teen.${b.action}`, subject, { from: teen.status, to: status });
+        await logAudit(adminId, `teen.${b.action}`, subject, { from: teen.status, to: status });
+    if (teen.status !== status) await tellParent(db, adminId, teen.user_id, status);
     return NextResponse.json({ ok: true });
   }
 

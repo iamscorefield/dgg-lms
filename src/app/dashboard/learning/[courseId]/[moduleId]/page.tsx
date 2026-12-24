@@ -668,8 +668,14 @@ export default function LearningModulePage() {
         setProgress(graded.progress);
         if (finishedModule) {
           // Certificates are issued by an admin, never by the browser; this only records completion.
-          await syncEnrollmentLedger(true, currentLesson ? String(currentLesson.id) : "final_node");
+                    await syncEnrollmentLedger(true, currentLesson ? String(currentLesson.id) : "final_node");
           void trackCourseCompleteIfDone();
+          // Well-done email from the CEO with the next module (the server checks it's really done, once per module).
+          void fetch("/api/progress/module-complete", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ moduleId }),
+          }).catch(() => {});
         }
       }
 
