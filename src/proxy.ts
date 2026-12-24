@@ -82,14 +82,17 @@ export async function proxy(req: NextRequest) {
 
   if (inAdmin) return redirectTo(req, "/dashboard");
 
-  if (role === "parent") return redirectTo(req, "/family");
+    // Messages (progress reports and notices) is shared by students, teens and parents.
+  const inMessages = path === "/dashboard/student/messages";
+
+  if (role === "parent") return inMessages ? res : redirectTo(req, "/family");
 
   if (role === "teen") {
     const inTeen = path.startsWith("/dashboard/teen");
     if (!active) return inTeen ? res : redirectTo(req, "/dashboard/teen");
         // The adult certificates page doesn't know teen courses; teens have their own.
     if (path.startsWith("/dashboard/certificates")) return redirectTo(req, "/dashboard/teen/certificates");
-    const allowed = inTeen || path.startsWith("/dashboard/learning/");
+        const allowed = inTeen || inMessages || path.startsWith("/dashboard/learning/");
     return allowed ? res : redirectTo(req, "/dashboard/teen");
   }
 

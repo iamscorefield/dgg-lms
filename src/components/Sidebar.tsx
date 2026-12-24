@@ -12,13 +12,14 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
   const supabase = createBrowser();
   // Shared student pages (course player, certificates) pass role="student";
   // Teen Programme learners get their own, smaller menu.
-  const [isTeen, setIsTeen] = useState(roleProp === "teen");
-  const role: Role = isTeen ? "teen" : roleProp;
+    // The shared Messages page also serves parents.
+  const [detected, setDetected] = useState<Role | null>(null);
+  const role: Role = detected ?? roleProp;
   // Unread admin mail: replies waiting for admins, new messages for students.
   const [unreadMail, setUnreadMail] = useState(0);
 
   useEffect(() => {
-    if (roleProp !== "student" && roleProp !== "admin") return;
+        if (roleProp === "tutor") return;
     let cancelled = false;
     (async () => {
       const { data: auth } = await supabase.auth.getUser();
@@ -32,7 +33,7 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
         return;
       }
       const { data } = await supabase.from("profiles").select("role").eq("id", auth.user.id).maybeSingle();
-      if (!cancelled && data?.role === "teen") setIsTeen(true);
+            if (!cancelled && (data?.role === "teen" || data?.role === "parent")) setDetected(data.role);
       const { count } = await supabase
         .from("mail_threads")
         .select("id", { count: "exact", head: true })
@@ -314,6 +315,7 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                     ["/family/children?add=1", "Add a child"],
                     ["/family/children?view=payments", "Payments & fees"],
                     ["/family/children?view=settings", "My settings"],
+                    ["/dashboard/student/messages", "Messages"],
                     ["/safeguarding", "Safeguarding policy"],
                   ].map(([href, label]) => (
                     <Link
@@ -352,6 +354,17 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                     className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
                   >
                     My Certificates
+                  </a>
+                  <a
+                    href="/dashboard/student/messages"
+                    className="flex items-center justify-between py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                  >
+                    <span>Messages</span>
+                    {unreadMail > 0 && (
+                      <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
+                        {unreadMail}
+                      </span>
+                    )}
                   </a>
                   <a
                     href="/dashboard/teen#report"
