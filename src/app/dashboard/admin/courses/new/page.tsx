@@ -216,7 +216,7 @@ export default function AdminNewCoursePage() {
     <div className="flex min-h-screen bg-gray-50 font-sans">
       <Sidebar role="admin" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
           <div>
             <h1 className="text-3xl font-black text-[#512d7c] tracking-tight">

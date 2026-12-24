@@ -172,7 +172,7 @@ export default async function TutorResourceDetailPage(
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="tutor" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10">
         <div className="max-w-5xl mx-auto space-y-8">
           {/* Header */}
           <div className="flex items-center justify-between gap-3">

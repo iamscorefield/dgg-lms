@@ -44,7 +44,7 @@ export default async function FAQPage() {
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10">
         <h1 className="text-3xl font-bold text-[#512d7c] mb-3">
           Frequently Asked Questions
         </h1>

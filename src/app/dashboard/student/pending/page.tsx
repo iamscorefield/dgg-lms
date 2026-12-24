@@ -303,21 +303,20 @@ export default function StudentPendingApprovalPage() {
                 <strong>1. Authorized Platform Use &amp; On-Platform Conduct:</strong>{" "}
                 All tuition payments, cohort assignments, and 1-on-1 mentorship
                 bookings must be processed exclusively through DGG
-                Academy&apos;s official LMS portal. Direct off-platform
+                Academy&apos;s official website and app. Direct off-platform
                 solicitation or unauthorized payment arrangements with
                 facilitators are strictly prohibited.
               </p>
               <p>
                 <strong>2. Intellectual Property &amp; Course Materials:</strong>{" "}
-                Video lessons, syllabus matrices, project repositories, and
+                Video lessons, lesson books, project files, and
                 assessment templates remain the proprietary intellectual
                 property of DGG Academy and may not be redistributed,
                 resold, or shared outside your enrolled account.
               </p>
               <p>
                 <strong>3. Identity Integrity &amp; Certificate Verification:</strong>{" "}
-                Your legal full name and Master Account Verification Prefix
-                power your verifiable completion credentials. Submitting false
+                Your legal full name appears on your certificates, which anyone can check online. Submitting false
                 registration details or spam accounts results in permanent
                 account deactivation.
               </p>
@@ -427,7 +426,7 @@ export default function StudentPendingApprovalPage() {
                 <div>
                   <h2 className="text-sm font-bold uppercase tracking-wider text-[#512d7c] flex items-center gap-2">
                     <PlayCircle className="w-4 h-4 text-[#f2b42c]" />
-                    While You Wait: LMS Dashboard &amp; Learning Walkthrough
+                    While You Wait: A Quick Tour of Your Dashboard
                   </h2>
                   <p className="text-xs text-gray-600 mt-0.5">
                     Get familiar with how DGG Academy modules, lesson
@@ -440,7 +439,7 @@ export default function StudentPendingApprovalPage() {
               <div className="relative w-full overflow-hidden rounded-xl border border-purple-100 bg-black aspect-video shadow-xs">
                 <iframe
                   src={YOUTUBE_EMBED_URL}
-                  title="DGG Academy LMS Orientation Walkthrough"
+                  title="DGG Academy dashboard tour"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
                   className="w-full h-full border-0"

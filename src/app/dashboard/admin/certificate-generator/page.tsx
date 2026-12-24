@@ -604,7 +604,7 @@ export default function AdminCertificateGeneratorPage() {
 
       <Sidebar role="admin" />
 
-      <div className="flex-1 lg:ml-64 w-full overflow-hidden flex flex-col">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16 w-full overflow-hidden flex flex-col">
         
         <div className="h-16 border-b border-[#ebe7f4] bg-white px-4 sm:px-8 flex items-center justify-between flex-shrink-0">
           <div className="relative max-w-md w-full hidden sm:block">

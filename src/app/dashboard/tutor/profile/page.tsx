@@ -344,7 +344,7 @@ export default function TutorProfilePage() {
     return (
       <div className="flex min-h-screen bg-gray-50">
         <Sidebar role="tutor" />
-        <div className="flex-1 lg:ml-64 p-6 lg:p-10">
+        <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10">
           <p className="text-sm text-gray-600">Loading profile...</p>
         </div>
       </div>
@@ -355,7 +355,7 @@ export default function TutorProfilePage() {
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="tutor" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10 space-y-6">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10 space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 max-w-3xl">
           <div>
             <h1 className="text-3xl font-bold text-[#512d7c]">

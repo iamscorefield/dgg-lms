@@ -99,7 +99,7 @@ export default async function TutorResourceItemPage(
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="tutor" />
 
-      <div className="flex-1 lg:ml-64 p-6 lg:p-10">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10">
         <div className="max-w-4xl mx-auto space-y-6">
           {/* Breadcrumb */}
           <div className="flex items-center justify-between text-[11px] text-gray-500">

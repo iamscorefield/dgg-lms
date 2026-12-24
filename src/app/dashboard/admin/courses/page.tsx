@@ -75,7 +75,7 @@ export default async function AdminCoursesPage() {
   return (
     <div className="flex min-h-screen bg-[#f7f5fa]">
       <Sidebar role="admin" />
-      <main className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10">
+      <main className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-6 lg:p-10">
         <CourseManager initialCourses={courses} loadError={coursesRes.error ? "Could not load courses. Please refresh." : null} />
       </main>
     </div>

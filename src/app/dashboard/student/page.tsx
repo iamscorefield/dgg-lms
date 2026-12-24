@@ -84,7 +84,7 @@ export default async function StudentDashboard() {
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased selection:bg-[#512d7c]/10">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
         {/* Top Navigation Row Context */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-200/60">
           <form action="/dashboard/courses" method="GET" className="relative w-full max-w-xl group">

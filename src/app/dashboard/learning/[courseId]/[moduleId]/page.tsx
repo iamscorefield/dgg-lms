@@ -745,7 +745,7 @@ export default function LearningModulePage() {
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased">
       <Sidebar role={isTutorViewer ? "tutor" : "student"} />
 
-      <div className="flex-1 lg:ml-64 p-3 sm:p-6 lg:p-10 w-full max-w-full overflow-x-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-3 sm:p-6 lg:p-10 w-full max-w-full overflow-x-hidden">
         {isModuleLockedByTier ? (
           <div className="w-full max-w-2xl mx-auto bg-white rounded-3xl border border-purple-200 p-6 sm:p-8 shadow-md text-left space-y-4">
             <div className="inline-flex items-center gap-2 rounded-full bg-purple-100 text-[#512d7c] px-3 py-1 text-xs font-black uppercase">

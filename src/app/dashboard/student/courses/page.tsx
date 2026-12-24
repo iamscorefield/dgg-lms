@@ -32,7 +32,7 @@ export default async function StudentCoursesPage() {
     <div className="flex min-h-screen bg-[#faf9fc] font-sans selection:bg-[#512d7c]/10 text-slate-800 antialiased">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
         
         {/* Modern Top Header Row Navigation Accent */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200/60">
@@ -59,7 +59,7 @@ export default async function StudentCoursesPage() {
             <div className="space-y-1">
               <h3 className="text-base font-black text-slate-900 uppercase tracking-wide">No courses yet</h3>
               <p className="text-xs font-medium text-slate-400 leading-relaxed max-w-sm mx-auto">
-                You are not enrolled in any paid core modules yet. Visit our main digital catalog to unlock advanced full-stack systems.
+                You haven&apos;t joined a paid course yet. Browse the courses to find one that suits you.
               </p>
             </div>
             <Link
