@@ -144,3 +144,20 @@ html[data-embed="1"] .site-main {
 .dgg-sheet-in { animation: dgg-pop-in 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .dgg-fade-in { animation: dgg-fade 0.2s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .dgg-sheet-in, .dgg-fade-in { animation: none; } }
+
+/* Phones: small-text form boxes use 16px so iPhones don't zoom in when one is tapped
+   (bigger boxes, like the PIN boxes, keep their own size). */
+@media (max-width: 639px) {
+  input.text-xs, input.text-sm, input[class*="text-[1"],
+  select.text-xs, select.text-sm, select[class*="text-[1"],
+  textarea.text-xs, textarea.text-sm, textarea[class*="text-[1"] {
+    font-size: 16px;
+  }
+}
+/* Boxes with no text size of their own would inherit small text from around them;
+   in the base layer, so any box that sets its own size still keeps it. */
+@layer base {
+  @media (max-width: 639px) {
+    input, select, textarea { font-size: max(16px, 1em); }
+  }
+}
