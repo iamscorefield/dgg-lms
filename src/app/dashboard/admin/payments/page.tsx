@@ -73,7 +73,7 @@ function classifyRecord(params: {
       category: "business",
       categoryLabel: "Business (One-Time)",
       amountLabel:
-        priceNum > 0 ? `₦${priceNum.toLocaleString()}` : "One-Time Package",
+        priceNum > 0 ? `₦${priceNum.toLocaleString()}` : "Amount not saved",
       numericAmount: priceNum,
     };
   }
@@ -87,7 +87,7 @@ function classifyRecord(params: {
       category: "prep",
       categoryLabel: "Prep (One-Time)",
       amountLabel:
-        priceNum > 0 ? `₦${priceNum.toLocaleString()}` : "One-Time Package",
+        priceNum > 0 ? `₦${priceNum.toLocaleString()}` : "Amount not saved",
       numericAmount: priceNum,
     };
   }
@@ -111,7 +111,7 @@ function classifyRecord(params: {
   return {
     category: "course",
     categoryLabel: "Main Course (Tiered)",
-    amountLabel: priceNum > 0 ? `₦${priceNum.toLocaleString()}` : "Tiered Course",
+    amountLabel: priceNum > 0 ? `₦${priceNum.toLocaleString()}` : "Amount not saved",
     numericAmount: priceNum,
   };
 }
@@ -538,7 +538,7 @@ export default function AdminPaymentsPage() {
         ) : filteredRecords.length === 0 ? (
           <div className="bg-white rounded-2xl border border-slate-200 p-8 text-center">
             <p className="text-sm font-semibold text-gray-800">
-              No active records match this filter yet.
+              No payments match this filter yet.
             </p>
             <p className="text-xs text-gray-500 mt-1">
               Approve or set students to Active in Manage Students to see them

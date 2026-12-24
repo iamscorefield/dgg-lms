@@ -73,7 +73,7 @@ export default function TrainingModels() {
         </div>
 
         {/* Asymmetric Structural Grid Matrix */}
-        <div data-swipe="prev" className="dgg-swipe-lg grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        <div data-swipe="right" className="dgg-swipe-lg grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
           {modelData.map((model, idx) => (
             <article 
               key={idx} 

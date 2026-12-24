@@ -25,7 +25,7 @@ export default function TrustBar({
       className="py-10 bg-gray-50 border-y border-gray-200"
     >
       <div className="max-w-7xl mx-auto px-6">
-        <div data-swipe="drift" className="dgg-swipe grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 [--swipe-w:72%]">
+        <div data-swipe="left" className="dgg-swipe grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 [--swipe-w:72%]">
           {/* 1. CAC Registration */}
           <div className="flex items-start gap-4 bg-white p-5 rounded-2xl shadow">
             <div className="w-10 h-10 rounded-xl bg-[#512d7c]/10 text-[#512d7c] flex items-center justify-center shrink-0">

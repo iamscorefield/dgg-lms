@@ -1,199 +1,234 @@
 "use client";
-// Makes the landing page's swipe rows (.dgg-swipe / .dgg-swipe-lg) move by
-// themselves on phones and tablets. Each row picks its own motion with
-// data-swipe="…":
-//   next      – slides card by card, new cards come in from the right
-//   prev      – starts at the end and slides back, cards come in from the left
-//   drift     – slow non-stop glide, then eases back to the start
-//   spotlight – card by card, the current card is full size, the rest dim
-//   pop       – cards appear one after another, then it slides like "next"
-// Touching a row pauses it for a few seconds. Nothing moves on desktop
-// (the rows are normal grids there) or for people who prefer reduced motion.
+// Makes the landing page's card rows (.dgg-swipe / .dgg-swipe-lg) drift
+// non-stop on phones and tablets, each in its own way. Pick with
+// data-swipe="<direction> [effect]":
+//   direction: left (moves right→left) · right (left→right)
+//              up (bottom→top) · down (top→bottom, a vertical ticker)
+//   effect:    tilt (3D turn as cards pass) · wave (cards bob as they glide)
+// The cards are copied once so the loop never jumps. Touching a row pauses it
+// only while a finger or mouse is on it (you can swipe it by hand); it drifts
+// again the moment you let go or move away. Nothing moves on desktop (the
+// rows are normal grids there) or for people who prefer reduced motion.
 import { useEffect } from "react";
 
-type Mode = "next" | "prev" | "drift" | "spotlight" | "pop";
+const SPEED_PX_PER_SEC = { h: 34, v: 26 };
+const WHEEL_PAUSE_MS = 600;
 
-const STEP_MS: Record<Mode, number> = { next: 3600, prev: 3800, drift: 0, spotlight: 3200, pop: 3400 };
-const PAUSE_AFTER_TOUCH_MS = 6000;
-
-function isSwiping(el: HTMLElement) {
-  return getComputedStyle(el).display === "flex" && el.scrollWidth > el.clientWidth + 4;
+function isMobileRow(el: HTMLElement) {
+  return getComputedStyle(el).display === "flex";
 }
 
-function setup(el: HTMLElement, reduced: boolean): () => void {
-  const mode = (el.dataset.swipe as Mode) || "next";
-  const cards = () => Array.from(el.children) as HTMLElement[];
-  let active = 0;
+function setup(el: HTMLElement): () => void {
+  const [dir = "left", effect = ""] = (el.dataset.swipe || "left").split(/\s+/);
+  const vertical = dir === "up" || dir === "down";
+  const forward = dir === "left" || dir === "up"; // content moves towards the start
+  let clones: HTMLElement[] = [];
+  let pos = 0;
+  let last = 0;
   let pausedUntil = 0;
+  let holding = false;
   let visible = false;
-  let timer: number | undefined;
-  let raf: number | undefined;
-  let started = false;
-  let driftPos = 0;
+  let raf = 0;
+  let active = false;
 
-  // Dots under the row.
-  const dots = document.createElement("div");
-  dots.className = "dgg-swipe-dots";
-  dots.setAttribute("aria-hidden", "true");
-  el.after(dots);
-  const drawDots = () => {
-    const n = cards().length;
-    if (dots.childElementCount !== n) {
-      dots.replaceChildren(
-        ...Array.from({ length: n }, (_, i) => {
-          const b = document.createElement("button");
-          b.type = "button";
-          b.tabIndex = -1;
-          b.addEventListener("click", () => {
-            pausedUntil = Date.now() + PAUSE_AFTER_TOUCH_MS;
-            go(i);
-          });
-          return b;
-        }),
-      );
+  const originals = () => Array.from(el.children).filter((c) => !(c as HTMLElement).dataset.clone) as HTMLElement[];
+
+  // Clicking a copy clicks the matching real card (so buttons with JS handlers still work).
+  const onCloneClick = (e: Event) => {
+    const clone = (e.target as HTMLElement).closest<HTMLElement>("[data-clone]");
+    if (!clone) return;
+    const path: number[] = [];
+    let node = e.target as HTMLElement;
+    while (node !== clone) {
+      const parent = node.parentElement!;
+      path.unshift(Array.prototype.indexOf.call(parent.children, node));
+      node = parent;
     }
-    Array.from(dots.children).forEach((d, i) => d.classList.toggle("on", i === active));
+    let target: Element | undefined = originals()[Number(clone.dataset.clone) - 1];
+    for (const i of path) target = target?.children[i];
+    if (target && !(target instanceof HTMLAnchorElement)) {
+      e.preventDefault();
+      (target as HTMLElement).click();
+    }
   };
 
-  const markActive = () => {
-    cards().forEach((c, i) => c.classList.toggle("is-active", i === active));
-    drawDots();
+  const removeClones = () => {
+    clones.forEach((c) => c.remove());
+    clones = [];
+    originals().forEach((c) => (c.style.transform = ""));
   };
 
-  const go = (i: number) => {
-    const list = cards();
-    if (!list.length) return;
-    active = (i + list.length) % list.length;
-    const c = list[active];
-    el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.offsetWidth) / 2, behavior: "smooth" });
-    markActive();
-  };
-
-  // Keep the active card in step when the visitor swipes by hand.
-  const onScroll = () => {
-    const mid = el.scrollLeft + el.clientWidth / 2;
-    let best = 0;
-    let bestDist = Infinity;
-    cards().forEach((c, i) => {
-      const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid);
-      if (d < bestDist) { bestDist = d; best = i; }
+  const addClones = () => {
+    removeClones();
+    clones = originals().map((c, i) => {
+      const copy = c.cloneNode(true) as HTMLElement;
+      copy.dataset.clone = String(i + 1);
+      copy.setAttribute("aria-hidden", "true");
+      copy.querySelectorAll<HTMLElement>("a, button, input, select, textarea, [tabindex]").forEach((f) => (f.tabIndex = -1));
+      el.appendChild(copy);
+      return copy;
     });
-    if (best !== active) { active = best; markActive(); }
   };
 
-  const pause = () => {
-    pausedUntil = Date.now() + PAUSE_AFTER_TOUCH_MS;
-    if (mode === "drift") el.classList.remove("is-drifting");
+  // Length of one full set of cards (originals), so we can wrap seamlessly.
+  const loopLength = () => {
+    const first = originals()[0];
+    const firstClone = clones[0];
+    if (!first || !firstClone) return 0;
+    return vertical ? firstClone.offsetTop - first.offsetTop : firstClone.offsetLeft - first.offsetLeft;
   };
 
-  const tick = () => {
-    if (!visible || Date.now() < pausedUntil || !isSwiping(el)) return;
-    go(mode === "prev" ? active - 1 : active + 1);
+  const getScroll = () => (vertical ? el.scrollTop : el.scrollLeft);
+  const setScroll = (v: number) => {
+    if (vertical) el.scrollTop = v;
+    else el.scrollLeft = v;
   };
 
-  const drift = () => {
-    raf = requestAnimationFrame(drift);
-    if (!visible || Date.now() < pausedUntil || !isSwiping(el)) return;
-    if (!el.classList.contains("is-drifting")) {
-      el.classList.add("is-drifting");
-      driftPos = el.scrollLeft;
+  const paintEffect = (now: number) => {
+    if (!effect) return;
+    const view = vertical ? el.clientHeight : el.clientWidth;
+    const mid = getScroll() + view / 2;
+    for (const c of [...originals(), ...clones]) {
+      const centre = vertical ? c.offsetTop + c.offsetHeight / 2 : c.offsetLeft + c.offsetWidth / 2;
+      const d = Math.max(-1, Math.min(1, (centre - mid) / view)); // -1 … 1 across the row
+      if (effect === "tilt") {
+        c.style.transform = `perspective(900px) rotateY(${(-d * 28).toFixed(2)}deg) scale(${(1 - Math.abs(d) * 0.1).toFixed(3)})`;
+      } else if (effect === "wave") {
+        c.style.transform = `translateY(${(Math.sin(now / 650 + centre / 140) * 9).toFixed(2)}px)`;
+      }
     }
-    const max = el.scrollWidth - el.clientWidth;
-    if (el.scrollLeft >= max - 1) {
-      el.classList.remove("is-drifting");
-      pausedUntil = Date.now() + 1500;
-      el.scrollTo({ left: 0, behavior: "smooth" });
+  };
+
+  const frame = (now: number) => {
+    raf = requestAnimationFrame(frame);
+    const dt = last ? Math.min(64, now - last) : 16;
+    last = now;
+    if (!active || !visible) return;
+    const L = loopLength();
+    if (L <= 0) return;
+    if (holding || now < pausedUntil) {
+      pos = getScroll(); // follow the visitor's own swipe
+      paintEffect(now);
       return;
     }
-    driftPos += 0.5;
-    el.scrollLeft = driftPos;
+    const step = ((vertical ? SPEED_PX_PER_SEC.v : SPEED_PX_PER_SEC.h) * dt) / 1000;
+    pos += forward ? step : -step;
+    if (pos >= L) pos -= L;
+    if (pos < 0) pos += L;
+    setScroll(pos);
+    paintEffect(now);
   };
 
-  let revealed = false;
-  const reveal = () => {
-    if (revealed || mode !== "pop") return;
-    revealed = true;
-    cards().forEach((c, i) => (c.style.transitionDelay = `${i * 220}ms`));
-    requestAnimationFrame(() => el.classList.add("is-revealed"));
-    window.setTimeout(() => cards().forEach((c) => (c.style.transitionDelay = "")), cards().length * 220 + 700);
+  const enable = () => {
+    if (active) return;
+    active = true;
+    el.classList.add("dgg-drifting");
+    if (vertical) el.classList.add("dgg-drift-v");
+    addClones();
+    // Rows that move towards the end start one set in, so the loop has room both ways.
+    requestAnimationFrame(() => {
+      pos = forward ? 0 : loopLength();
+      setScroll(pos);
+    });
   };
 
-  const start = () => {
-    if (started || !isSwiping(el)) return;
-    started = true;
-    if (mode === "prev") {
-      // Begin at the last card so cards come in from the left.
-      active = cards().length - 1;
-      const c = cards()[active];
-      if (c) el.scrollLeft = c.offsetLeft;
-    }
-    markActive();
-    if (reduced) return;
-    if (mode === "drift") raf = requestAnimationFrame(drift);
-    else timer = window.setInterval(tick, STEP_MS[mode]);
+  const disable = () => {
+    if (!active) return;
+    active = false;
+    el.classList.remove("dgg-drifting", "dgg-drift-v");
+    removeClones();
+    setScroll(0);
   };
 
+  const check = () => (isMobileRow(el) ? enable() : disable());
 
-  const io = new IntersectionObserver(
-    ([e]) => {
-      visible = e.isIntersecting;
-      if (visible) { reveal(); start(); }
-    },
-    { threshold: 0.35 },
-  );
+  // Stop while touched/pressed/hovered; carry on straight away when released.
+  const hold = () => {
+    holding = true;
+  };
+  const release = () => {
+    holding = false;
+    pos = getScroll();
+  };
+  const wheel = () => {
+    pausedUntil = performance.now() + WHEEL_PAUSE_MS;
+  };
+
+  const io = new IntersectionObserver(([e]) => (visible = e.isIntersecting), { threshold: 0.15 });
   io.observe(el);
 
-  const onResize = () => {
-    const on = isSwiping(el);
-    dots.hidden = !on;
-    // Motion styles only while the row really is a swipe row (not on desktop grids).
-    el.classList.toggle(`dgg-swipe-${mode}`, on);
-    if (mode === "pop") el.classList.toggle("dgg-pop-armed", on && !reduced);
-    if (on && visible) start();
-  };
-  onResize();
+  // If React re-renders the row (e.g. course tabs), copy the new cards.
+  // Our own copies coming and going are ignored, so this can never loop.
+  const isClone = (n: Node) => n instanceof HTMLElement && !!n.dataset.clone;
+  const mo = new MutationObserver((records) => {
+    if (!active) return;
+    const real = records.some((r) => [...r.addedNodes, ...r.removedNodes].some((n) => !isClone(n)));
+    if (real) addClones();
+  });
+  mo.observe(el, { childList: true });
 
-  el.addEventListener("scroll", onScroll, { passive: true });
-  el.addEventListener("touchstart", pause, { passive: true });
-  el.addEventListener("pointerdown", pause);
-  el.addEventListener("wheel", pause, { passive: true });
-  window.addEventListener("resize", onResize);
+  check();
+  raf = requestAnimationFrame(frame);
+  window.addEventListener("resize", check);
+  const holdEvents = ["touchstart", "pointerdown"] as const;
+  const releaseEvents = ["touchend", "touchcancel", "pointerup"] as const;
+  // Hovering pauses only for a real mouse (phones fake a hover on tap that never ends).
+  const hoverIn = (e: PointerEvent) => {
+    if (e.pointerType === "mouse") hold();
+  };
+  const hoverOut = (e: PointerEvent) => {
+    if (e.pointerType === "mouse") release();
+  };
+  el.addEventListener("pointerenter", hoverIn);
+  el.addEventListener("pointerleave", hoverOut);
+  holdEvents.forEach((t) => el.addEventListener(t, hold, { passive: true }));
+  releaseEvents.forEach((t) => el.addEventListener(t, release, { passive: true }));
+  window.addEventListener("pointerup", release, { passive: true });
+  el.addEventListener("wheel", wheel, { passive: true });
+  el.addEventListener("click", onCloneClick);
 
   return () => {
+    cancelAnimationFrame(raf);
     io.disconnect();
-    if (timer) clearInterval(timer);
-    if (raf) cancelAnimationFrame(raf);
-    el.removeEventListener("scroll", onScroll);
-    el.removeEventListener("touchstart", pause);
-    el.removeEventListener("pointerdown", pause);
-    el.removeEventListener("wheel", pause);
-    window.removeEventListener("resize", onResize);
-    dots.remove();
-    el.classList.remove(`dgg-swipe-${mode}`, "dgg-pop-armed", "is-revealed", "is-drifting");
+    mo.disconnect();
+    window.removeEventListener("resize", check);
+    holdEvents.forEach((t) => el.removeEventListener(t, hold));
+    releaseEvents.forEach((t) => el.removeEventListener(t, release));
+    window.removeEventListener("pointerup", release);
+    el.removeEventListener("pointerenter", hoverIn);
+    el.removeEventListener("pointerleave", hoverOut);
+    el.removeEventListener("wheel", wheel);
+    el.removeEventListener("click", onCloneClick);
+    disable();
     delete el.dataset.swipeReady;
   };
 }
 
 export default function SwipeAutoplay() {
   useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const cleanups = new Map<HTMLElement, () => void>();
     const scan = () => {
-      // Rows can be re-rendered (e.g. the course tabs), so pick up new ones and drop old ones.
       for (const [el, stop] of cleanups) {
-        if (!el.isConnected) { stop(); cleanups.delete(el); }
+        if (!el.isConnected) {
+          stop();
+          cleanups.delete(el);
+        }
       }
       document.querySelectorAll<HTMLElement>("[data-swipe]").forEach((el) => {
         if (el.dataset.swipeReady) return;
         el.dataset.swipeReady = "1";
-        cleanups.set(el, setup(el, reduced));
+        cleanups.set(el, setup(el));
       });
     };
     scan();
     let pending: number | undefined;
     const mo = new MutationObserver(() => {
       if (pending) return;
-      pending = window.setTimeout(() => { pending = undefined; scan(); }, 300);
+      pending = window.setTimeout(() => {
+        pending = undefined;
+        scan();
+      }, 400);
     });
     mo.observe(document.body, { childList: true, subtree: true });
     return () => {

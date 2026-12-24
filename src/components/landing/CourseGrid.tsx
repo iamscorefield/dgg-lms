@@ -664,7 +664,7 @@ export default function CourseGrid({
             </p>
           </div>
         ) : (
-          <div data-swipe="prev" className="mt-10 dgg-swipe grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div data-swipe="right wave" className="mt-10 dgg-swipe grid grid-cols-1 md:grid-cols-2 gap-6">
             {visibleCourses.map((course) => (
               <article
                 key={course.id}
