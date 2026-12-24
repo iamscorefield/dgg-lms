@@ -73,7 +73,7 @@ export const TRACKS: TrackInfo[] = [
     name: "Advanced Career Tracks",
     shortName: "Advanced",
     signupHref: "/signup?track=advance-skills",
-    modes: ["Self-paced", "Live cohort", "1-on-1 mentorship"],
+    modes: ["Self-paced", "Live cohort", "1-to-1 mentorship"],
     pricing:
       "Pay per tier: Basic (Modules 1–2), Standard (Modules 1–4) or Advance (all 7 modules).",
     title: "Advanced Tech Career Courses in Nigeria | DGG Academy",

@@ -33,7 +33,7 @@ const modelData = [
   },
   {
     icon: "👥",
-    title: "1-on-1 Dedicated Mentorship",
+    title: "1-to-1 Dedicated Mentorship",
     subtitle: "Advanced career track",
     description: "Private sessions with a DGG tutor, planned around your goals, your pace and the skills you most need to build.",
     keywords: ["Private Mentorship Sessions", "Customized Learning Maps", "Direct Q&A", "Career Guidance"],

@@ -301,7 +301,7 @@ export default function StudentPendingApprovalPage() {
             <div className="rounded-xl bg-gray-50 border border-gray-200 p-4 sm:p-5 max-h-72 overflow-y-auto space-y-3 text-xs sm:text-sm text-gray-700 leading-relaxed">
               <p>
                 <strong>1. Authorized Platform Use &amp; On-Platform Conduct:</strong>{" "}
-                All tuition payments, cohort assignments, and 1-on-1 mentorship
+                All tuition payments, cohort assignments, and 1-to-1 mentorship
                 bookings must be processed exclusively through DGG
                 Academy&apos;s official website and app. Direct off-platform
                 solicitation or unauthorized payment arrangements with

@@ -71,7 +71,7 @@ export default function TutorOneToOnePage() {
 
     if (error) {
       console.error("Error loading tutor one-to-one assignments:", error);
-      toast.error("Could not load 1-on-1 assignments.");
+      toast.error("Could not load 1-to-1 assignments.");
       setLoading(false);
       return;
     }
@@ -196,7 +196,7 @@ export default function TutorOneToOnePage() {
   async function handleBookSession(e: React.FormEvent) {
     e.preventDefault();
     if (!bookingAssignment || !tutorId || !bookingAssignment.student_id) {
-      toast.error("Student record is missing for this assignment.");
+      toast.error("We couldn't find this student's details. Refresh the page and try again.");
       return;
     }
 
@@ -215,7 +215,7 @@ export default function TutorOneToOnePage() {
 
       if (error) throw error;
 
-      toast.success("1-on-1 session scheduled.");
+      toast.success("1-to-1 session scheduled.");
       setBookingAssignment(null);
       await loadOneToOne();
     } catch (err) {
@@ -345,12 +345,12 @@ export default function TutorOneToOnePage() {
             {/* Scheduled Sessions List */}
             <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 space-y-4">
               <h2 className="text-lg font-bold text-[#512d7c]">
-                Scheduled 1-on-1 Sessions
+                Scheduled 1-to-1 Sessions
               </h2>
 
               {sessions.length === 0 ? (
                 <p className="text-xs text-gray-500">
-                  No 1-on-1 sessions scheduled yet. Click &ldquo;Book
+                  No 1-to-1 sessions scheduled yet. Click &ldquo;Book
                   Session&rdquo; on an assignment above to schedule one.
                 </p>
               ) : (
@@ -473,7 +473,7 @@ export default function TutorOneToOnePage() {
           </div>
         )}
 
-        {/* Book 1-on-1 Session Modal */}
+        {/* Book 1-to-1 Session Modal */}
         {bookingAssignment && (
           <div
             className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4"

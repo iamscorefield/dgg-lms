@@ -215,7 +215,7 @@ export default function TutorAssignedStudentsPage() {
 
       if (error) throw error;
 
-      toast.success(`1-on-1 session scheduled with ${scheduleStudent.student_name}.`);
+      toast.success(`1-to-1 session scheduled with ${scheduleStudent.student_name}.`);
       setScheduleStudent(null);
       await loadAssignedData();
     } catch (err) {
@@ -257,14 +257,14 @@ export default function TutorAssignedStudentsPage() {
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           <div>
             <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">
-              Tutor Mentorship Roster
+              My Students
             </p>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
               Assigned Students
             </h1>
             <p className="text-sm text-gray-600 mt-1">
               View student learning progress, check session history, and book
-              1-on-1 support sessions.
+              1-to-1 support sessions.
             </p>
           </div>
 
@@ -315,7 +315,7 @@ export default function TutorAssignedStudentsPage() {
               <Calendar className="w-5 h-5" />
             </div>
             <div>
-              <p className="text-xs text-gray-500">Booked 1-on-1 Sessions</p>
+              <p className="text-xs text-gray-500">Booked 1-to-1 Sessions</p>
               <p className="text-xl font-black text-amber-800">
                 {sessions.length}
               </p>
@@ -345,7 +345,7 @@ export default function TutorAssignedStudentsPage() {
               No assigned students match your filter.
             </p>
             <p className="text-xs text-gray-500 mt-1">
-              Students assigned to you in 1-on-1 assignments will appear here
+              Students assigned to you in 1-to-1 assignments will appear here
               automatically.
             </p>
           </div>
@@ -484,7 +484,7 @@ export default function TutorAssignedStudentsPage() {
 
               <div className="space-y-2">
                 <p className="text-xs font-semibold text-gray-800">
-                  1-on-1 Sessions for This Student
+                  1-to-1 Sessions for This Student
                 </p>
                 {sessions.filter(
                   (s) => s.assignment_id === progressStudent.assignment_id
@@ -535,7 +535,7 @@ export default function TutorAssignedStudentsPage() {
           </div>
         )}
 
-        {/* Schedule 1-on-1 Session Modal */}
+        {/* Schedule 1-to-1 Session Modal */}
         {scheduleStudent && (
           <div
             className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4"
@@ -549,7 +549,7 @@ export default function TutorAssignedStudentsPage() {
               <div className="flex items-center justify-between border-b pb-3">
                 <div>
                   <h3 className="text-lg font-bold text-[#512d7c]">
-                    Schedule 1-on-1 Session
+                    Schedule 1-to-1 Session
                   </h3>
                   <p className="text-xs text-gray-500">
                     Student: {scheduleStudent.student_name} •{" "}
@@ -616,7 +616,7 @@ export default function TutorAssignedStudentsPage() {
                   rows={3}
                   value={agendaNotes}
                   onChange={(e) => setAgendaNotes(e.target.value)}
-                  placeholder="Topics to review, blockers, or assignment goals..."
+                  placeholder="Topics to cover, where the student is stuck, or goals for the session..."
                   className="w-full px-3 py-2 border border-gray-200 rounded-xl"
                 />
               </div>

@@ -11,7 +11,7 @@ const FAQ_ITEMS = [
   {
     question: "Can I learn at my own pace?",
     answer:
-      "Yes. Every module has a video lesson, PDF notes and a quiz, and your progress is saved as you go. Live group study, peer sessions and 1-on-1 mentorship are optional extras.",
+      "Yes. Every module has a video lesson, PDF notes and a quiz, and your progress is saved as you go. Live group study, peer sessions and 1-to-1 mentorship are optional extras.",
   },
   {
     question: "How do payments and refunds work?",

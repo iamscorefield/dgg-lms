@@ -47,7 +47,7 @@ export default function TutorClassesPage() {
 
     const tutorId = session.user.id;
 
-    // Courses come from this tutor's 1-on-1 assignments -> enrollments
+    // Courses come from this tutor's 1-to-1 assignments -> enrollments
     const { data: assignmentsData } = await supabase
       .from("one_on_one_assignments")
       .select("id, enrollment_id")
@@ -294,7 +294,7 @@ export default function TutorClassesPage() {
 
                   <p className="text-xs sm:text-sm text-gray-700 mb-4 line-clamp-3">
                     {course.description ||
-                      "Active curriculum track taught on DGG Academy."}
+                      "A course you teach on DGG Academy."}
                   </p>
 
                   <div className="flex items-center justify-between text-xs text-gray-600 bg-gray-50 rounded-xl px-3.5 py-2.5">

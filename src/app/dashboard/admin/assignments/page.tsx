@@ -74,7 +74,7 @@ async function saveAssignment(formData: FormData) {
       });
 
     if (insertError) {
-      console.error("Error creating 1-on-1 assignment:", insertError);
+      console.error("Error creating 1-to-1 assignment:", insertError);
       redirect("/dashboard/admin/assignments?error=save_failed");
     }
   }
@@ -254,7 +254,7 @@ export default async function AdminAssignmentsPage({
               <input
                 name="notes"
                 type="text"
-                placeholder="e.g. 1-on-1 mentorship & peer prep"
+                placeholder="e.g. 1-to-1 mentorship & peer prep"
                 className="w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm text-black placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
               />
             </div>

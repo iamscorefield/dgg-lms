@@ -12,9 +12,9 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
   },
   {
     question:
-      "2. What is the difference between Self-Paced LMS, Live Cohorts, and 1-on-1 Mentorship?",
+      "2. What is the difference between Self-Paced Learning, Live Cohorts, and 1-to-1 Mentorship?",
     answer:
-      "Self-Paced LMS gives you immediate, flexible 24/7 access to structured lessons, labs, and automated assessments so you can study on your own schedule. Scheduled Live Cohorts pair you with an instructor and peer group on fixed weekly timetables for live walkthroughs, code/project reviews, and accountability. 1-on-1 Dedicated Mentorship provides personalized private sessions, custom pacing, and direct feedback tailored to your specific career or business goals.",
+      "Self-Paced Learning gives you immediate, flexible 24/7 access to structured lessons, labs, and automated assessments so you can study on your own schedule. Scheduled Live Cohorts pair you with an instructor and peer group on fixed weekly timetables for live walkthroughs, code/project reviews, and accountability. 1-to-1 Dedicated Mentorship provides personalized private sessions, custom pacing, and direct feedback tailored to your specific career or business goals.",
   },
   {
     question:

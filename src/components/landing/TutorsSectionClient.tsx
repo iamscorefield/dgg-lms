@@ -344,7 +344,7 @@ export default function TutorsSectionClient({
                 className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-[#512d7c] text-[#512d7c] hover:bg-purple-50 text-sm font-bold transition"
               >
                 <Calendar className="w-4 h-4" />
-                <span>Request 1-on-1 Mentorship Session</span>
+                <span>Request 1-to-1 Mentorship Session</span>
               </Link>
             </div>
           </div>

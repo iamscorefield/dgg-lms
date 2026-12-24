@@ -359,13 +359,10 @@ export default function TutorProfilePage() {
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 max-w-3xl">
           <div>
             <h1 className="text-3xl font-bold text-[#512d7c]">
-              Tutor Faculty Profile
+              My Tutor Profile
             </h1>
             <p className="text-sm text-gray-700 max-w-2xl mt-1">
-              Complete and update your verified teaching credentials, school,
-              qualifications, career highlights, and supervised modules anytime.
-              All learner &amp; mentor communication remains strictly on DGG
-              Academy.
+              Keep your school, qualifications, skills, career highlights and the modules you teach up to date. All messages with students stay on DGG Academy.
             </p>
           </div>
           <button
@@ -508,7 +505,7 @@ export default function TutorProfilePage() {
 
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-[#512d7c] mb-2">
-                  Core Expertise &amp; Stack
+                  Skills
                 </p>
                 {skillTags.length > 0 ? (
                   <div className="flex flex-wrap gap-2">
@@ -564,7 +561,7 @@ export default function TutorProfilePage() {
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1.5">
                   <Award className="w-4 h-4 text-[#f2b42c]" />
-                  Verified Career Highlights &amp; Shipped Systems
+                  Career Highlights
                 </p>
                 {profile.highlights.length > 0 ? (
                   <ul className="space-y-1.5 list-disc pl-5 text-gray-800">
@@ -583,7 +580,7 @@ export default function TutorProfilePage() {
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1.5">
                   <BookOpen className="w-4 h-4 text-[#f2b42c]" />
-                  Courses &amp; Modules Supervised on DGG LMS
+                  Courses &amp; Modules I Teach
                 </p>
                 {profile.modules_taught.length > 0 ? (
                   <ul className="space-y-1.5 list-disc pl-5 text-gray-800">
@@ -765,14 +762,14 @@ export default function TutorProfilePage() {
                   }
                   className="mt-1 block w-full rounded-lg border border-gray-300 px-3 py-2 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
                   rows={4}
-                  placeholder="Summarize your industry experience, systems built, and mentoring approach."
+                  placeholder="Tell students about your work experience, what you've built and how you teach."
                 />
               </div>
 
               {/* Dynamic List: Key Career Highlights */}
               <div className="space-y-2">
                 <label className="block text-xs font-semibold text-gray-700">
-                  Verified Career Highlights &amp; Shipped Systems (List)
+                  Career Highlights (add one at a time)
                 </label>
                 <div className="flex gap-2">
                   <input
@@ -821,7 +818,7 @@ export default function TutorProfilePage() {
               {/* Dynamic List: Modules Supervised */}
               <div className="space-y-2">
                 <label className="block text-xs font-semibold text-gray-700">
-                  Courses &amp; Modules Supervised on DGG LMS (List)
+                  Courses &amp; Modules You Teach
                 </label>
                 <div className="flex gap-2">
                   <input

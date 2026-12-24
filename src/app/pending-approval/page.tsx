@@ -356,7 +356,7 @@ export default function TutorPendingApprovalPage() {
                 <strong>
                   5. Session Reliability &amp; Professional Conduct:
                 </strong>{" "}
-                Tutors are expected to honor scheduled 1-on-1 mentorship and
+                Tutors are expected to honor scheduled 1-to-1 mentorship and
                 cohort sessions punctually, maintain respectful academic
                 conduct, and keep their faculty profile accurate for student
                 matching.

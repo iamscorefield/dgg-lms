@@ -101,10 +101,10 @@ function MentorshipRequestForm() {
         <div className="bg-white rounded-2xl shadow p-6 sm:p-8 space-y-6">
           <div className="border-b border-gray-100 pb-4">
             <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#512d7c] bg-[#f2b42c]/25 px-3 py-1 rounded-full mb-2">
-              On-Platform 1-on-1 Mentorship
+              On-Platform 1-to-1 Mentorship
             </span>
             <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c]">
-              Request a 1-on-1 Mentorship Session
+              Request a 1-to-1 Mentorship Session
             </h1>
             <p className="text-sm text-gray-700 mt-1">
               All mentorship requests are reviewed, scheduled, and billed
@@ -149,7 +149,7 @@ function MentorshipRequestForm() {
                 Mentorship Request Received
               </h2>
               <p className="text-sm text-green-800">
-                Our DGG Academic Admin team has logged your 1-on-1 request for{" "}
+                Our DGG Academic Admin team has logged your 1-to-1 request for{" "}
                 <strong>{tutor?.full_name || "your selected track"}</strong> and
                 will reach out via email/WhatsApp with confirmed slots and
                 Paystack invoice details.
@@ -245,7 +245,7 @@ function MentorshipRequestForm() {
 
               <div>
                 <label className="block text-xs font-semibold text-gray-700">
-                  What do you want to achieve in your 1-on-1 session?
+                  What do you want to achieve in your 1-to-1 session?
                 </label>
                 <textarea
                   required

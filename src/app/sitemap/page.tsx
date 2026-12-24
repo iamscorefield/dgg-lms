@@ -34,7 +34,7 @@ const SITEMAP_DATA: MapCategory[] = [
       { title: "Prep Track", description: "4 courses on digital foundations, mindset, online learning and portfolios. ₦75,000 one-time.", href: "/tracks/prep", badge: "4 Courses" },
       { title: "Business Training", description: "4 courses on CAC registration, entity setup, annual returns and business planning. ₦100,000 one-time.", href: "/tracks/business", badge: "4 Courses" },
       { title: "Advanced Career Tracks", description: "20 career tracks with 7 modules each. Pay per tier: Basic, Standard or Advance.", href: "/tracks/advanced", badge: "20 Tracks" },
-      { title: "Request 1-on-1 Mentorship", description: "Ask for private sessions with a DGG tutor, planned around your goals.", href: "/mentorship-request" },
+      { title: "Request 1-to-1 Mentorship", description: "Ask for private sessions with a DGG tutor, planned around your goals.", href: "/mentorship-request" },
       { title: "Home: Course Catalogue", description: "Browse every published course with its modules and prices.", href: "/#enrollment-pricing" },
     ],
   },
