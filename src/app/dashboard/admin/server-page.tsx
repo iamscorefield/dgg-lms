@@ -175,14 +175,23 @@ export default async function AdminDashboardServer({
         </div>
 
         {/* Shortcuts */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-3 text-xs">
           <a
             href="/dashboard/admin/students"
             className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
           >
             <p className="font-bold text-[#512d7c] text-sm">Manage Students</p>
             <p className="text-gray-500 mt-0.5">
-              Approve, disable, message or delete
+                            Approve, disable, message or delete
+            </p>
+          </a>
+          <a
+            href="/dashboard/admin/progress"
+            className="bg-white hover:border-[#512d7c] border border-slate-100 rounded-2xl p-4 shadow-xs transition"
+          >
+            <p className="font-bold text-[#512d7c] text-sm">Learning Progress</p>
+            <p className="text-gray-500 mt-0.5">
+              See how far each student and teen has got, live
             </p>
           </a>
           <a

@@ -24,7 +24,8 @@ export type LearnerCourse = {
   lessonsRead: number;
   totalLessons: number;
   status: "completed" | "in_progress" | "not_started";
-  enrolled: boolean;
+    enrolled: boolean; // paid (or free) enrolment
+  paymentPending: boolean; // clicked Pay but the payment never went through
   lastActive: string | null;
 };
 
@@ -109,17 +110,23 @@ export async function loadLearnerProgress(db: SupabaseClient<Database>): Promise
   // Progress rows grouped by learner.
   const progressBy = new Map<string, typeof progress>();
   for (const p of progress) (progressBy.get(p.user_id) ?? progressBy.set(p.user_id, []).get(p.user_id)!).push(p);
+    // Only paid rows are real enrolments; "pending" means they opened the payment but didn't finish.
   const enrolledBy = new Map<string, Set<number>>();
+  const pendingBy = new Map<string, Set<number>>();
   for (const e of enrollments) {
-    if (e.payment_status === "failed" || e.course_id == null) continue;
-    (enrolledBy.get(e.student_id) ?? enrolledBy.set(e.student_id, new Set()).get(e.student_id)!).add(e.course_id);
+    if (e.course_id == null) continue;
+    const target = e.payment_status === "paid" ? enrolledBy : e.payment_status === "pending" ? pendingBy : null;
+    if (!target) continue;
+    (target.get(e.student_id) ?? target.set(e.student_id, new Set()).get(e.student_id)!).add(e.course_id);
   }
 
   const isTeenCourse = (t: string | null) => String(t ?? "").startsWith("teen_");
 
   function coursesFor(userId: string, teen: boolean): LearnerCourse[] {
     const rows = progressBy.get(userId) ?? [];
-    const enrolled = enrolledBy.get(userId) ?? new Set<number>();
+        const enrolled = enrolledBy.get(userId) ?? new Set<number>();
+    const pending = pendingBy.get(userId) ?? new Set<number>();
+
     const perCourse = new Map<number, { score: number; done: number; read: number; last: string | null }>();
     for (const p of rows) {
       const meta = moduleMeta.get(p.module_id);
@@ -141,7 +148,8 @@ export async function loadLearnerProgress(db: SupabaseClient<Database>): Promise
       if (isTeenCourse(c.course_type) !== teen) continue;
       const started = perCourse.get(c.id);
       const isEnrolled = enrolled.has(c.id) || (teen && c.course_type === "teen_free");
-      if (!started && !isEnrolled) continue;
+            const isPending = !isEnrolled && pending.has(c.id);
+      if (!started && !isEnrolled && !isPending) continue;
       const totalModules = byCourse.get(c.id)?.length ?? 0;
       const doneModules = Math.min(started?.done ?? 0, totalModules);
       const pct =
@@ -156,7 +164,9 @@ export async function loadLearnerProgress(db: SupabaseClient<Database>): Promise
         lessonsRead: started?.read ?? 0,
         totalLessons: lessonsInCourse.get(c.id) ?? 0,
         status: totalModules > 0 && doneModules === totalModules ? "completed" : started ? "in_progress" : "not_started",
-        enrolled: isEnrolled,
+                enrolled: isEnrolled,
+        paymentPending: isPending,
+
         lastActive: started?.last ?? null,
       });
     }

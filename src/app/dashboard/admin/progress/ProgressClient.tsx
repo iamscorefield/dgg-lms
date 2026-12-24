@@ -45,14 +45,27 @@ const PKG_ORDER: PackageKey[] = ["free", "prep", "business", "main", "teen_free"
 type Kind = "all" | "student" | "teen";
 type Sort = "recent" | "high" | "low" | "name";
 
-export default function ProgressClient({ learners, loadedAt }: { learners: Learner[]; loadedAt: string }) {
+export default function ProgressClient({
+  learners,
+  loadedAt,
+  initialQuery = "",
+}: {
+  learners: Learner[];
+  loadedAt: string;
+  initialQuery?: string;
+}) {
   const router = useRouter();
   const [kind, setKind] = useState<Kind>("all");
   const [pkg, setPkg] = useState<"all" | PackageKey>("all");
-  const [q, setQ] = useState("");
+    const [q, setQ] = useState(initialQuery);
   const [sort, setSort] = useState<Sort>("recent");
   const [live, setLive] = useState(true);
-  const [open, setOpen] = useState<Set<string>>(new Set());
+  // Coming from "See progress" on Manage Students: open that learner's card straight away.
+  const [open, setOpen] = useState<Set<string>>(() => {
+    const t = initialQuery.trim().toLowerCase();
+    if (!t) return new Set();
+    return new Set(learners.filter((l) => [l.email, l.name].some((v) => v && v.toLowerCase() === t)).map((l) => l.id));
+  });
 
   // Live: re-load the data from the server every 20 seconds.
   useEffect(() => {
@@ -86,7 +99,17 @@ export default function ProgressClient({ learners, loadedAt }: { learners: Learn
             .filter(Boolean)
             .some((v) => String(v).toLowerCase().includes(term))
       )
-      .map((l) => (pkg === "all" ? l : { ...l, courses: l.courses.filter((c) => c.pkg === pkg) }));
+      .map((l) => {
+        if (pkg === "all") return l;
+        // Filtered to one package: the card's bar and counts follow that package only.
+        const cs = l.courses.filter((c) => c.pkg === pkg);
+        return {
+          ...l,
+          courses: cs,
+          overallPct: cs.length ? Math.round(cs.reduce((s, c) => s + c.pct, 0) / cs.length) : 0,
+          coursesCompleted: cs.filter((c) => c.status === "completed").length,
+        };
+      });
     const by: Record<Sort, (a: Learner, b: Learner) => number> = {
       recent: (a, b) => (b.lastActive ?? "").localeCompare(a.lastActive ?? ""),
       high: (a, b) => b.overallPct - a.overallPct,
@@ -335,7 +358,7 @@ function CourseRow({ c }: { c: LearnerCourse }) {
       <p className="mt-1 text-xs text-slate-500">
         {c.doneModules} of {c.totalModules} modules done · {c.lessonsRead} of {c.totalLessons} lessons read
         {c.lastActive ? ` · last activity ${when(c.lastActive)}` : ""}
-        {!c.enrolled ? " · trying it (not enrolled)" : ""}
+                {c.paymentPending ? " · payment not finished" : !c.enrolled ? " · trying it (not enrolled)" : ""}
       </p>
     </li>
   );

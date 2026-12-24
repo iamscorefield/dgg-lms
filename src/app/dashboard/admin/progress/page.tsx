@@ -13,12 +13,12 @@ export const dynamic = "force-dynamic";
 // Kept outside the component body (render must stay pure).
 const nowIso = () => new Date().toISOString();
 
-export default async function AdminProgressPage() {
+export default async function AdminProgressPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const user = await getVerifiedUser();
   if (!user) redirect("/login");
   if ((await getRole(user.id)) !== "admin") redirect("/dashboard");
 
-  const learners = await loadLearnerProgress(createAdminClient());
+    const [learners, params] = await Promise.all([loadLearnerProgress(createAdminClient()), searchParams]);
 
   return (
     <div className="flex min-h-screen bg-slate-50">
@@ -31,7 +31,7 @@ export default async function AdminProgressPage() {
             lesson read and reaches 100% when the module quizzes are passed.
           </p>
         </div>
-        <ProgressClient learners={learners} loadedAt={nowIso()} />
+        <ProgressClient learners={learners} loadedAt={nowIso()} initialQuery={params?.q ?? ""} />
       </div>
     </div>
   );

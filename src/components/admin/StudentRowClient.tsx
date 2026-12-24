@@ -100,7 +100,7 @@ export function StudentRowClient({ student, onUpdated, selected = false, onSelec
           student.paid_enrollment_count === 1 ? "" : "s"
         }`;
 
-  const progressPercent = student.progress_percent ?? null;
+  
 
   async function handleStatusChange(nextStatus: StudentStatusValue) {
     setUpdatingStatus(true);
@@ -353,21 +353,12 @@ export function StudentRowClient({ student, onUpdated, selected = false, onSelec
             <span className="text-xs text-slate-800 font-semibold">
               {enrollmentSummary}
             </span>
-            {progressPercent !== null && (
-              <div className="flex items-center gap-2">
-                <div className="h-1.5 w-16 rounded-full bg-slate-200 overflow-hidden">
-                  <div
-                    className="h-full bg-[#512d7c]"
-                    style={{
-                      width: `${Math.max(0, Math.min(100, progressPercent))}%`,
-                    }}
-                  />
-                </div>
-                <span className="text-[10px] font-bold text-slate-500">
-                  {Math.round(Math.max(0, Math.min(100, progressPercent)))}%
-                </span>
-              </div>
-            )}
+                        <a
+              href={`/dashboard/admin/progress?q=${encodeURIComponent(student.email || student.full_name || "")}`}
+              className="text-[11px] font-bold text-[#512d7c] hover:underline"
+            >
+              See progress →
+            </a>
           </div>
         </td>
 
