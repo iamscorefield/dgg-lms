@@ -54,7 +54,7 @@ export async function POST(req: Request) {
   const { data: mod } = await db.from("course_modules").select("id, course_id, title").eq("id", moduleId).maybeSingle();
   if (!mod) return NextResponse.json({ ok: true, skipped: "no module" });
   const [{ data: course }, { data: mods }, { data: me }] = await Promise.all([
-    db.from("courses").select("id, title").eq("id", mod.course_id).maybeSingle(),
+    db.from("courses").select("id, title, course_type, is_free").eq("id", mod.course_id).maybeSingle(),
     db.from("course_modules").select("id, title, sort_order").eq("course_id", mod.course_id).order("sort_order"),
     db.from("profiles").select("full_name, email").eq("id", userId).maybeSingle(),
   ]);
@@ -62,7 +62,32 @@ export async function POST(req: Request) {
   const idx = list.findIndex((m) => m.id === moduleId);
   const n = idx + 1;
   const next = idx >= 0 ? list[idx + 1] : undefined;
-  const courseTitle = course?.title ?? "your course";
+    const courseTitle = course?.title ?? "your course";
+
+  // Paid main courses open modules by tier (same rule as the course page). If the
+  // next module isn't in their tier yet, point them to the upgrade instead of a locked page.
+  let lockedNext = false;
+  const cType = String(course?.course_type ?? "").toLowerCase();
+  const tiered =
+    next &&
+    !cType.startsWith("teen_") &&
+    !["precourse", "prep_course", "prep"].includes(cType) &&
+    !cType.includes("business") &&
+    !(course?.is_free === true || cType.includes("free") || cType.includes("resource"));
+  if (tiered) {
+    const { data: enr } = await db
+      .from("enrollments")
+      .select("access_tier, unlocked_modules")
+      .eq("student_id", userId)
+      .eq("course_id", mod.course_id)
+      .eq("payment_status", "paid")
+      .maybeSingle();
+    const tier = String(enr?.access_tier ?? "").toLowerCase();
+    const override = Number(enr?.unlocked_modules);
+    const unlocked =
+      override > 0 ? override : tier === "advance" ? Math.max(7, list.length) : tier === "standard" ? 4 : 2;
+    lockedNext = n + 1 > unlocked;
+  }
 
   // Teens: first name from the teen profile; the parent gets the email.
   const teen = guard.role === "teen";
@@ -77,10 +102,16 @@ export async function POST(req: Request) {
     }
   }
 
-  const nextLine = next
-    ? `Next up: Module ${n + 1}, ${next.title}.`
+    const nextLine = next
+    ? lockedNext
+      ? `Next up: Module ${n + 1}, ${next.title}. It's part of the next plan, so upgrade when you're ready to keep going.`
+      : `Next up: Module ${n + 1}, ${next.title}.`
     : `That was the last module, so you've finished every module in ${courseTitle}! Our team will check your work for your certificate.`;
-  const href = next ? `${siteUrl()}/dashboard/learning/${mod.course_id}/${next.id}` : `${siteUrl()}/dashboard/certificates`;
+    const href = !next
+    ? `${siteUrl()}/dashboard/certificates`
+    : lockedNext
+      ? `${siteUrl()}/dashboard/courses/${mod.course_id}?upgrade=true&tier=${n + 1 <= 4 ? "standard" : "advance"}`
+      : `${siteUrl()}/dashboard/learning/${mod.course_id}/${next.id}`;
 
   // 1) Notice in Messages (the learner).
   const now = new Date().toISOString();
@@ -125,7 +156,7 @@ export async function POST(req: Request) {
           `<br><br>${esc(nextLine)}` +
           ceoSignOff,
         button: next
-          ? { label: teen ? `Module ${n + 1} is ready` : `Start Module ${n + 1}`, href: teen ? `${siteUrl()}/family` : href }
+                    ? { label: teen ? `Module ${n + 1} is ready` : lockedNext ? `Unlock Module ${n + 1}` : `Start Module ${n + 1}`, href: teen ? `${siteUrl()}/family` : href }
           : { label: teen ? "Open DGG Academy" : "See my certificates", href: teen ? `${siteUrl()}/family` : href },
         footer: "You get this email each time a module is finished. Replies to this email are not monitored.",
       }),
