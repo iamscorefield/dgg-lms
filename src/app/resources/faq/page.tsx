@@ -84,7 +84,7 @@ export default function FAQPage() {
         },
         {
           question: "Are the courses self-paced?",
-          answer: "Yes, you learn at your own pace and can study on a computer or phone. Advanced tracks can also include live cohort sessions and one-on-one mentorship; your schedule shows any sessions booked for you."
+          answer: "Yes, you learn at your own pace and can study on a computer or phone. Advanced tracks can also include live cohort sessions and 1-to-1 mentorship; your schedule shows any sessions booked for you."
         },
         {
           question: "Do I get a certificate?",

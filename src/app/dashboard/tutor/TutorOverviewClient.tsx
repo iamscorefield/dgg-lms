@@ -152,7 +152,7 @@ export default function TutorOverviewClient({
             <span>1-to-1 &amp; Group Schedule</span>
           </div>
           <p className="text-xs sm:text-sm text-gray-600">
-            Coordinate one-on-one mentorship check-ins and follow up with your
+            Coordinate 1-to-1 mentorship check-ins and follow up with your
             students in the peer group forum.
           </p>
           <div className="flex flex-wrap gap-2.5 pt-1">

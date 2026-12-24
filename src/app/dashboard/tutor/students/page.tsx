@@ -15,6 +15,7 @@ import {
   Users,
 } from "lucide-react";
 import { errorMessage } from "@/lib/errors";
+import { loadMyCourseProgress, type CourseProgress } from "@/lib/course-progress";
 
 type AssignedStudentRow = {
   assignment_id: number;
@@ -27,9 +28,10 @@ type AssignedStudentRow = {
   payment_status: string | null;
   access_tier: string | null;
   unlocked_modules: number | null;
-  student_name: string;
+    student_name: string;
   student_email: string;
   course_title: string;
+  is_teen: boolean;
 };
 
 type SessionRecord = {
@@ -57,6 +59,8 @@ export default function TutorAssignedStudentsPage() {
   const [search, setSearch] = useState("");
   const [sessionFilter, setSessionFilter] = useState<"all" | "with_sessions" | "no_sessions">("all");
 
+    // Real course progress per assignment (same rule as the student and admin see).
+  const [progressByAssignment, setProgressByAssignment] = useState<Map<number, CourseProgress>>(new Map());
   const [progressStudent, setProgressStudent] =
     useState<AssignedStudentRow | null>(null);
   const [scheduleStudent, setScheduleStudent] =
@@ -167,13 +171,31 @@ export default function TutorAssignedStudentsPage() {
         student_name: prof?.full_name || `Student #${a.enrollment_id}`,
         // Teen Programme logins have no real email; show the programme instead.
         student_email: prof?.email?.endsWith(".invalid") ? "Teen Programme" : prof?.email || "",
-        course_title: crs?.title || `Course #${enr?.course_id ?? "—"}`,
+                course_title: crs?.title || `Course #${enr?.course_id ?? "—"}`,
+        is_teen: !!prof?.email?.endsWith(".invalid"),
       };
     });
 
     setStudents(merged);
-    setSessions((sessionsData || []) as SessionRecord[]);
+        setSessions((sessionsData || []) as SessionRecord[]);
     setLoading(false);
+
+    // Then each student's progress in the assigned course (tutors can read their own students' progress).
+    const uniq = Array.from(new Map(merged.filter((r) => r.student_id).map((r) => [`${r.student_id}:${r.is_teen}`, r])).values());
+    const lists = await Promise.all(
+      uniq.map((r) =>
+        loadMyCourseProgress(supabase, r.student_id!, r.is_teen ? "teen" : "adult")
+          .then((list) => [`${r.student_id}:${r.is_teen}`, list] as const)
+          .catch(() => [`${r.student_id}:${r.is_teen}`, [] as CourseProgress[]] as const)
+      )
+    );
+    const byKey = new Map(lists);
+    const map = new Map<number, CourseProgress>();
+    for (const r of merged) {
+      const p = byKey.get(`${r.student_id}:${r.is_teen}`)?.find((c) => c.id === r.course_id);
+      if (p) map.set(r.assignment_id, p);
+    }
+    setProgressByAssignment(map);
   }
 
   useLoadOnMount(loadAssignedData);
@@ -395,17 +417,34 @@ export default function TutorAssignedStudentsPage() {
                       {row.course_title}
                     </p>
                     <p className="text-xs text-gray-500 mb-3">
-                      {row.notes || "One-on-one mentorship & support"}
+                      {row.notes || "1-to-1 mentorship & support"}
                     </p>
 
+                                        {(() => {
+                      const p = progressByAssignment.get(row.assignment_id);
+                      return (
+                        <div className="mb-3">
+                          <div className="flex items-center justify-between text-[11px] font-semibold text-gray-600 mb-1">
+                            <span>{p ? `${p.doneModules} of ${p.totalModules} modules done` : "Progress loading…"}</span>
+                            <span className="text-[#512d7c] font-bold">{p ? `${p.pct}%` : ""}</span>
+                          </div>
+                          <div className="h-2 w-full rounded-full bg-gray-100 overflow-hidden">
+                            <div
+                              className={`h-full rounded-full transition-all duration-500 ${p?.status === "completed" ? "bg-emerald-500" : "bg-[#512d7c]"}`}
+                              style={{ width: `${p?.pct ?? 0}%` }}
+                            />
+                          </div>
+                        </div>
+                      );
+                    })()}
                     <div className="flex flex-wrap items-center gap-3 text-xs text-gray-600 bg-gray-50 rounded-xl p-3 mb-4">
                       <span className="inline-flex items-center gap-1 font-medium">
                         <BookOpen className="w-3.5 h-3.5 text-[#512d7c]" />
-                        {row.unlocked_modules ?? 0} modules unlocked
+                                                {row.access_tier ? `${row.unlocked_modules ?? 0} modules unlocked` : "All modules open"}
                       </span>
                       <span className="inline-flex items-center gap-1 font-medium">
                         <Calendar className="w-3.5 h-3.5 text-[#f2b42c]" />
-                        {rowSessions.length} session(s)
+                                                {rowSessions.length} session{rowSessions.length === 1 ? "" : "s"}
                       </span>
                     </div>
                   </div>
@@ -460,17 +499,43 @@ export default function TutorAssignedStudentsPage() {
                 </button>
               </div>
 
+                            {(() => {
+                const p = progressByAssignment.get(progressStudent.assignment_id);
+                if (!p) return <p className="text-xs text-gray-500">Progress is loading or not available yet.</p>;
+                return (
+                  <div className="p-4 rounded-xl border border-gray-100 bg-gray-50 space-y-2">
+                    <div className="flex items-center justify-between text-xs font-semibold text-gray-700">
+                      <span>
+                        {p.status === "completed" ? "Completed" : p.status === "in_progress" ? "In progress" : "Not started yet"}
+                      </span>
+                      <span className="text-lg font-black text-[#512d7c]">{p.pct}%</span>
+                    </div>
+                    <div className="h-2.5 w-full rounded-full bg-white border border-gray-100 overflow-hidden">
+                      <div
+                        className={`h-full rounded-full ${p.status === "completed" ? "bg-emerald-500" : "bg-[#512d7c]"}`}
+                        style={{ width: `${p.pct}%` }}
+                      />
+                    </div>
+                    <p className="text-[11px] text-gray-500">
+                      {p.doneModules} of {p.totalModules} modules done · {p.lessonsRead} lesson{p.lessonsRead === 1 ? "" : "s"} read.
+                      The bar moves with each lesson and reaches 100% when every module quiz is passed.
+                    </p>
+                  </div>
+                );
+              })()}
+
               <div className="grid grid-cols-2 gap-3 text-xs">
                 <div className="p-3.5 rounded-xl bg-purple-50/60 border border-purple-100">
                   <p className="text-gray-500">Modules Unlocked</p>
                   <p className="text-lg font-bold text-[#512d7c] mt-0.5">
-                    {progressStudent.unlocked_modules ?? 0}
+                                        {progressStudent.access_tier ? progressStudent.unlocked_modules ?? 0 : "All"}
+
                   </p>
                 </div>
                 <div className="p-3.5 rounded-xl bg-amber-50/60 border border-amber-100">
                   <p className="text-gray-500">Enrollment Tier</p>
                   <p className="text-sm font-bold text-gray-900 mt-1 uppercase">
-                    {progressStudent.access_tier || "Standard"}
+                                        {progressStudent.access_tier || "Full course"}
                   </p>
                 </div>
               </div>
@@ -513,7 +578,7 @@ export default function TutorAssignedStudentsPage() {
                               </p>
                             )}
                           </div>
-                          <span className="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white border text-[#512d7c] shrink-0">
+                                                    <span className="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white border text-[#512d7c] shrink-0 capitalize">
                             {s.status}
                           </span>
                         </div>

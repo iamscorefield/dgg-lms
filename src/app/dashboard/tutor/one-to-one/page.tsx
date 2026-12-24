@@ -253,7 +253,7 @@ export default function TutorOneToOnePage() {
             1-to-1 Sessions
           </h1>
           <p className="text-sm text-gray-600 mt-1">
-            Manage your assigned one-on-one students, update mentorship notes,
+            Manage your assigned 1-to-1 students, update mentorship notes,
             and schedule or complete live sessions.
           </p>
         </div>

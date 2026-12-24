@@ -21,7 +21,7 @@ const featureSlides = [
   },
   { 
     src: "/images/feature-3.webp", 
-    alt: "One-on-One Dedicated Mentor",
+    alt: "1-to-1 Dedicated Mentor",
     label: "Model 3",
     badge: "👥 1:1 Private Mentorship Track",
     metric: "Custom Curricular Roadmaps"
