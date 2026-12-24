@@ -240,7 +240,7 @@ export default async function LearningPage(
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role={isTutorReader ? "tutor" : "student"} />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 lg:p-8">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 lg:p-8">
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-6">
             <div>

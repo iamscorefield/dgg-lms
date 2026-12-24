@@ -120,7 +120,7 @@ export default function BusinessIntroPage() {
     <div className="flex min-h-screen bg-white selection:bg-[#512d7c]/10 text-slate-800 font-sans">
       <Sidebar role={role} />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-6 lg:p-10 w-full overflow-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 w-full overflow-hidden">
         <div className="max-w-5xl mx-auto">
           
           {/* Premium Hero Banner */}

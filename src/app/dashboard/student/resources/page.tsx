@@ -34,7 +34,7 @@ export default async function StudentResourcesPage() {
     return (
       <div className="flex min-h-screen bg-gray-50">
         <Sidebar role="student" />
-        <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10 space-y-6">
+        <div className="flex-1 lg:ml-64 max-lg:pt-16! p-6 lg:p-10 space-y-6">
           <header>
             <p className="text-xs font-semibold tracking-wide text-[#f2b42c] uppercase mb-1">
               One‑to‑one support
@@ -91,7 +91,7 @@ export default async function StudentResourcesPage() {
     return (
       <div className="flex min-h-screen bg-gray-50">
         <Sidebar role="student" />
-        <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10 space-y-6">
+        <div className="flex-1 lg:ml-64 max-lg:pt-16! p-6 lg:p-10 space-y-6">
           <header>
             <p className="text-xs font-semibold tracking-wide text-[#f2b42c] uppercase mb-1">
               One‑to‑one support
@@ -149,7 +149,7 @@ export default async function StudentResourcesPage() {
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10 space-y-6">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-6 lg:p-10 space-y-6">
         {/* Header */}
         <header>
           <p className="text-xs font-semibold tracking-wide text-[#f2b42c] uppercase mb-1">
@@ -159,7 +159,7 @@ export default async function StudentResourcesPage() {
             Tutor Resources
           </h1>
           <p className="text-sm text-gray-700 max-w-2xl">
-            Access learning resources shared by the tutor(s) assigned to you for
+            Access learning resources shared by the tutors assigned to you for
             one‑to‑one sessions.
           </p>
         </header>

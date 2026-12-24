@@ -1,5 +1,6 @@
 "use client";
 
+import { courseTypeLabel } from "@/lib/course-labels";
 import { useMemo, useState } from "react";
 import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
@@ -152,7 +153,7 @@ export default function TutorClassesPage() {
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="tutor" />
 
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-6">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-6">
         {/* Header & Search */}
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           <div>
@@ -300,7 +301,7 @@ export default function TutorClassesPage() {
                   <div className="flex items-center justify-between text-xs text-gray-600 bg-gray-50 rounded-xl px-3.5 py-2.5">
                     <span className="inline-flex items-center gap-1.5 font-semibold">
                       <Users className="w-3.5 h-3.5 text-[#512d7c]" />
-                      {course.studentCount} assigned learner(s)
+                      {course.studentCount} assigned learner{course.studentCount === 1 ? "" : "s"}
                     </span>
                     {typeof course.price === "number" && course.price > 0 && (
                       <span className="font-bold text-gray-800">
@@ -358,7 +359,7 @@ export default function TutorClassesPage() {
                   >
                     <span className="truncate">{c.title}</span>
                     <span className="shrink-0 text-[10px] uppercase tracking-wide text-slate-400">
-                      {String(c.course_type || "").replace("_", " ")}
+                      {courseTypeLabel(c.course_type, "")}
                     </span>
                   </a>
                 </li>

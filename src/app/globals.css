@@ -138,11 +138,9 @@ html[data-embed="1"] .site-main {
 .dgg-auth-in { animation: dgg-auth-in 0.35s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .dgg-auth-in { animation: none; } }
 
-/* Book a call: slides up as a sheet on phones, fades in as a card on laptops. */
-@keyframes dgg-sheet-up { from { transform: translateY(100%); } to { transform: none; } }
-@keyframes dgg-pop-in { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: none; } }
+/* Book a call: pops in as a centred card. */
+@keyframes dgg-pop-in { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: none; } }
 @keyframes dgg-fade { from { opacity: 0; } to { opacity: 1; } }
-.dgg-sheet-in { animation: dgg-sheet-up 0.32s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.dgg-sheet-in { animation: dgg-pop-in 0.25s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 .dgg-fade-in { animation: dgg-fade 0.2s ease-out both; }
-@media (min-width: 640px) { .dgg-sheet-in { animation-name: dgg-pop-in; animation-duration: 0.25s; } }
 @media (prefers-reduced-motion: reduce) { .dgg-sheet-in, .dgg-fade-in { animation: none; } }

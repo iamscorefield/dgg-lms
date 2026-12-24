@@ -249,7 +249,7 @@ export default function StudentProfilePage() {
     return (
       <div className="flex min-h-screen bg-[#faf9fc]">
         <Sidebar role="student" />
-        <div className="flex-1 lg:ml-64 max-lg:pt-16 p-10 font-mono text-xs uppercase tracking-widest text-[#512d7c] animate-pulse">
+        <div className="flex-1 lg:ml-64 max-lg:pt-16! p-10 font-mono text-xs uppercase tracking-widest text-[#512d7c] animate-pulse">
           Retrieving academic profile records...
         </div>
       </div>
@@ -260,7 +260,7 @@ export default function StudentProfilePage() {
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-8 lg:p-10 space-y-8 overflow-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-8 lg:p-10 space-y-8 overflow-hidden">
         
         {/* Banner Title Grid */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-slate-200/60 text-left">

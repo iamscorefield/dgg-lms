@@ -44,7 +44,7 @@ export default async function TeenCertificatesPage() {
   return (
     <div className="flex min-h-screen bg-[#f8f5fc]">
       <Sidebar role="teen" />
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 space-y-6">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 space-y-6">
         <div className="pt-12 lg:pt-0">
           <Link href="/dashboard/teen" className="text-sm text-[#512d7c] underline">
             ← My learning

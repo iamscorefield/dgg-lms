@@ -1,3 +1,4 @@
+import { courseTypeLabel, progressStatusLabel } from "@/lib/course-labels";
 import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import ChatPopup from "@/components/ChatPopup";
@@ -84,7 +85,7 @@ export default async function StudentDashboard() {
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased selection:bg-[#512d7c]/10">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
         {/* Top Navigation Row Context */}
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-200/60">
           <form action="/dashboard/courses" method="GET" className="relative w-full max-w-xl group">
@@ -255,9 +256,7 @@ export default async function StudentDashboard() {
                       <div className="space-y-3">
                         <div className="flex items-center justify-between">
                           <span className="text-[9px] font-mono font-black text-white bg-[#512d7c] px-2 py-0.5 rounded-md uppercase tracking-wider">
-                            {enrollment.courses?.course_type
-                              ? enrollment.courses.course_type.replace("_", " ")
-                              : "Course"}
+                            {courseTypeLabel(enrollment.courses?.course_type)}
                           </span>
                           <span
                             className={`text-[9px] font-black font-mono uppercase ${
@@ -266,7 +265,7 @@ export default async function StudentDashboard() {
                                 : "text-amber-500"
                             }`}
                           >
-                            {progressState.status.replace("_", " ")}
+                            {progressStatusLabel(progressState.status)}
                           </span>
                         </div>
                         <h3 className="text-base font-black text-slate-900 tracking-tight leading-snug">

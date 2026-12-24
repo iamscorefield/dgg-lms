@@ -41,7 +41,7 @@ export default function InProgressPage() {
     return (
       <div className="flex min-h-screen bg-[#faf9fc]">
         <Sidebar role="student" />
-        <div className="flex-1 lg:ml-64 max-lg:pt-16 p-10 font-mono text-xs uppercase tracking-widest text-[#512d7c] animate-pulse text-left">
+        <div className="flex-1 lg:ml-64 max-lg:pt-16! p-10 font-mono text-xs uppercase tracking-widest text-[#512d7c] animate-pulse text-left">
           Loading your progress...
         </div>
       </div>
@@ -52,7 +52,7 @@ export default function InProgressPage() {
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-8 lg:p-10 space-y-8 text-left">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-8 lg:p-10 space-y-8 text-left">
         <div>
           <h1 className="text-3xl font-black text-[#512d7c] tracking-tight uppercase">Courses In Progress</h1>
           <p className="text-xs sm:text-sm font-medium text-slate-400 mt-0.5">

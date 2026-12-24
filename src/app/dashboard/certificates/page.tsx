@@ -196,7 +196,7 @@ export default function CertificatesPage() {
     return (
       <div className="flex min-h-screen bg-white">
         <Sidebar role="student" />
-        <div className="flex-1 lg:ml-64 max-lg:pt-16 p-10 text-left font-black text-xs uppercase tracking-widest text-[#512d7c] font-mono animate-pulse">
+        <div className="flex-1 lg:ml-64 max-lg:pt-16! p-10 text-left font-black text-xs uppercase tracking-widest text-[#512d7c] font-mono animate-pulse">
           Loading your certificates...
         </div>
       </div>
@@ -207,7 +207,7 @@ export default function CertificatesPage() {
     <div className="flex min-h-screen bg-[#fcfbfe] text-slate-800 font-sans selection:bg-[#512d7c]/10">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-8 lg:p-12 w-full overflow-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-8 lg:p-12 w-full overflow-hidden">
         <div className="max-w-7xl mx-auto space-y-10">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-6 border-b border-slate-200/60">
             <div className="text-left">

@@ -170,7 +170,7 @@ export default function AdminMessagesPage() {
   return (
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="admin" />
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-5">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-5">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div>
             <h1 className="text-2xl sm:text-3xl font-black text-[#512d7c] tracking-tight">Messages</h1>

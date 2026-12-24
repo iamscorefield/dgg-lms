@@ -142,16 +142,15 @@ export default function ConsultationPopup({
 
       {open && (
         <div
-                    className="dgg-fade-in fixed inset-0 z-[10000] flex items-end sm:items-center justify-center bg-black/50 p-0 sm:p-4"
+          className="dgg-fade-in fixed inset-0 z-[10000] flex items-center justify-center bg-black/50 p-4"
           role="dialog"
           aria-modal="true"
           aria-labelledby="consult-title"
           onClick={(e) => e.target === e.currentTarget && setOpen(false)}
         >
-                    {/* Phones: a sheet that slides up and fits the visible screen. Laptops: a centred card. */}
-          <div className="dgg-sheet-in relative flex w-full flex-col overflow-hidden bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl sm:max-w-2xl max-h-[88dvh] sm:max-h-[90vh]">
-            <div className="relative shrink-0 bg-gradient-to-br from-[#512d7c] to-[#30164c] text-white px-5 pt-3 pb-4 sm:px-6 sm:pt-7 sm:pb-6">
-              <span aria-hidden="true" className="mx-auto mb-3 block h-1.5 w-10 rounded-full bg-white/30 sm:hidden" />
+          {/* A centred card with all its corners showing: about half the screen on phones, taller on laptops. */}
+          <div className="dgg-sheet-in relative flex w-full max-w-md sm:max-w-2xl flex-col overflow-hidden bg-white rounded-3xl shadow-2xl max-h-[55dvh] min-h-[340px] sm:max-h-[90vh]">
+            <div className="relative shrink-0 bg-gradient-to-br from-[#512d7c] to-[#30164c] text-white px-5 pt-4 pb-3.5 sm:px-6 sm:pt-7 sm:pb-6">
               <button
                 type="button"
                 onClick={() => setOpen(false)}
@@ -164,7 +163,7 @@ export default function ConsultationPopup({
               <h2 id="consult-title" className="text-lg sm:text-2xl font-extrabold mt-1 pr-10 leading-snug">
                 Not sure which course is right for you?
               </h2>
-              <p className="text-xs sm:text-sm text-white/80 mt-1.5 sm:mt-2">
+              <p className="hidden sm:block text-sm text-white/80 mt-2">
                 Book a <strong>free call</strong> with a DGG Academy advisor. We&apos;ll learn about your goals and recommend
                 the best path for you.
               </p>
@@ -190,7 +189,7 @@ export default function ConsultationPopup({
                 </button>
               </div>
             ) : (
-                            <form onSubmit={submit} className="px-4 pt-4 sm:px-6 sm:pt-6 space-y-4 sm:space-y-5">
+              <form onSubmit={submit} className="px-4 pt-4 sm:px-6 sm:pt-6 space-y-4 sm:space-y-5">
                 {/* honeypot */}
                 <input type="text" name="website" value={form.website} onChange={set("website")} className="hidden" tabIndex={-1} autoComplete="off" />
 
@@ -287,8 +286,8 @@ export default function ConsultationPopup({
 
                 {error && <p className="text-sm font-semibold text-red-600 bg-red-50 border border-red-200 rounded-xl p-3">{error}</p>}
 
-                                {/* Buttons stay in reach at the bottom while the form scrolls. */}
-                <div className="sticky bottom-0 -mx-4 sm:mx-0 flex flex-col-reverse sm:flex-row gap-2 sm:gap-3 border-t border-gray-100 sm:border-0 bg-white px-4 sm:px-0 pt-3 sm:pt-4 pb-[max(env(safe-area-inset-bottom),0.75rem)] sm:pb-6">
+                {/* Laptops: buttons stay in reach while the form scrolls. Phones: they come at the end of the form. */}
+                <div className="sm:sticky sm:bottom-0 flex flex-col-reverse sm:flex-row gap-2 sm:gap-3 bg-white pt-2 sm:pt-4 pb-4 sm:pb-6">
                   <button type="button" onClick={() => setOpen(false)} className="flex-1 py-2.5 sm:py-3 rounded-full border border-gray-300 text-sm sm:text-base text-gray-700 font-semibold hover:bg-gray-50 cursor-pointer">
                     No thanks, continue to sign up
                   </button>

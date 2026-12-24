@@ -193,7 +193,7 @@ export default function AdminCommunityPage() {
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="admin" />
 
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-8">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-8">
         <div>
           <p className="text-xs font-bold uppercase tracking-wider text-[#f2b42c] mb-1">
             Platform Forum Governance

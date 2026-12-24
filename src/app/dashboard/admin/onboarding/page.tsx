@@ -189,7 +189,7 @@ function OnboardingTracker() {
   return (
     <div className="min-h-screen bg-slate-50 flex">
       <Sidebar role="admin" />
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-6">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-6">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
           <div>
             <h1 className="text-2xl sm:text-3xl font-black text-[#512d7c]">Onboarding Tracker</h1>

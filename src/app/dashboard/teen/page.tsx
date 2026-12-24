@@ -45,7 +45,7 @@ export default async function TeenDashboard() {
   return (
     <div className="flex min-h-screen bg-[#f8f5fc]">
       <Sidebar role="teen" />
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 space-y-6">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 space-y-6">
         <header className="flex flex-wrap items-center gap-4 pt-12 lg:pt-0">
           <span className="h-16 w-16 rounded-2xl bg-[#512d7c]/10 flex items-center justify-center text-4xl">
             {AVATAR_EMOJI[teen.avatar] ?? "🦉"}

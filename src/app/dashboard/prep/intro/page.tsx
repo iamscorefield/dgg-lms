@@ -122,7 +122,7 @@ export default function PrepIntroPage() {
       <Sidebar role={role} />
 
       {/* Main Container Workspace */}
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-6 lg:p-10 w-full overflow-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 w-full overflow-hidden">
         <div className="max-w-5xl mx-auto">
           
           {/* Premium Hero Banner Card Layout */}

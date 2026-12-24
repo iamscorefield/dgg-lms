@@ -1,3 +1,4 @@
+import { courseTypeLabel } from "@/lib/course-labels";
 import Sidebar from "@/components/Sidebar";
 import { createServer } from "@/lib/supabase-server";
 import { loadMyCourseProgress } from "@/lib/course-progress";
@@ -32,7 +33,7 @@ export default async function StudentCoursesPage() {
     <div className="flex min-h-screen bg-[#faf9fc] font-sans selection:bg-[#512d7c]/10 text-slate-800 antialiased">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
         
         {/* Modern Top Header Row Navigation Accent */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200/60">
@@ -90,7 +91,7 @@ export default async function StudentCoursesPage() {
                     {/* Badge Meta Flags Header Row */}
                     <div className="flex items-center justify-between w-full">
                       <span className="text-[9px] font-mono font-black text-white bg-[#512d7c] px-2.5 py-0.5 rounded-md uppercase tracking-wider shadow-3xs">
-                        {targetCourse.course_type ? targetCourse.course_type.replace("_", " ") : "Core Module"}
+                        {courseTypeLabel(targetCourse.course_type)}
                       </span>
                       
                       <div className="flex items-center gap-1">

@@ -70,7 +70,7 @@ export default async function PreCourseDetailPage(
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-6 lg:p-10">
         <div className="max-w-4xl mx-auto space-y-6">
           {/* Breadcrumb / back link */}
           <div className="flex items-center justify-between text-xs text-gray-600 mb-2">

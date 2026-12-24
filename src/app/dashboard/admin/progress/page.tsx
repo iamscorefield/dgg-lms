@@ -23,7 +23,7 @@ export default async function AdminProgressPage({ searchParams }: { searchParams
   return (
     <div className="flex min-h-screen bg-slate-50">
       <Sidebar role="admin" />
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-6 lg:p-10 space-y-6 min-w-0">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 space-y-6 min-w-0">
         <div>
           <h1 className="text-3xl font-extrabold text-[#512d7c]">Learning Progress</h1>
           <p className="text-sm text-slate-600 mt-1 max-w-3xl">

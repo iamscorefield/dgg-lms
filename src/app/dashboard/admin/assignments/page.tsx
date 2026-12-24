@@ -176,7 +176,7 @@ export default async function AdminAssignmentsPage({
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="admin" />
 
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden">
         <h1 className="text-2xl sm:text-3xl font-bold text-[#512d7c] mb-2">
           Assign Tutors &amp; 1‑to‑1
         </h1>

@@ -36,7 +36,7 @@ export default async function StudentProgressPage() {
     <div className="flex min-h-screen bg-gray-50 text-slate-800">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-4 sm:p-6 lg:p-10 space-y-8">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 space-y-8">
         
         {/* Title Header Section */}
         <div className="text-left">

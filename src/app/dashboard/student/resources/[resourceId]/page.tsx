@@ -155,7 +155,7 @@ export default async function StudentResourceDetailPage(
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16 p-6 lg:p-10">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-6 lg:p-10">
         <div className="max-w-5xl mx-auto space-y-8">
           {/* Breadcrumb */}
           <div className="flex items-center justify-between text-[11px] text-gray-500">

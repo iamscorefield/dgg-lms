@@ -79,7 +79,7 @@ export default async function TutorResourcesPage() {
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="tutor" />
 
-      <div className="flex-1 lg:ml-64 p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-8 text-left">
+      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-8 text-left">
         {/* Page Header */}
         <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-xs">
           <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c] mb-1">

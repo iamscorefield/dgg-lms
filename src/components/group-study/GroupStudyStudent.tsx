@@ -24,7 +24,8 @@ export function formatWhen(date: string, time: string, hours: number) {
   const d = new Date(`${date}T${time}`);
   const day = d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
   const t = d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
-  return `${day} · ${t} · ${hours}h`;
+    // Times are entered and stored as Nigeria time.
+  return `${day} · ${t} Nigeria time · ${hours}h`;
 }
 
 function todayIso() {
@@ -256,7 +257,8 @@ export default function GroupStudyStudent() {
           </label>
           <div className="grid grid-cols-2 gap-3">
             <label className="text-xs font-bold text-slate-700 space-y-1">
-              Start time
+                            Start time (Nigeria time)
+
               <input
                 type="time"
                 value={form.time}
