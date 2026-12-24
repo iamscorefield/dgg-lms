@@ -32,7 +32,7 @@ export default async function TutorTeensPage() {
     <div className="flex min-h-screen bg-slate-50">
       <Sidebar role="tutor" />
       <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 space-y-6">
-        <h1 className="text-3xl font-extrabold text-[#512d7c] pt-12 lg:pt-0">Teen Programme</h1>
+        <h1 className="text-3xl font-extrabold text-[#512d7c]">Teen Programme</h1>
         {!cleared ? (
           <section className="bg-white rounded-2xl shadow-sm p-6 text-gray-700">
             You need a current safeguarding clearance from DGG before you can teach Teen Programme learners. Please

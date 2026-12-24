@@ -25,7 +25,7 @@ export default async function TutorTeenClassPage({ params }: { params: Promise<{
     <div className="flex min-h-screen bg-slate-50">
       <Sidebar role="tutor" />
       <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 space-y-4">
-        <div className="pt-12 lg:pt-0">
+        <div>
           <Link href="/dashboard/tutor/teens" className="text-sm text-[#512d7c] underline">
             ← Teen Programme
           </Link>

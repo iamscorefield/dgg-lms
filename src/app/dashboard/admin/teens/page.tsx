@@ -183,7 +183,7 @@ export default async function AdminTeensPage() {
     <div className="flex min-h-screen bg-slate-50">
       <Sidebar role="admin" />
       <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 space-y-8 min-w-0">
-        <h1 className="text-3xl font-extrabold text-[#512d7c] pt-12 lg:pt-0">Teen Programme</h1>
+        <h1 className="text-3xl font-extrabold text-[#512d7c]">Teen Programme</h1>
         <div className="flex flex-wrap gap-3 text-sm">
           <span className="px-4 py-2 rounded-full bg-amber-100 text-amber-900 font-semibold">
             Waiting for approval: {rows.filter((r) => r.status === "pending").length}

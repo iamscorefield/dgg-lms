@@ -37,7 +37,7 @@ export default async function AdminEnquiriesPage() {
     <div className="flex min-h-screen bg-slate-50">
       <Sidebar role="admin" />
       <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 space-y-8 min-w-0">
-        <div className="pt-12 lg:pt-0">
+        <div>
           <h1 className="text-3xl font-extrabold text-[#512d7c]">Enquiries</h1>
           <p className="text-sm text-slate-600 mt-1">
             Messages from the Contact page and mentorship requests. Each one is also emailed to the team.
