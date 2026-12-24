@@ -2,14 +2,12 @@ import "server-only";
 // Learning progress for every student and Teen Programme learner, for the
 // admin "Learning Progress" page. Uses the admin (service) client.
 //
-// How a course's percentage is worked out (per module, then averaged):
-//   - module done (all lessons + its quiz passed)          → 100%
-//   - lessons all read, quiz not passed yet                → 85%
-//   - part-way through the lessons                         → lessons read ÷ lessons × 85%
-// So the bar moves with every lesson, and only reaches 100% when the quizzes
-// are passed (the same "done" rule the certificates use).
+// Percentages use the site-wide rule in progress-rule.ts, so admins see the
+// same number the student, teen and parent see.
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { Database } from "./database.types";
+import { bundleCovers, coursePct, scoreModule } from "./progress-rule";
+
 
 import type { PackageKey } from "./admin-progress-labels";
 export type { PackageKey } from "./admin-progress-labels";
@@ -75,7 +73,7 @@ export async function loadLearnerProgress(db: SupabaseClient<Database>): Promise
     ),
     allRows((a, b) => db.from("enrollments").select("student_id, course_id, payment_status").order("id").range(a, b)),
     allRows((a, b) =>
-      db.from("profiles").select("id, full_name, email, status, created_at").eq("role", "student").order("created_at").range(a, b)
+      db.from("profiles").select("id, full_name, email, status, created_at, prep_paid, business_paid").eq("role", "student").order("created_at").range(a, b)
     ),
     db.from("teen_profiles").select("user_id, parent_id, first_name, last_name, username, status, created_at"),
   ]);
@@ -122,7 +120,8 @@ export async function loadLearnerProgress(db: SupabaseClient<Database>): Promise
 
   const isTeenCourse = (t: string | null) => String(t ?? "").startsWith("teen_");
 
-  function coursesFor(userId: string, teen: boolean): LearnerCourse[] {
+    type Flags = { prep_paid: boolean | null; business_paid: boolean | null } | null;
+  function coursesFor(userId: string, teen: boolean, flags: Flags): LearnerCourse[] {
     const rows = progressBy.get(userId) ?? [];
         const enrolled = enrolledBy.get(userId) ?? new Set<number>();
     const pending = pendingBy.get(userId) ?? new Set<number>();
@@ -131,10 +130,8 @@ export async function loadLearnerProgress(db: SupabaseClient<Database>): Promise
     for (const p of rows) {
       const meta = moduleMeta.get(p.module_id);
       if (!meta) continue;
-      const n = lessonsIn(meta.courseId, meta.position);
-      const done = p.lessons_completed && p.assessments_completed;
-      const read = p.lessons_completed ? n : Math.min(p.current_lesson_index ?? 0, n);
-      const score = done ? 1 : p.lessons_completed ? 0.85 : n > 0 ? (read / n) * 0.85 : 0;
+            const { done, read, score } = scoreModule(p, lessonsIn(meta.courseId, meta.position));
+
       const c = perCourse.get(meta.courseId) ?? { score: 0, done: 0, read: 0, last: null };
       c.score += score;
       c.done += done ? 1 : 0;
@@ -147,13 +144,13 @@ export async function loadLearnerProgress(db: SupabaseClient<Database>): Promise
     for (const c of courses.data ?? []) {
       if (isTeenCourse(c.course_type) !== teen) continue;
       const started = perCourse.get(c.id);
-      const isEnrolled = enrolled.has(c.id) || (teen && c.course_type === "teen_free");
+      const isEnrolled =
+        enrolled.has(c.id) || (teen && c.course_type === "teen_free") || (!teen && bundleCovers(c.course_type, flags));
             const isPending = !isEnrolled && pending.has(c.id);
       if (!started && !isEnrolled && !isPending) continue;
       const totalModules = byCourse.get(c.id)?.length ?? 0;
       const doneModules = Math.min(started?.done ?? 0, totalModules);
-      const pct =
-        totalModules === 0 ? 0 : doneModules === totalModules ? 100 : Math.min(99, Math.round(((started?.score ?? 0) / totalModules) * 100));
+            const pct = coursePct(started?.score ?? 0, doneModules, totalModules);
       list.push({
         id: c.id,
         title: c.title,
@@ -188,7 +185,7 @@ export async function loadLearnerProgress(db: SupabaseClient<Database>): Promise
 
   const out: Learner[] = [];
   for (const s of students) {
-    const cs = coursesFor(s.id, false);
+    const cs = coursesFor(s.id, false, s);
     out.push({
       id: s.id,
       kind: "student",
@@ -204,7 +201,7 @@ export async function loadLearnerProgress(db: SupabaseClient<Database>): Promise
     });
   }
   for (const t of teens.data ?? []) {
-    const cs = coursesFor(t.user_id, true);
+    const cs = coursesFor(t.user_id, true, null);
     out.push({
       id: t.user_id,
       kind: "teen",
