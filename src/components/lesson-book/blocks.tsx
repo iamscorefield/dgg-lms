@@ -5,7 +5,7 @@
 // table, code, video) keep working; the newer ones give lessons a richer,
 // textbook feel. Unknown block types are skipped.
 
-import { useState } from "react";
+import { createContext, useContext, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import {
   BookMarked,
   Check,
@@ -183,18 +183,72 @@ function CodeBlock({ text }: { text: string }) {
   );
 }
 
+/** Set by the lesson page: called once when the learner has watched the video (80% or to the end). */
+export const VideoWatchContext = createContext<(() => void) | null>(null);
+
+const WATCHED_SHARE = 0.8;
+const noSubscribe = () => () => {};
+
 export function VideoBlock({ code, caption }: { code: string; caption?: string }) {
+  const onWatched = useContext(VideoWatchContext);
+  const frame = useRef<HTMLIFrameElement>(null);
+  // This page's origin, for YouTube's embed API (empty on the server).
+  const origin = useSyncExternalStore(noSubscribe, () => window.location.origin, () => "");
+
+  // YouTube's embed API: once we say we're listening, the player posts its time and state.
+  useEffect(() => {
+    if (!onWatched) return;
+    let done = false;
+    let duration = 0; // YouTube sends the length once, then only the time
+    const onMessage = (e: MessageEvent) => {
+      if (done || e.source !== frame.current?.contentWindow || !/^https:\/\/(www\.)?youtube(-nocookie)?\.com$/.test(e.origin)) return;
+      let data: { event?: string; info?: { currentTime?: number; duration?: number; playerState?: number } | number };
+      try {
+        data = typeof e.data === "string" ? JSON.parse(e.data) : e.data;
+      } catch {
+        return;
+      }
+      const info = data?.info;
+      const ended = data?.event === "onStateChange" ? info === 0 : typeof info === "object" && info?.playerState === 0;
+      if (typeof info === "object" && info?.duration) duration = info.duration;
+      const far = typeof info === "object" && duration > 0 && (info?.currentTime ?? 0) / duration >= WATCHED_SHARE;
+      if (ended || far) {
+        done = true;
+        onWatched();
+      }
+    };
+    window.addEventListener("message", onMessage);
+    return () => window.removeEventListener("message", onMessage);
+  }, [onWatched]);
+
+  const listen = () => {
+    if (!onWatched) return;
+    // The player may not be ready the moment the frame loads, so say it a few times.
+    for (const ms of [0, 1000, 3000, 6000]) {
+      window.setTimeout(() => {
+        const w = frame.current?.contentWindow;
+        if (!w) return;
+        w.postMessage(JSON.stringify({ event: "listening", id: code, channel: "widget" }), "*");
+        w.postMessage(JSON.stringify({ event: "command", func: "addEventListener", args: ["onStateChange"], id: code, channel: "widget" }), "*");
+      }, ms);
+    }
+  };
+
   return (
     <figure className="my-4">
       <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-slate-900 shadow-lg ring-1 ring-black/10">
-        <iframe
-          className="absolute inset-0 h-full w-full border-0"
-          src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(code)}?rel=0&modestbranding=1`}
-          title={caption || "Lesson video"}
-          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-          loading="lazy"
-        />
+        {origin && (
+          <iframe
+            ref={frame}
+            onLoad={listen}
+            className="absolute inset-0 h-full w-full border-0"
+            src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(code)}?rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(origin)}`}
+            title={caption || "Lesson video"}
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+            loading="lazy"
+          />
+        )}
       </div>
       {caption && <figcaption className="mt-2 text-center text-xs italic text-slate-500">{caption}</figcaption>}
     </figure>

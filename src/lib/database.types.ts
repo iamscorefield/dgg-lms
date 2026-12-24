@@ -542,6 +542,20 @@ isOneToOne: false
                   Relationships: [
                     
                   ]
+                },"lesson_video_views": {
+                  Row: {
+                    "course_id": string,"lesson_number": number,"module_id": string,"user_id": string,"watched_at": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "course_id": string,"lesson_number": number,"module_id": string,"user_id"?: string,"watched_at"?: string
+                  }
+                  Update: {
+                    "course_id"?: string,"lesson_number"?: number,"module_id"?: string,"user_id"?: string,"watched_at"?: string
+                  }
+                  Relationships: [
+                    
+                  ]
                 },"mentorship_requests": {
                   Row: {
                     "created_at": string,"id": string,"learning_goal": string,"preferred_schedule": string | null,"status": string,"student_email": string,"student_name": string,"student_phone": string | null,"track_slug": string | null,"tutor_id": string | null

@@ -48,7 +48,15 @@ export async function reportableCourses(userId: string): Promise<{ kind: "studen
 export async function buildCourseReport(userId: string, courseId: number): Promise<{ title: string; text: string } | null> {
   const db = createAdminClient();
   const cid = String(courseId);
-  const [{ data: course }, { data: modules }, { data: lessons }, { data: quizzes }, { data: attempts }] = await Promise.all([
+    const [
+    { data: course },
+    { data: modules },
+    { data: lessons },
+    { data: quizzes },
+    { data: attempts },
+    { data: videoSlides },
+    { data: views },
+  ] = await Promise.all([
     db.from("courses").select("id, title").eq("id", courseId).maybeSingle(),
     db.from("course_modules").select("id, title, sort_order").eq("course_id", courseId).order("sort_order"),
     db
@@ -63,8 +71,16 @@ export async function buildCourseReport(userId: string, courseId: number): Promi
       .from("quiz_attempts")
       .select("module_id, lesson_number, score, passed")
       .eq("user_id", userId)
-      .eq("course_id", cid)
+            .eq("course_id", cid)
       .limit(2000),
+    // Lessons that have a video (a "video" block in one of their slides).
+    db
+      .from("lesson_slides")
+      .select("module_id, lesson_number")
+      .eq("course_id", cid)
+      .filter("slide_content", "cs", JSON.stringify([{ type: "video" }]))
+      .limit(5000),
+    db.from("lesson_video_views").select("module_id, lesson_number").eq("user_id", userId).eq("course_id", cid).limit(2000),
   ]);
   if (!course) return null;
 
@@ -84,7 +100,9 @@ export async function buildCourseReport(userId: string, courseId: number): Promi
     const k = String(l.module_id);
     (lessonsBy.get(k) ?? lessonsBy.set(k, []).get(k)!).push({ n: l.lesson_number, title: l.slide_title ?? "" });
   }
-  const hasQuiz = new Set((quizzes ?? []).map((q) => `${q.module_id}:${q.lesson_number}`));
+    const hasQuiz = new Set((quizzes ?? []).map((q) => `${q.module_id}:${q.lesson_number}`));
+  const hasVideo = new Set((videoSlides ?? []).map((v) => `${v.module_id}:${v.lesson_number}`));
+  const watched = new Set((views ?? []).map((v) => `${v.module_id}:${v.lesson_number}`));
   const best = new Map<string, { score: number; passed: boolean }>();
   for (const a of attempts ?? []) {
     const k = `${a.module_id}:${a.lesson_number}`;
@@ -98,7 +116,9 @@ export async function buildCourseReport(userId: string, courseId: number): Promi
   let readTotal = 0;
   let lessonTotal = 0;
   let quizTotal = 0;
-  let quizPassed = 0;
+    let quizPassed = 0;
+  let videoTotal = 0;
+  let videoWatched = 0;
   const sections: string[] = [];
 
   mods.forEach((m, i) => {
@@ -116,7 +136,9 @@ export async function buildCourseReport(userId: string, courseId: number): Promi
 
     const lines: string[] = [];
     let modQuizzes = 0;
-    let modPassed = 0;
+        let modPassed = 0;
+    let modVideos = 0;
+    let modWatched = 0;
     for (const l of ls) {
       const isRead = !!row?.lessons_completed || l.n <= (row?.current_lesson_index ?? 0);
       const key = `${pos}:${l.n}`;
@@ -129,16 +151,29 @@ export async function buildCourseReport(userId: string, courseId: number): Promi
           quiz = b ? `✓ Quiz passed (${b.score}%)` : "✓ Quiz passed";
         } else quiz = b ? `✗ Quiz tried, not passed yet (${b.score}%)` : "✗ Quiz not done yet";
       }
-      lines.push(`  Lesson ${l.n}: ${cut(l.title || `Lesson ${l.n}`, 48)}\n    ${isRead ? "✓ Read" : "✗ Not read yet"} · ${quiz}`);
+            let video = "";
+      if (hasVideo.has(key)) {
+        modVideos++;
+        if (watched.has(key)) modWatched++;
+        video = watched.has(key) ? " · ✓ Video watched" : " · ✗ Video not watched yet";
+      }
+      lines.push(`  Lesson ${l.n}: ${cut(l.title || `Lesson ${l.n}`, 48)}\n    ${isRead ? "✓ Read" : "✗ Not read yet"}${video} · ${quiz}`);
     }
     quizTotal += modQuizzes;
-    quizPassed += modPassed;
+        quizPassed += modPassed;
+    videoTotal += modVideos;
+    videoWatched += modWatched;
+
 
     const head = `Module ${i + 1}: ${cut(m.title, 60)}`;
     if (!ls.length) sections.push(`${head}\n  No lessons yet.`);
     else if (read === ls.length && modPassed === modQuizzes)
-      sections.push(`${head}\n  ✓ All ${ls.length} lessons read${modQuizzes ? " · ✓ all quizzes passed" : ""}`);
-    else if (read === 0 && ![...best.keys()].some((k) => k.startsWith(`${pos}:`)))
+            sections.push(
+        `${head}\n  ✓ All ${ls.length} lessons read${modQuizzes ? " · ✓ all quizzes passed" : ""}${
+          modVideos ? ` · ${modWatched === modVideos ? "✓ all" : `${modWatched} of ${modVideos}`} videos watched` : ""
+        }`
+      );
+        else if (read === 0 && !modWatched && ![...best.keys()].some((k) => k.startsWith(`${pos}:`)))
       sections.push(`${head}\n  ✗ Not started yet (${ls.length} lesson${ls.length === 1 ? "" : "s"})`);
     else sections.push(`${head}\n${lines.join("\n")}`);
   });
@@ -147,6 +182,7 @@ export async function buildCourseReport(userId: string, courseId: number): Promi
   const summary =
     `PROGRESS REPORT: ${course.title}\n` +
     `Overall: ${pct}% · ${doneModules} of ${mods.length} modules done · ${readTotal} of ${lessonTotal} lessons read` +
+          (videoTotal ? ` · ${videoWatched} of ${videoTotal} videos watched` : "") +
     (quizTotal ? ` · ${quizPassed} of ${quizTotal} quizzes passed` : "");
 
   let text = `${summary}\n\n${sections.join("\n\n")}`;

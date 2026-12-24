@@ -7,6 +7,7 @@ import Sidebar from "@/components/Sidebar";
 import toast from "react-hot-toast";
 import { Timer, BookOpen, HelpCircle, ShieldCheck, X, Layers, Lock } from "lucide-react";
 import LessonBook, { type BookSlide } from "@/components/lesson-book/LessonBook";
+import { VideoWatchContext } from "@/components/lesson-book/blocks";
 import QuizResults, { type QuizResult } from "@/components/lesson-book/QuizResults";
 import { errorMessage } from "@/lib/errors";
 import { track as gaTrack, trackLabel as gaTrackLabel } from "@/lib/analytics";
@@ -741,6 +742,19 @@ export default function LearningModulePage() {
   const activeAnswerIsProvided = activeQuestionNode ? studentAnswers[activeQuestionNode.id] !== undefined && studentAnswers[activeQuestionNode.id] !== "" : false;
   
 
+  // Lesson video watched (80% or to the end): saved once per lesson for progress reports.
+  const recordVideoWatched = useMemo(
+    () => () => {
+      if (!courseId || !derivedModuleNumberString) return;
+      void supabase
+        .from("lesson_video_views")
+        .insert({ course_id: String(courseId), module_id: derivedModuleNumberString, lesson_number: openLessonIndex + 1 })
+        .then(() => undefined); // already saved (duplicate) is fine
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [courseId, derivedModuleNumberString, openLessonIndex]
+  );
+
   return (
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased">
       <Sidebar role={isTutorViewer ? "tutor" : "student"} />
@@ -795,7 +809,8 @@ export default function LearningModulePage() {
               </button>
             </div>
           </div>
-        ) : lessonActive && lessonSlides.length > 0 ? (
+                ) : lessonActive && lessonSlides.length > 0 ? (
+          <VideoWatchContext.Provider value={recordVideoWatched}>
           <LessonBook
             key={`${derivedModuleNumberString}-${openLessonIndex + 1}`}
             slides={lessonSlides}
@@ -819,7 +834,8 @@ export default function LearningModulePage() {
                 toast.success("Review finished.");
               }
             }}
-          />
+                    />
+          </VideoWatchContext.Provider>
         ) : quizResult ? (
           <QuizResults
             result={quizResult}
