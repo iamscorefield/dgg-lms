@@ -174,7 +174,8 @@ export default function StudentPeersCommunityPage() {
 
     (profilesData || []).forEach((p) => {
       if (!p.id) return;
-      const safeName = p.full_name || "DGG Member";
+            // Admin posts show as "Admin": the admin account's name is never shown to students.
+      const safeName = p.role === "admin" ? "Admin" : p.full_name || "DGG Member";
       lookupNames[p.id] = safeName;
 
       if (tutorIds.includes(p.id)) {

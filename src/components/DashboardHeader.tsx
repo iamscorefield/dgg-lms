@@ -27,7 +27,8 @@ import { useLoadOnMount } from "@/lib/use-load";
 // Pages without the sidebar layout.
 const SKIP = [/^\/dashboard\/?$/, /^\/dashboard\/membership\/checkout/, /^\/dashboard\/student\/pending/];
 
-type Who = { name: string; id: string; tags: string[] };
+// Admins: shown only as "Admin" with no ID, so nothing about the admin login is ever on screen.
+type Who = { name: string; id: string | null; tags: string[] };
 type Place = { lat: number; lon: number; name: string };
 type Weather = { temp: number; code: number; day: boolean; at: number; place: string };
 
@@ -104,12 +105,13 @@ async function loadWho(): Promise<Who | null> {
   const uid = auth.user.id;
   const { data: p } = await supabase.from("profiles").select("full_name, role, tracking_id").eq("id", uid).maybeSingle();
   const role = String(p?.role ?? "");
-  let name = p?.full_name || auth.user.email?.split("@")[0] || "Welcome";
+    if (role === "admin") return { name: "Admin", id: null, tags: ["Admin"] };
+  // Never fall back to the email address (it would show part of it on screen).
+  let name = p?.full_name || "Welcome";
   const id = `DGG-MN-${p?.tracking_id || uid.slice(0, 8).toUpperCase()}`;
   const tags: string[] = [];
 
-  if (role === "admin") tags.push("Admin");
-  else if (role === "tutor") tags.push("Tutor");
+    if (role === "tutor") tags.push("Tutor");
   else if (role === "pending_tutor") tags.push("Tutor · pending");
   else if (role === "parent") {
     tags.push("Parent");
@@ -219,7 +221,8 @@ export default function DashboardHeader() {
 
   const date = now ? new Date(now * 60000) : null;
   const time = date?.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
-  const day = date?.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+    const day = date?.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+  const shortDay = date?.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
   const wx = weather ? weatherIcon(weather.code, weather.day) : null;
 
     return (
@@ -229,15 +232,16 @@ export default function DashboardHeader() {
       ref={measure}
       className="dash-header fixed top-0 left-0 right-0 lg:left-64 z-20 bg-white border-b border-slate-200 shadow-xs px-4 pt-[4.5rem] pb-3 lg:pt-3 lg:pl-10 lg:pr-36"
     >
-      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-        <div className="min-w-0">
-          <div className="flex flex-wrap items-center gap-2">
-            <p className="truncate text-sm font-black text-[#512d7c]">{who?.name ?? " "}</p>
-            {who && (
+            {/* One row on every screen: who on the left, time / weather / mode on the right. */}
+      <div className="flex items-center justify-between gap-3">
+        <div className="min-w-0 flex-1">
+          <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5">
+            <p className="max-w-full truncate text-sm font-black text-[#512d7c]">{who?.name ?? " "}</p>
+            {who?.id && (
               <button
                 type="button"
                 title="Copy your ID"
-                onClick={() => navigator.clipboard?.writeText(who.id).then(() => toast.success("ID copied"))}
+                onClick={() => who.id && navigator.clipboard?.writeText(who.id).then(() => toast.success("ID copied"))}
                 className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-slate-50 px-1.5 py-0.5 font-mono text-[10px] font-bold text-slate-600 hover:border-[#512d7c] cursor-pointer"
               >
                 {who.id} <Copy className="h-3 w-3" />
@@ -258,20 +262,23 @@ export default function DashboardHeader() {
           )}
         </div>
 
-        <div className="flex items-center gap-3 sm:gap-4 text-xs">
+                <div className="flex shrink-0 items-center gap-2 sm:gap-4 text-xs">
           {date && (
             <div className="text-right leading-tight">
               <p className="font-black text-slate-800 tabular-nums">{time}</p>
-              <p className="text-[11px] text-slate-500">{day}</p>
+                            <p className="text-[11px] text-slate-500">
+                <span className="sm:hidden">{shortDay}</span>
+                <span className="hidden sm:inline">{day}</span>
+              </p>
             </div>
           )}
-          <div className="flex items-center gap-1.5 border-l border-slate-200 pl-3 sm:pl-4">
+          <div className="flex items-center gap-1 sm:gap-1.5 border-l border-slate-200 pl-2 sm:pl-4">
             {wx && weather ? (
               <span className="flex items-center gap-1.5" title={`${wx.label} in ${weather.place}`}>
                 <wx.Icon className="h-5 w-5 text-[#f2b42c]" />
                 <span className="leading-tight">
                   <span className="block font-black text-slate-800">{weather.temp}°C</span>
-                  <span className="block max-w-[90px] truncate text-[11px] text-slate-500">{weather.place}</span>
+                  <span className="block max-w-[56px] sm:max-w-[90px] truncate text-[11px] text-slate-500">{weather.place}</span>
                 </span>
               </span>
             ) : (
@@ -293,7 +300,7 @@ export default function DashboardHeader() {
             onClick={toggleTheme}
             title={dark ? "Switch to light mode" : "Switch to dark mode"}
             aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
-            className="rounded-xl border border-slate-200 bg-slate-50 p-2 text-[#512d7c] hover:border-[#512d7c] cursor-pointer"
+            className="rounded-xl border border-slate-200 bg-slate-50 p-1.5 sm:p-2 text-[#512d7c] hover:border-[#512d7c] cursor-pointer"
           >
             {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>

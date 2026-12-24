@@ -118,7 +118,7 @@ export default function TutorCommunityPage() {
 
     (profilesData || []).forEach((p) => {
       if (!p?.id) return;
-      const label = p.full_name || "Member";
+            const label = p.role === "admin" ? "Admin" : p.full_name || "Member";
       lookup[p.id] = label;
       if (studentIds.includes(p.id)) {
         studentsList.push({ id: p.id, full_name: label });

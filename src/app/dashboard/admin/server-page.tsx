@@ -69,7 +69,7 @@ export default async function AdminDashboardServer() {
   } = await supabase.auth.getUser();
   if (!user) redirect("/login");
 
-  const { data: profile } = await supabase.from("profiles").select("full_name, role").eq("id", user.id).maybeSingle();
+  const { data: profile } = await supabase.from("profiles").select("role").eq("id", user.id).maybeSingle();
   if (profile?.role !== "admin") redirect("/dashboard");
 
     // Counts only (no personal data), read with the service role after the admin check above.
@@ -118,7 +118,7 @@ export default async function AdminDashboardServer() {
         <div>
           <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c]">DGG Academy Admin</p>
           <h1 className="text-2xl sm:text-3xl font-black text-[#512d7c] tracking-tight">
-            Welcome back, {(profile?.full_name || "Admin").split(" ")[0]}
+                        Welcome back, Admin
           </h1>
         </div>
 
