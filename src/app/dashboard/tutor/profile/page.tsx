@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { redirect } from "next/navigation";
+import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import { createBrowser } from "@/lib/supabase-client";
 import {
@@ -68,6 +68,7 @@ function formatExperienceLabel(raw: string): string {
 
 export default function TutorProfilePage() {
   const supabase = createBrowser();
+  const router = useRouter();
 
   const [userId, setUserId] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
@@ -111,7 +112,8 @@ export default function TutorProfilePage() {
       } = await supabase.auth.getSession();
 
       if (!session) {
-        redirect("/login");
+        router.replace("/login");
+        return;
       }
 
       setUserId(session!.user.id);
@@ -163,7 +165,7 @@ export default function TutorProfilePage() {
     }
 
     loadProfile();
-  }, [supabase]);
+  }, [supabase, router]);
 
   async function handleAvatarUpload(e: React.ChangeEvent<HTMLInputElement>) {
     const file = e.target.files?.[0];
@@ -261,7 +263,8 @@ export default function TutorProfilePage() {
     } = await supabase.auth.getSession();
 
     if (!session) {
-      redirect("/login");
+      router.replace("/login");
+      return;
     }
 
     // Automatically capture any typed item the user forgot to click "+ Add" on
