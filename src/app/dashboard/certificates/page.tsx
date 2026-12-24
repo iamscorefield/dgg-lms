@@ -317,7 +317,7 @@ export default function CertificatesPage() {
                     <div className="w-full overflow-x-auto border border-slate-200 rounded-2xl bg-slate-50/50 p-4 shadow-inner">
                       <div
                         id={`canvas-${cert.key}`}
-                        className="relative w-[1000px] aspect-[1414/1000] bg-white overflow-hidden border-[14px] border-double border-[#512d7c] p-12 text-center flex-shrink-0 mx-auto flex flex-col justify-between"
+                        className="keep-light relative w-[1000px] aspect-[1414/1000] bg-white overflow-hidden border-[14px] border-double border-[#512d7c] p-12 text-center flex-shrink-0 mx-auto flex flex-col justify-between"
                         style={{ boxSizing: "border-box" }}
                       >
                         <div className="absolute top-0 left-0 w-36 h-36 pointer-events-none overflow-hidden z-0">

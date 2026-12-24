@@ -942,7 +942,7 @@ export default function AdminCertificateGeneratorPage() {
               
               <div className="w-full overflow-x-auto border border-[#ebe7f4] rounded-3xl bg-[#f8f7fc] p-6 shadow-inner custom-scrollbar">
                 
-                <div id="targetCertCanvas" className="cert-canvas-frame shadow-md">
+                <div id="targetCertCanvas" className="keep-light cert-canvas-frame shadow-md">
                   
                   <div className="cert-edge-accent">
                     <div className="accent-block-1"></div>
