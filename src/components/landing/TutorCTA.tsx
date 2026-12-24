@@ -6,7 +6,7 @@ import { track } from "@/lib/analytics";
 const instructorPerks = [
   "Earn from your experience by teaching live classes and one-to-one sessions",
   "Teach motivated students who are assigned to you by the DGG admin team",
-  "Use the DGG LMS to schedule classes, follow student progress and manage sessions",
+  "Use your DGG Academy dashboard to schedule classes, follow student progress and manage sessions",
   "Share your expertise across our 20 career tracks"
 ];
 
@@ -60,7 +60,7 @@ export default function TutorCTA() {
                 <span className="text-slate-200">•</span>
                 <span className="flex items-center gap-1.5">💰 Premium Compensation</span>
                 <span className="text-slate-200">•</span>
-                <span className="flex items-center gap-1.5">🛠️ Pre-Built LMS Systems</span>
+                <span className="flex items-center gap-1.5">🛠️ Ready-Made Lessons</span>
               </div>
             </div>
 

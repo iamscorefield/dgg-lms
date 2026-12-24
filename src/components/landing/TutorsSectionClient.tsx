@@ -97,7 +97,7 @@ export default function TutorsSectionClient({
         </div>
 
         {/* Faculty Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="dgg-swipe grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredTutors.map((tutor) => {
             const skills = tutor.expertise
               ? tutor.expertise
@@ -310,7 +310,7 @@ export default function TutorsSectionClient({
               <div>
                 <h4 className="text-xs font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1.5">
                   <BookOpen className="w-4 h-4 text-[#f2b42c]" />
-                  Courses &amp; Modules Supervised on DGG LMS
+                  Courses &amp; Modules They Teach
                 </h4>
                 <ul className="space-y-1.5 list-disc pl-5 text-sm text-gray-800">
                   {activeTutor.modules_taught.map((mod, idx) => (

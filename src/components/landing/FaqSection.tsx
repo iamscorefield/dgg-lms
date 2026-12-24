@@ -72,24 +72,23 @@ export const FAQS: { question: string; answer: React.ReactNode; answerText?: str
   },
   {
     question:
-      "9. What devices and internet speed do I need to use the DGG LMS?",
+      "9. What devices and internet speed do I need to use DGG Academy?",
     answer:
-      "Our LMS is engineered to run smoothly on low-latency Nigerian 3G/4G mobile connections as well as broadband Wi-Fi. You can read lessons, take quizzes, and track progress from a smartphone, tablet, or laptop, though a Windows, Mac, or Linux laptop (minimum 8GB RAM recommended for coding/data tracks) is required for hands-on software development, data labs, and capstone builds.",
+      "DGG Academy is built to run smoothly on low-latency Nigerian 3G/4G mobile connections as well as broadband Wi-Fi. You can read lessons, take quizzes, and track progress from a smartphone, tablet, or laptop, though a Windows, Mac, or Linux laptop (minimum 8GB RAM recommended for coding/data tracks) is required for hands-on software development, data labs, and capstone builds.",
   },
   {
     question:
       "10. What are your payment options, installment rules, and refund policy?",
     answerText:
-      "All tuition and bundle payments are processed securely online via Paystack, using the options its checkout shows you (such as card or bank transfer). Each package or tier is paid in one payment; there are no instalments, and an upgrade costs only the difference between tiers. Because digital enrollment immediately provisions cloud LMS infrastructure, course materials, and mentor capacity, all fees are non-refundable once portal access or live session links are issued—though verified emergencies may qualify for a one-time cohort deferral. See our Refund Policy for full details.",
+      "All tuition and bundle payments are processed securely online via Paystack, using the options its checkout shows you (such as card or bank transfer). Each package or tier is paid in one payment; there are no instalments, and an upgrade costs only the difference between tiers. Because enrolling gives you course materials and tutor time straight away, all fees are non-refundable once portal access or live session links are issued—though verified emergencies may qualify for a one-time cohort deferral. See our Refund Policy for full details.",
     answer: (
       <>
         All tuition and bundle payments are processed securely online via
         Paystack, using the options its checkout shows you (such as card or bank
         transfer). Each package or tier is paid in one payment; there are no
         instalments, and an upgrade costs only the difference between tiers.
-        Because digital
-        enrollment immediately provisions cloud LMS infrastructure, course
-        materials, and mentor capacity, all fees are non-refundable once portal
+        Because enrolling gives you course materials and tutor time
+        straight away, all fees are non-refundable once portal
         access or live session links are issued—though verified emergencies may
         qualify for a one-time cohort deferral. See our{" "}
         <Link

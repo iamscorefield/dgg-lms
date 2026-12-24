@@ -84,3 +84,36 @@ html[data-embed="1"] .site-main {
 @media (prefers-reduced-motion: reduce) {
   .dgg-marquee-left, .dgg-marquee-right { animation: none; }
 }
+
+/* Phones: rows of 3+ cards stay in one row and swipe sideways (next card peeks in).
+   .dgg-swipe = below 768px (sections that go multi-column at md),
+   .dgg-swipe-lg = below 1024px (sections that only go multi-column at lg).
+   Each section keeps its own card design; only the layout changes. */
+@media (max-width: 767px) {
+  .dgg-swipe {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 1rem;
+    padding: 1.25rem 0.25rem 1rem;
+  }
+  .dgg-swipe::-webkit-scrollbar { display: none; }
+  .dgg-swipe > * { flex: 0 0 var(--swipe-w, 85%); scroll-snap-align: center; min-width: 0; }
+}
+@media (max-width: 1023px) {
+  .dgg-swipe-lg {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 1rem;
+    padding: 1.25rem 0.25rem 1rem;
+  }
+  .dgg-swipe-lg::-webkit-scrollbar { display: none; }
+  .dgg-swipe-lg > * { flex: 0 0 var(--swipe-w, min(85%, 420px)); scroll-snap-align: center; min-width: 0; }
+}

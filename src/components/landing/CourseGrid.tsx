@@ -660,11 +660,11 @@ export default function CourseGrid({
               No courses published under {getTrackLabel(activeTab as CourseItem['track'])} yet.
             </p>
             <p className="mt-1 text-sm text-slate-600">
-              Switch tabs or add courses in your Admin portal to display them here.
+              Switch tabs to see the other courses.
             </p>
           </div>
         ) : (
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="mt-10 dgg-swipe grid grid-cols-1 md:grid-cols-2 gap-6">
             {visibleCourses.map((course) => (
               <article
                 key={course.id}

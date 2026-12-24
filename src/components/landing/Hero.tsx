@@ -52,7 +52,7 @@ export default function Hero() {
           {/* 🎯 LEFT SECTION: TEXT CONTENT ARCHITECTURE */}
           <div className="space-y-6 text-left">
             <span className="inline-block px-4 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase bg-[#512d7c]/5 text-[#512d7c] border border-[#512d7c]/10">
-              DGG Academy LMS Ed-Tech Platform
+              DGG Academy Online Learning
             </span>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-[#512d7c] leading-[1.05] tracking-tight">
               Build Practical <br />

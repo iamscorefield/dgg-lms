@@ -113,6 +113,7 @@ export default async function TeenDashboard() {
 
             <section className={card}>
               <h2 className="text-xl font-bold text-[#512d7c] mb-3">{young ? "My classes" : "Upcoming classes"}</h2>
+              <p className="text-xs text-gray-500 -mt-2 mb-3">Times are Nigeria time.</p>
               {(sessions ?? []).filter((s) => s.status !== "cancelled").length === 0 ? (
                 <p className="text-gray-700">No classes booked yet.</p>
               ) : (
@@ -126,7 +127,7 @@ export default async function TeenDashboard() {
                             weekday: "short",
                             day: "numeric",
                             month: "short",
-                                                        hour: "2-digit",
+                            hour: "2-digit",
                             minute: "2-digit",
                             timeZone: "Africa/Lagos",
                           })}
