@@ -266,7 +266,7 @@ export default function AdminStudentsPage() {
         </div>
 
         {selected.size > 0 && (
-          <div className="sticky top-2 z-30 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-red-200 bg-red-50 px-4 py-3">
+          <div className="sticky top-[calc(var(--dash-header-h,0px)+0.5rem)] z-10 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-red-200 bg-red-50 px-4 py-3">
             <p className="text-sm font-bold text-red-800">
               {selected.size} account{selected.size === 1 ? "" : "s"} selected
             </p>

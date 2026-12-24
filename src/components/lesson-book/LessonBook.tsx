@@ -168,8 +168,8 @@ export default function LessonBook({
         </button>
       </div>
 
-      {/* the book */}
-      <div className="relative" style={{ perspective: 2200 }}>
+            {/* the book: paper pages, so it stays light in dark mode */}
+      <div className="keep-light relative" style={{ perspective: 2200 }}>
         {/* stacked page edges */}
         <div className="pointer-events-none absolute inset-y-3 -right-2 left-4 rounded-r-3xl bg-[#ece6dc] shadow-md" />
         <div className="pointer-events-none absolute inset-y-1.5 -right-1 left-3 rounded-r-3xl bg-[#f4efe6]" />

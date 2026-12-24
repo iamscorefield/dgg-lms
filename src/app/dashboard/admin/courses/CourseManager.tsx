@@ -311,7 +311,7 @@ export default function CourseManager({
       )}
 
       {/* ================================================= toolbar */}
-      <section className="sticky top-0 z-20 -mx-4 mt-6 bg-[#f7f5fa]/85 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 lg:-mx-10 lg:px-10">
+      <section className="sticky top-[var(--dash-header-h,0px)] z-10 -mx-4 mt-6 bg-[#f7f5fa]/85 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 lg:-mx-10 lg:px-10">
         <div className="flex flex-col gap-3">
           <div className="flex gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
             {trackTabs.map((t) => {

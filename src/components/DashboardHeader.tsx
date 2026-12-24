@@ -165,9 +165,17 @@ export default function DashboardHeader() {
   const [height, setHeight] = useState(0);
   const measure = useCallback((el: HTMLElement | null) => {
     if (!el) return;
-    const ro = new ResizeObserver(() => setHeight(el.offsetHeight));
+        // Also shared as --dash-header-h so sticky bars on pages can sit just below it.
+    const root = document.documentElement;
+    const ro = new ResizeObserver(() => {
+      setHeight(el.offsetHeight);
+      root.style.setProperty("--dash-header-h", `${el.offsetHeight}px`);
+    });
     ro.observe(el);
-    return () => ro.disconnect();
+    return () => {
+      ro.disconnect();
+      root.style.removeProperty("--dash-header-h");
+    };
   }, []);
 
   useLoadOnMount(async () => {

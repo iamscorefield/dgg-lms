@@ -425,3 +425,12 @@ html.dark .keep-light * {
   --tw-gradient-from: revert-layer;
   --tw-gradient-to: revert-layer;
 }
+html.dark .bg-\[\#e6f6f0\] {
+  background-color: rgba(16, 185, 129, 0.15);
+}
+html.dark .border-\[\#b3f0db\] {
+  border-color: rgba(52, 211, 153, 0.3);
+}
+html.dark .from-purple-50\/20 {
+  --tw-gradient-from: var(--dk-card);
+}
