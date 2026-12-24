@@ -4,7 +4,7 @@
 // Main · tier, Teen...), the time and date, the weather where they are, and a
 // light/dark switch. Weather comes from Open-Meteo in the browser; it uses
 // Lagos until the person taps the pin to use their own location (remembered).
-import { useState, useSyncExternalStore } from "react";
+import { useCallback, useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import toast from "react-hot-toast";
 import {
@@ -157,7 +157,16 @@ export default function DashboardHeader() {
   const dark = useSyncExternalStore(subscribeTheme, isDark, () => false);
   const [who, setWho] = useState<Who | null>(null);
   const [weather, setWeather] = useState<Weather | null>(null);
-  const [locating, setLocating] = useState(false);
+    const [locating, setLocating] = useState(false);
+  // The bar is fixed (stays put while the page scrolls); this spacer keeps the page
+  // from sliding under it, and follows its height when tags wrap onto two lines.
+  const [height, setHeight] = useState(0);
+  const measure = useCallback((el: HTMLElement | null) => {
+    if (!el) return;
+    const ro = new ResizeObserver(() => setHeight(el.offsetHeight));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
 
   useLoadOnMount(async () => {
     const [w, wx] = await Promise.all([loadWho(), fetchWeather(readJson<Place>(localStorage, PLACE_KEY) ?? LAGOS)]);
@@ -213,8 +222,13 @@ export default function DashboardHeader() {
   const day = date?.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
   const wx = weather ? weatherIcon(weather.code, weather.day) : null;
 
-  return (
-    <header className="dash-header lg:ml-64 bg-white border-b border-slate-200 px-4 pt-[4.5rem] pb-3 lg:pt-3 lg:pl-10 lg:pr-36">
+    return (
+    <>
+    <div aria-hidden style={{ height }} className="dash-header-spacer" />
+    <header
+      ref={measure}
+      className="dash-header fixed top-0 left-0 right-0 lg:left-64 z-20 bg-white border-b border-slate-200 shadow-xs px-4 pt-[4.5rem] pb-3 lg:pt-3 lg:pl-10 lg:pr-36"
+    >
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
@@ -285,6 +299,7 @@ export default function DashboardHeader() {
           </button>
         </div>
       </div>
-    </header>
+        </header>
+    </>
   );
 }
