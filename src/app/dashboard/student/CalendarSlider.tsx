@@ -129,7 +129,8 @@ export default function CalendarSlider() {
         try {
       on = localStorage.getItem(REMIND_KEY) === "1";
       // Came from the dashboard's "Set my study plan": reminders on from the start.
-      if (!on && new URLSearchParams(window.location.search).get("remind") === "1") {
+            // (Only if they've never chosen: switching reminders off is respected.)
+      if (localStorage.getItem(REMIND_KEY) === null && new URLSearchParams(window.location.search).get("remind") === "1") {
         on = true;
         localStorage.setItem(REMIND_KEY, "1");
         toast.success("Reminders are on. Add your study hours and we'll email you your plan each morning.");

@@ -267,6 +267,32 @@ html.dark .text-gray-400,
 html.dark .text-slate-400 {
   color: var(--dk-mute);
 }
+/* Light green borders (done / success boxes): a soft green that shows on dark. */
+html.dark .border-emerald-100,
+html.dark .border-emerald-200,
+html.dark .border-emerald-300 {
+  border-color: rgba(52, 211, 153, 0.3);
+}
+/* Light warning / error / info borders: soft tints that show on dark. */
+html.dark .border-amber-100,
+html.dark .border-amber-200,
+html.dark .border-amber-200\/40,
+html.dark .border-amber-200\/60,
+html.dark .border-amber-200\/80,
+html.dark .border-amber-300 {
+  border-color: rgba(251, 191, 36, 0.3);
+}
+html.dark .border-red-100,
+html.dark .border-red-200,
+html.dark .border-rose-200 {
+  border-color: rgba(248, 113, 113, 0.3);
+}
+html.dark .border-green-200 {
+  border-color: rgba(52, 211, 153, 0.3);
+}
+html.dark .border-sky-200 {
+  border-color: rgba(56, 189, 248, 0.3);
+}
 /* Outline buttons and boxes in the brand purple: same lighter purple as the text. */
 html.dark .border-\[\#512d7c\],
 html.dark .hover\:border-\[\#512d7c\]:hover {
