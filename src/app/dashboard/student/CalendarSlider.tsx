@@ -40,6 +40,8 @@ function timeRange(start: string, hours: number): string {
   return `${format(from, "h:mm a")} – ${format(to, "h:mm a")}`;
 }
 
+const REMIND_KEY = "dgg-study-remind";
+
 /** Course titles without the subtitle after the colon. */
 const shortTitle = (t: string) => t.split(":")[0].trim();
 
@@ -52,7 +54,11 @@ export default function CalendarSlider() {
   const [slots, setSlots] = useState<Slot[]>([]);
   const [courses, setCourses] = useState<string[]>([]);
   const [draft, setDraft] = useState<Draft | null>(null);
-  const [saving, setSaving] = useState(false);
+    const [saving, setSaving] = useState(false);
+  // Email reminders: the plan each morning, and a nudge after a missed session.
+  // Saved on each planned hour (email_reminder_enabled); remembered here for new hours.
+  const [remind, setRemind] = useState(false);
+
 
   useEffect(() => {
     const timer = setInterval(() => setCurrentTime(format(new Date(), "h:mm:ss a")), 1000);
@@ -117,7 +123,59 @@ export default function CalendarSlider() {
     [supabase]
   );
 
-  useLoadOnMount(loadCourses);
+    useLoadOnMount(loadCourses);
+  useLoadOnMount(async () => {
+    let on = false;
+        try {
+      on = localStorage.getItem(REMIND_KEY) === "1";
+      // Came from the dashboard's "Set my study plan": reminders on from the start.
+      if (!on && new URLSearchParams(window.location.search).get("remind") === "1") {
+        on = true;
+        localStorage.setItem(REMIND_KEY, "1");
+        toast.success("Reminders are on. Add your study hours and we'll email you your plan each morning.");
+      }
+    } catch {
+      /* private mode */
+    }
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+    if (!user) return;
+    if (!on) {
+      const { count } = await supabase
+        .from("student_learning_schedules")
+        .select("id", { count: "exact", head: true })
+        .eq("user_id", user.id)
+        .eq("email_reminder_enabled", true)
+        .gte("scheduled_date", format(new Date(), "yyyy-MM-dd"));
+      on = !!count;
+    }
+    setRemind(on);
+  });
+
+  const toggleRemind = async () => {
+    const next = !remind;
+    setRemind(next);
+    try {
+      localStorage.setItem(REMIND_KEY, next ? "1" : "0");
+    } catch {
+      /* private mode */
+    }
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+    if (!user) return;
+    const { error } = await supabase
+      .from("student_learning_schedules")
+      .update({ email_reminder_enabled: next })
+      .eq("user_id", user.id)
+      .gte("scheduled_date", format(new Date(), "yyyy-MM-dd"));
+    if (error) {
+      setRemind(!next);
+      return toast.error(`Couldn't change reminders: ${error.message}`);
+    }
+    toast.success(next ? "Reminders on. We'll email you your plan each morning." : "Reminders off.");
+  };
   useLoadWhen(() => fetchDay(selectedDate), selectedDate.getTime());
 
   const pickDay = (day: Date) => {
@@ -157,7 +215,8 @@ export default function CalendarSlider() {
         lesson_number: draft.isBreak ? 0 : Math.max(1, draft.lesson),
         scheduled_date: format(selectedDate, "yyyy-MM-dd"),
         start_time: `${draft.time}:00`,
-        duration_hours: draft.hours,
+                duration_hours: draft.hours,
+        email_reminder_enabled: remind,
       };
       const { error } = draft.id
         ? await supabase.from("student_learning_schedules").update(row).eq("id", draft.id)
@@ -201,7 +260,7 @@ export default function CalendarSlider() {
       } = await supabase.auth.getUser();
       if (!user) return;
       const date = format(selectedDate, "yyyy-MM-dd");
-      const base = { user_id: user.id, scheduled_date: date };
+            const base = { user_id: user.id, scheduled_date: date, email_reminder_enabled: remind };
       const rows = [
         { ...base, course_title: course, module_number: 1, lesson_number: 1, start_time: "08:00:00", duration_hours: 1 },
         { ...base, course_title: course, module_number: 1, lesson_number: 2, start_time: "09:00:00", duration_hours: 1 },
@@ -239,6 +298,25 @@ export default function CalendarSlider() {
         <div className="bg-slate-900 text-white font-mono text-xs px-4 py-2 rounded-2xl shadow-inner tracking-wider self-start sm:self-center">
           🕒 <span className="text-[#f2b42c] font-black" suppressHydrationWarning>{currentTime}</span>
         </div>
+      </div>
+
+            <div className="flex items-center justify-between gap-4 rounded-2xl border border-purple-100 bg-purple-50/40 p-4">
+        <div>
+          <p className="text-sm font-black text-[#512d7c]">📬 Email reminders</p>
+          <p className="text-xs text-slate-600 mt-0.5">
+            Get your study plan by email each morning, and a gentle nudge if you miss a session.
+          </p>
+        </div>
+        <button
+          type="button"
+          role="switch"
+          aria-checked={remind}
+          aria-label="Email reminders"
+          onClick={toggleRemind}
+          className={`relative h-7 w-12 shrink-0 rounded-full border-0 cursor-pointer transition ${remind ? "bg-[#512d7c]" : "bg-slate-300"}`}
+        >
+          <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-all ${remind ? "left-6" : "left-1"}`} />
+        </button>
       </div>
 
       <div className="flex items-center justify-between">

@@ -2,6 +2,7 @@ import { courseTypeLabel, progressStatusLabel } from "@/lib/course-labels";
 import Link from "next/link";
 import Sidebar from "@/components/Sidebar";
 import ChatPopup from "@/components/ChatPopup";
+import StudyPlanPrompt from "@/components/StudyPlanPrompt";
 import { createServer } from "@/lib/supabase-server";
 import { loadMyCourseProgress } from "@/lib/course-progress";
 import { redirect } from "next/navigation";
@@ -83,7 +84,8 @@ export default async function StudentDashboard() {
 
   return (
     <div className="flex min-h-screen bg-[#faf9fc] text-slate-800 font-sans antialiased selection:bg-[#512d7c]/10">
-      <Sidebar role="student" />
+            <Sidebar role="student" />
+      <StudyPlanPrompt />
 
       <div className="flex-1 min-w-0 lg:ml-64 max-lg:pt-16! p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
         {/* Top Navigation Row Context */}
