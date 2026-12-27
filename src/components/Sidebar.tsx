@@ -1,18 +1,173 @@
 /* eslint-disable @next/next/no-img-element -- plain <img> on purpose: tiny .ico badge; next/image cannot optimize .ico. */
 "use client";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 import { useEffect, useState } from "react";
 import { createBrowser } from "@/lib/supabase-client";
 
 type Role = "student" | "tutor" | "admin" | "teen" | "parent";
 
+type Tag = "LIVE" | "NEW" | "FREE";
+type NavLink = { label: string; href: string; tag?: Tag; mail?: boolean; exact?: boolean };
+type NavGroup = { label: string; items: NavLink[] };
+type NavEntry = NavLink | NavGroup;
+
+const isGroup = (e: NavEntry): e is NavGroup => "items" in e;
+
+// Each role's menu: top-level links, plus groups that fold open to show their sub-links.
+const MENUS: Record<Role, NavEntry[]> = {
+  student: [
+    { label: "My Dashboard", href: "/dashboard/student", exact: true },
+    { label: "My Enrolled Courses", href: "/dashboard/student/courses" },
+    { label: "Free Resources", href: "/dashboard/free-resources", tag: "FREE" },
+    {
+      label: "Prep",
+      items: [
+        { label: "Intro", href: "/dashboard/prep/intro" },
+        { label: "Prep Courses", href: "/dashboard/precourse" },
+      ],
+    },
+    {
+      label: "Business",
+      items: [
+        { label: "Intro", href: "/dashboard/business/intro" },
+        { label: "Business Courses", href: "/dashboard/business", exact: true },
+      ],
+    },
+    {
+      label: "Advance Courses",
+      items: [
+        { label: "Browse Courses", href: "/dashboard/courses" },
+        { label: "In-Progress Tracker", href: "/dashboard/student/in-progress", tag: "LIVE" },
+      ],
+    },
+    {
+      label: "My Progress",
+      items: [
+        { label: "Progress", href: "/dashboard/student/progress" },
+        { label: "Study Planner", href: "/dashboard/student/schedule", tag: "NEW" },
+        { label: "Certificates & Badges", href: "/dashboard/certificates" },
+      ],
+    },
+    {
+      label: "Community",
+      items: [
+        { label: "Peer Prep Sessions", href: "/dashboard/student/peer-sessions", tag: "NEW" },
+        { label: "Peers & Community", href: "/dashboard/student/community" },
+        { label: "Tutor Resources", href: "/dashboard/student/resources" },
+      ],
+    },
+    { label: "Messages", href: "/dashboard/student/messages", mail: true },
+    {
+      label: "Account",
+      items: [
+        { label: "Profile", href: "/dashboard/student/profile" },
+        { label: "FAQs", href: "/dashboard/faq" },
+      ],
+    },
+  ],
+  tutor: [
+    { label: "Tutor Dashboard", href: "/dashboard/tutor", exact: true },
+    {
+      label: "Teaching",
+      items: [
+        { label: "My Classes", href: "/dashboard/tutor/classes" },
+        { label: "Assigned Students", href: "/dashboard/tutor/students" },
+        { label: "1‑to‑1 Sessions", href: "/dashboard/tutor/one-to-one" },
+        { label: "Teaching Resources", href: "/dashboard/tutor/resources" },
+      ],
+    },
+    {
+      label: "Peer Learning",
+      items: [
+        { label: "Peer Prep Sessions", href: "/dashboard/tutor/peer-sessions", tag: "NEW" },
+        { label: "Group Study Approvals", href: "/dashboard/tutor/group-study", tag: "NEW" },
+        { label: "Peer Group Forum", href: "/dashboard/tutor/community" },
+      ],
+    },
+    { label: "Teen Programme", href: "/dashboard/tutor/teens" },
+    { label: "Messages", href: "/dashboard/student/messages", mail: true },
+    { label: "Profile", href: "/dashboard/tutor/profile" },
+  ],
+  parent: [
+    {
+      label: "My Children",
+      items: [
+        { label: "All children", href: "/family/children", exact: true },
+        { label: "Add a child", href: "/family/children?add=1" },
+      ],
+    },
+    { label: "Payments & fees", href: "/family/children?view=payments" },
+    { label: "Messages", href: "/dashboard/student/messages", mail: true },
+    {
+      label: "Account",
+      items: [
+        { label: "My settings", href: "/family/children?view=settings" },
+        { label: "Safeguarding policy", href: "/safeguarding" },
+      ],
+    },
+  ],
+  teen: [
+    { label: "My Learning", href: "/dashboard/teen", exact: true },
+    { label: "My Certificates", href: "/dashboard/teen/certificates" },
+    { label: "Messages", href: "/dashboard/student/messages", mail: true },
+    { label: "Report a concern", href: "/dashboard/teen#report" },
+    { label: "Switch profile", href: "/family" },
+  ],
+  admin: [
+    { label: "Admin Overview", href: "/dashboard/admin", exact: true },
+    { label: "Messages", href: "/dashboard/admin/messages", mail: true },
+    {
+      label: "Courses & Learning",
+      items: [
+        { label: "Manage Courses", href: "/dashboard/admin/courses" },
+        { label: "Learning Progress", href: "/dashboard/admin/progress" },
+        { label: "Certificate Generator", href: "/dashboard/admin/certificate-generator" },
+      ],
+    },
+    {
+      label: "People",
+      items: [
+        { label: "Manage Students", href: "/dashboard/admin/students" },
+        { label: "Manage Tutors", href: "/dashboard/admin/tutors" },
+        { label: "Assign Tutors & 1‑to‑1", href: "/dashboard/admin/assignments" },
+        { label: "Onboarding Tracker", href: "/dashboard/admin/onboarding" },
+        { label: "Teen Programme", href: "/dashboard/admin/teens" },
+      ],
+    },
+    {
+      label: "Payments & Support",
+      items: [
+        { label: "Payments & Enrollments", href: "/dashboard/admin/payments" },
+        { label: "Enquiries", href: "/dashboard/admin/enquiries" },
+        { label: "Community Forum Topics", href: "/dashboard/admin/community" },
+      ],
+    },
+  ],
+};
+
+const TAG_STYLE: Record<Tag, string> = {
+  LIVE: "bg-purple-100 text-[#512d7c]",
+  NEW: "bg-amber-100 text-amber-800",
+  FREE: "bg-emerald-100 text-emerald-800",
+};
+
+// Links with a ?query or #hash share a page with another link, so they never show as "current".
+function isActive(link: NavLink, path: string) {
+  if (/[?#]/.test(link.href)) return false;
+  return link.exact ? path === link.href : path === link.href || path.startsWith(link.href + "/");
+}
+
 export default function Sidebar({ role: roleProp }: { role: Role }) {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname() ?? "";
+  // Groups the user has opened or closed by hand; the rest follow the current page.
+  const [toggled, setToggled] = useState<Record<string, boolean>>({});
   const supabase = createBrowser();
   // Shared student pages (course player, certificates) pass role="student";
   // Teen Programme learners get their own, smaller menu.
-    // The shared Messages page also serves parents.
+  // The shared Messages page also serves parents.
   const [detected, setDetected] = useState<Role | null>(null);
   const role: Role = detected ?? roleProp;
   // Unread admin mail: replies waiting for admins, new messages for students.
@@ -51,6 +206,74 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
     window.location.replace("/login");
   };
 
+  const linkClass = (active: boolean, sub = false) =>
+    `flex items-center justify-between gap-2 rounded-lg transition text-[#512d7c] ${
+      sub ? "py-2 px-3 text-[13px]" : "py-2.5 px-4"
+    } ${active ? "bg-[#f2b42c]/10 font-bold" : "hover:bg-[#f2b42c]/10"}`;
+
+  const renderLink = (link: NavLink, sub = false) => {
+    const active = isActive(link, pathname);
+    return (
+      <Link
+        key={link.href}
+        href={link.href}
+        onClick={() => setOpen(false)}
+        aria-current={active ? "page" : undefined}
+        className={linkClass(active, sub)}
+      >
+        <span>{link.label}</span>
+        {link.tag && (
+          <span className={`text-[9px] font-mono px-1.5 py-0.5 rounded font-bold ${TAG_STYLE[link.tag]}`}>
+            {link.tag}
+          </span>
+        )}
+        {link.mail && unreadMail > 0 && (
+          <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
+            {unreadMail}
+          </span>
+        )}
+      </Link>
+    );
+  };
+
+  const renderGroup = (group: NavGroup) => {
+    const holdsCurrent = group.items.some((l) => isActive(l, pathname));
+    const isOpen = toggled[group.label] ?? holdsCurrent;
+    const id = `nav-${role}-${group.label.replace(/\W+/g, "-").toLowerCase()}`;
+    return (
+      <div key={group.label}>
+        <button
+          type="button"
+          aria-expanded={isOpen}
+          aria-controls={id}
+          onClick={() => setToggled((t) => ({ ...t, [group.label]: !isOpen }))}
+          className={`w-full flex items-center justify-between py-2.5 px-4 rounded-lg transition text-[#512d7c] bg-transparent border-0 cursor-pointer text-left text-sm ${
+            holdsCurrent ? "font-bold" : "font-medium"
+          } hover:bg-[#f2b42c]/10`}
+        >
+          <span>{group.label}</span>
+          <svg
+            viewBox="0 0 20 20"
+            fill="currentColor"
+            aria-hidden="true"
+            className={`h-4 w-4 shrink-0 transition-transform ${isOpen ? "rotate-90" : ""}`}
+          >
+            <path
+              fillRule="evenodd"
+              d="M7.2 14.8a.75.75 0 0 1 0-1.06L10.94 10 7.2 6.26a.75.75 0 1 1 1.06-1.06l4.27 4.27a.75.75 0 0 1 0 1.06l-4.27 4.27a.75.75 0 0 1-1.06 0Z"
+              clipRule="evenodd"
+            />
+          </svg>
+        </button>
+        {isOpen && (
+          <div id={id} className="mt-1 ml-4 pl-2 border-l-2 border-purple-100 space-y-1">
+            {group.items.map((l) => renderLink(l, true))}
+          </div>
+        )}
+      </div>
+    );
+  };
+
   return (
     <>
       {/* Mobile Hamburger */}
@@ -82,7 +305,7 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
           {/* Logo (fixed at top of sidebar) */}
           <div className="p-6 flex items-center gap-3 shrink-0 text-left">
             <img
-                            src="/images/logo-crest.png"
+              src="/images/logo-crest.png"
               alt="DGG Academy"
               className="h-12 w-12 object-contain"
               onError={(e) => {
@@ -90,414 +313,45 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23512d7c'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3C/svg%3E";
               }}
             />
-            <span className="text-xl font-bold text-[#512d7c]">
-              DGG Academy
-            </span>
+            <span className="text-xl font-bold text-[#512d7c]">DGG Academy</span>
           </div>
 
           {/* Scrollable nav area */}
           <div className="flex-1 overflow-y-auto px-6 pb-6 text-left">
-            <nav className="space-y-3 text-sm font-medium">
-              {role === "student" && (
-                <>
-                  <a
-                    href="/dashboard/student"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    My Dashboard
-                  </a>
-                  <a
-                    href="/dashboard/student/messages"
-                    className="flex items-center justify-between py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    <span>Messages</span>
-                    {unreadMail > 0 && (
-                      <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
-                        {unreadMail}
-                      </span>
-                    )}
-                  </a>
-                  <a
-                    href="/dashboard/prep/intro"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Welcome Prep Intro
-                  </a>
-                  <Link
-                    href="/dashboard/precourse"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Start Prep Journey
-                  </Link>
-
-                  {/* 📈 NEW BUSINESS TIER NAV LINKS */}
-                  <a
-                    href="/dashboard/business/intro"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Business Startup Intro
-                  </a>
-                  <a
-                    href="/dashboard/business"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Business Startup Journey
-                  </a>
-
-                  <a
-                    href="/dashboard/student/courses"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    My Enrolled Courses
-                  </a>
-                  <Link
-                    href="/dashboard/courses"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Browse Advance Courses
-                  </Link>
-                  <a
-                    href="/dashboard/student/in-progress"
-                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
-                  >
-                    <span>My In-Progress Tracker</span>
-                    <span className="text-[9px] font-mono bg-purple-100 text-[#512d7c] px-1.5 py-0.5 rounded font-bold">
-                      LIVE
-                    </span>
-                  </a>
-
-                  {/* 🌟 LEARNING SCHEDULE MATRIX */}
-                  <a
-                    href="/dashboard/student/schedule"
-                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between border border-dashed border-purple-200/60 bg-purple-50/30"
-                  >
-                    <span>Study Planner</span>
-                    <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">
-                      NEW
-                    </span>
-                  </a>
-
-                  {/* 🎁 NEW FREE RESOURCES LIBRARY LINK */}
-                  <a
-                    href="/dashboard/free-resources"
-                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
-                  >
-                    <span>Free Resources</span>
-                    <span className="text-[9px] font-mono bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded font-bold">
-                      FREE
-                    </span>
-                  </a>
-
-                  <Link
-                    href="/dashboard/student/resources"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Tutor Resources
-                  </Link>
-                  <a
-                    href="/dashboard/student/peer-sessions"
-                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
-                  >
-                    <span>Peer Prep Sessions</span>
-                    <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">
-                      NEW
-                    </span>
-                  </a>
-                  <a
-                    href="/dashboard/student/community"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Peers &amp; Community
-                  </a>
-                  <a
-                    href="/dashboard/student/progress"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Progress
-                  </a>
-                  <a
-                    href="/dashboard/certificates"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Certificates &amp; Badges
-                  </a>
-                  <a
-                    href="/dashboard/faq"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    FAQs
-                  </a>
-                  <a
-                    href="/dashboard/student/profile"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Profile
-                  </a>
-                </>
-              )}
-
-              {role === "tutor" && (
-                <>
-                  <a
-                    href="/dashboard/tutor"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Tutor Dashboard
-                  </a>
-                  <a
-                    href="/dashboard/tutor/classes"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    My Classes
-                  </a>
-                  <a
-                    href="/dashboard/tutor/students"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Assigned Students
-                  </a>
-                  <a
-                    href="/dashboard/tutor/one-to-one"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    1‑to‑1 Sessions
-                  </a>
-                  <a
-                    href="/dashboard/tutor/peer-sessions"
-                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
-                  >
-                    <span>Peer Prep Sessions</span>
-                    <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">
-                      NEW
-                    </span>
-                  </a>
-                  <Link
-                    href="/dashboard/tutor/group-study"
-                    className="py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition flex items-center justify-between"
-                  >
-                    <span>Group Study Approvals</span>
-                    <span className="text-[9px] font-mono bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded font-bold">
-                      NEW
-                    </span>
-                  </Link>
-                  <a
-                    href="/dashboard/tutor/community"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Peer Group Forum
-                  </a>
-                  <a
-                    href="/dashboard/tutor/teens"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Teen Programme
-                  </a>
-                  <Link
-                    href="/dashboard/tutor/resources"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Teaching Resources
-                  </Link>
-                  <a
-                    href="/dashboard/student/messages"
-                    className="flex items-center justify-between py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    <span>Messages</span>
-                    {unreadMail > 0 && (
-                      <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
-                        {unreadMail}
-                      </span>
-                    )}
-                  </a>
-                  <a
-                    href="/dashboard/tutor/profile"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Profile
-                  </a>
-                </>
-              )}
+            <nav className="space-y-1.5 text-sm font-medium">
+              {MENUS[role].map((entry) => (isGroup(entry) ? renderGroup(entry) : renderLink(entry)))}
 
               {role === "parent" && (
-                <>
-                  {[
-                    ["/family/children", "My Children"],
-                    ["/family/children?add=1", "Add a child"],
-                    ["/family/children?view=payments", "Payments & fees"],
-                    ["/family/children?view=settings", "My settings"],
-                    ["/dashboard/student/messages", "Messages"],
-                    ["/safeguarding", "Safeguarding policy"],
-                  ].map(([href, label]) => (
-                    <Link
-                      key={href}
-                      href={href}
-                      onClick={() => setOpen(false)}
-                      className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                    >
-                      {label}
-                    </Link>
-                  ))}
-                  <button
-                    type="button"
-                    onClick={async () => {
-                      // Lock the parent PIN again, then back to "Who's learning?"
-                      await fetch("/api/family/lock", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
-                      window.location.replace("/family");
-                    }}
-                    className="block w-full text-left py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition bg-transparent border-0 cursor-pointer"
-                  >
-                    Switch profile
-                  </button>
-                </>
-              )}
-
-              {role === "teen" && (
-                <>
-                  <a
-                    href="/dashboard/teen"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                                        My Learning
-                  </a>
-                  <a
-                    href="/dashboard/teen/certificates"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    My Certificates
-                  </a>
-                  <a
-                    href="/dashboard/student/messages"
-                    className="flex items-center justify-between py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    <span>Messages</span>
-                    {unreadMail > 0 && (
-                      <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
-                        {unreadMail}
-                      </span>
-                    )}
-                  </a>
-                  <a
-                    href="/dashboard/teen#report"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Report a concern
-                  </a>
-                  <a
-                    href="/family"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Switch profile
-                  </a>
-                </>
-              )}
-
-              {role === "admin" && (
-                <>
-                  <a
-                    href="/dashboard/admin"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Admin Overview
-                  </a>
-                  <a
-                    href="/dashboard/admin/courses"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Manage Courses
-                  </a>
-                  <a
-                    href="/dashboard/admin/students"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Manage Students
-                  </a>
-                  <a
-                    href="/dashboard/admin/progress"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Learning Progress
-                  </a>
-                  <a
-                    href="/dashboard/admin/messages"
-                    className="flex items-center justify-between py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    <span>Messages</span>
-                    {unreadMail > 0 && (
-                      <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
-                        {unreadMail}
-                      </span>
-                    )}
-                  </a>
-                                    <a
-                    href="/dashboard/admin/enquiries"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Enquiries
-                  </a>
-                  <a
-                    href="/dashboard/admin/tutors"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Manage Tutors
-                  </a>
-                  <a
-                    href="/dashboard/admin/assignments"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Assign Tutors &amp; 1‑to‑1
-                  </a>
-                  <a
-                    href="/dashboard/admin/community"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Community Forum Topics
-                  </a>
-                  <a
-                    href="/dashboard/admin/payments"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Payments &amp; Enrollments
-                  </a>
-                  <a
-                    href="/dashboard/admin/onboarding"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Onboarding Tracker
-                  </a>
-                  <a
-                    href="/dashboard/admin/certificate-generator"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Certificate Generator
-                  </a>
-                  <a
-                    href="/dashboard/admin/teens"
-                    className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                  >
-                    Teen Programme
-                  </a>
-                </>
+                <button
+                  type="button"
+                  onClick={async () => {
+                    // Lock the parent PIN again, then back to "Who's learning?"
+                    await fetch("/api/family/lock", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+                    window.location.replace("/family");
+                  }}
+                  className="block w-full text-left py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition bg-transparent border-0 cursor-pointer"
+                >
+                  Switch profile
+                </button>
               )}
 
               {/* Common link */}
-              <Link
-                href="/"
-                className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-              >
-                Back to Home
-              </Link>
+              <div className="pt-2 mt-2 border-t border-slate-100">
+                <Link
+                  href="/"
+                  onClick={() => setOpen(false)}
+                  className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
+                >
+                  Back to Home
+                </Link>
+              </div>
             </nav>
           </div>
         </div>
       </aside>
 
       {/* Overlay for mobile */}
-      {open && (
-        <div
-          className="fixed inset-0 bg-black/50 z-20 lg:hidden"
-          onClick={() => setOpen(false)}
-        />
-      )}
+      {open && <div className="fixed inset-0 bg-black/50 z-20 lg:hidden" onClick={() => setOpen(false)} />}
     </>
   );
 }

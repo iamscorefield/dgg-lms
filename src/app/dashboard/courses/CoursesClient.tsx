@@ -336,7 +336,7 @@ export default function CoursesClient({
               Try a different price range, level, or keyword to see more courses.
             </div>
           ) : (
-            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+            <div className="grid gap-5 md:grid-cols-2">
               {initialCourses.map((course: Course) => {
                 const hasMultiTier =
                   (course.course_type || "").toLowerCase() === "main" &&
@@ -356,8 +356,7 @@ export default function CoursesClient({
                 return (
                   <div
                     key={course.id}
-                    onClick={() => handleOpenModal(course)}
-                    className="group flex flex-col justify-between rounded-2xl border border-gray-100 bg-white p-4 shadow-sm hover:shadow-md hover:border-[#f2b42c] transition-all cursor-pointer text-left"
+                    className="group flex flex-col justify-between rounded-2xl border border-gray-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-[#f2b42c] transition-all text-left"
                   >
                     <div>
                       <div className="mb-3 flex justify-center">
@@ -387,13 +386,25 @@ export default function CoursesClient({
                       </p>
                     </div>
 
-                    <div className="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between">
+                    <div className="mt-4 pt-3 border-t border-gray-100">
                       <span className="text-sm font-semibold text-gray-900">
                         {priceLabel}
                       </span>
-                      <span className="text-[11px] font-semibold text-[#f2b42c]">
-                        {hasMultiTier ? "Choose tier →" : "View details →"}
-                      </span>
+                      <div className="mt-3 grid grid-cols-2 gap-2">
+                        <button
+                          type="button"
+                          onClick={() => handleOpenModal(course)}
+                          className="inline-flex items-center justify-center px-3 py-2 text-xs font-bold rounded-xl border border-[#512d7c] text-[#512d7c] bg-white hover:bg-purple-50 transition cursor-pointer"
+                        >
+                          View details
+                        </button>
+                        <Link
+                          href={`/dashboard/courses/${course.id}`}
+                          className="inline-flex items-center justify-center px-3 py-2 text-xs font-bold rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] transition"
+                        >
+                          {hasMultiTier ? "Choose tier →" : "Enrol now →"}
+                        </Link>
+                      </div>
                     </div>
                   </div>
                 );
