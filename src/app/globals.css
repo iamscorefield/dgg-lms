@@ -316,6 +316,37 @@ html.dark .text-red-700,
 html.dark .text-red-800 {
   color: #fca5a5;
 }
+/* More dark tinted text on light boxes (the boxes turn dark): lighter tints. */
+html.dark .text-amber-950,
+html.dark .text-yellow-800,
+html.dark .text-orange-800 {
+  color: #fcd34d;
+}
+html.dark .text-green-800,
+html.dark .text-green-900,
+html.dark .text-emerald-900,
+html.dark .text-emerald-950 {
+  color: #6ee7b7;
+}
+html.dark .text-red-900,
+html.dark .text-rose-700,
+html.dark .text-rose-800,
+html.dark .text-rose-900,
+html.dark .text-rose-950 {
+  color: #fca5a5;
+}
+html.dark .text-sky-700,
+html.dark .text-sky-800,
+html.dark .text-sky-900,
+html.dark .text-sky-950,
+html.dark .text-blue-700,
+html.dark .text-blue-800,
+html.dark .text-blue-900 {
+  color: #7dd3fc;
+}
+html.dark .text-indigo-700 {
+  color: #a5b4fc;
+}
 /* Purple text on the gold chips and buttons stays dark purple. */
 html.dark .bg-\[\#f2b42c\].text-\[\#512d7c\],
 html.dark .bg-\[\#f2b42c\] .text-\[\#512d7c\],
