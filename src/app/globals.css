@@ -267,6 +267,11 @@ html.dark .text-gray-400,
 html.dark .text-slate-400 {
   color: var(--dk-mute);
 }
+/* Outline buttons and boxes in the brand purple: same lighter purple as the text. */
+html.dark .border-\[\#512d7c\],
+html.dark .hover\:border-\[\#512d7c\]:hover {
+  border-color: var(--dk-purple);
+}
 html.dark .text-\[\#512d7c\],
 html.dark .hover\:text-\[\#512d7c\]:hover {
   color: var(--dk-purple);
