@@ -199,21 +199,26 @@ export default function DashboardHeader() {
     setWeather(await fetchWeather(place));
   }
 
-  async function locateMe() {
+  // Where to switch Location back on, worded for the phone or computer in use.
+  function allowLocationHelp() {
+    const ua = navigator.userAgent;
+    const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+    if (ios)
+      return /CriOS/.test(ua)
+        ? "On iPhone: Settings > Chrome > Location > While Using the App, and Settings > Privacy & Security > Location Services must be on. Then tap the pin again."
+        : "On iPhone: Settings > Privacy & Security > Location Services > Safari Websites > While Using the App. Then in Safari tap aA > Website Settings > Location > Allow, and tap the pin again.";
+    if (/Android/.test(ua))
+      return "On Android: tap the icon left of the web address > Permissions > Location > Allow. Also check phone Settings > Location is on and your browser app has Location permission. Then tap the pin again.";
+    return "Click the icon left of the web address, allow Location for this site, then click the pin again.";
+  }
+
+  function locateMe() {
     if (!navigator.geolocation || !window.isSecureContext) {
       toast.error("This browser can't share your location, so we're using your network's area.");
       return;
     }
-    // Already blocked in the browser: say where to turn it back on.
-    try {
-      const state = await navigator.permissions?.query({ name: "geolocation" as PermissionName });
-      if (state?.state === "denied") {
-        toast.error("Location is blocked for this site. Tap the lock icon by the web address, allow Location, then tap the pin again.", { duration: 7000 });
-        return;
-      }
-    } catch {
-      /* some browsers can't answer; just ask */
-    }
+    // Ask straight away, inside the tap: phone browsers only show the
+    // "Allow location?" prompt when the request comes directly from the tap.
     setLocating(true);
     navigator.geolocation.getCurrentPosition(
       async (pos) => {
@@ -235,11 +240,11 @@ export default function DashboardHeader() {
         setLocating(false);
         const where = guess ? `your area (${guess.name})` : "Lagos";
         if (err.code === err.PERMISSION_DENIED)
-          toast.error(`Location wasn't allowed, so we're showing ${where}. Allow Location for this site to use your exact spot.`, { duration: 6000 });
+          toast.error(`Location is off for this site, so we're showing ${where}. ${allowLocationHelp()}`, { duration: 12000 });
         else
-          toast.error(`Couldn't get your exact location (is Location turned on in your device settings?). Showing ${where}.`, { duration: 6000 });
+          toast.error(`Couldn't get your exact location (is Location turned on on your device?). Showing ${where}.`, { duration: 7000 });
       },
-      { enableHighAccuracy: false, timeout: 15000, maximumAge: 60 * 60 * 1000 }
+      { enableHighAccuracy: false, timeout: 20000, maximumAge: 10 * 60 * 1000 }
     );
   }
 
@@ -303,7 +308,7 @@ export default function DashboardHeader() {
                 disabled={locating}
                 title="Use my exact location for the weather"
                 aria-label="Use my exact location for the weather"
-                className="rounded-md p-1 text-slate-400 hover:text-[#512d7c] disabled:opacity-50 border-0 bg-transparent cursor-pointer"
+                className="rounded-md p-1.5 sm:p-1 text-slate-400 hover:text-[#512d7c] disabled:opacity-50 border-0 bg-transparent cursor-pointer"
               >
                 <MapPin className={`h-4 w-4 ${locating ? "animate-pulse" : ""}`} />
               </button>
