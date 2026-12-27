@@ -5,17 +5,54 @@
 //     suggests a plan in the Study Planner. Once per quiet spell.
 //  3) Reminders switched on in the Study Planner: that day's plan each morning,
 //     plus a gentle note when yesterday's planned session wasn't done.
+// The "start" and "back on track" emails carry the learner's progress report PDF
+// (the same report admins send), also attached to the copy in Messages.
 // Every send is logged in audit_log so nobody gets the same email twice.
 // Server only.
 import "server-only";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { deliverableEmail } from "@/lib/mail";
 import { emailLayout, esc, sendEmail, siteUrl } from "@/lib/onboarding";
+import { loadReports, reportableCourses } from "@/lib/progress-report";
+import { renderProgressPdf } from "@/lib/progress-report-pdf";
+import { REPORT_BUCKET, reportPath } from "@/lib/report-files";
 
 const A_START = "nudge.start_course";
 const A_SLOW = "nudge.slow_progress";
 const A_PLAN = "nudge.study_plan";
 const DAY = 86400000;
+// PDFs take a few seconds each; the rest wait for tomorrow's run.
+const MAX_REPORTS_PER_RUN = 12;
+
+type Report = { pdf: Buffer; fileName: string };
+
+/** Progress report PDF for the courses the student paid for or has started. */
+async function buildReport(db: Db, s: Student): Promise<Report | null> {
+  try {
+    const all = await reportableCourses(s.id);
+    if (!all) return null;
+    const { data: prog } = await db.from("user_module_progress").select("module_id").eq("user_id", s.id);
+    const modIds = (prog ?? []).map((p) => p.module_id);
+    const { data: mods } = modIds.length ? await db.from("course_modules").select("course_id").in("id", modIds) : { data: [] as { course_id: number }[] };
+    const started = new Set((mods ?? []).map((m) => m.course_id));
+    const courses = all.courses.filter((c) => c.pkg !== "free" || started.has(c.id));
+    if (!courses.length) return null;
+    const reports = await loadReports(s.id, courses);
+    if (!reports.length) return null;
+    const name = s.full_name || "Learner";
+    const pdf = await renderProgressPdf({
+      learnerName: name,
+      scope: "Your courses",
+      note: "Here's where you are in each course. Pick up right where you left off: every lesson you finish moves you closer to your certificate.",
+      reports,
+    });
+    const fileName = `DGG-Academy-progress-${name.split(" ")[0].replace(/[^a-z0-9]+/gi, "-")}-${new Date().toISOString().slice(0, 10)}.pdf`;
+    return { pdf: Buffer.from(pdf), fileName };
+  } catch (e) {
+    console.error("Study nudge report failed", e);
+    return null;
+  }
+}
 
 type Db = ReturnType<typeof createAdminClient>;
 type Student = { id: string; email: string | null; full_name: string | null; created_at: string | null };
@@ -49,15 +86,26 @@ async function logSent(db: Db, userId: string, action: string, subjectId: string
 }
 
 /** A copy in the student's Messages, so the nudge is there when they log in too. */
-async function notice(db: Db, userId: string, subject: string, body: string) {
+async function notice(db: Db, userId: string, subject: string, body: string, report?: Report | null) {
   const now = new Date().toISOString();
   const { data: thread } = await db
     .from("mail_threads")
     .insert({ student_id: userId, created_by: null, kind: "reminder", subject: subject.slice(0, 150), student_unread: true, admin_unread: false, last_message_at: now })
     .select("id")
     .single();
-  if (thread) await db.from("mail_messages").insert({ thread_id: thread.id, sender_id: null, from_admin: true, body });
+    if (!thread) return;
+  let attached = false;
+  if (report) {
+    const up = await db.storage.from(REPORT_BUCKET).upload(reportPath(thread.id), report.pdf, { contentType: "application/pdf", upsert: true });
+    if (up.error) console.error("Study nudge PDF upload failed:", up.error.message);
+    else attached = true;
+  }
+  const tail = attached ? "\n\nYour progress report is attached: use “Download PDF report” on this message." : "";
+  await db.from("mail_messages").insert({ thread_id: thread.id, sender_id: null, from_admin: true, body: body + tail });
 }
+
+const reportLine = (r: Report | null) =>
+  r ? `<br><br>📎 <strong>Your progress report is attached.</strong> It shows every course, module and lesson, so you can see exactly where you are and what's next.` : "";
 
 /** Latest learning activity per student: lessons, videos and quizzes. */
 async function lastActivity(db: Db, ids: string[]): Promise<Map<string, Activity>> {
@@ -118,7 +166,13 @@ export async function runStudyNudges() {
     for (const c of cs ?? []) titles.set(String(c.id), shortTitle(c.title));
   }
 
-  const [startSent, slowSent, planSent] = await Promise.all([alreadySent(db, A_START), alreadySent(db, A_SLOW), alreadySent(db, A_PLAN)]);
+    const [startSent, slowSent, planSent] = await Promise.all([alreadySent(db, A_START), alreadySent(db, A_SLOW), alreadySent(db, A_PLAN)]);
+  let reportsBuilt = 0;
+  const reportFor = async (s: Student) => {
+    if (reportsBuilt >= MAX_REPORTS_PER_RUN) return undefined; // over today's limit: send tomorrow
+    reportsBuilt++;
+    return buildReport(db, s);
+  };
 
   for (const s of students) {
     const email = deliverableEmail(s.email);
@@ -128,11 +182,14 @@ export async function runStudyNudges() {
     // 1) Never started.
     if (!act && email && !Number.isNaN(joined)) {
       const days = Math.floor((now - joined) / DAY);
-            if (days >= 7 && !startSent.has(`${s.id}|start`)) {
-        await logSent(db, s.id, A_START, "start", { days });
+                  if (days >= 7 && !startSent.has(`${s.id}|start`)) {
+        const report = await reportFor(s);
+        if (report === undefined) continue;
+        await logSent(db, s.id, A_START, "start", { days, report: !!report });
         const intro =
           `Hi ${esc(first(s))},<br><br>It's been ${days} days since you joined DGG Academy, and your first lesson is still waiting for you. ` +
           `Starting is often the hardest part, so let's make it easy: pick a course, choose a time, and give it just 30 minutes today.` +
+          reportLine(report) +
           plannerLine +
           signOff;
         await sendEmail({
@@ -141,15 +198,17 @@ export async function runStudyNudges() {
           html: emailLayout({
             heading: "Ready to start learning?",
             intro,
-            button: { label: "Start my first lesson", href: `${siteUrl()}/dashboard/student` },
+                        button: { label: "Start my first lesson", href: `${siteUrl()}/dashboard/student` },
             footer: "You're getting this because you have a DGG Academy student account.",
           }),
+          attachments: report ? [{ filename: report.fileName, content: report.pdf }] : undefined,
         });
         await notice(
           db,
           s.id,
           "Your first lesson is waiting for you",
-          `Hi ${first(s)}, it's been ${days} days since you joined DGG Academy. Pick a course and give it 30 minutes today.\n\nTip: set a plan in the Study Planner and switch on reminders. We'll email you your plan each morning and nudge you if you miss a session.`
+          `Hi ${first(s)}, it's been ${days} days since you joined DGG Academy. Pick a course and give it 30 minutes today.\n\nTip: set a plan in the Study Planner and switch on reminders. We'll email you your plan each morning and nudge you if you miss a session.`,
+          report
         );
         sent.start++;
       }
@@ -159,14 +218,17 @@ export async function runStudyNudges() {
     if (act && email) {
       const quiet = Math.floor((now - act.at) / DAY);
       const key = `${s.id}|${lagosDate(act.at)}`;
-      if (quiet >= 7 && quiet <= 60 && !slowSent.has(key)) {
-        await logSent(db, s.id, A_SLOW, lagosDate(act.at), { quiet });
+            if (quiet >= 7 && quiet <= 60 && !slowSent.has(key)) {
+        const report = await reportFor(s);
+        if (report === undefined) continue;
+        await logSent(db, s.id, A_SLOW, lagosDate(act.at), { quiet, report: !!report });
         const course = act.courseId ? titles.get(act.courseId) : null;
         const when = niceDate(act.at);
         const intro =
           `Hi ${esc(first(s))},<br><br>We noticed your learning has slowed down a little. Your last study session was on <strong>${esc(when)}</strong>` +
           `${course ? ` in <strong>${esc(course)}</strong>` : ""}, ${quiet} days ago.<br><br>` +
           `Life gets busy, and that's okay. The good news is you don't need hours to get back on track: a short session most days adds up quickly, and you'll pick up right where you left off.` +
+          reportLine(report) +
           plannerLine +
           signOff;
         await sendEmail({
@@ -175,15 +237,17 @@ export async function runStudyNudges() {
           html: emailLayout({
             heading: "We miss you in class",
             intro,
-            button: { label: "Plan my study time", href: `${siteUrl()}/dashboard/student/schedule` },
+                        button: { label: "Plan my study time", href: `${siteUrl()}/dashboard/student/schedule` },
             footer: "You're getting this because you have a DGG Academy student account.",
           }),
+          attachments: report ? [{ filename: report.fileName, content: report.pdf }] : undefined,
         });
         await notice(
           db,
           s.id,
           "Let's get you back on track",
-          `Hi ${first(s)}, your last study session was on ${when}${course ? ` in ${course}` : ""}, ${quiet} days ago.\n\nA short session most days adds up quickly. Open the Study Planner, choose your days and times, and switch on reminders so we can help you stay on track.`
+          `Hi ${first(s)}, your last study session was on ${when}${course ? ` in ${course}` : ""}, ${quiet} days ago.\n\nA short session most days adds up quickly. Open the Study Planner, choose your days and times, and switch on reminders so we can help you stay on track.`,
+          report
         );
         sent.slow++;
       }

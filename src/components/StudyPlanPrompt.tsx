@@ -1,31 +1,35 @@
 "use client";
 // Pop-up on the student dashboard: "Would you like a study plan?" for students
 // with nothing planned from today on. "Set my study plan" opens the Study
-// Planner; "Not now" hides it for 3 days.
+// Planner; "Not now" hides it until their next login.
 import Link from "next/link";
 import { useState } from "react";
 import { CalendarClock, X } from "lucide-react";
 import { createBrowser } from "@/lib/supabase-client";
 import { useLoadOnMount } from "@/lib/use-load";
 
-const KEY = "dgg-study-prompt-snooze";
+const KEY = "dgg-study-prompt-seen";
 const today = () => {
   const d = new Date();
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 };
 
 export default function StudyPlanPrompt() {
-  const [show, setShow] = useState(false);
+    const [show, setShow] = useState(false);
+  // Which login this is: the pop-up shows once per sign-in.
+  const [login, setLogin] = useState("");
 
   useLoadOnMount(async () => {
-    try {
-      if (Number(localStorage.getItem(KEY) || 0) > Date.now()) return;
-    } catch {
-      /* private mode: just ask */
-    }
     const supabase = createBrowser();
     const { data: auth } = await supabase.auth.getUser();
     if (!auth.user) return;
+    const thisLogin = auth.user.last_sign_in_at ?? "";
+    try {
+      if (thisLogin && localStorage.getItem(KEY) === thisLogin) return;
+    } catch {
+      /* private mode: just ask */
+    }
+    setLogin(thisLogin);
     const { count } = await supabase
       .from("student_learning_schedules")
       .select("id", { count: "exact", head: true })
@@ -34,9 +38,9 @@ export default function StudyPlanPrompt() {
     if (!count) setShow(true);
   });
 
-  const snooze = () => {
+    const snooze = () => {
     try {
-      localStorage.setItem(KEY, String(Date.now() + 3 * 86400000));
+      if (login) localStorage.setItem(KEY, login);
     } catch {
       /* ignore */
     }
@@ -68,7 +72,7 @@ export default function StudyPlanPrompt() {
         <div className="mt-6 flex flex-col sm:flex-row gap-2">
           <Link
             href="/dashboard/student/schedule?remind=1"
-            onClick={() => setShow(false)}
+                        onClick={snooze}
             className="flex-1 inline-flex items-center justify-center rounded-xl bg-[#512d7c] px-4 py-3 text-sm font-black text-white hover:bg-[#3f2160] transition"
           >
             Set my study plan

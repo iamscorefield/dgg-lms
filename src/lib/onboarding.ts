@@ -35,7 +35,13 @@ export async function nextAssignee(table: "consultation_requests" | "onboarding_
   return team[(count ?? 0) % team.length];
 }
 
-export async function sendEmail(opts: { to: string[]; subject: string; html: string; replyTo?: string }) {
+export async function sendEmail(opts: {
+  to: string[];
+  subject: string;
+  html: string;
+  replyTo?: string;
+  attachments?: { filename: string; content: Buffer }[];
+}) {
   if (!process.env.RESEND_API_KEY) {
     console.error("Onboarding email not sent: RESEND_API_KEY is not set.");
     return;
@@ -46,7 +52,8 @@ export async function sendEmail(opts: { to: string[]; subject: string; html: str
     to: opts.to,
     subject: opts.subject,
     html: opts.html,
-    ...(opts.replyTo ? { replyTo: opts.replyTo } : {}),
+        ...(opts.replyTo ? { replyTo: opts.replyTo } : {}),
+    ...(opts.attachments?.length ? { attachments: opts.attachments } : {}),
   });
   if (error) console.error("Onboarding email failed:", error.message);
 }
