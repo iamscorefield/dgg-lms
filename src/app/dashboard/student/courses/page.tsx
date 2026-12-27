@@ -33,7 +33,7 @@ export default async function StudentCoursesPage() {
     <div className="flex min-h-screen bg-[#faf9fc] font-sans selection:bg-[#512d7c]/10 text-slate-800 antialiased">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
+      <div className="flex-1 min-w-0 lg:ml-64 max-lg:pt-16! p-4 sm:p-8 lg:p-10 text-left space-y-8 overflow-hidden">
         
         {/* Modern Top Header Row Navigation Accent */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200/60">

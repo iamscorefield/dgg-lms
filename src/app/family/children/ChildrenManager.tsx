@@ -125,7 +125,7 @@ export default function ChildrenManager({
   return (
     <div className="flex min-h-screen">
       <Sidebar role="parent" />
-      <div className="flex-1 lg:ml-64 min-w-0">
+      <div className="flex-1 min-w-0 lg:ml-64 min-w-0">
     <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-20 lg:pt-10 pb-10 space-y-8">
       <header className="flex flex-wrap items-center justify-between gap-4">
         <div>

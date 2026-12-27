@@ -114,7 +114,7 @@ export default async function AdminDashboardServer() {
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="admin" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-8">
+      <div className="flex-1 min-w-0 lg:ml-64 max-lg:pt-16! p-4 sm:p-6 lg:p-10 pt-16 lg:pt-10 max-w-full overflow-x-hidden space-y-8">
         <div>
           <p className="text-[11px] font-black uppercase tracking-widest text-[#f2b42c]">DGG Academy Admin</p>
           <h1 className="text-2xl sm:text-3xl font-black text-[#512d7c] tracking-tight">
