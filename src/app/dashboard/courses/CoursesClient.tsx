@@ -199,7 +199,7 @@ export default function CoursesClient({
     <div className="flex min-h-screen bg-gray-50">
       <Sidebar role="student" />
 
-      <div className="flex-1 lg:ml-64 max-lg:pt-16! p-6 lg:p-10 space-y-8">
+      <div className="flex-1 min-w-0 lg:ml-64 max-lg:pt-16! p-6 lg:p-10 space-y-8">
         {/* Hero / Intro */}
         <section className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div>
@@ -356,60 +356,49 @@ export default function CoursesClient({
                 return (
                   <div
                     key={course.id}
-                    className="group flex flex-col justify-between rounded-2xl border border-gray-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-[#f2b42c] transition-all text-left"
+                    className="min-w-0 bg-white rounded-2xl shadow-xs border border-slate-200/80 p-6 flex flex-col justify-between hover:shadow-md hover:border-[#f2b42c] transition-all text-left"
                   >
                     <div>
-                      <div className="mb-3 flex justify-center">
-                        <img
-                          src={iconSrc}
-                          alt={course.category || "Course icon"}
-                          className="h-12 w-12"
-                        />
+                      <div className="flex items-center justify-between gap-3 mb-3">
+                        <span className="inline-flex items-center rounded-md bg-[#512d7c]/5 border border-[#512d7c]/10 px-2.5 py-1 text-[9px] font-black uppercase tracking-widest text-[#512d7c] truncate">
+                          {course.category || "Advance Course"}
+                        </span>
+                        <img src={iconSrc} alt="" className="h-9 w-9 shrink-0" />
                       </div>
 
-                      <div className="flex items-start justify-between gap-3 mb-2">
-                        <span className="inline-flex items-center rounded-full bg-purple-50 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#512d7c]">
-                          {course.category || "General"}
-                        </span>
-                        <span className="inline-flex items-center rounded-full bg-gray-100 px-2 py-0.5 text-[10px] font-semibold text-gray-700 capitalize">
-                          {hasMultiTier ? "3 Tiers • 7 Modules" : course.level || "All levels"}
-                        </span>
-                      </div>
-
-                      <h2 className="text-sm font-semibold text-gray-900 group-hover:text-[#512d7c] line-clamp-2">
+                      <h2 className="text-base font-black text-[#512d7c] tracking-tight mb-1.5">
                         {course.title || "Untitled course"}
                       </h2>
-
-                      <p className="mt-1 text-xs text-gray-600 line-clamp-3">
-                        {course.short_description ||
-                          "No description available yet. Click to see more details."}
+                      <p className="text-xs font-bold text-slate-400 mb-3 uppercase tracking-wider">
+                        {hasMultiTier ? "3 Tiers • 7 Modules" : course.level || "All levels"}
+                      </p>
+                      <p className="text-xs font-medium text-slate-600 leading-relaxed line-clamp-3">
+                        {course.short_description || "No description available yet. Tap Details to see more."}
                       </p>
                     </div>
 
-                    <div className="mt-4 pt-3 border-t border-gray-100">
-                      <span className="text-sm font-semibold text-gray-900">
-                        {priceLabel}
-                      </span>
-                      <div className="mt-3 grid grid-cols-2 gap-2">
+                    <div className="mt-6 pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+                      <span className="text-sm font-black text-[#512d7c]">{priceLabel}</span>
+                      <div className="flex flex-wrap gap-2">
                         <button
                           type="button"
                           onClick={() => handleOpenModal(course)}
-                          className="inline-flex items-center justify-center px-3 py-2 text-xs font-bold rounded-xl border border-[#512d7c] text-[#512d7c] bg-white hover:bg-purple-50 transition cursor-pointer"
+                          className="inline-flex items-center justify-center px-4 py-2 text-xs font-black uppercase tracking-widest rounded-xl border border-[#512d7c] text-[#512d7c] bg-white hover:bg-purple-50 transition cursor-pointer"
                         >
-                          View details
+                          Details
                         </button>
                         <Link
                           href={`/dashboard/courses/${course.id}`}
-                          className="inline-flex items-center justify-center px-3 py-2 text-xs font-bold rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] transition"
+                          className="inline-flex items-center justify-center px-4 py-2 text-xs font-black uppercase tracking-widest rounded-xl bg-[#512d7c] text-white hover:bg-[#3f2160] transition shadow-xs"
                         >
-                          {hasMultiTier ? "Choose tier →" : "Enrol now →"}
+                          {hasMultiTier ? "Choose tier →" : "Enrol →"}
                         </Link>
                       </div>
                     </div>
                   </div>
                 );
               })}
-                        </div>
+            </div>
           )}
         </section>
 

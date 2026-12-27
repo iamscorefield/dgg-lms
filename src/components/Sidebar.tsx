@@ -335,16 +335,7 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
                 </button>
               )}
 
-              {/* Common link */}
-              <div className="pt-2 mt-2 border-t border-slate-100">
-                <Link
-                  href="/"
-                  onClick={() => setOpen(false)}
-                  className="block py-2.5 px-4 text-[#512d7c] hover:bg-[#f2b42c]/10 rounded-lg transition"
-                >
-                  Back to Home
-                </Link>
-              </div>
+              
             </nav>
           </div>
         </div>
