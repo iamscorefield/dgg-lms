@@ -1,9 +1,10 @@
 "use client";
 // Top bar on every signed-in dashboard (student, teen, parent, tutor, admin):
-// name + DGG ID (tap to copy), tags for what they're on (Free, Prep, Business,
-// Main · tier, Teen...), the time and date, the weather where they are, and a
-// light/dark switch. Weather comes from Open-Meteo in the browser; it uses
-// Lagos until the person taps the pin to use their own location (remembered).
+// who is signed in ("Learning as <name>"), the time and date, the weather where
+// they are, and a light/dark switch. On phones it also holds the Menu button
+// that opens the sidebar. Weather comes from Open-Meteo in the browser. The
+// place is a rough guess from the network until the person taps the pin to
+// share their exact location (remembered); Lagos if both fail.
 import { useCallback, useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import toast from "react-hot-toast";
@@ -15,8 +16,8 @@ import {
   CloudRain,
   CloudSnow,
   CloudSun,
-  Copy,
   MapPin,
+  Menu,
   Moon,
   Sun,
   type LucideIcon,
@@ -27,20 +28,24 @@ import { useLoadOnMount } from "@/lib/use-load";
 // Pages without the sidebar layout.
 const SKIP = [/^\/dashboard\/?$/, /^\/dashboard\/membership\/checkout/, /^\/dashboard\/student\/pending/];
 
-// Admins: shown only as "Admin" with no ID, so nothing about the admin login is ever on screen.
-type Who = { name: string; id: string | null; tags: string[] };
+// The Sidebar listens for this to open or close (the Menu button lives here on phones).
+export const MENU_EVENT = "dgg-menu";
+
+// Admins: shown only as "Admin", so nothing about the admin login is ever on screen.
+type Who = { label: string | null; name: string };
 type Place = { lat: number; lon: number; name: string };
 type Weather = { temp: number; code: number; day: boolean; at: number; place: string };
 
 const LAGOS: Place = { lat: 6.5244, lon: 3.3792, name: "Lagos" };
 const PLACE_KEY = "dgg-weather-place";
+const GUESS_KEY = "dgg-weather-guess";
 const WEATHER_KEY = "dgg-weather";
 const THEME_KEY = "dgg-theme";
 
-// ---- clock (one tick a minute, nothing on the server) ----
-const minute = () => Math.floor(Date.now() / 60000);
+// ---- clock (ticks every second, nothing on the server) ----
+const second = () => Math.floor(Date.now() / 1000);
 function subscribeClock(cb: () => void) {
-  const t = setInterval(cb, 5000);
+  const t = setInterval(cb, 1000);
   return () => clearInterval(t);
 }
 
@@ -72,6 +77,37 @@ function readJson<T>(store: Storage, key: string): T | null {
   }
 }
 
+// City name for a point, or (with no point) a rough guess of where the visitor is
+// from their network. No permission needed, no key.
+async function lookupPlace(lat?: number, lon?: number): Promise<Place | null> {
+  try {
+    const q = lat != null && lon != null ? `latitude=${lat}&longitude=${lon}&` : "";
+    const r = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?${q}localityLanguage=en`);
+    if (!r.ok) return null;
+    const j = (await r.json()) as { latitude?: number; longitude?: number; city?: string; locality?: string };
+    const la = lat ?? j.latitude;
+    const lo = lon ?? j.longitude;
+    if (typeof la !== "number" || typeof lo !== "number") return null;
+    return { lat: Math.round(la * 100) / 100, lon: Math.round(lo * 100) / 100, name: j.city || j.locality || "Your area" };
+  } catch {
+    return null;
+  }
+}
+
+// Saved exact place, else this visit's network guess, else Lagos.
+async function startingPlace(): Promise<Place> {
+  const saved = readJson<Place>(localStorage, PLACE_KEY);
+  if (saved) return saved;
+  const guessed = readJson<Place>(sessionStorage, GUESS_KEY);
+  if (guessed) return guessed;
+  const guess = await lookupPlace();
+  if (guess) {
+    sessionStorage.setItem(GUESS_KEY, JSON.stringify(guess));
+    return guess;
+  }
+  return LAGOS;
+}
+
 async function fetchWeather(place: Place): Promise<Weather | null> {
   const cached = readJson<Weather>(sessionStorage, WEATHER_KEY);
   if (cached && cached.place === place.name && Date.now() - cached.at < 15 * 60 * 1000) return cached;
@@ -96,76 +132,38 @@ async function fetchWeather(place: Place): Promise<Weather | null> {
   }
 }
 
-const TIER: Record<string, string> = { basic: "Basic", standard: "Standard", advance: "Advance" };
-
 async function loadWho(): Promise<Who | null> {
   const supabase = createBrowser();
   const { data: auth } = await supabase.auth.getUser();
   if (!auth.user) return null;
   const uid = auth.user.id;
-  const { data: p } = await supabase.from("profiles").select("full_name, role, tracking_id").eq("id", uid).maybeSingle();
+  const { data: p } = await supabase.from("profiles").select("full_name, role").eq("id", uid).maybeSingle();
   const role = String(p?.role ?? "");
-    if (role === "admin") return { name: "Admin", id: null, tags: ["Admin"] };
+  if (role === "admin") return { label: null, name: "Admin" };
   // Never fall back to the email address (it would show part of it on screen).
   let name = p?.full_name || "Welcome";
-  const id = `DGG-MN-${p?.tracking_id || uid.slice(0, 8).toUpperCase()}`;
-  const tags: string[] = [];
-
-    if (role === "tutor") tags.push("Tutor");
-  else if (role === "pending_tutor") tags.push("Tutor · pending");
-  else if (role === "parent") {
-    tags.push("Parent");
-    const { count } = await supabase.from("teen_profiles").select("user_id", { count: "exact", head: true }).eq("parent_id", uid);
-    if (count) tags.push(`${count} ${count === 1 ? "child" : "children"}`);
-  } else if (role === "student" || role === "teen") {
-    if (role === "teen") {
-      const { data: t } = await supabase.from("teen_profiles").select("first_name").eq("user_id", uid).maybeSingle();
-      if (t?.first_name) name = t.first_name;
-    }
-    tags.push(role === "teen" ? "Teen Free" : "Free");
-    const { data: enr } = await supabase
-      .from("enrollments")
-      .select("course_id, access_tier")
-      .eq("student_id", uid)
-      .eq("payment_status", "paid");
-    const ids = [...new Set((enr ?? []).map((e) => e.course_id))];
-    if (ids.length) {
-      const { data: courses } = await supabase.from("courses").select("id, course_type").in("id", ids);
-      const type = new Map((courses ?? []).map((c) => [c.id, String(c.course_type ?? "").toLowerCase()]));
-      for (const e of enr ?? []) {
-        const t = type.get(e.course_id) ?? "";
-        const tag =
-          t === "main"
-            ? `Main · ${TIER[String(e.access_tier ?? "").toLowerCase()] ?? "Basic"}`
-            : t === "prep"
-              ? "Prep"
-              : t === "business"
-                ? "Business"
-                : t === "teen_main"
-                  ? "Teen Main"
-                  : t === "teen_prep"
-                    ? "Teen Prep"
-                    : "";
-        if (tag && !tags.includes(tag)) tags.push(tag);
-      }
-    }
+  if (role === "teen") {
+    const { data: t } = await supabase.from("teen_profiles").select("first_name").eq("user_id", uid).maybeSingle();
+    if (t?.first_name) name = t.first_name;
   }
-  return { name, id, tags };
+  const label =
+    role === "tutor" || role === "pending_tutor" ? "Teaching as" : role === "parent" ? "Signed in as" : "Learning as";
+  return { label, name };
 }
 
 export default function DashboardHeader() {
   const pathname = usePathname() ?? "";
-  const now = useSyncExternalStore(subscribeClock, minute, () => 0);
+  const now = useSyncExternalStore(subscribeClock, second, () => 0);
   const dark = useSyncExternalStore(subscribeTheme, isDark, () => false);
   const [who, setWho] = useState<Who | null>(null);
   const [weather, setWeather] = useState<Weather | null>(null);
-    const [locating, setLocating] = useState(false);
+  const [locating, setLocating] = useState(false);
   // The bar is fixed (stays put while the page scrolls); this spacer keeps the page
-  // from sliding under it, and follows its height when tags wrap onto two lines.
+  // from sliding under it, and follows its height.
   const [height, setHeight] = useState(0);
   const measure = useCallback((el: HTMLElement | null) => {
     if (!el) return;
-        // Also shared as --dash-header-h so sticky bars on pages can sit just below it.
+    // Also shared as --dash-header-h so sticky bars on pages can sit just below it.
     const root = document.documentElement;
     const ro = new ResizeObserver(() => {
       setHeight(el.offsetHeight);
@@ -179,7 +177,7 @@ export default function DashboardHeader() {
   }, []);
 
   useLoadOnMount(async () => {
-    const [w, wx] = await Promise.all([loadWho(), fetchWeather(readJson<Place>(localStorage, PLACE_KEY) ?? LAGOS)]);
+    const [w, wx] = await Promise.all([loadWho(), startingPlace().then(fetchWeather)]);
     setWho(w);
     setWeather(wx);
   });
@@ -196,125 +194,132 @@ export default function DashboardHeader() {
     }
   }
 
-  function useMyLocation() {
-    if (!navigator.geolocation) return toast.error("Location isn't available on this device.");
+  async function showPlace(place: Place) {
+    sessionStorage.removeItem(WEATHER_KEY);
+    setWeather(await fetchWeather(place));
+  }
+
+  async function locateMe() {
+    if (!navigator.geolocation || !window.isSecureContext) {
+      toast.error("This browser can't share your location, so we're using your network's area.");
+      return;
+    }
+    // Already blocked in the browser: say where to turn it back on.
+    try {
+      const state = await navigator.permissions?.query({ name: "geolocation" as PermissionName });
+      if (state?.state === "denied") {
+        toast.error("Location is blocked for this site. Tap the lock icon by the web address, allow Location, then tap the pin again.", { duration: 7000 });
+        return;
+      }
+    } catch {
+      /* some browsers can't answer; just ask */
+    }
     setLocating(true);
     navigator.geolocation.getCurrentPosition(
       async (pos) => {
         const lat = Math.round(pos.coords.latitude * 100) / 100;
         const lon = Math.round(pos.coords.longitude * 100) / 100;
-        let name = "Your area";
-        try {
-          const r = await fetch(
-            `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=en`
-          );
-          const j = (await r.json()) as { city?: string; locality?: string };
-          name = j.city || j.locality || name;
-        } catch {
-          /* keep "Your area" */
-        }
-        const place = { lat, lon, name };
+        const place = (await lookupPlace(lat, lon)) ?? { lat, lon, name: "Your area" };
         localStorage.setItem(PLACE_KEY, JSON.stringify(place));
-        sessionStorage.removeItem(WEATHER_KEY);
-        setWeather(await fetchWeather(place));
+        await showPlace(place);
         setLocating(false);
+        toast.success(`Weather for ${place.name}`);
       },
-      () => {
+      async (err) => {
+        // No exact fix: fall back to the network's area instead of Lagos.
+        const guess = await lookupPlace();
+        if (guess) {
+          sessionStorage.setItem(GUESS_KEY, JSON.stringify(guess));
+          await showPlace(guess);
+        }
         setLocating(false);
-        toast.error("Location permission was not given, so we're showing Lagos.");
+        const where = guess ? `your area (${guess.name})` : "Lagos";
+        if (err.code === err.PERMISSION_DENIED)
+          toast.error(`Location wasn't allowed, so we're showing ${where}. Allow Location for this site to use your exact spot.`, { duration: 6000 });
+        else
+          toast.error(`Couldn't get your exact location (is Location turned on in your device settings?). Showing ${where}.`, { duration: 6000 });
       },
-      { timeout: 10000, maximumAge: 60 * 60 * 1000 }
+      { enableHighAccuracy: false, timeout: 15000, maximumAge: 60 * 60 * 1000 }
     );
   }
 
-  const date = now ? new Date(now * 60000) : null;
-  const time = date?.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
-    const day = date?.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+  const date = now ? new Date(now * 1000) : null;
+  const time = date?.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+  const day = date?.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
   const shortDay = date?.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
   const wx = weather ? weatherIcon(weather.code, weather.day) : null;
 
-    return (
+  return (
     <>
-    <div aria-hidden style={{ height }} className="dash-header-spacer" />
-    <header
-      ref={measure}
-      className="dash-header fixed top-0 left-0 right-0 lg:left-64 z-20 bg-white border-b border-slate-200 shadow-xs px-4 pt-[4.5rem] pb-3 lg:pt-3 lg:pl-10 lg:pr-36"
-    >
-            {/* One row on every screen: who on the left, time / weather / mode on the right. */}
-      <div className="flex items-center justify-between gap-3">
-        <div className="min-w-0 flex-1">
-          <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5">
-            <p className="max-w-full truncate text-sm font-black text-[#512d7c]">{who?.name ?? " "}</p>
-            {who?.id && (
-              <button
-                type="button"
-                title="Copy your ID"
-                onClick={() => who.id && navigator.clipboard?.writeText(who.id).then(() => toast.success("ID copied"))}
-                className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-slate-50 px-1.5 py-0.5 font-mono text-[10px] font-bold text-slate-600 hover:border-[#512d7c] cursor-pointer"
-              >
-                {who.id} <Copy className="h-3 w-3" />
-              </button>
-            )}
-          </div>
-          {!!who?.tags.length && (
-            <div className="mt-1 flex flex-wrap gap-1">
-              {who.tags.map((t) => (
-                <span
-                  key={t}
-                  className="rounded-full bg-[#f2b42c] px-2 py-0.5 text-[10px] font-black uppercase tracking-wide text-[#512d7c]"
-                >
-                  {t}
-                </span>
-              ))}
-            </div>
-          )}
-        </div>
-
-                <div className="flex shrink-0 items-center gap-2 sm:gap-4 text-xs">
-          {date && (
-            <div className="text-right leading-tight">
-              <p className="font-black text-slate-800 tabular-nums">{time}</p>
-                            <p className="text-[11px] text-slate-500">
-                <span className="sm:hidden">{shortDay}</span>
-                <span className="hidden sm:inline">{day}</span>
-              </p>
-            </div>
-          )}
-          <div className="flex items-center gap-1 sm:gap-1.5 border-l border-slate-200 pl-2 sm:pl-4">
-            {wx && weather ? (
-              <span className="flex items-center gap-1.5" title={`${wx.label} in ${weather.place}`}>
-                <wx.Icon className="h-5 w-5 text-[#f2b42c]" />
-                <span className="leading-tight">
-                  <span className="block font-black text-slate-800">{weather.temp}°C</span>
-                  <span className="block max-w-[56px] sm:max-w-[90px] truncate text-[11px] text-slate-500">{weather.place}</span>
-                </span>
-              </span>
-            ) : (
-              <span className="text-[11px] text-slate-400">Weather...</span>
-            )}
+      <div aria-hidden style={{ height }} className="dash-header-spacer" />
+      <header
+        ref={measure}
+        className="dash-header fixed top-0 left-0 right-0 lg:left-64 z-20 bg-white border-b border-slate-200 shadow-xs px-3 sm:px-4 py-3 lg:pl-10 lg:pr-36"
+      >
+        {/* One row on every screen: menu + who on the left, time / weather / mode on the right. */}
+        <div className="flex items-center justify-between gap-2 sm:gap-3">
+          <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-3">
             <button
               type="button"
-              onClick={useMyLocation}
-              disabled={locating}
-              title="Use my location for the weather"
-              aria-label="Use my location for the weather"
-              className="rounded-md p-1 text-slate-400 hover:text-[#512d7c] disabled:opacity-50 border-0 bg-transparent cursor-pointer"
+              onClick={() => window.dispatchEvent(new Event(MENU_EVENT))}
+              aria-label="Open menu"
+              className="lg:hidden shrink-0 rounded-xl bg-[#512d7c] p-2 text-white border-0 cursor-pointer"
             >
-              <MapPin className={`h-4 w-4 ${locating ? "animate-pulse" : ""}`} />
+              <Menu className="h-5 w-5" />
+            </button>
+            <div className="min-w-0 leading-tight">
+              {who?.label && (
+                <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">{who.label}</p>
+              )}
+              <p className="truncate text-sm sm:text-base font-black text-[#512d7c]">{who?.name ?? " "}</p>
+            </div>
+          </div>
+
+          <div className="flex shrink-0 items-center gap-2 sm:gap-4 text-xs">
+            {date && (
+              <div className="text-right leading-tight">
+                <p className="font-black text-slate-800 tabular-nums">{time}</p>
+                <p className="text-[11px] text-slate-500">
+                  <span className="sm:hidden">{shortDay}</span>
+                  <span className="hidden sm:inline">{day}</span>
+                </p>
+              </div>
+            )}
+            <div className="flex items-center gap-1 sm:gap-1.5 border-l border-slate-200 pl-2 sm:pl-4">
+              {wx && weather ? (
+                <span className="flex items-center gap-1.5" title={`${wx.label} in ${weather.place}`}>
+                  <wx.Icon className="h-5 w-5 text-[#f2b42c]" />
+                  <span className="leading-tight">
+                    <span className="block font-black text-slate-800">{weather.temp}°C</span>
+                    <span className="block max-w-[56px] sm:max-w-[90px] truncate text-[11px] text-slate-500">{weather.place}</span>
+                  </span>
+                </span>
+              ) : (
+                <span className="text-[11px] text-slate-400">Weather...</span>
+              )}
+              <button
+                type="button"
+                onClick={locateMe}
+                disabled={locating}
+                title="Use my exact location for the weather"
+                aria-label="Use my exact location for the weather"
+                className="rounded-md p-1 text-slate-400 hover:text-[#512d7c] disabled:opacity-50 border-0 bg-transparent cursor-pointer"
+              >
+                <MapPin className={`h-4 w-4 ${locating ? "animate-pulse" : ""}`} />
+              </button>
+            </div>
+            <button
+              type="button"
+              onClick={toggleTheme}
+              title={dark ? "Switch to light mode" : "Switch to dark mode"}
+              aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
+              className="rounded-xl border border-slate-200 bg-slate-50 p-1.5 sm:p-2 text-[#512d7c] hover:border-[#512d7c] cursor-pointer"
+            >
+              {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
           </div>
-          <button
-            type="button"
-            onClick={toggleTheme}
-            title={dark ? "Switch to light mode" : "Switch to dark mode"}
-            aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
-            className="rounded-xl border border-slate-200 bg-slate-50 p-1.5 sm:p-2 text-[#512d7c] hover:border-[#512d7c] cursor-pointer"
-          >
-            {dark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
-          </button>
         </div>
-      </div>
-        </header>
+      </header>
     </>
   );
 }

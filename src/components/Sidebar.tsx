@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 
 import { useEffect, useState } from "react";
 import { createBrowser } from "@/lib/supabase-client";
+import { MENU_EVENT } from "@/components/DashboardHeader";
 
 type Role = "student" | "tutor" | "admin" | "teen" | "parent";
 
@@ -200,6 +201,13 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
     };
   }, [roleProp, supabase]);
 
+    // The Menu button sits in the dashboard header on phones.
+  useEffect(() => {
+    const toggle = () => setOpen((o) => !o);
+    window.addEventListener(MENU_EVENT, toggle);
+    return () => window.removeEventListener(MENU_EVENT, toggle);
+  }, []);
+
   const handleLogout = async () => {
     await supabase.auth.signOut();
     // Full page load so nothing signed-in stays in memory.
@@ -276,44 +284,43 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
 
   return (
     <>
-      {/* Mobile Hamburger */}
-      <button
-        type="button"
-        onClick={() => setOpen(!open)}
-        className="lg:hidden fixed top-4 left-4 z-50 p-2 bg-slate-900 text-white rounded-lg border-0 cursor-pointer"
-      >
-        Menu
-      </button>
-
-      {/* Fixed Logout button at top-right of dashboard */}
+            {/* Logout: top-right on desktop; on phones it sits at the bottom of the sidebar. */}
       <button
         type="button"
         onClick={handleLogout}
-        className="fixed top-4 right-4 z-40 px-4 py-2 bg-[#f2b42c] text-black text-sm font-bold rounded-full shadow-md hover:bg-[#d9a123] transition cursor-pointer border-0"
+        className="hidden lg:block fixed top-4 right-4 z-40 px-4 py-2 bg-[#f2b42c] text-black text-sm font-bold rounded-full shadow-md hover:bg-[#d9a123] transition cursor-pointer border-0"
       >
         Logout
       </button>
 
       {/* Sidebar */}
       <aside
-        className={`fixed top-0 left-0 h-full w-64 bg-white shadow-lg transform transition-transform duration-300 z-30 ${
+        className={`fixed top-0 left-0 h-full w-64 bg-white shadow-lg transform transition-transform duration-300 z-30 max-lg:z-[9990] ${
           open ? "translate-x-0" : "-translate-x-full"
         } lg:translate-x-0`}
       >
         {/* Make inner content scrollable */}
         <div className="h-full flex flex-col">
           {/* Logo (fixed at top of sidebar) */}
-          <div className="p-6 flex items-center gap-3 shrink-0 text-left">
+          <div className="p-4 lg:p-6 flex items-center gap-2 lg:gap-3 shrink-0 text-left">
             <img
               src="/images/logo-crest.png"
               alt="DGG Academy"
-              className="h-12 w-12 object-contain"
+              className="h-10 w-10 lg:h-12 lg:w-12 shrink-0 object-contain"
               onError={(e) => {
                 e.currentTarget.src =
                   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23512d7c'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3C/svg%3E";
               }}
             />
-            <span className="text-xl font-bold text-[#512d7c]">DGG Academy</span>
+                        <span className="whitespace-nowrap text-lg lg:text-xl font-bold text-[#512d7c]">DGG Academy</span>
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              aria-label="Close menu"
+              className="lg:hidden ml-auto h-9 w-9 shrink-0 rounded-full bg-slate-100 text-slate-600 text-lg leading-none border-0 cursor-pointer"
+            >
+              ×
+            </button>
           </div>
 
           {/* Scrollable nav area */}
@@ -336,13 +343,24 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
               )}
 
               
-            </nav>
+                        </nav>
+          </div>
+
+          {/* Phones: Logout at the bottom of the menu. */}
+          <div className="lg:hidden shrink-0 border-t border-slate-100 p-4">
+            <button
+              type="button"
+              onClick={handleLogout}
+              className="w-full py-2.5 bg-[#f2b42c] text-black text-sm font-bold rounded-full shadow-md hover:bg-[#d9a123] transition cursor-pointer border-0"
+            >
+              Logout
+            </button>
           </div>
         </div>
       </aside>
 
       {/* Overlay for mobile */}
-      {open && <div className="fixed inset-0 bg-black/50 z-20 lg:hidden" onClick={() => setOpen(false)} />}
+      {open && <div className="fixed inset-0 bg-black/50 z-[9989] lg:hidden" onClick={() => setOpen(false)} />}
     </>
   );
 }
