@@ -17,7 +17,6 @@ import {
   Calendar, 
   User, 
   FileCode,
-  LogOut,
   CheckCircle,
   MessageSquare
 } from "lucide-react";
@@ -301,12 +300,6 @@ export default function AdminCertificateGeneratorPage() {
     printWindow.document.close();
   };
 
-  // Sign out for real, then a full page load so nothing signed-in stays in memory.
-  const handleLogout = async () => {
-    toast.success("Logging out...");
-    await createBrowser().auth.signOut();
-    window.location.replace("/login");
-  };
 
   return (
     <div className="flex min-h-screen bg-[#fcfbfe] text-[#1e1b4b] font-sans selection:bg-[#512d7c]/10">
@@ -606,23 +599,6 @@ export default function AdminCertificateGeneratorPage() {
 
       <div className="flex-1 min-w-0 lg:ml-64 max-lg:pt-16! w-full overflow-hidden flex flex-col">
         
-        <div className="h-16 border-b border-[#ebe7f4] bg-white px-4 sm:px-8 flex items-center justify-between flex-shrink-0">
-          <div className="relative max-w-md w-full hidden sm:block">
-            <input 
-              type="text" 
-              placeholder="Search courses or users..." 
-              className="w-full px-4 py-2 bg-[#f8f7fc] border border-[#ebe7f4] rounded-xl text-xs font-medium focus:outline-none"
-            />
-          </div>
-          <div className="flex items-center gap-4 ml-auto">
-            <button 
-              onClick={handleLogout}
-              className="px-4 py-2 bg-[#f2b42c] hover:bg-[#e0a31a] text-[#512d7c] font-black text-xs uppercase tracking-wider rounded-xl transition flex items-center gap-1.5 border-0 cursor-pointer"
-            >
-              <LogOut size={12} /> Logout
-            </button>
-          </div>
-        </div>
 
         <div className="flex-1 overflow-y-auto p-4 sm:p-8 space-y-8">
           
