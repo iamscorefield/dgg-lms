@@ -293,6 +293,16 @@ html.dark .border-green-200 {
 html.dark .border-sky-200 {
   border-color: rgba(56, 189, 248, 0.3);
 }
+/* Faint brand-purple borders: the normal dark-mode line colour. */
+html.dark .border-\[\#512d7c\]\/10,
+html.dark .border-\[\#512d7c\]\/15,
+html.dark .border-\[\#512d7c\]\/20,
+html.dark .border-\[\#512d7c\]\/25,
+html.dark .border-\[\#512d7c\]\/30,
+html.dark .border-\[\#512d7c\]\/40,
+html.dark .border-\[\#512d7c\]\/50 {
+  border-color: var(--dk-line);
+}
 /* Outline buttons and boxes in the brand purple: same lighter purple as the text. */
 html.dark .border-\[\#512d7c\],
 html.dark .hover\:border-\[\#512d7c\]:hover {
