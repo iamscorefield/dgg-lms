@@ -604,9 +604,9 @@ export default function AdminCertificateGeneratorPage() {
           
           <div className="text-left">
             <h1 className="text-3xl font-black text-[#512d7c] tracking-tight">
-              Admin Dashboard – Welcome, Admin!
+              Certificate Generator
             </h1>
-            <p className="text-xs sm:text-sm font-medium text-[#64748b] mt-1">
+            <p className="text-xs sm:text-sm font-medium text-slate-500 mt-1">
               Create a student&apos;s certificate, preview it, then issue it so they can download it.
             </p>
           </div>
