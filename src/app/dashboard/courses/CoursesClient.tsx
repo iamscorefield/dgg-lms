@@ -423,7 +423,8 @@ export default function CoursesClient({
               </div>
               <button
                 type="button"
-                onClick={closeModal}
+                                onClick={closeModal}
+                aria-label="Close"
                 className="h-9 w-9 rounded-full bg-white border border-slate-200 flex items-center justify-center text-slate-500 hover:text-slate-900 font-bold shadow-xs transition cursor-pointer flex-shrink-0"
               >
                 <X size={16} />

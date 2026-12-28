@@ -255,7 +255,9 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
               </div>
             </div>
             <button 
-              onClick={() => setIsOpen(false)} 
+                            type="button"
+              onClick={() => setIsOpen(false)}
+              aria-label="Close chat"
               className="text-purple-200 hover:text-white bg-transparent border-0 cursor-pointer p-1.5 transition-colors rounded-lg hover:bg-white/10"
             >
               <X size={18} />
