@@ -242,6 +242,7 @@ html.dark .bg-indigo-50 {
 html.dark .from-white {
   --tw-gradient-from: var(--dk-card);
 }
+html.dark .to-\[\#f8f5fc\],
 html.dark .to-\[\#fdf6e3\] {
   --tw-gradient-to: var(--dk-card2);
 }
@@ -308,6 +309,7 @@ html.dark .border-\[\#512d7c\],
 html.dark .hover\:border-\[\#512d7c\]:hover {
   border-color: var(--dk-purple);
 }
+html.dark .text-\[\#2f1652\],
 html.dark .text-\[\#512d7c\],
 html.dark .hover\:text-\[\#512d7c\]:hover {
   color: var(--dk-purple);
@@ -363,6 +365,7 @@ html.dark .bg-\[\#f2b42c\].text-\[\#512d7c\],
 html.dark .bg-\[\#f2b42c\] .text-\[\#512d7c\],
 html.dark .bg-\[\#f2b42c\].text-black,
 html.dark .bg-\[\#f2b42c\] .text-black,
+html.dark .bg-\[\#f2b42c\].text-\[\#2f1652\],
 html.dark .bg-\[\#f2b42c\].text-\[\#1b102b\] {
   color: #2a1545;
 }
