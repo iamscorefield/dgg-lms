@@ -329,6 +329,7 @@ html.dark .text-red-800 {
   color: #fca5a5;
 }
 /* More dark tinted text on light boxes (the boxes turn dark): lighter tints. */
+html.dark .text-\[\#9a6500\],
 html.dark .text-\[\#7a5500\],
 html.dark .text-amber-950,
 html.dark .text-yellow-800,
