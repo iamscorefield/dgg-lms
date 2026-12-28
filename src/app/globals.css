@@ -407,6 +407,7 @@ html.dark .shadow-2xl {
 /* More dark-mode colours: status tints, hovers and off-white panels. */
 html.dark .bg-emerald-100,
 html.dark .bg-green-100,
+html.dark .bg-green-200,
 html.dark .bg-emerald-50\/40,
 html.dark .bg-emerald-50\/60 {
   background-color: rgba(16, 185, 129, 0.15);
