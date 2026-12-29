@@ -145,6 +145,29 @@ html[data-embed="1"] .site-main {
 .dgg-fade-in { animation: dgg-fade 0.2s ease-out both; }
 @media (prefers-reduced-motion: reduce) { .dgg-sheet-in, .dgg-fade-in { animation: none; } }
 
+/* ---------- Home page syllabus ("See inside a real course") motion ---------- */
+/* Parts rise in once the section scrolls into view (.is-in is added by the component). */
+@keyframes dgg-syl-rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+@keyframes dgg-syl-pop { from { opacity: 0; transform: translateY(8px) scale(0.98); } to { opacity: 1; transform: none; } }
+@keyframes dgg-syl-bar { from { width: 0; } to { width: 100%; } }
+@keyframes dgg-syl-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes dgg-syl-shine { from { transform: translateX(-120%) skewX(-20deg); } to { transform: translateX(320%) skewX(-20deg); } }
+.dgg-syl .dgg-syl-rise { opacity: 0; }
+.dgg-syl.is-in .dgg-syl-rise { animation: dgg-syl-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.dgg-syl-pop { animation: dgg-syl-pop 0.45s ease-out both; }
+.dgg-syl-bar { animation: dgg-syl-bar linear forwards; }
+.dgg-syl-float { animation: dgg-syl-float 3.2s ease-in-out infinite; }
+.dgg-syl-shine::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 30%; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.14), transparent);
+  animation: dgg-syl-shine 5.5s ease-in-out 1.2s infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .dgg-syl .dgg-syl-rise { opacity: 1; }
+  .dgg-syl.is-in .dgg-syl-rise, .dgg-syl-pop, .dgg-syl-float { animation: none; }
+  .dgg-syl-shine::after, .dgg-syl-bar { display: none; }
+}
+
 /* Phones: small-text form boxes use 16px so iPhones don't zoom in when one is tapped
    (bigger boxes, like the PIN boxes, keep their own size). */
 @media (max-width: 639px) {
