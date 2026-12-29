@@ -3,11 +3,12 @@
 // Booking card on the pending pages: new students and tutor applicants pick a
 // short assessment call from the team's open times and leave a WhatsApp/phone
 // number. Times and days come from src/lib/assessment.ts.
-import { useMemo, useState } from "react";
+import { useState } from "react";
+import SlotCalendar from "@/components/SlotCalendar";
 import { CalendarClock, CheckCircle2, Phone } from "lucide-react";
 import toast from "react-hot-toast";
 import { useLoadOnMount } from "@/lib/use-load";
-import { ASSESSMENT, slotDay, slotLabel, slotTime, validPhone } from "@/lib/assessment";
+import { ASSESSMENT, lagosDate, slotDay, slotLabel, slotTime, validPhone } from "@/lib/assessment";
 
 type Data = {
   allowed: boolean;
@@ -40,16 +41,10 @@ export default function AssessmentBooking() {
   }
   useLoadOnMount(load);
 
-  const days = useMemo(() => {
-    const map = new Map<string, string[]>();
-    for (const s of data?.slots ?? []) {
-      const d = slotDay(s);
-      map.set(d, [...(map.get(d) ?? []), s]);
-    }
-    return [...map.entries()];
-  }, [data]);
-  const activeDay = day ?? days[0]?.[0] ?? null;
-  const times = days.find(([d]) => d === activeDay)?.[1] ?? [];
+    const allSlots = data?.slots ?? [];
+  // Day picked on the calendar ("YYYY-MM-DD"); starts on the first day with open times.
+  const activeDay = day ?? (allSlots[0] ? lagosDate(allSlots[0]) : "");
+  const times = allSlots.filter((s) => lagosDate(s) === activeDay);
 
   if (!data || !data.allowed) return null;
 
@@ -153,7 +148,7 @@ export default function AssessmentBooking() {
             </div>
           </div>
 
-          {days.length === 0 ? (
+                    {allSlots.length === 0 ? (
             <p className="text-sm text-slate-600 bg-slate-50 rounded-xl p-3">
               All call times are booked for now. Please check back soon, or leave your number and our team will
               reach out to you.
@@ -162,30 +157,19 @@ export default function AssessmentBooking() {
             <>
               <div>
                 <p className="text-xs font-bold text-slate-700 mb-1.5">Pick a day</p>
-                <div className="flex gap-2 overflow-x-auto pb-1">
-                  {days.map(([d, list]) => (
-                    <button
-                      key={d}
-                      type="button"
-                      onClick={() => {
-                        setDay(d);
-                        setSlot(null);
-                      }}
-                      aria-pressed={d === activeDay}
-                      className={`shrink-0 px-3 py-2 rounded-xl border text-xs font-bold cursor-pointer transition ${
-                        d === activeDay
-                          ? "bg-[#512d7c] border-[#512d7c] text-white"
-                          : "bg-white border-slate-300 text-slate-700 hover:bg-slate-50"
-                      }`}
-                    >
-                      {d}
-                      <span className="block text-[10px] font-semibold opacity-75">{list.length} open</span>
-                    </button>
-                  ))}
-                </div>
+                <SlotCalendar
+                  slots={allSlots}
+                  value={activeDay}
+                  onChange={(d) => {
+                    setDay(d);
+                    setSlot(null);
+                  }}
+                />
               </div>
               <div>
-                <p className="text-xs font-bold text-slate-700 mb-1.5">Pick a time (Nigeria time)</p>
+                <p className="text-xs font-bold text-slate-700 mb-1.5">
+                  Pick a time{activeDay && times[0] ? ` on ${slotDay(times[0])}` : ""} (Nigeria time)
+                </p>
                 <div className="grid grid-cols-3 sm:grid-cols-5 gap-2">
                   {times.map((t) => (
                     <button

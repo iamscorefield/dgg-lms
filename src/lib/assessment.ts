@@ -14,8 +14,8 @@ export const ASSESSMENT = {
   endMinutes: 12 * 60 + 30,
   /** Each call slot (calls run 10-15 minutes). */
   slotMinutes: 15,
-  /** How far ahead people can book. */
-  daysAhead: 21,
+    /** How far ahead people can book (8 weeks, so the calendar reaches the next month). */
+  daysAhead: 56,
   /** A slot must be at least this far away to book or change it. */
   minLeadMinutes: 120,
 };

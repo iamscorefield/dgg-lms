@@ -6,6 +6,7 @@
 import { useEffect, useState } from "react";
 import { X, Phone, Video, CheckCircle2, PhoneCall } from "lucide-react";
 import { ASSESSMENT, callTimeText, lagosDate, slotDay } from "@/lib/assessment";
+import SlotCalendar from "@/components/SlotCalendar";
 import {
   DGG_WHATSAPP,
   EDUCATION_LEVELS,
@@ -131,8 +132,12 @@ export default function ConsultationPopup({
     setForm((f) => ({ ...f, [k]: e.target.value }));
 
   const submit = async (e: React.FormEvent) => {
-    e.preventDefault();
+        e.preventDefault();
     setError(null);
+    if (!form.preferredDate || !form.preferredTime) {
+      setError("Please pick a day on the calendar and a time for your call.");
+      return;
+    }
     setSending(true);
     try {
       const res = await fetch("/api/consultation", {
@@ -271,23 +276,19 @@ export default function ConsultationPopup({
                     </p>
                   ) : (
                     <>
-                      <div>
-                        <label className={label} htmlFor="c-date">Preferred day *</label>
-                        <select
-                          id="c-date"
-                          className={field}
-                          value={form.preferredDate}
-                          onChange={(e) => setForm((f) => ({ ...f, preferredDate: e.target.value, preferredTime: "" }))}
-                          required
-                          disabled={slots === null}
-                        >
-                          <option value="">{slots === null ? "Loading times…" : "Choose a day"}</option>
-                          {Array.from(new Map((slots ?? []).map((s) => [lagosDate(s), slotDay(s)]))).map(([d, l]) => (
-                            <option key={d} value={d}>{l}</option>
-                          ))}
-                        </select>
+                                            <div className="sm:col-span-2">
+                        <p className={label}>Preferred day *</p>
+                        {slots === null ? (
+                          <p className="text-sm text-gray-500 py-6 text-center">Loading call times…</p>
+                        ) : (
+                          <SlotCalendar
+                            slots={slots}
+                            value={form.preferredDate}
+                            onChange={(d) => setForm((f) => ({ ...f, preferredDate: d, preferredTime: "" }))}
+                          />
+                        )}
                       </div>
-                      <div>
+                      <div className="sm:col-span-2">
                         <label className={label} htmlFor="c-time">Preferred time (Nigeria time) *</label>
                         <select
                           id="c-time"
@@ -297,7 +298,11 @@ export default function ConsultationPopup({
                           required
                           disabled={!form.preferredDate}
                         >
-                          <option value="">{form.preferredDate ? "Choose a time" : "Pick a day first"}</option>
+                                                    <option value="">
+                            {form.preferredDate
+                              ? `Choose a time on ${slotDay(`${form.preferredDate}T11:00:00Z`)}`
+                              : "Pick a day on the calendar first"}
+                          </option>
                           {(slots ?? [])
                             .filter((s) => lagosDate(s) === form.preferredDate)
                             .map((s) => callTimeText(s))
