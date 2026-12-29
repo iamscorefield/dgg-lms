@@ -1,19 +1,22 @@
 "use client";
 
 // Admin → Onboarding Tracker
-// Two lists the onboarding team works through:
+// Three lists the onboarding team works through:
 //   • Consultation calls: requests from the "Book a FREE consultation call" form
 //   • New sign-ups: every new account, New → Contacted → Consultation done → Approved
+//   • Assessment calls: times pending students and tutors booked on their pending page
+// Sign-ups and assessment calls can be filtered by who they are (student, tutor, parent).
 import { Suspense, useCallback, useMemo, useState } from "react";
 import { useLoadOnMount } from "@/lib/use-load";
 import { useSearchParams } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
 import toast from "react-hot-toast";
-import { PhoneCall, UserPlus, RefreshCw, Search, MessageCircle, Mail, Video, Phone } from "lucide-react";
+import { PhoneCall, UserPlus, RefreshCw, Search, MessageCircle, Mail, Video, Phone, CalendarClock } from "lucide-react";
 import { createBrowser } from "@/lib/supabase-client";
 import { errorMessage } from "@/lib/errors";
 import { CONSULTATION_STATUSES, DEFAULT_TEAM_EMAILS, SIGNUP_STATUSES } from "@/lib/onboarding-config";
 import type { Database } from "@/lib/database.types";
+import { slotLabel } from "@/lib/assessment";
 
 type Call = Database["public"]["Tables"]["consultation_requests"]["Row"];
 type Followup = Database["public"]["Tables"]["onboarding_followups"]["Row"];
@@ -27,9 +30,33 @@ type SignupRow = {
   education_level: string | null;
   discipline: string | null;
   institution_name: string | null;
-  created_at: string | null;
+    created_at: string | null;
+  terms_accepted_at?: string | null;
   followup: Followup | null;
 };
+type BookingRow = SignupRow & { slot: string; phone: string };
+type Tab = "calls" | "signups" | "assessments";
+type Who = "all" | "student" | "tutor" | "parent";
+
+const WHO_OPTIONS: { value: Who; label: string }[] = [
+  { value: "all", label: "Everyone" },
+  { value: "student", label: "Students" },
+  { value: "tutor", label: "Tutors" },
+  { value: "parent", label: "Parents" },
+];
+
+function whoOf(role: string | null): Exclude<Who, "all"> {
+  if (role === "pending_tutor" || role === "tutor") return "tutor";
+  if (role === "parent") return "parent";
+  return "student";
+}
+const WHO_CHIP: Record<Exclude<Who, "all">, { label: string; cls: string }> = {
+  student: { label: "Student", cls: "bg-purple-100 text-[#512d7c]" },
+  tutor: { label: "Tutor", cls: "bg-[#f2b42c]/30 text-[#7a5500]" },
+  parent: { label: "Parent", cls: "bg-sky-100 text-sky-800" },
+};
+const PROFILE_FIELDS =
+  "id, full_name, email, whatsapp_number, role, status, education_level, discipline, institution_name, created_at, terms_accepted_at";
 
 const STATUS_COLOURS: Record<string, string> = {
   new: "bg-indigo-100 text-indigo-700",
@@ -66,9 +93,14 @@ export default function OnboardingTrackerPage() {
 function OnboardingTracker() {
   const supabase = useMemo(() => createBrowser(), []);
   const params = useSearchParams();
-  const [tab, setTab] = useState<"calls" | "signups">(params.get("tab") === "signups" ? "signups" : "calls");
+    const startTab = params.get("tab");
+  const [tab, setTab] = useState<Tab>(startTab === "signups" || startTab === "assessments" ? startTab : "calls");
   const [calls, setCalls] = useState<Call[]>([]);
   const [signups, setSignups] = useState<SignupRow[]>([]);
+  const [bookings, setBookings] = useState<BookingRow[]>([]);
+    const [who, setWho] = useState<Who>("all");
+  // When the lists were last loaded: "upcoming" and "past" are judged from this.
+  const [loadedAt, setLoadedAt] = useState(0);
   const [loading, setLoading] = useState(true);
   const [query, setQuery] = useState("");
   const [statusFilter, setStatusFilter] = useState("open");
@@ -78,24 +110,40 @@ function OnboardingTracker() {
   const load = useCallback(async () => {
     try {
       const since = new Date(Date.now() - 120 * 86400000).toISOString();
-      const [callsRes, profilesRes, followRes] = await Promise.all([
+            const [callsRes, profilesRes, followRes, bookRes] = await Promise.all([
         supabase.from("consultation_requests").select("*").order("created_at", { ascending: false }).limit(500),
         supabase
           .from("profiles")
-          .select("id, full_name, email, whatsapp_number, role, status, education_level, discipline, institution_name, created_at")
-          .in("role", ["student", "pending_tutor", "tutor"])
+          .select(PROFILE_FIELDS)
+          .in("role", ["student", "pending_tutor", "tutor", "parent"])
           .gte("created_at", since)
           .order("created_at", { ascending: false })
           .limit(500),
-        supabase.from("onboarding_followups").select("*"),
+                supabase.from("onboarding_followups").select("*"),
+        supabase.from("assessment_bookings").select("user_id, slot_start, phone").order("slot_start").limit(500),
       ]);
       if (callsRes.error) throw callsRes.error;
       if (profilesRes.error) throw profilesRes.error;
       if (followRes.error) throw followRes.error;
+      if (bookRes.error) throw bookRes.error;
       const fu = new Map((followRes.data ?? []).map((f) => [f.user_id, f]));
       setCalls(callsRes.data ?? []);
       setSignups((profilesRes.data ?? []).map((p) => ({ ...p, followup: fu.get(p.id) ?? null })));
-      setDrafts({});
+      // Booked people can be older than the sign-ups window, so load them by id.
+      const ids = (bookRes.data ?? []).map((b) => b.user_id);
+      const bookedProfiles = ids.length
+        ? await supabase.from("profiles").select(PROFILE_FIELDS).in("id", ids)
+        : { data: [], error: null };
+      if (bookedProfiles.error) throw bookedProfiles.error;
+      const byId = new Map((bookedProfiles.data ?? []).map((p) => [p.id, p]));
+      setBookings(
+        (bookRes.data ?? []).flatMap((b) => {
+          const p = byId.get(b.user_id);
+          return p ? [{ ...p, followup: fu.get(p.id) ?? null, slot: b.slot_start, phone: b.phone }] : [];
+        })
+      );
+            setDrafts({});
+      setLoadedAt(Date.now());
     } catch (err) {
       toast.error(errorMessage(err, "Could not load the onboarding tracker."));
     } finally {
@@ -116,16 +164,33 @@ function OnboardingTracker() {
       match(c.full_name, c.email, c.phone, c.interested_skill) &&
       (statusFilter === "all" || (statusFilter === "open" ? !closedCall(c.status) : c.status === statusFilter))
   );
+    const whoOk = (role: string | null) => who === "all" || whoOf(role) === who;
   const shownSignups = signups.filter((s) => {
     const st = s.followup?.status ?? "new";
     return (
+      whoOk(s.role) &&
       match(s.full_name, s.email, s.whatsapp_number) &&
       (statusFilter === "all" || (statusFilter === "open" ? !closedSignup(st) : st === statusFilter))
     );
   });
+  // A call counts as upcoming until 30 minutes after it starts.
+  const upcoming = (b: BookingRow) => new Date(b.slot).getTime() > loadedAt - 30 * 60000;
+  const shownBookings = bookings
+    .filter(
+      (b) =>
+        whoOk(b.role) &&
+        match(b.full_name, b.email, b.phone, b.whatsapp_number) &&
+        (statusFilter === "all" || (statusFilter === "past" ? !upcoming(b) : upcoming(b)))
+    )
+    .sort((a, b) => (statusFilter === "past" ? b.slot.localeCompare(a.slot) : a.slot.localeCompare(b.slot)));
 
   const openCalls = calls.filter((c) => !closedCall(c.status)).length;
   const openSignups = signups.filter((s) => !closedSignup(s.followup?.status ?? "new")).length;
+  const upcomingBookings = bookings.filter(upcoming).length;
+  const pickTab = (t: Tab) => {
+    setTab(t);
+    setStatusFilter(t === "assessments" ? "upcoming" : "open");
+  };
 
   const draft = (id: string) => drafts[id] ?? {};
   const setDraft = (id: string, patch: { status?: string; assigned?: string; notes?: string }) =>
@@ -183,7 +248,7 @@ function OnboardingTracker() {
     }
   }
 
-  const statusOptions = tab === "calls" ? CONSULTATION_STATUSES : SIGNUP_STATUSES;
+    const statusOptions = tab === "calls" ? CONSULTATION_STATUSES : tab === "signups" ? SIGNUP_STATUSES : [];
   const selectCls = "w-full rounded-lg border border-slate-200 bg-white px-2.5 py-2 text-xs font-semibold text-slate-700";
 
   return (
@@ -194,7 +259,7 @@ function OnboardingTracker() {
           <div>
             <h1 className="text-2xl sm:text-3xl font-black text-[#512d7c]">Onboarding Tracker</h1>
             <p className="text-sm text-slate-500 mt-1">
-              Free consultation calls and new sign-ups waiting for assessment. Update each person as you go.
+                            Free consultation calls, new sign-ups and booked assessment calls. Update each person as you go.
             </p>
           </div>
           <button
@@ -212,7 +277,7 @@ function OnboardingTracker() {
         <div className="flex flex-wrap gap-3">
           <button
             type="button"
-            onClick={() => { setTab("calls"); setStatusFilter("open"); }}
+                        onClick={() => pickTab("calls")}
             className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold border ${
               tab === "calls" ? "bg-[#512d7c] text-white border-[#512d7c]" : "bg-white text-[#512d7c] border-slate-200"
             }`}
@@ -222,13 +287,23 @@ function OnboardingTracker() {
           </button>
           <button
             type="button"
-            onClick={() => { setTab("signups"); setStatusFilter("open"); }}
+                        onClick={() => pickTab("signups")}
             className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold border ${
               tab === "signups" ? "bg-[#512d7c] text-white border-[#512d7c]" : "bg-white text-[#512d7c] border-slate-200"
             }`}
           >
-            <UserPlus size={15} /> New sign-ups
+                        <UserPlus size={15} /> New sign-ups
             <span className="rounded-full bg-[#f2b42c] text-black text-[11px] px-2 py-0.5">{openSignups}</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => pickTab("assessments")}
+            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold border ${
+              tab === "assessments" ? "bg-[#512d7c] text-white border-[#512d7c]" : "bg-white text-[#512d7c] border-slate-200"
+            }`}
+          >
+            <CalendarClock size={15} /> Assessment calls
+            <span className="rounded-full bg-[#f2b42c] text-black text-[11px] px-2 py-0.5">{upcomingBookings}</span>
           </button>
         </div>
 
@@ -242,9 +317,31 @@ function OnboardingTracker() {
               className="w-full rounded-xl border border-slate-200 bg-white pl-9 pr-3 py-2.5 text-sm"
             />
           </div>
-          <select value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} className="rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-semibold">
-            <option value="open">Open (needs action)</option>
-            <option value="all">All</option>
+                    {tab !== "calls" && (
+            <select
+              aria-label="Who"
+              value={who}
+              onChange={(e) => setWho(e.target.value as Who)}
+              className="rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-semibold"
+            >
+              {WHO_OPTIONS.map((o) => (
+                <option key={o.value} value={o.value}>{o.label}</option>
+              ))}
+            </select>
+          )}
+          <select aria-label="Status" value={statusFilter} onChange={(e) => setStatusFilter(e.target.value)} className="rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-sm font-semibold">
+            {tab === "assessments" ? (
+              <>
+                <option value="upcoming">Upcoming calls</option>
+                <option value="past">Past calls</option>
+                <option value="all">All</option>
+              </>
+            ) : (
+              <>
+                <option value="open">Open (needs action)</option>
+                <option value="all">All</option>
+              </>
+            )}
             {statusOptions.map((s) => (
               <option key={s.value} value={s.value}>{s.label}</option>
             ))}
@@ -325,16 +422,22 @@ function OnboardingTracker() {
               })}
             </div>
           )
-        ) : shownSignups.length === 0 ? (
-          <p className="text-sm text-slate-500 bg-white border border-slate-200 rounded-2xl p-6">No sign-ups here.</p>
+                ) : (tab === "signups" ? shownSignups : shownBookings).length === 0 ? (
+          <p className="text-sm text-slate-500 bg-white border border-slate-200 rounded-2xl p-6">
+            {tab === "signups" ? "No sign-ups here." : "No assessment calls here."}
+          </p>
         ) : (
           <div className="grid gap-4 xl:grid-cols-2">
-            {shownSignups.map((s) => {
+            {(tab === "signups" ? shownSignups : shownBookings).map((s) => {
+              const booking = tab === "assessments" ? (s as BookingRow) : null;
               const id = `s${s.id}`;
               const d = draft(id);
               const st = s.followup?.status ?? "new";
-              const link = wa(s.whatsapp_number);
-              const isTutor = s.role === "pending_tutor" || s.role === "tutor";
+              const phone = booking?.phone || s.whatsapp_number;
+              const link = wa(phone);
+              const kind = whoOf(s.role);
+              const isTutor = kind === "tutor";
+              const callIsPast = booking ? new Date(booking.slot).getTime() < loadedAt : false;
               return (
                 <div key={s.id} className="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm space-y-3">
                   <div className="flex items-start justify-between gap-3">
@@ -346,11 +449,29 @@ function OnboardingTracker() {
                       <span className={`rounded-full px-2.5 py-1 text-[11px] font-bold ${STATUS_COLOURS[st] ?? ""}`}>
                         {SIGNUP_STATUSES.find((x) => x.value === st)?.label ?? st}
                       </span>
-                      <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${isTutor ? "bg-[#f2b42c]/30 text-[#7a5500]" : "bg-purple-100 text-[#512d7c]"}`}>
-                        {isTutor ? "Tutor" : "Student"} · {s.status === "active" ? "Approved on LMS" : "Pending"}
+                                            <span className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${WHO_CHIP[kind].cls}`}>
+                        {WHO_CHIP[kind].label} · {s.status === "active" && s.role !== "pending_tutor" ? "Approved on LMS" : "Pending"}
                       </span>
                     </div>
                   </div>
+                  {booking && (
+                    <div
+                      className={`rounded-xl border px-3 py-2 text-sm font-bold flex items-center gap-2 ${
+                        callIsPast ? "bg-slate-50 border-slate-200 text-slate-600" : "bg-purple-50 border-purple-100 text-[#512d7c]"
+                      }`}
+                    >
+                      <CalendarClock size={15} /> {slotLabel(booking.slot)}
+                      {callIsPast && <span className="text-[11px] font-semibold">· past</span>}
+                    </div>
+                  )}
+                  {booking && (
+                    <p className="text-xs">
+                      <span className="font-bold text-slate-500">Terms / consent: </span>
+                      <span className={s.terms_accepted_at ? "font-bold text-emerald-700" : "font-bold text-amber-700"}>
+                        {s.terms_accepted_at ? `Agreed ${fmtDate(s.terms_accepted_at)}` : "Not yet agreed"}
+                      </span>
+                    </p>
+                  )}
                   <dl className="grid grid-cols-[auto,1fr] gap-x-3 gap-y-1 text-xs">
                     {s.education_level && (<><dt className="font-bold text-slate-500">Education</dt><dd className="text-slate-800">{s.education_level.replace(/_/g, " ")}</dd></>)}
                     {s.discipline && (<><dt className="font-bold text-slate-500">Discipline</dt><dd className="text-slate-800">{s.discipline}</dd></>)}
@@ -360,14 +481,17 @@ function OnboardingTracker() {
                   <div className="flex flex-wrap gap-2">
                     {link && (
                       <a href={link} target="_blank" rel="noopener" className="inline-flex items-center gap-1.5 rounded-lg bg-[#25D366] text-white px-3 py-1.5 text-xs font-bold">
-                        <MessageCircle size={13} /> WhatsApp {s.whatsapp_number}
+                                                <MessageCircle size={13} /> WhatsApp {phone}
                       </a>
+                    )}
+                    {booking && (
+                      <a href={`tel:${booking.phone}`} className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 text-slate-700 px-3 py-1.5 text-xs font-bold"><Phone size={13} /> Call</a>
                     )}
                     {s.email && (
                       <a href={`mailto:${s.email}`} className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 text-slate-700 px-3 py-1.5 text-xs font-bold"><Mail size={13} /> {s.email}</a>
                     )}
                     <a
-                      href={isTutor ? "/dashboard/admin/tutors" : `/dashboard/admin/students?q=${encodeURIComponent(s.email || s.full_name || "")}`}
+                                                                  href={isTutor ? "/dashboard/admin/tutors" : `/dashboard/admin/students?q=${encodeURIComponent(s.email || s.full_name || "")}`}
                       className="inline-flex items-center gap-1.5 rounded-lg bg-purple-50 text-[#512d7c] px-3 py-1.5 text-xs font-bold"
                     >
                       Open in Admin →

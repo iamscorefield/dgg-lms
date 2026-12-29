@@ -18,7 +18,8 @@ export type StudentRowClientProps = {
     full_name: string | null;
     email?: string | null;
         avatar_url: string | null;
-    phone?: string | null;
+        phone?: string | null;
+    whatsapp_number?: string | null;
     assessment_slot?: string | null;
     bio: string | null;
     created_at: string | null;

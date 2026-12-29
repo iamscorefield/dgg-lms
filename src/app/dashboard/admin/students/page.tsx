@@ -57,7 +57,8 @@ export default function AdminStudentsPage() {
         full_name,
                 email,
         avatar_url,
-        phone,
+                phone,
+        whatsapp_number,
         bio,
         created_at,
         status,
@@ -86,8 +87,8 @@ export default function AdminStudentsPage() {
     const byUser = new Map((bookings || []).map((b) => [b.user_id, b]));
     const withCalls = filteredRoles.map((r) => {
       const b = byUser.get(r.id);
-      return b ? { ...r, phone: r.phone || b.phone, assessment_slot: b.slot_start } : r;
-    });
+            return b ? { ...r, phone: r.phone || b.phone, assessment_slot: b.slot_start } : r;
+    }).map((r) => ({ ...r, phone: r.phone || r.whatsapp_number || null }));
 
     setStudents(withCalls);
     // ?q=... (e.g. from the Onboarding tracker) pre-fills the search box.
