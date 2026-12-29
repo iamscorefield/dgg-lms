@@ -7,6 +7,7 @@ import { TutorStatusActions } from "./TutorStatusActions";
 import TutorReportModal from "./TutorReportModal";
 import toast from "react-hot-toast";
 import { errorMessage } from "@/lib/errors";
+import { WhatsAppContact } from "./WhatsAppContact";
 
 const noopSubscribe = () => () => {};
 
@@ -18,7 +19,8 @@ export type TutorRowClientProps = {
     full_name: string | null;
     email?: string | null;
     avatar_url: string | null;
-    phone: string | null;
+        phone: string | null;
+    assessment_slot?: string | null;
     department: string | null;
     role_title?: string | null;
     track_slug?: string | null;
@@ -246,10 +248,11 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
               <span className="font-semibold">Status:</span>{" "}
               {status.replace("_", " ")}
             </p>
-            <p>
-              <span className="font-semibold">Phone:</span>{" "}
-              {tutor.phone || "—"}
-            </p>
+                        <WhatsAppContact
+              name={tutor.full_name}
+              phone={tutor.phone}
+              assessmentSlot={tutor.assessment_slot}
+            />
             <p>
               <span className="font-semibold">Department:</span>{" "}
               {tutor.department || tutor.track_slug || "—"}

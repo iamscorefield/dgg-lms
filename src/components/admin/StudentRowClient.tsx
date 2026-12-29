@@ -6,6 +6,7 @@ import { createBrowser } from "@/lib/supabase-client";
 import { StudentStatusActions } from "./StudentStatusActions";
 import toast from "react-hot-toast";
 import { errorMessage } from "@/lib/errors";
+import { WhatsAppContact } from "./WhatsAppContact";
 
 const noopSubscribe = () => () => {};
 
@@ -16,7 +17,9 @@ export type StudentRowClientProps = {
     id: string;
     full_name: string | null;
     email?: string | null;
-    avatar_url: string | null;
+        avatar_url: string | null;
+    phone?: string | null;
+    assessment_slot?: string | null;
     bio: string | null;
     created_at: string | null;
     status: StudentStatusValue | null;
@@ -175,7 +178,12 @@ export function StudentRowClient({ student, onUpdated, selected = false, onSelec
             </div>
           </div>
 
-          <div className="space-y-2.5 text-xs text-slate-700 border-t border-slate-100 pt-4">
+                    <div className="space-y-2.5 text-xs text-slate-700 border-t border-slate-100 pt-4">
+            <WhatsAppContact
+              name={student.full_name}
+              phone={student.phone}
+              assessmentSlot={student.assessment_slot}
+            />
             <div className="flex justify-between items-center bg-slate-50 p-2.5 rounded-xl">
               <span className="font-bold text-slate-500 uppercase text-[10px]">
                 Account Status

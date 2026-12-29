@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { errorMessage } from "@/lib/errors";
 import { POLICIES } from "@/lib/policies";
+import AssessmentBooking from "@/components/AssessmentBooking";
 
 type PendingProfile = {
   id: string;
@@ -240,7 +241,7 @@ export default function StudentPendingApprovalPage() {
               <p className="text-sm text-gray-600 mt-1">
                 {isDisabled
                   ? "Your account is on hold. Please contact support."
-                  : "To keep DGG Academy safe, every new account agrees to our Terms and is checked by our team before the dashboard opens."}
+                  : "To keep DGG Academy safe, every new account agrees to our Terms and has a short assessment call with our team before the dashboard opens. Book your call below, then agree to the Terms."}
               </p>
             </div>
 
@@ -340,6 +341,8 @@ export default function StudentPendingApprovalPage() {
               </p>
             </div>
           </div>
+
+                    {!isDisabled && <AssessmentBooking />}
 
           {/* Agreement Form */}
           {!isDisabled && (

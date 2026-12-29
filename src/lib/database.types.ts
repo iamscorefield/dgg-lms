@@ -542,6 +542,20 @@ isOneToOne: false
                   Relationships: [
                     
                   ]
+                },"assessment_bookings": {
+                  Row: {
+                    "created_at": string,"phone": string,"slot_start": string,"updated_at": string,"user_id": string
+                  }
+                  ComputedFields: never
+                  Insert: {
+                    "created_at"?: string,"phone": string,"slot_start": string,"updated_at"?: string,"user_id": string
+                  }
+                  Update: {
+                    "created_at"?: string,"phone"?: string,"slot_start"?: string,"updated_at"?: string,"user_id"?: string
+                  }
+                  Relationships: [
+                    
+                  ]
                 },"lesson_video_views": {
                   Row: {
                     "course_id": string,"lesson_number": number,"module_id": string,"user_id": string,"watched_at": string

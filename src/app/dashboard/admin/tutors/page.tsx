@@ -79,7 +79,18 @@ export default function AdminTutorsPage() {
       console.error("Error loading tutors:", tutorsError);
     }
 
-    setTutors((tutorsData || []) as TutorRow[]);
+    
+    // Booked assessment calls (and the number left with them).
+    const { data: bookings } = await supabase
+      .from("assessment_bookings")
+      .select("user_id, slot_start, phone");
+    const byUser = new Map((bookings || []).map((b) => [b.user_id, b]));
+    const withCalls = ((tutorsData || []) as TutorRow[]).map((r) => {
+      const b = byUser.get(r.id);
+      return b ? { ...r, phone: r.phone || b.phone, assessment_slot: b.slot_start } : r;
+    });
+
+    setTutors(withCalls);
     setLoading(false);
   }
 

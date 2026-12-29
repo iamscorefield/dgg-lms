@@ -55,8 +55,9 @@ export default function AdminStudentsPage() {
         `
         id,
         full_name,
-        email,
+                email,
         avatar_url,
+        phone,
         bio,
         created_at,
         status,
@@ -77,7 +78,18 @@ export default function AdminStudentsPage() {
       (profile) => profile.role !== "admin" && profile.role !== "tutor"
     );
 
-    setStudents(filteredRoles);
+    
+    // Booked assessment calls (and the number left with them).
+    const { data: bookings } = await supabase
+      .from("assessment_bookings")
+      .select("user_id, slot_start, phone");
+    const byUser = new Map((bookings || []).map((b) => [b.user_id, b]));
+    const withCalls = filteredRoles.map((r) => {
+      const b = byUser.get(r.id);
+      return b ? { ...r, phone: r.phone || b.phone, assessment_slot: b.slot_start } : r;
+    });
+
+    setStudents(withCalls);
     // ?q=... (e.g. from the Onboarding tracker) pre-fills the search box.
     const q = new URLSearchParams(window.location.search).get("q");
     if (q) setSearch(q);

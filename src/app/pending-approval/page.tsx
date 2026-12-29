@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import { errorMessage } from "@/lib/errors";
 import { POLICIES } from "@/lib/policies";
+import AssessmentBooking from "@/components/AssessmentBooking";
 
 type TutorPendingProfile = {
   id: string;
@@ -254,7 +255,7 @@ export default function TutorPendingApprovalPage() {
               <p className="text-sm text-gray-600 mt-1">
                 {isDisabled
                   ? "Your tutor account is on hold. Please contact support."
-                  : "Before you can use the Tutor Dashboard or appear on our website, please read and accept the Tutor Terms."}
+                  : "Before you can use the Tutor Dashboard or appear on our website, book a short assessment call with our team and accept the Tutor Terms below."}
               </p>
             </div>
 
@@ -363,6 +364,8 @@ export default function TutorPendingApprovalPage() {
               </p>
             </div>
           </div>
+
+                    {!isDisabled && <AssessmentBooking />}
 
           {/* Agreement Form */}
           {!isDisabled && (
