@@ -7,6 +7,8 @@ import { z } from "zod";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { emailLayout, nextAssignee, sendEmail, siteUrl, teamEmails } from "@/lib/onboarding";
 import { DGG_WHATSAPP } from "@/lib/onboarding-config";
+import { slotFromDateTime } from "@/lib/assessment";
+import { openCallSlots } from "@/lib/call-slots";
 
 const text = (max: number) => z.string().trim().max(max);
 
@@ -44,6 +46,15 @@ export async function POST(req: Request) {
 
   if (c.preferredDate < todayInLagos()) {
     return NextResponse.json({ error: "Please choose today or a future date." }, { status: 400 });
+  }
+
+    // The time must be one of the team's open call slots (shared with assessment calls).
+  const slot = slotFromDateTime(c.preferredDate, c.preferredTime);
+  if (!slot || !(await openCallSlots()).includes(slot)) {
+    return NextResponse.json(
+      { error: "That time is no longer available. Please pick another time." },
+      { status: 409 }
+    );
   }
 
   const db = createAdminClient();

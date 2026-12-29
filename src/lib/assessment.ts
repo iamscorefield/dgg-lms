@@ -1,6 +1,7 @@
 // src/lib/assessment.ts
-// The assessment-call timetable new students and tutors book from on their
-// pending page. Times are Nigeria time (Africa/Lagos, UTC+1 all year, no daylight saving).
+// The team's call timetable: new students and tutors book their assessment call
+// from it on their pending page, and visitors book a free consultation call from
+// it in the "Book a call" pop-up. Both share the same slots. Times are Nigeria time (Africa/Lagos, UTC+1 all year, no daylight saving).
 // Change the numbers here to open different days or hours.
 
 export const ASSESSMENT = {
@@ -72,6 +73,31 @@ export function slotTime(iso: string): string {
 /** "Monday 11 January, 10:15am (Nigeria time)". */
 export function slotLabel(iso: string): string {
   return `${slotDay(iso)}, ${slotTime(iso)} (Nigeria time)`;
+}
+
+/** "10:15 AM" in Lagos (how consultation requests store the time). */
+export function callTimeText(iso: string): string {
+  return new Date(iso).toLocaleTimeString("en-US", {
+    timeZone: "Africa/Lagos",
+    hour: "numeric",
+    minute: "2-digit",
+        hour12: true,
+  }).replace(/\s+/g, " "); // some browsers put a narrow space before AM/PM
+}
+
+/** "2027-01-11": the Lagos date of a slot. */
+export function lagosDate(iso: string): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Lagos" }).format(new Date(iso));
+}
+
+/** A consultation's stored date ("2027-01-11") and time ("10:15 AM") back to a slot (ISO), or null. */
+export function slotFromDateTime(date: string | null, time: string | null): string | null {
+  const m = /^(\d{1,2}):(\d{2})\s*(AM|PM)$/i.exec((time ?? "").trim());
+  if (!date || !/^\d{4}-\d{2}-\d{2}$/.test(date) || !m) return null;
+  let h = Number(m[1]) % 12;
+  if (m[3].toUpperCase() === "PM") h += 12;
+  const t = Date.parse(`${date}T00:00:00Z`) + (h * 60 + Number(m[2]) - LAGOS_OFFSET_MIN) * 60000;
+  return Number.isNaN(t) ? null : new Date(t).toISOString();
 }
 
 /** Accepts local or international numbers: digits, spaces, +, -, brackets. */

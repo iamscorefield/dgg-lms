@@ -5,8 +5,8 @@
 // reopened any time from the floating button. Saves to /api/consultation.
 import { useEffect, useState } from "react";
 import { X, Phone, Video, CheckCircle2, PhoneCall } from "lucide-react";
+import { ASSESSMENT, callTimeText, lagosDate, slotDay } from "@/lib/assessment";
 import {
-  CALL_TIMES,
   DGG_WHATSAPP,
   EDUCATION_LEVELS,
   HEARD_FROM,
@@ -16,9 +16,18 @@ import {
 const SEEN_KEY = "dgg_consultation_popup_seen";
 const BOOKED_KEY = "dgg_consultation_booked";
 
-function lagosToday() {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Lagos" }).format(new Date());
+const DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+function hourLabel(minutes: number) {
+  const h = Math.floor(minutes / 60);
+  const m = minutes % 60;
+  return `${h > 12 ? h - 12 : h}${m ? `:${String(m).padStart(2, "0")}` : ""}${h >= 12 ? "pm" : "am"}`;
 }
+const weekdays = ASSESSMENT.weekdays.map((d) => DAY_NAMES[d]);
+/** "Monday, Tuesday and Thursday, 10am to 12:30pm" */
+const CALL_HOURS_TEXT = `${weekdays.slice(0, -1).join(", ")} and ${weekdays[weekdays.length - 1]}, ${hourLabel(
+  ASSESSMENT.startMinutes
+)} to ${hourLabel(ASSESSMENT.endMinutes)}`;
+
 
 const field =
     // 16px text on phones so iPhones don't zoom in when a box is tapped.
@@ -41,7 +50,9 @@ export default function ConsultationPopup({
   useEffect(() => {
     if (embedded && !open) onClose?.();
   }, [embedded, open, onClose]);
-  const [sending, setSending] = useState(false);
+    const [sending, setSending] = useState(false);
+  // Open call times (shared with assessment calls); null while loading.
+  const [slots, setSlots] = useState<string[] | null>(null);
   const [done, setDone] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [form, setForm] = useState({
@@ -89,8 +100,22 @@ export default function ConsultationPopup({
     };
   }, []);
 
+    // Load the open call times each time the form opens.
   useEffect(() => {
     if (!open) return;
+    let live = true;
+    fetch("/api/consultation/slots", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : { slots: [] }))
+      .then((d: { slots?: string[] }) => live && setSlots(d.slots ?? []))
+      .catch(() => live && setSlots([]));
+    return () => {
+      live = false;
+    };
+  }, [open]);
+
+  useEffect(() => {
+    if (!open) return;
+
         const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", onKey);
     // Stop the page behind from scrolling while the form is open.
@@ -116,7 +141,17 @@ export default function ConsultationPopup({
         body: JSON.stringify(form),
       });
       const data = await res.json().catch(() => ({}));
-      if (!res.ok) throw new Error(data.error || "Something went wrong. Please try again.");
+            if (!res.ok) {
+        if (res.status === 409) {
+          // The time was just taken: refresh the list and clear the choice.
+          setForm((f) => ({ ...f, preferredTime: "" }));
+          fetch("/api/consultation/slots", { cache: "no-store" })
+            .then((r) => r.json())
+            .then((d: { slots?: string[] }) => setSlots(d.slots ?? []))
+            .catch(() => {});
+        }
+        throw new Error(data.error || "Something went wrong. Please try again.");
+      }
       setDone(true);
       window.localStorage.setItem(BOOKED_KEY, "1");
     } catch (err) {
@@ -227,17 +262,52 @@ export default function ConsultationPopup({
                     <label className={label} htmlFor="c-phone">Phone / WhatsApp number *</label>
                     <input id="c-phone" type="tel" className={field} value={form.phone} onChange={set("phone")} required placeholder="+234 ..." autoComplete="tel" />
                   </div>
-                  <div>
-                    <label className={label} htmlFor="c-date">Preferred date *</label>
-                    <input id="c-date" type="date" min={lagosToday()} className={field} value={form.preferredDate} onChange={set("preferredDate")} required />
-                  </div>
-                  <div>
-                    <label className={label} htmlFor="c-time">Preferred time (Nigeria time) *</label>
-                    <select id="c-time" className={field} value={form.preferredTime} onChange={set("preferredTime")} required>
-                      <option value="">Choose a time</option>
-                      {CALL_TIMES.map((t) => <option key={t}>{t}</option>)}
-                    </select>
-                  </div>
+                                    <p className="sm:col-span-2 text-xs text-gray-600 -mb-1">
+                    Calls run {CALL_HOURS_TEXT} (Nigeria time). Each call is about {ASSESSMENT.slotMinutes} minutes.
+                  </p>
+                  {slots !== null && slots.length === 0 ? (
+                    <p className="sm:col-span-2 text-sm text-gray-700 bg-gray-50 border border-gray-200 rounded-xl p-3">
+                      All call times are booked right now. Please WhatsApp us on {DGG_WHATSAPP} and we&apos;ll find you a time.
+                    </p>
+                  ) : (
+                    <>
+                      <div>
+                        <label className={label} htmlFor="c-date">Preferred day *</label>
+                        <select
+                          id="c-date"
+                          className={field}
+                          value={form.preferredDate}
+                          onChange={(e) => setForm((f) => ({ ...f, preferredDate: e.target.value, preferredTime: "" }))}
+                          required
+                          disabled={slots === null}
+                        >
+                          <option value="">{slots === null ? "Loading times…" : "Choose a day"}</option>
+                          {Array.from(new Map((slots ?? []).map((s) => [lagosDate(s), slotDay(s)]))).map(([d, l]) => (
+                            <option key={d} value={d}>{l}</option>
+                          ))}
+                        </select>
+                      </div>
+                      <div>
+                        <label className={label} htmlFor="c-time">Preferred time (Nigeria time) *</label>
+                        <select
+                          id="c-time"
+                          className={field}
+                          value={form.preferredTime}
+                          onChange={set("preferredTime")}
+                          required
+                          disabled={!form.preferredDate}
+                        >
+                          <option value="">{form.preferredDate ? "Choose a time" : "Pick a day first"}</option>
+                          {(slots ?? [])
+                            .filter((s) => lagosDate(s) === form.preferredDate)
+                            .map((s) => callTimeText(s))
+                            .map((t) => (
+                              <option key={t} value={t}>{t}</option>
+                            ))}
+                        </select>
+                      </div>
+                    </>
+                  )}
                 </div>
 
                 <div className="grid sm:grid-cols-2 gap-4">

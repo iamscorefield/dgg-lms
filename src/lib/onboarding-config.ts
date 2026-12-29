@@ -17,11 +17,6 @@ export const CALL_METHODS = [
   { value: "google_meet", label: "Google Meet (video)" },
 ] as const;
 
-export const CALL_TIMES = [
-  "9:00 AM", "10:00 AM", "11:00 AM", "12:00 PM",
-  "1:00 PM", "2:00 PM", "3:00 PM", "4:00 PM", "5:00 PM", "6:00 PM",
-];
-
 export const EDUCATION_LEVELS = [
   "Secondary school student",
   "High school graduate (SSCE)",

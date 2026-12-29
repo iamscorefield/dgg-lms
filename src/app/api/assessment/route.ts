@@ -8,9 +8,9 @@ import { NextResponse } from "next/server";
 import { requireUser } from "@/lib/auth-guards";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { emailLayout, esc, sendEmail, siteUrl, teamEmails } from "@/lib/onboarding";
+import { openCallSlots } from "@/lib/call-slots";
 import {
   ASSESSMENT,
-  assessmentSlots,
   slotIsChangeable,
   slotLabel,
   validPhone,
@@ -40,19 +40,8 @@ function canBook(p: Who): boolean {
   return p.role === "pending_tutor" || (p.role === "student" && p.status !== "active");
 }
 
-async function openSlots(userId: string): Promise<string[]> {
-  const all = assessmentSlots();
-  if (!all.length) return [];
-  const { data } = await createAdminClient()
-    .from("assessment_bookings")
-    .select("user_id, slot_start")
-    .gte("slot_start", all[0])
-    .lte("slot_start", all[all.length - 1]);
-  const taken = new Set(
-    (data ?? []).filter((b) => b.user_id !== userId).map((b) => new Date(b.slot_start).toISOString())
-  );
-  return all.filter((s) => !taken.has(s));
-}
+/** Open slots, keeping the caller's own current time open to them. Shared with consultation calls. */
+const openSlots = (userId: string) => openCallSlots(userId);
 
 export async function GET() {
   const guard = await requireUser();
