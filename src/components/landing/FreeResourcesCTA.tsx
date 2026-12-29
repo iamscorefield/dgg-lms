@@ -81,9 +81,9 @@ export default function FreeResourcesCTA() {
                 {/* High-Conversion Link Button Anchor */}
                 <a
                   href="/signup"
-                  className="w-full block text-center py-4 bg-[#512d7c] hover:bg-[#3d225d] text-white font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-md decoration-none cursor-pointer transform hover:scale-[1.02]"
+                  className="inline-flex items-center justify-center px-7 sm:px-9 py-3 sm:py-3.5 bg-[#512d7c] hover:bg-[#3d225d] text-white font-black text-[11px] sm:text-xs uppercase tracking-widest rounded-xl transition-all shadow-md decoration-none cursor-pointer transform hover:scale-[1.02] whitespace-nowrap"
                 >
-                  Sign Up Free & Get Instant Access
+                  Sign Up for Free
                 </a>
               </div>
             </div>

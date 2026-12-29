@@ -90,6 +90,7 @@ export default async function Home() {
       <JsonLd data={faqPageJsonLd()} />
 
       <Hero />
+      <TrustBar />
       <TrainingModels />
       <EverythingYouNeed />
       <TrainingTiers />
