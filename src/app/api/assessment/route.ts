@@ -193,7 +193,7 @@ export async function POST(req: Request) {
           ],
           button: wa
             ? { label: "Message on WhatsApp", href: wa }
-            : { label: isTutor ? "Open Manage Tutors" : "Open Manage Students", href: `${siteUrl()}/dashboard/admin/${isTutor ? "tutors" : "students"}` },
+            : { label: isTutor ? "Open Manage Tutors" : "Open Manage Students", href: `${siteUrl()}/dashboard/admin/${isTutor ? "tutors" : "students"}?q=${encodeURIComponent(p.email || p.full_name || "")}` },
         }),
       })
     );

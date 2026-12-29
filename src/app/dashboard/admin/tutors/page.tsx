@@ -90,7 +90,10 @@ export default function AdminTutorsPage() {
       return b ? { ...r, phone: r.phone || b.phone, assessment_slot: b.slot_start } : r;
     });
 
-    setTutors(withCalls);
+        setTutors(withCalls);
+    // ?q=... (e.g. from the Onboarding tracker) pre-fills the search box.
+    const q = new URLSearchParams(window.location.search).get("q");
+    if (q) setSearch(q);
     setLoading(false);
   }
 
