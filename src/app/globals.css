@@ -311,7 +311,8 @@ html.dark .hover\:border-\[\#512d7c\]:hover {
 }
 html.dark .text-\[\#2f1652\],
 html.dark .text-\[\#512d7c\],
-html.dark .hover\:text-\[\#512d7c\]:hover {
+html.dark .hover\:text-\[\#512d7c\]:hover,
+html.dark .hover\:text-\[\#3f2160\]:hover {
   color: var(--dk-purple);
 }
 html.dark .text-amber-700,
@@ -371,7 +372,11 @@ html.dark .bg-\[\#f2b42c\].text-\[\#1b102b\] {
   color: #2a1545;
 }
 
+html.dark .border-gray-50,
+html.dark .border-slate-50,
+html.dark .border-purple-50,
 html.dark .border-gray-100,
+
 html.dark .border-gray-200,
 html.dark .border-gray-300,
 html.dark .border-slate-100,

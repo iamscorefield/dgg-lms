@@ -220,8 +220,9 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
             </div>
           )}
 
-          <button
+                    <button
             type="button"
+            aria-label="Open chat"
             className="h-14 w-14 rounded-full bg-[#512d7c] hover:bg-[#3d215d] text-white flex items-center justify-center shadow-xl transition-all group-hover:scale-105 group-hover:rotate-6 border-0 cursor-pointer shrink-0 z-10"
           >
             <MessageSquare size={24} className="group-hover:scale-110 transition-transform" />
@@ -237,8 +238,10 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
           <div className="bg-[#512d7c] p-4 text-white flex items-center justify-between shrink-0">
             <div className="flex items-center gap-2 text-left">
               {role === "tutor" && activeStudent && (
-                <button 
+                                <button
+                  type="button"
                   onClick={handleBackToRoster}
+                  aria-label="Back to students"
                   className="mr-1 text-purple-200 hover:text-white bg-transparent border-0 cursor-pointer p-1 transition rounded-lg hover:bg-white/10"
                 >
                   <ArrowLeft size={16} />
@@ -344,8 +347,9 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
                   className="flex-1 bg-slate-100 border-0 rounded-xl px-4 py-3 text-xs font-medium focus:outline-none focus:ring-1 focus:ring-[#512d7c] text-slate-800 placeholder:text-slate-400"
                 />
                 <button
-                  type="submit"
+                                    type="submit"
                   disabled={!newMessage.trim()}
+                  aria-label="Send message"
                   className="h-10 w-10 rounded-xl bg-[#512d7c] hover:bg-[#3d215d] disabled:opacity-40 text-white flex items-center justify-center border-0 cursor-pointer shrink-0 transition-all shadow-sm active:scale-95"
                 >
                   <Send size={14} />
