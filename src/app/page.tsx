@@ -90,13 +90,13 @@ export default async function Home() {
       <JsonLd data={faqPageJsonLd()} />
 
       <Hero />
-      <TrustBar />
       <TrainingModels />
+      <EverythingYouNeed />
       <TrainingTiers />
       <ParentsSection />
-      <EverythingYouNeed />
-            <SyllabusMatrix />
+      <SyllabusMatrix />
       <FeaturedEducators />
+      <TrustBar />
       <TrainingStrategy />
       <TrainingSchedule />
       <FreeResourcesCTA />

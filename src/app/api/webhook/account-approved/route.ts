@@ -40,7 +40,8 @@ function approvalEmailHtml(name: string, role: "student" | "tutor", loginUrl: st
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Your account is approved</title></head>
 <body style="font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;background-color:#f7f5fa;padding:20px;margin:0;color:#1a1a1a;">
   <div style="max-width:600px;margin:0 auto;background:#ffffff;border-radius:24px;border:1px solid #e9e3f0;overflow:hidden;">
-    <div style="background-color:#512d7c;padding:36px 32px;text-align:center;border-bottom:5px solid #f2b42c;">
+        <div style="background-color:#512d7c;padding:36px 32px;text-align:center;border-bottom:5px solid #f2b42c;">
+      <img src="${new URL(loginUrl).origin}/images/logo-crest.png" width="64" height="64" alt="DGG Academy" style="display:block;margin:0 auto 14px;border:0">
       <h1 style="color:#ffffff;margin:0;font-size:24px;font-weight:800;letter-spacing:0.5px;">D-GLOBAL GROWTHFIELD</h1>
       <p style="color:#f2b42c;margin:8px 0 0 0;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;">...Inspired by Growth</p>
     </div>

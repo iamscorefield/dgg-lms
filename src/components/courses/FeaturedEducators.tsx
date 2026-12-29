@@ -64,7 +64,7 @@ export default function FeaturedEducators() {
           Top educators in every lesson
         </h2>
         <p className="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
-          All {TOTAL_VIDEO_LESSONS} lessons include a hand-picked video from respected educators on YouTube. We credit
+          All {TOTAL_VIDEO_LESSONS} lessons include a hand-picked video from respected educators. We credit
           them in every lesson. Tap anyone to learn more.
         </p>
       </div>
@@ -75,7 +75,7 @@ export default function FeaturedEducators() {
       </div>
 
       <p className="mt-6 px-4 text-center text-[11px] text-slate-500">
-        Videos are embedded from YouTube and credited to their creators. These educators are not affiliated with DGG Academy.
+                Videos are credited to their creators. These educators are not affiliated with DGG Academy.
       </p>
 
       {open && (
@@ -102,7 +102,7 @@ export default function FeaturedEducators() {
               <img src={open.avatar} alt="" width={72} height={72} className="h-18 w-18 rounded-full object-cover ring-4 ring-[#f2b42c]/40" />
               <div className="text-left">
                 <h3 className="text-lg font-extrabold text-[#2f1652] leading-tight">{open.name}</h3>
-                {open.subscribers && <p className="text-xs text-slate-500 mt-0.5">{open.subscribers} on YouTube</p>}
+                {open.subscribers && <p className="text-xs text-slate-500 mt-0.5">{open.subscribers}</p>}
               </div>
             </div>
             <p className="mt-4 text-sm text-slate-700 text-left">{open.about}</p>
@@ -124,7 +124,7 @@ export default function FeaturedEducators() {
               rel="noopener noreferrer"
               className="mt-5 flex items-center justify-center gap-2 rounded-xl bg-[#512d7c] hover:bg-[#3f2162] px-4 py-3 text-sm font-bold text-white transition"
             >
-              <ExternalLink size={16} /> Visit their YouTube channel
+              <ExternalLink size={16} /> Visit their channel
             </a>
             <p className="mt-3 text-center text-[10px] text-slate-400">Not affiliated with DGG Academy.</p>
           </div>

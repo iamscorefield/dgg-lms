@@ -116,7 +116,7 @@ export default function TrainingModels() {
                 </p>
 
                 {/* Hidden Meta Index Tags for Search Engine Crawlers */}
-                <div className="flex flex-wrap gap-1.5 mb-6 opacity-80">
+                <div className="flex flex-wrap gap-1.5 opacity-80">
                   {model.keywords.map((kw, kIdx) => (
                     <span 
                       key={kIdx} 
@@ -128,43 +128,6 @@ export default function TrainingModels() {
                     </span>
                   ))}
                 </div>
-
-                {/* Structural Core Deliverables Checklist */}
-                <div className={`border-t pt-6 ${model.isFeatured ? "border-white/10" : "border-slate-100"}`}>
-                  <h4 className={`text-[10px] font-black uppercase tracking-wider mb-4 ${
-                    model.isFeatured ? "text-white" : "text-slate-900"
-                  }`}>
-                    What is Included in This Track:
-                  </h4>
-                  <ul className="space-y-3.5">
-                    {model.features.map((feature, fIdx) => (
-                      <li key={fIdx} className="text-xs flex items-start gap-3 font-medium leading-relaxed">
-                        <span className={`font-black text-sm leading-none mt-0.5 ${
-                          model.isFeatured ? "text-[#f2b42c]" : "text-[#512d7c]"
-                        }`}>
-                          ✔
-                        </span>
-                        <span className={model.isFeatured ? "text-purple-50" : "text-slate-600"}>
-                          {feature}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-
-              {/* Action Conversion Trigger Button Link */}
-              <div className="pt-8 mt-auto">
-                <a
-                  href="/signup"
-                  className={`w-full block py-3.5 rounded-xl font-black text-xs uppercase tracking-widest text-center shadow-sm transition-all border-0 cursor-pointer decoration-none ${
-                    model.isFeatured
-                      ? "bg-[#f2b42c] text-[#512d7c] hover:bg-[#e0a324] hover:scale-[1.02]"
-                      : "bg-[#512d7c] text-white hover:bg-[#3d225d] hover:scale-[1.02]"
-                  }`}
-                >
-                  Select This Model
-                </a>
               </div>
             </article>
           ))}

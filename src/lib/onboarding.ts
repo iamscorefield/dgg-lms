@@ -76,8 +76,13 @@ export function emailLayout(opts: {
   return `<!DOCTYPE html><html><body style="margin:0;background:#f1f5f9;font-family:Arial,Helvetica,sans-serif">
   <div style="max-width:620px;margin:0 auto;padding:24px">
     <div style="background:#512d7c;color:#fff;padding:20px 24px;border-radius:16px 16px 0 0">
-      <div style="font-size:12px;letter-spacing:2px;color:#f2b42c;font-weight:700">DGG ACADEMY</div>
-      <div style="font-size:20px;font-weight:800;margin-top:4px">${esc(opts.heading)}</div>
+            <table role="presentation" style="border-collapse:collapse"><tr>
+        <td style="padding:0 12px 0 0;vertical-align:middle"><img src="${siteUrl()}/images/logo-crest.png" width="44" height="44" alt="DGG Academy" style="display:block;border:0"></td>
+        <td style="vertical-align:middle">
+          <div style="font-size:12px;letter-spacing:2px;color:#f2b42c;font-weight:700">DGG ACADEMY</div>
+          <div style="font-size:20px;font-weight:800;margin-top:4px;color:#fff">${esc(opts.heading)}</div>
+        </td>
+      </tr></table>
     </div>
     <div style="background:#fff;padding:20px 24px;border-radius:0 0 16px 16px">
       <p style="color:#334155;font-size:14px;line-height:1.6;margin:0 0 16px">${opts.intro}</p>
