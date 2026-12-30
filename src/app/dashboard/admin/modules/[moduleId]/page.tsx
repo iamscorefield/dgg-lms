@@ -295,10 +295,10 @@ export default function AdminModulePage() {
                   </h3>
                   <div className="grid gap-3 sm:grid-cols-2">
                     <div className="sm:col-span-2">
-                      <label className="block text-xs font-medium text-gray-700">
+                      <label htmlFor="moduleId-page-f1" className="block text-xs font-medium text-gray-700">
                         Lesson title
                       </label>
-                      <input
+                      <input id="moduleId-page-f1"
                         type="text"
                         value={newLessonTitle}
                         onChange={(e) => setNewLessonTitle(e.target.value)}
@@ -308,10 +308,10 @@ export default function AdminModulePage() {
                       />
                     </div>
                     <div className="sm:col-span-2">
-                      <label className="block text-xs font-medium text-gray-700">
+                      <label htmlFor="moduleId-page-f2" className="block text-xs font-medium text-gray-700">
                         Full description
                       </label>
-                      <textarea
+                      <textarea id="moduleId-page-f2"
                         value={newLessonDescription}
                         onChange={(e) =>
                           setNewLessonDescription(e.target.value)
@@ -322,10 +322,10 @@ export default function AdminModulePage() {
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-medium text-gray-700">
+                      <label htmlFor="moduleId-page-f3" className="block text-xs font-medium text-gray-700">
                         Video URL
                       </label>
-                      <input
+                      <input id="moduleId-page-f3"
                         type="url"
                         value={newLessonVideoUrl}
                         onChange={(e) => setNewLessonVideoUrl(e.target.value)}
@@ -334,10 +334,10 @@ export default function AdminModulePage() {
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-medium text-gray-700">
+                      <label htmlFor="moduleId-page-f4" className="block text-xs font-medium text-gray-700">
                         PDF URL
                       </label>
-                      <input
+                      <input id="moduleId-page-f4"
                         type="url"
                         value={newLessonPdfUrl}
                         onChange={(e) => setNewLessonPdfUrl(e.target.value)}
@@ -416,10 +416,10 @@ export default function AdminModulePage() {
                   </h3>
                   <div className="grid gap-3 sm:grid-cols-2">
                     <div className="sm:col-span-2">
-                      <label className="block text-xs font-medium text-gray-700">
+                      <label htmlFor="moduleId-page-f5" className="block text-xs font-medium text-gray-700">
                         Assessment title
                       </label>
-                      <input
+                      <input id="moduleId-page-f5"
                         type="text"
                         value={newAssessmentTitle}
                         onChange={(e) =>
@@ -431,10 +431,10 @@ export default function AdminModulePage() {
                       />
                     </div>
                     <div className="sm:col-span-2">
-                      <label className="block text-xs font-medium text-gray-700">
+                      <label htmlFor="moduleId-page-f6" className="block text-xs font-medium text-gray-700">
                         Full description
                       </label>
-                      <textarea
+                      <textarea id="moduleId-page-f6"
                         value={newAssessmentDescription}
                         onChange={(e) =>
                           setNewAssessmentDescription(e.target.value)
@@ -445,10 +445,10 @@ export default function AdminModulePage() {
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-medium text-gray-700">
+                      <label htmlFor="moduleId-page-f7" className="block text-xs font-medium text-gray-700">
                         Assessment type
                       </label>
-                      <select
+                      <select id="moduleId-page-f7"
                         value={newAssessmentType}
                         onChange={(e) =>
                           setNewAssessmentType(e.target.value)
@@ -461,10 +461,10 @@ export default function AdminModulePage() {
                       </select>
                     </div>
                     <div>
-                      <label className="block text-xs font-medium text-gray-700">
+                      <label htmlFor="moduleId-page-f8" className="block text-xs font-medium text-gray-700">
                         Total points
                       </label>
-                      <input
+                      <input id="moduleId-page-f8"
                         type="number"
                         value={newAssessmentPoints}
                         onChange={(e) =>
@@ -476,10 +476,10 @@ export default function AdminModulePage() {
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-medium text-gray-700">
+                      <label htmlFor="moduleId-page-f9" className="block text-xs font-medium text-gray-700">
                         PDF URL
                       </label>
-                      <input
+                      <input id="moduleId-page-f9"
                         type="url"
                         value={newAssessmentPdfUrl}
                         onChange={(e) =>

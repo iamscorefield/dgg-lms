@@ -103,6 +103,7 @@ export default function TeenAdminTable({
         <input
           value={q}
           onChange={(e) => setQ(e.target.value)}
+                    aria-label="Search teens"
           placeholder="Search name, username, parent, phone, school…"
           className="flex-1 min-w-[220px] border border-gray-300 rounded-full px-4 py-2 text-sm text-black bg-white"
         />
@@ -204,7 +205,7 @@ export default function TeenAdminTable({
                                   )}
                                 </p>
                                 <div className="flex gap-1">
-                                  <select className={sel} value={pickTutor[e.id] ?? ""} onChange={(ev) => setPickTutor({ ...pickTutor, [e.id]: ev.target.value })}>
+                                  <select aria-label="Pick a tutor" className={sel} value={pickTutor[e.id] ?? ""} onChange={(ev) => setPickTutor({ ...pickTutor, [e.id]: ev.target.value })}>
                                     <option value="">{clearedTutors.length ? "Cleared tutor…" : "No cleared tutors yet"}</option>
                                     {clearedTutors.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}
                                   </select>
@@ -222,7 +223,7 @@ export default function TeenAdminTable({
                             ))}
                             {r.status === "active" ? (
                               <div className="flex gap-1">
-                                <select className={sel} value={pickCourse} onChange={(e) => setPickCourse(e.target.value)}>
+                                <select aria-label="Pick a class" className={sel} value={pickCourse} onChange={(e) => setPickCourse(e.target.value)}>
                                   <option value="">Add a course…</option>
                                   {courses.map((c) => <option key={c.id} value={c.id}>{c.title}</option>)}
                                 </select>

@@ -205,10 +205,10 @@ export default async function AdminAssignmentsPage({
             className="grid gap-4 md:grid-cols-4 items-end"
           >
             <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1">
+              <label htmlFor="assignments-page-f1" className="block text-xs font-semibold text-gray-700 mb-1">
                 Student
               </label>
-              <select
+              <select id="assignments-page-f1"
                 name="student_id"
                 required
                 defaultValue=""
@@ -226,10 +226,10 @@ export default async function AdminAssignmentsPage({
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1">
+              <label htmlFor="assignments-page-f2" className="block text-xs font-semibold text-gray-700 mb-1">
                 Tutor Dropdown
               </label>
-              <select
+              <select id="assignments-page-f2"
                 name="tutor_id"
                 required
                 defaultValue=""
@@ -248,10 +248,10 @@ export default async function AdminAssignmentsPage({
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1">
+              <label htmlFor="assignments-page-f3" className="block text-xs font-semibold text-gray-700 mb-1">
                 Assignment Notes (optional)
               </label>
-              <input
+              <input id="assignments-page-f3"
                 name="notes"
                 type="text"
                 placeholder="e.g. 1-to-1 mentorship & peer prep"

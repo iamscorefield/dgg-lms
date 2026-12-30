@@ -230,11 +230,11 @@ function Tutors({ rows }: { rows: TutorRow[] }) {
             Cleared to work with under-18s
           </label>
           <div className="grid sm:grid-cols-3 gap-3">
-            <input className={input} placeholder="Check type (e.g. police report)" value={checkType} onChange={(e) => setCheckType(e.target.value)} />
+            <input className={input} aria-label="Check type" placeholder="Check type (e.g. police report)" value={checkType} onChange={(e) => setCheckType(e.target.value)} />
             <label className="text-xs text-gray-600">Checked on<input type="date" className={input} value={checkedOn} onChange={(e) => setCheckedOn(e.target.value)} /></label>
             <label className="text-xs text-gray-600">Expires on<input type="date" className={input} value={expiresOn} onChange={(e) => setExpiresOn(e.target.value)} /></label>
           </div>
-          <textarea className={input} rows={2} placeholder="Notes" value={notes} onChange={(e) => setNotes(e.target.value)} />
+          <textarea className={input} rows={2} aria-label="Notes" placeholder="Notes" value={notes} onChange={(e) => setNotes(e.target.value)} />
           <div className="flex gap-2">
             <button type="submit" className={`${btn} bg-[#f2b42c] text-black`} disabled={busy}>Save</button>
             <button type="button" className={`${btn} bg-gray-100 text-gray-800`} onClick={() => setEdit(null)}>Cancel</button>
@@ -294,7 +294,7 @@ function Concern({ c }: { c: ConcernRow }) {
           <label className="text-xs text-gray-600">Actions taken<textarea className={input} rows={3} value={actions} onChange={(e) => setActions(e.target.value)} /></label>
         </div>
         <div className="flex items-center gap-2">
-          <select className="border border-gray-300 rounded-lg px-2 py-1.5 text-sm bg-white text-black" value={status} onChange={(e) => setStatus(e.target.value)}>
+          <select aria-label="Case status" className="border border-gray-300 rounded-lg px-2 py-1.5 text-sm bg-white text-black" value={status} onChange={(e) => setStatus(e.target.value)}>
             <option value="open">Open</option>
             <option value="in_review">In review</option>
             <option value="closed">Closed</option>
@@ -313,7 +313,7 @@ function Audit({ rows }: { rows: AuditRow[] }) {
     <section className={box}>
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-xl font-bold text-[#512d7c]">Audit log</h2>
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Filter…" className="border border-gray-300 rounded-full px-3 py-1.5 text-sm text-black" />
+        <input aria-label="Filter" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Filter…" className="border border-gray-300 rounded-full px-3 py-1.5 text-sm text-black" />
       </div>
       {shown.length === 0 ? (
         <p className="text-sm text-gray-500">Nothing yet.</p>

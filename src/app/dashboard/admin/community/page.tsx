@@ -218,10 +218,10 @@ export default function AdminCommunityPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
             <div>
-              <label className="block font-semibold text-gray-700 mb-1">
+              <label htmlFor="community-page-f1" className="block font-semibold text-gray-700 mb-1">
                 Topic Title
               </label>
-              <input
+              <input id="community-page-f1"
                 type="text"
                 required
                 value={title}
@@ -232,10 +232,10 @@ export default function AdminCommunityPage() {
             </div>
 
             <div>
-              <label className="block font-semibold text-gray-700 mb-1">
+              <label htmlFor="community-page-f2" className="block font-semibold text-gray-700 mb-1">
                 Description / Prompt (Optional)
               </label>
-              <input
+              <input id="community-page-f2"
                 type="text"
                 value={description}
                 onChange={(e) => setDescription(e.target.value)}

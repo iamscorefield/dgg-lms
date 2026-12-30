@@ -698,10 +698,10 @@ export default function AdminCertificateGeneratorPage() {
 
               <div className="space-y-4">
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                  <label htmlFor="certificategenerator-page-f1" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                     <User size={12} /> Participant Full Name
                   </label>
-                  <input
+                  <input id="certificategenerator-page-f1"
                     type="text"
                     value={inputName}
                     onChange={(e) => setInputName(e.target.value)}
@@ -710,10 +710,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                  <label htmlFor="certificategenerator-page-f2" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                     <BookOpen size={12} /> Predefined Template Select
                   </label>
-                  <select
+                  <select id="certificategenerator-page-f2"
                     value={template}
                     onChange={(e) => handleTemplateToggle(e.target.value)}
                     className="w-full p-3 bg-[#f8f7fc] border border-[#ebe7f4] rounded-xl text-xs font-medium focus:outline-none focus:border-[#512d7c] focus:bg-white transition"
@@ -727,10 +727,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                  <label htmlFor="certificategenerator-page-f3" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                     <FileText size={12} /> Custom Course Track Title
                   </label>
-                  <input
+                  <input id="certificategenerator-page-f3"
                     type="text"
                     value={inputTitle}
                     onChange={(e) => setInputTitle(e.target.value)}
@@ -739,10 +739,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                  <label htmlFor="certificategenerator-page-f4" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                     <FileCode size={12} /> Course Scope Specifications
                   </label>
-                  <textarea
+                  <textarea id="certificategenerator-page-f4"
                     value={inputScope}
                     onChange={(e) => setInputScope(e.target.value)}
                     rows={3}
@@ -752,10 +752,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                  <label htmlFor="certificategenerator-page-f5" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                     <Calendar size={12} /> Completion date
                   </label>
-                  <input
+                  <input id="certificategenerator-page-f5"
                     type="text"
                     value={inputDate}
                     onChange={(e) => setInputDate(e.target.value)}
@@ -765,10 +765,10 @@ export default function AdminCertificateGeneratorPage() {
 
                 <div className="grid grid-cols-2 gap-3">
                   <div>
-                    <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                    <label htmlFor="certificategenerator-page-f6" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                       <Award size={12} /> Score (%)
                     </label>
-                    <input
+                    <input id="certificategenerator-page-f6"
                       type="number"
                       step="0.01"
                       value={inputScore}
@@ -777,10 +777,10 @@ export default function AdminCertificateGeneratorPage() {
                     />
                   </div>
                   <div>
-                    <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                    <label htmlFor="certificategenerator-page-f7" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                       <CheckCircle size={12} /> Attendance (%)
                     </label>
-                    <input
+                    <input id="certificategenerator-page-f7"
                       type="number"
                       step="0.01"
                       value={inputAttendance}
@@ -791,10 +791,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2">
+                  <label htmlFor="certificategenerator-page-f8" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2">
                     Weekly Attendance Breakdown Schedule
                   </label>
-                  <input
+                  <input id="certificategenerator-page-f8"
                     type="text"
                     value={inputWeeklyBreakdown}
                     onChange={(e) => setInputWeeklyBreakdown(e.target.value)}
@@ -804,10 +804,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                  <label htmlFor="certificategenerator-page-f9" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                     <MessageSquare size={12} /> Discipline & Punctuality Review
                   </label>
-                  <textarea
+                  <textarea id="certificategenerator-page-f9"
                     value={inputDiscipline}
                     onChange={(e) => setInputDiscipline(e.target.value)}
                     rows={2}
@@ -817,10 +817,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                  <label htmlFor="certificategenerator-page-f10" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                     <MessageSquare size={12} /> Teamwork & Collaboration Review
                   </label>
-                  <textarea
+                  <textarea id="certificategenerator-page-f10"
                     value={inputTeamwork}
                     onChange={(e) => setInputTeamwork(e.target.value)}
                     rows={2}
@@ -830,10 +830,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                  <label htmlFor="certificategenerator-page-f11" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                     <MessageSquare size={12} /> Host / Instructor Engagement Comment
                   </label>
-                  <textarea
+                  <textarea id="certificategenerator-page-f11"
                     value={inputHost}
                     onChange={(e) => setInputHost(e.target.value)}
                     rows={2}
@@ -843,10 +843,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
+                  <label htmlFor="certificategenerator-page-f12" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2 flex items-center gap-1">
                     <MessageSquare size={12} /> CEO / Founder Recommendation
                   </label>
-                  <textarea
+                  <textarea id="certificategenerator-page-f12"
                     value={inputCeo}
                     onChange={(e) => setInputCeo(e.target.value)}
                     rows={2}
@@ -856,10 +856,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2">
+                  <label htmlFor="certificategenerator-page-f13" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2">
                     Certificate number
                   </label>
-                  <input
+                  <input id="certificategenerator-page-f13"
                     type="text"
                     value={inputId}
                     onChange={(e) => setInputId(e.target.value)}
@@ -868,10 +868,10 @@ export default function AdminCertificateGeneratorPage() {
                 </div>
 
                 <div>
-                  <label className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2">
+                  <label htmlFor="certificategenerator-page-f14" className="block text-[10px] font-bold uppercase tracking-wider text-[#512d7c] mb-2">
                     Verification Framework Status
                   </label>
-                  <select
+                  <select id="certificategenerator-page-f14"
                     value={inputStatus}
                     onChange={(e) => setInputStatus(e.target.value)}
                     className="w-full p-3 bg-[#f8f7fc] border border-[#ebe7f4] rounded-xl text-xs font-medium focus:outline-none focus:border-[#512d7c] focus:bg-white transition"

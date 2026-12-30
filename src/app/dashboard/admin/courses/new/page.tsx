@@ -245,10 +245,10 @@ export default function AdminNewCoursePage() {
             </h2>
             <div className="grid gap-4">
               <div>
-                <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="new-page-f1" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                   Course title
                 </label>
-                <input
+                <input id="new-page-f1"
                   type="text"
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
@@ -259,10 +259,10 @@ export default function AdminNewCoursePage() {
               </div>
 
               <div>
-                <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="new-page-f2" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                   Short description
                 </label>
-                <textarea
+                <textarea id="new-page-f2"
                   value={shortDescription}
                   onChange={(e) => setShortDescription(e.target.value)}
                   className="mt-1 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
@@ -273,10 +273,10 @@ export default function AdminNewCoursePage() {
               </div>
 
               <div>
-                <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="new-page-f3" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                   Full description
                 </label>
-                <textarea
+                <textarea id="new-page-f3"
                   value={fullDescription}
                   onChange={(e) => setFullDescription(e.target.value)}
                   className="mt-1 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-[#512d7c] focus:ring-[#512d7c]"
@@ -287,10 +287,10 @@ export default function AdminNewCoursePage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                  <label htmlFor="new-page-f4" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                     Category
                   </label>
-                  <input
+                  <input id="new-page-f4"
                     type="text"
                     value={category}
                     onChange={(e) => setCategory(e.target.value)}
@@ -300,10 +300,10 @@ export default function AdminNewCoursePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                  <label htmlFor="new-page-f5" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                     Level
                   </label>
-                  <select
+                  <select id="new-page-f5"
                     value={level}
                     onChange={(e) => setLevel(e.target.value)}
                     className="mt-1 block w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:border-[#512d7c] focus:ring-[#512d7c]"
@@ -317,10 +317,10 @@ export default function AdminNewCoursePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                  <label htmlFor="new-page-f6" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                     Course type (Tier)
                   </label>
-                  <select
+                  <select id="new-page-f6"
                     value={isFree ? "free" : courseType}
                     disabled={isFree}
                     onChange={(e) => setCourseType(e.target.value)}
@@ -386,10 +386,10 @@ export default function AdminNewCoursePage() {
               </div>
 
               <div>
-                <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="new-page-f7" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                   Duration (weeks)
                 </label>
-                <input
+                <input id="new-page-f7"
                   type="number"
                   value={durationWeeks}
                   onChange={(e) => setDurationWeeks(e.target.value)}
@@ -401,10 +401,10 @@ export default function AdminNewCoursePage() {
               </div>
 
               <div>
-                <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="new-page-f8" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                   Status
                 </label>
-                <select
+                <select id="new-page-f8"
                   value={status}
                   onChange={(e) =>
                     setStatus(e.target.value as "draft" | "published")
@@ -431,10 +431,10 @@ export default function AdminNewCoursePage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   <div>
-                    <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                    <label htmlFor="new-page-f9" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                       Basic Price (NGN)
                     </label>
-                    <input
+                    <input id="new-page-f9"
                       type="number"
                       value={basicPrice || price}
                       onChange={(e) => {
@@ -449,10 +449,10 @@ export default function AdminNewCoursePage() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                    <label htmlFor="new-page-f10" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                       Standard Price (NGN)
                     </label>
-                    <input
+                    <input id="new-page-f10"
                       type="number"
                       value={standardPrice}
                       onChange={(e) => setStandardPrice(e.target.value)}
@@ -464,10 +464,10 @@ export default function AdminNewCoursePage() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                    <label htmlFor="new-page-f11" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                       Advance Price (NGN)
                     </label>
-                    <input
+                    <input id="new-page-f11"
                       type="number"
                       value={advancePrice}
                       onChange={(e) => setAdvancePrice(e.target.value)}
@@ -588,10 +588,10 @@ export default function AdminNewCoursePage() {
 
                     <div className="grid gap-3">
                       <div>
-                        <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                        <label htmlFor={`new-page-f12-${index}`} className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                           Module title
                         </label>
-                        <input
+                        <input id={`new-page-f12-${index}`}
                           type="text"
                           value={module.title}
                           onChange={(e) =>
@@ -602,10 +602,10 @@ export default function AdminNewCoursePage() {
                         />
                       </div>
                       <div>
-                        <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                        <label htmlFor={`new-page-f13-${index}`} className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                           Summary (optional)
                         </label>
-                        <textarea
+                        <textarea id={`new-page-f13-${index}`}
                           value={module.summary}
                           onChange={(e) =>
                             handleModuleChange(
