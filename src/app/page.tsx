@@ -93,11 +93,11 @@ export default async function Home() {
       <TrustBar />
       <FeaturedEducators />
       <TrainingStrategy />
-      <SyllabusMatrix />
       <TrainingModels />
-      <EverythingYouNeed />
       <TrainingTiers />
+      <EverythingYouNeed />
       <ParentsSection />
+      <SyllabusMatrix />
       <TrainingSchedule />
       <FreeResourcesCTA />
       <CourseGrid initialCourses={courses} />
