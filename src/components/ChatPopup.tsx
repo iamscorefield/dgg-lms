@@ -340,6 +340,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
               {/* Input Submissions Form Footer Panel Container */}
               <form onSubmit={sendMessage} className="p-3 border-t border-slate-100 bg-white flex gap-2 shrink-0 items-center">
                 <input
+                  aria-label="Type a message"
                   type="text"
                   value={newMessage}
                   onChange={(e) => setNewMessage(e.target.value)}

@@ -36,6 +36,7 @@ export default function TeenActions({ young }: { young: boolean }) {
         ) : (
           <form onSubmit={send} className="space-y-3">
             <textarea
+              aria-label="Your message"
               rows={4}
               value={text}
               onChange={(e) => setText(e.target.value)}

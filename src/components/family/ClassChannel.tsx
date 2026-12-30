@@ -128,6 +128,7 @@ export default function ClassChannel({
       {canPost && (
         <form onSubmit={send} className="p-3 border-t border-gray-100 flex gap-2">
           <input
+            aria-label="Message to the class"
             value={text}
             onChange={(e) => setText(e.target.value)}
             maxLength={1000}

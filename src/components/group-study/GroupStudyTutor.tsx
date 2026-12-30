@@ -112,6 +112,7 @@ export default function GroupStudyTutor() {
                 </ul>
               </div>
               <textarea
+                aria-label="Session notes"
                 rows={2}
                 maxLength={500}
                 value={notes[s.id] ?? ""}

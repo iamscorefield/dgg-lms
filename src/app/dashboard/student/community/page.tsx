@@ -301,6 +301,7 @@ export default function StudentPeersCommunityPage() {
           <div className="relative w-full sm:w-72">
             <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
+              aria-label="Search peers or courses"
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
@@ -417,10 +418,10 @@ export default function StudentPeersCommunityPage() {
               </div>
 
               <div className="w-full sm:w-80">
-                <label className="block text-[11px] font-bold uppercase text-gray-600 mb-1">
+                <label htmlFor="community-page-f1" className="block text-[11px] font-bold uppercase text-gray-600 mb-1">
                   Select Ongoing Topic
                 </label>
-                <select
+                <select id="community-page-f1"
                   value={selectedTopicId ?? ""}
                   onChange={(e) => setSelectedTopicId(Number(e.target.value))}
                   className="w-full px-3 py-2 border border-gray-300 rounded-xl text-xs font-semibold text-black bg-white"
@@ -454,6 +455,7 @@ export default function StudentPeersCommunityPage() {
               <div className="flex flex-wrap items-center gap-2 text-xs">
                 <span className="font-semibold text-gray-700">Tag Peer:</span>
                 <select
+                  aria-label="Tag a peer"
                   value={taggedPeer?.id || ""}
                   onChange={(e) => {
                     const found =
@@ -488,6 +490,7 @@ export default function StudentPeersCommunityPage() {
 
               <div className="flex flex-col sm:flex-row gap-2.5">
                 <input
+                  aria-label="Your comment"
                   type="text"
                   value={commentBody}
                   onChange={(e) => setCommentBody(e.target.value)}

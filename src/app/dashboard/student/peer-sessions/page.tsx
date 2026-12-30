@@ -328,10 +328,10 @@ export default function StudentPeerSessionsPage() {
                     className="pt-3 border-t border-gray-100 grid grid-cols-1 md:grid-cols-3 gap-3 items-end text-xs"
                   >
                     <div>
-                      <label className="block font-semibold text-gray-700 mb-1">
+                      <label htmlFor={`peersessions-page-f1-${sess.id}`} className="block font-semibold text-gray-700 mb-1">
                         Your Prep / Summary
                       </label>
-                      <input
+                      <input id={`peersessions-page-f1-${sess.id}`}
                         type="text"
                         value={draftBySession[sess.id] || ""}
                         onChange={(e) =>
@@ -346,10 +346,10 @@ export default function StudentPeerSessionsPage() {
                     </div>
 
                     <div>
-                      <label className="block font-semibold text-gray-700 mb-1">
+                      <label htmlFor={`peersessions-page-f2-${sess.id}`} className="block font-semibold text-gray-700 mb-1">
                         Peer Question / Reflection (Optional)
                       </label>
-                      <input
+                      <input id={`peersessions-page-f2-${sess.id}`}
                         type="text"
                         value={feedbackBySession[sess.id] || ""}
                         onChange={(e) =>

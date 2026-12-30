@@ -155,6 +155,7 @@ export default function BusinessJourneyClient({
               </label>
               <div className="relative">
                 <input
+                  aria-label="Search courses"
                   name="q"
                   defaultValue={searchParams.q}
                   type="text"

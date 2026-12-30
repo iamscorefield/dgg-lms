@@ -173,6 +173,7 @@ export default function MailConversation({
 
       <div className="border-t border-slate-100 pt-3">
         <textarea
+          aria-label="Your reply"
           value={reply}
           onChange={(e) => setReply(e.target.value)}
           maxLength={5000}

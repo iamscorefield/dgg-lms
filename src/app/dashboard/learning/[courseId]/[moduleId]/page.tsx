@@ -933,10 +933,11 @@ export default function LearningModulePage() {
 
                 {activeQuestionNode.question_type === "theory" && (
                   <textarea
+                    aria-label="Your answer"
                     rows={5}
                     value={studentAnswers[activeQuestionNode.id] || ""}
                     onChange={(e) => handleTypeTheoryResponse(activeQuestionNode.id, e.target.value)}
-                    placeholder="Provide your summary brief context learnings here manually to submit..."
+                    placeholder="Write your answer here..."
                     className="w-full p-4 bg-slate-50 border border-slate-200 text-xs sm:text-sm font-medium rounded-xl focus:outline-none focus:bg-white focus:border-[#512d7c] transition-all resize-none shadow-3xs"
                   />
                 )}

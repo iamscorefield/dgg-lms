@@ -107,6 +107,7 @@ export default function FreeResourcesClient({
               </label>
               <div className="relative">
                 <input
+                  aria-label="Search courses"
                   name="q"
                   defaultValue={searchParams.q}
                   type="text"

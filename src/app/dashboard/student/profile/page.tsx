@@ -366,8 +366,8 @@ export default function StudentProfilePage() {
                 <form onSubmit={handleSubmit} className="space-y-4 text-xs pt-6 border-t border-slate-100">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Full Name</label>
-                      <input
+                      <label htmlFor="profile-page-f1" className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Full Name</label>
+                      <input id="profile-page-f1"
                         type="text"
                         value={profile.full_name ?? ""}
                         onChange={(e) => setProfile((p) => ({ ...p, full_name: e.target.value }))}
@@ -377,8 +377,8 @@ export default function StudentProfilePage() {
                     </div>
 
                     <div>
-                      <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Phone</label>
-                      <input
+                      <label htmlFor="profile-page-f2" className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Phone</label>
+                      <input id="profile-page-f2"
                         type="tel"
                         value={profile.phone ?? ""}
                         onChange={(e) => setProfile((p) => ({ ...p, phone: e.target.value }))}
@@ -389,8 +389,8 @@ export default function StudentProfilePage() {
                   </div>
 
                   <div>
-                    <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">About Me</label>
-                    <textarea
+                    <label htmlFor="profile-page-f3" className="block text-[10px] font-black uppercase tracking-widest text-slate-500">About Me</label>
+                    <textarea id="profile-page-f3"
                       value={profile.bio ?? ""}
                       onChange={(e) => setProfile((p) => ({ ...p, bio: e.target.value }))}
                       className="mt-1 block w-full rounded-xl border border-slate-200 px-4 py-2.5 text-sm focus:border-[#512d7c] focus:ring-1 focus:ring-[#512d7c] transition-all bg-slate-50/30"
@@ -400,8 +400,8 @@ export default function StudentProfilePage() {
                   </div>
 
                   <div>
-                    <label className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Profile Photo Link</label>
-                    <input
+                    <label htmlFor="profile-page-f4" className="block text-[10px] font-black uppercase tracking-widest text-slate-500">Profile Photo Link</label>
+                    <input id="profile-page-f4"
                       type="url"
                       value={profile.avatar_url ?? ""}
                       onChange={(e) => setProfile((p) => ({ ...p, avatar_url: e.target.value }))}
@@ -488,8 +488,8 @@ export default function StudentProfilePage() {
                   )}
 
                   <div className="space-y-1">
-                    <label className="text-[10px] font-black uppercase tracking-widest text-slate-400 flex items-center gap-1"><Key size={11} /> 6-digit code</label>
-                    <input
+                    <label htmlFor="profile-page-f5" className="text-[10px] font-black uppercase tracking-widest text-slate-400 flex items-center gap-1"><Key size={11} /> 6-digit code</label>
+                    <input id="profile-page-f5"
                       type="text"
                       inputMode="numeric"
                       maxLength={6}

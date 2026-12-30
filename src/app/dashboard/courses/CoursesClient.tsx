@@ -234,6 +234,7 @@ export default function CoursesClient({
               </label>
               <div className="relative">
                 <input
+                  aria-label="Search courses"
                   name="q"
                   defaultValue={searchParams.q}
                   type="text"
@@ -248,10 +249,10 @@ export default function CoursesClient({
 
             <div className="flex flex-wrap gap-3 md:w-[420px]">
               <div className="flex-1 min-w-[120px]">
-                <label className="block text-xs font-medium text-gray-700 mb-1">
+                <label htmlFor="courses-coursesclient-f1" className="block text-xs font-medium text-gray-700 mb-1">
                   Level
                 </label>
-                <select
+                <select id="courses-coursesclient-f1"
                   name="level"
                   defaultValue={searchParams.level}
                   className="w-full rounded-full border border-gray-300 px-3 py-2 text-xs bg-white focus:border-[#512d7c] focus:ring-[#512d7c]"
@@ -265,10 +266,10 @@ export default function CoursesClient({
               </div>
 
               <div className="flex-1 min-w-[120px]">
-                <label className="block text-xs font-medium text-gray-700 mb-1">
+                <label htmlFor="courses-coursesclient-f2" className="block text-xs font-medium text-gray-700 mb-1">
                   Type
                 </label>
-                <select
+                <select id="courses-coursesclient-f2"
                   name="type"
                   defaultValue={searchParams.type}
                   className="w-full rounded-full border border-gray-300 px-3 py-2 text-xs bg-white focus:border-[#512d7c] focus:ring-[#512d7c]"
@@ -282,10 +283,10 @@ export default function CoursesClient({
               </div>
 
               <div className="flex-1 min-w-[140px]">
-                <label className="block text-xs font-medium text-gray-700 mb-1">
+                <label htmlFor="courses-coursesclient-f3" className="block text-xs font-medium text-gray-700 mb-1">
                   Price (₦)
                 </label>
-                <select
+                <select id="courses-coursesclient-f3"
                   name="price"
                   defaultValue={searchParams.price}
                   className="w-full rounded-full border border-gray-300 px-3 py-2 text-xs bg-white focus:border-[#512d7c] focus:ring-[#512d7c]"

@@ -426,25 +426,25 @@ export default function CalendarSlider() {
                 <div className="space-y-1">
                   <label className="text-xs font-bold text-gray-500 block">Course</label>
                   {courses.length > 0 ? (
-                    <select value={draft.course} onChange={(e) => setDraft({ ...draft, course: e.target.value })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none focus:border-[#512d7c] bg-white" required>
+                    <select aria-label="Course" value={draft.course} onChange={(e) => setDraft({ ...draft, course: e.target.value })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none focus:border-[#512d7c] bg-white" required>
                       {!courses.includes(draft.course) && draft.course && <option value={draft.course}>{draft.course}</option>}
                       {courses.map((c) => (
                         <option key={c} value={c}>{c}</option>
                       ))}
                     </select>
                   ) : (
-                    <input type="text" value={draft.course} onChange={(e) => setDraft({ ...draft, course: e.target.value })} placeholder="Course name" className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none focus:border-[#512d7c]" required />
+                    <input aria-label="Course" type="text" value={draft.course} onChange={(e) => setDraft({ ...draft, course: e.target.value })} placeholder="Course name" className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none focus:border-[#512d7c]" required />
                   )}
                 </div>
 
                 <div className="grid grid-cols-2 gap-3">
                   <div className="space-y-1">
-                    <label className="text-xs font-bold text-gray-500 block">Module</label>
-                    <input type="number" value={draft.module} onChange={(e) => setDraft({ ...draft, module: Number(e.target.value) })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" min={1} max={20} required />
+                    <label htmlFor="student-calendarslider-f1" className="text-xs font-bold text-gray-500 block">Module</label>
+                    <input id="student-calendarslider-f1" type="number" value={draft.module} onChange={(e) => setDraft({ ...draft, module: Number(e.target.value) })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" min={1} max={20} required />
                   </div>
                   <div className="space-y-1">
-                    <label className="text-xs font-bold text-gray-500 block">Lesson</label>
-                    <input type="number" value={draft.lesson} onChange={(e) => setDraft({ ...draft, lesson: Number(e.target.value) })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" min={1} max={20} required />
+                    <label htmlFor="student-calendarslider-f2" className="text-xs font-bold text-gray-500 block">Lesson</label>
+                    <input id="student-calendarslider-f2" type="number" value={draft.lesson} onChange={(e) => setDraft({ ...draft, lesson: Number(e.target.value) })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" min={1} max={20} required />
                   </div>
                 </div>
               </>
@@ -452,12 +452,12 @@ export default function CalendarSlider() {
 
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-1">
-                <label className="text-xs font-bold text-gray-500 block">Start time</label>
-                <input type="time" value={draft.time} onChange={(e) => setDraft({ ...draft, time: e.target.value })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" required />
+                <label htmlFor="student-calendarslider-f3" className="text-xs font-bold text-gray-500 block">Start time</label>
+                <input id="student-calendarslider-f3" type="time" value={draft.time} onChange={(e) => setDraft({ ...draft, time: e.target.value })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none" required />
               </div>
               <div className="space-y-1">
-                <label className="text-xs font-bold text-gray-500 block">How long</label>
-                <select value={draft.hours} onChange={(e) => setDraft({ ...draft, hours: Number(e.target.value) })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none bg-white">
+                <label htmlFor="student-calendarslider-f4" className="text-xs font-bold text-gray-500 block">How long</label>
+                <select id="student-calendarslider-f4" value={draft.hours} onChange={(e) => setDraft({ ...draft, hours: Number(e.target.value) })} className="w-full text-sm font-semibold border border-gray-200 rounded-xl p-2.5 outline-none bg-white">
                   {[1, 2, 3, 4].map((h) => (
                     <option key={h} value={h}>{h} {h === 1 ? "hour" : "hours"}</option>
                   ))}

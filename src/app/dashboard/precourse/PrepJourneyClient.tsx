@@ -157,6 +157,7 @@ export default function PrepJourneyClient({
               </label>
               <div className="relative">
                 <input
+                  aria-label="Search courses"
                   name="q"
                   defaultValue={searchParams.q}
                   type="text"
@@ -171,10 +172,10 @@ export default function PrepJourneyClient({
 
             <div className="flex flex-wrap gap-3 md:w-[340px]">
               <div className="flex-1 min-w-[120px]">
-                <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="precourse-prepjourneyclient-f1" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                   Level
                 </label>
-                <select
+                <select id="precourse-prepjourneyclient-f1"
                   name="level"
                   defaultValue={searchParams.level}
                   className="w-full rounded-full border border-slate-300 px-3 py-2 text-xs bg-white focus:border-[#512d7c] focus:ring-[#512d7c]"
@@ -188,10 +189,10 @@ export default function PrepJourneyClient({
               </div>
 
               <div className="flex-1 min-w-[120px]">
-                <label className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
+                <label htmlFor="precourse-prepjourneyclient-f2" className="block text-xs font-black uppercase tracking-wider text-slate-700 mb-1">
                   Type
                 </label>
-                <select
+                <select id="precourse-prepjourneyclient-f2"
                   name="type"
                   defaultValue={searchParams.type}
                   className="w-full rounded-full border border-slate-300 px-3 py-2 text-xs bg-white focus:border-[#512d7c] focus:ring-[#512d7c]"
