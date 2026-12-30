@@ -145,9 +145,9 @@ export default function TrainingTiers() {
         <div className="mt-20 text-center">
           <a
             href="/signup"
-            className="inline-block px-10 py-4 bg-[#f2b42c] text-black font-black text-xs uppercase tracking-widest rounded-xl hover:bg-[#e0a51a] hover:scale-[1.02] transition-all shadow-md decoration-none border-0 cursor-pointer"
+            className="inline-flex items-center justify-center px-7 sm:px-9 py-3 sm:py-3.5 whitespace-nowrap bg-[#f2b42c] text-black font-black text-[11px] sm:text-xs uppercase tracking-widest rounded-xl hover:bg-[#e0a51a] hover:scale-[1.02] transition-all shadow-md decoration-none border-0 cursor-pointer"
           >
-            Start Your Learning Journey Now
+            Start Learning
           </a>
         </div>
 

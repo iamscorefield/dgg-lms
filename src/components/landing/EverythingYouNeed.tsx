@@ -139,9 +139,9 @@ export default function EverythingYouNeed() {
 
             <a 
               href="/signup" 
-              className="w-full block text-center py-4 bg-[#f2b42c] text-[#512d7c] hover:bg-[#e0a324] font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-md decoration-none cursor-pointer"
+              className="w-full block text-center py-3 sm:py-4 bg-[#f2b42c] text-[#512d7c] hover:bg-[#e0a324] font-black text-[11px] sm:text-xs uppercase tracking-widest rounded-xl transition-all shadow-md decoration-none cursor-pointer"
             >
-              Enroll in Prep Track
+              Join Prep Track
             </a>
           </div>
 
@@ -187,9 +187,9 @@ export default function EverythingYouNeed() {
 
             <a 
               href="/signup" 
-              className="w-full block text-center py-4 bg-[#512d7c] hover:bg-[#3f2162] text-white font-black text-xs uppercase tracking-widest rounded-xl transition-all shadow-md decoration-none cursor-pointer"
+              className="w-full block text-center py-3 sm:py-4 bg-[#512d7c] hover:bg-[#3f2162] text-white font-black text-[11px] sm:text-xs uppercase tracking-widest rounded-xl transition-all shadow-md decoration-none cursor-pointer"
             >
-              Secure Business Slot Now
+              Book a Business Slot
             </a>
           </div>
 

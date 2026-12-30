@@ -42,7 +42,7 @@ export default function SeminarWebinarPage() {
               rel="noopener noreferrer"
               className="mt-4 inline-flex items-center gap-2 px-5 py-3 bg-[#f2b42c] hover:bg-[#e0a51a] text-black font-black text-xs uppercase tracking-widest rounded-xl"
             >
-              <Bell size={14} /> Tell me about the next one
+              <Bell size={14} /> Notify me
             </a>
           </div>
 

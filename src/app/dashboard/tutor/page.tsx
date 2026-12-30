@@ -139,7 +139,7 @@ export default async function TutorDashboard() {
               href="/dashboard/tutor/peer-sessions"
               className="px-4 py-2.5 rounded-xl bg-[#512d7c] hover:bg-[#3f2361] text-white text-xs font-bold transition"
             >
-              + New Peer Prep Session
+              + New Peer Session
             </a>
             <a
               href="/dashboard/tutor/one-to-one"

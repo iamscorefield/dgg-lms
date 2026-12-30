@@ -369,7 +369,7 @@ export default async function CourseDetailPage(props: {
                               href={`/dashboard/learning/${course.id}`}
                               className="block w-full text-center rounded-xl border border-emerald-300 bg-emerald-50 py-2 text-[11px] font-bold text-emerald-800"
                             >
-                              Active Plan • Go to Modules
+                              Go to Modules
                             </a>
                           ) : isLowerThanCurrent ? (
                             <span className="block w-full text-center rounded-xl border border-gray-200 bg-gray-100 py-2 text-[11px] font-semibold text-gray-500">
@@ -543,7 +543,7 @@ export default async function CourseDetailPage(props: {
                   href="/dashboard/precourse"
                   className="inline-flex items-center justify-center px-4 py-2 text-[11px] rounded-full border border-gray-300 text-gray-700 bg-white hover:bg-gray-50"
                 >
-                  Try free pre‑course lessons first
+                  Try free lessons
                 </Link>
               </div>
             </aside>

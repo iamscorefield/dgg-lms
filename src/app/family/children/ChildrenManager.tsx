@@ -62,7 +62,7 @@ export type ParentView = {
 const input =
   "w-full px-4 py-3 border border-gray-300 rounded-xl text-black bg-white focus:outline-none focus:ring-2 focus:ring-[#f2b42c]";
 const label = "block text-sm font-semibold text-[#512d7c] mb-1";
-const btn = "px-4 py-2 rounded-full font-bold text-sm transition disabled:opacity-60";
+const btn = "px-4 py-2 rounded-full font-bold text-xs sm:text-sm transition disabled:opacity-60";
 const btnMain = `${btn} bg-[#f2b42c] text-black hover:bg-[#e0a51a]`;
 const btnLine = `${btn} border border-[#512d7c] text-[#512d7c] hover:bg-[#512d7c]/5`;
 
@@ -731,7 +731,7 @@ function Security({ kid, onChanged }: { kid: ChildView; onChanged: () => void })
       <div className="space-y-3">
         <h3 className="font-bold text-[#512d7c]">Data</h3>
         <div className="flex flex-wrap gap-2">
-          <button type="button" className={btnLine} onClick={() => request("download")}>Request a copy of the data</button>
+          <button type="button" className={btnLine} onClick={() => request("download")}>Request their data</button>
           <button type="button" className={btnLine} onClick={() => request("deletion")}>Request deletion</button>
         </div>
         <h3 className="font-bold text-red-700 pt-2">Remove {kid.firstName}</h3>
@@ -740,7 +740,8 @@ function Security({ kid, onChanged }: { kid: ChildView; onChanged: () => void })
           <Link href="/privacy" className="underline" target="_blank">Privacy Policy</Link>.
         </p>
         <input
-          className={input}
+                    className={input}
+          aria-label={`Type ${kid.firstName} to confirm`}
           placeholder={`Type ${kid.firstName} to confirm`}
           value={confirmRemove}
           onChange={(e) => setConfirmRemove(e.target.value)}
@@ -839,8 +840,8 @@ function ParentSettings({ parent, onChanged }: { parent: ParentView; onChanged: 
       <div className="space-y-2">
         <h3 className="font-bold text-[#512d7c]">My data</h3>
         <div className="flex flex-wrap gap-2">
-          <button type="button" className={btnLine} onClick={() => request("download")}>Request a copy of my data</button>
-          <button type="button" className={btnLine} onClick={() => request("deletion")}>Request deletion of my account</button>
+          <button type="button" className={btnLine} onClick={() => request("download")}>Request my data</button>
+          <button type="button" className={btnLine} onClick={() => request("deletion")}>Request account deletion</button>
         </div>
         {parent.requests.length > 0 && (
           <ul className="text-sm text-gray-700 space-y-1">

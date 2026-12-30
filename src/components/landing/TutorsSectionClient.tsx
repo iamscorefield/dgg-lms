@@ -335,7 +335,7 @@ export default function TutorsSectionClient({
                 className="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-[#512d7c] hover:bg-[#3f2160] text-white text-sm font-bold transition"
               >
                 <UserCheck className="w-4 h-4 text-[#f2b42c]" />
-                <span>Sign Up &amp; Enroll Now</span>
+                <span>Enroll Now</span>
               </Link>
               <Link
                 href={`/mentorship-request?tutor=${encodeURIComponent(

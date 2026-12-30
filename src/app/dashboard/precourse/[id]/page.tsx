@@ -122,7 +122,7 @@ export default async function PreCourseDetailPage(
                   href="/dashboard/prep/intro"
                   className="inline-flex items-center justify-center px-4 py-2 text-xs sm:text-sm rounded-full bg-[#f2b42c] text-black font-semibold hover:bg-[#e0a51a] transition"
                 >
-                  Pay once to unlock all prep courses
+                  Unlock all prep courses
                 </a>
               )}
 
@@ -130,7 +130,7 @@ export default async function PreCourseDetailPage(
                 href="/dashboard/precourse"
                 className="inline-flex items-center justify-center px-4 py-2 text-xs sm:text-sm rounded-full border border-gray-300 bg-white text-gray-800 font-semibold hover:bg-gray-50 transition"
               >
-                Back to all prep courses
+                All prep courses
               </Link>
             </div>
           </section>
