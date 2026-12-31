@@ -889,7 +889,7 @@ function ReportLink() {
               Tell us what happened. Only our safeguarding team reads this. If a child is in immediate danger, call
               the police on 112 first.
             </p>
-            <textarea className={input} rows={5} value={text} onChange={(e) => setText(e.target.value)} required minLength={5} maxLength={4000} />
+            <textarea className={input} aria-label="What happened" placeholder="What happened, when, and who was involved" rows={5} value={text} onChange={(e) => setText(e.target.value)} required minLength={5} maxLength={4000} />
             <button type="submit" className={btnMain} disabled={busy}>{busy ? "Sending..." : "Send report"}</button>
           </form>
         </Modal>
