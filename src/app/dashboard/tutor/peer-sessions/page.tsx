@@ -179,10 +179,10 @@ export default function TutorPeerSessionsPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
             <div className="md:col-span-2">
-              <label className="block font-semibold text-gray-700 mb-1">
+              <label htmlFor="peersessions-page-f1" className="block font-semibold text-gray-700 mb-1">
                 Session / Assessment Topic
               </label>
-              <input
+              <input id="peersessions-page-f1"
                 type="text"
                 required
                 value={title}
@@ -198,12 +198,14 @@ export default function TutorPeerSessionsPage() {
               </label>
               <div className="flex gap-2">
                 <input
+                  aria-label="Live session date"
                   type="date"
                   value={sessionDate}
                   onChange={(e) => setSessionDate(e.target.value)}
                   className="w-full px-2.5 py-2 border border-gray-300 rounded-xl text-xs text-black"
                 />
                 <input
+                  aria-label="Live session time"
                   type="time"
                   value={sessionTime}
                   onChange={(e) => setSessionTime(e.target.value)}
@@ -215,10 +217,10 @@ export default function TutorPeerSessionsPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
             <div>
-              <label className="block font-semibold text-gray-700 mb-1">
+              <label htmlFor="peersessions-page-f2" className="block font-semibold text-gray-700 mb-1">
                 Pre-Session Prep &amp; Peer Learning Prompt
               </label>
-              <textarea
+              <textarea id="peersessions-page-f2"
                 rows={3}
                 required
                 value={prepPrompt}
@@ -230,10 +232,10 @@ export default function TutorPeerSessionsPage() {
 
             <div className="space-y-3">
               <div>
-                <label className="block font-semibold text-gray-700 mb-1">
+                <label htmlFor="peersessions-page-f3" className="block font-semibold text-gray-700 mb-1">
                   Peer Assessment Checklist / Rubric (Optional)
                 </label>
-                <input
+                <input id="peersessions-page-f3"
                   type="text"
                   value={peerRubric}
                   onChange={(e) => setPeerRubric(e.target.value)}
@@ -243,10 +245,10 @@ export default function TutorPeerSessionsPage() {
               </div>
 
               <div>
-                <label className="block font-semibold text-gray-700 mb-1">
+                <label htmlFor="peersessions-page-f4" className="block font-semibold text-gray-700 mb-1">
                   Live Session Link (Optional)
                 </label>
-                <input
+                <input id="peersessions-page-f4"
                   type="url"
                   value={meetingLink}
                   onChange={(e) => setMeetingLink(e.target.value)}

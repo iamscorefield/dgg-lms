@@ -173,6 +173,7 @@ export default function TutorClassesPage() {
             <div className="relative flex-1 sm:w-64">
               <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
               <input
+                aria-label="Search your classes"
                 type="text"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
@@ -182,6 +183,7 @@ export default function TutorClassesPage() {
             </div>
 
             <select
+              aria-label="Filter by class type"
               value={typeFilter}
               onChange={(e) => setTypeFilter(e.target.value)}
               className="px-3.5 py-2.5 text-xs sm:text-sm bg-white border border-gray-200 rounded-xl text-slate-800 font-semibold"
@@ -342,6 +344,7 @@ export default function TutorClassesPage() {
               </p>
             </div>
             <input
+              aria-label="Search all courses"
               value={allSearch}
               onChange={(e) => setAllSearch(e.target.value)}
               placeholder="Search courses..."

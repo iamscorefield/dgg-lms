@@ -620,10 +620,10 @@ export default function TutorProfilePage() {
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
-                  <label className="block text-xs font-semibold text-gray-700">
+                  <label htmlFor="profile-page-f1" className="block text-xs font-semibold text-gray-700">
                     Full Name
                   </label>
-                  <input
+                  <input id="profile-page-f1"
                     type="text"
                     required
                     value={profile.full_name}
@@ -636,10 +636,10 @@ export default function TutorProfilePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-gray-700">
+                  <label htmlFor="profile-page-f2" className="block text-xs font-semibold text-gray-700">
                     Faculty Role / Title
                   </label>
-                  <input
+                  <input id="profile-page-f2"
                     type="text"
                     required
                     value={profile.role_title}
@@ -652,10 +652,10 @@ export default function TutorProfilePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-gray-700">
+                  <label htmlFor="profile-page-f3" className="block text-xs font-semibold text-gray-700">
                     Primary Teaching Track
                   </label>
-                  <select
+                  <select id="profile-page-f3"
                     value={profile.track_slug}
                     onChange={(e) =>
                       setProfile((p) => ({ ...p, track_slug: e.target.value }))
@@ -671,10 +671,10 @@ export default function TutorProfilePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-gray-700">
+                  <label htmlFor="profile-page-f4" className="block text-xs font-semibold text-gray-700">
                     Location (City, Country)
                   </label>
-                  <input
+                  <input id="profile-page-f4"
                     type="text"
                     required
                     value={profile.location}
@@ -687,10 +687,10 @@ export default function TutorProfilePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-gray-700">
+                  <label htmlFor="profile-page-f5" className="block text-xs font-semibold text-gray-700">
                     School / University / Institution
                   </label>
-                  <input
+                  <input id="profile-page-f5"
                     type="text"
                     value={profile.school_institution}
                     onChange={(e) =>
@@ -705,10 +705,10 @@ export default function TutorProfilePage() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-gray-700">
+                  <label htmlFor="profile-page-f6" className="block text-xs font-semibold text-gray-700">
                     Years of Experience
                   </label>
-                  <input
+                  <input id="profile-page-f6"
                     type="text"
                     required
                     value={profile.years_experience}
@@ -724,10 +724,10 @@ export default function TutorProfilePage() {
                 </div>
 
                 <div className="sm:col-span-2">
-                  <label className="block text-xs font-semibold text-gray-700">
+                  <label htmlFor="profile-page-f7" className="block text-xs font-semibold text-gray-700">
                     Qualifications &amp; Certifications (comma separated)
                   </label>
-                  <input
+                  <input id="profile-page-f7"
                     type="text"
                     value={profile.qualifications}
                     onChange={(e) =>
@@ -742,10 +742,10 @@ export default function TutorProfilePage() {
                 </div>
 
                 <div className="sm:col-span-2">
-                  <label className="block text-xs font-semibold text-gray-700">
+                  <label htmlFor="profile-page-f8" className="block text-xs font-semibold text-gray-700">
                     Core Expertise / Skills (comma separated)
                   </label>
-                  <input
+                  <input id="profile-page-f8"
                     type="text"
                     required
                     value={profile.expertise}
@@ -759,10 +759,10 @@ export default function TutorProfilePage() {
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-gray-700">
+                <label htmlFor="profile-page-f9" className="block text-xs font-semibold text-gray-700">
                   Teaching bio
                 </label>
-                <textarea
+                <textarea id="profile-page-f9"
                   required
                   value={profile.bio}
                   onChange={(e) =>
@@ -781,6 +781,7 @@ export default function TutorProfilePage() {
                 </label>
                 <div className="flex gap-2">
                   <input
+                    aria-label="New career highlight"
                     type="text"
                     value={newHighlight}
                     onChange={(e) => setNewHighlight(e.target.value)}
@@ -830,6 +831,7 @@ export default function TutorProfilePage() {
                 </label>
                 <div className="flex gap-2">
                   <input
+                    aria-label="New course or module you teach"
                     type="text"
                     value={newModule}
                     onChange={(e) => setNewModule(e.target.value)}

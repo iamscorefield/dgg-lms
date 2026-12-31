@@ -244,6 +244,7 @@ export default function TutorCommunityPage() {
               </h2>
 
               <select
+                aria-label="Discussion topic"
                 value={selectedTopicId ?? ""}
                 onChange={(e) => setSelectedTopicId(Number(e.target.value))}
                 className="w-full sm:w-80 px-3 py-2 border border-gray-300 rounded-xl text-xs font-semibold text-black bg-white"
@@ -284,6 +285,7 @@ export default function TutorCommunityPage() {
 
               <div className="flex flex-col sm:flex-row gap-2.5">
                 <input
+                  aria-label="Your reply"
                   type="text"
                   value={replyBody}
                   onChange={(e) => setReplyBody(e.target.value)}

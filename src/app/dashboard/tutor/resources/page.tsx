@@ -107,10 +107,10 @@ export default async function TutorResourcesPage() {
 
           <form action={createTutorResource} className="space-y-4">
             <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1">
+              <label htmlFor="resources-page-f1" className="block text-xs font-semibold text-gray-700 mb-1">
                 Resource Title
               </label>
-              <input
+              <input id="resources-page-f1"
                 name="title"
                 type="text"
                 required
@@ -120,10 +120,10 @@ export default async function TutorResourcesPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-gray-700 mb-1">
+              <label htmlFor="resources-page-f2" className="block text-xs font-semibold text-gray-700 mb-1">
                 Lesson Notes &amp; Overview
               </label>
-              <textarea
+              <textarea id="resources-page-f2"
                 name="content"
                 placeholder="Description, key takeaways, or lesson notes..."
                 rows={4}
@@ -133,10 +133,10 @@ export default async function TutorResourcesPage() {
 
             <div className="grid gap-4 md:grid-cols-2">
               <div>
-                <label className="block text-xs font-semibold text-gray-700 mb-1">
+                <label htmlFor="resources-page-f3" className="block text-xs font-semibold text-gray-700 mb-1">
                   Video Link (Optional)
                 </label>
-                <input
+                <input id="resources-page-f3"
                   name="video_url"
                   type="text"
                   placeholder="Main video link (YouTube, Loom, etc.)"
@@ -145,10 +145,10 @@ export default async function TutorResourcesPage() {
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-gray-700 mb-1">
+                <label htmlFor="resources-page-f4" className="block text-xs font-semibold text-gray-700 mb-1">
                   PDF / Document Link (Optional)
                 </label>
-                <input
+                <input id="resources-page-f4"
                   name="pdf_url"
                   type="text"
                   placeholder="Main PDF / document link"

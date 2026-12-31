@@ -446,6 +446,7 @@ export default function TutorOneToOnePage() {
               </div>
 
               <textarea
+                aria-label="Mentorship notes"
                 rows={4}
                 value={notesDraft}
                 onChange={(e) => setNotesDraft(e.target.value)}
@@ -499,10 +500,10 @@ export default function TutorOneToOnePage() {
 
               <div className="grid grid-cols-2 gap-3 text-xs">
                 <div>
-                  <label className="block font-semibold text-gray-700 mb-1">
+                  <label htmlFor="onetoone-page-f1" className="block font-semibold text-gray-700 mb-1">
                     Date
                   </label>
-                  <input
+                  <input id="onetoone-page-f1"
                     type="date"
                     required
                     value={sessionDate}
@@ -511,10 +512,10 @@ export default function TutorOneToOnePage() {
                   />
                 </div>
                 <div>
-                  <label className="block font-semibold text-gray-700 mb-1">
+                  <label htmlFor="onetoone-page-f2" className="block font-semibold text-gray-700 mb-1">
                     Time (Nigeria time)
                   </label>
-                  <input
+                  <input id="onetoone-page-f2"
                     type="time"
                     required
                     value={sessionTime}
@@ -525,10 +526,10 @@ export default function TutorOneToOnePage() {
               </div>
 
               <div className="text-xs">
-                <label className="block font-semibold text-gray-700 mb-1">
+                <label htmlFor="onetoone-page-f3" className="block font-semibold text-gray-700 mb-1">
                   Meeting URL (Optional)
                 </label>
-                <input
+                <input id="onetoone-page-f3"
                   type="url"
                   value={meetingUrl}
                   onChange={(e) => setMeetingUrl(e.target.value)}
@@ -538,10 +539,10 @@ export default function TutorOneToOnePage() {
               </div>
 
               <div className="text-xs">
-                <label className="block font-semibold text-gray-700 mb-1">
+                <label htmlFor="onetoone-page-f4" className="block font-semibold text-gray-700 mb-1">
                   Agenda
                 </label>
-                <textarea
+                <textarea id="onetoone-page-f4"
                   rows={3}
                   value={agenda}
                   onChange={(e) => setAgenda(e.target.value)}

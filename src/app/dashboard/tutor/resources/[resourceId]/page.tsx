@@ -244,12 +244,14 @@ export default async function TutorResourceDetailPage(
             <form action={createModule} className="space-y-3">
               <input type="hidden" name="resource_id" value={resource.id} />
               <input
+                aria-label="Module title"
                 name="module_title"
                 type="text"
                 placeholder="Module title (e.g. Week 1: HTML Basics)"
                 className="w-full px-4 py-2 border border-gray-300 rounded-lg text-sm text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
               />
               <textarea
+                aria-label="Module summary"
                 name="module_summary"
                 placeholder="Short summary of what this module covers..."
                 rows={3}
@@ -333,6 +335,7 @@ export default async function TutorResourceDetailPage(
                     <input type="hidden" name="module_id" value={m.id} />
                     <div className="flex flex-wrap gap-2">
                       <select
+                        aria-label="Item type"
                         name="item_type"
                         className="w-full sm:w-32 rounded-full border border-gray-300 px-3 py-2 text-[11px] bg-white focus:border-[#512d7c] focus:ring-[#512d7c]"
                         defaultValue="lesson"
@@ -343,6 +346,7 @@ export default async function TutorResourceDetailPage(
                         <option value="video">Video</option>
                       </select>
                       <input
+                        aria-label="Item title"
                         name="item_title"
                         type="text"
                         placeholder="Item title (e.g. Lesson 1: Intro)"
@@ -350,12 +354,14 @@ export default async function TutorResourceDetailPage(
                       />
                     </div>
                     <textarea
+                      aria-label="Item notes"
                       name="item_content"
                       placeholder="Notes / lesson body (optional for PDF or link items)"
                       rows={3}
                       className="w-full px-3 py-2 border border-gray-300 rounded-lg text-xs text-black placeholder:text-gray-500 focus:outline-none focus:ring-2 focus:ring-[#f2b42c]"
                     />
                     <input
+                      aria-label="Item link"
                       name="item_file_url"
                       type="text"
                       placeholder="Optional link (PDF URL, external article, video, etc.)"

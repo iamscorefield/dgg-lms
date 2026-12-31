@@ -294,6 +294,7 @@ export default function TutorAssignedStudentsPage() {
             <div className="relative flex-1 sm:w-64">
               <Search className="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
               <input
+                aria-label="Search students"
                 type="text"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
@@ -303,6 +304,7 @@ export default function TutorAssignedStudentsPage() {
             </div>
 
             <select
+              aria-label="Filter by sessions"
               value={sessionFilter}
               onChange={(e) =>
                 setSessionFilter(
@@ -632,10 +634,10 @@ export default function TutorAssignedStudentsPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                 <div>
-                  <label className="block font-semibold text-gray-700 mb-1">
+                  <label htmlFor="students-page-f1" className="block font-semibold text-gray-700 mb-1">
                     Date
                   </label>
-                  <input
+                  <input id="students-page-f1"
                     type="date"
                     required
                     value={scheduledDate}
@@ -644,10 +646,10 @@ export default function TutorAssignedStudentsPage() {
                   />
                 </div>
                 <div>
-                  <label className="block font-semibold text-gray-700 mb-1">
+                  <label htmlFor="students-page-f2" className="block font-semibold text-gray-700 mb-1">
                     Time (Nigeria time)
                   </label>
-                  <input
+                  <input id="students-page-f2"
                     type="time"
                     required
                     value={scheduledTime}
@@ -664,6 +666,7 @@ export default function TutorAssignedStudentsPage() {
                 <div className="relative">
                   <Link2 className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
                   <input
+                    aria-label="Meeting link"
                     type="url"
                     value={meetingLink}
                     onChange={(e) => setMeetingLink(e.target.value)}
@@ -674,10 +677,10 @@ export default function TutorAssignedStudentsPage() {
               </div>
 
               <div className="text-xs">
-                <label className="block font-semibold text-gray-700 mb-1">
+                <label htmlFor="students-page-f3" className="block font-semibold text-gray-700 mb-1">
                   Session Agenda / Notes
                 </label>
-                <textarea
+                <textarea id="students-page-f3"
                   rows={3}
                   value={agendaNotes}
                   onChange={(e) => setAgendaNotes(e.target.value)}
