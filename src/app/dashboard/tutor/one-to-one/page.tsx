@@ -397,7 +397,7 @@ export default function TutorOneToOnePage() {
                               rel="noreferrer"
                               className="inline-block text-xs font-semibold text-[#512d7c] underline"
                             >
-                              Join Meeting Link
+                              Join Meeting
                             </a>
                           )}
                         </div>

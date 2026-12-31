@@ -579,8 +579,8 @@ export default function TutorProfilePage() {
                   </ul>
                 ) : (
                   <p className="text-gray-500">
-                    No career highlights added yet. Click &ldquo;Edit Faculty
-                    Profile&rdquo; to add bullet points.
+                    No career highlights added yet. Click &ldquo;Edit profile&rdquo; to add bullet
+                    points.
                   </p>
                 )}
               </div>
