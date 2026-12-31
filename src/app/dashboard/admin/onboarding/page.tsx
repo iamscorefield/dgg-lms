@@ -311,6 +311,7 @@ function OnboardingTracker() {
           <div className="relative flex-1">
             <Search size={15} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
             <input
+              aria-label="Search onboarding"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search name, email, phone…"
@@ -394,15 +395,16 @@ function OnboardingTracker() {
                       <a href={`mailto:${c.email}`} className="inline-flex items-center gap-1.5 rounded-lg bg-slate-100 text-slate-700 px-3 py-1.5 text-xs font-bold"><Mail size={13} /> {c.email}</a>
                     </div>
                     <div className="grid sm:grid-cols-2 gap-2">
-                      <select className={selectCls} value={d.status ?? c.status} onChange={(e) => setDraft(id, { status: e.target.value })}>
+                      <select aria-label="Call status" className={selectCls} value={d.status ?? c.status} onChange={(e) => setDraft(id, { status: e.target.value })}>
                         {CONSULTATION_STATUSES.map((s) => <option key={s.value} value={s.value}>{s.label}</option>)}
                       </select>
-                      <select className={selectCls} value={d.assigned ?? c.assigned_email ?? ""} onChange={(e) => setDraft(id, { assigned: e.target.value })}>
+                      <select aria-label="Assigned to" className={selectCls} value={d.assigned ?? c.assigned_email ?? ""} onChange={(e) => setDraft(id, { assigned: e.target.value })}>
                         <option value="">Unassigned</option>
                         {Array.from(new Set([...DEFAULT_TEAM_EMAILS, ...(c.assigned_email ? [c.assigned_email] : [])])).map((e) => <option key={e} value={e}>{e}</option>)}
                       </select>
                     </div>
                     <textarea
+                      aria-label="Call notes"
                       rows={2}
                       placeholder="Notes from the call (recommended course, next step…)"
                       value={d.notes ?? c.staff_notes ?? ""}
@@ -498,15 +500,16 @@ function OnboardingTracker() {
                     </a>
                   </div>
                   <div className="grid sm:grid-cols-2 gap-2">
-                    <select className={selectCls} value={d.status ?? st} onChange={(e) => setDraft(id, { status: e.target.value })}>
+                    <select aria-label="Follow-up status" className={selectCls} value={d.status ?? st} onChange={(e) => setDraft(id, { status: e.target.value })}>
                       {SIGNUP_STATUSES.map((x) => <option key={x.value} value={x.value}>{x.label}</option>)}
                     </select>
-                    <select className={selectCls} value={d.assigned ?? s.followup?.assigned_email ?? ""} onChange={(e) => setDraft(id, { assigned: e.target.value })}>
+                    <select aria-label="Assigned to" className={selectCls} value={d.assigned ?? s.followup?.assigned_email ?? ""} onChange={(e) => setDraft(id, { assigned: e.target.value })}>
                       <option value="">Unassigned</option>
                       {Array.from(new Set([...DEFAULT_TEAM_EMAILS, ...(s.followup?.assigned_email ? [s.followup.assigned_email] : [])])).map((e) => <option key={e} value={e}>{e}</option>)}
                     </select>
                   </div>
                   <textarea
+                    aria-label="Follow-up notes"
                     rows={2}
                     placeholder="Notes (assessment result, recommended course, next step…)"
                     value={d.notes ?? s.followup?.notes ?? ""}

@@ -513,6 +513,7 @@ export default function AdminNewCoursePage() {
                     {index + 1}.
                   </span>
                   <textarea
+                    aria-label="Learning outcome"
                     value={outcome.text}
                     onChange={(e) =>
                       handleOutcomeChange(outcome.id, e.target.value)

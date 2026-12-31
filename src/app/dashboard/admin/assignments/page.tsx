@@ -340,6 +340,7 @@ export default async function AdminAssignmentsPage({
                             value={String(item.notes || "")}
                           />
                           <select
+                            aria-label="Reassign to tutor"
                             name="tutor_id"
                             defaultValue={item.tutor_id}
                             className="px-2.5 py-1.5 border border-gray-300 rounded-lg text-xs text-black bg-white"

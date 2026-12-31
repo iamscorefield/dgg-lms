@@ -212,6 +212,7 @@ export default function AdminMessagesPage() {
             <div className="relative">
               <Search className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
               <input
+                aria-label="Search messages"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search subject, name or email..."
@@ -300,6 +301,7 @@ export default function AdminMessagesPage() {
                       </div>
                     )}
                     <input
+                      aria-label="Search students to message"
                       value={pickSearch}
                       onChange={(e) => setPickSearch(e.target.value)}
                       placeholder="Search students by name or email..."

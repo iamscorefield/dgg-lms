@@ -442,6 +442,7 @@ export function TutorRowClient({ tutor, onUpdated }: TutorRowClientProps) {
             </button>
             <div className="flex items-center gap-1">
               <input
+                aria-label="Badge ID"
                 type="text"
                 value={badgeId}
                 onChange={(e) => setBadgeId(e.target.value)}

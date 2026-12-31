@@ -143,6 +143,7 @@ export default function AdminTutorsPage() {
             <div className="relative w-full sm:w-64">
               <Search className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
               <input
+                aria-label="Search tutors"
                 type="text"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
@@ -152,6 +153,7 @@ export default function AdminTutorsPage() {
             </div>
 
             <select
+              aria-label="Filter by status"
               value={statusFilter}
               onChange={(e) => setStatusFilter(e.target.value)}
               className="px-3 py-2 text-xs sm:text-sm bg-white border border-slate-200 rounded-xl text-slate-800 font-semibold"
