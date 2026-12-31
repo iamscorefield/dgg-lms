@@ -480,6 +480,7 @@ export default function StudentPeersCommunityPage() {
                     <button
                       type="button"
                       onClick={() => setTaggedPeer(null)}
+                      aria-label={`Remove tag @${taggedPeer.full_name}`}
                       className="cursor-pointer"
                     >
                       <X className="w-3 h-3" />
