@@ -4,6 +4,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
+import InstallAppCard from "@/components/InstallAppCard";
 import { createBrowser } from "@/lib/supabase-client";
 import { Award, Shield, User, Phone, Mail, Calendar, Key, Copy, Check } from "lucide-react";
 import toast from "react-hot-toast";
@@ -288,6 +289,8 @@ export default function StudentProfilePage() {
             {isEditing ? "Cancel" : "Edit profile"}
           </button>
         </div>
+
+        <InstallAppCard />
 
         <div className="grid gap-8 lg:grid-cols-3 items-start">
           

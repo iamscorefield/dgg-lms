@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Sidebar from "@/components/Sidebar";
+import InstallAppCard from "@/components/InstallAppCard";
 import { createBrowser } from "@/lib/supabase-client";
 import {
   Camera,
@@ -383,6 +384,10 @@ export default function TutorProfilePage() {
           >
             {isEditing ? "Cancel edit" : "Edit profile"}
           </button>
+        </div>
+
+        <div className="max-w-3xl">
+          <InstallAppCard />
         </div>
 
         {/* Homepage Publication Status Banner */}
