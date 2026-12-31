@@ -13,7 +13,7 @@ import { createAdminClient } from "@/lib/supabase-admin";
 import { unlockedModulesForTier } from "@/lib/payments";
 import { logAudit } from "@/lib/audit";
 import { deliverableEmail } from "@/lib/mail";
-import { emailLayout, esc, sendEmail, siteUrl } from "@/lib/onboarding";
+import { emailLayout, esc, guideAttachment, sendEmail, siteUrl } from "@/lib/onboarding";
 
 export const dynamic = "force-dynamic";
 
@@ -40,7 +40,7 @@ async function tellParent(db: ReturnType<typeof createAdminClient>, adminId: str
         ? {
             subject: `${name}'s DGG Academy account is approved`,
             heading: `${name} is approved 🎉`,
-            text: `Good news: ${name}'s account is approved and ready. ${name} can now sign in with their username (${t.username}) and PIN, on the website using Teen login, or in the DGG Academy app. The free teen courses are open now, and you can follow ${name}'s progress from your parent dashboard.`,
+                        text: `Good news: ${name}'s account is approved and ready. ${name} can now sign in with their username (${t.username}) and PIN, on the website using Teen login, or in the DGG Academy app. The free teen courses are open now, and you can follow ${name}'s progress from your parent dashboard. Your Parent & Teen Guide (PDF) is attached.`,
             button: { label: "Open my parent dashboard", href: `${siteUrl()}/family` },
           }
         : status === "rejected"
@@ -75,8 +75,9 @@ async function tellParent(db: ReturnType<typeof createAdminClient>, adminId: str
             `Hi ${esc(hi)},<br><br>${esc(copy.text)}` +
             `<br><br><strong style="color:#512d7c">Scorefield</strong><br><span style="color:#64748b;font-size:12px">Chief Executive Officer, DGG Academy</span>`,
           button: copy.button,
-          footer: "Replies to this email are not monitored. Use Messages in your parent dashboard to reach us.",
+                    footer: "Replies to this email are not monitored. Use Messages in your parent dashboard to reach us.",
         }),
+        ...(status === "active" ? { attachments: [guideAttachment("parent")] } : {}),
       });
   } catch (e) {
     console.error("Parent notice failed", e);

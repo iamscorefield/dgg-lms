@@ -5,6 +5,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 import { z } from "zod";
 import { createAdminClient } from "@/lib/supabase-admin";
+import { guideAttachment } from "@/lib/onboarding";
 
 export const dynamic = "force-dynamic";
 
@@ -53,6 +54,7 @@ function approvalEmailHtml(name: string, role: "student" | "tutor", loginUrl: st
       <ol style="padding-left:20px;margin-top:0;">
         ${steps.map((s) => `<li style="margin-bottom:6px;">${s}</li>`).join("")}
       </ol>
+            <p style="background:#fdf3dc;border-left:3px solid #f2b42c;padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;">📎 Your <strong>${isTutor ? "Tutor" : "Student"} Guide</strong> (PDF) is attached. It shows how everything works, step by step.</p>
       <div style="text-align:center;margin:32px 0;">
         <a href="${loginUrl}" style="display:inline-block;background-color:#512d7c;color:#ffffff;text-decoration:none;font-weight:800;padding:14px 32px;border-radius:12px;font-size:14px;letter-spacing:0.05em;">Log in to your dashboard</a>
       </div>
@@ -106,7 +108,9 @@ export async function POST(req: NextRequest) {
       role === "tutor"
         ? "You're approved to teach at DGG Academy 🎉"
         : "Your DGG Academy account is approved 🎉",
-    html: approvalEmailHtml(name, role, `${siteUrl}/login`),
+        html: approvalEmailHtml(name, role, `${siteUrl}/login`),
+    attachments: [guideAttachment(role)],
+
   });
 
   if (sendError) {

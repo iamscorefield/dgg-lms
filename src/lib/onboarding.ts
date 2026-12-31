@@ -20,6 +20,21 @@ export function siteUrl(): string {
   return (process.env.NEXT_PUBLIC_SITE_URL || "https://learning.dglobalgrowthfield.com").replace(/\/$/, "");
 }
 
+/** The PDF guide for each kind of user (files in public/guides). Sent with the approval email. */
+const GUIDE_FILES = {
+  student: "DGG-Academy-Student-Guide.pdf",
+  tutor: "DGG-Academy-Tutor-Guide.pdf",
+  parent: "DGG-Academy-Parent-Teen-Guide.pdf",
+} as const;
+
+export type GuideKind = keyof typeof GUIDE_FILES;
+
+/** Email attachment for a guide. Resend fetches the file from the live site. */
+export function guideAttachment(kind: GuideKind): { filename: string; path: string } {
+  return { filename: GUIDE_FILES[kind], path: `${siteUrl()}/guides/${GUIDE_FILES[kind]}` };
+}
+
+
 export function esc(value: unknown): string {
   return String(value ?? "")
     .replace(/&/g, "&amp;")
@@ -40,7 +55,7 @@ export async function sendEmail(opts: {
   subject: string;
   html: string;
   replyTo?: string;
-  attachments?: { filename: string; content: Buffer }[];
+    attachments?: ({ filename: string; content: Buffer } | { filename: string; path: string })[];
 }) {
   if (!process.env.RESEND_API_KEY) {
     console.error("Onboarding email not sent: RESEND_API_KEY is not set.");
