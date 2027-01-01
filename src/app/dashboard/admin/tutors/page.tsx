@@ -54,6 +54,7 @@ export default function AdminTutorsPage() {
         email,
         avatar_url,
         phone,
+        whatsapp_number,
         department,
         role_title,
         track_slug,
@@ -85,7 +86,8 @@ export default function AdminTutorsPage() {
       .from("assessment_bookings")
       .select("user_id, slot_start, phone");
     const byUser = new Map((bookings || []).map((b) => [b.user_id, b]));
-    const withCalls = ((tutorsData || []) as TutorRow[]).map((r) => {
+    const withCalls = ((tutorsData || []) as (TutorRow & { whatsapp_number?: string | null })[]).map((t) => {
+      const r = { ...t, phone: t.phone || t.whatsapp_number || null };
       const b = byUser.get(r.id);
       return b ? { ...r, phone: r.phone || b.phone, assessment_slot: b.slot_start } : r;
     });

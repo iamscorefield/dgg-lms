@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { errorMessage } from "@/lib/errors";
 import { POLICIES } from "@/lib/policies";
+import PhoneNumberBox from "@/components/PhoneNumberBox";
 import AssessmentBooking from "@/components/AssessmentBooking";
 
 type PendingProfile = {
@@ -30,6 +31,8 @@ type PendingProfile = {
   status_reason: string | null;
   terms_accepted_at: string | null;
   tracking_id: string | null;
+  phone: string | null;
+  whatsapp_number: string | null;
 };
 
 const YOUTUBE_VIDEO_ID = "7HORnSTriIk";
@@ -62,7 +65,7 @@ export default function StudentPendingApprovalPage() {
     const { data, error: profileError } = await supabase
       .from("profiles")
       .select(
-        "id, full_name, email, role, status, status_reason, terms_accepted_at, tracking_id"
+        "id, full_name, email, role, status, status_reason, terms_accepted_at, tracking_id, phone, whatsapp_number"
       )
       .eq("id", session.user.id)
       .single();
@@ -96,6 +99,9 @@ export default function StudentPendingApprovalPage() {
 
   useLoadOnMount(() => fetchProfileStatus(false));
 
+  // Google sign-ups skip the form that asks for a number.
+  const needsPhone = Boolean(profile && !profile.phone && !profile.whatsapp_number);
+
   async function handleAcceptTerms(e: React.FormEvent) {
     e.preventDefault();
     if (!profile) return;
@@ -104,6 +110,12 @@ export default function StudentPendingApprovalPage() {
       setError(
         "Please check the box confirming you have read and agreed to DGG Academy's Terms of Service & Academic Policies."
       );
+      return;
+    }
+
+    if (needsPhone) {
+      setError("Please add your phone or WhatsApp number first, so our team can reach you.");
+      document.getElementById("my-phone")?.focus();
       return;
     }
 
@@ -274,6 +286,17 @@ export default function StudentPendingApprovalPage() {
             <div className="rounded-xl bg-green-50 border border-green-200 px-4 py-3 text-xs sm:text-sm text-green-800">
               {message}
             </div>
+          )}
+
+          {needsPhone && !isDisabled && profile && (
+            <PhoneNumberBox
+              userId={profile.id}
+              onSaved={(phone) => {
+                setError(null);
+                setProfile((prev) => (prev ? { ...prev, phone } : prev));
+                setMessage("Thanks, your number is saved. Our team will call you on it.");
+              }}
+            />
           )}
 
           {/* Core Student Terms Summary Box (5 Clauses) */}

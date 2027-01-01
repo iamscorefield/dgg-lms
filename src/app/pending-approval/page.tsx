@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { errorMessage } from "@/lib/errors";
 import { POLICIES } from "@/lib/policies";
+import PhoneNumberBox from "@/components/PhoneNumberBox";
 import AssessmentBooking from "@/components/AssessmentBooking";
 
 type TutorPendingProfile = {
@@ -30,6 +31,8 @@ type TutorPendingProfile = {
   terms_accepted_at: string | null;
   faculty_badge_id: string | null;
   is_approved_faculty: boolean | null;
+  phone: string | null;
+  whatsapp_number: string | null;
 };
 
 const TERMS_IFRAME_SRC = "/terms?embed=1";
@@ -60,7 +63,7 @@ export default function TutorPendingApprovalPage() {
     const { data, error: profileError } = await supabase
       .from("profiles")
       .select(
-        "id, full_name, email, role, status, status_reason, terms_accepted_at, faculty_badge_id, is_approved_faculty"
+        "id, full_name, email, role, status, status_reason, terms_accepted_at, faculty_badge_id, is_approved_faculty, phone, whatsapp_number"
       )
       .eq("id", session.user.id)
       .single();
@@ -104,6 +107,8 @@ export default function TutorPendingApprovalPage() {
 
   useLoadOnMount(() => fetchTutorStatus(false));
 
+  const needsPhone = Boolean(profile && !profile.phone && !profile.whatsapp_number);
+
   async function handleAcceptTutorTerms(e: React.FormEvent) {
     e.preventDefault();
     if (!profile) return;
@@ -112,6 +117,12 @@ export default function TutorPendingApprovalPage() {
       setError(
         "Please tick the box to confirm you've read and agree to the DGG Academy Tutor Terms."
       );
+      return;
+    }
+
+    if (needsPhone) {
+      setError("Please add your phone or WhatsApp number first, so our team can reach you.");
+      document.getElementById("my-phone")?.focus();
       return;
     }
 
@@ -288,6 +299,17 @@ export default function TutorPendingApprovalPage() {
             <div className="rounded-xl bg-green-50 border border-green-200 px-4 py-3 text-xs sm:text-sm text-green-800">
               {message}
             </div>
+          )}
+
+          {needsPhone && !isDisabled && profile && (
+            <PhoneNumberBox
+              userId={profile.id}
+              onSaved={(phone) => {
+                setError(null);
+                setProfile((prev) => (prev ? { ...prev, phone } : prev));
+                setMessage("Thanks, your number is saved. Our team will call you on it.");
+              }}
+            />
           )}
 
           {/* Tutor-Specific Terms & Conditions Box */}

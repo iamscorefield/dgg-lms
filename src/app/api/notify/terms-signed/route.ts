@@ -17,7 +17,7 @@ export async function POST() {
 
   const { data: p } = await createAdminClient()
     .from("profiles")
-    .select("full_name, email, role, status, phone, terms_accepted_at")
+    .select("full_name, email, role, status, phone, whatsapp_number, terms_accepted_at")
     .eq("id", guard.user.id)
     .maybeSingle();
 
@@ -33,7 +33,7 @@ export async function POST() {
     .select("slot_start, phone")
     .eq("user_id", guard.user.id)
     .maybeSingle();
-  const phone = booking?.phone || p.phone || null;
+  const phone = booking?.phone || p.phone || p.whatsapp_number || null;
   const call = booking ? slotLabel(new Date(booking.slot_start).toISOString()) : "Not booked yet";
   const wa = whatsappLink(phone, `Hi ${(p.full_name || "").split(" ")[0] || "there"}, this is DGG Academy about your assessment call.`);
   await sendEmail({

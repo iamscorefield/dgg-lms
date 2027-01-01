@@ -14,6 +14,7 @@ import { HEARD_FROM } from "@/lib/onboarding-config";
 import { track } from "@/lib/analytics";
 import PolicyAgreement from "@/components/auth/PolicyAgreement";
 import { acceptedVersions } from "@/lib/policies";
+import { validPhone } from "@/lib/assessment";
 import {
   inputCls,
   labelCls,
@@ -57,6 +58,7 @@ export default function SignupForm({ role, onRoleChange, agreed, onAgreedChange,
   const [educationLevel, setEducationLevel] = useState("");
 
   // Tutor details
+  const [tutorPhone, setTutorPhone] = useState("");
   const [experience, setExperience] = useState("");
   const [qualifications, setQualifications] = useState("");
   const [motivation, setMotivation] = useState("");
@@ -102,6 +104,10 @@ export default function SignupForm({ role, onRoleChange, agreed, onAgreedChange,
       setError("Please enter a valid phone number.");
       return;
     }
+    if (isTutor && !validPhone(tutorPhone)) {
+      setError("Please enter a valid phone or WhatsApp number.");
+      return;
+    }
     setLoading(true);
     setError("");
     const supabase = createBrowser();
@@ -117,7 +123,7 @@ export default function SignupForm({ role, onRoleChange, agreed, onAgreedChange,
           // Saved to policy_acceptances by a database trigger.
           accepted_policies: acceptedVersions(isParent ? ["terms", "privacy", "safeguarding"] : ["terms", "privacy"]),
           ...(isTutor
-            ? { experience, qualifications, motivation }
+            ? { whatsapp_number: tutorPhone.trim(), experience, qualifications, motivation }
             : isParent
             ? { parent_phone: parentPhone.trim(), whatsapp_number: parentPhone.trim() }
             : {
@@ -352,6 +358,21 @@ export default function SignupForm({ role, onRoleChange, agreed, onAgreedChange,
 
           {isTutor && (
             <>
+              <div>
+                <label htmlFor="su-tphone" className={labelCls}>Phone or WhatsApp number</label>
+                <input
+                  id="su-tphone"
+                  type="tel"
+                  autoComplete="tel"
+                  inputMode="tel"
+                  placeholder="e.g. +2348012345678"
+                  value={tutorPhone}
+                  onChange={(e) => setTutorPhone(e.target.value)}
+                  required
+                  className={inputCls}
+                />
+                <p className="mt-1.5 text-xs text-slate-500">We call this number to set up your meeting. It isn&apos;t shown on your public profile.</p>
+              </div>
               <div>
                 <label htmlFor="su-exp" className={labelCls}>Teaching experience</label>
                 <textarea

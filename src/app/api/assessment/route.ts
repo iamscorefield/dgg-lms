@@ -23,13 +23,14 @@ type Who = {
   role: string | null;
   status: string | null;
   phone: string | null;
+  whatsapp_number: string | null;
   terms_accepted_at: string | null;
 };
 
 async function loadWho(userId: string): Promise<Who | null> {
   const { data } = await createAdminClient()
     .from("profiles")
-    .select("full_name, email, role, status, phone, terms_accepted_at")
+    .select("full_name, email, role, status, phone, whatsapp_number, terms_accepted_at")
     .eq("id", userId)
     .maybeSingle();
   return (data as Who | null) ?? null;
@@ -61,7 +62,7 @@ export async function GET() {
   return NextResponse.json({
     allowed: true,
     booking: booking ? { slot: new Date(booking.slot_start).toISOString(), phone: booking.phone } : null,
-    phone: booking?.phone ?? p.phone ?? "",
+    phone: booking?.phone ?? p.phone ?? p.whatsapp_number ?? "",
     slots,
     slotMinutes: ASSESSMENT.slotMinutes,
   });
