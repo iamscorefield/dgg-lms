@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import { errorMessage } from "@/lib/errors";
 import { POLICIES } from "@/lib/policies";
-import PhoneNumberBox from "@/components/PhoneNumberBox";
+import FinishDetails from "@/components/FinishDetails";
 import AssessmentBooking from "@/components/AssessmentBooking";
 
 type PendingProfile = {
@@ -31,8 +31,6 @@ type PendingProfile = {
   status_reason: string | null;
   terms_accepted_at: string | null;
   tracking_id: string | null;
-  phone: string | null;
-  whatsapp_number: string | null;
 };
 
 const YOUTUBE_VIDEO_ID = "7HORnSTriIk";
@@ -51,6 +49,7 @@ export default function StudentPendingApprovalPage() {
   const [profile, setProfile] = useState<PendingProfile | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
+  const [needsDetails, setNeedsDetails] = useState(false);
 
   async function fetchProfileStatus(isManualRefresh = false) {
     const {
@@ -65,7 +64,7 @@ export default function StudentPendingApprovalPage() {
     const { data, error: profileError } = await supabase
       .from("profiles")
       .select(
-        "id, full_name, email, role, status, status_reason, terms_accepted_at, tracking_id, phone, whatsapp_number"
+        "id, full_name, email, role, status, status_reason, terms_accepted_at, tracking_id"
       )
       .eq("id", session.user.id)
       .single();
@@ -99,9 +98,6 @@ export default function StudentPendingApprovalPage() {
 
   useLoadOnMount(() => fetchProfileStatus(false));
 
-  // Google sign-ups skip the form that asks for a number.
-  const needsPhone = Boolean(profile && !profile.phone && !profile.whatsapp_number);
-
   async function handleAcceptTerms(e: React.FormEvent) {
     e.preventDefault();
     if (!profile) return;
@@ -113,9 +109,9 @@ export default function StudentPendingApprovalPage() {
       return;
     }
 
-    if (needsPhone) {
-      setError("Please add your phone or WhatsApp number first, so our team can reach you.");
-      document.getElementById("my-phone")?.focus();
+    if (needsDetails) {
+      setError("Please finish your details first.");
+      document.getElementById("finish-details")?.scrollIntoView({ behavior: "smooth", block: "start" });
       return;
     }
 
@@ -288,13 +284,12 @@ export default function StudentPendingApprovalPage() {
             </div>
           )}
 
-          {needsPhone && !isDisabled && profile && (
-            <PhoneNumberBox
-              userId={profile.id}
-              onSaved={(phone) => {
+          {!isDisabled && (
+            <FinishDetails
+              onNeeded={setNeedsDetails}
+              onSaved={() => {
                 setError(null);
-                setProfile((prev) => (prev ? { ...prev, phone } : prev));
-                setMessage("Thanks, your number is saved. Our team will call you on it.");
+                setMessage("Thanks, your details are saved.");
               }}
             />
           )}

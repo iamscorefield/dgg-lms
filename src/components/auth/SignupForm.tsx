@@ -15,6 +15,7 @@ import { track } from "@/lib/analytics";
 import PolicyAgreement from "@/components/auth/PolicyAgreement";
 import { acceptedVersions } from "@/lib/policies";
 import { validPhone } from "@/lib/assessment";
+import { EDUCATION_OPTIONS } from "@/lib/signup-details";
 import {
   inputCls,
   labelCls,
@@ -326,11 +327,9 @@ export default function SignupForm({ role, onRoleChange, agreed, onAgreedChange,
                   <option value="" disabled hidden>
                     Choose one
                   </option>
-                  <option value="undergraduate">Undergraduate (still in school)</option>
-                  <option value="postgraduate">Postgraduate student</option>
-                  <option value="high_school">High school graduate</option>
-                  <option value="university_graduate">University graduate (B.Sc / HND / OND)</option>
-                  <option value="professional">Working professional / self-taught</option>
+                  {EDUCATION_OPTIONS.map((o) => (
+                    <option key={o.value} value={o.value}>{o.label}</option>
+                  ))}
                 </select>
                   <ChevronDown className="pointer-events-none absolute right-3 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-400" />
                 </div>
