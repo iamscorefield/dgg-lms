@@ -72,6 +72,7 @@ export async function POST(req) {
                 
                 <!-- Premium Brand Header -->
                 <div style="background-color: #512d7c; padding: 45px 40px; text-align: center; border-bottom: 5px solid #f2b42c;">
+                    <img src="https://learning.dglobalgrowthfield.com/images/logo-crest.png" width="72" height="72" alt="DGG Academy" style="display:block;margin:0 auto 14px;border:0">
                     <h1 style="color: #ffffff; margin: 0; font-size: 26px; font-weight: 800; tracking-tight: -0.03em; letter-spacing: 0.5px;">D-GLOBAL GROWTHFIELD</h1>
                     <p style="color: #f2b42c; margin: 8px 0 0 0; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em;">...Inspired by Growth</p>
                 </div>
