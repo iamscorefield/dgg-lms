@@ -2,7 +2,7 @@
 // tab and the app icon: { "/dashboard/student/messages": 2, "chat": 1, ... }
 import { useSyncExternalStore } from "react";
 import { createBrowser } from "@/lib/supabase-client";
-import { showCount } from "@/lib/push";
+import { closePopups, showCount } from "@/lib/push";
 
 export type Unread = Record<string, number>;
 
@@ -21,6 +21,9 @@ export const onScreen = { chat: null as string | null };
 /** Marks the bell's alerts for a page (or a chat link) as read; all of them without a link. */
 export async function readAlerts(link?: string) {
   await createBrowser().rpc("read_my_alerts", link ? { p_link: link } : {});
+  // Mail pop-ups stay until their own message is opened or all is read: they share one page.
+  // A chat pop-up goes when that chat is opened, not when the page behind it is.
+  closePopups((url) => !link || (!/\/messages$/.test(link) && (url === link || (!url.includes("?chat=") && url.split("?")[0] === link))));
   refreshUnread();
 }
 

@@ -174,6 +174,15 @@ function tabIcon() {
   }
 }
 
+/** Takes pop-ups off the device once they are dealt with, so the mark on the app icon goes too. */
+export function closePopups(match: (url: string) => boolean) {
+  if (!("serviceWorker" in navigator)) return;
+  registration()
+    .then((r) => r?.getNotifications())
+    .then((list) => list?.forEach((x) => x.data?.url && match(x.data.url) && x.close()))
+    .catch(() => {});
+}
+
 /** Puts the number of unread items on the browser tab and the app icon. */
 export function showCount(n: number) {
   count = n;
@@ -187,10 +196,5 @@ export function showCount(n: number) {
   const nav = navigator as BadgeNavigator;
   (n ? nav.setAppBadge?.(n) : nav.clearAppBadge?.())?.catch(() => {});
   // Everything is read, so pop-ups still sitting on the device can go.
-  if (!n && "serviceWorker" in navigator) {
-    registration()
-      .then((r) => r?.getNotifications())
-      .then((list) => list?.forEach((x) => x.tag !== "dgg-sample" && x.close()))
-      .catch(() => {});
-  }
+  if (!n) closePopups(() => true);
 }

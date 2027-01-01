@@ -140,6 +140,56 @@ export async function addMessage(threadId: number, senderId: string, fromAdmin: 
     .eq("id", threadId);
 }
 
+export type ReplyError = { error: string; status: number };
+
+/** A student answers one of their own threads. Null when sent. */
+export async function replyAsStudent(userId: string, threadId: number, text: unknown): Promise<ReplyError | null> {
+  const db = createAdminClient();
+  const { data: thread } = await db.from("mail_threads").select("id, subject, student_id").eq("id", threadId).maybeSingle();
+  if (!thread || thread.student_id !== userId) return { error: "Message not found.", status: 404 };
+
+  const body = cleanText(text, 5000);
+  if (!body) return { error: "Write a reply first.", status: 400 };
+
+  // Simple flood guard: at most 10 replies per thread per hour.
+  const { count } = await db
+    .from("mail_messages")
+    .select("id", { count: "exact", head: true })
+    .eq("thread_id", threadId)
+    .eq("from_admin", false)
+    .gte("created_at", new Date(Date.now() - 60 * 60 * 1000).toISOString());
+  if ((count ?? 0) >= 10) return { error: "Too many replies in a short time. Please wait a bit.", status: 429 };
+
+  try {
+    await addMessage(threadId, userId, false, body);
+  } catch {
+    return { error: "Could not send your reply.", status: 500 };
+  }
+  const { data: me } = await db.from("profiles").select("id, email, full_name").eq("id", userId).maybeSingle();
+  if (me) await emailTeamReply(me, thread.subject, body);
+  return null;
+}
+
+/** Admin answers a thread. Callers must check the admin role first. Null when sent. */
+export async function replyAsAdmin(adminId: string, threadId: number, text: unknown, email = true): Promise<ReplyError | null> {
+  const db = createAdminClient();
+  const { data: thread } = await db.from("mail_threads").select("id, kind, subject, student_id").eq("id", threadId).maybeSingle();
+  if (!thread) return { error: "Message not found.", status: 404 };
+
+  const body = cleanText(text, 5000);
+  if (!body) return { error: "Write a reply first.", status: 400 };
+  try {
+    await addMessage(threadId, adminId, true, body);
+  } catch {
+    return { error: "Could not send the reply.", status: 500 };
+  }
+  if (email) {
+    const { data: student } = await db.from("profiles").select("id, email, full_name").eq("id", thread.student_id).maybeSingle();
+    if (student) await emailStudentReply(student, thread.kind as MailKind, thread.subject, body);
+  }
+  return null;
+}
+
 /** Tells a student about an admin reply. Never throws. */
 export async function emailStudentReply(student: Recipient, kind: MailKind, subject: string, body: string) {
     const to = deliverableEmail(student.email);

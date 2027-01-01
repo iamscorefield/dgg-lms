@@ -9,6 +9,7 @@ import webpush from "web-push";
 import { z } from "zod";
 import { createAdminClient } from "@/lib/supabase-admin";
 import { pushKeys } from "@/lib/push-keys";
+import { chatOf, mailOf, MESSAGE_ALERT } from "@/lib/alert-chat";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -17,7 +18,8 @@ export async function GET() {
   return NextResponse.json({ key: pushKeys()?.publicKey ?? null });
 }
 
-type Message = { title: string; body: string; url: string; unread?: number; tag: string };
+// answer: "reply" gives the pop-up a reply box (see public/sw.js).
+type Message = { title: string; body: string; url: string; unread?: number; tag: string; answer?: "reply" };
 type Db = ReturnType<typeof createAdminClient>;
 
 async function toBrowsers(db: Db, userId: string, msg: Message) {
@@ -90,18 +92,21 @@ export async function POST(req: Request) {
     .eq("id", parsed.data.id)
     .is("pushed_at", null)
     .gte("created_at", new Date(Date.now() - 10 * 60 * 1000).toISOString())
-    .select("id, user_id, title, body, link")
+    .select(MESSAGE_ALERT)
     .maybeSingle();
   if (!alert) return NextResponse.json({ ok: true, sent: 0 });
 
   // The red number for the app icon. The alert still goes out if this can't be read.
   const { data: unread } = await db.rpc("unread_for", { p_user: alert.user_id });
+  // Mail shows its text too, so people know what they are answering.
+  const mail = await mailOf(alert);
   const msg: Message = {
     title: alert.title,
-    body: alert.body,
+    body: mail ? `${alert.body}\n${mail.body.slice(0, 300)}` : alert.body,
     url: alert.link,
     unread: typeof unread === "number" ? unread : undefined,
     tag: alert.id,
+    answer: mail || chatOf(alert) ? "reply" : undefined,
   };
   const [web, phone] = await Promise.all([toBrowsers(db, alert.user_id, msg), toPhoneApp(db, alert.user_id, msg)]);
   return NextResponse.json({ ok: true, sent: web + phone });
