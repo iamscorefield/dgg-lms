@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import toast from "react-hot-toast";
-import { createBrowser } from "@/lib/supabase-client";
+import { signOut } from "@/lib/push";
 import { AVATAR_EMOJI } from "@/lib/family-shared";
 import { postJson } from "@/lib/family-client";
 import PinInput from "@/components/family/PinInput";
@@ -50,7 +50,7 @@ export default function FamilyPicker({
   };
 
   async function signOutToLogin() {
-    await createBrowser().auth.signOut();
+    await signOut();
     // Full page load so nothing signed-in stays in memory.
     window.location.replace("/login");
   }

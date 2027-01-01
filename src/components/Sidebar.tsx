@@ -6,11 +6,13 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { createBrowser } from "@/lib/supabase-client";
 import { MENU_EVENT } from "@/components/DashboardHeader";
+import { countLabel, signOut } from "@/lib/push";
+import { useUnread, type Unread } from "@/lib/unread";
 
 type Role = "student" | "tutor" | "admin" | "teen" | "parent";
 
 type Tag = "LIVE" | "NEW" | "FREE";
-type NavLink = { label: string; href: string; tag?: Tag; mail?: boolean; exact?: boolean };
+type NavLink = { label: string; href: string; tag?: Tag; exact?: boolean };
 type NavGroup = { label: string; items: NavLink[] };
 type NavEntry = NavLink | NavGroup;
 
@@ -59,7 +61,7 @@ const MENUS: Record<Role, NavEntry[]> = {
         { label: "Tutor Resources", href: "/dashboard/student/resources" },
       ],
     },
-    { label: "Messages", href: "/dashboard/student/messages", mail: true },
+    { label: "Messages", href: "/dashboard/student/messages" },
     {
       label: "Account",
       items: [
@@ -88,7 +90,7 @@ const MENUS: Record<Role, NavEntry[]> = {
       ],
     },
     { label: "Teen Programme", href: "/dashboard/tutor/teens" },
-    { label: "Messages", href: "/dashboard/student/messages", mail: true },
+    { label: "Messages", href: "/dashboard/student/messages" },
     { label: "Profile", href: "/dashboard/tutor/profile" },
   ],
   parent: [
@@ -100,7 +102,7 @@ const MENUS: Record<Role, NavEntry[]> = {
       ],
     },
     { label: "Payments & fees", href: "/family/children?view=payments" },
-    { label: "Messages", href: "/dashboard/student/messages", mail: true },
+    { label: "Messages", href: "/dashboard/student/messages" },
     {
       label: "Account",
       items: [
@@ -112,13 +114,13 @@ const MENUS: Record<Role, NavEntry[]> = {
   teen: [
     { label: "My Learning", href: "/dashboard/teen", exact: true },
     { label: "My Certificates", href: "/dashboard/teen/certificates" },
-    { label: "Messages", href: "/dashboard/student/messages", mail: true },
+    { label: "Messages", href: "/dashboard/student/messages" },
     { label: "Report a concern", href: "/dashboard/teen#report" },
     { label: "Switch profile", href: "/family" },
   ],
   admin: [
     { label: "Admin Overview", href: "/dashboard/admin", exact: true },
-    { label: "Messages", href: "/dashboard/admin/messages", mail: true },
+    { label: "Messages", href: "/dashboard/admin/messages" },
     {
       label: "Courses & Learning",
       items: [
@@ -160,6 +162,31 @@ function isActive(link: NavLink, path: string) {
   return link.exact ? path === link.href : path === link.href || path.startsWith(link.href + "/");
 }
 
+// Puts each unread number on the menu link for its page, or the nearest page above it
+// (a teen class goes on "My Learning"). Tutor chat opens from the person's dashboard.
+function menuCounts(role: Role, unread: Unread): Record<string, number> {
+  const hrefs = MENUS[role].flatMap((e) => (isGroup(e) ? e.items : [e])).map((l) => l.href);
+  const out: Record<string, number> = {};
+  for (const [key, n] of Object.entries(unread)) {
+    const page = key === "chat" ? `/dashboard/${role}` : key;
+    const href = hrefs
+      .filter((h) => page === h || page.startsWith(h + "/"))
+      .sort((a, b) => b.length - a.length)[0];
+    if (href) out[href] = (out[href] ?? 0) + n;
+  }
+  return out;
+}
+
+function Count({ n }: { n: number }) {
+  if (!n) return null;
+  return (
+    <span className="ml-auto min-w-5 h-5 px-1.5 rounded-full bg-red-600 text-white text-[10px] font-black flex items-center justify-center">
+      {countLabel(n)}
+      <span className="sr-only"> unread</span>
+    </span>
+  );
+}
+
 export default function Sidebar({ role: roleProp }: { role: Role }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname() ?? "";
@@ -171,30 +198,15 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
   // The shared Messages page also serves parents.
   const [detected, setDetected] = useState<Role | null>(null);
   const role: Role = detected ?? roleProp;
-  // Unread admin mail: replies waiting for admins, new messages for students.
-  const [unreadMail, setUnreadMail] = useState(0);
+  const counts = menuCounts(role, useUnread());
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
       const { data: auth } = await supabase.auth.getUser();
-      if (!auth.user) return;
-      if (roleProp === "admin") {
-        const { count } = await supabase
-          .from("mail_threads")
-          .select("id", { count: "exact", head: true })
-          .eq("admin_unread", true);
-        if (!cancelled) setUnreadMail(count ?? 0);
-        return;
-      }
+      if (!auth.user || roleProp === "admin") return;
       const { data } = await supabase.from("profiles").select("role").eq("id", auth.user.id).maybeSingle();
       if (!cancelled && (data?.role === "teen" || data?.role === "parent" || data?.role === "tutor")) setDetected(data.role);
-      const { count } = await supabase
-        .from("mail_threads")
-        .select("id", { count: "exact", head: true })
-        .eq("student_id", auth.user.id)
-        .eq("student_unread", true);
-      if (!cancelled) setUnreadMail(count ?? 0);
     })();
     return () => {
       cancelled = true;
@@ -209,7 +221,7 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
   }, []);
 
   const handleLogout = async () => {
-    await supabase.auth.signOut();
+    await signOut();
     // Full page load so nothing signed-in stays in memory.
     window.location.replace("/login");
   };
@@ -235,11 +247,7 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
             {link.tag}
           </span>
         )}
-        {link.mail && unreadMail > 0 && (
-          <span className="ml-2 min-w-5 h-5 px-1.5 rounded-full bg-[#f2b42c] text-[#512d7c] text-[10px] font-black flex items-center justify-center">
-            {unreadMail}
-          </span>
-        )}
+        <Count n={counts[link.href] ?? 0} />
       </Link>
     );
   };
@@ -255,11 +263,12 @@ export default function Sidebar({ role: roleProp }: { role: Role }) {
           aria-expanded={isOpen}
           aria-controls={id}
           onClick={() => setToggled((t) => ({ ...t, [group.label]: !isOpen }))}
-          className={`w-full flex items-center justify-between py-2.5 px-4 rounded-lg transition text-[#512d7c] bg-transparent border-0 cursor-pointer text-left text-sm ${
+          className={`w-full flex items-center justify-between gap-2 py-2.5 px-4 rounded-lg transition text-[#512d7c] bg-transparent border-0 cursor-pointer text-left text-sm ${
             holdsCurrent ? "font-bold" : "font-medium"
           } hover:bg-[#f2b42c]/10`}
         >
           <span>{group.label}</span>
+          {!isOpen && <Count n={group.items.reduce((sum, l) => sum + (counts[l.href] ?? 0), 0)} />}
           <svg
             viewBox="0 0 20 20"
             fill="currentColor"

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useLoadOnMount } from "@/lib/use-load";
 import { useRouter } from "next/navigation";
+import { signOut } from "@/lib/push";
 import { createBrowser } from "@/lib/supabase-client";
 import {
   ShieldCheck,
@@ -160,7 +161,7 @@ export default function StudentPendingApprovalPage() {
   }
 
   async function handleLogout() {
-    await supabase.auth.signOut();
+    await signOut();
     router.replace("/login");
   }
 

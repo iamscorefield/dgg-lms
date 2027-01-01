@@ -6,6 +6,7 @@ import { useState } from "react";
 import toast from "react-hot-toast";
 import { FileDown } from "lucide-react";
 import { createBrowser } from "@/lib/supabase-client";
+import { readAlerts } from "@/lib/unread";
 import { useLoadWhen } from "@/lib/use-load";
 
 export type MailThread = {
@@ -75,6 +76,7 @@ export default function MailConversation({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ action: "read" }),
       }).catch(() => {});
+      void readAlerts(viewer === "admin" ? "/dashboard/admin/messages" : "/dashboard/student/messages");
       onChanged?.();
     }
   }

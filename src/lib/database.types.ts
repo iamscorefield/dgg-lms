@@ -65,6 +65,24 @@ export type Database = {
  Insert: {"id"?: never,"actor_id"?: string | null,"action": string,"subject_type"?: string | null,"subject_id"?: string | null,"details"?: Json | null,"created_at"?: string}
  Update: {"id"?: never,"actor_id"?: string | null,"action"?: string,"subject_type"?: string | null,"subject_id"?: string | null,"details"?: Json | null,"created_at"?: string}
  Relationships: []
+},"alerts": {
+ Row: {"id": string,"user_id": string,"actor_id": string | null,"kind": string,"title": string,"body": string,"link": string,"created_at": string,"read_at": string | null,"pushed_at": string | null}
+ ComputedFields: never
+ Insert: {"id"?: string,"user_id": string,"actor_id"?: string | null,"kind": string,"title": string,"body"?: string,"link": string,"created_at"?: string,"read_at"?: string | null,"pushed_at"?: string | null}
+ Update: {"id"?: string,"user_id"?: string,"actor_id"?: string | null,"kind"?: string,"title"?: string,"body"?: string,"link"?: string,"created_at"?: string,"read_at"?: string | null,"pushed_at"?: string | null}
+ Relationships: []
+},"push_subscriptions": {
+ Row: {"endpoint": string,"user_id": string,"p256dh": string,"auth": string,"created_at": string,"updated_at": string}
+ ComputedFields: never
+ Insert: {"endpoint": string,"user_id": string,"p256dh": string,"auth": string,"created_at"?: string,"updated_at"?: string}
+ Update: {"endpoint"?: string,"user_id"?: string,"p256dh"?: string,"auth"?: string,"created_at"?: string,"updated_at"?: string}
+ Relationships: []
+},"push_tokens": {
+ Row: {"token": string,"user_id": string,"platform": string,"created_at": string,"updated_at": string}
+ ComputedFields: never
+ Insert: {"token": string,"user_id": string,"platform": string,"created_at"?: string,"updated_at"?: string}
+ Update: {"token"?: string,"user_id"?: string,"platform"?: string,"created_at"?: string,"updated_at"?: string}
+ Relationships: []
 },"mail_threads": {
  Row: {"id": number,"student_id": string,"created_by": string | null,"campaign_id": string | null,"kind": string,"subject": string,"student_unread": boolean,"admin_unread": boolean,"last_message_at": string,"created_at": string}
  ComputedFields: never
@@ -966,6 +984,11 @@ isOneToOne: false
             }[]
                            },
 "lesson_outline": { Args: { p_course_id: number }; Returns: { module_id: string; lesson_number: number; slide_index: number; slide_title: string }[] }
+"my_unread": { Args: Record<PropertyKey, never>; Returns: Json }
+"unread_for": { Args: { p_user: string }; Returns: number }
+"read_my_alerts": { Args: { p_link?: string }; Returns: undefined }
+"save_push_subscription": { Args: { p_endpoint: string; p_p256dh: string; p_auth: string }; Returns: undefined }
+"remove_push_subscription": { Args: { p_endpoint: string }; Returns: undefined }
 "my_module_access": { Args: { p_module_id: string }; Returns: boolean }
 "submit_quiz": { Args: { p_module_id: string; p_lesson_number: number; p_answers: Json }; Returns: Json }
 "get_my_peer_group":

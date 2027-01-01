@@ -1,7 +1,7 @@
 "use client";
 // Top bar on every signed-in dashboard (student, teen, parent, tutor, admin):
 // who is signed in ("Learning as <name>"), the time and date, the weather where
-// they are, and a light/dark switch. On phones it also holds the Menu button
+// they are, alerts (the bell), and a light/dark switch. On phones it also holds the Menu button
 // that opens the sidebar. Weather comes from Open-Meteo in the browser. The
 // place is a rough guess from the network until the person taps the pin to
 // share their exact location (remembered); Lagos if both fail.
@@ -24,6 +24,8 @@ import {
 } from "lucide-react";
 import { createBrowser } from "@/lib/supabase-client";
 import { useLoadOnMount } from "@/lib/use-load";
+import AlertsBar from "@/components/AlertsBar";
+import AlertsBell from "@/components/AlertsBell";
 
 // Pages without the sidebar layout.
 const SKIP = [/^\/dashboard\/?$/, /^\/dashboard\/membership\/checkout/, /^\/dashboard\/student\/pending/];
@@ -274,7 +276,7 @@ export default function DashboardHeader() {
             </button>
             <div className="min-w-0 leading-tight">
               {who?.label && (
-                <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">{who.label}</p>
+                <p className="truncate text-[10px] font-bold uppercase tracking-wider text-slate-400">{who.label}</p>
               )}
               <p className="truncate text-sm sm:text-base font-black text-[#512d7c]">{who?.name ?? " "}</p>
             </div>
@@ -313,6 +315,7 @@ export default function DashboardHeader() {
                 <MapPin className={`h-4 w-4 ${locating ? "animate-pulse" : ""}`} />
               </button>
             </div>
+            <AlertsBell />
             <button
               type="button"
               onClick={toggleTheme}
@@ -324,6 +327,7 @@ export default function DashboardHeader() {
             </button>
           </div>
         </div>
+        <AlertsBar />
       </header>
     </>
   );

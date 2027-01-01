@@ -3,6 +3,8 @@
 import { useState, useEffect, useEffectEvent, useRef } from "react";
 import { createBrowser } from "@/lib/supabase-client";
 import type { Tables } from "@/lib/database.types";
+import { countLabel } from "@/lib/push";
+import { onScreen, readAlerts, useUnread } from "@/lib/unread";
 
 type ChatMessage = Tables<"chat_messages">;
 import { MessageSquare, X, Send, HelpCircle, ArrowLeft, User, GraduationCap } from "lucide-react";
@@ -37,6 +39,57 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
   const [studentRoster, setStudentRoster] = useState<RosterStudent[]>([]);
   const [activeStudent, setActiveStudent] = useState<RosterStudent | null>(null);
 
+  // Unread messages: the total for the chat button, and per person for the lists.
+  const unreadChats = useUnread().chat ?? 0;
+  const [unreadFrom, setUnreadFrom] = useState<Record<string, number>>({});
+
+  useEffect(() => {
+    let live = true;
+    void supabase
+      .from("chat_messages")
+      .select("sender_id")
+      .neq("sender_id", currentUserId)
+      .not("is_read", "is", true)
+      .limit(500)
+      .then(({ data }) => {
+        if (!live) return;
+        const from: Record<string, number> = {};
+        for (const m of data ?? []) if (m.sender_id) from[m.sender_id] = (from[m.sender_id] ?? 0) + 1;
+        setUnreadFrom(from);
+      });
+    return () => {
+      live = false;
+    };
+  }, [supabase, currentUserId, unreadChats]);
+
+  const otherId = role === "student" ? assignedTutor?.id : activeStudent?.id;
+  useEffect(() => {
+    onScreen.chat = isOpen ? (otherId ?? null) : null;
+    return () => {
+      onScreen.chat = null;
+    };
+  }, [isOpen, otherId]);
+
+  // Messages on screen count as read.
+  useEffect(() => {
+    if (!isOpen || !roomId || !messages.some((m) => m.room_id === roomId && m.sender_id !== currentUserId && !m.is_read)) return;
+    const read = async () => {
+      if (document.visibilityState !== "visible") return;
+      const { error } = await supabase
+        .from("chat_messages")
+        .update({ is_read: true })
+        .eq("room_id", roomId)
+        .neq("sender_id", currentUserId)
+        .not("is_read", "is", true);
+      if (error) return;
+      setMessages((prev) => prev.map((m) => (m.room_id === roomId && m.sender_id !== currentUserId ? { ...m, is_read: true } : m)));
+      void readAlerts(`/dashboard/${role}?chat=${otherId}`);
+    };
+    void read();
+    document.addEventListener("visibilitychange", read);
+    return () => document.removeEventListener("visibilitychange", read);
+  }, [isOpen, roomId, messages, supabase, currentUserId, role, otherId]);
+
   // Lets the loading effect call the latest resolveChatRoom without re-running.
   const resolveChatRoomFromEffect = useEffectEvent((studentUID: string, tutorUID: string) =>
     resolveChatRoom(studentUID, tutorUID)
@@ -45,17 +98,18 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
   // 1. INITIAL LOADING: Fetch assignments based on User Role
   useEffect(() => {
     async function loadInitialData() {
+      // An alert opens the chat it is about: /dashboard/tutor?chat=<person>
+      const wanted = new URLSearchParams(window.location.search).get("chat");
       try {
         if (role === "student") {
-          // Student View: Find their single assigned tutor
-          const { data: assignment } = await supabase
+          // Student View: the tutor the alert is about, or else their first one
+          const { data: assignments } = await supabase
             .from("one_on_one_assignments")
             .select(`
               tutor_id,
               tutor:profiles!tutor_id(full_name)
-            `)
-            .limit(1)
-            .maybeSingle();
+            `);
+          const assignment = assignments?.find((a) => a.tutor_id === wanted) ?? assignments?.[0];
 
           if (assignment?.tutor_id) {
             setAssignedTutor({
@@ -65,6 +119,7 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
             
             // Instantly resolve the single chat room for the student
             await resolveChatRoomFromEffect(currentUserId, assignment.tutor_id);
+            if (wanted) setIsOpen(true);
           }
         } else {
           // Tutor View: Fetch ALL students assigned to this tutor dashboard layout ledger
@@ -95,6 +150,12 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
               .filter(Boolean) as RosterStudent[];
 
             setStudentRoster(formattedRoster);
+            const student = formattedRoster.find((s) => s.id === wanted);
+            if (student) {
+              setActiveStudent(student);
+              setIsOpen(true);
+              await resolveChatRoomFromEffect(student.id, currentUserId);
+            }
           }
         }
       } catch (err) {
@@ -222,10 +283,15 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
 
                     <button
             type="button"
-            aria-label="Open chat"
-            className="h-14 w-14 rounded-full bg-[#512d7c] hover:bg-[#3d215d] text-white flex items-center justify-center shadow-xl transition-all group-hover:scale-105 group-hover:rotate-6 border-0 cursor-pointer shrink-0 z-10"
+            aria-label={unreadChats ? `Open chat, ${unreadChats} unread` : "Open chat"}
+            className="relative h-14 w-14 rounded-full bg-[#512d7c] hover:bg-[#3d215d] text-white flex items-center justify-center shadow-xl transition-all group-hover:scale-105 group-hover:rotate-6 border-0 cursor-pointer shrink-0 z-10"
           >
             <MessageSquare size={24} className="group-hover:scale-110 transition-transform" />
+            {unreadChats > 0 && (
+              <span className="absolute -right-1 -top-1 flex h-6 min-w-6 items-center justify-center rounded-full border-2 border-white bg-red-600 px-1 text-[11px] font-black leading-none">
+                {countLabel(unreadChats)}
+              </span>
+            )}
           </button>
         </div>
       )}
@@ -294,6 +360,12 @@ export default function ChatPopup({ currentUserId, role, courseId = "GENERAL" }:
                       </p>
                     </div>
                   </div>
+                  {unreadFrom[student.id] > 0 && (
+                    <span className="ml-auto mr-3 flex h-5 min-w-5 shrink-0 items-center justify-center rounded-full bg-red-600 px-1.5 text-[10px] font-black text-white">
+                      {countLabel(unreadFrom[student.id])}
+                      <span className="sr-only"> unread</span>
+                    </span>
+                  )}
                   <span className="text-[10px] font-black tracking-wider text-slate-300 group-hover:text-[#512d7c] transition-all transform group-hover:translate-x-0.5 font-mono">
                     OPEN →
                   </span>

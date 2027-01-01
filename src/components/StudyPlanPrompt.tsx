@@ -20,6 +20,8 @@ export default function StudyPlanPrompt() {
   const [login, setLogin] = useState("");
 
   useLoadOnMount(async () => {
+    // Opened from a chat alert: show the chat, ask another time.
+    if (new URLSearchParams(window.location.search).has("chat")) return;
     const supabase = createBrowser();
     const { data: auth } = await supabase.auth.getUser();
     if (!auth.user) return;
